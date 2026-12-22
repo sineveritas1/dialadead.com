@@ -121,7 +121,7 @@ details table{{width:200px}} td span{{color:#999;font-size:14px;display:block}}
 <div class="facts" id="f"><div><b>{len(star)}</b><span>nights on tape</span></div><div><b>{nice(star[0])}</b><span>first on tape</span></div><div><b>{nice(star[-1])}</b><span>last on tape</span></div></div>
 <div class="plot" id="p1"><div class="bars">{cols(Counter(d[:4] for d in star), 'nights')}</div>{AX}<div class="tip"></div></div>
 <p id="n" class="dim">Longest gap between tapes: {nice(gap(star)[1])} to {nice(gap(star)[2])}.</p>
-<p><a id="go" href="/?date={star[-1]}">Play its last night, {nice(star[-1])}</a></p>
+<p><a id="go" href="/?date={star[-1]}">Play its last night, {nice(star[-1])}</a><br><a id="ev" href="/?song=Dark+Star">Play all {len(star)} in order</a></p>
 <div id="t">{table(Counter(d[:4] for d in star), 'Nights')}</div>
 
 <div id="lg"><h2>Longest versions</h2>
@@ -167,6 +167,7 @@ async function pick(){{
   let g=0,a='',b='';ds.forEach((d,i)=>{{const n=i?new Date(d)-new Date(ds[i-1]):0;if(n>g){{g=n;a=ds[i-1];b=d;}}}});
   $('#n').textContent=a?`Longest gap between tapes: ${{fmt(a)}} to ${{fmt(b)}}.`:'';
   $('#go').href='/?date='+ds.at(-1);$('#go').textContent='Play its last night, '+fmt(ds.at(-1));
+  $('#ev').href='/?song='+encodeURIComponent(k);$('#ev').textContent=`Play all ${{ds.length}} in order`;
   $('#t').querySelectorAll('tr').forEach(r=>{{const y=r.cells[0].textContent;if(+y) r.cells[1].textContent=c[y]||0;}});
   lens||=fetch('/longest.json').then(r=>r.json()).catch(()=>{{lens=null;return {{}};}});
   const L=(await lens)[k]; if($('#q').value.trim().toLowerCase()!==v) return;

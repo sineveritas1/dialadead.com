@@ -82,7 +82,11 @@ repo root.
   one list. Each track carries its own `show`, and `playTrack()` makes it
   `currentShow`, so the heading, lock screen, share, save and play counter follow the
   song. The ＋ on a track fills a tray (localStorage `deadMix`) that is hidden while
-  empty, so the homepage stays one screen. Songs are matched by name, taking the
+  empty, so the homepage stays one screen. `/?song=NAME&from=&to=&order=` lists every
+  version of a song (`loadSong()`; also the PLAY ALL button on a song search). Slots
+  are lazy: `fillTrack()` looks a night up just before it plays plus two ahead, so 566
+  slots cost 3 requests. Keep the two ahead: a locked phone can't start a track it has
+  to look up first. Songs are matched by name, taking the
   longest track. `make_mix` in `functions/mcp.js` writes the same links: change both.
 - **Extras**: favorites (localStorage, max 6), prev/next-show nav, whole-show
   ZIP download (JSZip, lazy-loaded), single-track download, and a black-and-white

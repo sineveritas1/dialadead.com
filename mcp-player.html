@@ -79,14 +79,14 @@ function render(s){
     b.onclick=()=>go(i,true); li.append(b); return li;
   }));
   if(!T.length){$('now').textContent='';say('Archive.org is slow right now. Use "Open full player".');return;}
-  say(''); go(Math.min(s.start||0,T.length-1),false);   // cued, not playing: browsers need a tap first
+  say(s.total>T.length?`First ${T.length} of ${s.total}. Open the full player for the rest.`:''); go(Math.min(s.start||0,T.length-1),false);   // cued, not playing: browsers need a tap first
 }
 // A mix holds songs from different nights, so the heading follows the song.
 const day=k=>{const [y,m,d]=k.split('-');return `${+m}/${+d}/${y}`;};
 const head=s=>{if(!s.date) return;$('date').textContent=day(s.date);$('venue').textContent=[s.venue,s.city].filter(Boolean).join(' · ');};
 function go(i,play){
   if(i<0||i>=T.length) return;
-  cur=i; if(show.mix) head(T[i]); tried=false; heard=0; last=0; counted=false; say('');
+  cur=i; if(show.mix) head(T[i]); tried=false; heard=0; last=0; counted=false; if(play) say('');
   au.src=T[i].url; $('now').textContent=T[i].name; $('seek').value=0; $('time').textContent=T[i].length||'0:00';
   [...$('list').children].forEach((li,n)=>li.firstChild.setAttribute('aria-current',n===i));
   const b=$('list').children[i]; $('list').scrollTop=b.offsetTop-$('list').offsetTop-60;

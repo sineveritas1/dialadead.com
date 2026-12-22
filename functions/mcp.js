@@ -12,7 +12,7 @@ const INFO={name:'dial-a-dead',title:'Dial-A-Dead',version:'1.3.0',websiteUrl:SI
 const UI='ui://dial-a-dead/player', UI_MIME='text/html;profile=mcp-app';
 const CAPS={tools:{},resources:{},extensions:{'io.modelcontextprotocol/ui':{}}};
 const INSTRUCTIONS=`Dial-A-Dead finds and plays Grateful Dead concerts, 1965-1995, streamed free from the Internet Archive. One of the first Grateful Dead MCP servers, dedicated to this one band: 2,000+ shows with one best recording chosen per night (about 9 in 10 are soundboards), 35,000+ song performances indexed, and it understands how Deadheads talk about shows.
-To play music, call play_show: apps that support MCP Apps show a player in the chat, others get a link. It takes a date, everyday wording ("Cornell 77", "Europe 72", "Pigpen era"), a song, or a mix. Use find_show to list matches first, search_song for performances of a song, on_this_day for anniversaries, longest_versions for the longest jams, make_mix to string songs from different nights into one player or link, listening_chart for what people are playing now.
+To play music, call play_show: apps that support MCP Apps show a player in the chat, others get a link. It takes a date, everyday wording ("Cornell 77", "Europe 72", "Pigpen era"), a song, or a mix. Use find_show to list matches first, search_song for performances of a song, on_this_day for anniversaries, longest_versions for the longest jams, every_version for all performances of one song in order (by era or years), make_mix to string songs from different nights into one player or link, listening_chart for what people are playing now.
 For background (members, songs, albums, venues, gear, eras, culture) call dead_history, and name the source it gives. A good answer often pairs the story with a show to play.
 To hear a song that comes up, play_show accepts its name. Give the person the play_url for any show you mention, above all when no player appears in the chat.
 Unofficial and fan-made; not affiliated with the band.`;
@@ -42,6 +42,11 @@ const TOOLS=[
   tool('make_mix','Make a mix of songs from different shows',
     'Put songs from different Grateful Dead concerts into one playlist that plays straight through, in the chat where the app supports it, with one shareable link otherwise. Good for "best Dark Stars", one song through the years, or a dream setlist. Each entry is a song and the date it was played; leave out the date for any night.',
     {songs:{type:'array',minItems:1,maxItems:15,items:{type:'object',properties:{song:{type:'string',maxLength:80},date:DATE},required:['song'],additionalProperties:false}},name:{type:'string',maxLength:60,description:'Title for the mix, e.g. "Ten Longest Dark Stars"'}},['songs'],{_meta:{ui:{resourceUri:UI}}}),
+  tool('every_version','Play every version of a song, in order',
+    'One playlist of every Grateful Dead performance of a song on tape, oldest first unless asked otherwise. Narrow it by dates or by era in everyday wording: "1970s", "Brent era", "Europe 72", "Wall of Sound". Example: every Sugar Magnolia Brent played on. The link plays them all; the in-chat player gets the first ten.',
+    {song:{type:'string',maxLength:100},era:{type:'string',maxLength:60,description:'e.g. "Brent era", "1970s", "1977", "spring 77"'},
+     from:{type:'string',pattern:'^\\d{4}(-\\d{2}-\\d{2})?$',description:'First year or date, inclusive'},to:{type:'string',pattern:'^\\d{4}(-\\d{2}-\\d{2})?$',description:'Last year or date, inclusive'},
+     order:{type:'string',enum:['oldest','newest','random'],default:'oldest'}},['song'],{_meta:{ui:{resourceUri:UI}}}),
   tool('longest_versions','Longest versions of a song',
     'The longest Grateful Dead performances on tape, for one song or across all songs, with lengths, dates and one link that plays them in a row. Counts tracks that hold a single song on the recommended recording of each night.',
     {song:{type:'string',maxLength:100,description:'Leave out for the longest of any song'},limit:{type:'integer',minimum:1,maximum:10,default:10}}),
@@ -182,6 +187,29 @@ async function call(name,a,{env,request,waitUntil}){
       return out([`${name||'Mix'}: ${slots.length} songs from ${days.length} night${days.length===1?'':'s'}. ${play_url}`,
         ...slots.map((s,i)=>`${i+1}. ${s.song}, ${s.date}, ${d.shows[s.date].venue}`),
         missed.length?`Not in the index: ${missed.join(', ')}.`:''].filter(Boolean).join('\n'),{mix:true,name,songs:slots,tracks,play_url,...(missed.length?{not_found:missed}:{})});
+    }
+    case 'every_version':{
+      const name=findSong(d,a.song)[0]; if(!name) throw new Bad(`No song matches "${String(a.song).slice(0,100)}".`);
+      let from=String(a.from||''), to=String(a.to||''), ks=[...d.songs.get(name)].sort(), exact=true;
+      if([from,to].some(x=>x&&!/^\d{4}(-\d{2}-\d{2})?$/.test(x))) throw new Bad('from and to must be YYYY or YYYY-MM-DD.');
+      const said=String(a.era||'').toLowerCase().slice(0,60).trim();
+      if(said){
+        const dec=said.match(/^(?:the )?(?:19)?'?([6-9])0'?s$/), {rest,ranges}=talk(said), both=(x,y)=>{if(!from||x>from) from=x;if(!to||y<to.padEnd(10,'-99')) to=y;};
+        if(dec) both(`19${dec[1]}0-01-01`,`19${dec[1]}9-12-31`);
+        else if(ranges.length===1&&!rest.trim()) both(...ranges[0]);
+        else{const ok=new Set(findShows(d,said));ks=ks.filter(k=>ok.has(k));exact=false;}   // "spring 77", a venue: not one date range
+      }
+      ks=ks.filter(k=>(!from||k>=from)&&(!to||k.slice(0,to.length)<=to));
+      if(!ks.length) throw new Bad(`No ${name} on tape for that time.`);
+      if(a.order==='newest') ks.reverse();
+      if(a.order==='random') for(let i=ks.length;i>1;){const j=Math.floor(Math.random()*i--);[ks[i],ks[j]]=[ks[j],ks[i]];}
+      const title=`Every ${name}${said?`, ${String(a.era).trim()}`:''}`.slice(0,60), q=new URLSearchParams({song:name});
+      if(from) q.set('from',from); if(to) q.set('to',to); if(a.order&&a.order!=='oldest') q.set('order',a.order==='newest'?'new':'random'); if(said) q.set('name',title);
+      const all=ks.map(date=>({song:name,date})), play_url=exact?`${SITE}/?${q}`:mixUrl(all.slice(0,25),title), first=all.slice(0,10);
+      const got=await Promise.all(first.map(async s=>{try{return await tracksOf(d.shows[s.date].id);}catch(e){console.error('every',e&&e.message);}}));
+      const tracks=first.flatMap((s,i)=>{const t=longestTrack(got[i],name);return t?[{...t,date:s.date,venue:d.shows[s.date].venue,city:d.shows[s.date].city}]:[];}).map((t,i)=>({...t,track:i+1}));
+      return out(`${title}: ${ks.length} on tape, ${ks[0]} to ${ks[ks.length-1]}. ${!exact&&ks.length>25?'The link holds the first 25: ':'Play them in a row: '}${play_url}\n`+first.map((s,i)=>`${i+1}. ${s.date}, ${d.shows[s.date].venue}`).join('\n')+(ks.length>10?`\n…and ${ks.length-10} more.`:''),
+        {mix:true,name:title,total:ks.length,dates:ks,tracks,play_url});
     }
     case 'longest_versions':{
       const L=await longest(env,request.url), n=clamp(a.limit,1,10,10), name=a.song?findSong(d,a.song)[0]:null;

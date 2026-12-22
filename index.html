@@ -496,7 +496,8 @@ input.digit::placeholder{color:#FF149333;text-shadow:none;}
 .track-add{font-size:clamp(12px,3.2vw,14px);color:#444;flex-shrink:0;background:none;border:none;cursor:pointer;padding:0 2px;line-height:1;transition:color .12s;}
 @media (hover:hover){.track-item:hover .track-add{color:#888;}}
 .track-item.active .track-add{color:#FF149366;}
-.track-from{font-size:.8em;color:#00BFFF;margin-left:4px;}
+.track-item.dead{opacity:.4;}
+.track-from{font-size:clamp(10px,2.8vw,12px);color:#00BFFF;flex-shrink:0;}
 /* Mixes: songs from different nights in one list */
 .mix-tray{border:1px solid #FF149344;border-radius:8px;padding:12px;margin:12px 0;}
 .mix-tray[hidden]{display:none;}
@@ -508,6 +509,7 @@ input.digit::placeholder{color:#FF149333;text-shadow:none;}
 .mix-slot button{position:absolute;top:0;right:0;width:28px;height:32px;background:none;border:none;color:#888;font-size:15px;cursor:pointer;}
 .mix-btns{display:flex;gap:8px;margin-top:4px;}
 .mix-clear{margin-left:auto;}
+.play-every{grid-column:1/-1;padding:12px;}
 html.purist .track-add{color:#ccc;}
 @media (hover:hover){html.purist .track-item:hover .track-add{color:#888;}}
 html.purist .track-item.active .track-add{color:#CC000066;}
@@ -1268,7 +1270,10 @@ function filterShows(){
 function renderShows(list,hits){
   const grid=document.getElementById('show-grid');
   if(!list.length){grid.innerHTML='<div class="no-shows">NO SHOWS FOUND</div>';return;}
-  grid.innerHTML=list.map(s=>{
+  // One song matched by name: offer all of it, oldest first
+  const q=songKey(document.getElementById('show-search').value||''), nm=q.length>2&&SONG_IDX&&Object.keys(SONG_IDX).find(s=>songKey(s)===q);
+  const n=nm?list.filter(s=>hits&&SONG_IDX[nm].includes(s.date)).length:0;
+  grid.innerHTML=(n>1?`<button class="btn-share play-every" data-song="${escHtml(nm)}" onclick="playEvery(this.dataset.song,activeYear)">▶ PLAY ALL ${n} IN ORDER</button>`:'')+list.map(s=>{
     const[y,m,d]=s.date.split('-').map(Number);
     const label=`${MONTHS[m-1]} ${String(d).padStart(2,'0')} ${y}`;
     const song=hits&&hits.get(s.date);
@@ -1653,10 +1658,10 @@ function canonSong(s){
 // ── Build tracklist ───────────────────────────────────────────────────────────
 function buildTracklist(){
   document.getElementById('tracklist').innerHTML=tracks.map((t,i)=>`
-    <div class="track-item${i===currentTrack?' active':''}" id="trk-${i}" onclick="playTrack(${i})">
+    <div class="track-item${i===currentTrack?' active':''}${t.dead?' dead':''}" id="trk-${i}" onclick="playTrack(${i})">
       <div class="track-num">${String(i+1).padStart(2,'0')}</div>
       <div class="track-icon">${i===currentTrack?'▶':''}</div>
-      <div class="track-name">${escHtml(t.name)}${t.show?` <span class="track-from">${shortDate(t.show.date)}</span>`:''}</div>
+      <div class="track-name">${escHtml(t.name)}</div>${t.show?`<div class="track-from">${shortDate(t.show.date)}</div>`:''}
       <div class="track-dur">${formatTime(t.duration)}</div>
       <button class="track-add" title="Add to mix" aria-label="Add to mix" onclick="event.stopPropagation();mixAdd(${i})">＋</button>
       <button class="track-dl" title="Download" onclick="event.stopPropagation();dlTrack(${i},this)">DL</button>
@@ -1731,6 +1736,7 @@ async function dlShow(btn){
     for(let i=0;i<tracks.length;i++){
       if(dlShowAbort.signal.aborted) throw new DOMException('cancelled','AbortError');
       btn.innerHTML=`${i+1} / ${tracks.length}<span class="dl-dot"></span>`;
+      if(!await fillTrack(i)) continue;
       const t=tracks[i];
       const r=await fetchWithTimeout(t.url,45000,{cache:'no-store'},dlShowAbort.signal);
       zip.file(`${String(i+1).padStart(2,'0')} ${(t.name||`track-${i+1}`).replace(/[^\w\s-]/g,'').trim()}.mp3`,await r.arrayBuffer());
@@ -1759,6 +1765,7 @@ async function dlShow(btn){
   }
 }
 async function dlTrack(i,btn){
+  if(!await fillTrack(i)) return;
   const t={...tracks[i]}; // snapshot at call time — immune to show change mid-download
   const orig=btn.textContent;
   btn.classList.add('loading');btn.textContent='...';
@@ -1887,7 +1894,22 @@ function playTrack(i,auto){
   // skipping archive.org's redirect. One use per address: retries go back
   // through archive.org, so a stale server address can't get a track stuck.
   const t=tracks[i];
-  if(t.show){currentShow=t.show;paintMixShow();}   // before play(): counting and lock screen read it
+  if(t.show){
+    currentShow=t.show; paintMixShow();   // before play(): counting and lock screen read it
+    if(!t.url){
+      const list=tracks;
+      audio.pause(); lastPos=0; updateActive(); updateMediaSession();
+      fillTrack(i).then(ok=>{
+        if(gen!==playGen||list!==tracks) return;
+        if(ok) playTrack(i,auto);
+        else if(t.dead){if(i<tracks.length-1) playTrack(i+1,auto); else document.getElementById('play-pause-btn').classList.add('paused');}
+        else{document.getElementById('play-pause-btn').classList.add('paused');
+          setStatus('err','☠ LOST THE SIGNAL<br><span style="font-size:10px">ARCHIVE.ORG STOPPED ANSWERING — HIT PLAY TO PICK IT BACK UP</span>');}
+      });
+      return;
+    }
+    fillAhead(i);
+  }
   audio.src=t.fast||t.url; delete t.fast;
   const p=audio.play();
   if(p) p.catch(e=>{if(gen!==playGen||e.name==='AbortError') return;});
@@ -1898,6 +1920,7 @@ function playTrack(i,auto){
 }
 function togglePlay(){
   if(!tracks.length) return;
+  if(!tracks[currentTrack].url){document.getElementById('status-panel').style.display='none';playTrack(currentTrack);return;}   // a mix slot not looked up yet
   // Coming back from a failed stream: the element has an error and nothing
   // loaded, so play() on its own does nothing at all and the button looks dead.
   // Reload the track and pick up where the signal dropped.
@@ -1911,7 +1934,11 @@ function togglePlay(){
   if(audio.paused){audio.play().catch(()=>{});document.getElementById('play-pause-btn').classList.remove('paused');}
   else{audio.pause();document.getElementById('play-pause-btn').classList.add('paused');}
 }
-function prevTrack(){audio.currentTime>3?audio.currentTime=0:playTrack(Math.max(0,currentTrack-1));}
+function prevTrack(){
+  if(audio.currentTime>3&&tracks[currentTrack]?.url){audio.currentTime=0;return;}
+  let i=Math.max(0,currentTrack-1); while(i>0&&tracks[i].dead) i--;
+  playTrack(i);
+}
 function nextTrack(){if(currentTrack<tracks.length-1) playTrack(currentTrack+1);}
 // ── Dropout recovery ──────────────────────────────────────────────────────────
 // Archive.org drops connections often over a phone: a tower handoff, a wifi/LTE
@@ -2023,7 +2050,7 @@ function countTick(){
 let warmedUrl=null;
 function warmNext(){
   const t=tracks[currentTrack+1], list=tracks;
-  if(!t||t.url===warmedUrl) return;
+  if(!t||!t.url||t.url===warmedUrl) return;
   warmedUrl=t.url;
   fetch(t.url,{headers:{Range:'bytes=0-262143'}}).then(r=>{
     const name=t.url.slice(t.url.lastIndexOf('/')+1);
@@ -2263,7 +2290,7 @@ function todayShow(){
 }
 
 function shareShow(){
-  if(mix){shareMix(mix.slots,mix.name);return;}
+  if(mix){copyLink(mix.url,'♪ MIX LINK COPIED');return;}
   // Share whatever is actually loaded, not what's typed — with wildcards the
   // date fields can be blank while a real show is playing.
   let date=currentShow&&currentShow.date;
@@ -2289,10 +2316,11 @@ function copyLink(url,msg){
 // track number only means anything against the recording it was counted in,
 // and the listener may have switched away from the indexed one.
 function shareTrack(i){
+  if(mix){copyLink(mixUrl([{date:tracks[i].show.date,song:tracks[i].name}]),'♪ SONG LINK COPIED');return;}
   const date=currentShow&&currentShow.date;
   if(!date||!tracks[i]) return;
   const src=currentShow.identifier?`&src=${encodeURIComponent(currentShow.identifier)}`:'';
-  copyLink(`${window.location.origin}${window.location.pathname}?date=${date}&track=${tracks[i].no||i+1}${src}`,
+  copyLink(`${window.location.origin}${window.location.pathname}?date=${date}&track=${i+1}${src}`,
            '♪ SONG LINK COPIED');
 }
 
@@ -2362,6 +2390,7 @@ function shareMix(slots,name){if(slots.length) copyLink(mixUrl(slots,name),'♪ 
 function leaveMix(){
   if(!mix) return;
   mix=null;
+  document.getElementById('show-dl-btn').style.display='';
   document.getElementById('tracklist-label').textContent='SETLIST';
   document.getElementById('share-btn').textContent='⤴ SHARE THIS SHOW';
 }
@@ -2379,40 +2408,74 @@ function findSongTrack(list,song){
   if(!hit.length&&q) hit=list.filter(t=>songKey(t.name).includes(q));
   return hit.sort((a,b)=>len(b)-len(a))[0];
 }
-async function loadMix(slots,name=''){
-  if(guardShowChange(()=>loadMix(slots,name))) return;
-  const gen=++loadGen, dates=[...new Set(slots.map(s=>s.date))].filter(k=>SHOW_MAP[k]), got={};
-  let n=0, down=null;
-  const say=()=>setStatus('',`<span class="loading">⟳</span> LOADING MIX… ${n}/${dates.length} NIGHTS`);
-  say();
-  const work=async()=>{           // three nights at a time: archive.org throttles bursts
-    for(let k;(k=dates.shift());){
-      const s=SHOW_MAP[k];
-      try{const meta=await fetchMeta(s.id,gen);if(gen!==loadGen||!meta) return;
-        got[k]={list:tracksFrom(meta,s.id),show:{date:k,venue:s.venue||'',city:s.city||'',type:s.type,identifier:s.id}};
-      }catch(e){down=e;}
-      n++; if(gen===loadGen) setStatus('',`<span class="loading">⟳</span> LOADING MIX… ${n}/${n+dates.length} NIGHTS`);
-    }
-  };
-  await Promise.all([work(),work(),work()]);
-  if(gen!==loadGen) return;
-  const list=slots.map(s=>{const g=got[s.date],t=g&&findSongTrack(g.list,s.song);return t&&{...t,show:g.show};}).filter(Boolean);
-  if(!list.length){setStatus('err',down?(isOffline(down)?OFFLINE_MSG:UNREACHABLE_MSG):'☠ NO SONGS FOUND FOR THIS MIX');return;}
-  mix={slots,name};
+// Every slot is listed right away, but a night is only looked up just before it
+// plays (plus the two after it), so "every Sugar Magnolia" costs a few requests, not 566.
+function loadMix(slots,name='',url=''){
+  if(guardShowChange(()=>loadMix(slots,name,url))) return;
+  slots=slots.filter(s=>SHOW_MAP[s.date]);
+  if(!slots.length){setStatus('err','☠ NO SONGS FOUND FOR THIS MIX');return;}
+  ++loadGen; clearTimeout(nearestTimer); clearTimeout(dialTimer);
+  url=url||mixUrl(slots,name);
+  mix={slots,name,url};
   setShowSeo(null);
   if(name) document.title=`${name} | DIAL·A·DEAD`;
-  try{history.replaceState(null,'',mixUrl(slots,name).slice(location.origin.length));}catch(e){}
-  tracks=list; currentTrack=0; pendingSong=null; pendingTrack=null;
-  const miss=slots.length-list.length;
-  document.getElementById('show-meta').textContent=`${name?name.toUpperCase()+' · ':''}${list.length} SONG MIX${miss?` · ${miss} NOT FOUND`:''}`;
-  document.getElementById('track-count').textContent=`${list.length} SONGS`;
+  try{history.replaceState(null,'',url.slice(location.origin.length));}catch(e){}
+  pendingSong=null; pendingTrack=null;
+  tracks=slots.map(s=>{const w=SHOW_MAP[s.date];return {name:s.song,want:s.song,url:'',duration:0,show:{date:s.date,venue:w.venue||'',city:w.city||'',type:w.type,identifier:w.id}};});
+  const n=`${tracks.length} SONG${tracks.length===1?'':'S'}`;
+  document.getElementById('show-meta').textContent=`${name?name.toUpperCase()+' · ':''}${n}`;
+  document.getElementById('track-count').textContent=n;
   document.getElementById('tracklist-label').textContent='MIX';
   document.getElementById('share-btn').textContent='⤴ SHARE THIS MIX';
   document.getElementById('source-row').style.display='none';
-  buildTracklist();
+  document.getElementById('show-dl-btn').style.display=tracks.length>MIX_MAX?'none':'';
   document.getElementById('player-panel').classList.add('visible');
   document.getElementById('status-panel').style.display='none';
+  currentTrack=0;
+  buildTracklist();
   playTrack(0);
+}
+// Finds the audio for a mix slot. true: ready. false: no such track, or no answer
+// (t.dead tells them apart, so a dropped connection can be tried again).
+function fillTrack(i){
+  const t=tracks[i], list=tracks, gen=loadGen;
+  if(!t||t.url) return Promise.resolve(!!t);
+  if(t.dead) return Promise.resolve(false);
+  return t.wait||=fetchMeta(t.show.identifier,gen).then(meta=>{
+    if(!meta) return false;
+    const f=findSongTrack(tracksFrom(meta,t.show.identifier),t.want);
+    if(f) Object.assign(t,f); else t.dead=true;
+    const el=list===tracks&&document.getElementById(`trk-${i}`);
+    if(el){el.classList.toggle('dead',!!t.dead);el.querySelector('.track-dur').textContent=formatTime(t.duration);}
+    return !!f;
+  }).catch(()=>false).finally(()=>{t.wait=null;});
+}
+async function fillAhead(i){
+  const list=tracks;
+  for(let j=i+1,n=0;j<list.length&&n<2&&list===tracks;j++) if(await fillTrack(j)) n++; else if(!list[j].dead) return;
+}
+// Every version of one song: /?song=Sugar Magnolia&from=1970&to=1979&order=old|new|random
+async function loadSong(p){
+  const gen=++loadGen, want=songKey(p.get('song')||''), from=p.get('from')||'', to=p.get('to')||'', order=p.get('order')||'old';
+  setStatus('',`<span class="loading">⟳</span> FINDING EVERY VERSION…`);
+  loadSongIndex();
+  for(let i=0;i<160&&songIdxState==='loading';i++) await new Promise(r=>setTimeout(r,100));
+  if(gen!==loadGen) return;
+  if(!SONG_IDX){setStatus('err','☠ SONG LIST DID NOT LOAD — TRY AGAIN');return;}
+  const name=Object.keys(SONG_IDX).find(s=>songKey(s)===want);
+  // "1979" as an end date means all of 1979
+  const ds=(name?SONG_IDX[name]:[]).filter(d=>(!from||d>=from)&&(!to||d.slice(0,to.length)<=to)).sort();
+  if(!ds.length){setStatus('err','☠ NO VERSIONS FOUND FOR THAT SONG AND TIME');return;}
+  if(order==='new') ds.reverse();
+  if(order==='random') for(let i=ds.length;i>1;){const j=Math.random()*i--|0;[ds[i],ds[j]]=[ds[j],ds[i]];}
+  loadMix(ds.map(date=>({date,song:name})),(p.get('name')||'').slice(0,60)||`Every ${name}`,songUrl(name,from,to,order,p.get('name')));
+}
+const songUrl=(song,from,to,order,name)=>{const q=new URLSearchParams({song});if(from) q.set('from',from);if(to) q.set('to',to);if(order&&order!=='old') q.set('order',order);if(name) q.set('name',name.slice(0,60));return `${location.origin}${location.pathname}?${q}`;};
+function playEvery(song,year){
+  document.getElementById('archive-body').classList.remove('open');
+  document.getElementById('toggle-arrow').classList.remove('open');
+  window.scrollTo({top:0,behavior:'smooth'});
+  loadSong(new URLSearchParams({song,...(year!=='all'?{from:year,to:year,name:`Every ${song} of ${year}`}:{})}));
 }
 function getMix(){try{return JSON.parse(localStorage.getItem('deadMix')||'[]');}catch(e){return [];}}
 function saveMix(a){try{localStorage.setItem('deadMix',JSON.stringify(a));}catch(e){} renderMix();}
@@ -2551,7 +2614,8 @@ renderFaves();
 renderMix();
 init().then(()=>{
   const p=new URLSearchParams(location.search), slots=parseMix(p.get('mix'));
-  if(slots.length) loadMix(slots,(p.get('name')||'').slice(0,60)); else if(checkUrlDate()) engage();
+  if(p.get('song')&&!p.get('date')) loadSong(p);
+  else if(slots.length) loadMix(slots,(p.get('name')||'').slice(0,60)); else if(checkUrlDate()) engage();
 });
 </script>
 </body>

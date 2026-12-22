@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Play music in an AI chat: the Dial-A-Dead MCP server</title>
-<meta name="description" content="A free public MCP server that plays live concerts inside AI chats. No key, no sign-up. Connect Claude, ChatGPT, Grok or Muse to 2,000+ Grateful Dead shows.">
+<meta name="description" content="A free public MCP server that plays live concerts inside AI chats. No key, no sign-up. Connect Claude, ChatGPT, Gemini, Grok or Muse to 2,000+ Grateful Dead shows.">
 <link rel="canonical" href="https://dialadead.com/agents">
 <meta property="og:title" content="Play music in an AI chat: the Dial-A-Dead MCP server">
 <meta property="og:description" content="Free, public, no key. Ask your AI for a night in 1977 and it plays.">
@@ -41,6 +41,7 @@ dt{color:#39FF14;font-weight:700} dd{margin:0 0 10px}
 <ul>
 <li><b>Claude:</b> Settings, Connectors, add a custom connector.</li>
 <li><b>Claude Code:</b> <code>claude mcp add --transport http dial-a-dead https://dialadead.com/mcp</code></li>
+<li><b>Gemini:</b> on the web at gemini.google.com, open Settings, Connected Apps, Custom apps, and paste the address. It then works in the phone app too. Google currently limits this to personal accounts, 18+, in the US.</li>
 <li><b>Grok:</b> <a href="https://grok.com/connectors">grok.com/connectors</a>, New Connector, Custom.</li>
 <li><b>Muse:</b> ask it to connect to the MCP server at the address above.</li>
 <li><b>ChatGPT and others:</b> add it as a custom MCP connector or app.</li>
@@ -49,16 +50,29 @@ dt{color:#39FF14;font-weight:700} dd{margin:0 0 10px}
 <h2>Things to ask</h2>
 <ul>
 <li>“Play Cornell '77, starting at Morning Dew.”</li>
+<li>“Play a Dark Star from Europe '72.”</li>
+<li>“Any Wall of Sound shows in Boston?”</li>
+<li>“Put on something from the Pigpen era.”</li>
 <li>“What did the Dead play on my birthday?”</li>
 <li>“Find every Dark Star from 1972.”</li>
 <li>“What are Deadheads listening to this week?”</li>
 </ul>
 
+<h2>Why this one</h2>
+<ul>
+<li><b>One of the first</b> Grateful Dead MCP servers.</li>
+<li><b>It plays.</b> Ask for Cornell '77 and you get the music, not a page about it.</li>
+<li><b>One best tape per night,</b> chosen from 18,000+ recordings. About 9 in 10 are soundboards.</li>
+<li><b>35,000+ performances</b> of 660 songs, searchable by song and year.</li>
+<li><b>It speaks Deadhead:</b> “Europe '72”, “Wall of Sound”, “Pigpen era”, “5/8/77”.</li>
+<li><b>Dedicated to one band,</b> made by Deadheads, for Deadheads.</li>
+</ul>
+
 <h2>If you build agents</h2>
 <p>You don't have to like the Dead. This is a small, live MCP server you can point a client at when you want something real to test: audio playback in a chat widget, plain-text fallback, structured results, no auth in the way.</p>
 <dl>
-<dt>play_show</dt><dd>Plays a date, or a random night. Opens the MCP Apps player.</dd>
-<dt>find_show</dt><dd>Turns “Red Rocks 78” or “5/8/77” into shows.</dd>
+<dt>play_show</dt><dd>Plays a date, a description like “Europe 72”, a song, or any night. Opens the MCP Apps player.</dd>
+<dt>find_show</dt><dd>Turns “Red Rocks 78”, “spring 77” or “Wall of Sound” into shows.</dd>
 <dt>search_song</dt><dd>Every performance of a song, by year if you like.</dd>
 <dt>get_setlist</dt><dd>Tracks in order, with lengths and MP3 stream links.</dd>
 <dt>on_this_day, random_show</dt><dd>What they say.</dd>

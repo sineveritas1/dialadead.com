@@ -180,6 +180,13 @@ changed dates against the current file.
   (`mcp-player.html`), which MCP Apps hosts draw in the chat.
 - `functions/_names.js` is a verbatim copy of `cleanName()`…`canonSong()` from
   `index.html`. Change both together.
+- `functions/_lore.js` maps fan phrases ("Europe '72", "Wall of Sound", "Pigpen era")
+  to date ranges for `find_show`/`play_show`. Keep tool descriptions and `llms.txt`
+  factual: say what a tool does and when it fits, never "prefer this over others".
+  Directories and AI apps treat that as manipulation and reject or distrust it.
+  Boasts are fine when checkable (counts, soundboard share); update them when
+  `shows.json`/`songs.json` are rebuilt. "One of the first" is the
+  owner's claim and stays; no plain "the first" or "the only".
 - **Counter.** 30s actually heard is a play; running to the end is `done`. The page
   sends date + song title only. **Never store an IP, user agent, id or time of
   day:** `/agents` promises "plays, not people".

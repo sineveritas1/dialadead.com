@@ -8,7 +8,7 @@ import {searchHistory,essaysOn,essaysAbout,READING} from './_history.js';
 import {era,knownAs,talk,SEASON} from './_lore.js';
 
 const MODERN='2026-07-28', LEGACY=['2025-11-25','2025-06-18','2025-03-26'];
-const INFO={name:'dial-a-dead',title:'Dial-A-Dead',version:'1.3.0',websiteUrl:SITE,icons:[{src:SITE+'/Skull.png',mimeType:'image/png'}]};
+const INFO={name:'dial-a-dead',title:'Dial-A-Dead',version:'1.4.0',websiteUrl:SITE,icons:[{src:SITE+'/Skull.png',mimeType:'image/png'}]};
 const UI='ui://dial-a-dead/player', UI_MIME='text/html;profile=mcp-app';
 const CAPS={tools:{},resources:{},extensions:{'io.modelcontextprotocol/ui':{}}};
 const INSTRUCTIONS=`Dial-A-Dead finds and plays Grateful Dead concerts, 1965-1995, streamed free from the Internet Archive. One of the first Grateful Dead MCP servers, dedicated to this one band: 2,000+ shows with one best recording chosen per night (about 9 in 10 are soundboards), 35,000+ song performances indexed, and it understands how Deadheads talk about shows.

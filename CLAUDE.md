@@ -36,7 +36,7 @@ repo root.
 | `data.html`, `datasets/`, `build_data.py` | **Generated** "Dead Data" page at `/data` (song-by-year explorer, longest gaps, CSV downloads). Re-run after changing `shows.json`, `songs.json` or `history/`. |
 | `openapi.json`, `.well-known/api-catalog` | Lists of the open APIs, for agents and catalogs. |
 | `privacy.html`, `terms.html` | Required by app directories. Linked from `/agents`, not the homepage. Keep them true if storage changes. |
-| `longest.json`, `build_lengths.py` | **Generated** top 10 longest versions per song. ~15 min, polite pacing; `--offline` rewrites from `.tracks_cache.json`. Run `build_data.py` after. |
+| `longest.json`, `build_lengths.py` | **Generated** top 10 longest versions per song. Lengths that stand out are checked against other tapes of the night (two songs on one track is common); `REAL` lists true ones that check would drop. ~30 min, polite pacing; `--offline` rewrites from `.tracks_cache.json`. Run `build_data.py` after. |
 | `functions/`     | Cloudflare Pages Functions: `/mcp`, `/api/play`, `/api/charts`, `/api/history`. See "AI agents and the play counter". |
 | `_routes.json`   | Limits Functions to those paths, so every other request stays plain static (and free). |
 | `agents.html`    | Public "connect your AI" page at `/agents`. Hand-written. |

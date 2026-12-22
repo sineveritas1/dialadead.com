@@ -56,6 +56,10 @@ def fetch(shows, cache=CACHE):
 
 NOT_SONGS = {'Drums', 'Space', 'Drumz', 'Drums/Space', 'Announcements', 'Stage Banter', 'Crowd/tuning', 'Yellow Dog Story'}
 
+# Real, though the other tapes split them around the drums, are cut, or leave them out.
+REAL = {('Dark Star', '1972-05-11'), ('The Other One', '1972-09-17'), ('The Other One', '1972-09-03'),
+        ('Turn On Your Love Light', '1970-01-23'), ('In the Midnight Hour', '1967-09-03')}
+
 def lengths(c):
     """song -> {key: longest single-song track, in seconds}"""
     songs = json.load(open('songs.json')); known = {B._norm(k): k for k in songs['s']}
@@ -90,8 +94,8 @@ def other_tapes(dates, shows, n=3):
     return {f"{d}/{i['identifier']}": {'id': i['identifier']} for d, v in by.items() for i in pick(v)}
 
 def write(c, others):
-    best = lengths({d: v for d, v in c.items()}); sus = suspects(best); oth = lengths(others); dropped = []
-    for k, d in sorted(sus):
+    best = lengths(c); sus = suspects(best); oth = lengths(others); dropped = []
+    for k, d in sorted(sus - REAL):
         s = best[k][d]; seen = [x for q, x in oth.get(k, {}).items() if q.startswith(d)]
         # Another tape has it much shorter. With none to ask, drop only a wild outlier.
         rest = sorted((x for q, x in best[k].items() if q != d), reverse=True)

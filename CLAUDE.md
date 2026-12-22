@@ -32,6 +32,7 @@ repo root.
 | `build_songs.py` | **Regenerates `songs.json`.** One metadata request per show (~2,000), so it is rate-limited to 4 workers / 0.25s and takes ~10 minutes. Not part of the served site. |
 | `audit_shows.py` | Maintenance script: checks every `shows.json` entry against Archive.org for dead links / missing MP3s. `python3 audit_shows.py` to report, `--fix` to prune bad shows. Not part of the served site. |
 | `Skull.png`      | Fallback icon / social image (the live logo is served from Cloudinary). |
+| `history/`, `build_history.py` | **Generated** background for the MCP `dead_history` tool: 377 Wikipedia articles plus 483 essay links. Agent side only; noindexed. See "AI agents". |
 | `functions/`     | Cloudflare Pages Functions: `/mcp`, `/api/play`, `/api/charts`. See "AI agents and the play counter". |
 | `_routes.json`   | Limits Functions to those paths, so every other request stays plain static (and free). |
 | `agents.html`    | Public "connect your AI" page at `/agents`. Hand-written. |
@@ -187,6 +188,17 @@ changed dates against the current file.
   Boasts are fine when checkable (counts, soundboard share); update them when
   `shows.json`/`songs.json` are rebuilt. "One of the first" is the
   owner's claim and stays; no plain "the first" or "the only".
+- **History (`dead_history`).** `build_history.py` fetches Wikipedia's Grateful Dead
+  categories plus a hand list via Special:Export (about a minute; the normal API
+  throttles after a few requests) and writes `history/`. `python3 build_history.py
+  --offline` rebuilds from the cache; delete `.history_cache.json` for fresh text.
+  Rule: **hold it if the license allows, otherwise link it.** Wikipedia is CC BY-SA:
+  keep the source, license and "changes" note on every article and in every answer.
+  Linked only: Dead Essays, Lost Live Dead, Annotated Lyrics, deaddisc, dead.net
+  (blocks bots), GDAO, the Fandom wiki (its song pages are pasted lyrics). Never add
+  lyrics. setlist.fm forbids storing its data. Keep it off the homepage and out of
+  the sitemap. The search words are pre-split in Python because the free Workers
+  plan allows ~10ms CPU; don't move that work into the Function.
 - **Counter.** 30s actually heard is a play; running to the end is `done`. The page
   sends date + song title only. **Never store an IP, user agent, id or time of
   day:** `/agents` promises "plays, not people".

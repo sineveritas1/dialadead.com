@@ -4,14 +4,16 @@
 // initialize handshake, because chat apps are split between the two.
 import {SITE,CORS,json,load,norm,isoDay,bump,charts} from './_lib.js';
 import {cleanName} from './_names.js';
+import {searchHistory,essaysOn,essaysAbout,READING} from './_history.js';
 import {era,knownAs,talk,SEASON} from './_lore.js';
 
 const MODERN='2026-07-28', LEGACY=['2025-11-25','2025-06-18','2025-03-26'];
-const INFO={name:'dial-a-dead',title:'Dial-A-Dead',version:'1.1.0',websiteUrl:SITE,icons:[{src:SITE+'/Skull.png',mimeType:'image/png'}]};
+const INFO={name:'dial-a-dead',title:'Dial-A-Dead',version:'1.2.0',websiteUrl:SITE,icons:[{src:SITE+'/Skull.png',mimeType:'image/png'}]};
 const UI='ui://dial-a-dead/player', UI_MIME='text/html;profile=mcp-app';
 const CAPS={tools:{},resources:{},extensions:{'io.modelcontextprotocol/ui':{}}};
 const INSTRUCTIONS=`Dial-A-Dead finds and plays Grateful Dead concerts, 1965-1995, streamed free from the Internet Archive. One of the first Grateful Dead MCP servers, dedicated to this one band: 2,000+ shows with one best recording chosen per night (about 9 in 10 are soundboards), 35,000+ song performances indexed, and it understands how Deadheads talk about shows.
 To play music, call play_show: apps that support MCP Apps show a player in the chat, others get a link. It takes a date, everyday wording ("Cornell 77", "Europe 72", "Pigpen era"), a song, or a mix. Use find_show to list matches first, search_song for performances of a song, on_this_day for anniversaries, listening_chart for what people are playing now.
+For background (members, songs, albums, venues, gear, eras, culture) call dead_history, and name the source it gives. A good answer often pairs the story with a show to play.
 Give the person the play_url for any show you mention.`;
 
 const DATE={type:'string',pattern:'^\\d{4}-\\d{2}-\\d{2}$',description:'Concert date, YYYY-MM-DD'};
@@ -36,6 +38,9 @@ const TOOLS=[
   tool('random_show','Random Grateful Dead show','Pick a random Grateful Dead concert, optionally from one year.',{year:YEAR}),
   tool('get_setlist','Get a setlist with audio links',
     'Track list of one Grateful Dead concert in the order played, with track lengths and a direct MP3 stream link for each track.',{date:DATE},['date']),
+  tool('dead_history','Grateful Dead history and lore',
+    'Answer questions about the Grateful Dead beyond the music itself: band members, crew, songs and who wrote them, albums, venues, the Wall of Sound, Acid Tests, Deadheads, side projects. Returns passages from Wikipedia articles with sources, links to deeper essays, and shows to play when the topic is a song.',
+    {query:{type:'string',maxLength:200,description:'The question or topic, e.g. "How did the Wall of Sound work?", "Pigpen", "Dark Star"'}},['query']),
   tool('listening_chart','What Deadheads are playing now',
     'The most-played Grateful Dead shows and songs on Dial-A-Dead over the last days, with the previous period for comparison. Anonymous totals.',
     {days:{type:'integer',minimum:1,maximum:90,default:7}})
@@ -101,13 +106,15 @@ function clock(v){                                    // Archive.org sends "06:2
   if(!v||String(v).includes(':')) return String(v||'').replace(/^0(?=\d:)/,'');
   const s=Math.round(+v)||0; return s?`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`:'';
 }
-async function setlist(d,date){
+async function setlist(d,date,env,url){
   const show=brief(d,date);
+  const essays=await essaysOn(env,url,date).catch(()=>[]); if(essays.length) show.essays=essays;
   try{return {...show,tracks:await tracksOf(d.shows[date].id)};}
   catch(e){console.error('metadata',e&&e.message);
     return {...show,tracks:[],songs_played:d.byDate.get(date)||[],notice:'Archive.org did not answer, so there are no track links right now. Songs are listed A-Z, not in the order played. The play_url may still work.'};}
 }
 const out=(text,data)=>({content:[{type:'text',text}],structuredContent:data});
+const essayLine=s=>s.essays?'Read about this show: '+s.essays.map(e=>`"${e.title}" (${e.site}) ${e.url}`).join('; '):'';
 const listOut=(head,keys,d,limit,more={})=>{
   const shows=keys.slice(0,limit).map(k=>brief(d,k));
   return out([`${head}: ${keys.length} found${keys.length>shows.length?`, showing ${shows.length}`:''}.`,...shows.map(line)].join('\n'),{...more,total:keys.length,shows});
@@ -128,7 +135,7 @@ async function call(name,a,{env,request,waitUntil}){
         if(!ks.length) throw new Bad(`No show found${a.query?` for "${String(a.query).slice(0,100)}"`:''}${a.song?` with "${String(a.song).slice(0,100)}"`:''}.`);
         date=pick(ks); if(ks.length>1) why=`Picked at random from ${ks.length} matching shows.\n`;
       }
-      const s=await setlist(d,date); asked(date);
+      const s=await setlist(d,date,env,request.url); asked(date);
       let start=0, note='';
       if(a.song&&s.tracks.length){
         const n=norm(a.song), parts=t=>t.name.split('>').map(norm);
@@ -137,11 +144,11 @@ async function call(name,a,{env,request,waitUntil}){
         if(start<0){start=0;note=` "${String(a.song).slice(0,100)}" isn't on this recording's track list, so it starts at the top.`;}
         else s.play_url+=`&track=${start+1}`;
       }
-      return out(`${why}${line(s)}\nStarts on: ${s.tracks[start]?.name||'the first track'}.${note} ${s.notice||''}\nIf no player appears in the chat, give the person this link: ${s.play_url}`.replace(/ \n/g,'\n'),{...s,start});
+      return out(`${why}${line(s)}\nStarts on: ${s.tracks[start]?.name||'the first track'}.${note} ${s.notice||''}\nIf no player appears in the chat, give the person this link: ${s.play_url}${s.essays?'\n'+essayLine(s):''}`.replace(/ \n/g,'\n'),{...s,start});
     }
     case 'get_setlist':{
-      const s=await setlist(d,need(d,a.date)); asked(a.date);
-      return out([line(s),s.notice,...s.tracks.map(t=>`${t.track}. ${t.name}${t.length?` (${t.length})`:''} ${t.url}`),
+      const s=await setlist(d,need(d,a.date),env,request.url); asked(a.date);
+      return out([line(s),s.notice,essayLine(s),...s.tracks.map(t=>`${t.track}. ${t.name}${t.length?` (${t.length})`:''} ${t.url}`),
         ...(s.songs_played?[s.songs_played.join(', ')]:[])].filter(Boolean).join('\n'),s);
     }
     case 'find_show': return listOut(`Shows matching "${String(a.query).slice(0,100)}"`,findShows(d,a.query),d,limit);
@@ -158,6 +165,19 @@ async function call(name,a,{env,request,waitUntil}){
     case 'random_show':{
       const ks=inYear(d.dates); if(!ks.length) throw new Bad('No shows for that year. The range is 1965-1995.');
       const s=brief(d,pick(ks)); return out(line(s),s);
+    }
+    case 'dead_history':{
+      const q=String(a.query||'').slice(0,200); if(!q.trim()) throw new Bad('Give a topic or question.');
+      const subject=norm(q), name=[...d.songs.keys()].find(s=>norm(s)===subject);
+      const found=await searchHistory(env,request.url,q,name);
+      const essays=await essaysAbout(env,request.url,q);
+      const ks=name?d.songs.get(name):null;
+      const song=ks&&{name,shows_in_index:ks.length,first_in_index:ks[0],last_in_index:ks[ks.length-1],play_with:{tool:'play_show',arguments:{song:name}}};
+      return out([...found.map(f=>`## ${f.title}\n${f.text}\nSource: ${f.source}, ${f.url} (${f.license}${f.excerpt?', excerpt':''})`),
+        found.length?'':`Nothing in the history index matches "${q}".`,
+        song?`On Dial-A-Dead: ${song.name} is on ${ks.length} indexed shows, ${song.first_in_index} to ${song.last_in_index}. To hear one, call play_show with song "${song.name}".`:'',
+        essays.length?'Essays on this: '+essays.map(e=>`"${e.title}" (${e.site}) ${e.url}`).join('; '):'',
+        'More reading: '+READING.map(r=>`${r.name} (${r.about}) ${r.url}`).join('; ')].filter(Boolean).join('\n\n'),{articles:found,...(song?{song}:{}),essays,more_reading:READING});
     }
     case 'listening_chart':{
       const c=await charts(env,d,clamp(a.days,1,90,7)).catch(e=>{console.error('charts',e&&e.message);return null;});

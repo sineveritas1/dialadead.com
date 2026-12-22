@@ -11,3 +11,6 @@ __pycache__/
 
 # local wrangler state
 .wrangler/
+
+# wiki text cache written by build_history.py
+.history_cache.json*

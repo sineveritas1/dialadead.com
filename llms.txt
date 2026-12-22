@@ -14,7 +14,7 @@ Dial-A-Dead runs a free public MCP server. No key, no sign-up, read-only.
 - `search_song`: every performance of a song, optionally by year
 - `on_this_day`, `random_show`, `get_setlist` (track list with MP3 stream links)
 - `listening_chart`: what people are playing now, as anonymous totals
-- [How to connect](https://dialadead.com/agents): Claude, ChatGPT, Grok, Muse and others
+- [How to connect](https://dialadead.com/agents): Claude, ChatGPT, Gemini, Grok, Muse and others
 - [Listening chart](https://dialadead.com/api/charts?days=7): the same totals as plain JSON, 1–90 days
 
 What makes it good at this:

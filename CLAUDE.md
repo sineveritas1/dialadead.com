@@ -182,7 +182,7 @@ changed dates against the current file.
   `index.html`. Change both together.
 - **Counter.** 30s actually heard is a play; running to the end is `done`. The page
   sends date + song title only. **Never store an IP, user agent, id or time of
-  day:** the footer and `/agents` promise "plays, not people".
+  day:** `/agents` promises "plays, not people".
 - **Song titles sent to `/api/play` are matched against `songs.json`** and dropped
   if unknown. Keep that: the chart is read by people and AIs, and free text would
   let anyone write into it. The numbers themselves can still be faked, since

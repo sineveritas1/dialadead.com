@@ -4,16 +4,19 @@ longest_versions, /data and mixes. One metadata request per show (~2,000), at th
 pace as build_songs.py (4 workers, 0.25s apart, ~10 min). Don't speed it up.
 
   python3 build_lengths.py            # fetch what .tracks_cache.json lacks, then write
-  python3 build_lengths.py --offline  # rewrite from the cache only
+  python3 build_lengths.py --offline  # rewrite from the caches only
+
+Tapes sometimes put two songs on one track ("Comes a Time", 36 minutes). So a length that
+stands out is compared with other recordings of the same night, and dropped if they disagree.
 
 Output: {"Dark Star": [["1972-08-27", 1889], ...]}, up to 10 per song, longest first.
 """
-import json, os, re, sys, threading
+import json, os, statistics, sys, threading
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 import build_songs as B
 
-CACHE, OUT, KEEP, MAX = '.tracks_cache.json', 'longest.json', 10, 60 * 60
+CACHE, OTHERS, OUT, KEEP, MAX = '.tracks_cache.json', '.tracks_cache.json.others', 'longest.json', 10, 60 * 60
 B.UA = 'song-length-index/1.0 (4 workers, rate-limited)'
 
 def secs(v):
@@ -21,15 +24,17 @@ def secs(v):
     try: return round(sum(float(x) * 60 ** i for i, x in enumerate(reversed(p))))
     except ValueError: return 0
 
-def fetch(shows):
-    """date -> [id, [[title, seconds], ...]], every MP3 in the recording."""
-    import time, urllib.error, urllib.request
-    c = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
+def load(p): return json.load(open(p)) if os.path.exists(p) else {}
+
+def fetch(shows, cache=CACHE):
+    """key -> [id, [[title, seconds], ...]], every MP3 in the recording. Keys are dates."""
+    import time, urllib.request
+    c = load(cache)
     todo = [d for d in sorted(shows) if c.get(d, [''])[0] != shows[d]['id']]
     lock, n, bad = threading.Lock(), [0], []
     def save():
-        with open(CACHE + '.tmp', 'w') as f: json.dump(c, f)
-        os.replace(CACHE + '.tmp', CACHE)
+        with open(cache + '.tmp', 'w') as f: json.dump(c, f)
+        os.replace(cache + '.tmp', cache)
     def work(d):
         if len(bad) > 40: return                      # throttled or down: stop asking
         for t in range(B.RETRIES):
@@ -49,21 +54,59 @@ def fetch(shows):
     save(); print(f'fetched {n[0]}, failed {len(bad)}', flush=True)
     return c
 
-def write(c, shows):
+NOT_SONGS = {'Drums', 'Space', 'Drumz', 'Drums/Space', 'Announcements', 'Stage Banter', 'Crowd/tuning', 'Yellow Dog Story'}
+
+def lengths(c):
+    """song -> {key: longest single-song track, in seconds}"""
     songs = json.load(open('songs.json')); known = {B._norm(k): k for k in songs['s']}
     best = defaultdict(dict)
     for d, (_, rows) in c.items():
-        if d not in shows: continue
         for title, s in rows:
             n = B.clean_name(title)
             # One song per track only: "Dark Star > St. Stephen" says nothing about either.
             k = known.get(B._norm(n))
-            if '>' in n or not k or not 60 < s < MAX or k in ('Drums', 'Space'): continue
+            if '>' in n or not k or not 60 < s < MAX or k in NOT_SONGS: continue
             best[k][d] = max(s, best[k].get(d, 0))
-    out = {k: [list(x) for x in sorted(v.items(), key=lambda x: (-x[1], x[0]))[:KEEP]] for k, v in sorted(best.items())}
+    return best
+
+def suspects(best):
+    """(song, date) that could reach the list and stands out from the song's usual length."""
+    out = set()
+    for k, v in best.items():
+        top = sorted(v.items(), key=lambda x: -x[1])[:KEEP + 5]
+        m = statistics.median(v.values())
+        for i, (d, s) in enumerate(top):
+            if s > 1.8 * m or (i + 1 < len(top) and s > 1.2 * top[i + 1][1]): out.add((k, d))
+    return out
+
+def other_tapes(dates, shows, n=3):
+    """The n most downloaded other recordings of each night: {"date/id": {"id": ...}}"""
+    import build_shows as A
+    A.USER_AGENT = B.UA; by = defaultdict(list)
+    for it in A.load_items():
+        d = A.parse_date(it.get('date'))
+        if d in dates and it['identifier'] != shows[d]['id'] and not A.has_bogus_date(it): by[d].append(it)
+    pick = lambda v: sorted(v, key=lambda i: -int(i.get('downloads') or 0))[:n]
+    return {f"{d}/{i['identifier']}": {'id': i['identifier']} for d, v in by.items() for i in pick(v)}
+
+def write(c, others):
+    best = lengths({d: v for d, v in c.items()}); sus = suspects(best); oth = lengths(others); dropped = []
+    for k, d in sorted(sus):
+        s = best[k][d]; seen = [x for q, x in oth.get(k, {}).items() if q.startswith(d)]
+        # Another tape has it much shorter. With none to ask, drop only a wild outlier.
+        rest = sorted((x for q, x in best[k].items() if q != d), reverse=True)
+        if (seen and max(seen) < .85 * s) or (not seen and rest and s > 1.3 * rest[0]):
+            dropped.append((k, d, s, max(seen, default=0)))
+    for k, d, _, _ in dropped: del best[k][d]
+    out = {k: [list(x) for x in sorted(v.items(), key=lambda x: (-x[1], x[0]))[:KEEP]] for k, v in sorted(best.items()) if v}
     json.dump(out, open(OUT, 'w'), ensure_ascii=False, separators=(',', ':'))
+    print(f'{len(sus)} checked against other tapes, {len(dropped)} dropped')
+    for k, d, s, o in dropped: print(f'  {k} {d} {s // 60}:{s % 60:02d} (others: {o // 60}:{o % 60:02d})')
     print(f'{len(out)} songs -> {OUT}, {os.path.getsize(OUT) // 1024} KB')
 
 if __name__ == '__main__':
-    S = json.load(open('shows.json'))
-    write(json.load(open(CACHE)) if '--offline' in sys.argv else fetch(S), S)
+    S = json.load(open('shows.json')); off = '--offline' in sys.argv
+    C = {d: v for d, v in (load(CACHE) if off else fetch(S)).items() if d in S}
+    if off: O = load(OTHERS)
+    else: O = fetch(other_tapes({d for _, d in suspects(lengths(C))}, S), OTHERS)
+    write(C, O)

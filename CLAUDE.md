@@ -8,7 +8,8 @@ Guidance for Claude (and humans) working on this repo. Read this first.
 "time machine" for Deadheads. Type a date from 1965–1995, hit ENGAGE, and the
 Grateful Dead show from that night streams straight from the
 [Archive.org](https://archive.org/details/GratefulDead) live-music collection.
-No accounts, no ads, no backend.
+No accounts, no ads. The player itself needs no backend; two small Cloudflare
+Pages Functions sit beside it (AI-agent server, anonymous play counter).
 
 There is **no build step and no framework**. The whole app is hand-written
 HTML + CSS + vanilla JS. Ship-ready files are served exactly as they sit in the
@@ -31,6 +32,11 @@ repo root.
 | `build_songs.py` | **Regenerates `songs.json`.** One metadata request per show (~2,000), so it is rate-limited to 4 workers / 0.25s and takes ~10 minutes. Not part of the served site. |
 | `audit_shows.py` | Maintenance script: checks every `shows.json` entry against Archive.org for dead links / missing MP3s. `python3 audit_shows.py` to report, `--fix` to prune bad shows. Not part of the served site. |
 | `Skull.png`      | Fallback icon / social image (the live logo is served from Cloudinary). |
+| `functions/`     | Cloudflare Pages Functions: `/mcp`, `/api/play`, `/api/charts`. See "AI agents and the play counter". |
+| `_routes.json`   | Limits Functions to those paths, so every other request stays plain static (and free). |
+| `agents.html`    | Public "connect your AI" page at `/agents`. Hand-written. |
+| `mcp-player.html` | The player shown inside AI chats. Self-contained: it runs in the host app's sandbox. |
+| `server.json`    | Listing file for the official MCP Registry (`mcp-publisher publish`). Bump `version` to republish. |
 | `README.md`      | Public-facing blurb. |
 
 ## Architecture / how it works
@@ -163,6 +169,34 @@ legendary 1.45M-download Cornell soundboard tie with far lesser transfers.
 Rehearsals/interviews/outtakes are dropped via `NON_CONCERT`. Verify changes
 with `--dry-run` before writing; the comparison block reports added/removed/
 changed dates against the current file.
+
+## AI agents and the play counter — `functions/`
+
+- **`/mcp`** (`functions/mcp.js`) is a hand-written, dependency-free, stateless MCP
+  server. It answers both the 2026-07-28 revision (version in `_meta` on each
+  request, headers checked) and the older `initialize` handshake. Tools read
+  `shows.json`/`songs.json` through `env.ASSETS`; only `play_show` and
+  `get_setlist` call Archive.org. `play_show` points at `ui://dial-a-dead/player`
+  (`mcp-player.html`), which MCP Apps hosts draw in the chat.
+- `functions/_names.js` is a verbatim copy of `cleanName()`…`canonSong()` from
+  `index.html`. Change both together.
+- **Counter.** 30s actually heard is a play; running to the end is `done`. The page
+  sends date + song title only. **Never store an IP, user agent, id or time of
+  day:** the footer and `/agents` promise "plays, not people".
+- **Song titles sent to `/api/play` are matched against `songs.json`** and dropped
+  if unknown. Keep that: the chart is read by people and AIs, and free text would
+  let anyone write into it. The numbers themselves can still be faked, since
+  nothing identifies a caller; add a Cloudflare rate-limit rule on `/api/play` if
+  someone does.
+- `agent` rows (an AI looked a show up) are kept out of the play totals.
+- **Storage** is a D1 database bound as `DB` in the Pages dashboard, one for
+  Production and one for Preview. The table creates itself. With no binding the
+  site and tools work and nothing is counted. Don't add a `wrangler.toml`: Pages
+  would then take all project settings from it instead of the dashboard.
+
+```bash
+npx wrangler pages dev . --d1 DB=test --persist-to /tmp/dad-state   # run from the repo root
+```
 
 ## Conventions — keep it this way
 

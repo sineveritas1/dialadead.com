@@ -1,0 +1,218 @@
+// The Dial-A-Dead MCP server: https://dialadead.com/mcp
+// Stateless Streamable HTTP, hand-written, no dependencies. Speaks the current
+// revision (2026-07-28: version in _meta on every request) and the older
+// initialize handshake, because chat apps are split between the two.
+import {SITE,CORS,json,load,norm,isoDay,bump,charts} from './_lib.js';
+import {cleanName} from './_names.js';
+
+const MODERN='2026-07-28', LEGACY=['2025-11-25','2025-06-18','2025-03-26'];
+const INFO={name:'dial-a-dead',title:'Dial-A-Dead',version:'1.0.0',websiteUrl:SITE,icons:[{src:SITE+'/Skull.png',mimeType:'image/png'}]};
+const UI='ui://dial-a-dead/player', UI_MIME='text/html;profile=mcp-app';
+const CAPS={tools:{},resources:{},extensions:{'io.modelcontextprotocol/ui':{}}};
+const INSTRUCTIONS=`Dial-A-Dead finds and plays Grateful Dead concerts, 1965-1995, streamed free from the Internet Archive.
+To play music, call play_show: apps that support MCP Apps show a player in the chat, others get a link. Use find_show when you don't know the date ("Cornell 77"), search_song for performances of a song, on_this_day for anniversaries, listening_chart for what people are playing now.
+Give the person the play_url for any show you mention.`;
+
+const DATE={type:'string',pattern:'^\\d{4}-\\d{2}-\\d{2}$',description:'Concert date, YYYY-MM-DD'};
+const YEAR={type:'integer',minimum:1965,maximum:1995};
+const LIMIT={type:'integer',minimum:1,maximum:50,default:10};
+const tool=(name,title,description,properties,required=[],extra={})=>({name,title,description,
+  inputSchema:{type:'object',properties,required,additionalProperties:false},
+  annotations:{title,readOnlyHint:true,destructiveHint:false,openWorldHint:false},...extra});
+const TOOLS=[
+  tool('play_show','Play a Grateful Dead show',
+    'Play a Grateful Dead concert from 1965-1995, in the chat where the app supports it, with a link otherwise. Use when someone wants to hear, play, stream or put on the Grateful Dead. Give a date; add a song to start on it. With no date it picks a show at random.',
+    {date:DATE,song:{type:'string',maxLength:100,description:'Start on this song, e.g. "Morning Dew"'}},[],{_meta:{ui:{resourceUri:UI}}}),
+  tool('find_show','Find a Grateful Dead show',
+    'Find Grateful Dead concerts by venue, city, year or date in everyday wording: "Cornell 77", "Red Rocks", "5/8/77", "Fillmore East 1970".',
+    {query:{type:'string',maxLength:100},limit:LIMIT},['query']),
+  tool('search_song','Find performances of a song',
+    'List the concerts where the Grateful Dead played a song, e.g. every "Dark Star" from 1972.',
+    {song:{type:'string',maxLength:100},year:YEAR,limit:LIMIT},['song']),
+  tool('on_this_day','Grateful Dead on this day',
+    'Grateful Dead concerts played on a given month and day, across all years. Pass the person\'s local date if you know it; the default is today in UTC.',
+    {month_day:{type:'string',pattern:'^\\d{2}-\\d{2}$',description:'MM-DD'}}),
+  tool('random_show','Random Grateful Dead show','Pick a random Grateful Dead concert, optionally from one year.',{year:YEAR}),
+  tool('get_setlist','Get a setlist with audio links',
+    'Track list of one Grateful Dead concert in the order played, with track lengths and a direct MP3 stream link for each track.',{date:DATE},['date']),
+  tool('listening_chart','What Deadheads are playing now',
+    'The most-played Grateful Dead shows and songs on Dial-A-Dead over the last days, with the previous period for comparison. Anonymous totals.',
+    {days:{type:'integer',minimum:1,maximum:90,default:7}})
+];
+
+// ── Lookups ───────────────────────────────────────────────────────────────────
+const TYPE={sbd:'soundboard',mtx:'matrix',aud:'audience tape'};
+const brief=(d,k)=>{const s=d.shows[k];return {date:k,venue:s.venue||'',city:s.city||'',recording:TYPE[s.type]||s.type||'',
+  ...(s.partial?{partial:String(s.partial)}:{}),play_url:`${SITE}/?date=${k}`,page_url:`${SITE}/show/${k}`};};
+const line=s=>`${s.date}: ${[s.venue,s.city].filter(Boolean).join(', ')||'venue unknown'} (${s.recording}) ${s.play_url}`;
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const clamp=(n,lo,hi,def)=>Number.isFinite(+n)&&n!=null?Math.min(hi,Math.max(lo,Math.floor(+n))):def;
+class Bad extends Error{}                             // message is safe to show the model
+
+function findShows(d,q){
+  q=String(q||'').toLowerCase().replace(/[’`]/g,"'").trim();
+  if(!q) throw new Bad('Give a venue, city, year or date to search for.');
+  const yr=y=>y.length===2?'19'+y:y, p2=x=>x.padStart(2,'0');
+  let prefix='';
+  q=q.replace(/\b(19\d\d)-(\d{1,2})-(\d{1,2})\b/,(_,y,m,x)=>{prefix=`${y}-${p2(m)}-${p2(x)}`;return ' ';})
+     .replace(/\b(\d{1,2})[/.-](\d{1,2})[/.-](19\d\d|\d\d)\b/,(_,m,x,y)=>{prefix=`${yr(y)}-${p2(m)}-${p2(x)}`;return ' ';});
+  if(!prefix) q=q.replace(/(?:^|\s)'?(19[6-9]\d|[6-9]\d)(?=\s|$)/,(_,y)=>{prefix=yr(y)+'-';return ' ';});
+  const skip=new Set(['grateful','dead','the','show','shows','concert','at','in','from','live','of']);
+  const words=q.split(/[^a-z0-9]+/).filter(w=>w&&!skip.has(w));
+  if(!prefix&&!words.length) throw new Bad('Give a venue, city, year or date to search for.');
+  return d.dates.filter(k=>{
+    if(!k.startsWith(prefix)) return false;
+    const hay=`${d.shows[k].venue} ${d.shows[k].city}`.toLowerCase();
+    return words.every(w=>hay.includes(w));
+  });
+}
+function findSong(d,q){
+  const n=norm(q); if(!n) throw new Bad('Give a song title.');
+  const names=[...d.songs.keys()];
+  const hit=names.filter(s=>norm(s)===n);
+  return hit.length?hit:names.filter(s=>norm(s).includes(n)).sort((a,b)=>d.songs.get(b).length-d.songs.get(a).length).slice(0,5);
+}
+function need(d,date){
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(String(date||''))) throw new Bad('date must be YYYY-MM-DD.');
+  if(!Object.hasOwn(d.shows,date)){
+    const t=Date.parse(date), near=Number.isNaN(t)?[]:[...d.dates].sort((a,b)=>Math.abs(Date.parse(a)-t)-Math.abs(Date.parse(b)-t)).slice(0,3).sort();
+    throw new Bad(`No recorded show in the index for ${date}.`+(near.length?` Nearest: ${near.join(', ')}.`:''));
+  }
+  return date;
+}
+// Same file rules as loadShow() in index.html: MP3s, best quality, one per track.
+async function tracksOf(id){
+  const r=await fetch(`https://archive.org/metadata/${id}`,{signal:AbortSignal.timeout(12000),cf:{cacheTtl:86400,cacheEverything:true}});
+  if(!r.ok) throw new Error('archive.org '+r.status);
+  const all=((await r.json()).files||[]).filter(f=>/\.mp3$/i.test(f.name));
+  const hi=all.filter(f=>!/[._](64|128)kb?\.mp3$/i.test(f.name)&&!/_vbr\.mp3$/i.test(f.name)), seen=new Set();
+  return (hi.length?hi:all).sort((a,b)=>a.name.localeCompare(b.name)).filter(f=>{
+    const t=f.name.match(/t(\d{1,3})\.mp3$/i)||f.name.match(/[-_](\d{2,3})\.mp3$/i); if(!t) return true;
+    const disc=f.name.match(/[ds](\d+)t\d/i), k=(disc?disc[1]+'_':'')+t[1];
+    return !seen.has(k)&&seen.add(k);
+  }).map((f,i)=>{const n=cleanName(f.title||f.name);
+    return {track:i+1,name:(n==='—'?`Track ${i+1}`:n).slice(0,120),length:clock(f.length),url:`https://archive.org/download/${id}/${encodeURIComponent(f.name)}`};});
+}
+function clock(v){                                    // Archive.org sends "06:21" or "381.4"
+  if(!v||String(v).includes(':')) return String(v||'').replace(/^0(?=\d:)/,'');
+  const s=Math.round(+v)||0; return s?`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`:'';
+}
+async function setlist(d,date){
+  const show=brief(d,date);
+  try{return {...show,tracks:await tracksOf(d.shows[date].id)};}
+  catch(e){console.error('metadata',e&&e.message);
+    return {...show,tracks:[],songs_played:d.byDate.get(date)||[],notice:'Archive.org did not answer, so there are no track links right now. Songs are listed A-Z, not in the order played. The play_url may still work.'};}
+}
+const out=(text,data)=>({content:[{type:'text',text}],structuredContent:data});
+const listOut=(head,keys,d,limit,more={})=>{
+  const shows=keys.slice(0,limit).map(k=>brief(d,k));
+  return out([`${head}: ${keys.length} found${keys.length>shows.length?`, showing ${shows.length}`:''}.`,...shows.map(line)].join('\n'),{...more,total:keys.length,shows});
+};
+
+async function call(name,a,{env,request,waitUntil}){
+  const d=await load(env,request.url);
+  const asked=k=>{if(env.DB) waitUntil(bump(env,k,[''],'agent').catch(e=>console.error('count',e&&e.message)));};
+  const inYear=ks=>a.year==null?ks:ks.filter(k=>k.startsWith(a.year+'-'));
+  const limit=clamp(a.limit,1,50,10);
+  switch(name){
+    case 'play_show':{
+      const date=a.date?need(d,a.date):pick(d.dates), s=await setlist(d,date); asked(date);
+      let start=0, note='';
+      if(a.song&&s.tracks.length){
+        const n=norm(a.song), parts=t=>t.name.split('>').map(norm);
+        start=s.tracks.findIndex(t=>parts(t).includes(n));
+        if(start<0) start=n?s.tracks.findIndex(t=>norm(t.name).includes(n)):-1;
+        if(start<0){start=0;note=` "${String(a.song).slice(0,100)}" isn't on this recording's track list, so it starts at the top.`;}
+        else s.play_url+=`&track=${start+1}`;
+      }
+      return out(`${line(s)}\nStarts on: ${s.tracks[start]?.name||'the first track'}.${note} ${s.notice||''}\nIf no player appears in the chat, give the person this link: ${s.play_url}`.replace(/ \n/g,'\n'),{...s,start});
+    }
+    case 'get_setlist':{
+      const s=await setlist(d,need(d,a.date)); asked(a.date);
+      return out([line(s),s.notice,...s.tracks.map(t=>`${t.track}. ${t.name}${t.length?` (${t.length})`:''} ${t.url}`),
+        ...(s.songs_played?[s.songs_played.join(', ')]:[])].filter(Boolean).join('\n'),s);
+    }
+    case 'find_show': return listOut(`Shows matching "${String(a.query).slice(0,100)}"`,findShows(d,a.query),d,limit);
+    case 'search_song':{
+      const names=findSong(d,a.song);
+      if(!names.length) return out(`No song matching "${String(a.song).slice(0,100)}" in the index.`,{total:0,shows:[]});
+      return listOut(`${names[0]}${a.year?` in ${a.year}`:''}`,inYear(d.songs.get(names[0])),d,limit,{song:names[0],...(names[1]?{other_matches:names.slice(1)}:{})});
+    }
+    case 'on_this_day':{
+      const md=a.month_day||isoDay().slice(5);
+      if(!/^\d{2}-\d{2}$/.test(md)) throw new Bad('month_day must be MM-DD.');
+      return listOut(`Grateful Dead on ${md}`,d.dates.filter(k=>k.slice(5)===md),d,50);
+    }
+    case 'random_show':{
+      const ks=inYear(d.dates); if(!ks.length) throw new Bad('No shows for that year. The range is 1965-1995.');
+      const s=brief(d,pick(ks)); return out(line(s),s);
+    }
+    case 'listening_chart':{
+      const c=await charts(env,d,clamp(a.days,1,90,7)).catch(e=>{console.error('charts',e&&e.message);return null;});
+      if(!c) throw new Bad('The listening chart is not available right now.');
+      return out([`Last ${c.days} days on Dial-A-Dead. ${c.note}`,'Shows:',...(c.shows.length?c.shows.slice(0,10).map((s,i)=>`${i+1}. ${s.date} ${s.venue}: ${s.plays} plays (previous period ${s.previous}) ${s.url}`):['none yet']),
+        'Songs:',...(c.songs.length?c.songs.slice(0,10).map((s,i)=>`${i+1}. ${s.song}: ${s.plays} plays (previous period ${s.previous}), ${s.finished_pct}% finished`):['none yet'])].join('\n'),c);
+    }
+  }
+}
+
+// ── Protocol ──────────────────────────────────────────────────────────────────
+class Rpc extends Error{constructor(code,msg,status=200,data){super(msg);Object.assign(this,{code,status,data});}}
+async function handle(m,ctx){
+  const p=m.params||{};
+  switch(m.method){
+    case 'server/discover': return {supportedVersions:[MODERN,...LEGACY],capabilities:CAPS,instructions:INSTRUCTIONS,ttlMs:3600000,cacheScope:'public'};
+    case 'initialize': return {protocolVersion:LEGACY.includes(p.protocolVersion)?p.protocolVersion:LEGACY[0],capabilities:CAPS,serverInfo:INFO,instructions:INSTRUCTIONS};
+    case 'ping': return {};
+    case 'tools/list': return {tools:TOOLS,ttlMs:3600000,cacheScope:'public'};
+    case 'resources/list': return {resources:[{uri:UI,name:'player',title:'Dial-A-Dead player',mimeType:UI_MIME}],ttlMs:3600000,cacheScope:'public'};
+    case 'resources/templates/list': return {resourceTemplates:[],ttlMs:3600000,cacheScope:'public'};
+    case 'resources/read':{
+      if(p.uri!==UI) throw new Rpc(-32602,'Resource not found');
+      const origin=new URL(ctx.request.url).origin;
+      const r=await ctx.env.ASSETS.fetch(new URL('/mcp-player',origin)); if(!r.ok) throw new Error('player '+r.status);
+      return {contents:[{uri:UI,mimeType:UI_MIME,text:(await r.text()).replace('__ORIGIN__',origin),
+        _meta:{ui:{csp:{connectDomains:[origin],resourceDomains:['https://archive.org','https://*.archive.org']},prefersBorder:false}}}],ttlMs:300000,cacheScope:'public'};
+    }
+    case 'tools/call':{
+      if(!TOOLS.some(t=>t.name===p.name)) throw new Rpc(-32602,'Unknown tool');
+      const a=p.arguments&&typeof p.arguments==='object'?p.arguments:{};
+      try{return await call(p.name,a,ctx);}
+      catch(e){if(!(e instanceof Bad)) throw e;return {content:[{type:'text',text:e.message}],isError:true};}
+    }
+  }
+  throw new Rpc(-32601,'Method not found',404);
+}
+function checkModern(m,h){
+  const v=m.params._meta['io.modelcontextprotocol/protocolVersion'];
+  if(v!==MODERN) throw new Rpc(-32022,'Unsupported protocol version',400,{supported:[MODERN,...LEGACY],requested:v});
+  const want={'MCP-Protocol-Version':v,'Mcp-Method':m.method};
+  if(['tools/call','resources/read'].includes(m.method)) want['Mcp-Name']=m.params.name??m.params.uri;
+  for(const k in want){
+    let got=h.get(k); const b=got&&got.match(/^=\?base64\?(.*)\?=$/i);
+    if(b) try{got=new TextDecoder().decode(Uint8Array.from(atob(b[1]),c=>c.charCodeAt(0)));}catch(e){got=null;}
+    if(got!==want[k]) throw new Rpc(-32020,`Header mismatch: ${k} is missing or does not match the request body`,400);
+  }
+}
+export async function onRequest(ctx){
+  const {request}=ctx;
+  if(request.method==='OPTIONS') return new Response(null,{status:204,headers:CORS});
+  // A person who opens the address in a browser gets the how-to page.
+  if(request.method==='GET'&&/text\/html/.test(request.headers.get('Accept')||'')) return Response.redirect(new URL('/agents',request.url),302);
+  if(request.method!=='POST') return json({error:`This is an MCP server: POST JSON-RPC here. How to connect: ${SITE}/agents`},405,{Allow:'POST, OPTIONS'});
+  // Any Origin is fine: everything here is public and read-only, and there is no
+  // login or cookie another site could borrow.
+  let m;
+  try{const t=await request.text();if(t.length>65536) throw 0;m=JSON.parse(t);}catch(e){return json({jsonrpc:'2.0',id:null,error:{code:-32700,message:'Parse error'}},400);}
+  if(!m||typeof m!=='object'||Array.isArray(m)||m.jsonrpc!=='2.0'||typeof m.method!=='string') return json({jsonrpc:'2.0',id:null,error:{code:-32600,message:'Send one JSON-RPC request per POST'}},400);
+  if(m.id===undefined) return new Response(null,{status:202,headers:CORS});
+  const modern=!!m.params?._meta?.['io.modelcontextprotocol/protocolVersion'];
+  try{
+    if(modern) checkModern(m,request.headers);
+    const r=await handle(m,ctx);
+    return json({jsonrpc:'2.0',id:m.id,result:modern?{resultType:'complete',...r,_meta:{'io.modelcontextprotocol/serverInfo':INFO}}:r});
+  }catch(e){
+    if(!(e instanceof Rpc)){console.error('mcp',e&&e.stack);e=new Rpc(-32603,'Internal error');}
+    return json({jsonrpc:'2.0',id:m.id,error:{code:e.code,message:e.message,...(e.data?{data:e.data}:{})}},modern||e.status!==404?e.status:200);
+  }
+}

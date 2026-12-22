@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Play music in an AI chat: the Dial-A-Dead MCP server</title>
+<meta name="description" content="A free public MCP server that plays live concerts inside AI chats. No key, no sign-up. Connect Claude, ChatGPT, Grok or Muse to 2,000+ Grateful Dead shows.">
+<link rel="canonical" href="https://dialadead.com/agents">
+<meta property="og:title" content="Play music in an AI chat: the Dial-A-Dead MCP server">
+<meta property="og:description" content="Free, public, no key. Ask your AI for a night in 1977 and it plays.">
+<meta property="og:image" content="https://dialadead.com/Skull.png">
+<meta property="og:url" content="https://dialadead.com/agents">
+<meta name="theme-color" content="#39FF14">
+<link rel="icon" href="/favicon.ico">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#050505;color:#ddd;font:16px/1.6 ui-monospace,Menlo,Consolas,monospace;padding:32px 20px 60px}
+main{max-width:720px;margin:auto}
+h1{color:#39FF14;font-size:clamp(26px,6vw,38px);line-height:1.2;margin:18px 0 12px;text-shadow:0 0 14px #39FF1455}
+h2{color:#FF5CB3;font-size:20px;margin:36px 0 10px}
+p,ul,ol,dl{margin-bottom:12px} ul,ol{padding-left:24px} li{margin-bottom:6px}
+a{color:#00BFFF} .brand{color:#FF5CB3;font-weight:700;letter-spacing:2px;text-decoration:none}
+code,pre{background:#141414;border:1px solid #333;border-radius:6px;color:#39FF14}
+code{padding:1px 6px;overflow-wrap:anywhere} pre{padding:14px;overflow-x:auto;margin-bottom:12px;font-size:14px;line-height:1.5}
+.addr{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:18px 0}
+.addr code{font-size:18px;padding:10px 14px}
+button{font:inherit;font-weight:700;background:#FF1493;color:#fff;border:0;border-radius:6px;padding:11px 18px;cursor:pointer}
+dt{color:#39FF14;font-weight:700} dd{margin:0 0 10px}
+</style>
+</head>
+<body>
+<main>
+<a class="brand" href="/">DIAL·A·DEAD</a>
+<h1>Ask your AI for a night in 1977. It plays.</h1>
+<p>Dial-A-Dead has a free public MCP server, so AI assistants can find and play 2,000+ live Grateful Dead concerts. No key, no sign-up, no ads.</p>
+<div class="addr"><code id="u">https://dialadead.com/mcp</code><button id="c">Copy</button></div>
+<p>In apps that support MCP Apps, the player opens inside the chat. In the rest, you get a link that starts the show.</p>
+
+<h2>Connect it</h2>
+<p>Look for “connectors” in your AI app's settings, choose to add a custom one, and paste the address above. There is no login step. Some apps only offer custom connectors on paid plans.</p>
+<ul>
+<li><b>Claude:</b> Settings, Connectors, add a custom connector.</li>
+<li><b>Claude Code:</b> <code>claude mcp add --transport http dial-a-dead https://dialadead.com/mcp</code></li>
+<li><b>Grok:</b> <a href="https://grok.com/connectors">grok.com/connectors</a>, New Connector, Custom.</li>
+<li><b>Muse:</b> ask it to connect to the MCP server at the address above.</li>
+<li><b>ChatGPT and others:</b> add it as a custom MCP connector or app.</li>
+</ul>
+
+<h2>Things to ask</h2>
+<ul>
+<li>“Play Cornell '77, starting at Morning Dew.”</li>
+<li>“What did the Dead play on my birthday?”</li>
+<li>“Find every Dark Star from 1972.”</li>
+<li>“What are Deadheads listening to this week?”</li>
+</ul>
+
+<h2>If you build agents</h2>
+<p>You don't have to like the Dead. This is a small, live MCP server you can point a client at when you want something real to test: audio playback in a chat widget, plain-text fallback, structured results, no auth in the way.</p>
+<dl>
+<dt>play_show</dt><dd>Plays a date, or a random night. Opens the MCP Apps player.</dd>
+<dt>find_show</dt><dd>Turns “Red Rocks 78” or “5/8/77” into shows.</dd>
+<dt>search_song</dt><dd>Every performance of a song, by year if you like.</dd>
+<dt>get_setlist</dt><dd>Tracks in order, with lengths and MP3 stream links.</dd>
+<dt>on_this_day, random_show</dt><dd>What they say.</dd>
+<dt>listening_chart</dt><dd>Most-played shows and songs, as anonymous totals.</dd>
+</dl>
+<pre>curl -s https://dialadead.com/mcp \
+  -H 'Content-Type: application/json' \
+  -H 'Accept: application/json, text/event-stream' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call",
+       "params":{"name":"find_show","arguments":{"query":"Cornell 77"}}}'</pre>
+<p>It is stateless Streamable HTTP and speaks MCP 2026-07-28 as well as the older handshake versions. The raw data is open too: <a href="/shows.json">shows.json</a>, <a href="/songs.json">songs.json</a>, <a href="/api/charts?days=7">the listening chart</a> and <a href="/llms.txt">llms.txt</a>.</p>
+
+<h2>What we count</h2>
+<p>We count plays, not people. After 30 seconds of a song we add one to that song's total for the day. We don't store IP addresses, cookies, accounts or anything else about who listened. Shows that AI tools look up are tallied separately, so they never inflate the listening chart.</p>
+
+<h2>Credits</h2>
+<p>All audio streams from the <a href="https://archive.org/details/GratefulDead">Internet Archive's Grateful Dead collection</a>. This is a fan-made site. Questions: <!--email_off--><a href="mailto:hello@neondeadhead.com">hello@neondeadhead.com</a><!--/email_off--></p>
+</main>
+<script>
+document.getElementById('c').onclick=async e=>{
+  try{await navigator.clipboard.writeText(document.getElementById('u').textContent);e.target.textContent='Copied';}
+  catch(x){getSelection().selectAllChildren(document.getElementById('u'));e.target.textContent='Selected';}
+};
+</script>
+</body>
+</html>

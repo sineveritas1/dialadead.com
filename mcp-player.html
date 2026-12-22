@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dial-A-Dead player</title>
+<!-- The player that MCP Apps hosts (Claude, ChatGPT, ...) show inside a chat. Served by
+     functions/mcp.js as ui://dial-a-dead/player. It runs in the host's sandbox, so it is
+     fully self-contained: no web fonts, no outside scripts, audio from archive.org only. -->
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#050505;color:#eee;font:14px/1.4 ui-monospace,Menlo,Consolas,monospace;padding:14px;border-radius:12px}
+.top{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.brand{color:#FF1493;font-weight:700;letter-spacing:2px;font-size:12px}
+a{color:#00BFFF;font-size:12px}
+h1{color:#39FF14;font-size:24px;letter-spacing:3px;margin-top:8px;text-shadow:0 0 12px #39FF1466}
+.venue{color:#00BFFF}
+.now{margin:12px 0 8px;font-size:16px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar{display:flex;align-items:center;gap:8px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.bar button{width:44px;height:44px;border:1px solid #39FF14;border-radius:50%;color:#39FF14;font-size:15px;flex:none}
+#pp{background:#FF1493;border-color:#FF1493;color:#fff}
+input{flex:1;min-width:0;accent-color:#39FF14;height:44px}
+.time{font-size:12px;color:#bbb;white-space:nowrap}
+#msg{color:#FFD24A;font-size:12px;min-height:17px;margin-top:4px}
+ol{list-style:none;max-height:220px;overflow-y:auto;border-top:1px solid #333;margin-top:6px}
+li button{display:flex;gap:10px;width:100%;text-align:left;padding:9px 6px;border-bottom:1px solid #1c1c1c}
+li button span:nth-child(2){flex:1}
+li span:first-child,li span:last-child{color:#999}
+li button[aria-current=true]{background:#39FF141a;color:#39FF14}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid #00BFFF;outline-offset:1px}
+</style>
+</head>
+<body>
+<div class="top"><span class="brand">DIAL·A·DEAD</span><a id="open" href="https://dialadead.com" target="_blank" rel="noopener">Open full player</a></div>
+<h1 id="date">Dialing…</h1>
+<div class="venue" id="venue"></div>
+<div class="now" id="now"></div>
+<div class="bar">
+  <button id="prev" aria-label="Previous track">⏮</button><button id="pp" aria-label="Play">▶</button><button id="next" aria-label="Next track">⏭</button>
+  <input type="range" id="seek" min="0" max="1000" value="0" aria-label="Position in track"><span class="time" id="time">0:00</span>
+</div>
+<div id="msg" role="status"></div>
+<ol id="list"></ol>
+<audio id="au" preload="none"></audio>
+<script>
+const API='__ORIGIN__/api/play', $=id=>document.getElementById(id), au=$('au');
+let T=[], show=null, cur=0, tried=false, seeking=false, heard=0, last=0, counted=false, first=true;
+
+// ── Host messages (MCP Apps: JSON-RPC over postMessage) ──
+let id=0; const waiting={};
+const post=m=>parent.postMessage({jsonrpc:'2.0',...m},'*');
+const ask=(method,params)=>new Promise((ok,no)=>{waiting[++id]={ok,no};post({id,method,params});});
+addEventListener('message',e=>{
+  if(e.source!==parent) return;
+  const m=e.data; if(!m||m.jsonrpc!=='2.0') return;
+  if(m.method==='ui/notifications/tool-result') render(m.params&&m.params.structuredContent);
+  else if(m.method==='ui/notifications/tool-cancelled') say('Cancelled.');
+  else if(m.method&&m.id!==undefined){if(m.method==='ui/resource-teardown') au.pause();post({id:m.id,result:{}});}
+  else if(waiting[m.id]){const w=waiting[m.id];delete waiting[m.id];m.error?w.no(m.error):w.ok(m.result);}
+});
+const size=()=>post({method:'ui/notifications/size-changed',params:{width:document.documentElement.scrollWidth,height:Math.ceil(document.body.getBoundingClientRect().height)}});
+ask('ui/initialize',{protocolVersion:'2026-01-26',appInfo:{name:'dial-a-dead-player',version:'1.0.0'},appCapabilities:{availableDisplayModes:['inline']}})
+  .then(()=>{post({method:'ui/notifications/initialized',params:{}});new ResizeObserver(size).observe(document.body);}).catch(()=>{});
+
+// ── Player ──
+const say=t=>{$('msg').textContent=t;};
+const fmt=s=>isFinite(s)?Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'):'0:00';
+function render(s){
+  if(!s||!s.date){say('No show came back. Try asking again.');return;}
+  au.pause(); show=s; first=true;
+  T=(s.tracks||[]).filter(t=>/^https:\/\/archive\.org\/download\//.test(t.url));
+  const [y,m,d]=s.date.split('-');
+  $('date').textContent=`${+m}/${+d}/${y}`;
+  $('venue').textContent=[s.venue,s.city].filter(Boolean).join(' · ');
+  if(/^https:\/\/dialadead\.com\//.test(s.play_url)) $('open').href=s.play_url;
+  $('list').replaceChildren(...T.map((t,i)=>{
+    const li=document.createElement('li'), b=document.createElement('button');
+    [t.track,t.name,t.length].forEach(v=>{const x=document.createElement('span');x.textContent=v||'';b.append(x);});
+    b.onclick=()=>go(i,true); li.append(b); return li;
+  }));
+  if(!T.length){$('now').textContent='';say('Archive.org is slow right now. Use "Open full player".');return;}
+  say(''); go(Math.min(s.start||0,T.length-1),false);   // cued, not playing: browsers need a tap first
+}
+function go(i,play){
+  if(i<0||i>=T.length) return;
+  cur=i; tried=false; heard=0; last=0; counted=false; say('');
+  au.src=T[i].url; $('now').textContent=T[i].name; $('seek').value=0; $('time').textContent=T[i].length||'0:00';
+  [...$('list').children].forEach((li,n)=>li.firstChild.setAttribute('aria-current',n===i));
+  const b=$('list').children[i]; $('list').scrollTop=b.offsetTop-$('list').offsetTop-60;
+  if(play) start();
+}
+function start(){au.play().catch(e=>{if(e.name==='NotAllowedError') say('Tap play to start.');});}
+$('pp').onclick=()=>{if(T.length) au.paused?start():au.pause();};
+$('prev').onclick=()=>au.currentTime>3?au.currentTime=0:go(cur-1,true);
+$('next').onclick=()=>go(cur+1,true);
+$('open').onclick=e=>{e.preventDefault();const url=$('open').href;au.pause();ask('ui/open-link',{url}).catch(()=>window.open(url,'_blank','noopener'));};
+const label=()=>{$('pp').textContent=au.paused?'▶':'⏸';$('pp').setAttribute('aria-label',au.paused?'Play':'Pause');};
+au.onplay=au.onpause=label;
+$('seek').oninput=()=>{seeking=true;};
+$('seek').onchange=()=>{seeking=false;if(au.duration) au.currentTime=$('seek').value/1000*au.duration;};
+// Anonymous tally, same rules as the site: 30s heard is a play. No ids are sent.
+const count=e=>{fetch(API,{method:'POST',keepalive:true,credentials:'omit',body:JSON.stringify({d:show.date,s:T[cur].name,e,n:first?1:0,v:'chat'})}).catch(()=>{});if(e==='play') first=false;};
+au.ontimeupdate=()=>{
+  const t=au.currentTime, dt=t-last; last=t;
+  if(dt>0&&dt<5) heard+=dt;
+  if(!counted&&heard>=30){counted=true;count('play');}
+  if(!au.duration||seeking) return;
+  $('seek').value=t/au.duration*1000; $('time').textContent=fmt(t)+' / '+fmt(au.duration);
+};
+au.onended=()=>{if(counted&&heard>=au.duration*.5) count('done');if(cur<T.length-1) go(cur+1,true);};
+au.onerror=()=>{
+  if(!au.error||au.error.code===1) return;
+  if(tried){say('Could not play this track. Try another, or open the full player.');label();return;}
+  tried=true; const at=last; au.src=T[cur].url;         // one dropout, one retry from the same spot
+  au.addEventListener('loadedmetadata',()=>{if(at) au.currentTime=at;},{once:true}); start();
+};
+</script>
+</body>
+</html>

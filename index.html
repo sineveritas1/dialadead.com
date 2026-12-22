@@ -1129,7 +1129,7 @@ html.purist input.digit::placeholder{color:#CC00004d;}
   <div class="footer-phones"><a href="tel:+19048782546" style="color:#FF1493;text-decoration:none;text-shadow:0 0 8px #FF149355;">(904) TRUCKIN'</a><br>
   <a href="tel:+19048782546" style="color:#FF1493;text-decoration:none;text-shadow:0 0 8px #FF149355;">(904) 878-2546</a></div>
   <a href="https://archive.org/details/GratefulDead" style="color:#888;text-decoration:none;">☆ GRATEFUL DEAD ARCHIVE.ORG ☆</a>
-  <div class="disclaimer">Fan-made site</div>
+  <div class="disclaimer">Fan-made · We count plays, not people · <a href="/agents" style="color:inherit">AI agents</a></div>
 </div>
 </main>
 
@@ -1925,6 +1925,7 @@ audio.addEventListener('ended',()=>{
     return;
   }
   resumeIdx=-1;resumeTries=0;
+  if(counted&&heardGen===playGen&&heard>=dur*.5) countPlay('done');
   if(currentTrack<tracks.length-1) playTrack(currentTrack+1);
   else document.getElementById('play-pause-btn').classList.add('paused');
 });
@@ -1950,6 +1951,25 @@ audio.addEventListener('error',()=>{
   }
 });
 let seeking=false, rafPending=false;
+// ── Play counter ──────────────────────────────────────────────────────────────
+// Counts plays, not people: sends the show date and song title, no id of any
+// kind, and the server keeps only a daily tally. A play is 30s actually heard;
+// 'done' is a track that ran to its end. A lost count is fine, so nothing here
+// waits, retries or can hold up the music.
+let heard=0, heardAt=0, heardGen=-1, counted=false, countedShow='';
+function countPlay(e){
+  if(!currentShow||!tracks[currentTrack]) return;
+  const n=e==='play'&&countedShow!==currentShow.date?1:0;
+  if(n) countedShow=currentShow.date;
+  try{navigator.sendBeacon('/api/play',JSON.stringify({d:currentShow.date,s:tracks[currentTrack].name,e,n,v:'web'}));}catch(x){}
+}
+function countTick(){
+  const t=audio.currentTime;
+  if(heardGen!==playGen){heardGen=playGen;heard=0;heardAt=t;counted=false;}
+  const dt=t-heardAt; heardAt=t;
+  if(dt>0&&dt<5) heard+=dt;        // a jump is a seek, not listening
+  if(!counted&&heard>=30){counted=true;countPlay('play');}
+}
 // Warm up the next track once this one has played 1s (so it isn't competing
 // with this track's own start): fetch its first 256KB (~10s of audio). That
 // opens the connection to the file server and learns where archive.org
@@ -1986,6 +2006,7 @@ audio.addEventListener('timeupdate',()=>{
   if(deadSkips&&audio.currentTime>playFrom+10) deadSkips=0;
   lastPos=audio.currentTime;   // where to pick up if the stream drops
   updatePositionState();
+  countTick();
   if(audio.currentTime>1) warmNext();
   // Painting waits for a frame, so it's skipped (not queued up) while hidden.
   if(seeking||rafPending) return;

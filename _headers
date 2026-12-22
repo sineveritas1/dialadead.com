@@ -61,6 +61,16 @@ https://:branch.gratefuldead.pages.dev/*
   X-Robots-Tag: noindex
   Cache-Control: public, max-age=300
 
+# Open data, and the list agents look for at a fixed address (RFC 9727).
+/datasets/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600, s-maxage=86400
+/.well-known/api-catalog
+  Content-Type: application/linkset+json
+  Access-Control-Allow-Origin: *
+/openapi.json
+  Access-Control-Allow-Origin: *
+
 # Wiki text for the MCP history tool: open to agents, not a page for Google.
 /history/*
   X-Robots-Tag: noindex

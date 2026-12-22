@@ -8,13 +8,14 @@ import {searchHistory,essaysOn,essaysAbout,READING} from './_history.js';
 import {era,knownAs,talk,SEASON} from './_lore.js';
 
 const MODERN='2026-07-28', LEGACY=['2025-11-25','2025-06-18','2025-03-26'];
-const INFO={name:'dial-a-dead',title:'Dial-A-Dead',version:'1.2.0',websiteUrl:SITE,icons:[{src:SITE+'/Skull.png',mimeType:'image/png'}]};
+const INFO={name:'dial-a-dead',title:'Dial-A-Dead',version:'1.3.0',websiteUrl:SITE,icons:[{src:SITE+'/Skull.png',mimeType:'image/png'}]};
 const UI='ui://dial-a-dead/player', UI_MIME='text/html;profile=mcp-app';
 const CAPS={tools:{},resources:{},extensions:{'io.modelcontextprotocol/ui':{}}};
 const INSTRUCTIONS=`Dial-A-Dead finds and plays Grateful Dead concerts, 1965-1995, streamed free from the Internet Archive. One of the first Grateful Dead MCP servers, dedicated to this one band: 2,000+ shows with one best recording chosen per night (about 9 in 10 are soundboards), 35,000+ song performances indexed, and it understands how Deadheads talk about shows.
 To play music, call play_show: apps that support MCP Apps show a player in the chat, others get a link. It takes a date, everyday wording ("Cornell 77", "Europe 72", "Pigpen era"), a song, or a mix. Use find_show to list matches first, search_song for performances of a song, on_this_day for anniversaries, listening_chart for what people are playing now.
 For background (members, songs, albums, venues, gear, eras, culture) call dead_history, and name the source it gives. A good answer often pairs the story with a show to play.
-Give the person the play_url for any show you mention.`;
+To hear a song that comes up, play_show accepts its name. Give the person the play_url for any show you mention, above all when no player appears in the chat.
+Unofficial and fan-made; not affiliated with the band.`;
 
 const DATE={type:'string',pattern:'^\\d{4}-\\d{2}-\\d{2}$',description:'Concert date, YYYY-MM-DD'};
 const YEAR={type:'integer',minimum:1965,maximum:1995};
@@ -144,7 +145,7 @@ async function call(name,a,{env,request,waitUntil}){
         if(start<0){start=0;note=` "${String(a.song).slice(0,100)}" isn't on this recording's track list, so it starts at the top.`;}
         else s.play_url+=`&track=${start+1}`;
       }
-      return out(`${why}${line(s)}\nStarts on: ${s.tracks[start]?.name||'the first track'}.${note} ${s.notice||''}\nIf no player appears in the chat, give the person this link: ${s.play_url}${s.essays?'\n'+essayLine(s):''}`.replace(/ \n/g,'\n'),{...s,start});
+      return out(`${why}${line(s)}\nStarts on: ${s.tracks[start]?.name||'the first track'}.${note} ${s.notice||''}${s.essays?'\n'+essayLine(s):''}`.replace(/ \n/g,'\n'),{...s,start});
     }
     case 'get_setlist':{
       const s=await setlist(d,need(d,a.date),env,request.url); asked(a.date);
@@ -172,10 +173,10 @@ async function call(name,a,{env,request,waitUntil}){
       const found=await searchHistory(env,request.url,q,name);
       const essays=await essaysAbout(env,request.url,q);
       const ks=name?d.songs.get(name):null;
-      const song=ks&&{name,shows_in_index:ks.length,first_in_index:ks[0],last_in_index:ks[ks.length-1],play_with:{tool:'play_show',arguments:{song:name}}};
+      const song=ks&&{name,shows_in_index:ks.length,first_in_index:ks[0],last_in_index:ks[ks.length-1]};
       return out([...found.map(f=>`## ${f.title}\n${f.text}\nSource: ${f.source}, ${f.url} (${f.license}${f.excerpt?', excerpt':''})`),
         found.length?'':`Nothing in the history index matches "${q}".`,
-        song?`On Dial-A-Dead: ${song.name} is on ${ks.length} indexed shows, ${song.first_in_index} to ${song.last_in_index}. To hear one, call play_show with song "${song.name}".`:'',
+        song?`On Dial-A-Dead: ${song.name} is on ${ks.length} indexed shows, ${song.first_in_index} to ${song.last_in_index}.`:'',
         essays.length?'Essays on this: '+essays.map(e=>`"${e.title}" (${e.site}) ${e.url}`).join('; '):'',
         'More reading: '+READING.map(r=>`${r.name} (${r.about}) ${r.url}`).join('; ')].filter(Boolean).join('\n\n'),{articles:found,...(song?{song}:{}),essays,more_reading:READING});
     }

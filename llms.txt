@@ -60,3 +60,10 @@ No MCP? Send people to `https://dialadead.com/?date=YYYY-MM-DD`; add `&track=N` 
 ## Optional
 
 - [NeonDeadhead](https://neondeadhead.com): the people behind the site
+
+## Open data
+
+- [Dead Data](https://dialadead.com/data): when each song was played, year by year, with downloads
+- [shows.csv](https://dialadead.com/datasets/shows.csv), [songs.csv](https://dialadead.com/datasets/songs.csv), [performances.csv](https://dialadead.com/datasets/performances.csv)
+- [History search](https://dialadead.com/api/history?q=Wall%20of%20Sound): JSON, the same answers as `dead_history`
+- [openapi.json](https://dialadead.com/openapi.json), [API catalog](https://dialadead.com/.well-known/api-catalog)

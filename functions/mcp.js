@@ -4,13 +4,14 @@
 // initialize handshake, because chat apps are split between the two.
 import {SITE,CORS,json,load,norm,isoDay,bump,charts} from './_lib.js';
 import {cleanName} from './_names.js';
+import {era,knownAs,talk,SEASON} from './_lore.js';
 
 const MODERN='2026-07-28', LEGACY=['2025-11-25','2025-06-18','2025-03-26'];
-const INFO={name:'dial-a-dead',title:'Dial-A-Dead',version:'1.0.0',websiteUrl:SITE,icons:[{src:SITE+'/Skull.png',mimeType:'image/png'}]};
+const INFO={name:'dial-a-dead',title:'Dial-A-Dead',version:'1.1.0',websiteUrl:SITE,icons:[{src:SITE+'/Skull.png',mimeType:'image/png'}]};
 const UI='ui://dial-a-dead/player', UI_MIME='text/html;profile=mcp-app';
 const CAPS={tools:{},resources:{},extensions:{'io.modelcontextprotocol/ui':{}}};
 const INSTRUCTIONS=`Dial-A-Dead finds and plays Grateful Dead concerts, 1965-1995, streamed free from the Internet Archive.
-To play music, call play_show: apps that support MCP Apps show a player in the chat, others get a link. Use find_show when you don't know the date ("Cornell 77"), search_song for performances of a song, on_this_day for anniversaries, listening_chart for what people are playing now.
+To play music, call play_show: apps that support MCP Apps show a player in the chat, others get a link. It takes a date, everyday wording ("Cornell 77", "Europe 72", "Pigpen era"), a song, or a mix. Use find_show to list matches first, search_song for performances of a song, on_this_day for anniversaries, listening_chart for what people are playing now.
 Give the person the play_url for any show you mention.`;
 
 const DATE={type:'string',pattern:'^\\d{4}-\\d{2}-\\d{2}$',description:'Concert date, YYYY-MM-DD'};
@@ -21,10 +22,10 @@ const tool=(name,title,description,properties,required=[],extra={})=>({name,titl
   annotations:{title,readOnlyHint:true,destructiveHint:false,openWorldHint:false},...extra});
 const TOOLS=[
   tool('play_show','Play a Grateful Dead show',
-    'Play a Grateful Dead concert from 1965-1995, in the chat where the app supports it, with a link otherwise. Use when someone wants to hear, play, stream or put on the Grateful Dead. Give a date; add a song to start on it. With no date it picks a show at random.',
-    {date:DATE,song:{type:'string',maxLength:100,description:'Start on this song, e.g. "Morning Dew"'}},[],{_meta:{ui:{resourceUri:UI}}}),
+    'Play a Grateful Dead concert from 1965-1995, in the chat where the app supports it, with a link otherwise. Use when someone wants to hear, play, stream or put on the Grateful Dead. Give a date if known, or a query in the person\'s own words ("Cornell 77", "Europe 72", "Wall of Sound"). Add a song to start on it. If several shows match it picks one of them; with nothing given, any show.',
+    {date:DATE,query:{type:'string',maxLength:100,description:'Venue, city, year, tour or era, used when there is no date'},song:{type:'string',maxLength:100,description:'Start on this song, e.g. "Morning Dew"'}},[],{_meta:{ui:{resourceUri:UI}}}),
   tool('find_show','Find a Grateful Dead show',
-    'Find Grateful Dead concerts by venue, city, year or date in everyday wording: "Cornell 77", "Red Rocks", "5/8/77", "Fillmore East 1970".',
+    'Find Grateful Dead concerts by venue, city, date, year, season, tour or era in everyday wording: "Cornell 77", "5/8/77", "Europe 72", "Wall of Sound", "Pigpen era", "spring 77", "Red Rocks".',
     {query:{type:'string',maxLength:100},limit:LIMIT},['query']),
   tool('search_song','Find performances of a song',
     'List the concerts where the Grateful Dead played a song, e.g. every "Dark Star" from 1972.',
@@ -42,9 +43,9 @@ const TOOLS=[
 
 // ── Lookups ───────────────────────────────────────────────────────────────────
 const TYPE={sbd:'soundboard',mtx:'matrix',aud:'audience tape'};
-const brief=(d,k)=>{const s=d.shows[k];return {date:k,venue:s.venue||'',city:s.city||'',recording:TYPE[s.type]||s.type||'',
+const brief=(d,k)=>{const s=d.shows[k];return {date:k,venue:s.venue||'',city:s.city||'',recording:TYPE[s.type]||s.type||'',keyboard_era:era(k),...(knownAs(k).length?{known_as:knownAs(k)}:{}),
   ...(s.partial?{partial:String(s.partial)}:{}),play_url:`${SITE}/?date=${k}`,page_url:`${SITE}/show/${k}`};};
-const line=s=>`${s.date}: ${[s.venue,s.city].filter(Boolean).join(', ')||'venue unknown'} (${s.recording}) ${s.play_url}`;
+const line=s=>`${s.date}: ${[s.venue,s.city].filter(Boolean).join(', ')||'venue unknown'} (${s.recording}${s.known_as?`; ${s.known_as.join(', ')}`:''}) ${s.play_url}`;
 const pick=a=>a[Math.floor(Math.random()*a.length)];
 const clamp=(n,lo,hi,def)=>Number.isFinite(+n)&&n!=null?Math.min(hi,Math.max(lo,Math.floor(+n))):def;
 class Bad extends Error{}                             // message is safe to show the model
@@ -52,16 +53,19 @@ class Bad extends Error{}                             // message is safe to show
 function findShows(d,q){
   q=String(q||'').toLowerCase().replace(/[’`]/g,"'").trim();
   if(!q) throw new Bad('Give a venue, city, year or date to search for.');
+  const t=talk(q); q=t.rest;
   const yr=y=>y.length===2?'19'+y:y, p2=x=>x.padStart(2,'0');
   let prefix='';
   q=q.replace(/\b(19\d\d)-(\d{1,2})-(\d{1,2})\b/,(_,y,m,x)=>{prefix=`${y}-${p2(m)}-${p2(x)}`;return ' ';})
      .replace(/\b(\d{1,2})[/.-](\d{1,2})[/.-](19\d\d|\d\d)\b/,(_,m,x,y)=>{prefix=`${yr(y)}-${p2(m)}-${p2(x)}`;return ' ';});
   if(!prefix) q=q.replace(/(?:^|\s)'?(19[6-9]\d|[6-9]\d)(?=\s|$)/,(_,y)=>{prefix=yr(y)+'-';return ' ';});
-  const skip=new Set(['grateful','dead','the','show','shows','concert','at','in','from','live','of']);
+  let months=null;                                   // "spring 77"; alone, "spring" stays a word
+  if(prefix.length===5) q=q.replace(/\b(spring|summer|fall|autumn|winter)\b/,(_,s)=>{months=SEASON[s];return ' ';});
+  const skip=new Set(['tour','era','a','grateful','dead','the','show','shows','concert','at','in','from','live','of']);
   const words=q.split(/[^a-z0-9]+/).filter(w=>w&&!skip.has(w));
-  if(!prefix&&!words.length) throw new Bad('Give a venue, city, year or date to search for.');
+  if(!prefix&&!words.length&&!t.ranges.length) throw new Bad('Give a venue, city, year or date to search for.');
   return d.dates.filter(k=>{
-    if(!k.startsWith(prefix)) return false;
+    if(!k.startsWith(prefix)||t.ranges.some(([a,b])=>k<a||k>b)||(months&&!months.includes(+k.slice(5,7)))) return false;
     const hay=`${d.shows[k].venue} ${d.shows[k].city}`.toLowerCase();
     return words.every(w=>hay.includes(w));
   });
@@ -116,7 +120,15 @@ async function call(name,a,{env,request,waitUntil}){
   const limit=clamp(a.limit,1,50,10);
   switch(name){
     case 'play_show':{
-      const date=a.date?need(d,a.date):pick(d.dates), s=await setlist(d,date); asked(date);
+      let date, why='';
+      if(a.date) date=need(d,a.date);
+      else{
+        let ks=a.query?findShows(d,a.query):d.dates;
+        if(a.song){const has=new Set(d.songs.get(findSong(d,a.song)[0])||[]);ks=ks.filter(k=>has.has(k));}
+        if(!ks.length) throw new Bad(`No show found${a.query?` for "${String(a.query).slice(0,100)}"`:''}${a.song?` with "${String(a.song).slice(0,100)}"`:''}.`);
+        date=pick(ks); if(ks.length>1) why=`Picked at random from ${ks.length} matching shows.\n`;
+      }
+      const s=await setlist(d,date); asked(date);
       let start=0, note='';
       if(a.song&&s.tracks.length){
         const n=norm(a.song), parts=t=>t.name.split('>').map(norm);
@@ -125,7 +137,7 @@ async function call(name,a,{env,request,waitUntil}){
         if(start<0){start=0;note=` "${String(a.song).slice(0,100)}" isn't on this recording's track list, so it starts at the top.`;}
         else s.play_url+=`&track=${start+1}`;
       }
-      return out(`${line(s)}\nStarts on: ${s.tracks[start]?.name||'the first track'}.${note} ${s.notice||''}\nIf no player appears in the chat, give the person this link: ${s.play_url}`.replace(/ \n/g,'\n'),{...s,start});
+      return out(`${why}${line(s)}\nStarts on: ${s.tracks[start]?.name||'the first track'}.${note} ${s.notice||''}\nIf no player appears in the chat, give the person this link: ${s.play_url}`.replace(/ \n/g,'\n'),{...s,start});
     }
     case 'get_setlist':{
       const s=await setlist(d,need(d,a.date)); asked(a.date);

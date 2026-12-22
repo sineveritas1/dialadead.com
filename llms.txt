@@ -9,13 +9,24 @@ Dial-A-Dead is a web player for the entire Grateful Dead live archive: 2,000+ co
 Dial-A-Dead runs a free public MCP server. No key, no sign-up, read-only.
 
 - MCP endpoint (Streamable HTTP): `https://dialadead.com/mcp`
-- `play_show`: play a concert, in the chat where the app supports MCP Apps, otherwise as a link
-- `find_show`: find a show from everyday wording ("Cornell 77", "5/8/77")
+- `play_show`: play a concert, in the chat where the app supports MCP Apps, otherwise as a link. Takes a date, everyday wording, a song, or a mix
+- `find_show`: find shows from everyday wording: venue, city, date, season, tour or era
 - `search_song`: every performance of a song, optionally by year
 - `on_this_day`, `random_show`, `get_setlist` (track list with MP3 stream links)
 - `listening_chart`: what people are playing now, as anonymous totals
 - [How to connect](https://dialadead.com/agents): Claude, ChatGPT, Grok, Muse and others
 - [Listening chart](https://dialadead.com/api/charts?days=7): the same totals as plain JSON, 1–90 days
+
+What people ask, and the call that answers it:
+
+- "Put on some Grateful Dead": `play_show {}`
+- "Play Cornell '77 from Morning Dew": `play_show {"query":"Cornell 77","song":"Morning Dew"}`
+- "Play a Dark Star from Europe '72": `play_show {"query":"Europe 72","song":"Dark Star"}`
+- "Any Wall of Sound shows in Boston?": `find_show {"query":"Wall of Sound Boston"}`
+- "What did they play in the Pigpen era at the Fillmore East?": `find_show {"query":"Pigpen era Fillmore East"}`
+- "Every Dark Star from 1972": `search_song {"song":"Dark Star","year":1972}`
+- "What did the Dead play on my birthday, August 27?": `on_this_day {"month_day":"08-27"}`
+- "What are Deadheads listening to?": `listening_chart {"days":7}`
 
 No MCP? Send people to `https://dialadead.com/?date=YYYY-MM-DD`; add `&track=N` to start on a track.
 

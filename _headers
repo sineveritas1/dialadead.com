@@ -61,6 +61,11 @@ https://:branch.gratefuldead.pages.dev/*
   X-Robots-Tag: noindex
   Cache-Control: public, max-age=300
 
+# Wiki text for the MCP history tool: open to agents, not a page for Google.
+/history/*
+  X-Robots-Tag: noindex
+  Cache-Control: public, max-age=3600, s-maxage=86400
+
 # Static assets (not fingerprinted, so a day in browsers, a week at the edge).
 /pages.css
   Cache-Control: public, max-age=86400, s-maxage=604800

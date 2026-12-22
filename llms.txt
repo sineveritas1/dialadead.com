@@ -13,6 +13,7 @@ Dial-A-Dead runs a free public MCP server. No key, no sign-up, read-only.
 - `find_show`: find shows from everyday wording: venue, city, date, season, tour or era
 - `search_song`: every performance of a song, optionally by year
 - `on_this_day`, `random_show`, `get_setlist` (track list with MP3 stream links)
+- `dead_history`: members, songs, albums, venues, gear and culture, from 377 Wikipedia articles with sources, plus links to 483 fan essays
 - `listening_chart`: what people are playing now, as anonymous totals
 - [How to connect](https://dialadead.com/agents): Claude, ChatGPT, Gemini, Grok, Muse and others
 - [Listening chart](https://dialadead.com/api/charts?days=7): the same totals as plain JSON, 1–90 days
@@ -37,6 +38,7 @@ What people ask, and the call that answers it:
 - "What did they play in the Pigpen era at the Fillmore East?": `find_show {"query":"Pigpen era Fillmore East"}`
 - "Every Dark Star from 1972": `search_song {"song":"Dark Star","year":1972}`
 - "What did the Dead play on my birthday, August 27?": `on_this_day {"month_day":"08-27"}`
+- "How did the Wall of Sound work?": `dead_history {"query":"Wall of Sound"}`
 - "What are Deadheads listening to?": `listening_chart {"days":7}`
 
 No MCP? Send people to `https://dialadead.com/?date=YYYY-MM-DD`; add `&track=N` to start on a track.

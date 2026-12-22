@@ -493,6 +493,28 @@ input.digit::placeholder{color:#FF149333;text-shadow:none;}
   cursor:pointer;padding:0 1px 0 3px;line-height:1;transition:color .12s;}
 @media (hover:hover){.track-item:hover .track-sh{color:#888;}}
 .track-item.active .track-sh{color:#FF149366;}
+.track-add{font-size:clamp(12px,3.2vw,14px);color:#444;flex-shrink:0;background:none;border:none;cursor:pointer;padding:0 2px;line-height:1;transition:color .12s;}
+@media (hover:hover){.track-item:hover .track-add{color:#888;}}
+.track-item.active .track-add{color:#FF149366;}
+.track-from{font-size:.8em;color:#00BFFF;margin-left:4px;}
+/* Mixes: songs from different nights in one list */
+.mix-tray{border:1px solid #FF149344;border-radius:8px;padding:12px;margin:12px 0;}
+.mix-tray[hidden]{display:none;}
+.mix-head{display:flex;justify-content:space-between;margin-bottom:8px;}
+.mix-slots{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;scrollbar-width:thin;scrollbar-color:#FF149344 #000;}
+.mix-slot{position:relative;flex:0 0 128px;border:1px solid #39FF1444;border-radius:6px;padding:8px 26px 8px 9px;font-size:12px;line-height:1.35;color:#ddd;}
+.mix-slot b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.mix-slot span{color:#00BFFF;}
+.mix-slot button{position:absolute;top:0;right:0;width:28px;height:32px;background:none;border:none;color:#888;font-size:15px;cursor:pointer;}
+.mix-btns{display:flex;gap:8px;margin-top:4px;}
+.mix-clear{margin-left:auto;}
+html.purist .track-add{color:#ccc;}
+@media (hover:hover){html.purist .track-item:hover .track-add{color:#888;}}
+html.purist .track-item.active .track-add{color:#CC000066;}
+html.purist .track-from,html.purist .mix-slot span{color:#003087;}
+html.purist .mix-tray{border-color:#CC000044;}
+html.purist .mix-slot{border-color:#00308744;color:#222;}
+html.purist .mix-slots{scrollbar-color:#ccc #fff;}
 html.purist .track-dl{color:#ccc;}
 html.purist .track-sh{color:#ccc;}
 @media (hover:hover){html.purist .track-item:hover .track-sh{color:#888;}}
@@ -1057,7 +1079,7 @@ html.purist input.digit::placeholder{color:#CC00004d;}
     </div>
     <div class="share-row" style="justify-content:space-between;">
       <button class="btn-fave" id="btn-fave" onclick="toggleFave()">♡ SAVE SHOW</button>
-      <button class="btn-share" onclick="shareShow()">⤴ SHARE THIS SHOW</button>
+      <button class="btn-share" id="share-btn" onclick="shareShow()">⤴ SHARE THIS SHOW</button>
     </div>
 
     <div class="transport">
@@ -1076,10 +1098,21 @@ html.purist input.digit::placeholder{color:#CC00004d;}
     </div>
 
     <div class="tracklist-header">
-      <div class="tracklist-label">SETLIST</div>
+      <div class="tracklist-label" id="tracklist-label">SETLIST</div>
       <div class="track-count" id="track-count"></div>
     </div>
     <div class="tracklist" id="tracklist"></div>
+  </div>
+
+  <!-- MIX TRAY: empty and hidden until a song is added with ＋ -->
+  <div class="mix-tray" id="mix-tray" hidden>
+    <div class="mix-head"><span class="tracklist-label">YOUR MIX</span><span class="track-count" id="mix-count"></span></div>
+    <div class="mix-slots" id="mix-slots"></div>
+    <div class="mix-btns">
+      <button class="btn-share" onclick="playMyMix()">▶ PLAY MIX</button>
+      <button class="btn-share" onclick="shareMix(getMix())">⤴ SHARE</button>
+      <button class="btn-share mix-clear" onclick="saveMix([])">CLEAR</button>
+    </div>
   </div>
 
   <audio id="audio"></audio>
@@ -1390,29 +1423,35 @@ async function loadAltRecording(badId,m,d,y,gen){
     return true;
   }catch(e){return false;}
 }
+// A recording's playable tracks, in order.
+function tracksFrom(meta,identifier){
+  const allMp3s=(meta.files||[]).filter(f=>f.name.toLowerCase().endsWith('.mp3'));
+  // Prefer full-quality over low-bitrate duplicates; filter known low-quality variants
+  const hiQ=allMp3s.filter(f=>!/[._](64|128)kb?\.mp3$/i.test(f.name)&&!/_vbr\.mp3$/i.test(f.name));
+  const pool=(hiQ.length?hiQ:allMp3s).sort((a,b)=>a.name.localeCompare(b.name));
+  // Deduplicate by track number extracted from filename
+  // Include disc/set in dedup key so d1t01 and d2t01 are not treated as the same track
+  function trackKey(name){
+    const disc=name.match(/[ds](\d+)t\d/i);
+    const track=name.match(/t(\d{1,3})\.mp3$/i)||name.match(/[-_](\d{2,3})\.mp3$/i);
+    if(!track) return null;
+    return (disc?disc[1]+'_':'')+track[1];
+  }
+  const seen=new Set();
+  const mp3s=pool.filter(f=>{const n=trackKey(f.name);if(n===null)return true;if(seen.has(n))return false;seen.add(n);return true;});
+  return mp3s.map((f,i)=>{const n=cleanName(f.title||f.name);return{name:n==='—'?`TRACK ${String(i+1).padStart(2,'0')}`:n,url:`https://archive.org/download/${identifier}/${encodeURIComponent(f.name)}`,duration:f.length||0,no:i+1};});
+}
 async function loadShow(identifier,m,d,y,venue,city,type,gen=loadGen,skipSources=false,noAlt=false){
   try{
     const meta=await fetchMeta(identifier,gen);
     if(gen!==loadGen||!meta) return;
-    const allMp3s=(meta.files||[]).filter(f=>f.name.toLowerCase().endsWith('.mp3'));
-    // Prefer full-quality over low-bitrate duplicates; filter known low-quality variants
-    const hiQ=allMp3s.filter(f=>!/[._](64|128)kb?\.mp3$/i.test(f.name)&&!/_vbr\.mp3$/i.test(f.name));
-    const pool=(hiQ.length?hiQ:allMp3s).sort((a,b)=>a.name.localeCompare(b.name));
-    // Deduplicate by track number extracted from filename
-    // Include disc/set in dedup key so d1t01 and d2t01 are not treated as the same track
-    function trackKey(name){
-      const disc=name.match(/[ds](\d+)t\d/i);
-      const track=name.match(/t(\d{1,3})\.mp3$/i)||name.match(/[-_](\d{2,3})\.mp3$/i);
-      if(!track) return null;
-      return (disc?disc[1]+'_':'')+track[1];
-    }
-    const seen=new Set();
-    const mp3s=pool.filter(f=>{const n=trackKey(f.name);if(n===null)return true;if(seen.has(n))return false;seen.add(n);return true;});
+    const mp3s=tracksFrom(meta,identifier);
     if(!mp3s.length){setStatus('err','☠ NO PLAYABLE AUDIO FOR THIS RECORDING<br><span style="font-size:10px">TRY ANOTHER SOURCE IN THE RECORDING LIST</span>');return;}
     const v=venue||meta.metadata?.venue||'';
     const c=city||meta.metadata?.coverage||'';
     const isSbd=type==='sbd'||/sbd|soundboard|matrix/i.test(identifier);
     const ms=String(m).padStart(2,'0'),ds=String(d).padStart(2,'0');
+    leaveMix();
     currentShow={date:`${y}-${ms}-${ds}`,venue:v,city:c,type:isSbd?'sbd':'aud',identifier};
     updateHeartBtn();
     document.getElementById('show-date-big').textContent=`${MONTHS[m-1]} ${ds}, ${y}`;
@@ -1421,7 +1460,7 @@ async function loadShow(identifier,m,d,y,venue,city,type,gen=loadGen,skipSources
     document.getElementById('show-meta').textContent=`${mp3s.length} TRACKS · ${isSbd?'SOUNDBOARD':'AUDIENCE TAPE'}${partial?' · '+String(partial).toUpperCase()+' ONLY':''}`;
     document.getElementById('track-count').textContent=`${mp3s.length} TRACKS`;
     setShowSeo(currentShow,m,d,y,mp3s.length,isSbd);
-    tracks=mp3s.map((f,i)=>{const n=cleanName(f.title||f.name);return{name:n==='—'?`TRACK ${String(i+1).padStart(2,'0')}`:n,url:`https://archive.org/download/${identifier}/${encodeURIComponent(f.name)}`,duration:f.length||0};});
+    tracks=mp3s;
     // A shared song link lands on that song. Clamp it — a different recording
     // of the same night can be a different length, and a stale link shouldn't
     // fail, it should just start at the top.
@@ -1617,8 +1656,9 @@ function buildTracklist(){
     <div class="track-item${i===currentTrack?' active':''}" id="trk-${i}" onclick="playTrack(${i})">
       <div class="track-num">${String(i+1).padStart(2,'0')}</div>
       <div class="track-icon">${i===currentTrack?'▶':''}</div>
-      <div class="track-name">${escHtml(t.name)}</div>
+      <div class="track-name">${escHtml(t.name)}${t.show?` <span class="track-from">${shortDate(t.show.date)}</span>`:''}</div>
       <div class="track-dur">${formatTime(t.duration)}</div>
+      <button class="track-add" title="Add to mix" aria-label="Add to mix" onclick="event.stopPropagation();mixAdd(${i})">＋</button>
       <button class="track-dl" title="Download" onclick="event.stopPropagation();dlTrack(${i},this)">DL</button>
       <button class="track-sh" title="Share this song" aria-label="Share this song" onclick="event.stopPropagation();shareTrack(${i})">⤴</button>
     </div>`).join('');
@@ -1700,7 +1740,7 @@ async function dlShow(btn){
     const blob=await zip.generateAsync({type:'blob',compression:'STORE'});
     const a=document.createElement('a');
     a.href=URL.createObjectURL(blob);
-    a.download=`GD-${(currentShow?.date||'show').replace(/\//g,'-')}.zip`;
+    a.download=`GD-${mix?'mix':(currentShow?.date||'show').replace(/\//g,'-')}.zip`;
     a.style.display='none';
     document.body.appendChild(a);
     a.click();
@@ -1847,6 +1887,7 @@ function playTrack(i,auto){
   // skipping archive.org's redirect. One use per address: retries go back
   // through archive.org, so a stale server address can't get a track stuck.
   const t=tracks[i];
+  if(t.show){currentShow=t.show;paintMixShow();}   // before play(): counting and lock screen read it
   audio.src=t.fast||t.url; delete t.fast;
   const p=audio.play();
   if(p) p.catch(e=>{if(gen!==playGen||e.name==='AbortError') return;});
@@ -1959,7 +2000,7 @@ let seeking=false, rafPending=false;
 let heard=0, heardAt=0, heardGen=-1, counted=false, countedShow='';
 function countPlay(e){
   if(!currentShow||!tracks[currentTrack]) return;
-  const n=e==='play'&&countedShow!==currentShow.date?1:0;
+  const n=e==='play'&&!mix&&countedShow!==currentShow.date?1:0;   // one song in a mix isn't a play of that show
   if(n) countedShow=currentShow.date;
   try{navigator.sendBeacon('/api/play',JSON.stringify({d:currentShow.date,s:tracks[currentTrack].name,e,n,v:'web'}));}catch(x){}
 }
@@ -1989,7 +2030,8 @@ function warmNext(){
     if(r.ok&&list===tracks&&/^https:\/\/[\w.-]+\.archive\.org\//.test(r.url)&&r.url.endsWith('/'+name)){
       const base=r.url.slice(0,-name.length);
       // A file in a subfolder (%2F in its name) may not map 1:1; leave it on the redirect.
-      for(const x of list){const n=x.url.slice(x.url.lastIndexOf('/')+1);if(!n.includes('%2F')) x.fast=base+n;}
+      const dir=t.url.slice(0,-name.length);   // in a mix, other slots live on other servers
+      for(const x of list){if(!x.url.startsWith(dir)) continue;const n=x.url.slice(x.url.lastIndexOf('/')+1);if(!n.includes('%2F')) x.fast=base+n;}
     }
     return r.arrayBuffer();
   }).catch(()=>{});
@@ -2221,6 +2263,7 @@ function todayShow(){
 }
 
 function shareShow(){
+  if(mix){shareMix(mix.slots,mix.name);return;}
   // Share whatever is actually loaded, not what's typed — with wildcards the
   // date fields can be blank while a real show is playing.
   let date=currentShow&&currentShow.date;
@@ -2249,7 +2292,7 @@ function shareTrack(i){
   const date=currentShow&&currentShow.date;
   if(!date||!tracks[i]) return;
   const src=currentShow.identifier?`&src=${encodeURIComponent(currentShow.identifier)}`:'';
-  copyLink(`${window.location.origin}${window.location.pathname}?date=${date}&track=${i+1}${src}`,
+  copyLink(`${window.location.origin}${window.location.pathname}?date=${date}&track=${tracks[i].no||i+1}${src}`,
            '♪ SONG LINK COPIED');
 }
 
@@ -2301,6 +2344,94 @@ function setShowSeo(show,m,d,y,trackCount,isSbd){
   // dialadead.com URL would throw on the preview deploys and localhost.
   // replaceState, not pushState: browsing shows shouldn't stack up history.
   try{history.replaceState(null,'',`?date=${show.date}`);}catch(e){}
+}
+
+// ── Mixes ─────────────────────────────────────────────────────────────────────
+// Songs from different nights, played as one list. The link is the whole mix:
+//   /?mix=1972-08-27:Dark Star~1977-05-08:Morning Dew&name=Big ones
+// Songs go by name, not track number, so people and AIs can write a link by hand
+// and it survives a change of recommended recording. Format shared with functions/mcp.js.
+const MIX_MAX=25;
+let mix=null;   // {slots,name} while a mix is loaded
+const shortDate=k=>{const[y,m,d]=k.split('-');return `${+m}/${+d}/${y.slice(2)}`;};
+const mixUrl=(slots,name)=>`${location.origin}${location.pathname}?mix=${slots.map(s=>s.date+':'+encodeURIComponent(s.song.replace(/~/g,' ')).replace(/%20/g,'+')).join('~')}${name?'&name='+encodeURIComponent(name):''}`;
+function parseMix(v){
+  return String(v||'').split('~').map(p=>{const x=p.match(/^\s*(\d{4}-\d{2}-\d{2}):(.+)$/);return x&&{date:x[1],song:x[2].trim().slice(0,80)};}).filter(Boolean).slice(0,MIX_MAX);
+}
+function shareMix(slots,name){if(slots.length) copyLink(mixUrl(slots,name),'♪ MIX LINK COPIED');}
+function leaveMix(){
+  if(!mix) return;
+  mix=null;
+  document.getElementById('tracklist-label').textContent='SETLIST';
+  document.getElementById('share-btn').textContent='⤴ SHARE THIS SHOW';
+}
+function paintMixShow(){
+  const s=currentShow,[y,m,d]=s.date.split('-');
+  document.getElementById('show-date-big').textContent=`${MONTHS[m-1]} ${d}, ${y}`;
+  document.getElementById('show-venue-big').textContent=`${s.venue}${s.city?' · '+s.city:''}`;
+  updateHeartBtn();
+}
+const songKey=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
+// The longest track with that name: the song itself rather than a reprise or a fragment.
+function findSongTrack(list,song){
+  const q=songKey(song),len=t=>String(t.duration).split(':').reduce((a,b)=>a*60+ +b,0)||0;
+  let hit=list.filter(t=>t.name.split('>').some(p=>songKey(p)===q));
+  if(!hit.length&&q) hit=list.filter(t=>songKey(t.name).includes(q));
+  return hit.sort((a,b)=>len(b)-len(a))[0];
+}
+async function loadMix(slots,name=''){
+  if(guardShowChange(()=>loadMix(slots,name))) return;
+  const gen=++loadGen, dates=[...new Set(slots.map(s=>s.date))].filter(k=>SHOW_MAP[k]), got={};
+  let n=0, down=null;
+  const say=()=>setStatus('',`<span class="loading">⟳</span> LOADING MIX… ${n}/${dates.length} NIGHTS`);
+  say();
+  const work=async()=>{           // three nights at a time: archive.org throttles bursts
+    for(let k;(k=dates.shift());){
+      const s=SHOW_MAP[k];
+      try{const meta=await fetchMeta(s.id,gen);if(gen!==loadGen||!meta) return;
+        got[k]={list:tracksFrom(meta,s.id),show:{date:k,venue:s.venue||'',city:s.city||'',type:s.type,identifier:s.id}};
+      }catch(e){down=e;}
+      n++; if(gen===loadGen) setStatus('',`<span class="loading">⟳</span> LOADING MIX… ${n}/${n+dates.length} NIGHTS`);
+    }
+  };
+  await Promise.all([work(),work(),work()]);
+  if(gen!==loadGen) return;
+  const list=slots.map(s=>{const g=got[s.date],t=g&&findSongTrack(g.list,s.song);return t&&{...t,show:g.show};}).filter(Boolean);
+  if(!list.length){setStatus('err',down?(isOffline(down)?OFFLINE_MSG:UNREACHABLE_MSG):'☠ NO SONGS FOUND FOR THIS MIX');return;}
+  mix={slots,name};
+  setShowSeo(null);
+  if(name) document.title=`${name} | DIAL·A·DEAD`;
+  try{history.replaceState(null,'',mixUrl(slots,name).slice(location.origin.length));}catch(e){}
+  tracks=list; currentTrack=0; pendingSong=null; pendingTrack=null;
+  const miss=slots.length-list.length;
+  document.getElementById('show-meta').textContent=`${name?name.toUpperCase()+' · ':''}${list.length} SONG MIX${miss?` · ${miss} NOT FOUND`:''}`;
+  document.getElementById('track-count').textContent=`${list.length} SONGS`;
+  document.getElementById('tracklist-label').textContent='MIX';
+  document.getElementById('share-btn').textContent='⤴ SHARE THIS MIX';
+  document.getElementById('source-row').style.display='none';
+  buildTracklist();
+  document.getElementById('player-panel').classList.add('visible');
+  document.getElementById('status-panel').style.display='none';
+  playTrack(0);
+}
+function getMix(){try{return JSON.parse(localStorage.getItem('deadMix')||'[]');}catch(e){return [];}}
+function saveMix(a){try{localStorage.setItem('deadMix',JSON.stringify(a));}catch(e){} renderMix();}
+function mixAdd(i){
+  const t=tracks[i], a=getMix();
+  if(!t||!currentShow) return;
+  // Mixes play the recommended recording of a night, so the night has to be in the index.
+  if(!SHOW_MAP[(t.show||currentShow).date]){showFaveError('THIS NIGHT CAN\'T GO IN A MIX YET');return;}
+  if(a.length>=MIX_MAX){showFaveError(`MAX ${MIX_MAX} SONGS IN A MIX`);return;}
+  saveMix([...a,{date:(t.show||currentShow).date,song:t.name}]);
+  const s=document.getElementById('mix-slots');s.scrollLeft=s.scrollWidth;
+}
+function mixDrop(i){const a=getMix();a.splice(i,1);saveMix(a);}
+function playMyMix(){const a=getMix();if(a.length) loadMix(a);}
+function renderMix(){
+  const a=getMix();
+  document.getElementById('mix-tray').hidden=!a.length;
+  document.getElementById('mix-count').textContent=`${a.length} SONG${a.length===1?'':'S'}`;
+  document.getElementById('mix-slots').innerHTML=a.map((s,i)=>`<div class="mix-slot"><b>${escHtml(s.song)}</b><span>${shortDate(s.date)}</span><button aria-label="Remove" onclick="mixDrop(${i})">×</button></div>`).join('');
 }
 
 let pendingTrack=null, pendingSrc=null, pendingSong=null;
@@ -2417,7 +2548,11 @@ if(localStorage.getItem('puristMode')){
 }
 
 renderFaves();
-init().then(()=>{ if(checkUrlDate()) engage(); });
+renderMix();
+init().then(()=>{
+  const p=new URLSearchParams(location.search), slots=parseMix(p.get('mix'));
+  if(slots.length) loadMix(slots,(p.get('name')||'').slice(0,60)); else if(checkUrlDate()) engage();
+});
 </script>
 </body>
 </html>

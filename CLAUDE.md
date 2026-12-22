@@ -36,6 +36,7 @@ repo root.
 | `data.html`, `datasets/`, `build_data.py` | **Generated** "Dead Data" page at `/data` (song-by-year explorer, longest gaps, CSV downloads). Re-run after changing `shows.json`, `songs.json` or `history/`. |
 | `openapi.json`, `.well-known/api-catalog` | Lists of the open APIs, for agents and catalogs. |
 | `privacy.html`, `terms.html` | Required by app directories. Linked from `/agents`, not the homepage. Keep them true if storage changes. |
+| `longest.json`, `build_lengths.py` | **Generated** top 10 longest versions per song. ~15 min, polite pacing; `--offline` rewrites from `.tracks_cache.json`. Run `build_data.py` after. |
 | `functions/`     | Cloudflare Pages Functions: `/mcp`, `/api/play`, `/api/charts`, `/api/history`. See "AI agents and the play counter". |
 | `_routes.json`   | Limits Functions to those paths, so every other request stays plain static (and free). |
 | `agents.html`    | Public "connect your AI" page at `/agents`. Hand-written. |
@@ -77,6 +78,12 @@ repo root.
   failed retry drags the *next* song to the old position. Don't register
   `seekbackward`/`seekforward`: iOS then replaces lock-screen next/prev with
   ±10s buttons.
+- **Mixes.** `/?mix=DATE:Song~DATE:Song&name=…` plays songs from different nights as
+  one list. Each track carries its own `show`, and `playTrack()` makes it
+  `currentShow`, so the heading, lock screen, share, save and play counter follow the
+  song. The ＋ on a track fills a tray (localStorage `deadMix`) that is hidden while
+  empty, so the homepage stays one screen. Songs are matched by name, taking the
+  longest track. `make_mix` in `functions/mcp.js` writes the same links: change both.
 - **Extras**: favorites (localStorage, max 6), prev/next-show nav, whole-show
   ZIP download (JSZip, lazy-loaded), single-track download, and a black-and-white
   "PURIST" theme toggle.

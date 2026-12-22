@@ -13,6 +13,8 @@ Dial-A-Dead runs a free public MCP server. No key, no sign-up, read-only.
 - `find_show`: find shows from everyday wording: venue, city, date, season, tour or era
 - `search_song`: every performance of a song, optionally by year
 - `on_this_day`, `random_show`, `get_setlist` (track list with MP3 stream links)
+- `make_mix`: songs from different nights in one player, with one shareable link
+- `longest_versions`: the longest takes of a song, or of any song, with a link that plays them in a row
 - `dead_history`: members, songs, albums, venues, gear and culture, from 377 Wikipedia articles with sources, plus links to 483 fan essays
 - `listening_chart`: what people are playing now, as anonymous totals
 - [How to connect](https://dialadead.com/agents): Claude, ChatGPT, Gemini, Grok, Muse and others
@@ -39,6 +41,7 @@ What people ask, and the call that answers it:
 - "Every Dark Star from 1972": `search_song {"song":"Dark Star","year":1972}`
 - "What did the Dead play on my birthday, August 27?": `on_this_day {"month_day":"08-27"}`
 - "How did the Wall of Sound work?": `dead_history {"query":"Wall of Sound"}`
+- "Mix the ten longest Dark Stars": `longest_versions {"song":"Dark Star"}`
 - "What are Deadheads listening to?": `listening_chart {"days":7}`
 
 No MCP? Send people to `https://dialadead.com/?date=YYYY-MM-DD`; add `&track=N` to start on a track.
@@ -61,9 +64,13 @@ No MCP? Send people to `https://dialadead.com/?date=YYYY-MM-DD`; add `&track=N` 
 
 - [NeonDeadhead](https://neondeadhead.com): the people behind the site
 
+## Mix links
+
+Anyone can write a link that plays songs from different nights in a row, up to 25: `https://dialadead.com/?mix=1972-08-27:Dark+Star~1977-05-08:Morning+Dew&name=Two+big+ones`. Each entry is `date:song`, joined by `~`. Dates and song titles must be in shows.json and songs.json; `name` is optional.
+
 ## Open data
 
 - [Dead Data](https://dialadead.com/data): when each song was played, year by year, with downloads
-- [shows.csv](https://dialadead.com/datasets/shows.csv), [songs.csv](https://dialadead.com/datasets/songs.csv), [performances.csv](https://dialadead.com/datasets/performances.csv)
+- [shows.csv](https://dialadead.com/datasets/shows.csv), [songs.csv](https://dialadead.com/datasets/songs.csv), [performances.csv](https://dialadead.com/datasets/performances.csv), [longest_versions.csv](https://dialadead.com/datasets/longest_versions.csv)
 - [History search](https://dialadead.com/api/history?q=Wall%20of%20Sound): JSON, the same answers as `dead_history`
 - [openapi.json](https://dialadead.com/openapi.json), [API catalog](https://dialadead.com/.well-known/api-catalog)

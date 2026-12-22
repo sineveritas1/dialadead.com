@@ -6,7 +6,7 @@
 The page shows only facts computed from our own index. It counts nights that survive
 on tape, so it never says how often the band really played something.
 """
-import csv, html, json, os
+import csv, html, json, os, urllib.parse
 from collections import Counter
 from datetime import date
 
@@ -35,8 +35,16 @@ sizes = {
       [[k, len(v), v[0], v[-1], *gap(v)] for k, v in sorted(songs.items())]),
   'performances.csv': out('performances.csv', ['date', 'song'], sorted((d, k) for k, v in songs.items() for d in v))}
 
+longest = json.load(open('longest.json'))   # build_lengths.py
+sizes['longest_versions.csv'] = out('longest_versions.csv', ['song', 'rank', 'date', 'seconds', 'venue', 'city'],
+      [[k, i + 1, d, s, shows[d]['venue'], shows[d]['city']] for k, v in longest.items() for i, (d, s) in enumerate(v) if d in shows])
+clock = lambda s: f'{s // 60}:{s % 60:02d}'
+def mix(k):   # link format: parseMix() in index.html
+    return '/?mix=' + '~'.join(f'{d}:{urllib.parse.quote_plus(k)}' for d, _ in longest[k]) + '&name=' + urllib.parse.quote_plus('Longest ' + k)
+
 SETS = [('shows.csv', 'Shows', f'{len(shows):,} concerts: date, venue, city, recording type, Archive.org ID and play link', 'text/csv'),
         ('songs.csv', 'Songs', f'{len(songs):,} songs: shows on tape, first and last date, longest gap', 'text/csv'),
+        ('longest_versions.csv', 'Longest versions', f'Up to 10 longest tracks for each of {len(longest)} songs', 'text/csv'),
         ('performances.csv', 'Performances', f'{perf:,} rows: every song on every indexed night', 'text/csv')]
 ld = {'@context': 'https://schema.org', '@type': 'DataCatalog', 'name': 'Dead Data', 'url': f'{SITE}/data',
       'description': 'Open data about Grateful Dead concerts and songs, 1965-1995, compiled from recordings on Archive.org.',
@@ -116,6 +124,12 @@ details table{{width:200px}} td span{{color:#999;font-size:14px;display:block}}
 <p><a id="go" href="/?date={star[-1]}">Play its last night, {nice(star[-1])}</a></p>
 <div id="t">{table(Counter(d[:4] for d in star), 'Nights')}</div>
 
+<div id="lg"><h2>Longest versions</h2>
+<p><a id="lm" href="{E(mix('Dark Star'))}">Play them in a row</a></p>
+<table id="lt"><tr><th>Night</th><th>Length</th></tr>
+{''.join(f'<tr><td><a href="/?date={d}">{nice(d)}</a></td><td>{clock(s)}</td></tr>' for d, s in longest['Dark Star'][:5])}
+</table></div>
+
 <h2>Gone for years, then back</h2>
 <p>The longest gaps between two nights on tape, for songs found on 40 or more.</p>
 <table><tr><th>Song</th><th>Away</th></tr>
@@ -135,7 +149,7 @@ details table{{width:200px}} td span{{color:#999;font-size:14px;display:block}}
 </main>
 <script>
 const $=s=>document.querySelector(s), fmt=k=>new Date(k+'T12:00Z').toLocaleDateString('en-US',{{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'}});
-let db;
+let db, lens;
 const tip=p=>{{const t=p.querySelector('.tip'),show=e=>{{const i=e.target.closest('i');if(!i) return;
   t.innerHTML=`<b>${{+i.dataset.n}}</b> ${{+i.dataset.n===1?'night':'nights'}} in ${{+i.dataset.y}}`;t.style.display='block';
   const w=t.offsetWidth/2,x=i.offsetLeft+i.offsetWidth/2;t.style.left=Math.min(p.offsetWidth-w,Math.max(w,x))+'px';}},hide=()=>t.style.display='none';
@@ -154,6 +168,12 @@ async function pick(){{
   $('#n').textContent=a?`Longest gap between tapes: ${{fmt(a)}} to ${{fmt(b)}}.`:'';
   $('#go').href='/?date='+ds.at(-1);$('#go').textContent='Play its last night, '+fmt(ds.at(-1));
   $('#t').querySelectorAll('tr').forEach(r=>{{const y=r.cells[0].textContent;if(+y) r.cells[1].textContent=c[y]||0;}});
+  lens||=fetch('/longest.json').then(r=>r.json()).catch(()=>{{lens=null;return {{}};}});
+  const L=(await lens)[k]; if($('#q').value.trim().toLowerCase()!==v) return;
+  $('#lg').hidden=!L; if(!L) return;
+  $('#lm').href='/?mix='+L.map(([d])=>d+':'+encodeURIComponent(k)).join('~')+'&name='+encodeURIComponent('Longest '+k);
+  const T=$('#lt');while(T.rows.length>1) T.deleteRow(1);
+  for(const [d,s] of L.slice(0,5)){{const r=T.insertRow(),a=document.createElement('a');a.href='/?date='+d;a.textContent=fmt(d);r.insertCell().append(a);r.insertCell().textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0');}}
 }}
 $('#q').addEventListener('input',pick);$('#q').addEventListener('focus',e=>e.target.select());
 </script>

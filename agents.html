@@ -51,6 +51,8 @@ dt{color:#39FF14;font-weight:700} dd{margin:0 0 10px}
 <ul>
 <li>“Play Cornell '77, starting at Morning Dew.”</li>
 <li>“Play a Dark Star from Europe '72.”</li>
+<li>“Make me a mix of the ten longest Dark Stars.”</li>
+<li>“Build a dream setlist: one great version of each song, all from different years.”</li>
 <li>“Any Wall of Sound shows in Boston?”</li>
 <li>“Put on something from the Pigpen era.”</li>
 <li>“What did the Dead play on my birthday?”</li>
@@ -74,6 +76,8 @@ dt{color:#39FF14;font-weight:700} dd{margin:0 0 10px}
 <dt>play_show</dt><dd>Plays a date, a description like “Europe 72”, a song, or any night. Opens the MCP Apps player.</dd>
 <dt>find_show</dt><dd>Turns “Red Rocks 78”, “spring 77” or “Wall of Sound” into shows.</dd>
 <dt>search_song</dt><dd>Every performance of a song, by year if you like.</dd>
+<dt>make_mix</dt><dd>Songs from different nights in one player, with one link to share.</dd>
+<dt>longest_versions</dt><dd>The longest takes of a song, or of any song, with a link that plays them in a row.</dd>
 <dt>get_setlist</dt><dd>Tracks in order, with lengths and MP3 stream links.</dd>
 <dt>on_this_day, random_show</dt><dd>What they say.</dd>
 <dt>dead_history</dt><dd>The stories behind the music: members, songs, venues, gear and culture. From Wikipedia (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), with links to fan essays.</dd>
@@ -85,6 +89,11 @@ dt{color:#39FF14;font-weight:700} dd{margin:0 0 10px}
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call",
        "params":{"name":"find_show","arguments":{"query":"Cornell 77"}}}'</pre>
 <p>It is stateless Streamable HTTP and speaks MCP 2026-07-28 as well as the older handshake versions. The raw data is open too: <a href="/data">Dead Data</a>, <a href="/shows.json">shows.json</a>, <a href="/songs.json">songs.json</a>, <a href="/api/history?q=Wall%20of%20Sound">history search</a>, <a href="/api/charts?days=7">the listening chart</a>, <a href="/openapi.json">openapi.json</a> and <a href="/llms.txt">llms.txt</a>.</p>
+
+<h2>Write your own mix link</h2>
+<p>A mix is just a link, so any AI or person can make one without the connector. Put <code>date:song</code> pairs after <code>?mix=</code>, joined by <code>~</code>, up to 25. A <code>name</code> is optional.</p>
+<pre>https://dialadead.com/?mix=1972-08-27:Dark+Star~1977-05-08:Morning+Dew&amp;name=Two+big+ones</pre>
+<p><a href="/?mix=1972-08-27:Dark+Star~1977-05-08:Morning+Dew&amp;name=Two+big+ones">Try that one.</a></p>
 
 <h2>What we count</h2>
 <p>We count plays, not people. After 30 seconds of a song we add one to that song's total for the day. We don't store IP addresses, cookies, accounts or anything else about who listened. Shows that AI tools look up are tallied separately, so they never inflate the listening chart.</p>

@@ -125,6 +125,20 @@
      }
     }
    }
+  },
+  "/datasets/longest_versions.csv": {
+   "get": {
+    "summary": "Up to 10 longest versions of each song, as CSV",
+    "operationId": "longestCsv",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "text/csv": {}
+      }
+     }
+    }
+   }
   }
  }
 }

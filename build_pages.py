@@ -169,7 +169,7 @@ def main():
                               keys[i+1] if i+1 < len(keys) else None, songs.get(k, [])))
     for y in years:
         with open(f'year/{y}.html', 'w') as f: f.write(year_page(y, by_year[y], shows, years))
-    urls = ['/'] + [f'/year/{y}' for y in years] + [f'/show/{k}' for k in keys]
+    urls = ['/', '/agents'] + [f'/year/{y}' for y in years] + [f'/show/{k}' for k in keys]
     with open('sitemap.xml', 'w') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

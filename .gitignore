@@ -8,3 +8,6 @@ shows_backup_*.json
 # python
 __pycache__/
 *.pyc
+
+# local wrangler state
+.wrangler/

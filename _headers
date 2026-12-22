@@ -54,6 +54,13 @@ https://:branch.gratefuldead.pages.dev/*
 /opensearch.xml
   Cache-Control: public, max-age=86400, s-maxage=86400
 
+# Connect page for AI agents, and the in-chat player (functions/mcp.js serves it).
+/agents
+  Cache-Control: public, max-age=300, s-maxage=3600
+/mcp-player
+  X-Robots-Tag: noindex
+  Cache-Control: public, max-age=300
+
 # Static assets (not fingerprinted, so a day in browsers, a week at the edge).
 /pages.css
   Cache-Control: public, max-age=86400, s-maxage=604800

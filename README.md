@@ -18,6 +18,8 @@ Free, no account, no ads.
 - **Save favorites**, jump to the previous/next show, and download a single
   track or a whole show as a ZIP.
 - **RANDOM** — feeling lucky? Let it pick a night for you.
+- **Works inside AI chats** — a free public MCP server at `https://dialadead.com/mcp`
+  finds and plays shows. [How to connect](https://dialadead.com/agents).
 - Installable as a PWA. Neon or black-and-white "purist" theme.
 
 ## Tech

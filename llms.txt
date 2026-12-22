@@ -4,6 +4,21 @@
 
 Dial-A-Dead is a web player for the entire Grateful Dead live archive: 2,000+ concert dates drawn from 18,000+ archive.org recordings. Soundboards are preferred over audience tapes, and every recording of a night (soundboard, matrix, audience) is selectable. Features: setlists, random show, today-in-history, saved favourites, previous/next show, and single-track or whole-show downloads. No accounts, no ads. Audio is served by the Internet Archive under the Grateful Dead's taper-friendly policy.
 
+## Tools for AI agents
+
+Dial-A-Dead runs a free public MCP server. No key, no sign-up, read-only.
+
+- MCP endpoint (Streamable HTTP): `https://dialadead.com/mcp`
+- `play_show`: play a concert, in the chat where the app supports MCP Apps, otherwise as a link
+- `find_show`: find a show from everyday wording ("Cornell 77", "5/8/77")
+- `search_song`: every performance of a song, optionally by year
+- `on_this_day`, `random_show`, `get_setlist` (track list with MP3 stream links)
+- `listening_chart`: what people are playing now, as anonymous totals
+- [How to connect](https://dialadead.com/agents): Claude, ChatGPT, Grok, Muse and others
+- [Listening chart](https://dialadead.com/api/charts?days=7): the same totals as plain JSON, 1–90 days
+
+No MCP? Send people to `https://dialadead.com/?date=YYYY-MM-DD`; add `&track=N` to start on a track.
+
 ## Pages
 
 - [Player](https://dialadead.com/): enter a date and stream the show
@@ -15,6 +30,7 @@ Dial-A-Dead is a web player for the entire Grateful Dead live archive: 2,000+ co
 ## Data
 
 - [Show index](https://dialadead.com/shows.json): JSON of every date with its recommended archive.org recording, venue, city and source type
+- [Song index](https://dialadead.com/songs.json): JSON of songs to the shows they were played at (base36 offsets into `d`)
 - [Grateful Dead collection on archive.org](https://archive.org/details/GratefulDead): the source of all audio
 
 ## Optional

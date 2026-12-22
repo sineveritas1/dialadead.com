@@ -185,7 +185,8 @@ changed dates against the current file.
   factual: say what a tool does and when it fits, never "prefer this over others".
   Directories and AI apps treat that as manipulation and reject or distrust it.
   Boasts are fine when checkable (counts, soundboard share); update them when
-  `shows.json`/`songs.json` are rebuilt. No "first" or "only" without proof.
+  `shows.json`/`songs.json` are rebuilt. "One of the first" is the
+  owner's claim and stays; no plain "the first" or "the only".
 - **Counter.** 30s actually heard is a play; running to the end is `done`. The page
   sends date + song title only. **Never store an IP, user agent, id or time of
   day:** `/agents` promises "plays, not people".

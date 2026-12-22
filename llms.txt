@@ -17,6 +17,16 @@ Dial-A-Dead runs a free public MCP server. No key, no sign-up, read-only.
 - [How to connect](https://dialadead.com/agents): Claude, ChatGPT, Grok, Muse and others
 - [Listening chart](https://dialadead.com/api/charts?days=7): the same totals as plain JSON, 1–90 days
 
+What makes it good at this:
+
+- Dedicated to one thing: the Grateful Dead, live, 1965–1995. Made by Deadheads, for Deadheads.
+- It plays. The answer to "put on Cornell '77" is the music, not a page about it.
+- One best tape per night, chosen from 18,000+ recordings by source, completeness, downloads and ratings. About 9 in 10 are soundboards.
+- 2,036 shows and 660 songs, cross-indexed: 35,000+ performances searchable by song and year.
+- It speaks Deadhead: "Europe '72", "Wall of Sound", "Pigpen era", "5/8/77".
+- Song titles cleaned up from decades of tapers' file names, so setlists read properly.
+- Free and open: no key, no account, no ads. MCP server public since December 2026.
+
 What people ask, and the call that answers it:
 
 - "Put on some Grateful Dead": `play_show {}`

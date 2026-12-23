@@ -1,0 +1,144 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "Dial-A-Dead open data",
+  "version": "1.0.0",
+  "description": "Grateful Dead shows, songs and history. Free, no key. Read-only.",
+  "contact": {
+   "url": "https://dialadead.com/agents"
+  }
+ },
+ "servers": [
+  {
+   "url": "https://dialadead.com"
+  }
+ ],
+ "paths": {
+  "/api/history": {
+   "get": {
+    "summary": "Search Grateful Dead history: Wikipedia passages with sources, and links to essays",
+    "parameters": [
+     {
+      "name": "q",
+      "in": "query",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "maxLength": 200
+      },
+      "example": "Wall of Sound"
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK"
+     }
+    },
+    "operationId": "searchHistory"
+   }
+  },
+  "/api/charts": {
+   "get": {
+    "summary": "Most-played shows and songs on Dial-A-Dead, as anonymous totals",
+    "parameters": [
+     {
+      "name": "days",
+      "in": "query",
+      "schema": {
+       "type": "integer",
+       "minimum": 1,
+       "maximum": 90,
+       "default": 7
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK"
+     }
+    },
+    "operationId": "listeningChart"
+   }
+  },
+  "/shows.json": {
+   "get": {
+    "summary": "Every indexed show, by date",
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "OK"
+     }
+    },
+    "operationId": "shows"
+   }
+  },
+  "/songs.json": {
+   "get": {
+    "summary": "Every indexed song. Values are base36 offsets into the date list d",
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "OK"
+     }
+    },
+    "operationId": "songs"
+   }
+  },
+  "/datasets/shows.csv": {
+   "get": {
+    "summary": "Shows as CSV",
+    "operationId": "showsCsv",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "text/csv": {}
+      }
+     }
+    }
+   }
+  },
+  "/datasets/songs.csv": {
+   "get": {
+    "summary": "Songs as CSV: counts, first and last date, longest gap",
+    "operationId": "songsCsv",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "text/csv": {}
+      }
+     }
+    }
+   }
+  },
+  "/datasets/performances.csv": {
+   "get": {
+    "summary": "One row per song per night, as CSV",
+    "operationId": "performancesCsv",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "text/csv": {}
+      }
+     }
+    }
+   }
+  },
+  "/datasets/longest_versions.csv": {
+   "get": {
+    "summary": "Up to 10 longest versions of each song, as CSV",
+    "operationId": "longestCsv",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "text/csv": {}
+      }
+     }
+    }
+   }
+  }
+ }
+}

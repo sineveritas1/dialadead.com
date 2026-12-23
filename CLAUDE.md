@@ -33,7 +33,11 @@ repo root.
 | `audit_shows.py` | Maintenance script: checks every `shows.json` entry against Archive.org for dead links / missing MP3s. `python3 audit_shows.py` to report, `--fix` to prune bad shows. Not part of the served site. |
 | `Skull.png`      | Fallback icon / social image (the live logo is served from Cloudinary). |
 | `history/`, `build_history.py` | **Generated** background for the MCP `dead_history` tool: 377 Wikipedia articles plus 483 essay links. Agent side only; noindexed. See "AI agents". |
-| `functions/`     | Cloudflare Pages Functions: `/mcp`, `/api/play`, `/api/charts`. See "AI agents and the play counter". |
+| `data.html`, `datasets/`, `build_data.py` | **Generated** "Dead Data" page at `/data` (song-by-year explorer, longest gaps, CSV downloads). Re-run after changing `shows.json`, `songs.json` or `history/`. |
+| `openapi.json`, `.well-known/api-catalog` | Lists of the open APIs, for agents and catalogs. |
+| `privacy.html`, `terms.html` | Required by app directories. Linked from `/agents`, not the homepage. Keep them true if storage changes. |
+| `longest.json`, `build_lengths.py` | **Generated** top 10 longest versions per song. Lengths that stand out are checked against other tapes of the night (two songs on one track is common); `REAL` lists true ones that check would drop. ~30 min, polite pacing; `--offline` rewrites from `.tracks_cache.json`. Run `build_data.py` after. |
+| `functions/`     | Cloudflare Pages Functions: `/mcp`, `/api/play`, `/api/charts`, `/api/history`. See "AI agents and the play counter". |
 | `_routes.json`   | Limits Functions to those paths, so every other request stays plain static (and free). |
 | `agents.html`    | Public "connect your AI" page at `/agents`. Hand-written. |
 | `mcp-player.html` | The player shown inside AI chats. Self-contained: it runs in the host app's sandbox. |
@@ -74,6 +78,16 @@ repo root.
   failed retry drags the *next* song to the old position. Don't register
   `seekbackward`/`seekforward`: iOS then replaces lock-screen next/prev with
   ±10s buttons.
+- **Mixes.** `/?mix=DATE:Song~DATE:Song&name=…` plays songs from different nights as
+  one list. Each track carries its own `show`, and `playTrack()` makes it
+  `currentShow`, so the heading, lock screen, share, save and play counter follow the
+  song. The ＋ on a track fills a tray (localStorage `deadMix`) that is hidden while
+  empty, so the homepage stays one screen. `/?song=NAME&from=&to=&order=` lists every
+  version of a song (`loadSong()`; also the PLAY ALL button on a song search). Slots
+  are lazy: `fillTrack()` looks a night up just before it plays plus two ahead, so 566
+  slots cost 3 requests. Keep the two ahead: a locked phone can't start a track it has
+  to look up first. Songs are matched by name, taking the
+  longest track. `make_mix` in `functions/mcp.js` writes the same links: change both.
 - **Extras**: favorites (localStorage, max 6), prev/next-show nav, whole-show
   ZIP download (JSZip, lazy-loaded), single-track download, and a black-and-white
   "PURIST" theme toggle.
@@ -199,6 +213,14 @@ changed dates against the current file.
   lyrics. setlist.fm forbids storing its data. Keep it off the homepage and out of
   the sitemap. The search words are pre-split in Python because the free Workers
   plan allows ~10ms CPU; don't move that work into the Function.
+- **Google (Gemini and Search)** takes apps through the Connected Apps Platform
+  (https://developers.google.com/connected-apps, category "Music, podcasts &
+  audiobooks"). Its rules shape the MCP server: tool results must hold no
+  instructions to the model (those go in `INSTRUCTIONS` only), tools can't refer to
+  other apps' tools, and once published the tools are frozen until a new version.
+- **Known `songs.json` errors:** opening acts' songs on some tapes (The Weight,
+  1971-04-29) and some oddly labelled songs dropped (The Same Thing, 1971-12-31).
+  Check a surprising stat against the tape before publishing it.
 - **Counter.** 30s actually heard is a play; running to the end is `done`. The page
   sends date + song title only. **Never store an IP, user agent, id or time of
   day:** `/agents` promises "plays, not people".

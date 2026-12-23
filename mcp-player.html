@@ -68,24 +68,25 @@ ask('ui/initialize',{protocolVersion:'2026-01-26',appInfo:{name:'dial-a-dead-pla
 const say=t=>{$('msg').textContent=t;};
 const fmt=s=>isFinite(s)?Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'):'0:00';
 function render(s){
-  if(!s||!s.date){say('No show came back. Try asking again.');return;}
+  if(!s||!(s.date||s.mix)){say('No show came back. Try asking again.');return;}
   au.pause(); show=s; first=true;
   T=(s.tracks||[]).filter(t=>/^https:\/\/archive\.org\/download\//.test(t.url));
-  const [y,m,d]=s.date.split('-');
-  $('date').textContent=`${+m}/${+d}/${y}`;
-  $('venue').textContent=[s.venue,s.city].filter(Boolean).join(' · ');
+  head(s);
   if(/^https:\/\/dialadead\.com\//.test(s.play_url)) $('open').href=s.play_url;
   $('list').replaceChildren(...T.map((t,i)=>{
     const li=document.createElement('li'), b=document.createElement('button');
-    [t.track,t.name,t.length].forEach(v=>{const x=document.createElement('span');x.textContent=v||'';b.append(x);});
+    [t.track,s.mix?`${t.name} · ${day(t.date)}`:t.name,t.length].forEach(v=>{const x=document.createElement('span');x.textContent=v||'';b.append(x);});
     b.onclick=()=>go(i,true); li.append(b); return li;
   }));
   if(!T.length){$('now').textContent='';say('Archive.org is slow right now. Use "Open full player".');return;}
-  say(''); go(Math.min(s.start||0,T.length-1),false);   // cued, not playing: browsers need a tap first
+  say(s.total>T.length?`First ${T.length} of ${s.total}. Open the full player for the rest.`:''); go(Math.min(s.start||0,T.length-1),false);   // cued, not playing: browsers need a tap first
 }
+// A mix holds songs from different nights, so the heading follows the song.
+const day=k=>{const [y,m,d]=k.split('-');return `${+m}/${+d}/${y}`;};
+const head=s=>{if(!s.date) return;$('date').textContent=day(s.date);$('venue').textContent=[s.venue,s.city].filter(Boolean).join(' · ');};
 function go(i,play){
   if(i<0||i>=T.length) return;
-  cur=i; tried=false; heard=0; last=0; counted=false; say('');
+  cur=i; if(show.mix) head(T[i]); tried=false; heard=0; last=0; counted=false; if(play) say('');
   au.src=T[i].url; $('now').textContent=T[i].name; $('seek').value=0; $('time').textContent=T[i].length||'0:00';
   [...$('list').children].forEach((li,n)=>li.firstChild.setAttribute('aria-current',n===i));
   const b=$('list').children[i]; $('list').scrollTop=b.offsetTop-$('list').offsetTop-60;
@@ -101,7 +102,7 @@ au.onplay=au.onpause=label;
 $('seek').oninput=()=>{seeking=true;};
 $('seek').onchange=()=>{seeking=false;if(au.duration) au.currentTime=$('seek').value/1000*au.duration;};
 // Anonymous tally, same rules as the site: 30s heard is a play. No ids are sent.
-const count=e=>{fetch(API,{method:'POST',keepalive:true,credentials:'omit',body:JSON.stringify({d:show.date,s:T[cur].name,e,n:first?1:0,v:'chat'})}).catch(()=>{});if(e==='play') first=false;};
+const count=e=>{fetch(API,{method:'POST',keepalive:true,credentials:'omit',body:JSON.stringify({d:show.mix?T[cur].date:show.date,s:T[cur].name,e,n:first&&!show.mix?1:0,v:'chat'})}).catch(()=>{});if(e==='play') first=false;};
 au.ontimeupdate=()=>{
   const t=au.currentTime, dt=t-last; last=t;
   if(dt>0&&dt<5) heard+=dt;

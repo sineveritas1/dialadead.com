@@ -1,0 +1,32 @@
+{
+ "linkset": [
+  {
+   "anchor": "https://dialadead.com/api/",
+   "service-desc": [
+    {
+     "href": "https://dialadead.com/openapi.json",
+     "type": "application/json"
+    }
+   ],
+   "service-doc": [
+    {
+     "href": "https://dialadead.com/data",
+     "type": "text/html"
+    },
+    {
+     "href": "https://dialadead.com/llms.txt",
+     "type": "text/plain"
+    }
+   ]
+  },
+  {
+   "anchor": "https://dialadead.com/mcp",
+   "service-doc": [
+    {
+     "href": "https://dialadead.com/agents",
+     "type": "text/html"
+    }
+   ]
+  }
+ ]
+}

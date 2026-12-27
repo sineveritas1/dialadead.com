@@ -49,7 +49,7 @@ def canon_table():
 CANON = canon_table()
 def canon(s):
     s = re.sub(r'^(e\d?|encore)\s*:\s*', '', s, flags=re.I)
-    return CANON.get(_norm(s), s)
+    return s if '>' in s else CANON.get(_norm(s), s)   # "X > Jam" is two things
 
 I = re.I
 def clean_name(raw):
@@ -80,7 +80,7 @@ def clean_name(raw):
 # Not songs: tuning, crowd noise, stage talk, encore markers.
 SKIP = re.compile(r'^(\(?(fade|cut)s?\b.*|.*\b(tuning|tunning|tune up|banter|crowd|announcements?|applause|countdown|noodling|soundcheck|sound check|rap)\b.*|'
                   r'(set \d |band |bill graham )?intro(duction)?s?( .*)?|outro|encore( break)?|silence|dead air|untitled|unknown|'
-                  r'track ?\d*|part \d|jam|instrumental|(stage )?talk|take a step back|yellow dog story|happy birthday.*|bobs joke|bob.s joke|'
+                  r'track ?\d*|part \d|jam|instrumental|(stage )?talk(ing)?|.*\btease|.*\bchant|take a step back|yellow dog story|happy birthday.*|bobs joke|bob.s joke|'
                   r'a mexican story.*|phil . billy|gentlemen, start your engines|jam without jerry|set ?\d*|disc ?\d*|reprise|.*\bsplice\b.*|—|-)$', I)
 
 # On some 1970-71 tapes the opening band, New Riders of the Purple Sage, is on the same recording.
@@ -146,6 +146,14 @@ def main():
     print(f'Indexing songs for {len(dates)} shows '
           f'(~{len(dates)*INTERVAL/60:.0f} min at {WORKERS} workers / {INTERVAL}s).', flush=True)
 
+    old = defaultdict(list)
+    try: j = json.load(open(OUT_FILE))
+    except (OSError, ValueError): j = {'d': [], 's': {}}
+    for n, v in j['s'].items():
+        for x in v.split(','):
+            d = j['d'][int(x, 36)]; n2 = canon(n)
+            if not SKIP.match(n2) and not not_theirs(n2, d): old[d].append(n2)
+
     idx, done, failed = defaultdict(list), [0], []
     def work(i_date):
         i, date = i_date
@@ -153,7 +161,8 @@ def main():
         done[0] += 1
         if done[0] % 200 == 0:
             print(f'  {done[0]}/{len(dates)}', flush=True)
-        if names is None: failed.append(date); return
+        if not names:                       # no answer or no MP3s listed today: keep what we had
+            names = old.get(date, []); failed.append(date)
         for n in names: idx[n].append(i)
 
     with ThreadPoolExecutor(max_workers=WORKERS) as ex:
@@ -173,7 +182,7 @@ def main():
     import os
     print(f'\n{len(songs)} songs across {len(dates)} shows -> {OUT_FILE} '
           f'({os.path.getsize(OUT_FILE)/1024:.0f} KB)')
-    print(f'failed/no-mp3 shows: {len(failed)}')
+    print(f'no answer or no MP3s, kept the old songs: {len(failed)} {failed[:9]}')
     top = sorted(idx.items(), key=lambda kv: -len(set(kv[1])))[:12]
     print('most-played:', ', '.join(f'{n} ({len(set(v))})' for n, v in top))
 

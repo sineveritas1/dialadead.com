@@ -24,7 +24,7 @@ repo root.
 | `manifest.json`  | PWA manifest (installable app, theme color, icon). |
 | `robots.txt` / `sitemap.xml` | SEO. `sitemap.xml` is **generated** by `build_pages.py` (homepage + every year + every show). |
 | `show/*.html`, `year/*.html`, `song/*.html`, `songs.html`, `pages.css` | **Generated** static SEO pages — see "Search engines" below. Served at `/show/YYYY-MM-DD`, `/year/YYYY`, `/song/dark-star` and `/songs`. Don't hand-edit. |
-| `build_pages.py` | **Regenerates** `show/`, `year/`, `pages.css` and `sitemap.xml` from `shows.json` + `songs.json`. No network. Re-run whenever either JSON changes, **or the theme variables or icons in `index.html` do**. |
+| `build_pages.py` | **Regenerates** `show/`, `year/`, `song/`, `songs.html`, `pages.css` and `sitemap.xml` from `shows.json` + `songs.json`. No network. Re-run whenever either JSON changes, **or the theme variables or icons in `index.html` do**. |
 | `_redirects`     | Cloudflare Pages redirect rules (maps `/favicon.ico` and `/apple-touch-icon.png` to the Cloudinary logo). |
 | `_headers`       | Cloudflare Pages headers: `X-Robots-Tag: noindex` on `gratefuldead.pages.dev`, security headers, and per-path `Cache-Control` (edge `s-maxage` takes effect via a dashboard Cache Rule). One Cache-Control rule per path: Pages joins duplicates with a comma. |
 | `songs.json`     | Song-title index: `{ "d": [dates...], "s": { "Althea": "1f,2a,..." } }` — values are base36 offsets into `d`. Powers **search by song**. Fetched lazily, only on the first archive search. |
@@ -85,7 +85,7 @@ repo root.
   song. The ＋ on a track fills a tray (localStorage `deadMix`) that is hidden while
   empty, so the homepage stays one screen. `/?song=NAME&from=&to=&order=` lists every
   version of a song (`loadSong()`; also the PLAY ALL button on a song search). Slots
-  are lazy: `fillTrack()` looks a night up just before it plays plus two ahead, so 566
+  are lazy: `fillTrack()` looks a night up just before it plays plus two ahead, so 569
   slots cost 3 requests. Keep the two ahead: a locked phone can't start a track it has
   to look up first. Songs are matched by name, taking the
   longest track. `make_mix` in `functions/mcp.js` writes the same links: change both.
@@ -111,7 +111,7 @@ It reuses `cleanName()` (ported to Python) so indexed titles match what the setl
 displays, splits segues (`Scarlet > Fire` indexes both), drops non-songs (tuning,
 crowd, banter) and songs appearing only once — those are nearly all junk titles.
 Dates are stored as base36 offsets into a shared date list, which keeps ~36k
-song/show pairs down to ~158 KB for 660 songs.
+song/show pairs down to ~158 KB for 384 songs.
 
 **One song, one name.** Tapers spell a song many ways, and each spelling used to be counted
 apart. `SONG_CANON` in `index.html` is the one table of spellings; `build_songs.py` reads it
@@ -227,9 +227,8 @@ changed dates against the current file.
   audiobooks"). Its rules shape the MCP server: tool results must hold no
   instructions to the model (those go in `INSTRUCTIONS` only), tools can't refer to
   other apps' tools, and once published the tools are frozen until a new version.
-- **Known `songs.json` errors:** opening acts' songs on some tapes (The Weight,
-  1971-04-29) and some oddly labelled songs dropped (The Same Thing, 1971-12-31).
-  Check a surprising stat against the tape before publishing it.
+- **Surprising stats:** check one against the tape before publishing it. Fixes go in `build_songs.py`
+  (`not_theirs()`, `ADD`): The Weight (1970-71) and The Same Thing (1971-12-31) were wrong once.
 - **Counter.** 30s actually heard is a play; running to the end is `done`. The page
   sends date + song title only. **Never store an IP, user agent, id or time of
   day:** `/agents` promises "plays, not people".

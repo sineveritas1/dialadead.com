@@ -84,6 +84,7 @@ Black Muddy River
 Black Peter
 Black Queen
 Black Throated Wind
+Blackbird
 Blow Away
 Blue Suede Shoes
 Blues for Allah
@@ -134,7 +135,7 @@ Doin' That Rag=doing that rag
 Don't Ease Me In
 Don't Need Love=i dont need love
 Down in the Bottom
-Drums=drumz|drums bass|rhythm devils
+Drums=drums continued|drumz|drums bass|rhythm devils
 Dupree's Diamond Blues
 Early Morning Rain
 Easy Answers
@@ -216,6 +217,7 @@ Katie Mae
 Keep On Growing
 Keep Your Day Job=day job
 Knockin' on Heaven's Door=knocking on heavens door
+King Solomon's Marbles
 La Bamba
 Lazy Lightnin'=lazy lightning
 Lazy River Road
@@ -257,7 +259,7 @@ Mountains of the Moon
 Mr. Charlie=mister charlie
 My Brother Esau=brother esau
 Never Trust a Woman=good times blues
-New Minglewood Blues=minglewood blues|minglewood|all new minglewood blues
+New Minglewood Blues=minglewood blues|minglewood|all new minglewood blues|new new minglewood blues
 New Orleans
 New Potato Caboose
 New Speedway Boogie
@@ -276,7 +278,7 @@ Passenger
 Peggy-O
 Picasso Moon
 Playing in the Band=playin|playin in the band
-Playing in the Band Jam=playin jam|playing jam
+Playing in the Band Jam=playin in the band jam|playin jam|playing jam
 Playing in the Band Reprise=playin reprise|playing reprise|playin in the band reprise
 Prisoner Blues
 Promised Land=the promised land
@@ -334,6 +336,7 @@ Sunrise
 Sunshine Daydream
 Supplication
 Swing Low, Sweet Chariot
+Take Me to the River
 Tell It to Me
 Tell Mama
 Tennessee Jed=tennesse jed|tenessee jed
@@ -386,7 +389,7 @@ Way to Go Home=long way to go home
 We Can Run=we can run but we cant hide
 Weather Report Suite
 Weather Report Suite Part 1=wrs part 1|weather report suite part i|weather report suite part one
-Weather Report Suite Prelude=wrs prelude
+Weather Report Suite Prelude=weather report prelude|wrs prelude
 Werewolves of London
 West L.A. Fadeaway
 Wharf Rat
@@ -412,6 +415,6 @@ function rawKey(s){return String(s).toLowerCase().replace(/&/g,'and').replace(/[
 function canonSong(s){
   s=String(s).replace(/^(e\d?|encore)\s*:\s*/i,'');   // "E: U.S. Blues"
   const k=rawKey(s);
-  return Object.hasOwn(SONG_CANON,k)?SONG_CANON[k]:s;
+  return !s.includes('>')&&Object.hasOwn(SONG_CANON,k)?SONG_CANON[k]:s;   // "X > Jam" is two things
 }
 export {cleanName,canonSong,rawKey};

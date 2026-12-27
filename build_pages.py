@@ -281,7 +281,7 @@ def year_page(y, keys, shows, years, extra=''):
 
 def main():
     shows = json.load(open('shows.json')); keys = sorted(shows); songs = songs_by_date()
-    from build_lore import Lore
+    from build_connections import Connections
     by_year = defaultdict(list)
     for k in keys: by_year[k[:4]].append(k)
     years = sorted(by_year)
@@ -290,9 +290,9 @@ def main():
     for d, ns in sorted(songs.items()):
         if d in shows:
             for n in ns: by_song[n].append(d)
-    lore = Lore(shows, by_song, slug, where)
+    lore = Connections(shows, by_song, slug, where)
     room = lambda k: (lambda r: f'/venue/{r}' if r and len(lore.rooms[r]['dates']) > 1 else '')(lore.room_of.get(k))
-    for d in ('show', 'year', 'song', 'lore', 'venue'):
+    for d in ('show', 'year', 'song', 'connections', 'venue'):
         shutil.rmtree(d, ignore_errors=True); os.makedirs(d)
     for i, k in enumerate(keys):
         with open(f'show/{k}.html', 'w') as f:
@@ -307,24 +307,26 @@ def main():
             f.write(song_page(n, by_song[n], shows, longest.get(n, []), names[i-1], names[(i+1) % len(names)], lore.song_story(n)))
     with open('songs.html', 'w') as f: f.write(songs_page(by_song))
     for i in lore.topics:
-        with open(f'lore/{i}.html', 'w') as f: f.write(lore.topic_page(page, i, SITE))
+        with open(f'connections/{i}.html', 'w') as f: f.write(lore.topic_page(page, i, SITE))
     venues, own = lore.venues_page(page)
     for k in own:
         with open(f'venue/{k}.html', 'w') as f: f.write(lore.venue_page(page, k, SITE))
-    for name, text in (('venues', venues), ('lore', lore.lore_page(page)), ('lore/essays', lore.essays_page(page))):
+    for name, text in (('venues', venues), ('connections', lore.home_page(page)), ('connections/essays', lore.essays_page(page))):
         with open(f'{name}.html', 'w') as f: f.write(text)
     ix = json.load(open('history/index.json'))                  # so the MCP tool can name the page
     for e in ix:
         e.pop('p', None)
         if e['id'] in lore.path: e['p'] = lore.path[e['id']]
     with open('history/index.json', 'w') as f: json.dump(ix, f, ensure_ascii=False, separators=(',', ':'))
-    with open('lore/find.json', 'w') as f: json.dump(lore.find(), f, ensure_ascii=False, separators=(',', ':'))
-    urls = ['/', '/agents', '/data', '/lore', '/lore/essays', '/songs', '/venues'] + [f'/lore/{i}' for i in lore.topics] + [f'/venue/{k}' for k in own] + [f'/year/{y}' for y in years] + [f'/song/{slug(n)}' for n in names] + [f'/show/{k}' for k in keys]
+    lore.write_data(set(own))
+    with open('connections/find.json', 'w') as f: json.dump(lore.find(), f, ensure_ascii=False, separators=(',', ':'))
+    from build_agents import main as agents; agents()
+    urls = ['/', '/agents', '/data', '/connections', '/connections/essays', '/songs', '/venues'] + [f'/connections/{i}' for i in lore.topics] + [f'/venue/{k}' for k in own] + [f'/year/{y}' for y in years] + [f'/song/{slug(n)}' for n in names] + [f'/show/{k}' for k in keys]
     with open('sitemap.xml', 'w') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                 + ''.join(f'  <url><loc>{SITE}{u}</loc></url>\n' for u in urls) + '</urlset>\n')
-    print(f'wrote {len(keys)} show pages, {len(years)} year pages, {len(names)} song pages, {len(lore.topics)} lore pages, {len(own)} venue pages, sitemap with {len(urls)} URLs')
+    print(f'wrote {len(keys)} show pages, {len(years)} year pages, {len(names)} song pages, {len(lore.topics)} connection pages, {len(own)} venue pages, sitemap with {len(urls)} URLs')
 
 if __name__ == '__main__':
     main()

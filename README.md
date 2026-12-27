@@ -19,7 +19,9 @@ Free, no account, no ads.
   track or a whole show as a ZIP.
 - **RANDOM** — feeling lucky? Let it pick a night for you.
 - **Works inside AI chats** — a free public MCP server at `https://dialadead.com/mcp`
-  finds and plays shows. [How to connect](https://dialadead.com/agents).
+  finds and plays shows, and shows how people, songs and venues connect. [How to connect](https://dialadead.com/agents).
+- **[Dead Connections](https://dialadead.com/connections)** — people, songs, rooms, records and
+  stories, each tied to the nights you can play.
 - Installable as a PWA. Neon or black-and-white "purist" theme.
 
 ## Tech

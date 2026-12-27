@@ -30,6 +30,7 @@ https://:branch.gratefuldead.pages.dev/*
 
 # Homepage (and /?date=...): edge 5 min, browsers always revalidate.
 /
+  Link: </.well-known/api-catalog>; rel="api-catalog", </openapi.json>; rel="service-desc", </agents>; rel="service-doc", </llms.txt>; rel="describedby"
   Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=86400
 
 # Historical archive data: changes only when shows.json is rebuilt.
@@ -38,10 +39,13 @@ https://:branch.gratefuldead.pages.dev/*
 /year/*
   Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800
 /song/*
+  Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800
-/lore/*
+/connections/*
+  Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800
 /venue/*
+  Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800
 /shows.json
   Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800
@@ -77,6 +81,20 @@ https://:branch.gratefuldead.pages.dev/*
   Content-Type: application/linkset+json
   Access-Control-Allow-Origin: *
 /openapi.json
+  Access-Control-Allow-Origin: *
+/mcp/server-card
+  Content-Type: application/mcp-server-card+json
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET
+  Access-Control-Allow-Headers: Content-Type, If-None-Match
+  Access-Control-Expose-Headers: ETag
+  Cache-Control: public, max-age=3600
+/.well-known/mcp/*
+  Access-Control-Allow-Origin: *
+/.well-known/ai-catalog.json
+  Content-Type: application/ai-catalog+json
+  Access-Control-Allow-Origin: *
+/.well-known/agent-skills/*
   Access-Control-Allow-Origin: *
 
 # Wiki text for the MCP history tool: open to agents, not a page for Google.

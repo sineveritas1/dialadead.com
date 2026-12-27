@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.dialadead/player",
   "title": "Dial-A-Dead",
-  "description": "Find and play any Grateful Dead show, 1965-1995, right in the chat. Free, no key.",
-  "version": "1.4.0",
+  "description": "Play any Grateful Dead show and trace how songs, people and venues connect. Free, no key.",
+  "version": "1.6.0",
   "websiteUrl": "https://dialadead.com/agents",
   "remotes": [{"type": "streamable-http", "url": "https://dialadead.com/mcp"}]
 }

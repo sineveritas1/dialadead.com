@@ -1,6 +1,6 @@
 # One name per room, for the /venue pages. The tapes spell most of these several ways.
 # Name | City | regex tried on "venue, city" of shows.json | Wikipedia article (optional)
-# First match wins. Rooms not listed here keep their own name. Read by build_lore.py.
+# First match wins. Rooms not listed here keep their own name. Read by build_connections.py.
 Winterland|San Francisco, CA|^winterland|Winterland Ballroom
 Fillmore East|New York, NY|^fillmore east|Fillmore East
 Fillmore West|San Francisco, CA|^fillmore west|Fillmore West

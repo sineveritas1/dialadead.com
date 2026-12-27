@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "grateful-dead",
+      "type": "skill-md",
+      "description": "Find, play and connect Grateful Dead concerts, 1965-1995. Use when someone wants to hear a show, find every version of a song, check a date or venue, or see how people, songs, rooms and records tie together. Free, no key.",
+      "url": "/.well-known/agent-skills/grateful-dead/SKILL.md",
+      "digest": "sha256:2df9d4b9e78d588c1d8bc505d87b63098033add7e59297896fe50f0499aa62e0"
+    }
+  ]
+}

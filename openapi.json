@@ -2,7 +2,7 @@
  "openapi": "3.1.0",
  "info": {
   "title": "Dial-A-Dead open data",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Grateful Dead shows, songs and history. Free, no key. Read-only.",
   "contact": {
    "name": "NeonDeadhead (publisher, https://neondeadhead.com)",
@@ -15,6 +15,54 @@
   }
  ],
  "paths": {
+  "/api/connections": {
+   "get": {
+    "summary": "Dead Connections: the nights, people, songs, venues, records and essays tied to a topic, or what two topics share",
+    "operationId": "deadConnections",
+    "parameters": [
+     {
+      "name": "topic",
+      "in": "query",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "maxLength": 100
+      },
+      "example": "Dark Star"
+     },
+     {
+      "name": "to",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "maxLength": 100
+      },
+      "example": "Winterland"
+     },
+     {
+      "name": "limit",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "integer",
+       "minimum": 1,
+       "maximum": 200,
+       "default": 50
+      },
+      "example": 50
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "404": {
+      "description": "No such topic"
+     }
+    }
+   }
+  },
   "/api/history": {
    "get": {
     "summary": "Search Grateful Dead history: Wikipedia passages with sources, and links to essays",
@@ -137,6 +185,17 @@
       "content": {
        "text/csv": {}
       }
+     }
+    }
+   }
+  },
+  "/connections/find.json": {
+   "get": {
+    "summary": "Every topic, song and venue as [name, page path, kind]. Add .json to a /connections, /song or /venue path for its data",
+    "operationId": "connectionsIndex",
+    "responses": {
+     "200": {
+      "description": "OK"
      }
     }
    }

@@ -1,14 +1,14 @@
 // Search over history/ (built by build_history.py): Wikipedia articles about
 // the Grateful Dead (CC BY-SA), and titles of essays elsewhere to link to. The small index is parsed once; article files load on demand.
 let idx=null;
-const get=async(env,url,p)=>{const r=await env.ASSETS.fetch(new URL(p,url));if(!r.ok) throw new Error(p+' '+r.status);return r.json();};
+export const get=async(env,url,p)=>{const r=await env.ASSETS.fetch(new URL(p,url));if(!r.ok) throw new Error(p+' '+r.status);return r.json();};
 const STOP=new Set('a an and are as at be by did do does for from had has have how in into is it its me of on or s so tell that the their them they this to us was were what when where which who whom why with about grateful dead band history story explain happened get got come came many much there tell more'.split(' '));
 const stem=w=>w.length>4?w.replace(/(?:ing|ed|es|s)$/,''):w;
 export const words=s=>[...new Set(String(s||'').toLowerCase().replace(/[’']/g,'').split(/[^a-z0-9]+/).filter(w=>w&&!STOP.has(w)).map(stem))];
 // The index holds each field's words ready-split (" wall sound "), see words() in build_history.py.
 const has=(s,w)=>s.includes(' '+w+' ');
 const ALSO={die:['died','death'],leave:['left','departure'],born:['birth'],name:['named','warlock']};
-const NICK={pigpen:'Ron "Pigpen" McKernan',bear:'Owsley Stanley',owsley:'Owsley Stanley',jerry:'Jerry Garcia',garcia:'Jerry Garcia',bobby:'Bob Weir',weir:'Bob Weir',phil:'Phil Lesh',lesh:'Phil Lesh',kreutzmann:'Bill Kreutzmann',mickey:'Mickey Hart',brent:'Brent Mydland',vince:'Vince Welnick',winterland:'Winterland Ballroom',tape:'Deadhead',taper:'Deadhead',tap:'Deadhead',trad:'Deadhead',trade:'Deadhead',trader:'Deadhead'};
+export const NICK={pigpen:'Ron "Pigpen" McKernan',bear:'Owsley Stanley',owsley:'Owsley Stanley',jerry:'Jerry Garcia',garcia:'Jerry Garcia',bobby:'Bob Weir',weir:'Bob Weir',phil:'Phil Lesh',lesh:'Phil Lesh',kreutzmann:'Bill Kreutzmann',mickey:'Mickey Hart',brent:'Brent Mydland',vince:'Vince Welnick',winterland:'Winterland Ballroom',tape:'Deadhead',taper:'Deadhead',tap:'Deadhead',trad:'Deadhead',trade:'Deadhead',trader:'Deadhead'};
 export async function searchHistory(env,url,q,topic){
   idx||=get(env,url,'/history/index.json').catch(e=>{idx=null;throw e;});
   const all=await idx, qs=words(q), whole=/^(?:the )?(?:grateful dead|band)$/i.test(String(q).trim())||!qs.length;
@@ -45,7 +45,7 @@ export async function searchHistory(env,url,q,topic){
 }
 // Copyrighted sites: linked, never copied. links.json has titles and addresses only.
 let lk=null;
-const links=(env,url)=>lk||=get(env,url,'/history/links.json').catch(e=>{lk=null;throw e;});
+export const links=(env,url)=>lk||=get(env,url,'/history/links.json').catch(e=>{lk=null;throw e;});
 const pub=l=>({title:l.title,url:l.url,site:l.site});
 export const essaysOn=async(env,url,date)=>(await links(env,url)).filter(l=>l.dates.includes(date)).slice(0,4).map(pub);
 export async function essaysAbout(env,url,q){

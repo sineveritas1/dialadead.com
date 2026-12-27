@@ -87,7 +87,7 @@ def fetch(c):
                     'title': t, 'text': wiki_text(raw), 'rev': int(p.findtext('{*}revision/{*}id')),
                     'box': (re.findall(r'(?i)\{\{\s*infobox[ _]+([a-z ]+)', raw) or [''])[0].strip().lower(),
                     'c': re.findall(r'(?i)\[\[Category:([^\]|]+)', raw),
-                    # what it links to, as [article, words shown], for the cross-links on /lore
+                    # what it links to, as [article, words shown], for the cross-links on /connections
                     'l': list(dict.fromkeys((x[0].strip(), (x[1] or x[0]).strip()) for x in re.findall(r'\[\[([^\]|#:]+)(?:#[^\]|]*)?(?:\|([^\]|]+))?\]\]', raw)))}
             save(c); print(f'  {i + len(want[i:i + 60])}/{len(want)}', flush=True)
         want = [t for t in dict.fromkeys(again) if 'wikipedia|' + t not in c['art']]
@@ -170,7 +170,7 @@ def clean(text):
     return re.sub(r'(== [^\n]+ ==\n)(?=== |\Z)', '', t + '\n').strip()   # headings left empty
 
 def kind(a):
-    """Which shelf of /lore an article goes on."""
+    """Which shelf of /connections an article goes on."""
     b, c, t = a.get('box', ''), ' | '.join(a.get('c', [])).lower(), a['title']
     if re.search(r'\d births|\bdeaths\b|living people', c) and 'album' not in b: return 'person'
     if re.search('venue|stadium|arena|theat', b): return 'place'

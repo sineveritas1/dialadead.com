@@ -1,0 +1,166 @@
+# One name per room, for the /venue pages. The tapes spell most of these several ways.
+# Name | City | regex tried on "venue, city" of shows.json | Wikipedia article (optional)
+# First match wins. Rooms not listed here keep their own name. Read by build_lore.py.
+Winterland|San Francisco, CA|^winterland|Winterland Ballroom
+Fillmore East|New York, NY|^fillmore east|Fillmore East
+Fillmore West|San Francisco, CA|^fillmore west|Fillmore West
+Fillmore Auditorium|San Francisco, CA|fillmore auditorium|The Fillmore
+Carousel Ballroom|San Francisco, CA|^carousel ballroom|
+Avalon Ballroom|San Francisco, CA|^avalon ballroom|Avalon Ballroom
+Warfield Theatre|San Francisco, CA|^warfield theat.*san francisco, ca$|The Warfield
+Family Dog at the Great Highway|San Francisco, CA|family dog at the great|Family Dog Productions
+The Matrix|San Francisco, CA|^the matrix|Matrix (club)
+San Francisco Civic Auditorium|San Francisco, CA|^(san francisco )?civic auditorium, san francisco|Bill Graham Civic Auditorium
+Orpheum Theatre|San Francisco, CA|^orpheum theat.*san francisco|Orpheum Theatre (San Francisco)
+Golden Gate Park|San Francisco, CA|golden gate park|Golden Gate Park
+Great American Music Hall|San Francisco, CA|^great american music|Great American Music Hall
+Henry J. Kaiser Convention Center (Oakland Auditorium)|Oakland, CA|henry j\.? kaiser|oakland auditorium|Henry J. Kaiser Convention Center
+Oakland Coliseum (arena and stadium)|Oakland, CA|coliseum.*oakland, ca$|Oakland Arena
+Cow Palace|Daly City, CA|^cow palace|Cow Palace
+The Spectrum|Philadelphia, PA|spectrum.*philadelphia|Spectrum (arena)
+John F. Kennedy Stadium|Philadelphia, PA|kennedy stadium, philadelphia|John F. Kennedy Stadium
+Electric Factory|Philadelphia, PA|^electric factory|Electric Factory
+Madison Square Garden|New York, NY|^madison square garden|Madison Square Garden
+Felt Forum|New York, NY|^felt forum|
+Radio City Music Hall|New York, NY|^radio city|Radio City Music Hall
+The Palladium (Academy of Music)|New York, NY|^the palladium, n|academy of music|Palladium (New York City)
+Manhattan Center|New York, NY|^manhattan center|Manhattan Center
+Nassau Coliseum|Uniondale, NY|^nassau|Nassau Veterans Memorial Coliseum
+Capitol Theatre|Port Chester, NY|^capitol theat.*port chester|Capitol Theatre (Port Chester, New York)
+Capitol Theatre|Passaic, NJ|^capitol theat.*passaic|Capitol Theatre (Passaic, New Jersey)
+Giants Stadium|East Rutherford, NJ|^giants stadium|Giants Stadium
+Meadowlands Arena (Brendan Byrne)|East Rutherford, NJ|^meadowlands arena|brendan byrne|Meadowlands Arena
+Roosevelt Stadium|Jersey City, NJ|^roosevelt stadium|Roosevelt Stadium
+Stanley Theatre|Jersey City, NJ|^stanley theat.*jersey|Stanley Theatre (Jersey City)
+Boston Garden|Boston, MA|^boston garden|Boston Garden
+Boston Music Hall|Boston, MA|^(boston )?music hall, boston|Boch Center
+Boston Tea Party|Boston, MA|^boston tea party|Boston Tea Party (concert venue)
+The Centrum|Worcester, MA|^the centrum|DCU Center
+Springfield Civic Center|Springfield, MA|^springfield civi|MassMutual Center
+Foxboro Stadium (Sullivan)|Foxboro, MA|foxboro, ma|Foxboro Stadium
+Providence Civic Center|Providence, RI|^providence civic|Amica Mutual Pavilion
+Hartford Civic Center|Hartford, CT|^(hartford )?c[io]v[io]c center, hartford|PeoplesBank Arena
+New Haven Coliseum|New Haven, CT|coliseum, new haven|Veterans Memorial Coliseum (New Haven)
+Cumberland County Civic Center|Portland, ME|^cumberland county civic|Cross Insurance Arena
+Knickerbocker Arena|Albany, NY|^knickerbocker|MVP Arena
+Rochester War Memorial|Rochester, NY|war memorial.*rochester|Rochester Community War Memorial
+Silver Stadium|Rochester, NY|silver stadium|
+Onondaga County War Memorial|Syracuse, NY|^onon[dg]a.*war memorial|Upstate Medical University Arena
+Carrier Dome|Syracuse, NY|^carrier dome|JMA Wireless Dome
+Utica Memorial Auditorium|Utica, NY|^utica memorial|Adirondack Bank Center
+Saratoga Performing Arts Center|Saratoga Springs, NY|^saratoga perf|Saratoga Performing Arts Center
+Rich Stadium|Orchard Park, NY|^rich stadium|Highmark Stadium (New York)
+Barton Hall, Cornell University|Ithaca, NY|^barton hall|Barton Hall
+Watkins Glen|Watkins Glen, NY|watkins glen|Watkins Glen International
+New York State Pavilion|Queens, NY|^ny state pavilion|New York State Pavilion
+Capital Centre|Landover, MD|landover ?, md|Capital Centre (Landover, Maryland)
+RFK Stadium|Washington, DC|^(robert f\. kennedy|rfk) stadium|Robert F. Kennedy Memorial Stadium
+Baltimore Civic Center|Baltimore, MD|^baltimore civic|CFG Bank Arena
+Merriweather Post Pavilion|Columbia, MD|^merriweather|Merriweather Post Pavilion
+Hampton Coliseum|Hampton, VA|coliseum, hampton|Hampton Coliseum
+Richmond Coliseum|Richmond, VA|^richmond coliseum|Richmond Coliseum
+William & Mary Hall|Williamsburg, VA|^william and mary|William & Mary Hall
+The Omni|Atlanta, GA|^the omni, atlanta|Omni Coliseum
+Fox Theatre|Atlanta, GA|^fox theat.*atlanta|Fox Theatre (Atlanta)
+Charlotte Coliseum|Charlotte, NC|^charlotte coliseum|Charlotte Coliseum
+Greensboro Coliseum|Greensboro, NC|^greensboro|Greensboro Coliseum
+Cameron Indoor Stadium|Durham, NC|^cameron indoor|Cameron Indoor Stadium
+Miami Arena|Miami, FL|^miami arena|Miami Arena
+Sportatorium|Pembroke Pines, FL|sportatorium|Hollywood Sportatorium
+Uptown Theatre|Chicago, IL|^up.?town theat.*chicago|Uptown Theatre (Chicago)
+Auditorium Theatre|Chicago, IL|^auditorium theatre, chicago|Auditorium Theatre
+Soldier Field|Chicago, IL|^soldier field|Soldier Field
+UIC Pavilion|Chicago, IL|^uic pavilion|Credit Union 1 Arena
+International Amphitheatre|Chicago, IL|^international amphi|International Amphitheatre
+Electric Theater (Kinetic Playground)|Chicago, IL|^electric theater, chicago|Kinetic Playground
+Rosemont Horizon|Rosemont, IL|^rosemont horizon|Allstate Arena
+Alpine Valley Music Theatre|East Troy, WI|^alpine valley|Alpine Valley Music Theatre
+Dane County Coliseum|Madison, WI|^dane county|Alliant Energy Center
+Milwaukee Auditorium|Milwaukee, WI|^milwaukee auditorium|Miller High Life Theatre
+Deer Creek Music Center|Noblesville, IN|^deer creek|Ruoff Music Center
+Market Square Arena|Indianapolis, IN|^market square|Market Square Arena
+Richfield Coliseum|Richfield, OH|coliseum, richfield|Richfield Coliseum
+Cleveland Music Hall and Public Hall|Cleveland, OH|(music|public) (hall|auditorium), cleveland|Public Auditorium
+Riverfront Arena|Cincinnati, OH|^riverfront arena|Heritage Bank Center
+Buckeye Lake Music Center|Hebron, OH|^buckeye lake|Buckeye Lake Music Center
+Civic Arena|Pittsburgh, PA|civic arena, pittsburgh|Civic Arena (Pittsburgh)
+Stanley Theatre|Pittsburgh, PA|^stanley theat.*pittsburgh|Benedum Center
+Three Rivers Stadium|Pittsburgh, PA|^three rivers|Three Rivers Stadium
+Tower Theatre|Upper Darby, PA|tower theat|Tower Theater (Upper Darby Township, Pennsylvania)
+The Palace of Auburn Hills|Auburn Hills, MI|^the palace, auburn|The Palace of Auburn Hills
+Pine Knob Music Theatre|Clarkston, MI|^pine knob|Pine Knob Music Theatre
+Cobo Arena|Detroit, MI|^cobo|Cobo Arena
+Crisler Arena|Ann Arbor, MI|^crisler|Crisler Center
+Freedom Hall|Louisville, KY|^freedom hall|Freedom Hall
+Kiel Auditorium|St. Louis, MO|^kiel auditorium|Kiel Auditorium
+Fox Theatre|St. Louis, MO|fox theatre, st\. louis|Fox Theatre (St. Louis)
+Riverport Amphitheatre|Maryland Heights, MO|^riverport|Hollywood Casino Amphitheatre (Maryland Heights, Missouri)
+Soldiers and Sailors Memorial Hall|Kansas City, KS|^soldier'?s'? (and|&) sailor|Memorial Hall (Kansas City, Kansas)
+Starlight Theatre|Kansas City, MO|^starlight theat|Starlight Theatre (Kansas City, Missouri)
+St. Paul Civic Center|St. Paul, MN|^st\. paul civic|Saint Paul Civic Center
+Metropolitan Sports Center|Bloomington, MN|^metropolitan sports center|Metropolitan Sports Center
+The Warehouse|New Orleans, LA|^the warehouse|The Warehouse (New Orleans)
+Hofheinz Pavilion|Houston, TX|^hofheinz|Fertitta Center
+The Summit|Houston, TX|^the summit, houston|The Summit (Houston)
+Manor Downs|Austin, TX|^manor downs|Manor Downs
+Red Rocks Amphitheatre|Morrison, CO|^red rocks|Red Rocks Amphitheatre
+McNichols Arena|Denver, CO|^mcnichols|McNichols Sports Arena
+Folsom Field|Boulder, CO|^folsom field|Folsom Field
+Town Park|Telluride, CO|telluride|Telluride, Colorado
+Compton Terrace|Tempe, AZ|^compton terrace|Compton Terrace
+Sam Boyd Silver Bowl|Las Vegas, NV|^sam boyd|Sam Boyd Stadium
+Aladdin Theatre|Las Vegas, NV|^aladdin theat|Theatre for the Performing Arts (Planet Hollywood)
+Delta Center|Salt Lake City, UT|^delta center|Delta Center
+Shoreline Amphitheatre|Mountain View, CA|^shoreline|Shoreline Amphitheatre
+Greek Theatre|Berkeley, CA|^greek theat|Hearst Greek Theatre
+Berkeley Community Theatre|Berkeley, CA|^berkeley community|Berkeley Community Theatre
+Frost Amphitheatre|Stanford, CA|^frost amphi|Frost Amphitheater
+Cal Expo|Sacramento, CA|^cal expo|Cal Expo
+Sacramento Memorial Auditorium|Sacramento, CA|^sacramento memorial|Sacramento Memorial Auditorium
+Ventura County Fairgrounds|Ventura, CA|^ventura county|Ventura County Fair
+Long Beach Arena|Long Beach, CA|^long beach arena|Long Beach Convention and Entertainment Center
+Irvine Meadows|Irvine, CA|^irvine meadows|FivePoint Amphitheatre
+Laguna Seca|Monterey, CA|^laguna seca|WeatherTech Raceway Laguna Seca
+Shrine Auditorium and Exhibition Hall|Los Angeles, CA|^shrine (aud|exh)|Shrine Auditorium
+Los Angeles Sports Arena|Los Angeles, CA|^(los angeles )?sports arena, los angeles|Los Angeles Memorial Sports Arena
+Pauley Pavilion, UCLA|Los Angeles, CA|^pauley pavilion|Pauley Pavilion
+Great Western Forum|Inglewood, CA|forum, inglewood|Kia Forum
+Hollywood Palladium|Hollywood, CA|^hollywood palladium|Hollywood Palladium
+Hollywood Bowl|Hollywood, CA|^hollywood bowl|Hollywood Bowl
+Universal Amphitheatre|Universal City, CA|^universal amphi|Gibson Amphitheatre
+Swing Auditorium|San Bernardino, CA|^swing auditorium|Swing Auditorium
+Golden Hall|San Diego, CA|^golden hall|San Diego Concourse
+San Diego Sports Arena|San Diego, CA|^san diego (international )?sports arena|Pechanga Arena
+Marin Veterans Memorial Auditorium|San Rafael, CA|^marin .*veterans|Marin County Civic Center
+UC Santa Barbara Stadium|Santa Barbara, CA|(campus stadium|^stadium, u\.c santa)|Harder Stadium
+Autzen Stadium|Eugene, OR|^autzen|Autzen Stadium
+McArthur Court|Eugene, OR|^ma?carthur court|McArthur Court
+Hult Center|Eugene, OR|hult center|Hult Center for the Performing Arts
+Oregon Country Fair site|Veneta, OR|veneta, or|Oregon Country Fair
+Portland Memorial Coliseum|Portland, OR|memorial coliseum, portland|Veterans Memorial Coliseum (Portland, Oregon)
+Paramount Theatre|Portland, OR|^paramount theat.*portland|Arlene Schnitzer Concert Hall
+Springer's Inn|Portland, OR|^springer|Springer's Inn
+Crystal Ballroom|Portland, OR|crystal ballroom, portland|Crystal Ballroom (Portland, Oregon)
+Seattle Center Coliseum and Arena|Seattle, WA|^seattle center|Climate Pledge Arena
+Memorial Stadium|Seattle, WA|^memorial stadium, seattle|Memorial Stadium (Seattle)
+Paramount Theatre|Seattle, WA|^paramount northwest|Paramount Theatre (Seattle)
+Max Yasgur's Farm (Woodstock)|Bethel, NY|yasgur|Woodstock
+Rainbow Theatre|London, England|^rainbow theat|Rainbow Theatre
+Lyceum Theatre|London, England|strand lyceum|Lyceum Theatre, London
+Wembley Empire Pool (Wembley Arena)|London, England|^wembley|Wembley Arena
+Alexandra Palace|London, England|^alexandra palace|Alexandra Palace
+Olympia|Paris, France|olympia.*paris|Olympia (Paris)
+Le Zénith|Paris, France|^the zenith|Zénith Paris
+Melkweg|Amsterdam, Netherlands|melk weg|Melkweg
+Concertgebouw|Amsterdam, Netherlands|^concertgebouw|Concertgebouw
+Tivoli Concert Hall|Copenhagen, Denmark|^tivoli|Tivoli Concert Hall
+Olympiahalle|Munich, Germany|^olympia halle|Olympiahalle
+Grugahalle|Essen, Germany|^gruga|Grugahalle
+Sound and Light Theatre, Giza Pyramids|Giza, Egypt|gizah sound|Giza pyramid complex
+Copps Coliseum|Hamilton, Ontario|^copps|FirstOntario Centre
+Kingswood Music Theatre|Maple, Ontario|^kingswood|Kingswood Music Theatre
+Oxford Plains Speedway|Oxford, ME|^oxford plains|Oxford Plains Speedway
+Vancouver PNE Garden Auditorium|Vancouver, BC|p\.n\.e\. garden|
+Bayfront Center|St. Petersburg, FL|^bayfront center|Bayfront Center
+Ace's Studio (rehearsals)|Mill Valley, CA|^ace's|
+Club Front (rehearsals)|San Rafael, CA|club front|front street, san francisco|

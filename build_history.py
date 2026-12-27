@@ -27,7 +27,10 @@ Wall of Sound (Grateful Dead)|Alembic Inc|Deadhead|Shakedown Street|Steal Your F
 Fillmore West|Fillmore East|The Fillmore|Winterland Ballroom|Avalon Ballroom|Carousel Ballroom|Barton Hall|Red Rocks Amphitheatre|Hampton Coliseum|Capitol Theatre (Port Chester, New York)|Oakland Coliseum Arena|Madison Square Garden|Greek Theatre (Berkeley)|Frost Amphitheater|Shoreline Amphitheatre|Alpine Valley Music Theatre|Soldier Field|Matrix (club)|Great American Music Hall
 Woodstock|Monterey International Pop Festival|Altamont Free Concert|Summer Jam at Watkins Glen|Festival Express|Bickershaw Festival|Hollywood Festival|Sunshine Daydream|Fare Thee Well: Celebrating 50 Years of the Grateful Dead
 Jerry Garcia Band|Legion of Mary (band)|Old & In the Way|New Riders of the Purple Sage|Kingfish (band)|Bobby and the Midnites|RatDog|Phil Lesh and Friends|The Other Ones|The Dead (band)|Furthur (band)|Dead & Company
-Wolf (guitar)|Tiger (guitar)|Rosebud (guitar)|Rick Griffin|Stanley Mouse|Alton Kelley|The Deadhead's Taping Compendium|DeadBase'''.replace('\n', '|').split('|')
+Wolf (guitar)|Tiger (guitar)|Rosebud (guitar)|Rick Griffin|Stanley Mouse|Alton Kelley|The Deadhead's Taping Compendium|DeadBase
+Spectrum (arena)|Nassau Veterans Memorial Coliseum|Boston Garden|Omni Coliseum|Henry J. Kaiser Convention Center|Capital Centre (Landover, Maryland)|Cal Expo|Amica Mutual Pavilion|The Warfield|Berkeley Community Theatre|PeoplesBank Arena|Giants Stadium|Meadowlands Arena|Sam Boyd Stadium|Family Dog Productions|Boch Center|Long Beach Convention and Entertainment Center|Uptown Theatre (Chicago)|DCU Center|Ruoff Music Center|MVP Arena|Robert F. Kennedy Memorial Stadium|Charlotte Coliseum|Richfield Coliseum|McNichols Sports Arena|Allstate Arena|Ventura County Fair|Autzen Stadium|FivePoint Amphitheatre|Auditorium Theatre|Veterans Memorial Coliseum (New Haven)|Mesa Amphitheatre|Compton Terrace|Civic Arena (Pittsburgh)|Capitol Theatre (Passaic, New Jersey)|Cross Insurance Arena|The Palace of Auburn Hills|Shrine Auditorium|Kiel Auditorium|Palladium (New York City)|Academy of Music (New York City)|Rochester Community War Memorial|Fox Theatre (Atlanta)|Greensboro Coliseum|Rainbow Theatre|Bill Graham Civic Auditorium|Fox Theatre (St. Louis)|Roosevelt Stadium|CFG Bank Arena|MassMutual Center|Alliant Energy Center|Merriweather Post Pavilion|Hult Center for the Performing Arts|Miami Arena|Pauley Pavilion|Orpheum Theatre (San Francisco)|Radio City Music Hall|Los Angeles Memorial Sports Arena|Memorial Stadium (Seattle)|Stanley Theatre (Jersey City)|Benedum Center|Kinetic Playground|Swing Auditorium|Hollywood Palladium|Paramount Theatre (Seattle)|Memorial Hall (Kansas City, Kansas)|William & Mary Hall|Cameron Indoor Stadium|Freedom Hall|JMA Wireless Dome|Saratoga Performing Arts Center|Richmond Coliseum|WeatherTech Raceway Laguna Seca|Kia Forum|Highmark Stadium (New York)|Buckeye Lake Music Center|Golden Gate Park|Boston Tea Party (concert venue)|The Warehouse (New Orleans)|Manhattan Center|Hofheinz Pavilion|Wembley Arena|Lyceum Theatre, London|Olympia (Paris)|Tivoli Concert Hall|Concertgebouw|Jahrhunderthalle|Giza pyramid complex|Folsom Field|Veneta, Oregon|Oregon Country Fair|Springer's Inn|JFK Stadium|John F. Kennedy Stadium|Three Rivers Stadium|Foxboro Stadium|Telluride, Colorado|Harpur College|Roseland Theater|Electric Factory|Whisky a Go Go|Longshoreman's Hall|California Hall (San Francisco)|Straight Theater|Cow Palace|Pacific Coliseum|Watkins Glen International|Bethel Woods Center for the Arts|Las Vegas Sphere|Sphere (venue)
+Carolyn Garcia|Merl Saunders|David Grisman|Dennis McNally|Blair Jackson|Steve Parish|Sam Cutler|Wavy Gravy|Herb Greene|Jim Marshall (photographer)|David Gans|Gary Lambert|David Nelson (musician)|John Dawson (musician)|Branford Marsalis|Hamza El Din|Vassar Clements|Peter Rowan|Howard Wales|Melvin Seals|Tom Fogerty|Doug Irwin|Rick Turner (luthier)|Ron Wickersham|Bob Matthews (sound engineer)|Phil Garris|Gerrit Graham|Eric Andersen|Jorma Kaukonen|Janis Joplin|Jefferson Airplane|Quicksilver Messenger Service|Big Brother and the Holding Company|The Allman Brothers Band|Bob Dylan and the Grateful Dead 1987 Tour|Neil Young|David Crosby|Ornette Coleman|Baba Olatunji|Zakir Hussain (musician)|Airto Moreira|Flora Purim|Steve Kimock|Rob Barraco|Warren Haynes|John Mayer|Trey Anastasio|Oteil Burbridge|Jay Lane|Phish|Widespread Panic|String Cheese Incident|Bill Walton|Tipper Gore|Al Franken|Bill Kreutzmann|Augustus Owsley Stanley|Timothy Leary|The Electric Kool-Aid Acid Test|Hells Angels|Diggers (theater)|Family Dog|Stewart Brand|The WELL|Electronic Frontier Foundation|Rex Foundation|Seva Foundation|Lithuania men's national basketball team|Cherry Garcia|Tie-dye|Dancing bears|Bootleg recording|Etree|Audience recording|Soundboard recording|Psychedelic rock|San Francisco sound|Psychedelic music|Improvisation|Modulus Guitars|Alembic|Meyer Sound Laboratories|McIntosh Laboratory|Nudie Cohn|Rolling Thunder (person)|Rolling Thunder (Mickey Hart album)|Garcia (album)|Reflections (Jerry Garcia album)|Cats Under the Stars|Run for the Roses (album)|Compliments (album)|Kingfish (album)|Heaven Help the Fool|Diga Rhythm Band|Planet Drum|Hooteroll?|Live at Keystone|Old & In the Way (album)|Jerry Garcia Acoustic Band|Garcia/Grisman|Shady Grove (Jerry Garcia and David Grisman album)|Dick's Picks|Dave's Picks|Road Trips (series)|Dick's Picks Volume 1|Dick's Picks Volume 4|Dick's Picks Volume 8|Dick's Picks Volume 21|Digital Download Series|View from the Vault|Grateful Dead Download Series|Kennedy Center Honors|Rock and Roll Hall of Fame|Deadwood|Skeleton Key: A Dictionary for Deadheads|A Long Strange Trip: The Inside History of the Grateful Dead|Searching for the Sound|Deal: My Three Decades of Drumming, Dreams, and Drugs with the Grateful Dead|The Golden Road (magazine)|Dupree's Diamond News|Unbroken Chain (magazine)
+Unbroken Chain|Johnny B. Goode|Little Red Rooster|Wang Dang Doodle|Spoonful|Smokestack Lightning|Big Boss Man (song)|Me and Bobby McGee|Knockin' on Heaven's Door|All Along the Watchtower|See See Rider|Gimme Some Lovin'|Goin' Down the Road Feeling Bad|New Minglewood Blues|Viola Lee Blues|Minglewood Blues|Peggy-O|Not Fade Away|La Bamba (song)|Hey Jude|Hey Bo Diddley|Who Do You Love? (Bo Diddley song)|Bo Diddley (song)|I'm a King Bee|I'm a Man (Bo Diddley song)|Lucy in the Sky with Diamonds|Tomorrow Never Knows|Rain (Beatles song)|Revolution (Beatles song)|Blackbird (Beatles song)|Dear Prudence|Day Tripper|Why Don't We Do It in the Road?|Get Back|Gloria (Them song)|Louie Louie|Werewolves of London|The Weight|Maggie's Farm|Desolation Row|Ballad of a Thin Man|Stuck Inside of Mobile with the Memphis Blues Again|Just Like Tom Thumb's Blues|Visions of Johanna|She Belongs to Me|Quinn the Eskimo (Mighty Quinn)|Black Muddy River|Ripple (song)|Attics of My Life|It's All Too Much|Let It Be Me (The Everly Brothers song)|Wake Up Little Susie|Hey Pocky A-Way|Midnight Hour|Good Golly, Miss Molly|Devil with a Blue Dress On|Oh Boy! (The Crickets song)|That'll Be the Day|Peggy Sue|Smokestack Lightnin'|It's a Man's Man's Man's World|Hard to Handle|King Bee|Sing Me Back Home|Green, Green Grass of Home|Okie from Muskogee|Silver Threads and Golden Needles|Long Black Veil|Oh Babe, It Ain't No Lie|Cold Rain and Snow|Jack-A-Roe|Take Me to the River (song)|Tell Mama|Walkin' the Dog|Walking Blues|Rollin' and Tumblin'|Katie Mae|Ain't It Crazy|The Rub|C.C. Rider|Nobody's Fault but Mine|Swing Low, Sweet Chariot|Cocaine Blues|Matilda (calypso song)|Take a Step Back|Matilda Mother|Broken Arrow (Robbie Robertson song)|Wicked Messenger|Knock on Wood|Ol' Slew Foot|Slewfoot|Bird Song|Deal (Grateful Dead song)|Loser (Grateful Dead song)|To Lay Me Down|Row Jimmy|Here Comes Sunshine|China Doll (song)|Ship of Fools (Grateful Dead song)|Help on the Way|Slipknot!|Blues for Allah (song)|Fire on the Mountain|Lady with a Fan|Terrapin Station (song)|I Will Take You Home|Just a Little Light|Hell in a Bucket|Tennessee Jed|Ramble On Rose|He's Gone (Grateful Dead song)|Brown-Eyed Women|Greatest Story Ever Told (song)|Looks Like Rain|The Eleven|Viola Lee|New Potato Caboose|Doin' That Rag|Cosmic Charlie|Easy Wind|High Time (Grateful Dead song)|Till the Morning Comes|Operator (Grateful Dead song)'''.replace('\n', '|').split('|')
 
 def load():
     try: return json.load(open(CACHE))
@@ -65,6 +68,8 @@ def titles(c):
         c['titles']['wikipedia'] = list(dict.fromkeys(out + EXTRA)); save(c)
 
 def fetch(c):
+    rooms = [l.rstrip('\n').split('|')[-1] for l in open('venues.txt', encoding='utf-8') if l.strip() and l[0] != '#']
+    c['titles']['wikipedia'] = list(dict.fromkeys(c['titles']['wikipedia'] + [r for r in rooms if r]))
     # Special:Export is Wikipedia's own bulk download: 60 articles a request instead of one.
     import xml.etree.ElementTree as ET
     want = [t for t in c['titles']['wikipedia'] if 'wikipedia|' + t not in c['art']]
@@ -77,9 +82,13 @@ def fetch(c):
             for p in root.findall('{*}page'):
                 t, raw = p.findtext('{*}title'), p.findtext('{*}revision/{*}text') or ''
                 m = re.match(r'(?i)\s*#redirect\s*\[\[([^\]|#]+)', raw)
-                if m: again.append(m[1].strip()); continue
+                if m: c.setdefault('redir', {})[t] = m[1].strip(); again.append(m[1].strip()); continue
                 c['art']['wikipedia|' + t] = None if re.search(r'(?i)\{\{\s*(disambig|hndis|surname)', raw) else {
-                    'title': t, 'text': wiki_text(raw), 'rev': int(p.findtext('{*}revision/{*}id'))}
+                    'title': t, 'text': wiki_text(raw), 'rev': int(p.findtext('{*}revision/{*}id')),
+                    'box': (re.findall(r'(?i)\{\{\s*infobox[ _]+([a-z ]+)', raw) or [''])[0].strip().lower(),
+                    'c': re.findall(r'(?i)\[\[Category:([^\]|]+)', raw),
+                    # what it links to, as [article, words shown], for the cross-links on /lore
+                    'l': list(dict.fromkeys((x[0].strip(), (x[1] or x[0]).strip()) for x in re.findall(r'\[\[([^\]|#:]+)(?:#[^\]|]*)?(?:\|([^\]|]+))?\]\]', raw)))}
             save(c); print(f'  {i + len(want[i:i + 60])}/{len(want)}', flush=True)
         want = [t for t in dict.fromkeys(again) if 'wikipedia|' + t not in c['art']]
 
@@ -117,7 +126,10 @@ def wiki_text(raw):
     t = re.sub(r"\(\s*[;,]?\s*\)|'{2,}|__\w+__", '', t)
     return re.sub(r'[ \t]{2,}', ' ', re.sub(r' +([,.;])', r'\1', t)).strip()
 
-BLOGS = {'Grateful Dead Guide': 'https://deadessays.blogspot.com', 'Lost Live Dead': 'https://lostlivedead.blogspot.com'}
+BLOGS = {'Grateful Dead Guide': 'https://deadessays.blogspot.com', 'Lost Live Dead': 'https://lostlivedead.blogspot.com',
+         'Grateful Dead Sources': 'https://deadsources.blogspot.com', "Jerry Garcia's Middle Finger": 'https://jgmf.blogspot.com',
+         "Jerry Garcia's Brokendown Palaces": 'https://jerrygarciasbrokendownpalaces.blogspot.com',
+         "Hooterollin' Around": 'https://hooterollin.blogspot.com', 'Grateful Dead Listening Guide': 'https://www.deadlistening.com'}
 MON = {m: i + 1 for i, m in enumerate('jan feb mar apr may jun jul aug sep oct nov dec'.split())}
 def dates(t):
     out = []
@@ -136,7 +148,7 @@ def links():
             es = f.get('entry', [])
             for e in es:
                 t = ' '.join(e['title']['$t'].split()); u = next(l['href'] for l in e['link'] if l['rel'] == 'alternate')
-                if t: out.append({'title': t, 'url': u, 'site': name, 'dates': dates(t)})
+                if len(t) > 7 and not re.search(r'(?i)kickstarter|pledges|surveillance society|encyclopedia of jerry garcia music venues', t): out.append({'title': t, 'url': u, 'site': name, 'dates': dates(t)})
             i += len(es); time.sleep(1)
             if not es or i > int(f['openSearch$totalResults']['$t']): break
     return out
@@ -154,7 +166,21 @@ def clean(text):
             if not skip: out.append(f'== {m[2]} ==')
         elif not skip: out.append(line.strip())
     t = re.sub(r'\n{2,}', '\n', '\n'.join(out)).strip()
+    t = re.sub(r'''(?<!\w)("[A-Z][^"\n]{2,40}[a-z]')(?=[.,;)])''', r'\1"', t)          # a quote template that got dropped: "Truckin'.
     return re.sub(r'(== [^\n]+ ==\n)(?=== |\Z)', '', t + '\n').strip()   # headings left empty
+
+def kind(a):
+    """Which shelf of /lore an article goes on."""
+    b, c, t = a.get('box', ''), ' | '.join(a.get('c', [])).lower(), a['title']
+    if re.search(r'\d births|\bdeaths\b|living people', c) and 'album' not in b: return 'person'
+    if re.search('venue|stadium|arena|theat', b): return 'place'
+    if re.search('album|single|song|standard', b) or re.search(r'\bsongs\b|\balbums\b', c):
+        return 'song' if (re.search('song|single|standard', b) or re.search(r'\bsongs\b', c)) and 'album' not in b and '(album)' not in t else 'album'
+    if re.search('venue|stadium|arena|theat|building|nrhp|park|settlement', b) or re.search(r'music venues|sports venues|nightclubs|theatres in|arenas in|stadiums', c): return 'place'
+    if re.search('film|television|book|magazine|newspaper', b) or re.search(r'\bfilms\b|\bbooks\b|magazines|television series|documentar|video albums', c): return 'media'
+    if re.search('festival|concert|event|tour', b) or re.search(r'festivals|concerts|\bevents\b|concert tours|in san francisco', c): return 'event'
+    if re.search('musical|band', b) or re.search(r'musical groups|rock groups|musical quartets|bands', c): return 'band'
+    return 'culture'
 
 def words(s):
     """Search words, space-separated. Same splitting as words() in functions/_history.js; change both.
@@ -165,6 +191,8 @@ def words(s):
 def write(c):
     shutil.rmtree('history', ignore_errors=True); os.makedirs('history')
     index, seen, off = [], set(), []
+    slugof = lambda t: re.sub(r'[^a-z0-9]+', '-', t.lower()).strip('-')[:70]
+    redir = c.get('redir', {}); have = {a['title'] for a in c['art'].values() if a}
     toks = lambda s: re.findall(r'[a-z][a-z0-9]{2,}', s.lower().replace("'", '').replace('\u2019', ''))
     bags = {k: Counter(toks(clean(a['text']))) for k, a in c['art'].items() if a}
     df = Counter(w for b in bags.values() for w in b)
@@ -177,12 +205,13 @@ def write(c):
         if len(text) < 300 or a['title'] in seen: continue
         seen.add(a['title'])
         if not re.search(r'grateful dead|jerry garcia|deadhead', text, re.I): off.append(a['title']); continue
-        slug = re.sub(r'[^a-z0-9]+', '-', a['title'].lower()).strip('-')[:70]
+        slug = slugof(a['title'])
         while any(e['id'] == slug for e in index): slug += '-2'
         meta = {'id': slug, 'title': a['title'], 'source': WIKI['name'], 'license': WIKI['lic'],
                 'url': WIKI['page'] + urllib.parse.quote(a['title'].replace(' ', '_'), safe="/:(),!'&")}
         with open(f'history/{slug}.json', 'w') as f:
-            json.dump({**meta, 'revision': a['rev'], 'changes': 'Plain text; tables, images and reference lists removed.', 'text': text}, f, ensure_ascii=False)
+            json.dump({**meta, 'revision': a['rev'], 'changes': 'Plain text; tables, images and reference lists removed.', 'kind': kind(a), 'aka': [x for x, y in redir.items() if y == a['title']], 'text': text,
+                       'links': {w: slugof(t2) for t, w in a.get('l', []) for t2 in [redir.get(t[:1].upper() + t[1:], t[:1].upper() + t[1:])] if t2 in have and w in text}}, f, ensure_ascii=False)
         intro = text.split('\n==')[0].replace('\n', ' ')
         name = re.sub(r'\(.*?\)', '', a['title'])
         index.append({'id': slug, 'title': a['title'], 'chars': len(text), 't': words(name),

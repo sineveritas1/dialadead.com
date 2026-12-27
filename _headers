@@ -39,6 +39,10 @@ https://:branch.gratefuldead.pages.dev/*
   Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800
 /song/*
   Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800
+/lore/*
+  Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800
+/venue/*
+  Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800
 /shows.json
   Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800
 /longest.json

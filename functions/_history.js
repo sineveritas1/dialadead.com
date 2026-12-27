@@ -40,7 +40,7 @@ export async function searchHistory(env,url,q,topic){
     for(const p of [...ps].sort((x,y)=>y.s-x.s||x.k-y.k)){if(p.l.length>left){if(!keep.length) keep.push({...p,l:p.l.slice(0,left)+'…'});continue;}keep.push(p);left-=p.l.length;if(left<200) break;}
     keep.sort((x,y)=>x.k-y.k); let last='';
     const text=keep.map(p=>{const h=p.head&&p.head!==last?`[${p.head}] `:'';last=p.head;return h+p.l;}).join('\n');
-    return {title:a.title,text,source:a.source,url:a.url,license:a.license,excerpt:text.length<a.text.length};
+    return {title:a.title,...(e.p?{page:'https://dialadead.com'+e.p}:{}),text,source:a.source,url:a.url,license:a.license,excerpt:text.length<a.text.length};
   }))).filter(Boolean);
 }
 // Copyrighted sites: linked, never copied. links.json has titles and addresses only.

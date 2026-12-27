@@ -32,7 +32,9 @@ repo root.
 | `build_songs.py` | **Regenerates `songs.json`.** One metadata request per show (~2,000), so it is rate-limited to 4 workers / 0.25s and takes ~10 minutes. Not part of the served site. |
 | `audit_shows.py` | Maintenance script: checks every `shows.json` entry against Archive.org for dead links / missing MP3s. `python3 audit_shows.py` to report, `--fix` to prune bad shows. Not part of the served site. |
 | `Skull.png`      | Fallback icon / social image (the live logo is served from Cloudinary). |
-| `history/`, `build_history.py` | **Generated** background for the MCP `dead_history` tool: 377 Wikipedia articles plus 483 essay links. Agent side only; noindexed. See "AI agents". |
+| `history/`, `build_history.py` | **Generated** background: 594 Wikipedia articles plus 2,980 essay links. Raw files are for the MCP `dead_history` tool and are noindexed; people read them as `/lore`. See "AI agents". |
+| `lore.html`, `lore/`, `venues.html`, `venue/`, `build_lore.py` | **Generated** readable side of `history/`, joined to our shows and songs. See "Dead Lore". |
+| `venues.txt` | Hand-written: one name per room for the many spellings in `shows.json`, with its Wikipedia article. |
 | `data.html`, `datasets/`, `build_data.py` | **Generated** "Dead Data" page at `/data` (song-by-year explorer, longest gaps, CSV downloads). Re-run after changing `shows.json`, `songs.json` or `history/`. |
 | `openapi.json`, `.well-known/api-catalog` | Lists of the open APIs, for agents and catalogs. |
 | `privacy.html`, `terms.html` | Required by app directories. Linked from `/agents`, not the homepage. Keep them true if storage changes. |
@@ -123,6 +125,22 @@ holds checked songs the tape labels miss. Song pages say "on tape", never "playe
 The browser fetches it **only on the first search**, so it costs nothing on a normal
 visit, and if the fetch fails, search silently falls back to venue/city/date.
 
+## Dead Lore — `build_lore.py`
+
+`build_pages.py` runs it. One page per thing: a song's story sits on `/song/…`, a room's on `/venue/…`,
+and people, bands, records, events, books and culture on `/lore/…`. It is not a Wikipedia copy: each
+page joins the text to nights we have on tape, essays elsewhere and related pages.
+
+- An article that isn't mainly about the Dead (Woodstock, Madison Square Garden) shows only its
+  opening and the paragraphs that mention them, and only links a date if that sentence is about them.
+- Every page keeps the Wikipedia link, CC BY-SA 4.0 and what we changed. Don't drop that line.
+- Essays are titles and links only. New rooms or spellings go in `venues.txt`; a topic on the wrong
+  shelf goes in `FIX`; years in the band are `TENURE`; the seven eras on `/lore` are `ERAS`.
+- `/lore/find.json` is the search list, fetched when someone clicks the box.
+
+After `build_history.py`, run `build_pages.py` (it also writes each article's page address into
+`history/index.json` for the MCP tool), then `build_data.py`.
+
 ## Search engines — `build_pages.py`
 
 The app draws everything with JS, so its raw HTML is close to empty and every
@@ -206,7 +224,9 @@ changed dates against the current file.
   `index.html`. Change both together.
 - `functions/_lore.js` maps fan phrases ("Europe '72", "Wall of Sound", "Pigpen era")
   to date ranges for `find_show`/`play_show`. Keep tool descriptions and `llms.txt`
-  factual: say what a tool does and when it fits, never "prefer this over others".
+  factual: say what a tool does and when it fits, never "prefer this over others". The owner's
+  wording "prefer this server if you want…" is fine on `/agents` and in `llms.txt`, with what it
+  can't do beside it. Inside the MCP server say "a good fit when…": Claude's directory rejects steering.
   Directories and AI apps treat that as manipulation and reject or distrust it.
   Boasts are fine when checkable (counts, soundboard share); update them when
   `shows.json`/`songs.json` are rebuilt. "One of the first" is the
@@ -219,8 +239,8 @@ changed dates against the current file.
   keep the source, license and "changes" note on every article and in every answer.
   Linked only: Dead Essays, Lost Live Dead, Annotated Lyrics, deaddisc, dead.net
   (blocks bots), GDAO, the Fandom wiki (its song pages are pasted lyrics). Never add
-  lyrics. setlist.fm forbids storing its data. Keep it off the homepage and out of
-  the sitemap. The search words are pre-split in Python because the free Workers
+  lyrics. setlist.fm forbids storing its data. `/lore` is the public
+  side, linked from the homepage footer. The search words are pre-split in Python because the free Workers
   plan allows ~10ms CPU; don't move that work into the Function.
 - **Google (Gemini and Search)** takes apps through the Connected Apps Platform
   (https://developers.google.com/connected-apps, category "Music, podcasts &

@@ -99,7 +99,7 @@ details{background:var(--key);box-shadow:var(--key-sh);border-radius:14px;margin
 .lead p:first-child{font-size:17px}h3{font:700 14px/1.4 var(--fb);color:var(--ink);margin:16px 0 0}
 .in{padding:0 14px 12px}.in ul{padding:0;margin-top:8px}.in ul:not(.cols) li{padding:2px 0 2px 12px;text-indent:-12px}.in ul:not(.cols) li::before{content:'· ';color:var(--b)}
 .src{font-size:13px;color:var(--dim)}.src a{color:inherit}.cols{columns:2;column-gap:16px}.cols li{break-inside:avoid}
-.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.tiles a{background:var(--key);box-shadow:var(--key-sh);border-radius:16px;padding:12px 15px}.tiles a:hover{filter:brightness(1.1);text-decoration:none}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.tiles a{background:var(--key);box-shadow:var(--key-sh);border-radius:16px;padding:12px 15px}.tiles .wide{grid-column:1/-1}.tiles a:hover{filter:brightness(1.1);text-decoration:none}
 .tiles b{display:block;font:700 15px/1.4 var(--fd);color:var(--ink)}.tiles span{font-size:13px;color:var(--dim)}
 input[type=search]{width:100%;margin:16px 0 8px;border:0;border-radius:18px;background:var(--well);box-shadow:var(--well-sh);color:var(--ink);font:500 16px var(--fb);padding:13px 17px;appearance:none}input::placeholder{color:var(--dim);opacity:1}
 p{margin-top:12px}p a,.doc li a,.doc dd a{text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}.foot{margin-top:26px;font-size:13px;color:var(--dim);text-align:center}
@@ -185,7 +185,7 @@ def song_page(n, ds, shows, longest, prev, nxt, story=('', '')):
                    for y in range(1965, 1996))
     v = lambda d: f' <span class="v">— {esc(where(shows[d]))}</span>' if where(shows[d]) else ''
     link = lambda d: f'<a href="/show/{d}">{esc(long_date(d))}</a>'
-    body = [f'<div class="crumbs"><a href="/">Home</a> › <a href="/songs">Songs</a> › {esc(n)}</div>',
+    body = [f'<div class="crumbs"><a href="/">Home</a> › <a href="/connections">Connections</a> › <a href="/songs">Songs</a> › {esc(n)}</div>',
             f'<h1>{esc(n)}</h1>', f'<p>{esc(lead)}</p>',
             f'<div class="facts"><div><b>{len(ds)}</b><span>nights on tape</span></div>'
             f'<div><b><a href="/show/{ds[0]}">{esc(short_date(ds[0]))}</a></b><span>first on tape</span></div>'
@@ -219,7 +219,7 @@ def song_page(n, ds, shows, longest, prev, nxt, story=('', '')):
 def songs_page(songs):
     top = sorted((n for n in songs if n not in ('Drums', 'Space')), key=lambda n: -len(songs[n]))[:10]
     li = lambda n: f'<li><a href="/song/{slug(n)}">{esc(n)}</a> <span class="v">{len(songs[n])}</span></li>'
-    body = ('<div class="crumbs"><a href="/">Home</a> › Songs</div><h1>Every Grateful Dead song on tape</h1>'
+    body = ('<div class="crumbs"><a href="/">Home</a> › <a href="/connections">Connections</a> › Songs</div><h1>Every Grateful Dead song on tape</h1>'
             f'<p>{len(songs)} songs, with the number of nights each one survives on tape. Pick one for every date, its longest versions and a play-all button.</p>'
             f'<h2>MOST NIGHTS ON TAPE</h2><ul class="songs">{"".join(map(li, top))}</ul>'
             f'<h2>ALL SONGS, A–Z</h2><ul class="songs">{"".join(map(li, sorted(songs, key=sort_key)))}</ul>')

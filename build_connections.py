@@ -291,7 +291,7 @@ class Connections:
         r = self.rooms[k]; ds = r['dates']; i = self.room_art.get(k); w = f'{r["name"]}, {r["city"]}' if r['city'] else r['name']
         by = defaultdict(list)
         for d in ds: by[d[:4]].append(d)
-        body = [f'<div class="crumbs"><a href="/">Home</a> › <a href="/venues">Venues</a> › {esc(r["name"])}</div>', f'<h1>{esc(r["name"])}</h1>', f'<div class="where">{esc(r["city"])}</div>',
+        body = [f'<div class="crumbs"><a href="/">Home</a> › <a href="/connections">Connections</a> › <a href="/venues">Venues</a> › {esc(r["name"])}</div>', f'<h1>{esc(r["name"])}</h1>', f'<div class="where">{esc(r["city"])}</div>',
                 f'<div class="facts"><div><b>{len(ds)}</b><span>nights on tape</span></div><div><b><a href="/show/{ds[0]}">{ds[0][:4]}</a></b><span>first on tape</span></div><div><b><a href="/show/{ds[-1]}">{ds[-1][:4]}</a></b><span>last on tape</span></div></div>']
         cut = False
         if i: lead, folds, cut = self.story(i, True); body.append(f'<h2>THE ROOM</h2>{lead}{folds}')
@@ -358,7 +358,7 @@ class Connections:
         body = ['<div class="crumbs"><a href="/">Home</a> › Connections</div><h1>Dead Connections</h1>',
                 f'<p>See how the people, songs, rooms, records and stories tie together. Any date we have a tape for is a link you can play.</p>',
                 '<input id="q" type="search" placeholder="Find a person, song, room or record" aria-label="Search Dead Connections" autocomplete="off"><ul class="shows" id="r" hidden></ul>',
-                f'<div class="tiles"><a href="/songs"><b>Songs</b><span>{len(self.songs)} songs, {n_song} with their story</span></a><a href="/venues"><b>Venues</b><span>{len(self.rooms)} rooms, every night</span></a>'
+                f'<div class="tiles"><a class="wide" href="/agents"><b>AI Agents</b><span>Connect your AI, free. It can play shows and search all of this</span></a><a href="/songs"><b>Songs</b><span>{len(self.songs)} songs, {n_song} with their story</span></a><a href="/venues"><b>Venues</b><span>{len(self.rooms)} rooms, every night</span></a>'
                 f'<a href="/connections/essays"><b>Essays</b><span>{len(self.essays):,} articles to read</span></a><a href="/data"><b>Data</b><span>Counts, gaps, downloads</span></a></div>',
                 self.chips([i for i in START if i in self.art], 'START HERE'), '<h2>THE THIRTY YEARS</h2>']
         for yrs, name, a, b, text, ids in ERAS:

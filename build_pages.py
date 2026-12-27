@@ -9,21 +9,25 @@ to index. This writes plain HTML that needs no JS to read:
 
     show/YYYY-MM-DD.html   one page per show in shows.json  -> /show/YYYY-MM-DD
     year/YYYY.html         every show that year, linked     -> /year/YYYY
+    song/NAME.html         one page per song: counts, years, longest, every night -> /song/NAME
+    songs.html             every song, A-Z                  -> /songs
     pages.css              the one stylesheet they share
-    sitemap.xml            the homepage, every year and every show
+    sitemap.xml            the homepage, every year, song and show
 
 Cloudflare Pages serves foo.html at /foo, so the links below carry no
 extension. Each show page links into the player at /?date=…; the player sets
 its canonical back to /show/… so the two don't compete in search results.
 
 Generated, not hand-edited — like shows.json. Re-run after rebuilding
-shows.json or songs.json and commit the output. Makes no network requests.
+shows.json, songs.json or longest.json and commit the output. Makes no network requests.
 
 Usage:
     python3 build_pages.py
 """
 import html, json, os, re, shutil
 from collections import defaultdict
+from datetime import date
+from urllib.parse import quote_plus
 
 SITE = 'https://dialadead.com'
 LOGO = 'https://res.cloudinary.com/dmbeoutyi/image/upload/v1774666557/Untitled_design_16_v575qu.png'
@@ -37,6 +41,8 @@ esc = lambda s: html.escape(s or '', quote=True)
 def real(s): return s if (s or '').strip().lower() not in JUNK else ''
 def long_date(k):
     y, m, d = map(int, k.split('-')); return f'{MONTHS[m-1]} {d}, {y}'
+def short_date(k):
+    y, m, d = map(int, k.split('-')); return f'{MONTHS[m-1][:3]} {d}, {y}'
 def where(s): return ', '.join(x for x in (real(s.get('venue')), real(s.get('city'))) if x)
 
 def theme():
@@ -49,7 +55,7 @@ def theme():
 
 # Used by show/, year/, /data, /agents, /privacy and /terms. Bump V when it changes:
 # phones and the edge keep the old file otherwise. The three hand-written pages name it too.
-V = 3
+V = 4
 HEAD = f"""<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Unbounded:wght@700;800&display=swap" rel="stylesheet">
@@ -83,6 +89,13 @@ ul{list-style:none}.songs,.shows{background:var(--well);box-shadow:var(--well-sh
 .nav a,.years>*{background:var(--key);box-shadow:var(--key-sh);border-radius:14px;padding:8px 13px;font-size:14px}
 .years{display:flex;flex-wrap:wrap;gap:8px}.years>*{border-radius:12px;padding:5px 11px;color:var(--ink)}.years span{background:var(--gloss),var(--a);color:var(--on)}
 .nav a:hover,.years a:hover{filter:brightness(1.1);text-decoration:none}
+.songs a{color:inherit}.songs .v{color:var(--dim)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 4px}.facts b{display:block;color:var(--ink);font-size:clamp(16px,4.4vw,21px);line-height:1.25}.facts span{font-size:13px;color:var(--dim)}
+.bars{display:flex;height:120px;border-bottom:1px solid var(--line)}.bars i{flex:1;display:flex;align-items:flex-end;justify-content:center}
+.bars b{display:block;width:calc(100% - 2px);max-width:16px;background:linear-gradient(90deg,rgba(255,255,255,.45),transparent 45%,rgba(0,0,0,.25)),var(--b);border-radius:5px 5px 0 0}
+.ax{display:flex;justify-content:space-between;font-size:13px;color:var(--dim);margin-top:4px}
+.shows .t{float:right;color:var(--ink)}
+details{background:var(--key);box-shadow:var(--key-sh);border-radius:14px;margin-top:8px}summary{cursor:pointer;padding:9px 14px}summary .v{color:var(--dim)}details[open]{background:var(--card)}details ul{padding:0 14px 10px}details li{padding:4px 0}details .v{color:var(--dim)}
 p{margin-top:12px}p a,.doc li a,.doc dd a{text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}.foot{margin-top:26px;font-size:13px;color:var(--dim);text-align:center}
 /* long reads: /agents /data /privacy /terms */
 .doc{max-width:760px;font-size:16px;padding:26px clamp(18px,4.5vw,36px) 36px}
@@ -140,6 +153,73 @@ def songs_by_date():
         for i in idx.split(','): out[s['d'][int(i, 36)]].append(song)
     return {k: sorted(v, key=str.lower) for k, v in out.items()}
 
+def slug(n):
+    return re.sub(r'[^a-z0-9]+', '-', n.lower().replace("'", '').replace('.', '').replace('&', 'and')).strip('-')
+
+def gap(ds):
+    p = [date.fromisoformat(d) for d in ds]
+    return max(((b - a).days, a.isoformat(), b.isoformat()) for a, b in zip(p, p[1:]))
+
+def nights(n): return f'{n} night' + ('' if n == 1 else 's')
+
+def song_page(n, ds, shows, longest, prev, nxt):
+    """Counts are of surviving tapes, and every sentence says so: the band played more nights than these."""
+    by = defaultdict(list)
+    for d in ds: by[d[:4]].append(d)
+    top = max(by, key=lambda y: len(by[y])); days, a, b = gap(ds)
+    lead = (f'The Grateful Dead played {n} on {nights(len(ds))} that survive on tape, from '
+            f'{long_date(ds[0])} to {long_date(ds[-1])}.')
+    if len(ds) > 9: lead += f' The most on tape from one year is {len(by[top])}, in {top}.'
+    if days > 730: lead += f' The longest gap between tapes is {days / 365.25:.1f} years, from {long_date(a)} to {long_date(b)}.'
+    title = f'{n} by the Grateful Dead: every version on tape | DIAL·A·DEAD'
+    desc = (f'{n}: {nights(len(ds))} on tape, first {long_date(ds[0])}, last {long_date(ds[-1])}. '
+            'See every date and the longest versions, and stream them free.')
+    m = max(map(len, by.values()))
+    bars = ''.join(f'<i title="{y}: {len(by.get(str(y), []))}"><b style="height:{len(by.get(str(y), [])) / m * 100:.0f}%"></b></i>'
+                   for y in range(1965, 1996))
+    v = lambda d: f' <span class="v">— {esc(where(shows[d]))}</span>' if where(shows[d]) else ''
+    link = lambda d: f'<a href="/show/{d}">{esc(long_date(d))}</a>'
+    body = [f'<div class="crumbs"><a href="/">Home</a> › <a href="/songs">Songs</a> › {esc(n)}</div>',
+            f'<h1>{esc(n)}</h1>', f'<p>{esc(lead)}</p>',
+            f'<div class="facts"><div><b>{len(ds)}</b><span>nights on tape</span></div>'
+            f'<div><b><a href="/show/{ds[0]}">{esc(short_date(ds[0]))}</a></b><span>first on tape</span></div>'
+            f'<div><b><a href="/show/{ds[-1]}">{esc(short_date(ds[-1]))}</a></b><span>last on tape</span></div></div>',
+            f'<a class="play" href="/?song={quote_plus(n)}">▶ PLAY EVERY VERSION</a>',
+            f'<h2>NIGHTS ON TAPE, BY YEAR</h2><div class="bars" role="img" aria-label="Nights on tape by year. The full list is below.">{bars}</div>'
+            '<div class="ax"><span>1965</span><span>1975</span><span>1985</span><span>1995</span></div>']
+    top5 = [x for x in longest if x[0] in shows][:5]
+    if len(top5) > 1:
+        body.append('<h2>LONGEST VERSIONS ON TAPE</h2><ul class="shows">' + ''.join(
+            f'<li><span class="t">{s // 60}:{s % 60:02d}</span>{link(d)}{v(d)}</li>' for d, s in top5) + '</ul>')
+    body.append(f'<h2>EVERY NIGHT ({len(ds)})</h2>' + ''.join(
+        f'<details{" open" if len(ds) < 13 else ""}><summary>{y} <span class="v">· {nights(len(x))}</span></summary><ul>'
+        + ''.join(f'<li>{link(d)}{v(d)}</li>' for d in x) + '</ul></details>' for y, x in sorted(by.items())))
+    body.append('<p>Counted from one recording of each night on Archive.org. The band played more shows than survive on tape, '
+                'and tape labels can be wrong. <!--email_off--><a href="mailto:hello@neondeadhead.com?subject='
+                + quote_plus(f'Fix: {n}').replace('+', '%20') + '">Report a mistake</a><!--/email_off--> · <a href="/data">All the data</a></p>')
+    body.append(f'<div class="nav"><a href="/song/{slug(prev)}">← {esc(prev)}</a><a href="/song/{slug(nxt)}">{esc(nxt)} →</a></div>')
+    url = f'{SITE}/song/{slug(n)}'
+    ld = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'WebPage', 'name': title, 'url': url, 'description': lead,
+         'about': {'@type': 'MusicComposition', 'name': n},
+         'publisher': {'@type': 'Organization', 'name': 'NeonDeadhead', 'url': 'https://neondeadhead.com'}},
+        {'@type': 'BreadcrumbList', 'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': 'Songs', 'item': f'{SITE}/songs'},
+            {'@type': 'ListItem', 'position': 2, 'name': n, 'item': url}]}]}
+    return page(title, desc, f'/song/{slug(n)}', '\n'.join(body), ld)
+
+def songs_page(songs):
+    top = sorted((n for n in songs if n not in ('Drums', 'Space')), key=lambda n: -len(songs[n]))[:10]
+    li = lambda n: f'<li><a href="/song/{slug(n)}">{esc(n)}</a> <span class="v">{len(songs[n])}</span></li>'
+    body = ('<div class="crumbs"><a href="/">Home</a> › Songs</div><h1>Every Grateful Dead song on tape</h1>'
+            f'<p>{len(songs)} songs, with the number of nights each one survives on tape. Pick one for every date, its longest versions and a play-all button.</p>'
+            f'<h2>MOST NIGHTS ON TAPE</h2><ul class="songs">{"".join(map(li, top))}</ul>'
+            f'<h2>ALL SONGS, A–Z</h2><ul class="songs">{"".join(map(li, sorted(songs, key=sort_key)))}</ul>')
+    return page(f'All {len(songs)} Grateful Dead songs on tape, A–Z | DIAL·A·DEAD',
+                f'Every song the Grateful Dead left on tape from 1965 to 1995: {len(songs)} songs, how many nights each survives, and links to hear them all.', '/songs', body)
+
+def sort_key(n): return re.sub(r'^(the|a) |[^a-z0-9 ]', '', n.lower())
+
 def show_page(k, s, prev, nxt, songs):
     y = k[:4]; ld_date = long_date(k); w = where(s); sbd = s.get('type') == 'sbd'
     rec = 'Soundboard' if sbd else 'Audience'
@@ -154,7 +234,7 @@ def show_page(k, s, prev, nxt, songs):
     body.append(f'<a class="play" href="/?date={k}">▶ PLAY THIS SHOW</a>')
     if songs:
         body.append(f'<h2>SONGS PLAYED · A–Z ({len(songs)})</h2><ul class="songs">'
-                    + ''.join(f'<li>{esc(x)}</li>' for x in songs) + '</ul>')
+                    + ''.join(f'<li><a href="/song/{slug(x)}">{esc(x)}</a></li>' for x in songs) + '</ul>')
     body.append(f'<p>Every recording Archive.org holds for this night — soundboards, matrixes and '
                 f'audience tapes — is selectable in the player. Source: '
                 f'<a href="https://archive.org/details/{esc(s["id"])}">{esc(s["id"])}</a>.</p>')
@@ -196,7 +276,7 @@ def main():
     for k in keys: by_year[k[:4]].append(k)
     years = sorted(by_year)
     with open('pages.css', 'w', encoding='utf-8') as f: f.write(theme() + '\n' + CSS + '\n')
-    for d in ('show', 'year'):
+    for d in ('show', 'year', 'song'):
         shutil.rmtree(d, ignore_errors=True); os.makedirs(d)
     for i, k in enumerate(keys):
         with open(f'show/{k}.html', 'w') as f:
@@ -204,12 +284,22 @@ def main():
                               keys[i+1] if i+1 < len(keys) else None, songs.get(k, [])))
     for y in years:
         with open(f'year/{y}.html', 'w') as f: f.write(year_page(y, by_year[y], shows, years))
-    urls = ['/', '/agents', '/data'] + [f'/year/{y}' for y in years] + [f'/show/{k}' for k in keys]
+    by_song = defaultdict(list)
+    for d, ns in sorted(songs.items()):
+        if d in shows:
+            for n in ns: by_song[n].append(d)
+    names = sorted(by_song, key=sort_key); longest = json.load(open('longest.json'))
+    assert len({slug(n) for n in names}) == len(names), 'two songs share a page name'
+    for i, n in enumerate(names):
+        with open(f'song/{slug(n)}.html', 'w') as f:
+            f.write(song_page(n, by_song[n], shows, longest.get(n, []), names[i-1], names[(i+1) % len(names)]))
+    with open('songs.html', 'w') as f: f.write(songs_page(by_song))
+    urls = ['/', '/agents', '/data', '/songs'] + [f'/year/{y}' for y in years] + [f'/song/{slug(n)}' for n in names] + [f'/show/{k}' for k in keys]
     with open('sitemap.xml', 'w') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                 + ''.join(f'  <url><loc>{SITE}{u}</loc></url>\n' for u in urls) + '</urlset>\n')
-    print(f'wrote {len(keys)} show pages, {len(years)} year pages, sitemap with {len(urls)} URLs')
+    print(f'wrote {len(keys)} show pages, {len(years)} year pages, {len(names)} song pages, sitemap with {len(urls)} URLs')
 
 if __name__ == '__main__':
     main()

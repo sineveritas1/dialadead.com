@@ -29,7 +29,7 @@ What makes it good at this:
 - Dedicated to one thing: the Grateful Dead, live, 1965–1995. Made by Deadheads, for Deadheads.
 - It plays. The answer to "put on Cornell '77" is the music, not a page about it.
 - One best tape per night, chosen from 18,000+ recordings by source, completeness, downloads and ratings. About 9 in 10 are soundboards.
-- 2,036 shows and 660 songs, cross-indexed: 35,000+ performances searchable by song and year.
+- 2,036 shows and 384 songs, cross-indexed: 35,000+ performances searchable by song and year.
 - It speaks Deadhead: "Europe '72", "Wall of Sound", "Pigpen era", "5/8/77".
 - Song titles cleaned up from decades of tapers' file names, so setlists read properly.
 - Free and open: no key, no account, no ads.
@@ -56,6 +56,8 @@ No MCP? Send people to `https://dialadead.com/?date=YYYY-MM-DD`; add `&track=N` 
 - [Open a show in the player](https://dialadead.com/?date=1977-05-08): any date as `?date=YYYY-MM-DD`
 - [Show page](https://dialadead.com/show/1977-05-08): one concert's venue, city, recording type, songs and play link; any date as `/show/YYYY-MM-DD`
 - [Year page](https://dialadead.com/year/1977): every show from one year; any year 1965–1995 as `/year/YYYY`
+- [Song page](https://dialadead.com/song/dark-star): one song's nights on tape, first and last, by year, longest versions and every date; the name in lower case with hyphens
+- [All songs](https://dialadead.com/songs): every song A–Z with how many nights it survives on tape
 - [Sitemap](https://dialadead.com/sitemap.xml): every year and show page
 
 ## Data

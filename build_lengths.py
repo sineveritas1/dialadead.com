@@ -69,7 +69,7 @@ def lengths(c):
             n = B.clean_name(title)
             # One song per track only: "Dark Star > St. Stephen" says nothing about either.
             k = known.get(B._norm(n))
-            if '>' in n or not k or not 60 < s < MAX or k in NOT_SONGS: continue
+            if '>' in n or not k or B.not_theirs(k, d[:10]) or not 60 < s < MAX or k in NOT_SONGS: continue
             best[k][d] = max(s, best[k].get(d, 0))
     return best
 

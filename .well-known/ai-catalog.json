@@ -1,0 +1,10 @@
+{
+  "specVersion": "1.0",
+  "entries": [
+    {
+      "identifier": "urn:air:dialadead.com:mcp:player",
+      "type": "application/mcp-server-card+json",
+      "url": "https://dialadead.com/mcp/server-card"
+    }
+  ]
+}

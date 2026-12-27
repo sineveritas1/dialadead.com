@@ -104,6 +104,7 @@ details table{{width:200px}}
 <body>
 <main class="machine doc">
 <a class="brand" href="/"><img src="{BRAND}" alt="" width="36" height="36">DIAL·A·DEAD</a>
+<div class="crumbs"><a href="/">Home</a> › <a href="/connections">Connections</a> › Data</div>
 <h1>Every song had a life. Look one up.</h1>
 <p>Pick a song to see the years it was played, when it vanished and when it came back. Counted from {len(shows):,} nights on tape.</p>
 

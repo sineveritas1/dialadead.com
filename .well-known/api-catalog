@@ -26,6 +26,12 @@
      "href": "https://dialadead.com/agents",
      "type": "text/html"
     }
+   ],
+   "service-desc": [
+    {
+     "href": "https://dialadead.com/mcp/server-card",
+     "type": "application/mcp-server-card+json"
+    }
    ]
   }
  ]

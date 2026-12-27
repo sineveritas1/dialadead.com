@@ -6056,12 +6056,6 @@
     "city": "Denver, CO",
     "type": "aud"
   },
-  "1981-08-06": {
-    "id": "gd1981-08-06.148439.sbd.clugston.remaster32019.flac16",
-    "venue": "McArthur Court, University Of Oregon",
-    "city": "Eugene, OR",
-    "type": "sbd"
-  },
   "1981-08-12": {
     "id": "gd81-08-12.sbd.munder.10548.sbeok.shnf",
     "venue": "Salt Palace",
@@ -7849,7 +7843,7 @@
     "type": "sbd"
   },
   "1985-11-01": {
-    "id": "gd1985-11-01.dts.haugh.34558.sbeok.flac16",
+    "id": "gd85-11-01.sbd.mccloskey.379.sbeok.shnf",
     "venue": "Richmond Coliseum",
     "city": "Richmond, VA",
     "type": "sbd"

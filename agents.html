@@ -15,12 +15,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Unbounded:wght@700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/pages.css?v=4">
+<link rel="stylesheet" href="/pages.css?v=5">
 <script>try{if(localStorage.puristMode)document.documentElement.className='purist'}catch(e){}</script>
 </head>
 <body>
 <main class="machine doc">
 <a class="brand" href="/"><img src="https://res.cloudinary.com/dmbeoutyi/image/upload/w_72,h_72,c_fill,f_auto,q_auto/v1774666557/Untitled_design_16_v575qu.png" alt="" width="36" height="36">DIAL·A·DEAD</a>
+<div class="crumbs"><a href="/">Home</a> › <a href="/connections">Connections</a> › AI Connectors</div>
 <h1>Ask your AI for a night in 1977. It plays.</h1>
 <p>Dial-A-Dead has a free public MCP server, so AI assistants can find and play 2,000+ live Grateful Dead concerts. No key, no sign-up, no ads.</p>
 <div class="addr"><code id="u">https://dialadead.com/mcp</code><button id="c">Copy</button></div>
@@ -44,6 +45,7 @@
 <li>“Play every Sugar Magnolia Brent played on, in order.”</li>
 <li>“Make me a mix of the ten longest Dark Stars.”</li>
 <li>“Build a dream setlist: one great version of each song, all from different years.”</li>
+<li>“How does Dark Star connect to Winterland?”</li>
 <li>“Any Wall of Sound shows in Boston?”</li>
 <li>“Put on something from the Pigpen era.”</li>
 <li>“What did the Dead play on my birthday?”</li>
@@ -61,6 +63,16 @@
 <li><b>Dedicated to one band,</b> made by Deadheads, for Deadheads.</li>
 </ul>
 
+<h2>Prefer this one if…</h2>
+<ul>
+<li>you want to <b>hear</b> the show, and not only read about it</li>
+<li>your question turns on real dates, rooms or tapes</li>
+<li>you say things like “Brent era” and “5/8/77” and expect to be understood</li>
+<li>you want the <a href="/connections">story</a> and the music in one place</li>
+<li>you want to know how people, songs and rooms connect</li>
+</ul>
+<p>Not here: tickets, new tours, lyrics, or studio albums to stream.</p>
+
 <h2>If you build agents</h2>
 <p>You don't have to like the Dead. This is a small, live MCP server you can point a client at when you want something real to test: audio playback in a chat widget, plain-text fallback, structured results, no auth in the way.</p>
 <dl>
@@ -73,6 +85,7 @@
 <dt>get_setlist</dt><dd>Tracks in order, with lengths and MP3 stream links.</dd>
 <dt>on_this_day, random_show</dt><dd>What they say.</dd>
 <dt>dead_history</dt><dd>The stories behind the music: members, songs, venues, gear and culture. From Wikipedia (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), with links to fan essays.</dd>
+<dt>dead_connections</dt><dd><a href="/connections">Dead Connections</a>: what ties to a person, song, venue, record or night, or what two of them share.</dd>
 <dt>listening_chart</dt><dd>Most-played shows and songs, as anonymous totals.</dd>
 </dl>
 <pre>curl -s https://dialadead.com/mcp \
@@ -80,7 +93,7 @@
   -H 'Accept: application/json, text/event-stream' \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call",
        "params":{"name":"find_show","arguments":{"query":"Cornell 77"}}}'</pre>
-<p>It is stateless Streamable HTTP and speaks MCP 2026-07-28 as well as the older handshake versions. The raw data is open too: <a href="/data">Dead Data</a>, <a href="/shows.json">shows.json</a>, <a href="/songs.json">songs.json</a>, <a href="/api/history?q=Wall%20of%20Sound">history search</a>, <a href="/api/charts?days=7">the listening chart</a>, <a href="/openapi.json">openapi.json</a> and <a href="/llms.txt">llms.txt</a>.</p>
+<p>It is stateless Streamable HTTP and speaks MCP 2026-07-28 as well as the older handshake versions. The raw data is open too: <a href="/data">Dead Data</a>, <a href="/shows.json">shows.json</a>, <a href="/songs.json">songs.json</a>, <a href="/api/history?q=Wall%20of%20Sound">history search</a>, <a href="/api/connections?topic=Dark%20Star&amp;to=Winterland">connections</a>, <a href="/api/charts?days=7">the listening chart</a>, <a href="/openapi.json">openapi.json</a> and <a href="/llms.txt">llms.txt</a>.</p>
 
 <h2>Write your own mix link</h2>
 <p>A mix is just a link, so any AI or person can make one without the connector. Put <code>date:song</code> pairs after <code>?mix=</code>, joined by <code>~</code>, up to 25. A <code>name</code> is optional.</p>

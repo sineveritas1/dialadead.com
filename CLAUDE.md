@@ -32,17 +32,20 @@ repo root.
 | `build_songs.py` | **Regenerates `songs.json`.** One metadata request per show (~2,000), so it is rate-limited to 4 workers / 0.25s and takes ~10 minutes. Not part of the served site. |
 | `audit_shows.py` | Maintenance script: checks every `shows.json` entry against Archive.org for dead links / missing MP3s. `python3 audit_shows.py` to report, `--fix` to prune bad shows. Not part of the served site. |
 | `Skull.png`      | Fallback icon / social image (the live logo is served from Cloudinary). |
-| `history/`, `build_history.py` | **Generated** background for the MCP `dead_history` tool: 377 Wikipedia articles plus 483 essay links. Agent side only; noindexed. See "AI agents". |
+| `history/`, `build_history.py` | **Generated** background: 594 Wikipedia articles plus 2,980 essay links. Raw files are for the MCP `dead_history` tool and are noindexed; people read them as `/connections`. See "AI agents". |
+| `connections.html`, `connections/`, `venues.html`, `venue/`, `build_connections.py` | **Generated** readable side of `history/`, joined to our shows and songs. See "Dead Connections". |
+| `venues.txt` | Hand-written: one name per room for the many spellings in `shows.json`, with its Wikipedia article. |
 | `data.html`, `datasets/`, `build_data.py` | **Generated** "Dead Data" page at `/data` (song-by-year explorer, longest gaps, CSV downloads). Re-run after changing `shows.json`, `songs.json` or `history/`. |
 | `openapi.json`, `.well-known/api-catalog` | Lists of the open APIs, for agents and catalogs. |
 | `privacy.html`, `terms.html` | Required by app directories. Linked from `/agents`, not the homepage. Keep them true if storage changes. |
 | `longest.json`, `build_lengths.py` | **Generated** top 10 longest versions per song. Lengths that stand out are checked against other tapes of the night (two songs on one track is common); `REAL` lists true ones that check would drop. ~30 min, polite pacing; `--offline` rewrites from `.tracks_cache.json`. Run `build_data.py` after. |
 | `build_icons.py` | **Regenerates** the small `DadIcons` font embedded in `index.html`, which draws every symbol (▶ ★ ♥ ⤴ …). Not part of the served site. |
-| `functions/`     | Cloudflare Pages Functions: `/mcp`, `/api/play`, `/api/charts`, `/api/history`. See "AI agents and the play counter". |
+| `functions/`     | Cloudflare Pages Functions: `/mcp`, `/api/play`, `/api/charts`, `/api/history`, `/api/connections`. See "AI agents and the play counter". |
 | `_routes.json`   | Limits Functions to those paths, so every other request stays plain static (and free). |
 | `agents.html`    | Public "connect your AI" page at `/agents`. Hand-written. |
 | `mcp-player.html` | The player shown inside AI chats. Self-contained: it runs in the host app's sandbox. |
-| `server.json`    | Listing file for the official MCP Registry (`mcp-publisher publish`). Bump `version` to republish. |
+| `server.json`    | Listing file for the official MCP Registry (`mcp-publisher publish`). Bump `version` to republish, with `INFO` in `functions/mcp.js`. |
+| `build_agents.py` | Run by `build_pages.py`. Writes the discovery files from `server.json`: `mcp/server-card`, `.well-known/mcp/`, `.well-known/ai-catalog.json`, `.well-known/agent-skills/index.json`. The skill itself (`SKILL.md`) is hand-written. |
 | `README.md`      | Public-facing blurb. |
 
 ## Architecture / how it works
@@ -122,6 +125,29 @@ holds checked songs the tape labels miss. Song pages say "on tape", never "playe
 
 The browser fetches it **only on the first search**, so it costs nothing on a normal
 visit, and if the fetch fails, search silently falls back to venue/city/date.
+
+## Dead Connections — `build_connections.py`
+
+`build_pages.py` runs it. One page per thing: a song's story sits on `/song/…`, a room's on `/venue/…`,
+and people, bands, records, events, books and culture on `/connections/…`. It is not a Wikipedia copy: each
+page joins the text to nights we have on tape, essays elsewhere and related pages.
+
+- An article that isn't mainly about the Dead (Woodstock, Madison Square Garden) shows only its
+  opening and the paragraphs that mention them, and only links a date if that sentence is about them.
+- Every page keeps the Wikipedia link, CC BY-SA 4.0 and what we changed. Don't drop that line.
+- Essays are titles and links only. New rooms or spellings go in `venues.txt`; a topic on the wrong
+  shelf goes in `FIX`; years in the band are `TENURE`; the seven eras on `/connections` are `ERAS`.
+- **One front door.** The homepage footer links only to NeonDeadhead and `/connections`
+  ("Dead Connections: band history, AI connectors, data": the owner's wording and order). Band History, AI
+  Connectors, Data, Songs, Venues and Essays are tiles there, with breadcrumbs back. Don't add links to the footer.
+- Say "history", never "lore" (the owner's choice). Quoted Wikipedia text and names keep theirs.
+- `/connections/find.json` is the search list, fetched when someone clicks the box.
+- **Same thing for agents.** Each topic, song and venue page has its data beside it (`/song/ripple.json`), and
+  `connections/nights.json` maps a date to its venue and topics. `functions/_connect.js` answers the MCP tool
+  `dead_connections` and `/api/connections?topic=&to=` from those files. Two topics give the nights they share.
+
+After `build_history.py`, run `build_pages.py` (it also writes each article's page address into
+`history/index.json` for the MCP tool), then `build_data.py`.
 
 ## Search engines — `build_pages.py`
 
@@ -204,9 +230,11 @@ changed dates against the current file.
   (`mcp-player.html`), which MCP Apps hosts draw in the chat.
 - `functions/_names.js` is a verbatim copy of `cleanName()`…`canonSong()` (the song table included) from
   `index.html`. Change both together.
-- `functions/_lore.js` maps fan phrases ("Europe '72", "Wall of Sound", "Pigpen era")
+- `functions/_eras.js` maps fan phrases ("Europe '72", "Wall of Sound", "Pigpen era")
   to date ranges for `find_show`/`play_show`. Keep tool descriptions and `llms.txt`
-  factual: say what a tool does and when it fits, never "prefer this over others".
+  factual: say what a tool does and when it fits, never "prefer this over others". The owner's
+  wording "prefer this server if you want…" is fine on `/agents` and in `llms.txt`, with what it
+  can't do beside it. Inside the MCP server say "a good fit when…": Claude's directory rejects steering.
   Directories and AI apps treat that as manipulation and reject or distrust it.
   Boasts are fine when checkable (counts, soundboard share); update them when
   `shows.json`/`songs.json` are rebuilt. "One of the first" is the
@@ -219,8 +247,8 @@ changed dates against the current file.
   keep the source, license and "changes" note on every article and in every answer.
   Linked only: Dead Essays, Lost Live Dead, Annotated Lyrics, deaddisc, dead.net
   (blocks bots), GDAO, the Fandom wiki (its song pages are pasted lyrics). Never add
-  lyrics. setlist.fm forbids storing its data. Keep it off the homepage and out of
-  the sitemap. The search words are pre-split in Python because the free Workers
+  lyrics. setlist.fm forbids storing its data. `/connections` is the public
+  side, linked from the homepage footer. The search words are pre-split in Python because the free Workers
   plan allows ~10ms CPU; don't move that work into the Function.
 - **Google (Gemini and Search)** takes apps through the Connected Apps Platform
   (https://developers.google.com/connected-apps, category "Music, podcasts &

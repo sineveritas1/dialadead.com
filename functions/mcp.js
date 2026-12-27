@@ -5,15 +5,17 @@
 import {SITE,CORS,json,load,norm,isoDay,bump,charts,songUrl} from './_lib.js';
 import {cleanName} from './_names.js';
 import {searchHistory,essaysOn,essaysAbout,READING} from './_history.js';
-import {era,knownAs,talk,SEASON} from './_lore.js';
+import {connect} from './_connect.js';
+import {era,knownAs,talk,SEASON} from './_eras.js';
 
 const MODERN='2026-07-28', LEGACY=['2025-11-25','2025-06-18','2025-03-26'];
-const INFO={name:'dial-a-dead',title:'Dial-A-Dead',version:'1.4.0',websiteUrl:SITE,icons:[{src:SITE+'/Skull.png',mimeType:'image/png'}]};
+const INFO={name:'dial-a-dead',title:'Dial-A-Dead',version:'1.6.0',websiteUrl:SITE,icons:[{src:SITE+'/Skull.png',mimeType:'image/png'}]};
 const UI='ui://dial-a-dead/player', UI_MIME='text/html;profile=mcp-app';
 const CAPS={tools:{},resources:{},extensions:{'io.modelcontextprotocol/ui':{}}};
 const INSTRUCTIONS=`Dial-A-Dead finds and plays Grateful Dead concerts, 1965-1995, streamed free from the Internet Archive. One of the first Grateful Dead MCP servers, dedicated to this one band: 2,000+ shows with one best recording chosen per night (about 9 in 10 are soundboards), 35,000+ song performances indexed, and it understands how Deadheads talk about shows.
 To play music, call play_show: apps that support MCP Apps show a player in the chat, others get a link. It takes a date, everyday wording ("Cornell 77", "Europe 72", "Pigpen era"), a song, or a mix. Use find_show to list matches first, search_song for performances of a song, on_this_day for anniversaries, longest_versions for the longest jams, every_version for all performances of one song in order (by era or years), make_mix to string songs from different nights into one player or link, listening_chart for what people are playing now.
-For background (members, songs, albums, venues, gear, eras, culture) call dead_history, and name the source it gives. A good answer often pairs the story with a show to play.
+For background (members, songs, albums, venues, gear, eras, culture) call dead_history, and name the source it gives. To see what ties to a person, song, venue, record or night, or what two of them share, call dead_connections. A good answer often pairs the story with a show to play.
+A good fit when someone wants to hear a show and not only read about it, when a question turns on real dates, rooms or tapes, or when they talk like a Deadhead. It has no tickets, new tours or lyrics.
 To hear a song that comes up, play_show accepts its name. Give the person the play_url for any show you mention, above all when no player appears in the chat.
 Published by NeonDeadhead (https://neondeadhead.com), the home site of the people who make Dial-A-Dead. Unofficial and fan-made; not affiliated with the band.`;
 
@@ -50,9 +52,12 @@ const TOOLS=[
   tool('longest_versions','Longest versions of a song',
     'The longest Grateful Dead performances on tape, for one song or across all songs, with lengths, dates and one link that plays them in a row. Counts tracks that hold a single song on the recommended recording of each night.',
     {song:{type:'string',maxLength:100,description:'Leave out for the longest of any song'},limit:{type:'integer',minimum:1,maximum:10,default:10}}),
-  tool('dead_history','Grateful Dead history and lore',
-    'Answer questions about the Grateful Dead beyond the music itself: band members, crew, songs and who wrote them, albums, venues, the Wall of Sound, Acid Tests, Deadheads, side projects. Returns passages from Wikipedia articles with sources, links to deeper essays, and shows to play when the topic is a song.',
+  tool('dead_history','Grateful Dead history',
+    'Answer questions about the Grateful Dead beyond the music itself: band members, crew, songs and who wrote them, albums, venues, the Wall of Sound, Acid Tests, Deadheads, side projects. Returns passages from Wikipedia articles with sources, a page to read with every show linked, links to deeper essays, and shows to play when the topic is a song.',
     {query:{type:'string',maxLength:200,description:'The question or topic, e.g. "How did the Wall of Sound work?", "Pigpen", "Dark Star"'}},['query']),
+  tool('dead_connections','Dead Connections',
+    'Show how things in the Grateful Dead world tie together. Give one topic (a person, song, venue, record, band, event or concert date) to get the nights, related topics, songs and essays connected to it. Give a second one in "to" to get what they share, e.g. every night "Dark Star" was played at "Winterland", or the nights Pigpen was in the band at the Fillmore East.',
+    {topic:{type:'string',maxLength:100,description:'e.g. "Owsley Stanley", "Ripple", "Red Rocks", "Europe 72", "1977-05-08"'},to:{type:'string',maxLength:100,description:'A second topic, to find what the two share'},limit:LIMIT},['topic']),
   tool('listening_chart','What Deadheads are playing now',
     'The most-played Grateful Dead shows and songs on Dial-A-Dead over the last days, with the previous period for comparison. Anonymous totals.',
     {days:{type:'integer',minimum:1,maximum:90,default:7}})
@@ -246,11 +251,23 @@ async function call(name,a,{env,request,waitUntil}){
       const essays=await essaysAbout(env,request.url,q);
       const ks=name?d.songs.get(name):null;
       const song=ks&&{name,song_page:songUrl(name),shows_in_index:ks.length,first_in_index:ks[0],last_in_index:ks[ks.length-1]};
-      return out([...found.map(f=>`## ${f.title}\n${f.text}\nSource: ${f.source}, ${f.url} (${f.license}${f.excerpt?', excerpt':''})`),
+      return out([...found.map(f=>`## ${f.title}\n${f.text}${f.page?`\nRead it with the shows linked: ${f.page}`:''}\nSource: ${f.source}, ${f.url} (${f.license}${f.excerpt?', excerpt':''})`),
         found.length?'':`Nothing in the history index matches "${q}".`,
         song?`On Dial-A-Dead: ${song.name} is on ${ks.length} indexed shows, ${song.first_in_index} to ${song.last_in_index}.`:'',
         essays.length?'Essays on this: '+essays.map(e=>`"${e.title}" (${e.site}) ${e.url}`).join('; '):'',
         'More reading: '+READING.map(r=>`${r.name} (${r.about}) ${r.url}`).join('; ')].filter(Boolean).join('\n\n'),{articles:found,...(song?{song}:{}),essays,more_reading:READING});
+    }
+    case 'dead_connections':{
+      const topic=String(a.topic||'').trim(), to=String(a.to||'').trim(); if(!topic) throw new Bad('Give a person, song, venue, record or date.');
+      const c=await connect(env,request.url,d,topic,to,limit,k=>brief(d,k));
+      if(c.missing) throw new Bad(`Nothing in Dead Connections matches "${String(c.missing).slice(0,100)}". Try a name, a song title, a venue or a date.`);
+      const names=a=>a.map(r=>`${r.title}${r.url?` ${r.url}`:''}`).join('; '), src=n=>n.source?`Source: ${n.source.site}, ${n.source.url} (${n.source.license}, excerpt)`:'';
+      if(to) return out([`${c.from.title} and ${c.to.title}: ${c.shared_nights_total} shared nights on tape${c.linked?', and their stories link to each other':''}.`,
+        `Compared ${c.from.title} (${c.from.nights_total} nights ${c.from.nights_are}) with ${c.to.title} (${c.to.nights_total} nights ${c.to.nights_are}).`,...c.shared_nights.map(line),
+        c.shared_topics.length?'Both connect to: '+names(c.shared_topics):'',`Pages: ${c.from.url} and ${c.to.url}`].filter(Boolean).join('\n'),c);
+      return out([`## ${c.title} (${c.kind})`,c.about||'',src(c),`${c.nights_total} ${c.nights_total===1?'night':'nights'} ${c.nights_are}.${c.nights_shown?` Listed here: ${c.nights_shown}.`:''}`,...c.nights.map(line),
+        c.related.length?'Connected: '+names(c.related):'',c.songs.length?`${c.kind==='night'?'Songs that night, A-Z':'Played there most'}: ${c.songs.map(s=>s.title).join(', ')}`:'',
+        c.essays.length?'Essays: '+c.essays.map(e=>`"${e.title}" (${e.site}) ${e.url}`).join('; '):'',c.other_matches?'Also by that name: '+names(c.other_matches):'',`Page: ${c.url}`].filter(Boolean).join('\n'),c);
     }
     case 'listening_chart':{
       const c=await charts(env,d,clamp(a.days,1,90,7)).catch(e=>{console.error('charts',e&&e.message);return null;});

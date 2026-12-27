@@ -6,7 +6,7 @@ import {SITE,CORS,json,load,norm,isoDay,bump,charts,songUrl} from './_lib.js';
 import {cleanName} from './_names.js';
 import {searchHistory,essaysOn,essaysAbout,READING} from './_history.js';
 import {connect} from './_connect.js';
-import {era,knownAs,talk,SEASON} from './_lore.js';
+import {era,knownAs,talk,SEASON} from './_eras.js';
 
 const MODERN='2026-07-28', LEGACY=['2025-11-25','2025-06-18','2025-03-26'];
 const INFO={name:'dial-a-dead',title:'Dial-A-Dead',version:'1.6.0',websiteUrl:SITE,icons:[{src:SITE+'/Skull.png',mimeType:'image/png'}]};

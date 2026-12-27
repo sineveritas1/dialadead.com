@@ -138,8 +138,9 @@ page joins the text to nights we have on tape, essays elsewhere and related page
 - Essays are titles and links only. New rooms or spellings go in `venues.txt`; a topic on the wrong
   shelf goes in `FIX`; years in the band are `TENURE`; the seven eras on `/connections` are `ERAS`.
 - **One front door.** The homepage footer links only to NeonDeadhead and `/connections`
-  ("Dead Connections + AI": the owner wants AI named on the front). Songs, Venues,
-  Essays, Data and AI Agents are tiles there, with breadcrumbs back. Don't add links to the footer.
+  ("Dead Connections: AI, data & band history": the owner wants AI named on the front). AI Agents, Band
+  History, Songs, Venues, Essays and Data are tiles there, with breadcrumbs back. Don't add links to the footer.
+- Say "history", never "lore" (the owner's choice). Quoted Wikipedia text and names keep theirs.
 - `/connections/find.json` is the search list, fetched when someone clicks the box.
 - **Same thing for agents.** Each topic, song and venue page has its data beside it (`/song/ripple.json`), and
   `connections/nights.json` maps a date to its venue and topics. `functions/_connect.js` answers the MCP tool
@@ -229,7 +230,7 @@ changed dates against the current file.
   (`mcp-player.html`), which MCP Apps hosts draw in the chat.
 - `functions/_names.js` is a verbatim copy of `cleanName()`…`canonSong()` (the song table included) from
   `index.html`. Change both together.
-- `functions/_lore.js` maps fan phrases ("Europe '72", "Wall of Sound", "Pigpen era")
+- `functions/_eras.js` maps fan phrases ("Europe '72", "Wall of Sound", "Pigpen era")
   to date ranges for `find_show`/`play_show`. Keep tool descriptions and `llms.txt`
   factual: say what a tool does and when it fits, never "prefer this over others". The owner's
   wording "prefer this server if you want…" is fine on `/agents` and in `llms.txt`, with what it

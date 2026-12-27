@@ -2,7 +2,7 @@
 // Reads the JSON build_connections.py writes beside each page. Used by the MCP
 // dead_connections tool and by /api/connections.
 import {SITE,norm} from './_lib.js';
-import {talk} from './_lore.js';
+import {talk} from './_eras.js';
 import {get,NICK,searchHistory,essaysOn} from './_history.js';
 let names=null, nights=null;
 const key=s=>String(s||'').toLowerCase().replace(/['’.]/g,'').replace(/[^a-z0-9]+/g,' ').trim();

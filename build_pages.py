@@ -99,7 +99,7 @@ details{background:var(--key);box-shadow:var(--key-sh);border-radius:14px;margin
 .lead p:first-child{font-size:17px}h3{font:700 14px/1.4 var(--fb);color:var(--ink);margin:16px 0 0}
 .in{padding:0 14px 12px}.in ul{padding:0;margin-top:8px}.in ul:not(.cols) li{padding:2px 0 2px 12px;text-indent:-12px}.in ul:not(.cols) li::before{content:'· ';color:var(--b)}
 .src{font-size:13px;color:var(--dim)}.src a{color:inherit}.cols{columns:2;column-gap:16px}.cols li{break-inside:avoid}
-.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.tiles a{background:var(--key);box-shadow:var(--key-sh);border-radius:16px;padding:12px 15px}.tiles .wide{grid-column:1/-1}.tiles a:hover{filter:brightness(1.1);text-decoration:none}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.tiles a{background:var(--key);box-shadow:var(--key-sh);border-radius:16px;padding:12px 15px}.tiles a:hover{filter:brightness(1.1);text-decoration:none}
 .tiles b{display:block;font:700 15px/1.4 var(--fd);color:var(--ink)}.tiles span{font-size:13px;color:var(--dim)}
 input[type=search]{width:100%;margin:16px 0 8px;border:0;border-radius:18px;background:var(--well);box-shadow:var(--well-sh);color:var(--ink);font:500 16px var(--fb);padding:13px 17px;appearance:none}input::placeholder{color:var(--dim);opacity:1}
 p{margin-top:12px}p a,.doc li a,.doc dd a{text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}.foot{margin-top:26px;font-size:13px;color:var(--dim);text-align:center}
@@ -290,43 +290,43 @@ def main():
     for d, ns in sorted(songs.items()):
         if d in shows:
             for n in ns: by_song[n].append(d)
-    lore = Connections(shows, by_song, slug, where)
-    room = lambda k: (lambda r: f'/venue/{r}' if r and len(lore.rooms[r]['dates']) > 1 else '')(lore.room_of.get(k))
+    conn = Connections(shows, by_song, slug, where)
+    room = lambda k: (lambda r: f'/venue/{r}' if r and len(conn.rooms[r]['dates']) > 1 else '')(conn.room_of.get(k))
     for d in ('show', 'year', 'song', 'connections', 'venue'):
         shutil.rmtree(d, ignore_errors=True); os.makedirs(d)
     for i, k in enumerate(keys):
         with open(f'show/{k}.html', 'w') as f:
             f.write(show_page(k, shows[k], keys[i-1] if i else None,
-                              keys[i+1] if i+1 < len(keys) else None, songs.get(k, []), room(k), lore.show_extra(k)))
+                              keys[i+1] if i+1 < len(keys) else None, songs.get(k, []), room(k), conn.show_extra(k)))
     for y in years:
-        with open(f'year/{y}.html', 'w') as f: f.write(year_page(y, by_year[y], shows, years, lore.year_extra(y)))
+        with open(f'year/{y}.html', 'w') as f: f.write(year_page(y, by_year[y], shows, years, conn.year_extra(y)))
     names = sorted(by_song, key=sort_key); longest = json.load(open('longest.json'))
     assert len({slug(n) for n in names}) == len(names), 'two songs share a page name'
     for i, n in enumerate(names):
         with open(f'song/{slug(n)}.html', 'w') as f:
-            f.write(song_page(n, by_song[n], shows, longest.get(n, []), names[i-1], names[(i+1) % len(names)], lore.song_story(n)))
+            f.write(song_page(n, by_song[n], shows, longest.get(n, []), names[i-1], names[(i+1) % len(names)], conn.song_story(n)))
     with open('songs.html', 'w') as f: f.write(songs_page(by_song))
-    for i in lore.topics:
-        with open(f'connections/{i}.html', 'w') as f: f.write(lore.topic_page(page, i, SITE))
-    venues, own = lore.venues_page(page)
+    for i in conn.topics:
+        with open(f'connections/{i}.html', 'w') as f: f.write(conn.topic_page(page, i, SITE))
+    venues, own = conn.venues_page(page)
     for k in own:
-        with open(f'venue/{k}.html', 'w') as f: f.write(lore.venue_page(page, k, SITE))
-    for name, text in (('venues', venues), ('connections', lore.home_page(page)), ('connections/essays', lore.essays_page(page))):
+        with open(f'venue/{k}.html', 'w') as f: f.write(conn.venue_page(page, k, SITE))
+    for name, text in (('venues', venues), ('connections', conn.home_page(page)), ('connections/essays', conn.essays_page(page))):
         with open(f'{name}.html', 'w') as f: f.write(text)
     ix = json.load(open('history/index.json'))                  # so the MCP tool can name the page
     for e in ix:
         e.pop('p', None)
-        if e['id'] in lore.path: e['p'] = lore.path[e['id']]
+        if e['id'] in conn.path: e['p'] = conn.path[e['id']]
     with open('history/index.json', 'w') as f: json.dump(ix, f, ensure_ascii=False, separators=(',', ':'))
-    lore.write_data(set(own))
-    with open('connections/find.json', 'w') as f: json.dump(lore.find(), f, ensure_ascii=False, separators=(',', ':'))
+    conn.write_data(set(own))
+    with open('connections/find.json', 'w') as f: json.dump(conn.find(), f, ensure_ascii=False, separators=(',', ':'))
     from build_agents import main as agents; agents()
-    urls = ['/', '/agents', '/data', '/connections', '/connections/essays', '/songs', '/venues'] + [f'/connections/{i}' for i in lore.topics] + [f'/venue/{k}' for k in own] + [f'/year/{y}' for y in years] + [f'/song/{slug(n)}' for n in names] + [f'/show/{k}' for k in keys]
+    urls = ['/', '/agents', '/data', '/connections', '/connections/essays', '/songs', '/venues'] + [f'/connections/{i}' for i in conn.topics] + [f'/venue/{k}' for k in own] + [f'/year/{y}' for y in years] + [f'/song/{slug(n)}' for n in names] + [f'/show/{k}' for k in keys]
     with open('sitemap.xml', 'w') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                 + ''.join(f'  <url><loc>{SITE}{u}</loc></url>\n' for u in urls) + '</urlset>\n')
-    print(f'wrote {len(keys)} show pages, {len(years)} year pages, {len(names)} song pages, {len(lore.topics)} connection pages, {len(own)} venue pages, sitemap with {len(urls)} URLs')
+    print(f'wrote {len(keys)} show pages, {len(years)} year pages, {len(names)} song pages, {len(conn.topics)} connection pages, {len(own)} venue pages, sitemap with {len(urls)} URLs')
 
 if __name__ == '__main__':
     main()

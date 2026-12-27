@@ -135,13 +135,13 @@ class Connections:
         self.back = defaultdict(list)
         for i, ts in self.out.items():
             for t in ts: self.back[t].append(i)
-        self.by_date, self.lore_dates = defaultdict(list), {i: sorted({*self.dates_in(a['text'], not self.mostly(a)), *(d for d in PIN.get(i, []) if d in shows)}) for i, a in self.art.items()}
+        self.by_date, self.story_dates = defaultdict(list), {i: sorted({*self.dates_in(a['text'], not self.mostly(a)), *(d for d in PIN.get(i, []) if d in shows)}) for i, a in self.art.items()}
         for e in self.essays:
             for d in e['dates'] if not re.search(r'\b(JGB|OAITW|LOM|GASB|LOMF|NRPS|JGMS|Jerry Garcia Band|Legion of Mary|Old (?:and|&) In the Way)', e['title']) else (): self.by_date[d].append(e)
         self.records_of = defaultdict(list)                       # night -> live releases that draw on it
         for i, a in self.art.items():
             if a.get('kind') == 'album' and self.mostly(a):
-                for d in self.lore_dates[i]: self.records_of[d].append(i)
+                for d in self.story_dates[i]: self.records_of[d].append(i)
 
     def mostly(self, a):
         """Is this article about the Dead's world, or does it just mention them?"""
@@ -245,7 +245,7 @@ class Connections:
             short = lambda k: f'{MONTHS[int(k[5:7])-1][:3]} {int(k[8:])}, {k[:4]}'
             body.append(f'<div class="facts"><div><b>{len(nights):,}</b><span>nights on tape while in the band</span></div><div><b><a href="/show/{nights[0]}">{short(nights[0])}</a></b><span>first of them</span></div>'
                         f'<div><b><a href="/show/{nights[-1]}">{short(nights[-1])}</a></b><span>last of them</span></div></div>')
-        ds = self.lore_dates[i]
+        ds = self.story_dates[i]
         if sh == 'records' and self.mostly(a):
             tracks = [n for n in self.songs if re.search(r'(?m)^(?:\d+\. )?"?' + re.escape(n) + r'"?(?: ?[>(–→].*)?$', a['text'])] if not ds else []
             if ds: body.append(f'<h2>HEAR THE NIGHTS IT NAMES</h2><ul class="shows">' + ''.join(map(self.night, ds[:12])) + '</ul>' + (f'<p class="src">And {len(ds) - 12} more, linked in the text below.</p>' if len(ds) > 12 else ''))
@@ -270,11 +270,11 @@ class Connections:
     def show_extra(self, d):
         """For /show pages: what else we know about this night."""
         out = self.essay_list(self.by_date.get(d, [])[:8], 'WRITTEN ABOUT THIS NIGHT')
-        ids = [i for i in self.art if d in self.lore_dates[i] and self.mostly(self.art[i])] if d in self._mentioned() else []
+        ids = [i for i in self.art if d in self.story_dates[i] and self.mostly(self.art[i])] if d in self._mentioned() else []
         out += self.chips(sorted(ids, key=lambda i: (self.art[i].get('kind') != 'album', self.art[i]['title']))[:10], 'THIS NIGHT CONNECTS TO')
         return out
     def _mentioned(self):
-        if not hasattr(self, '_m'): self._m = {d for v in self.lore_dates.values() for d in v}
+        if not hasattr(self, '_m'): self._m = {d for v in self.story_dates.values() for d in v}
         return self._m
 
     def year_extra(self, y):
@@ -356,11 +356,11 @@ class Connections:
         key = lambda i: re.sub(r'^(the|a) |[^a-z0-9 ]', '', self.art[i]['title'].lower())
         n_song, n_room = len(self.song_art), sum(len(r['dates']) > 1 for r in self.rooms.values())
         body = ['<div class="crumbs"><a href="/">Home</a> › Connections</div><h1>Dead Connections</h1>',
-                f'<p>See how the people, songs, rooms, records and stories tie together. Any date we have a tape for is a link you can play.</p>',
+                f'<p>AI, data, connections and band history. See how the people, songs, rooms and records tie together. Any date we have a tape for is a link you can play.</p>',
                 '<input id="q" type="search" placeholder="Find a person, song, room or record" aria-label="Search Dead Connections" autocomplete="off"><ul class="shows" id="r" hidden></ul>',
-                f'<div class="tiles"><a class="wide" href="/agents"><b>AI Agents</b><span>Connect your AI, free. It can play shows and search all of this</span></a><a href="/songs"><b>Songs</b><span>{len(self.songs)} songs, {n_song} with their story</span></a><a href="/venues"><b>Venues</b><span>{len(self.rooms)} rooms, every night</span></a>'
+                f'<div class="tiles"><a href="/agents"><b>AI Agents</b><span>Connect your AI, free</span></a><a href="#history"><b>Band History</b><span>Thirty years, seven eras</span></a><a href="/songs"><b>Songs</b><span>{len(self.songs)} songs, {n_song} with their story</span></a><a href="/venues"><b>Venues</b><span>{len(self.rooms)} rooms, every night</span></a>'
                 f'<a href="/connections/essays"><b>Essays</b><span>{len(self.essays):,} articles to read</span></a><a href="/data"><b>Data</b><span>Counts, gaps, downloads</span></a></div>',
-                self.chips([i for i in START if i in self.art], 'START HERE'), '<h2>THE THIRTY YEARS</h2>']
+                self.chips([i for i in START if i in self.art], 'START HERE'), '<h2 id="history">BAND HISTORY</h2>']
         for yrs, name, a, b, text, ids in ERAS:
             n = sum(a <= d <= b for d in self.shows); ys = sorted({d[:4] for d in self.shows if a <= d <= b})
             body.append(f'<details><summary>{yrs} · <b>{esc(name)}</b> <span class="v">· {plural(n, "night")}</span></summary><div class="in"><p>{esc(text)}</p><div class="years">'
@@ -382,7 +382,7 @@ r.replaceChildren(...h.map(x=>{const l=document.createElement('li'),e=document.c
 if(!h.length){const l=document.createElement('li');l.textContent='Nothing by that name. Try a shorter word.';r.append(l);}r.hidden=false;};
 const o=()=>{const d=location.hash.length>1&&document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView();}};o();addEventListener('hashchange',o);})();
 </script>''')
-        return page('Dead Connections: the people, records, rooms and stories | DIAL·A·DEAD', f'A Grateful Dead reference wired to the music: {len(self.topics)} topics, {len(self.songs)} songs, {len(self.rooms)} venues and {len(self.essays):,} essays, with every show linked to a free stream.', '/connections', '\n'.join(body))
+        return page('Dead Connections: Grateful Dead AI, data and band history | DIAL·A·DEAD', f'A Grateful Dead reference wired to the music: {len(self.topics)} topics, {len(self.songs)} songs, {len(self.rooms)} venues and {len(self.essays):,} essays, with every show linked to a free stream.', '/connections', '\n'.join(body))
 
     # ── The same facts as JSON, for the MCP dead_connections tool and /api/connections ──
     def node(self, path, title, kind, i=None, nights=(), basis='', songs=(), essays=()):
@@ -393,7 +393,7 @@ const o=()=>{const d=location.hash.length>1&&document.getElementById(location.ha
             n['about'] = first if len(first) < 700 else first[:700].rsplit(' ', 1)[0] + '…'
             n['source'] = {'title': a['title'], 'site': 'Wikipedia', 'url': a['url'], 'license': 'CC BY-SA 4.0'}
         n['nights'], n['nights_are'] = list(nights), basis
-        if a and basis != 'named in its story': n['story_nights'] = self.lore_dates[i]
+        if a and basis != 'named in its story': n['story_nights'] = self.story_dates[i]
         n['related'] = [[bare(self.art[t]['title']), self.path[t], self.label(t)] for t in (self.near(i, 14) if a else [])]
         n['songs'] = [[s, f'/song/{self.slug(s)}'] for s in songs]
         n['essays'] = [{k: e[k] for k in ('title', 'url', 'site')} for e in essays]
@@ -405,7 +405,7 @@ const o=()=>{const d=location.hash.length>1&&document.getElementById(location.ha
 
     def write_data(self, own):
         for i in self.topics:
-            t = bare(self.art[i]['title']); ds, basis = self.lore_dates[i], 'named in its story'
+            t = bare(self.art[i]['title']); ds, basis = self.story_dates[i], 'named in its story'
             if TENURE.get(i): ds, basis = [d for d in sorted(self.shows) if any(x <= d <= y for x, y in TENURE[i])], 'on tape while in the band'
             self.node(self.path[i], t, self.label(i), i, ds, basis, essays=[] if i == 'grateful-dead' else self.essays_for([t], 8)[0])
         for n, ds in self.songs.items(): self.node(f'/song/{self.slug(n)}', n, 'song', self.song_art.get(n), ds, 'on tape', essays=self.essays_for([n], 6)[0] if len(n.split()) > 1 else [])
@@ -414,7 +414,7 @@ const o=()=>{const d=location.hash.length>1&&document.getElementById(location.ha
             top = sorted((n for n in self.songs if n not in ('Drums', 'Space')), key=lambda n: (-len(here & self.songset()[n]), n))[:8]
             self.node(f'/venue/{k}', f'{r["name"]}, {r["city"]}', 'venue', self.room_art.get(k), r['dates'], 'on tape there', top, self.essays_for([], 8, r['dates'])[0])
         # night -> [venue page, topic pages that name it]
-        at = {d: [i for i in self.art if d in self.lore_dates[i] and self.mostly(self.art[i])] for d in self._mentioned()}
+        at = {d: [i for i in self.art if d in self.story_dates[i] and self.mostly(self.art[i])] for d in self._mentioned()}
         nights = {d: [f'/venue/{self.room_of[d]}' if self.room_of.get(d) in own else '', sorted(self.path[i] for i in at.get(d, []))] for d in sorted(self.shows)}
         with open('connections/nights.json', 'w') as f: json.dump(nights, f, ensure_ascii=False, separators=(',', ':'))
 

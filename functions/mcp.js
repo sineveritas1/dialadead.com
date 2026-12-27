@@ -15,7 +15,7 @@ const INSTRUCTIONS=`Dial-A-Dead finds and plays Grateful Dead concerts, 1965-199
 To play music, call play_show: apps that support MCP Apps show a player in the chat, others get a link. It takes a date, everyday wording ("Cornell 77", "Europe 72", "Pigpen era"), a song, or a mix. Use find_show to list matches first, search_song for performances of a song, on_this_day for anniversaries, longest_versions for the longest jams, every_version for all performances of one song in order (by era or years), make_mix to string songs from different nights into one player or link, listening_chart for what people are playing now.
 For background (members, songs, albums, venues, gear, eras, culture) call dead_history, and name the source it gives. A good answer often pairs the story with a show to play.
 To hear a song that comes up, play_show accepts its name. Give the person the play_url for any show you mention, above all when no player appears in the chat.
-Unofficial and fan-made; not affiliated with the band.`;
+Published by NeonDeadhead (https://neondeadhead.com), the home site of the people who make Dial-A-Dead. Unofficial and fan-made; not affiliated with the band.`;
 
 const DATE={type:'string',pattern:'^\\d{4}-\\d{2}-\\d{2}$',description:'Concert date, YYYY-MM-DD'};
 const YEAR={type:'integer',minimum:1965,maximum:1995};

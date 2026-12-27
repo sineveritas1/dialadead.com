@@ -9,6 +9,7 @@ on tape, so it never says how often the band really played something.
 import csv, html, json, os, urllib.parse
 from collections import Counter
 from datetime import date
+from build_pages import BRAND, HEAD
 
 SITE = 'https://dialadead.com'
 shows = json.load(open('shows.json')); raw = json.load(open('songs.json')); D = raw['d']
@@ -48,7 +49,7 @@ SETS = [('shows.csv', 'Shows', f'{len(shows):,} concerts: date, venue, city, rec
         ('performances.csv', 'Performances', f'{perf:,} rows: every song on every indexed night', 'text/csv')]
 ld = {'@context': 'https://schema.org', '@type': 'DataCatalog', 'name': 'Dead Data', 'url': f'{SITE}/data',
       'description': 'Open data about Grateful Dead concerts and songs, 1965-1995, compiled from recordings on Archive.org.',
-      'publisher': {'@type': 'Organization', 'name': 'Dial-A-Dead', 'url': SITE},
+      'publisher': {'@type': 'Organization', 'name': 'NeonDeadhead', 'url': 'https://neondeadhead.com'},
       'dataset': [{'@type': 'Dataset', 'name': f'Grateful Dead {n.lower()} on tape, 1965-1995', 'description': f'{d}. Compiled by Dial-A-Dead from Archive.org recordings; covers nights that survive on tape, not every concert played.',
                    'url': f'{SITE}/data', 'isAccessibleForFree': True, 'temporalCoverage': f'{min(shows)}/{max(shows)}', 'creator': {'@type': 'Organization', 'name': 'Dial-A-Dead', 'url': SITE},
                    'isBasedOn': 'https://archive.org/details/GratefulDead', 'keywords': ['Grateful Dead', 'concerts', 'setlists', 'live music'],
@@ -82,36 +83,29 @@ page = f'''<!DOCTYPE html>
 <meta name="theme-color" content="#39FF14">
 <link rel="icon" href="/favicon.ico">
 <script type="application/ld+json">{json.dumps(ld, separators=(',', ':'))}</script>
+{HEAD}
 <style>
-*{{margin:0;padding:0;box-sizing:border-box}}
-body{{background:#050505;color:#ddd;font:16px/1.6 ui-monospace,Menlo,Consolas,monospace;padding:32px 20px 60px}}
-main{{max-width:720px;margin:auto}}
-h1{{color:#39FF14;font-size:clamp(26px,6vw,38px);line-height:1.2;text-wrap:balance;margin:18px 0 12px;text-shadow:0 0 14px #39FF1455}}
-h2{{color:#FF5CB3;font-size:20px;line-height:1.3;margin:44px 0 8px}}
-p{{margin-bottom:12px}} a{{color:#00BFFF}} .brand{{color:#FF5CB3;font-weight:700;letter-spacing:2px;text-decoration:none}}
-.dim{{color:#999;font-size:14px}}
-label{{display:block;color:#999;font-size:14px;margin-bottom:4px}}
-input{{font:inherit;font-size:20px;font-weight:700;color:#fff;background:#141414;border:1px solid #444;border-radius:6px;padding:10px 14px;width:100%}}
-input:focus,i:focus-visible,summary:focus-visible{{outline:2px solid #00BFFF;outline-offset:2px}}
-.facts{{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 6px}}
-.facts b{{display:block;color:#fff;font-size:clamp(17px,4.6vw,24px);line-height:1.25}} .facts span{{color:#999;font-size:13px}}
+.dim,.ax,label,summary,th,td span,.facts span{{color:var(--dim)}} .dim,label,summary{{font-size:14px}} [hidden]{{display:none}}
+label{{display:block;margin:20px 0 6px 4px}} td span{{font-size:14px;display:block}}
+input{{font:700 20px/1.3 var(--fb);color:var(--a);background:var(--well);border:0;border-radius:18px;box-shadow:var(--well-sh);padding:13px 18px;width:100%}}
+.facts{{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0 6px}}
+.facts b{{display:block;color:var(--ink);font-size:clamp(17px,4.6vw,24px);line-height:1.25}} .facts span{{font-size:13px}}
 .plot{{position:relative;margin-top:40px}}
-.bars{{display:flex;height:170px;border-bottom:1px solid #444}}
+.bars{{display:flex;height:170px;border-bottom:1px solid var(--line)}}
 .bars i{{flex:1;display:flex;align-items:flex-end;justify-content:center;cursor:default}}
-.bars b{{display:block;width:calc(100% - 2px);max-width:20px;background:#2bb81a;border-radius:4px 4px 0 0}}
-.bars i:hover b,.bars i:focus b{{background:#7be86c}}
-.ax{{display:flex;justify-content:space-between;color:#999;font-size:13px;margin:4px 0 8px}}
-.tip{{position:absolute;top:-32px;transform:translateX(-50%);background:#1c1c1c;border:1px solid #444;border-radius:6px;padding:3px 9px;font-size:13px;color:#bbb;white-space:nowrap;pointer-events:none;display:none}}
-.tip b{{color:#fff}}
-summary{{color:#999;font-size:14px;cursor:pointer;width:max-content}}
-table{{border-collapse:collapse;width:100%;margin:10px 0 12px}} th{{text-align:left;color:#999;font-size:13px;font-weight:400}}
-td,th{{padding:8px 10px 8px 0;border-bottom:1px solid #262626;vertical-align:top}} td:last-child,th:last-child{{text-align:right;padding-right:0;white-space:nowrap}}
-details table{{width:200px}} td span{{color:#999;font-size:14px;display:block}}
+.bars b{{display:block;width:calc(100% - 2px);max-width:20px;background:linear-gradient(90deg,rgba(255,255,255,.45),transparent 45%,rgba(0,0,0,.25)),var(--b);border-radius:6px 6px 0 0}}
+.bars i:hover b,.bars i:focus b{{background-color:var(--a)}}
+.ax{{display:flex;justify-content:space-between;font-size:13px;margin:4px 0 8px}}
+.tip{{position:absolute;top:-34px;transform:translateX(-50%);background:var(--pop);box-shadow:var(--key-sh);border-radius:12px;padding:4px 12px;font-size:13px;white-space:nowrap;pointer-events:none;display:none}}
+summary{{cursor:pointer;width:max-content}}
+table{{border-collapse:collapse;width:100%;margin:10px 0 12px}} th{{text-align:left;font-size:13px;font-weight:500}}
+td,th{{padding:9px 10px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}} td:last-child,th:last-child{{text-align:right;padding-right:0;white-space:nowrap}}
+details table{{width:200px}}
 </style>
 </head>
 <body>
-<main>
-<a class="brand" href="/">DIAL·A·DEAD</a>
+<main class="machine doc">
+<a class="brand" href="/"><img src="{BRAND}" alt="" width="36" height="36">DIAL·A·DEAD</a>
 <h1>Every song had a life. Look one up.</h1>
 <p>Pick a song to see the years it was played, when it vanished and when it came back. Counted from {len(shows):,} nights on tape.</p>
 

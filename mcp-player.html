@@ -7,28 +7,38 @@
 <title>Dial-A-Dead player</title>
 <!-- The player that MCP Apps hosts (Claude, ChatGPT, ...) show inside a chat. Served by
      functions/mcp.js as ui://dial-a-dead/player. It runs in the host's sandbox, so it is
-     fully self-contained: no web fonts, no outside scripts, audio from archive.org only. -->
+     fully self-contained: no web fonts (icons are CSS shapes), no outside scripts, audio from archive.org only. -->
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:#050505;color:#eee;font:14px/1.4 ui-monospace,Menlo,Consolas,monospace;padding:14px;border-radius:12px}
-.top{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
-.brand{color:#FF1493;font-weight:700;letter-spacing:2px;font-size:12px}
-a{color:#00BFFF;font-size:12px}
-h1{color:#39FF14;font-size:24px;letter-spacing:3px;margin-top:8px;text-shadow:0 0 12px #39FF1466}
+/* a background here keeps the body's from spilling past its round corners */
+html{background:linear-gradient(transparent,transparent)}
+:root{--shine:radial-gradient(92% 62% at 50% 0,rgba(255,255,255,.6),rgba(255,255,255,.13) 62%,transparent 65%)}
+body{background:radial-gradient(60% 200px at 0 20px,#FF14937a,transparent),radial-gradient(60% 220px at 100% 90px,#00BFFF70,transparent),radial-gradient(80% 220px at 20% 100%,#39FF1433,transparent),#0a0a0c;color:#eee;font:600 14px/1.4 ui-rounded,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;padding:16px;border-radius:24px;box-shadow:inset 0 2px 2px rgba(255,255,255,.4)}
+.top{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.brand{color:#39FF14;font-weight:900;font-size:14px}
+a{color:#fff;font-size:12px;text-decoration:none;padding:6px 12px;border-radius:14px;background:radial-gradient(92% 60% at 50% 0,rgba(255,255,255,.42),rgba(255,255,255,.12) 62%,rgba(255,255,255,.05) 65%),rgba(20,20,24,.45);box-shadow:inset 0 1px 1px rgba(255,255,255,.65),0 4px 9px rgba(0,0,0,.45)}
+h1{font-size:28px;font-weight:900;line-height:1.2;margin-top:8px;background:linear-gradient(180deg,#ff8cca 12%,#FF1493 45%,#FF1493 65%,#d0107a 90%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .venue{color:#00BFFF}
-.now{margin:12px 0 8px;font-size:16px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.now{margin:12px 0 8px;font-size:17px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .bar{display:flex;align-items:center;gap:8px}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-.bar button{width:44px;height:44px;border:1px solid #39FF14;border-radius:50%;color:#39FF14;font-size:15px;flex:none}
-#pp{background:#FF1493;border-color:#FF1493;color:#fff}
-input{flex:1;min-width:0;accent-color:#39FF14;height:44px}
-.time{font-size:12px;color:#bbb;white-space:nowrap}
+.bar button{width:44px;height:44px;border-radius:50%;flex:none;display:grid;place-items:center;background:radial-gradient(92% 60% at 50% 0,rgba(255,255,255,.42),rgba(255,255,255,.12) 62%,rgba(255,255,255,.05) 65%),rgba(20,20,24,.45);box-shadow:inset 0 1px 1px rgba(255,255,255,.65),0 5px 11px rgba(0,0,0,.5)}
+.bar button:active{transform:translateY(1px) scale(.97)}
+.bar button::before{content:'';width:15px;height:14px;background:#fff;clip-path:polygon(0 0,20% 0,20% 44%,100% 0,100% 100%,20% 56%,20% 100%,0 100%)}
+#next::before{transform:scaleX(-1)}
+#pp{width:52px;height:52px;background:var(--shine),#FF1493;box-shadow:inset 0 0 0 6px #39FF14,inset 0 0 0 7px rgba(0,0,0,.35),0 6px 14px rgba(0,0,0,.6)}
+#pp::before{width:14px;height:16px;margin-left:3px;clip-path:polygon(0 0,100% 50%,0 100%)}
+#pp.on::before{margin-left:0;clip-path:polygon(0 0,32% 0,32% 100%,68% 100%,68% 0,100% 0,100% 100%,0 100%)}
+input{flex:1;min-width:0;accent-color:#FF1493;height:44px}
+.time{font-size:12px;color:#ccc;white-space:nowrap;font-variant-numeric:tabular-nums}
 #msg{color:#FFD24A;font-size:12px;min-height:17px;margin-top:4px}
-ol{list-style:none;max-height:220px;overflow-y:auto;border-top:1px solid #333;margin-top:6px}
-li button{display:flex;gap:10px;width:100%;text-align:left;padding:9px 6px;border-bottom:1px solid #1c1c1c}
+ol{list-style:none;max-height:220px;overflow-y:auto;margin-top:6px;padding:6px;border-radius:18px;background:rgba(0,0,0,.5);box-shadow:inset 0 4px 9px rgba(0,0,0,.7),inset 0 -2px 2px rgba(255,255,255,.2)}
+ol:empty{display:none}
+li button{display:flex;gap:10px;width:100%;text-align:left;padding:9px 10px;border-radius:12px}
 li button span:nth-child(2){flex:1}
-li span:first-child,li span:last-child{color:#999}
-li button[aria-current=true]{background:#39FF141a;color:#39FF14}
+li span:first-child,li span:last-child{color:#aaa}
+li button[aria-current=true]{background:radial-gradient(92% 60% at 50% 0,rgba(255,255,255,.26),transparent 65%),#FF14934d;box-shadow:inset 0 1px 1px rgba(255,255,255,.4)}
+li button[aria-current=true] span{color:#fff}
 button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid #00BFFF;outline-offset:1px}
 </style>
 </head>
@@ -38,7 +48,7 @@ button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid #00BF
 <div class="venue" id="venue"></div>
 <div class="now" id="now"></div>
 <div class="bar">
-  <button id="prev" aria-label="Previous track">⏮</button><button id="pp" aria-label="Play">▶</button><button id="next" aria-label="Next track">⏭</button>
+  <button id="prev" aria-label="Previous track"></button><button id="pp" aria-label="Play"></button><button id="next" aria-label="Next track"></button>
   <input type="range" id="seek" min="0" max="1000" value="0" aria-label="Position in track"><span class="time" id="time">0:00</span>
 </div>
 <div id="msg" role="status"></div>
@@ -97,7 +107,7 @@ $('pp').onclick=()=>{if(T.length) au.paused?start():au.pause();};
 $('prev').onclick=()=>au.currentTime>3?au.currentTime=0:go(cur-1,true);
 $('next').onclick=()=>go(cur+1,true);
 $('open').onclick=e=>{e.preventDefault();const url=$('open').href;au.pause();ask('ui/open-link',{url}).catch(()=>window.open(url,'_blank','noopener'));};
-const label=()=>{$('pp').textContent=au.paused?'▶':'⏸';$('pp').setAttribute('aria-label',au.paused?'Play':'Pause');};
+const label=()=>{$('pp').classList.toggle('on',!au.paused);$('pp').setAttribute('aria-label',au.paused?'Play':'Pause');};
 au.onplay=au.onpause=label;
 $('seek').oninput=()=>{seeking=true;};
 $('seek').onchange=()=>{seeking=false;if(au.duration) au.currentTime=$('seek').value/1000*au.duration;};

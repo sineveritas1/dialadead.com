@@ -24,7 +24,7 @@ repo root.
 | `manifest.json`  | PWA manifest (installable app, theme color, icon). |
 | `robots.txt` / `sitemap.xml` | SEO. `sitemap.xml` is **generated** by `build_pages.py` (homepage + every year + every show). |
 | `show/*.html`, `year/*.html`, `pages.css` | **Generated** static SEO pages — see "Search engines" below. Served at `/show/YYYY-MM-DD` and `/year/YYYY`. Don't hand-edit. |
-| `build_pages.py` | **Regenerates** `show/`, `year/`, `pages.css` and `sitemap.xml` from `shows.json` + `songs.json`. No network. Re-run whenever either JSON changes. |
+| `build_pages.py` | **Regenerates** `show/`, `year/`, `pages.css` and `sitemap.xml` from `shows.json` + `songs.json`. No network. Re-run whenever either JSON changes, **or the theme variables or icons in `index.html` do**. |
 | `_redirects`     | Cloudflare Pages redirect rules (maps `/favicon.ico` and `/apple-touch-icon.png` to the Cloudinary logo). |
 | `_headers`       | Cloudflare Pages headers: `X-Robots-Tag: noindex` on `gratefuldead.pages.dev`, security headers, and per-path `Cache-Control` (edge `s-maxage` takes effect via a dashboard Cache Rule). One Cache-Control rule per path: Pages joins duplicates with a comma. |
 | `songs.json`     | Song-title index: `{ "d": [dates...], "s": { "Althea": "1f,2a,..." } }` — values are base36 offsets into `d`. Powers **search by song**. Fetched lazily, only on the first archive search. |
@@ -252,7 +252,12 @@ npx wrangler pages dev . --d1 DB=test --persist-to /tmp/dad-state   # run from t
   show, glossy buttons). Each theme is one set of variables there; new UI should use
   them (`--panel`, `--key`, `--card`, `--well`) and add its class to the matching
   `:is(…)` list. Rules above that block set layout and box sizes. Don't use ⚡: phones
-  force it to a colour emoji, so the bolt is `ϟ`, drawn by `DadIcons`.
+  force it to a colour emoji, so the bolt is `ϟ`, drawn by `DadIcons` (and 📅 is `▦`).
+- **Every other page shares that look through `pages.css`** (show, year, `/data`, `/agents`,
+  `/privacy`, `/terms`). `build_pages.py` copies the colour variables and icon font out of
+  `index.html`, so change them there and re-run it, then `build_data.py`. When `pages.css`
+  changes, bump `V` in `build_pages.py` and the `?v=` in the three hand-written pages.
+  `mcp-player.html` has its own copy because it can't load outside files.
 
 ## Testing from a web session (no local dev machine needed)
 

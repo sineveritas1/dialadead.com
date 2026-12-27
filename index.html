@@ -45,8 +45,8 @@
 <style>
 /* Icons. The symbols in the page (▶ ★ ♥ ⤴ …) are drawn by this small font, so
    they look the same on every phone. Made by build_icons.py; the bolt is ϟ
-   because phones force ⚡ to a colour emoji. */
-@font-face{font-family:'DadIcons';src:url(data:font/woff2;base64,d09GMgABAAAAAAUYAAoAAAAACWAAAATMAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAAggUKi3yIMwE2AiQDJgsmAAQgBWMHIBu6BgDG4Om0n7ebggELZ1NAe3RQKe3JBdP7TAofieJgxKC1VRFPEJpoJUTIxDCI+V7DvVEKJRISvO6RXqx9yB/6e2imumJuI4JwCWMrxVx8+DK+RdCcgaQBJuCgGVUD9xZBygM38XsAtButaFdjFEA/I354yFwRooXryDVpbAINgik4aPG5emTPB9rpu24NHm+YHcwuZp/CVJGt0HoKPcXeYb5mRiujkSV8bdFkrzHql/udUqBrcNeg9S6dvzuXdy7p+NPx88a16xShQdCssscxG1jDFoAKAMGfNCS2a3OBdoC+C7g1AB6vCZgdALPLjPYBChMiyYZKC3gKj4kB7zDA1wwwWgEmE+AxcgBSgMwBqAgAAD7+MQICChGf8lS775a6u4i4XNvyUngioTmPzzPnmotkMmHpXGa7Y5KVQbzbb+QqxYo1DqmWesmewFJV9vLVshaRMnn2KnmLRK3cFdAmTVWv0ElnSnM1c1cyrazccddZpbi457LCcVCu0fnO9LzSxuhWpXKWXKlaLVNqVjIq9RxfzfmofWY9+eigSa3iwwMntljqyRiIp+Xl/ei4J/QNTbuqXXVdWZ23izwl7Q+Us+SnQm7cU1Xts6wqoLi0zgCqytJWTzK6ilbuu5GoWWvwVq2u8tqXoL569IWU5mA8AsFgDrTHq6j5Iq7hFKMboy2g0y4Pzbs0PH+Nzvdqqa3q8rW098qIgqvXhyqJ0VLOq1uvyL/QY6a0ku3es8dia3piojNk6hxumrssVLhFCikbw6GYNYV009Z6nZUNjafGqG4hq9p/rb4i5Sq9z4FEjfpA+96hVFXB2pPnF3vltYjsaeorI9YamIdDPjXfGBsQ/ZS3O27rVoazbIR3ROzg28gTYrdC/tG9+JeEGR6tcNlz+lCIJNxnxIf2b/94Mk0zzmUArnLd3u69TwLxCc1d/W6ACZUX/xAw4mz+2ZMHg4U6GfXt81+enCytdEWAVl3lZB+fAtrV0o5/ZWZptq1acsK+Xh/Sz+PE5syyshVxtF8IBvzkJavw86Bwoc+SOM2zuqj/m7BXT3iXdNlpgfy04DutF8iwi/EyPH8UtlaRO85DkWXxXIbTouZNNjuLGYiJmtYcPXe3QoHQzsKq+4koW3RdD17rmVnkYbAsumxxWiPkQ2WUjK1ik1i2mlUoy6HNhqyscynJ5y+cVweoO/FX3zqHHjJ0q4L29bTCwnO3UPL40blzKzmfknyuH5jGVtnNsNrE6lhhIJNbt5nZYbNDQlk2VKKzQz0LoofZu+/dmz9uXD7L5os9A3YF98HzEHOkSdmrl9jytHdrUtnOqOvwd8dNo4Uzpu91dWNho2hTv5ZJdpYltdqYpbhXr08j9nfRriKErWJ7FYkrHz9qtfPntQHaWX98KyXlPKhTB6hv3dqcd70/us2bZx8eRZxcR575SlAYXPjoEUI5gCRIe1ThlJTNmdy4z+Y0/QwAnmo8n46Lg41jOQ50HgAa1EnnN3KUM5AhQfAWEDgf2WUDlqM74vGL+CAYPZHZOsxEP+zEIvHt8qvjQAAIEPrezsgcphxEgAAA35yLHAUzhEOvcCxAwAP3OUfBFi49s/N+8xqa8g95/z96Iht56IdcTMB4TMFwaFGAaRiLbEwGDQcAAAA=) format('woff2');}
+   and the calendar is ▦, because phones force ⚡ and 📅 to colour emoji. */
+@font-face{font-family:'DadIcons';src:url(data:font/woff2;base64,d09GMgABAAAAAAWUAAoAAAAACmQAAAVJAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAAgh0KjWCJXwE2AiQDKgsqAAQgBWMHIBuCBwDG4GlbP28XjEIbo1mMBiv2sgmrkKs2cv0NVl9W8PWiA593TW1SIHUVjsDIanTytzzm3AhzHbCcMTVyb89fOkrcgISbnvBjNz9zJlt7w4VWWJZcrsrw4Uf8iKB5Q0kD+ODBDlYDdxcCsERLUvsdADq9Ke2hjwbopyQQm8cDHTSoC+WvHAQNwnl5WDoigkcG/zo6+o5ng2eT92tmObOd2cnsFRuIc8QqHxsfO7/wAEO9qV4PKJ2vkvKl+tifXrdLb5cAPeqe4T3Drk/p/tW9rHtxN/7/df3qNYrwQWApumBEAAscBDIAEPxOqZ0SAKwAHUDfATwbQJpivV8RMMtBt9OdZK8m5hNXDvwqwMeG2MX4hQMBhmN6U8Bji+f4AnADyEOAqgUA4GPZQUBAIeqg8lwCgz3EwcvdViCwgImlrY2RpZWVkGe0vQG+pZHAyFYotCmdw2xzSTbV2u0KHLtSvHy1c5qJxn53SKk8Z9kqYYutLKVzpajFXiHbGdzmkKZYzjm0O+Qp56xgWlUjxzw69vFFfZfuxNm3mgto9zHfENMqk3WIZPJVQplSvyhXdAUo13c7ZR3Njwyb1mp3aOjUFhMNmUBZVJZ8ftJj+rpSJ/d/eU1Wnb+TPCG6+7IO0UnJ9bvyqrpipZoS0JwWVJWJhYZkcjkt23s9SblG6ydfVeW7N1HxNGgKKeWBBAYNU9+vS5BLR4sE2lU6N0Gllssujcy/OLpgNRdwpdRCfulqarw8Rn3l2kiZsD5NoLisG6WyketjlKsOZZkSTguYRzOmWvDenedz0ywoQS4HZs5Ew5nEdnNDgQkEpFRtrhEXnO/T7qBes82vcyIKa+e1WZzz7dOlHYWlkULK/AV6zCiGp800nKk5zQ9MkN/MsHzf1eMdyVZq/PcnKRX7dTVRmly95sS5Rb75LbYAXjJmjZZ5MOJj8/WJwTFPLHfFb9nC8JaO8YuMG36LeUHcFog+eBX/tGdGx4jdd586KLGP8B/zXvf1b89mKSe5T9CLAs83e+6JIHxBc8+g62CkouLv1oxdjtWZEwfCbDgh9fXTn56dKK30YMAueojIXisJZDdLP/aF6VBuXbn4uFO9RjLI+/imrLKyK+LuQRIOfPPFK/HjgM0C/8Xxyqd1Uf1Xm3594VcyPKestVPW32T9QEZdSBDi2cPwNeK8SR4d2TCeCXlZ9NzphmfwB2KjZzXHzNnV0cHIzsC09/FoC/RcC1vjk1XkAWAYPRa8rBGikUJKyFaxySxbzXZ0xcFN2uzss6kp586fUwQrBgtS3DzLirS9qqB6Nauw8OzNjT16ePbsYOdSU84OwSy2yvEP040sxzYdQpGZ7esM75RIWVbaujulXoGYUU5ee/YUTJpUwLIFrZCBOyOv4XOxfVvx0IG/lBKVRGkS8X9JpMslktsmWC696VykLYp7zS/lp7+MJ1VJO+q5m0lG/2VcZIzYw02yfv3sTE75tSaX7Yi4Q99cNo63OXs0/cBjQaPtxkEtJ9tRltyKHSZ2/fp9HFM/jWolIWwVOxaRtOLRQ1s6d04VrDqXH91MTT1HhhXBips3T6673W9u06bOQ+OIq8fY018ICsMKHz5EqAHoB7FnqfdceJIliP9kRNNPAeCJMqRwXh2mn8hzpvMB0KBWlr5VGG8owjwUDUAwWkhVBSxDbyTgJ/FHGPoy4jq0YxDG4S/swEKs7MROTFqfYIsYGKAxBbgEHiJBgIgadRB1iyFD6GM8YxBYQvA4QMEC7n1z8n+72zHjn/7+f/RFDvIxCHmYgsmYgdFQQY1ZmIgcTAcNBwAA) format('woff2');}
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
 :root{--pink:#FF1493;--green:#39FF14;--blue:#00BFFF;}
 
@@ -1167,7 +1167,7 @@ html:root:root .nav-arrow{font-size:.75em;line-height:1.333;}
   <!-- BUTTONS -->
   <div class="btns">
     <button class="btn-rnd" id="rnd-btn" onclick="randomShow()">ϟ RANDOM</button>
-    <button class="btn-rnd btn-today" id="today-btn" onclick="todayShow()">★ TODAY</button>
+    <button class="btn-rnd btn-today" id="today-btn" onclick="todayShow()">▦ TODAY</button>
     <button class="btn-engage" id="ebtn" onclick="engage()">ENGAGE ▶</button>
   </div>
 
@@ -2399,8 +2399,8 @@ function todayShow(){
   window.scrollTo({top:0,behavior:'smooth'});
   const where=[s.venue,s.city].filter(Boolean).join(' · ');
   const head=offset
-    ? `★ NO SHOW TODAY — NEAREST: ${MONTHS[m-1]} ${String(d).padStart(2,'0')}`
-    : `★ ON THIS DAY · ${MONTHS[m-1]} ${String(d).padStart(2,'0')}`;
+    ? `▦ NO SHOW TODAY — NEAREST: ${MONTHS[m-1]} ${String(d).padStart(2,'0')}`
+    : `▦ ON THIS DAY · ${MONTHS[m-1]} ${String(d).padStart(2,'0')}`;
   setStatus('ok',`${head} · ${y}`
     +`<br><span style="font-size:10px">${escHtml(where||'—')}</span>`
     +`<br><span style="font-size:10px">${todayIdx+1} OF ${list.length} · PRESS ENGAGE TO PLAY</span>`);

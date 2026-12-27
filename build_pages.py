@@ -22,7 +22,7 @@ shows.json or songs.json and commit the output. Makes no network requests.
 Usage:
     python3 build_pages.py
 """
-import html, json, os, shutil
+import html, json, os, re, shutil
 from collections import defaultdict
 
 SITE = 'https://dialadead.com'
@@ -39,23 +39,61 @@ def long_date(k):
     y, m, d = map(int, k.split('-')); return f'{MONTHS[m-1]} {d}, {y}'
 def where(s): return ', '.join(x for x in (real(s.get('venue')), real(s.get('city'))) if x)
 
+def theme():
+    """The homepage's icon font and MIX B colour variables, so every page shares one look."""
+    h = open('index.html', encoding='utf-8').read()
+    mix = h[h.index('MIX B'):]
+    return '\n'.join([re.search(r"@font-face\{font-family:'DadIcons'.*?\}", h).group(0),
+                      re.search(r'^:root\{.*?^\}', mix, re.S | re.M).group(0),
+                      re.search(r'^html\.purist\{.*?^\}', mix, re.S | re.M).group(0)])
+
+# Used by show/, year/, /data, /agents, /privacy and /terms. Bump V when it changes:
+# phones and the edge keep the old file otherwise. The three hand-written pages name it too.
+V = 2
+HEAD = f"""<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Unbounded:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/pages.css?v={V}">
+<script>try{{if(localStorage.puristMode)document.documentElement.className='purist'}}catch(e){{}}</script>"""
+
 CSS = """*{margin:0;padding:0;box-sizing:border-box}
-body{background:#050505;color:#ddd;font-family:'Share Tech Mono',monospace;display:flex;justify-content:center;padding:10px;line-height:1.6}
-.machine{width:100%;max-width:640px;background:#090909;border:2px solid #2a2a2a;border-radius:16px;padding:18px 16px 24px;box-shadow:0 0 0 1px #333,0 0 40px rgba(255,20,147,.1)}
-a{color:#00BFFF;text-decoration:none}a:hover{text-decoration:underline}
-.brand{display:flex;align-items:center;gap:10px;margin-bottom:14px;font-family:'Orbitron',monospace;font-weight:900;letter-spacing:4px;color:#39FF14;text-shadow:0 0 10px #39FF1466}
-.brand img{width:36px;height:36px}
-.crumbs{font-size:12px;color:#888;margin-bottom:12px}
-h1{font-family:'Orbitron',monospace;font-size:clamp(18px,5vw,24px);color:#FF1493;text-shadow:0 0 10px #FF149366;letter-spacing:1px;line-height:1.3;margin-bottom:6px}
-h2{font-family:'Orbitron',monospace;font-size:13px;color:#39FF14;letter-spacing:2px;margin:20px 0 8px}
-.where{color:#00BFFF;font-size:15px}.meta{color:#39FF14cc;font-size:13px;margin-top:2px}
-.play{display:inline-block;margin:16px 0 4px;background:#FF1493;color:#fff;font-family:'Orbitron',monospace;font-weight:700;letter-spacing:2px;padding:12px 18px;border-radius:8px;box-shadow:0 0 16px #FF149388}
-.play:hover{background:#ff3aac;text-decoration:none}
-ul{list-style:none}.songs{columns:2;column-gap:16px;font-size:14px}.songs li{break-inside:avoid}
-.shows li{padding:6px 0;border-bottom:1px solid #1a1a1a;font-size:14px}.shows .v{color:#aaa}
-.nav{display:flex;justify-content:space-between;gap:10px;margin-top:20px;font-size:13px}
-.years{display:flex;flex-wrap:wrap;gap:6px;font-size:13px}.years a{border:1px solid #2a2a2a;border-radius:4px;padding:2px 7px}
-p{font-size:14px;margin-top:8px}.foot{margin-top:24px;font-size:12px;color:#888;text-align:center}
+:root{color-scheme:dark;--bg:#0a0a0c;--txt:#e4e4e4;--l1:#FF149370;--l2:#00BFFF66;--l3:#39FF143d;--line:rgba(255,255,255,.13);--h2:#ff6dbc;--h1:linear-gradient(180deg,#ffb3dc,#ff45aa)}
+html.purist{color-scheme:light;--bg:#fff;--txt:#222;--l1:#CC000038;--l2:#00308740;--l3:#00308730;--line:rgba(0,30,100,.14);--h2:#CC0000;--h1:var(--digit)}
+body{background:var(--bg);color:var(--txt);font:500 15px/1.6 var(--fb);display:flex;justify-content:center;padding:10px}
+/* the light show stays put while the glass scrolls over it */
+body::before{content:'';position:fixed;inset:0;z-index:-1;background:radial-gradient(60% 45% at 0 8%,var(--l1),transparent),radial-gradient(60% 45% at 100% 30%,var(--l2),transparent),radial-gradient(65% 45% at 5% 68%,var(--l3),transparent),radial-gradient(65% 45% at 100% 95%,var(--l1),transparent)}
+.machine{width:100%;max-width:640px;background:var(--panel);border-radius:32px;padding:22px 20px 28px;box-shadow:var(--panel-sh)}
+a{color:var(--c);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--c);outline-offset:2px;border-radius:6px}
+.brand,.brand:hover{display:flex;align-items:center;gap:10px;width:max-content;margin-bottom:16px;font:800 17px/1.25 var(--fd);color:var(--b);text-decoration:none}
+.brand img{width:36px;height:36px;filter:drop-shadow(0 3px 4px rgba(0,0,0,.35))}
+html.purist .brand{color:#CC0000}
+html.purist .brand img{content:url(https://res.cloudinary.com/dmbeoutyi/image/upload/w_72,h_72,c_fill,f_auto,q_auto/v1774725492/Untitled_design_21_aakkji.png)}
+.crumbs{font-size:13px;color:var(--dim);margin-bottom:12px}
+h1{font:800 clamp(20px,5.6vw,27px)/1.25 var(--fd);margin-bottom:8px;text-wrap:balance;background:var(--h1);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+h2{font:700 14px/1.35 var(--fd);color:var(--b);margin:24px 0 10px}
+.where{color:var(--c);font-size:16px}.meta{color:var(--b);font-size:14px;margin-top:2px}
+.play,button{display:inline-block;border:0;border-radius:22px;background:var(--gloss),var(--a);color:var(--on);font:700 15px/1.3 var(--fd);padding:13px 22px;box-shadow:var(--pri-sh);cursor:pointer;transition:transform .12s,filter .12s}
+.play{margin:18px 0 6px}.play:hover,button:hover{filter:brightness(1.08);text-decoration:none}.play:active,button:active{transform:translateY(1px) scale(.98)}
+ul{list-style:none}.songs,.shows{background:var(--well);box-shadow:var(--well-sh);border-radius:18px;padding:12px 16px}
+.meta+.shows{margin-top:14px}
+.songs{columns:2;column-gap:16px}.songs li{break-inside:avoid;padding:1px 0}
+.shows li{padding:8px 0;border-bottom:1px solid var(--line)}.shows li:last-child{border:0}.shows .v{color:var(--dim)}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:22px}
+.nav a,.years>*{background:var(--key);box-shadow:var(--key-sh);border-radius:14px;padding:8px 13px;font-size:14px}
+.years{display:flex;flex-wrap:wrap;gap:8px}.years>*{border-radius:12px;padding:5px 11px;color:var(--ink)}.years span{background:var(--gloss),var(--a);color:var(--on)}
+.nav a:hover,.years a:hover{filter:brightness(1.1);text-decoration:none}
+p{margin-top:12px}p a,.doc li a,.doc dd a{text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}.foot{margin-top:26px;font-size:13px;color:var(--dim);text-align:center}
+/* long reads: /agents /data /privacy /terms */
+.doc{max-width:760px;font-size:16px;padding:26px clamp(18px,4.5vw,36px) 36px}
+.doc h1{font-size:clamp(24px,6.2vw,36px);line-height:1.2;margin-bottom:12px;padding-bottom:2px;background:var(--title);-webkit-background-clip:text;background-clip:text}
+.doc h2{font-size:18px;color:var(--h2);margin:38px 0 10px}
+.doc :is(p,ul,ol,dl){margin:0 0 12px}.doc :is(ul,ol){list-style:disc;padding-left:22px}.doc li{margin-bottom:7px}.doc li::marker{color:var(--a)}
+code,pre{font-family:ui-monospace,Menlo,Consolas,monospace;background:var(--well);color:var(--b)}
+code{border-radius:7px;padding:2px 7px;font-size:.9em;overflow-wrap:anywhere}
+pre{border-radius:16px;box-shadow:var(--well-sh);padding:15px 17px;overflow-x:auto;margin-bottom:14px;font-size:14px;line-height:1.5}
+.addr{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:18px 0}.addr code{font-size:17px;padding:12px 17px;border-radius:18px;box-shadow:var(--well-sh)}
+dt{color:var(--b);font-weight:700}dd{margin:0 0 11px}
 @media(max-width:420px){.songs{columns:1}}"""
 
 def page(title, desc, path, body, ld=None):
@@ -78,10 +116,7 @@ def page(title, desc, path, body, ld=None):
 <meta property="og:image" content="{LOGO}">
 <meta property="og:site_name" content="DIAL·A·DEAD">
 <meta name="twitter:card" content="summary">
-{lds}<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/pages.css">
+{lds}{HEAD}
 </head>
 <body>
 <main class="machine">
@@ -160,7 +195,7 @@ def main():
     by_year = defaultdict(list)
     for k in keys: by_year[k[:4]].append(k)
     years = sorted(by_year)
-    with open('pages.css', 'w') as f: f.write(CSS + '\n')
+    with open('pages.css', 'w', encoding='utf-8') as f: f.write(theme() + '\n' + CSS + '\n')
     for d in ('show', 'year'):
         shutil.rmtree(d, ignore_errors=True); os.makedirs(d)
     for i, k in enumerate(keys):

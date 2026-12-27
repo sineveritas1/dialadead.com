@@ -9,7 +9,7 @@ on tape, so it never says how often the band really played something.
 import csv, html, json, os, urllib.parse
 from collections import Counter
 from datetime import date
-from build_pages import BRAND, HEAD
+from build_pages import BRAND, HEAD, slug
 
 SITE = 'https://dialadead.com'
 shows = json.load(open('shows.json')); raw = json.load(open('songs.json')); D = raw['d']
@@ -61,10 +61,8 @@ def cols(c, unit):
     return ''.join(f'<i tabindex="0" role="img" aria-label="{y}: {c.get(str(y), 0)} {unit}" data-y="{y}" data-n="{c.get(str(y), 0)}"><b style="height:{c.get(str(y), 0) / m * 100:.1f}%"></b></i>' for y in range(1965, 1996))
 AX = '<div class="ax"><span>1965</span><span>1975</span><span>1985</span><span>1995</span></div>'
 table = lambda c, h: f'<details><summary>See the numbers</summary><table><tr><th>Year</th><th>{h}</th></tr>' + ''.join(f'<tr><td>{y}</td><td>{c.get(str(y), 0)}</td></tr>' for y in range(1965, 1996)) + '</table></details>'
-# Wrong in songs.json, checked against the tapes: The Weight on 1971-04-29 is the opening
-# band's set, and The Same Thing on 1971-12-31 is missing. Check any new entry the same way.
-NOT_REAL = {'The Weight', 'The Same Thing'}
-back = sorted(((gap(v), k) for k, v in songs.items() if len(v) >= 40 and k not in NOT_REAL), reverse=True)[:6]
+# Check a surprising new entry here against the tape; fix it in build_songs.py (not_theirs, ADD).
+back = sorted(((gap(v), k) for k, v in songs.items() if len(v) >= 40), reverse=True)[:6]
 star = songs['Dark Star']
 size = lambda b: f'{b / 1e6:.1f} MB' if b > 1e6 else f'{b // 1000} KB'
 
@@ -115,7 +113,7 @@ details table{{width:200px}}
 <div class="facts" id="f"><div><b>{len(star)}</b><span>nights on tape</span></div><div><b>{nice(star[0])}</b><span>first on tape</span></div><div><b>{nice(star[-1])}</b><span>last on tape</span></div></div>
 <div class="plot" id="p1"><div class="bars">{cols(Counter(d[:4] for d in star), 'nights')}</div>{AX}<div class="tip"></div></div>
 <p id="n" class="dim">Longest gap between tapes: {nice(gap(star)[1])} to {nice(gap(star)[2])}.</p>
-<p><a id="go" href="/?date={star[-1]}">Play its last night, {nice(star[-1])}</a><br><a id="ev" href="/?song=Dark+Star">Play all {len(star)} in order</a></p>
+<p><a id="go" href="/?date={star[-1]}">Play its last night, {nice(star[-1])}</a><br><a id="ev" href="/?song=Dark+Star">Play all {len(star)} in order</a><br><a id="sp" href="/song/dark-star">See every date</a></p>
 <div id="t">{table(Counter(d[:4] for d in star), 'Nights')}</div>
 
 <div id="lg"><h2>Longest versions</h2>
@@ -127,7 +125,7 @@ details table{{width:200px}}
 <h2>Gone for years, then back</h2>
 <p>The longest gaps between two nights on tape, for songs found on 40 or more.</p>
 <table><tr><th>Song</th><th>Away</th></tr>
-{''.join(f'<tr><td>{E(k)}<span><a href="/?date={a}">{nice(a)}</a> to <a href="/?date={b}">{nice(b)}</a></span></td><td>{n / 365.25:.1f} years</td></tr>' for (n, a, b), k in back)}
+{''.join(f'<tr><td><a href="/song/{slug(k)}">{E(k)}</a><span><a href="/?date={a}">{nice(a)}</a> to <a href="/?date={b}">{nice(b)}</a></span></td><td>{n / 365.25:.1f} years</td></tr>' for (n, a, b), k in back)}
 </table>
 
 <h2>Nights on tape, by year</h2>
@@ -162,6 +160,7 @@ async function pick(){{
   $('#n').textContent=a?`Longest gap between tapes: ${{fmt(a)}} to ${{fmt(b)}}.`:'';
   $('#go').href='/?date='+ds.at(-1);$('#go').textContent='Play its last night, '+fmt(ds.at(-1));
   $('#ev').href='/?song='+encodeURIComponent(k);$('#ev').textContent=`Play all ${{ds.length}} in order`;
+  $('#sp').href='/song/'+k.toLowerCase().replace(/['.]/g,'').replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
   $('#t').querySelectorAll('tr').forEach(r=>{{const y=r.cells[0].textContent;if(+y) r.cells[1].textContent=c[y]||0;}});
   lens||=fetch('/longest.json').then(r=>r.json()).catch(()=>{{lens=null;return {{}};}});
   const L=(await lens)[k]; if($('#q').value.trim().toLowerCase()!==v) return;

@@ -1,3 +1,4 @@
+import {canonSong,rawKey} from './_names.js';
 // Shared by /mcp, /api/play and /api/charts. Exports no onRequest*, so Pages
 // does not turn this file into a route.
 export const SITE='https://dialadead.com';
@@ -22,7 +23,10 @@ export function load(env,url){
   })().catch(e=>{data=null;throw e;});             // don't cache a failure
 }
 // "Truckin'", "truckin" and "Truckin’" are one song.
-export const norm=s=>String(s||'').toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]/g,'');
+// So is every spelling in the SONG_CANON table.
+// The same rule as slug() in build_pages.py.
+export const songUrl=n=>'https://dialadead.com/song/'+n.toLowerCase().replace(/['.]/g,'').replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+export const norm=s=>rawKey(canonSong(s||''));
 
 // ── Play counter (D1, binding name DB) ────────────────────────────────────────
 // One row per day + show + song + source, holding a tally. No IP, cookie, user

@@ -95,7 +95,7 @@ ul{list-style:none}.songs,.shows{background:var(--well);box-shadow:var(--well-sh
 .bars b{display:block;width:calc(100% - 2px);max-width:16px;background:linear-gradient(90deg,rgba(255,255,255,.45),transparent 45%,rgba(0,0,0,.25)),var(--b);border-radius:5px 5px 0 0}
 .ax{display:flex;justify-content:space-between;font-size:13px;color:var(--dim);margin-top:4px}
 .shows .t{float:right;color:var(--ink)}
-details{background:var(--key);box-shadow:var(--key-sh);border-radius:14px;margin-top:8px}summary{cursor:pointer;padding:9px 14px}summary .v{color:var(--dim)}details ul{padding:0 14px 10px}details li{padding:4px 0}details .v{color:var(--dim)}
+details{background:var(--key);box-shadow:var(--key-sh);border-radius:14px;margin-top:8px}summary{cursor:pointer;padding:9px 14px}summary .v{color:var(--dim)}details[open]{background:var(--card)}details ul{padding:0 14px 10px}details li{padding:4px 0}details .v{color:var(--dim)}
 p{margin-top:12px}p a,.doc li a,.doc dd a{text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}.foot{margin-top:26px;font-size:13px;color:var(--dim);text-align:center}
 /* long reads: /agents /data /privacy /terms */
 .doc{max-width:760px;font-size:16px;padding:26px clamp(18px,4.5vw,36px) 36px}

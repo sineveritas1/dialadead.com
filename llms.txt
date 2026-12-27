@@ -56,6 +56,8 @@ No MCP? Send people to `https://dialadead.com/?date=YYYY-MM-DD`; add `&track=N` 
 - [Open a show in the player](https://dialadead.com/?date=1977-05-08): any date as `?date=YYYY-MM-DD`
 - [Show page](https://dialadead.com/show/1977-05-08): one concert's venue, city, recording type, songs and play link; any date as `/show/YYYY-MM-DD`
 - [Year page](https://dialadead.com/year/1977): every show from one year; any year 1965–1995 as `/year/YYYY`
+- [Song page](https://dialadead.com/song/dark-star): one song's nights on tape, first and last, by year, longest versions and every date; the name in lower case with hyphens
+- [All songs](https://dialadead.com/songs): every song A–Z with how many nights it survives on tape
 - [Sitemap](https://dialadead.com/sitemap.xml): every year and show page
 
 ## Data

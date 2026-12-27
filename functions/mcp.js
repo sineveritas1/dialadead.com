@@ -2,7 +2,7 @@
 // Stateless Streamable HTTP, hand-written, no dependencies. Speaks the current
 // revision (2026-07-28: version in _meta on every request) and the older
 // initialize handshake, because chat apps are split between the two.
-import {SITE,CORS,json,load,norm,isoDay,bump,charts} from './_lib.js';
+import {SITE,CORS,json,load,norm,isoDay,bump,charts,songUrl} from './_lib.js';
 import {cleanName} from './_names.js';
 import {searchHistory,essaysOn,essaysAbout,READING} from './_history.js';
 import {era,knownAs,talk,SEASON} from './_lore.js';
@@ -228,7 +228,7 @@ async function call(name,a,{env,request,waitUntil}){
     case 'search_song':{
       const names=findSong(d,a.song);
       if(!names.length) return out(`No song matching "${String(a.song).slice(0,100)}" in the index.`,{total:0,shows:[]});
-      return listOut(`${names[0]}${a.year?` in ${a.year}`:''}`,inYear(d.songs.get(names[0])),d,limit,{song:names[0],...(names[1]?{other_matches:names.slice(1)}:{})});
+      return listOut(`${names[0]}${a.year?` in ${a.year}`:''}`,inYear(d.songs.get(names[0])),d,limit,{song:names[0],song_page:songUrl(names[0]),...(names[1]?{other_matches:names.slice(1)}:{})});
     }
     case 'on_this_day':{
       const md=a.month_day||isoDay().slice(5);
@@ -245,7 +245,7 @@ async function call(name,a,{env,request,waitUntil}){
       const found=await searchHistory(env,request.url,q,name);
       const essays=await essaysAbout(env,request.url,q);
       const ks=name?d.songs.get(name):null;
-      const song=ks&&{name,shows_in_index:ks.length,first_in_index:ks[0],last_in_index:ks[ks.length-1]};
+      const song=ks&&{name,song_page:songUrl(name),shows_in_index:ks.length,first_in_index:ks[0],last_in_index:ks[ks.length-1]};
       return out([...found.map(f=>`## ${f.title}\n${f.text}\nSource: ${f.source}, ${f.url} (${f.license}${f.excerpt?', excerpt':''})`),
         found.length?'':`Nothing in the history index matches "${q}".`,
         song?`On Dial-A-Dead: ${song.name} is on ${ks.length} indexed shows, ${song.first_in_index} to ${song.last_in_index}.`:'',

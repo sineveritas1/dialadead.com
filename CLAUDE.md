@@ -23,7 +23,7 @@ repo root.
 | `shows.json`     | Index of ~2,075 shows: `{ "YYYY-MM-DD": { id, venue, city, type } }`. One **recommended** recording per date, used for the browsable archive, RANDOM, and the fast path on ENGAGE. |
 | `manifest.json`  | PWA manifest (installable app, theme color, icon). |
 | `robots.txt` / `sitemap.xml` | SEO. `sitemap.xml` is **generated** by `build_pages.py` (homepage + every year + every show). |
-| `show/*.html`, `year/*.html`, `pages.css` | **Generated** static SEO pages — see "Search engines" below. Served at `/show/YYYY-MM-DD` and `/year/YYYY`. Don't hand-edit. |
+| `show/*.html`, `year/*.html`, `song/*.html`, `songs.html`, `pages.css` | **Generated** static SEO pages — see "Search engines" below. Served at `/show/YYYY-MM-DD`, `/year/YYYY`, `/song/dark-star` and `/songs`. Don't hand-edit. |
 | `build_pages.py` | **Regenerates** `show/`, `year/`, `pages.css` and `sitemap.xml` from `shows.json` + `songs.json`. No network. Re-run whenever either JSON changes, **or the theme variables or icons in `index.html` do**. |
 | `_redirects`     | Cloudflare Pages redirect rules (maps `/favicon.ico` and `/apple-touch-icon.png` to the Cloudinary logo). |
 | `_headers`       | Cloudflare Pages headers: `X-Robots-Tag: noindex` on `gratefuldead.pages.dev`, security headers, and per-path `Cache-Control` (edge `s-maxage` takes effect via a dashboard Cache Rule). One Cache-Control rule per path: Pages joins duplicates with a comma. |
@@ -104,6 +104,7 @@ about ten minutes. **Don't raise the concurrency** — see the rate-limit note b
 ```bash
 python3 build_songs.py --limit 20   # spot-check
 python3 build_songs.py              # full rebuild (~10 min)
+python3 build_songs.py --offline    # from .tracks_cache.json (build_lengths.py writes it), no requests
 ```
 
 It reuses `cleanName()` (ported to Python) so indexed titles match what the setlist
@@ -111,6 +112,13 @@ displays, splits segues (`Scarlet > Fire` indexes both), drops non-songs (tuning
 crowd, banter) and songs appearing only once — those are nearly all junk titles.
 Dates are stored as base36 offsets into a shared date list, which keeps ~36k
 song/show pairs down to ~158 KB for 660 songs.
+
+**One song, one name.** Tapers spell a song many ways, and each spelling used to be counted
+apart. `SONG_CANON` in `index.html` is the one table of spellings; `build_songs.py` reads it
+from there and `functions/_names.js` holds a verbatim copy. To merge a new spelling, add it to
+both, then run `build_songs.py --offline`, `build_pages.py` and `build_data.py`. `not_theirs()`
+drops the opening band's songs (New Riders, 1970-71 tapes), `SKIP` drops stage talk, and `ADD`
+holds checked songs the tape labels miss. Song pages say "on tape", never "played N times".
 
 The browser fetches it **only on the first search**, so it costs nothing on a normal
 visit, and if the fetch fails, search silently falls back to venue/city/date.
@@ -194,7 +202,7 @@ changed dates against the current file.
   `shows.json`/`songs.json` through `env.ASSETS`; only `play_show` and
   `get_setlist` call Archive.org. `play_show` points at `ui://dial-a-dead/player`
   (`mcp-player.html`), which MCP Apps hosts draw in the chat.
-- `functions/_names.js` is a verbatim copy of `cleanName()`…`canonSong()` from
+- `functions/_names.js` is a verbatim copy of `cleanName()`…`canonSong()` (the song table included) from
   `index.html`. Change both together.
 - `functions/_lore.js` maps fan phrases ("Europe '72", "Wall of Sound", "Pigpen era")
   to date ranges for `find_show`/`play_show`. Keep tool descriptions and `llms.txt`

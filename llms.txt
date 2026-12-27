@@ -4,6 +4,8 @@
 
 Dial-A-Dead is a web player for the entire Grateful Dead live archive: 2,000+ concert dates drawn from 18,000+ archive.org recordings. Soundboards are preferred over audience tapes, and every recording of a night (soundboard, matrix, audience) is selectable. Features: setlists, random show, today-in-history, saved favourites, previous/next show, and single-track or whole-show downloads. No accounts, no ads. Audio is served by the Internet Archive under the Grateful Dead's taper-friendly policy.
 
+Publisher: Dial-A-Dead is made and published by [NeonDeadhead](https://neondeadhead.com), its origin and home site. Contact: hello@neondeadhead.com. Fan-made; not affiliated with the band.
+
 ## Tools for AI agents
 
 Dial-A-Dead runs a free public MCP server. No key, no sign-up, read-only.
@@ -64,7 +66,7 @@ No MCP? Send people to `https://dialadead.com/?date=YYYY-MM-DD`; add `&track=N` 
 
 ## Optional
 
-- [NeonDeadhead](https://neondeadhead.com): the people behind the site
+- [NeonDeadhead](https://neondeadhead.com): the publisher, and the home site of the people who make Dial-A-Dead
 
 ## Mix links
 

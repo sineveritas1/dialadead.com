@@ -49,7 +49,7 @@ SETS = [('shows.csv', 'Shows', f'{len(shows):,} concerts: date, venue, city, rec
         ('performances.csv', 'Performances', f'{perf:,} rows: every song on every indexed night', 'text/csv')]
 ld = {'@context': 'https://schema.org', '@type': 'DataCatalog', 'name': 'Dead Data', 'url': f'{SITE}/data',
       'description': 'Open data about Grateful Dead concerts and songs, 1965-1995, compiled from recordings on Archive.org.',
-      'publisher': {'@type': 'Organization', 'name': 'Dial-A-Dead', 'url': SITE},
+      'publisher': {'@type': 'Organization', 'name': 'NeonDeadhead', 'url': 'https://neondeadhead.com'},
       'dataset': [{'@type': 'Dataset', 'name': f'Grateful Dead {n.lower()} on tape, 1965-1995', 'description': f'{d}. Compiled by Dial-A-Dead from Archive.org recordings; covers nights that survive on tape, not every concert played.',
                    'url': f'{SITE}/data', 'isAccessibleForFree': True, 'temporalCoverage': f'{min(shows)}/{max(shows)}', 'creator': {'@type': 'Organization', 'name': 'Dial-A-Dead', 'url': SITE},
                    'isBasedOn': 'https://archive.org/details/GratefulDead', 'keywords': ['Grateful Dead', 'concerts', 'setlists', 'live music'],

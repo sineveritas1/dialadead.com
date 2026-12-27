@@ -34,7 +34,7 @@
 
 <!-- Schema.org -->
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"DIAL·A·DEAD","url":"https://dialadead.com/","description":"Stream any Grateful Dead show from 1965–1995. Soundboards and audience recordings from Archive.org, free.","applicationCategory":"MusicApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"NeonDeadhead","url":"https://neondeadhead.com"}}
+{"@context":"https://schema.org","@type":"WebApplication","name":"DIAL·A·DEAD","url":"https://dialadead.com/","description":"Stream any Grateful Dead show from 1965–1995. Soundboards and audience recordings from Archive.org, free.","applicationCategory":"MusicApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"NeonDeadhead","url":"https://neondeadhead.com"},"publisher":{"@type":"Organization","name":"NeonDeadhead","url":"https://neondeadhead.com"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"MusicGroup","name":"Grateful Dead","sameAs":["https://archive.org/details/GratefulDead","https://en.wikipedia.org/wiki/Grateful_Dead"]}
@@ -1082,6 +1082,7 @@ html:root:root :is(.footer,.disclaimer,.nav-label,.show-nav-btn){-webkit-text-st
 html:root:root :is(.subtitle,.dest-lbl,.show-date-big,.faves-header,.source-label,.archive-toggle-label,.track-icon,.status,.cursor){text-shadow:none !important;}
 .footer a{text-shadow:none !important;}
 html:root:not(.purist) .footer a[href*="archive.org"]{color:#aaa !important;}
+html.purist .footer .disclaimer a{color:inherit !important;}
 html:root:not(.purist) :is(.disclaimer,.arch-about){color:#aaa;}
 html:root:root .title{
   font-weight:800;letter-spacing:0;font-size:clamp(25px,7.7vw,36px);line-height:calc(clamp(26px,8vw,38px)*1.254);
@@ -1282,7 +1283,7 @@ html:root:root .nav-arrow{font-size:.75em;line-height:1.333;}
   <div class="footer-phones"><a href="tel:+19048782546" style="color:#FF1493;text-decoration:none;text-shadow:0 0 8px #FF149355;">(904) TRUCKIN'</a><br>
   <a href="tel:+19048782546" style="color:#FF1493;text-decoration:none;text-shadow:0 0 8px #FF149355;">(904) 878-2546</a></div>
   <a href="https://archive.org/details/GratefulDead" style="color:#888;text-decoration:none;">☆ GRATEFUL DEAD ARCHIVE.ORG ☆</a>
-  <div class="disclaimer">Fan-made site · <a href="/agents" style="color:inherit">AI agents</a> · <a href="/data" style="color:inherit">Dead data</a></div>
+  <div class="disclaimer"><a href="https://neondeadhead.com" style="color:inherit">Fan-made site</a> · <a href="/agents" style="color:inherit">AI agents</a> · <a href="/data" style="color:inherit">Dead data</a></div>
 </div>
 </main>
 

@@ -5,6 +5,7 @@
   "version": "1.0.0",
   "description": "Grateful Dead shows, songs and history. Free, no key. Read-only.",
   "contact": {
+   "name": "NeonDeadhead (publisher, https://neondeadhead.com)",
    "url": "https://dialadead.com/agents"
   }
  },

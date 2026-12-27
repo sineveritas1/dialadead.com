@@ -37,6 +37,7 @@ repo root.
 | `openapi.json`, `.well-known/api-catalog` | Lists of the open APIs, for agents and catalogs. |
 | `privacy.html`, `terms.html` | Required by app directories. Linked from `/agents`, not the homepage. Keep them true if storage changes. |
 | `longest.json`, `build_lengths.py` | **Generated** top 10 longest versions per song. Lengths that stand out are checked against other tapes of the night (two songs on one track is common); `REAL` lists true ones that check would drop. ~30 min, polite pacing; `--offline` rewrites from `.tracks_cache.json`. Run `build_data.py` after. |
+| `build_icons.py` | **Regenerates** the small `DadIcons` font embedded in `index.html`, which draws every symbol (▶ ★ ♥ ⤴ …). Not part of the served site. |
 | `functions/`     | Cloudflare Pages Functions: `/mcp`, `/api/play`, `/api/charts`, `/api/history`. See "AI agents and the play counter". |
 | `_routes.json`   | Limits Functions to those paths, so every other request stays plain static (and free). |
 | `agents.html`    | Public "connect your AI" page at `/agents`. Hand-written. |
@@ -247,6 +248,11 @@ npx wrangler pages dev . --d1 DB=test --persist-to /tmp/dad-state   # run from t
 - Terse, existing-style JS (short names, packed lines). Match what's there.
 - `escHtml()` any Archive.org / user-derived string before putting it in the DOM.
 - Two themes: neon (default) and `html.purist`. If you add UI, style **both**.
+- **The look lives in the `MIX B` block at the end of the CSS** (glass panels, light
+  show, glossy buttons). Each theme is one set of variables there; new UI should use
+  them (`--panel`, `--key`, `--card`, `--well`) and add its class to the matching
+  `:is(…)` list. Rules above that block set layout and box sizes. Don't use ⚡: phones
+  force it to a colour emoji, so the bolt is `ϟ`, drawn by `DadIcons`.
 
 ## Testing from a web session (no local dev machine needed)
 

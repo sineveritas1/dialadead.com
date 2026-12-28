@@ -1,266 +1,388 @@
 {
- "openapi": "3.1.0",
- "info": {
-  "title": "Dial-A-Dead open data",
-  "version": "1.3.0",
-  "description": "Grateful Dead shows, songs and history. Free: no key, no wallet. Read-only.",
-  "contact": {
-   "name": "NeonDeadhead (publisher, https://neondeadhead.com)",
-   "url": "https://dialadead.com/agents"
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Dial-A-Dead open data",
+    "version": "1.4.0",
+    "description": "Grateful Dead shows, songs and history. Free: no key, no wallet. Read-only.",
+    "contact": {
+      "name": "NeonDeadhead (publisher, https://neondeadhead.com)",
+      "url": "https://dialadead.com/agents"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://dialadead.com"
+    }
+  ],
+  "paths": {
+    "/api/shows": {
+      "get": {
+        "summary": "Find concerts by venue, city, date, year, tour or era in everyday wording",
+        "operationId": "findShows",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "maxLength": 100
+            },
+            "example": "Wall of Sound Boston"
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 50,
+              "default": 10
+            },
+            "example": 10
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "400": {
+            "description": "Something is missing from the request"
+          },
+          "404": {
+            "description": "No match"
+          }
+        }
+      }
+    },
+    "/api/setlist": {
+      "get": {
+        "summary": "One concert: tracks in the order played, lengths and MP3 stream links",
+        "operationId": "getSetlist",
+        "parameters": [
+          {
+            "name": "date",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "example": "1977-05-08"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "400": {
+            "description": "Something is missing from the request"
+          },
+          "404": {
+            "description": "No match"
+          }
+        }
+      }
+    },
+    "/api/song": {
+      "get": {
+        "summary": "Every concert where a song was played, by year if you like",
+        "operationId": "searchSong",
+        "parameters": [
+          {
+            "name": "name",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "maxLength": 100
+            },
+            "example": "Dark Star"
+          },
+          {
+            "name": "year",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1965,
+              "maximum": 1995
+            },
+            "example": 1972
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 50,
+              "default": 10
+            },
+            "example": 10
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "400": {
+            "description": "Something is missing from the request"
+          },
+          "404": {
+            "description": "No match"
+          }
+        }
+      }
+    },
+    "/api/connections": {
+      "get": {
+        "summary": "Dead Connections: the nights, people, songs, venues, records and essays tied to a topic, or what two topics share",
+        "operationId": "deadConnections",
+        "parameters": [
+          {
+            "name": "topic",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "maxLength": 100
+            },
+            "example": "Dark Star"
+          },
+          {
+            "name": "to",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 100
+            },
+            "example": "Winterland"
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 200,
+              "default": 50
+            },
+            "example": 50
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "404": {
+            "description": "No such topic"
+          }
+        }
+      }
+    },
+    "/api/history": {
+      "get": {
+        "summary": "Search Grateful Dead history: Wikipedia passages with sources, and links to essays",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "maxLength": 200
+            },
+            "example": "Wall of Sound"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "operationId": "searchHistory"
+      }
+    },
+    "/api/charts": {
+      "get": {
+        "summary": "Most-played shows and songs on Dial-A-Dead, as anonymous totals",
+        "parameters": [
+          {
+            "name": "days",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 90,
+              "default": 7
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "operationId": "listeningChart"
+      }
+    },
+    "/shows.json": {
+      "get": {
+        "summary": "Every indexed show, by date",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "operationId": "shows"
+      }
+    },
+    "/songs.json": {
+      "get": {
+        "summary": "Every indexed song. Values are base36 offsets into the date list d",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "operationId": "songs"
+      }
+    },
+    "/datasets/shows.csv": {
+      "get": {
+        "summary": "Shows as CSV",
+        "operationId": "showsCsv",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/csv": {}
+            }
+          }
+        }
+      }
+    },
+    "/datasets/songs.csv": {
+      "get": {
+        "summary": "Songs as CSV: counts, first and last date, longest gap",
+        "operationId": "songsCsv",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/csv": {}
+            }
+          }
+        }
+      }
+    },
+    "/datasets/performances.csv": {
+      "get": {
+        "summary": "One row per song per night, as CSV",
+        "operationId": "performancesCsv",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/csv": {}
+            }
+          }
+        }
+      }
+    },
+    "/datasets/longest_versions.csv": {
+      "get": {
+        "summary": "Up to 10 longest versions of each song, as CSV",
+        "operationId": "longestCsv",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/csv": {}
+            }
+          }
+        }
+      }
+    },
+    "/connections/find.json": {
+      "get": {
+        "summary": "Every topic, song and venue as [name, page path, kind]. Add .json to a /connections, /song or /venue path for its data",
+        "operationId": "connectionsIndex",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/feed.json": {
+      "get": {
+        "summary": "This Day in Dead History: one show from today's date for each of the last 14 days, newest first, as JSON Feed 1.1",
+        "operationId": "dailyShows",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/feed+json": {}
+            }
+          }
+        }
+      }
+    },
+    "/feed.xml": {
+      "get": {
+        "summary": "The same daily shows as RSS",
+        "operationId": "dailyShowsRss",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/rss+xml": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/usage": {
+      "get": {
+        "summary": "How often AI apps used each MCP tool, as totals",
+        "parameters": [
+          {
+            "name": "days",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 90,
+              "default": 30
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "operationId": "toolUsage"
+      }
+    },
+    "/.well-known/x402": {
+      "get": {
+        "summary": "Price list. Every tool, API and feed is free; the only x402 address is an optional tip",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "operationId": "priceList"
+      }
+    }
   }
- },
- "servers": [
-  {
-   "url": "https://dialadead.com"
-  }
- ],
- "paths": {
-  "/api/connections": {
-   "get": {
-    "summary": "Dead Connections: the nights, people, songs, venues, records and essays tied to a topic, or what two topics share",
-    "operationId": "deadConnections",
-    "parameters": [
-     {
-      "name": "topic",
-      "in": "query",
-      "required": true,
-      "schema": {
-       "type": "string",
-       "maxLength": 100
-      },
-      "example": "Dark Star"
-     },
-     {
-      "name": "to",
-      "in": "query",
-      "required": false,
-      "schema": {
-       "type": "string",
-       "maxLength": 100
-      },
-      "example": "Winterland"
-     },
-     {
-      "name": "limit",
-      "in": "query",
-      "required": false,
-      "schema": {
-       "type": "integer",
-       "minimum": 1,
-       "maximum": 200,
-       "default": 50
-      },
-      "example": 50
-     }
-    ],
-    "responses": {
-     "200": {
-      "description": "OK"
-     },
-     "404": {
-      "description": "No such topic"
-     }
-    }
-   }
-  },
-  "/api/history": {
-   "get": {
-    "summary": "Search Grateful Dead history: Wikipedia passages with sources, and links to essays",
-    "parameters": [
-     {
-      "name": "q",
-      "in": "query",
-      "required": true,
-      "schema": {
-       "type": "string",
-       "maxLength": 200
-      },
-      "example": "Wall of Sound"
-     }
-    ],
-    "responses": {
-     "200": {
-      "description": "OK"
-     }
-    },
-    "operationId": "searchHistory"
-   }
-  },
-  "/api/charts": {
-   "get": {
-    "summary": "Most-played shows and songs on Dial-A-Dead, as anonymous totals",
-    "parameters": [
-     {
-      "name": "days",
-      "in": "query",
-      "schema": {
-       "type": "integer",
-       "minimum": 1,
-       "maximum": 90,
-       "default": 7
-      }
-     }
-    ],
-    "responses": {
-     "200": {
-      "description": "OK"
-     }
-    },
-    "operationId": "listeningChart"
-   }
-  },
-  "/shows.json": {
-   "get": {
-    "summary": "Every indexed show, by date",
-    "parameters": [],
-    "responses": {
-     "200": {
-      "description": "OK"
-     }
-    },
-    "operationId": "shows"
-   }
-  },
-  "/songs.json": {
-   "get": {
-    "summary": "Every indexed song. Values are base36 offsets into the date list d",
-    "parameters": [],
-    "responses": {
-     "200": {
-      "description": "OK"
-     }
-    },
-    "operationId": "songs"
-   }
-  },
-  "/datasets/shows.csv": {
-   "get": {
-    "summary": "Shows as CSV",
-    "operationId": "showsCsv",
-    "responses": {
-     "200": {
-      "description": "OK",
-      "content": {
-       "text/csv": {}
-      }
-     }
-    }
-   }
-  },
-  "/datasets/songs.csv": {
-   "get": {
-    "summary": "Songs as CSV: counts, first and last date, longest gap",
-    "operationId": "songsCsv",
-    "responses": {
-     "200": {
-      "description": "OK",
-      "content": {
-       "text/csv": {}
-      }
-     }
-    }
-   }
-  },
-  "/datasets/performances.csv": {
-   "get": {
-    "summary": "One row per song per night, as CSV",
-    "operationId": "performancesCsv",
-    "responses": {
-     "200": {
-      "description": "OK",
-      "content": {
-       "text/csv": {}
-      }
-     }
-    }
-   }
-  },
-  "/datasets/longest_versions.csv": {
-   "get": {
-    "summary": "Up to 10 longest versions of each song, as CSV",
-    "operationId": "longestCsv",
-    "responses": {
-     "200": {
-      "description": "OK",
-      "content": {
-       "text/csv": {}
-      }
-     }
-    }
-   }
-  },
-  "/connections/find.json": {
-   "get": {
-    "summary": "Every topic, song and venue as [name, page path, kind]. Add .json to a /connections, /song or /venue path for its data",
-    "operationId": "connectionsIndex",
-    "responses": {
-     "200": {
-      "description": "OK"
-     }
-    }
-   }
-  },
-  "/feed.json": {
-   "get": {
-    "summary": "This Day in Dead History: one show from today's date for each of the last 14 days, newest first, as JSON Feed 1.1",
-    "operationId": "dailyShows",
-    "responses": {
-     "200": {
-      "description": "OK",
-      "content": {
-       "application/feed+json": {}
-      }
-     }
-    }
-   }
-  },
-  "/feed.xml": {
-   "get": {
-    "summary": "The same daily shows as RSS",
-    "operationId": "dailyShowsRss",
-    "responses": {
-     "200": {
-      "description": "OK",
-      "content": {
-       "application/rss+xml": {}
-      }
-     }
-    }
-   }
-  },
-  "/api/usage": {
-   "get": {
-    "summary": "How often AI apps used each MCP tool, as totals",
-    "parameters": [
-     {
-      "name": "days",
-      "in": "query",
-      "schema": {
-       "type": "integer",
-       "minimum": 1,
-       "maximum": 90,
-       "default": 30
-      }
-     }
-    ],
-    "responses": {
-     "200": {
-      "description": "OK"
-     }
-    },
-    "operationId": "toolUsage"
-   }
-  },
-  "/.well-known/x402": {
-   "get": {
-    "summary": "Price list. Every tool, API and feed is free; the only x402 address is an optional tip",
-    "responses": {
-     "200": {
-      "description": "OK"
-     }
-    },
-    "operationId": "priceList"
-   }
-  }
- }
 }

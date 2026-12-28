@@ -14,7 +14,7 @@ from build_pages import BRAND, HEAD, slug
 SITE = 'https://dialadead.com'
 shows = json.load(open('shows.json')); raw = json.load(open('songs.json')); D = raw['d']
 songs = {k: sorted(D[int(x, 36)] for x in v.split(',')) for k, v in raw['s'].items()}
-arts = len(json.load(open('history/index.json'))); essays = len(json.load(open('history/links.json')))
+arts = sum('own' not in e for e in json.load(open('history/index.json'))); essays = len(json.load(open('history/links.json')))
 perf = sum(map(len, songs.values()))
 E = html.escape
 nice = lambda k: f'{date.fromisoformat(k):%b} {int(k[8:])}, {k[:4]}'

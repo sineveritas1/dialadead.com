@@ -14,6 +14,7 @@ listed by title and linked, never copied. Every date in the text that we have a 
 link to that night, which is the part Wikipedia can't do.
 """
 import json, os, re
+import build_hotline as hotline
 from collections import defaultdict
 from datetime import date
 from html import escape
@@ -236,6 +237,7 @@ class Connections:
     def shelf(self, i): return FIX.get(i) or KIND.get(self.art[i].get('kind'), 'culture')
 
     def topic_page(self, page, i, site):
+        if i == hotline.ID: return hotline.html(page, self.chips(['grateful-dead-archive', 'deadhead', 'taper-concert', 'jerry-garcia']), site)
         a = self.art[i]; t = bare(a['title']); sh = self.shelf(i); label = next(x[1] for x in SHELVES if x[0] == sh)
         lead, folds, cut = self.story(i)
         body = [f'<div class="crumbs"><a href="/">Home</a> › <a href="/connections">Connections</a> › <a href="/connections#{sh}">{esc(label.capitalize())}</a></div>', f'<h1>{esc(t)}</h1>', f'<div class="lead">{lead}</div>']
@@ -357,6 +359,7 @@ class Connections:
         n_song, n_room = len(self.song_art), sum(len(r['dates']) > 1 for r in self.rooms.values())
         body = ['<div class="crumbs"><a href="/">Home</a> › Connections</div><h1>Dead Connections</h1>',
                 f'<p>Band history, AI connectors and data products. See how the people, songs, rooms and records tie together. Any date we have a tape for is a link you can play.</p>',
+                hotline.card(),
                 '<input id="q" type="search" placeholder="Find a person, song, room or record" aria-label="Search Dead Connections" autocomplete="off"><ul class="shows" id="r" hidden></ul>',
                 f'<div class="tiles"><a href="#history"><b>Band History</b><span>Thirty years, seven eras</span></a><a href="/agents"><b>AI Connectors</b><span>Connect your AI, free</span></a><a href="/data"><b>Data Products</b><span>Counts, gaps, downloads</span></a><a href="/songs"><b>Songs</b><span>{len(self.songs)} songs, {n_song} with their story</span></a><a href="/venues"><b>Venues</b><span>{len(self.rooms)} rooms, every night</span></a>'
                 f'<a href="/connections/essays"><b>Essays</b><span>{len(self.essays):,} articles to read</span></a></div>',
@@ -369,7 +372,7 @@ class Connections:
         for k, label, about in SHELVES:
             ids = sorted(groups.get(k, []), key=key)
             if ids: body.append(f'<details id="{k}"><summary><b>{label}</b> <span class="v">· {len(ids)}</span></summary><div class="in"><p>{esc(about)}.</p><ul class="cols">' + ''.join(f'<li><a href="{self.path[i]}">{esc(bare(self.art[i]["title"]))}</a></li>' for i in ids) + '</ul></div></details>')
-        body.append('<p class="src">Stories come from Wikipedia under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, credited on each page. Counts are our own, from tapes on Archive.org. '
+        body.append('<p class="src">The hotline story is ours. The others come from Wikipedia under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, credited on each page. Counts are our own, from tapes on Archive.org. '
                     'Also worth your time: <a href="https://artsites.ucsc.edu/GDead/agdl/">The Annotated Grateful Dead Lyrics</a>, <a href="https://www.deaddisc.com/">the Family Discography</a>, <a href="https://www.gdao.org/">Grateful Dead Archive Online</a> and <a href="https://www.dead.net/">Dead.net</a>. '
                     'Your AI can search all of this too: <a href="/agents">connect it</a>. For a show from today\'s date every day, follow <a href="/feed.xml">This Day in Dead History</a>.</p>')
         body.append('''<script>
@@ -391,7 +394,7 @@ const o=()=>{const d=location.hash.length>1&&document.getElementById(location.ha
         if a:
             first = next((p for p in a['text'].split('\n') if p.strip() and p[:2] != '=='), '')
             n['about'] = first if len(first) < 700 else first[:700].rsplit(' ', 1)[0] + '…'
-            n['source'] = {'title': a['title'], 'site': 'Wikipedia', 'url': a['url'], 'license': 'CC BY-SA 4.0'}
+            n['source'] = {'title': a['title'], 'site': a['source'], 'url': a['url'], 'license': a['license']}
         n['nights'], n['nights_are'] = list(nights), basis
         if a and basis != 'named in its story': n['story_nights'] = self.story_dates[i]
         n['related'] = [[bare(self.art[t]['title']), self.path[t], self.label(t)] for t in (self.near(i, 14) if a else [])]

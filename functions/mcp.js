@@ -94,7 +94,7 @@ const brief=(d,k)=>{const s=d.shows[k];return {date:k,venue:s.venue||'',city:s.c
 const line=s=>`${s.date}: ${[s.venue,s.city].filter(Boolean).join(', ')||'venue unknown'} (${s.recording}${s.known_as?`; ${s.known_as.join(', ')}`:''}) ${s.play_url}`;
 const pick=a=>a[Math.floor(Math.random()*a.length)];
 const clamp=(n,lo,hi,def)=>Number.isFinite(+n)&&n!=null?Math.min(hi,Math.max(lo,Math.floor(+n))):def;
-class Bad extends Error{}                             // message is safe to show the model
+export class Bad extends Error{}                             // message is safe to show the model
 
 function findShows(d,q){
   q=String(q||'').toLowerCase().replace(/[’`]/g,"'").trim();
@@ -172,7 +172,7 @@ function longestTrack(ts,song){
 }
 let lens=null;
 const longest=(env,url)=>lens||=env.ASSETS.fetch(new URL('/longest.json',url)).then(r=>{if(!r.ok) throw new Error('longest '+r.status);return r.json();}).catch(e=>{lens=null;throw e;});
-async function call(name,a,{env,request,waitUntil}){
+export async function call(name,a,{env,request,waitUntil}){
   const d=await load(env,request.url);
   const asked=k=>{if(env.DB) waitUntil(bump(env,k,[''],'agent').catch(e=>console.error('count',e&&e.message)));};
   const inYear=ks=>a.year==null?ks:ks.filter(k=>k.startsWith(a.year+'-'));

@@ -2,7 +2,7 @@
  "openapi": "3.1.0",
  "info": {
   "title": "Dial-A-Dead open data",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Grateful Dead shows, songs and history. Free, no key. Read-only.",
   "contact": {
    "name": "NeonDeadhead (publisher, https://neondeadhead.com)",
@@ -196,6 +196,34 @@
     "responses": {
      "200": {
       "description": "OK"
+     }
+    }
+   }
+  },
+  "/feed.json": {
+   "get": {
+    "summary": "This Day in Dead History: one show from today's date for each of the last 14 days, newest first, as JSON Feed 1.1",
+    "operationId": "dailyShows",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/feed+json": {}
+      }
+     }
+    }
+   }
+  },
+  "/feed.xml": {
+   "get": {
+    "summary": "The same daily shows as RSS",
+    "operationId": "dailyShowsRss",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/rss+xml": {}
+      }
      }
     }
    }

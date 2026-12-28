@@ -30,7 +30,7 @@ https://:branch.gratefuldead.pages.dev/*
 
 # Homepage (and /?date=...): edge 5 min, browsers always revalidate.
 /
-  Link: </.well-known/api-catalog>; rel="api-catalog", </openapi.json>; rel="service-desc", </agents>; rel="service-doc", </llms.txt>; rel="describedby"
+  Link: </.well-known/api-catalog>; rel="api-catalog", </openapi.json>; rel="service-desc", </agents>; rel="service-doc", </llms.txt>; rel="describedby", </feed.xml>; rel="alternate"; type="application/rss+xml"
   Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=86400
 
 # Historical archive data: changes only when shows.json is rebuilt.
@@ -49,6 +49,8 @@ https://:branch.gratefuldead.pages.dev/*
   Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800
 /shows.json
   Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800
+/today/*
+  Cache-Control: public, max-age=3600, s-maxage=86400
 /longest.json
   Cache-Control: public, max-age=3600, s-maxage=86400
 /songs.json

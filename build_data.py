@@ -79,6 +79,8 @@ page = f'''<!DOCTYPE html>
 <meta property="og:image" content="{SITE}/Skull.png">
 <meta property="og:url" content="{SITE}/data">
 <meta name="theme-color" content="#39FF14">
+<meta name="color-scheme" content="only dark">
+<meta name="darkreader-lock">
 <link rel="icon" href="/favicon.ico">
 <script type="application/ld+json">{json.dumps(ld, separators=(',', ':'))}</script>
 {HEAD}

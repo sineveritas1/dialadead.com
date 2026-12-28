@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="color-scheme" content="only dark">
+<meta name="darkreader-lock">
 <title>Dial-A-Dead player</title>
 <!-- The player that MCP Apps hosts (Claude, ChatGPT, ...) show inside a chat. Served by
      functions/mcp.js as ui://dial-a-dead/player. It runs in the host's sandbox, so it is
@@ -12,7 +14,7 @@
 *{margin:0;padding:0;box-sizing:border-box}
 /* a background here keeps the body's from spilling past its round corners */
 html{background:linear-gradient(transparent,transparent)}
-:root{--shine:radial-gradient(92% 62% at 50% 0,rgba(255,255,255,.6),rgba(255,255,255,.13) 62%,transparent 65%)}
+:root{color-scheme:only dark;--shine:radial-gradient(92% 62% at 50% 0,rgba(255,255,255,.6),rgba(255,255,255,.13) 62%,transparent 65%)}
 body{background:radial-gradient(60% 200px at 0 20px,#FF14937a,transparent),radial-gradient(60% 220px at 100% 90px,#00BFFF70,transparent),radial-gradient(80% 220px at 20% 100%,#39FF1433,transparent),#0a0a0c;color:#eee;font:600 14px/1.4 ui-rounded,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;padding:16px;border-radius:24px;box-shadow:inset 0 2px 2px rgba(255,255,255,.4)}
 .top{display:flex;justify-content:space-between;gap:10px;align-items:center}
 .brand{color:#39FF14;font-weight:900;font-size:14px}

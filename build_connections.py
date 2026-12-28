@@ -371,7 +371,7 @@ class Connections:
             if ids: body.append(f'<details id="{k}"><summary><b>{label}</b> <span class="v">· {len(ids)}</span></summary><div class="in"><p>{esc(about)}.</p><ul class="cols">' + ''.join(f'<li><a href="{self.path[i]}">{esc(bare(self.art[i]["title"]))}</a></li>' for i in ids) + '</ul></div></details>')
         body.append('<p class="src">Stories come from Wikipedia under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, credited on each page. Counts are our own, from tapes on Archive.org. '
                     'Also worth your time: <a href="https://artsites.ucsc.edu/GDead/agdl/">The Annotated Grateful Dead Lyrics</a>, <a href="https://www.deaddisc.com/">the Family Discography</a>, <a href="https://www.gdao.org/">Grateful Dead Archive Online</a> and <a href="https://www.dead.net/">Dead.net</a>. '
-                    'Your AI can search all of this too: <a href="/agents">connect it</a>.</p>')
+                    'Your AI can search all of this too: <a href="/agents">connect it</a>. For a show from today\'s date every day, follow <a href="/feed.xml">This Day in Dead History</a>.</p>')
         body.append('''<script>
 (()=>{const q=document.getElementById('q'),r=document.getElementById('r');let D;
 const k=s=>s.toLowerCase().replace(/['’.]/g,'').replace(/[^a-z0-9]+/g,' ').trim();

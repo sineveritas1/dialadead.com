@@ -26,6 +26,10 @@
 <!-- PWA -->
 <link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#39FF14">
+<!-- We bring our own two looks: tells browsers that force a dark mode to leave the colours alone -->
+<meta name="color-scheme" content="only dark">
+<meta name="darkreader-lock">
+<link rel="alternate" type="application/rss+xml" title="This Day in Dead History" href="https://dialadead.com/feed.xml">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -689,7 +693,7 @@ html.purist .show-song{color:#CC0000cc;}
 /* Force colors - override dark mode browser defaults */
 * { -webkit-tap-highlight-color: transparent; }
 a { color: inherit; }
-input { color-scheme: dark; }
+:root{color-scheme:only dark;}
 .status { color: #00BFFF !important; }
 .dest-lbl { color: #00BFFF !important; }
 .show-venue-big { color: #00BFFF !important; }
@@ -741,7 +745,7 @@ html.purist input.digit{color:#CC0000 !important;text-shadow:none;caret-color:#C
 html.purist input.digit::placeholder{color:#CC000033;}
 html.purist .sep{color:#CC000055;}
 html.purist .dest-hint{color:#003087;}
-html.purist input{color-scheme:light;}
+html.purist{color-scheme:only light;}
 
 /* Buttons */
 html.purist .btn-rnd{color:#003087;border-color:#00308877;box-shadow:none;}
@@ -3102,7 +3106,10 @@ function nextShow(){
 // ── Purist mode ───────────────────────────────────────────────────────────────
 const LOGO_NEON='https://res.cloudinary.com/dmbeoutyi/image/upload/v1774666557/Untitled_design_16_v575qu.png';
 const LOGO_PURIST='https://res.cloudinary.com/dmbeoutyi/image/upload/v1774725492/Untitled_design_21_aakkji.png';
-function setLogo(purist){document.querySelector('.logo').src=purist?LOGO_PURIST:LOGO_NEON;}
+function setLogo(purist){
+  document.querySelector('.logo').src=purist?LOGO_PURIST:LOGO_NEON;
+  document.querySelector('meta[name="color-scheme"]').content=purist?'only light':'only dark';
+}
 function togglePurist(){
   const on=document.documentElement.classList.toggle('purist');
   localStorage.setItem('puristMode',on?'1':'');
@@ -3117,6 +3124,64 @@ if(localStorage.getItem('puristMode')){
 
 renderFaves();
 renderMix();
+// ── WebMCP: the page's own controls, for an AI working in this browser ────────
+// https://developer.chrome.com/docs/ai/webmcp. A Chrome origin trial: it does nothing
+// elsewhere, or without a token for dialadead.com (<meta http-equiv="origin-trial">).
+// Answers are facts about what happened, never instructions. The MCP server at /mcp does more.
+(function(){
+  const mc=document.modelContext; if(!mc||!mc.registerTool) return;
+  const nap=ms=>new Promise(r=>setTimeout(r,ms)), DAY={type:'string',description:'Concert date, YYYY-MM-DD, 1965 to 1995'}, YR={type:'string',description:'A year or a YYYY-MM-DD date'};
+  const until=async(ok,signal,ms=25000)=>{for(let t=0;t<ms&&!(signal&&signal.aborted);t+=200){if(ok()) return true;await nap(200);} return false;};
+  const place=s=>[s.venue,s.city].filter(Boolean).join(', '), said=()=>document.getElementById('status').textContent.replace(/\s+/g,' ').trim();
+  const state=()=>{
+    const t=tracks[currentTrack]; if(!t||!currentShow) return 'Nothing is loaded.';
+    return `${audio.paused?'Paused':'Playing'}: "${t.name}", track ${currentTrack+1} of ${tracks.length}${mix&&mix.name?` in "${mix.name}"`:''}. Show: ${currentShow.date}, ${place(currentShow)||'venue unknown'}. Position ${Math.floor(audio.currentTime)} seconds.`;
+  };
+  // Runs one of the page's own actions and waits for a new set of tracks.
+  const start=async(go,signal)=>{
+    if(dlShowActive) return 'A download is running. The page asks the person before changing shows, so nothing was changed.';
+    const was=tracks, st=document.getElementById('status'); st.className='status'; go();
+    await until(()=>tracks!==was&&tracks.length||st.classList.contains('err'),signal);
+    if(tracks===was||!tracks.length) return `It did not load. The page says: ${said()||'nothing'}`;
+    await until(()=>!audio.paused&&audio.currentTime>0,signal,6000);
+    return state()+(audio.paused||!audio.currentTime?' Sound has not started: Archive.org may still be loading, or the browser is waiting for a click on the page.':'');
+  };
+  const add=(name,description,properties,execute,annotations={},required=[])=>{
+    try{Promise.resolve(mc.registerTool({name,description,inputSchema:{type:'object',properties,required},annotations,
+      execute:async(a,o)=>{try{await until(()=>ALL_SHOWS.length,null,8000);return await execute(a||{},(o||{}).signal);}catch(e){return `That did not work: ${e.message}`;}}})).catch(()=>{});}catch(e){}
+  };
+  add('play_show','Play the Grateful Dead concert from one date on this page. Can start on a song from that night.',
+    {date:DAY,song:{type:'string',description:'Song to start on, e.g. "Morning Dew"'}},(a,s)=>{
+      if(!SHOW_MAP[a.date]) return `There is no show on tape for ${String(a.date).slice(0,10)}.`;
+      return start(()=>dialShow(a.date,a.song?canonSong(String(a.song).slice(0,100)):''),s);
+    },{untrustedContentHint:true},['date']);
+  add('play_every_version','Play every version of one song on tape, one after another, from different nights. Can be limited to some years.',
+    {song:{type:'string',description:'Song title, e.g. "Dark Star"'},from:YR,to:YR,order:{type:'string',enum:['old','new','random'],description:'Oldest first unless set'}},(a,s)=>{
+      const q=new URLSearchParams({song:String(a.song||'').slice(0,100)}); for(const k of ['from','to','order']) if(a[k]) q.set(k,String(a[k]).slice(0,10));
+      return start(()=>loadSong(q),s);
+    },{untrustedContentHint:true},['song']);
+  add('play_random_show','Play a random Grateful Dead concert on this page.',{},(a,s)=>start(()=>dialShow(ALL_SHOWS[Math.random()*ALL_SHOWS.length|0].date),s),{untrustedContentHint:true});
+  add('find_shows','Search the Grateful Dead concerts this page can play, by venue, city, year, part of a date, or song. Does not change what is playing.',
+    {query:{type:'string',description:'One of: a venue, a city, a year, a date or a song, e.g. "Winterland"'}},async(a,s)=>{
+      const q=String(a.query||'').slice(0,100).toLowerCase().trim(); if(!q) return 'The search was empty.';
+      loadSongIndex(); await until(()=>songIdxState!=='loading',s,12000);
+      const hits=songMatches(q), list=ALL_SHOWS.filter(x=>[x.date,x.venue,x.city].some(v=>(v||'').toLowerCase().includes(q))||hits.has(x.date));
+      return list.length?`${list.length} shows${list.length>20?', first 20':''}:\n`+list.slice(0,20).map(x=>`${x.date} ${place(x)}${hits.has(x.date)?` (${hits.get(x.date)})`:''}`).join('\n'):'No shows match.';
+    },{readOnlyHint:true},['query']);
+  add('player','Pause, resume, or skip to the next or previous track of what is loaded on this page.',
+    {action:{type:'string',enum:['play','pause','next','previous']}},async(a,s)=>{
+      if(!tracks.length) return 'Nothing is loaded.';
+      const was=currentTrack;
+      if(a.action==='next'){if(was===tracks.length-1) return 'That was the last track. '+state(); nextTrack();}
+      else if(a.action==='previous') prevTrack();
+      else if((a.action==='play')===audio.paused) togglePlay();
+      await until(()=>a.action==='pause'?audio.paused:!audio.paused&&audio.currentTime>0,s,6000);
+      return state();
+    },{untrustedContentHint:true},['action']);
+  add('now_playing','What is loaded on this page now: song, show, position, and the full track list.',{},()=>
+    state()+(tracks.length?`\nTracks: ${tracks.slice(0,60).map((t,i)=>`${i+1}. ${t.name}`).join('; ')}`:''),{readOnlyHint:true,untrustedContentHint:true});
+})();
+
 init().then(()=>{
   const p=new URLSearchParams(location.search), slots=parseMix(p.get('mix'));
   if(p.get('song')&&!p.get('date')) loadSong(p);

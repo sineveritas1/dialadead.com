@@ -618,7 +618,6 @@ html.purist .show-song{color:#CC0000cc;}
 .no-shows{text-align:center;color:#666;font-size:11px;padding:20px;letter-spacing:2px;grid-column:1/-1;}
 
 .footer{text-align:center;margin-top:10px;font-size:clamp(15px,4.5vw,18px);color:#aaa;letter-spacing:1px;line-height:2.4;}
-.disclaimer{font-size:9px;color:#666;letter-spacing:.5px;line-height:1;margin-top:-6px;}
 
 .arch-about{font-size:11px;color:#888;letter-spacing:.5px;line-height:1.5;margin-bottom:8px;}
 .legends{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-bottom:10px;}
@@ -850,7 +849,6 @@ html.purist .fave-toast{background:#CC0000;box-shadow:none;}
 
 /* Footer — override inline styles */
 html.purist .footer{color:#333333;}
-html.purist .disclaimer{color:#888888;}
 html.purist .footer a[href*="archive.org"]{color:#555555 !important;text-shadow:none !important;}
 html.purist .footer a[href*="neondeadhead"]{color:#003087 !important;text-shadow:none !important;}
 html.purist .footer a[href*="mailto"]{color:#003087 !important;text-shadow:none !important;}
@@ -932,7 +930,10 @@ html.purist .source-select option{background:#fff;color:#003087;}
 .dest-lbl{font-size:12px;letter-spacing:1.5px;}
 .dest-hint{font-size:clamp(10px,2.85vw,11px);letter-spacing:0;}
 .show-meta{font-size:12px;letter-spacing:.5px;}
-.disclaimer{font-size:12px;}
+.fan-made{display:block;font-size:12px;letter-spacing:.5px;line-height:1.2;margin:-9px 0 14px;color:#aaa;}
+html.purist .fan-made{color:#666;}
+.footer>a:last-child .fan-made{margin-bottom:4px;}
+html.purist .footer a[href="/connections"]{color:#003087 !important;}
 .setup-box p{font-size:11px;letter-spacing:.5px;}
 .fave-date{font-size:11px;letter-spacing:.5px;}
 .fave-venue,.fave-city{font-size:11px;}
@@ -960,9 +961,7 @@ html.purist .source-select option{background:#fff;color:#003087;}
 html.purist .btn-engage{color:#fff;}
 /* faint labels: a step more contrast */
 .faves-empty{color:#aaa;}
-.disclaimer{color:#888;}
 html.purist .faves-empty{color:#666;}
-html.purist .disclaimer{color:#666;}
 html.purist .sep{color:#CC0000aa;}
 /* WCAG AA: small text needs 4.5:1 against its background, icons 3:1.
    These were dimmed well below that; they stay a step quieter than full color. */
@@ -1078,12 +1077,11 @@ html:root:root .logo{filter:drop-shadow(0 3px 4px rgba(0,0,0,.35));}
 html:root:root body{line-height:1.1265;-webkit-text-stroke:0;font-weight:600;}
 :where(button,input,select){font-family:var(--fb);line-height:1.1265;font-weight:600;}
 :where(.title,.show-date-big,.btn-engage,.show-date,.faves-header){line-height:1.254;}
-html:root:root :is(.footer,.disclaimer,.nav-label,.show-nav-btn){-webkit-text-stroke:0;}
+html:root:root :is(.footer,.nav-label,.show-nav-btn){-webkit-text-stroke:0;}
 html:root:root :is(.subtitle,.dest-lbl,.show-date-big,.faves-header,.source-label,.archive-toggle-label,.track-icon,.status,.cursor){text-shadow:none !important;}
 .footer a{text-shadow:none !important;}
 html:root:not(.purist) .footer a[href*="archive.org"]{color:#aaa !important;}
-html.purist .footer .disclaimer a{color:inherit !important;}
-html:root:not(.purist) :is(.disclaimer,.arch-about){color:#aaa;}
+html:root:not(.purist) .arch-about{color:#aaa;}
 html:root:root .title{
   font-weight:800;letter-spacing:0;font-size:clamp(25px,7.7vw,36px);line-height:calc(clamp(26px,8vw,38px)*1.254);
   text-shadow:none;background:var(--title);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:var(--title-sh);
@@ -1279,11 +1277,11 @@ html:root:root .nav-arrow{font-size:.75em;line-height:1.333;}
   <div class="fave-toast" id="fave-toast"></div>
 <div class="footer">
   <!--email_off--><a href="mailto:hello@neondeadhead.com" style="color:#00BFFF;text-decoration:none;text-shadow:0 0 10px #00BFFF;">HELLO@NEONDEADHEAD.COM</a><!--/email_off--><br>
-  <a href="https://neondeadhead.com" style="color:#39FF14;text-decoration:none;text-shadow:0 0 8px #39FF1466;">NEONDEADHEAD.COM</a><br>
+  <a href="https://neondeadhead.com" style="color:#39FF14;text-decoration:none;text-shadow:0 0 8px #39FF1466;">NEONDEADHEAD.COM<span class="fan-made">Fan-made site</span></a>
   <div class="footer-phones"><a href="tel:+19048782546" style="color:#FF1493;text-decoration:none;text-shadow:0 0 8px #FF149355;">(904) TRUCKIN'</a><br>
   <a href="tel:+19048782546" style="color:#FF1493;text-decoration:none;text-shadow:0 0 8px #FF149355;">(904) 878-2546</a></div>
-  <a href="https://archive.org/details/GratefulDead" style="color:#888;text-decoration:none;">GRATEFUL DEAD ARCHIVE.ORG</a>
-  <div class="disclaimer"><a href="https://neondeadhead.com" style="color:inherit">Fan-made site</a><br><a href="/connections" style="color:inherit">Dead Connections: band history, AI connectors, data</a></div>
+  <a href="https://archive.org/details/GratefulDead" style="color:#888;text-decoration:none;">GRATEFUL DEAD ARCHIVE.ORG</a><br>
+  <a href="/connections" style="color:#00BFFF;text-decoration:none;">DEAD CONNECTIONS<span class="fan-made">Band history, AI connectors, data products</span></a>
 </div>
 </main>
 

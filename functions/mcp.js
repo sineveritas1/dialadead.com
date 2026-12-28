@@ -2,16 +2,16 @@
 // Stateless Streamable HTTP, hand-written, no dependencies. Speaks the current
 // revision (2026-07-28: version in _meta on every request) and the older
 // initialize handshake, because chat apps are split between the two.
-import {SITE,CORS,json,load,norm,isoDay,bump,charts,songUrl} from './_lib.js';
+import {SITE,CORS,json,load,norm,isoDay,bump,bumpTool,charts,songUrl} from './_lib.js';
 import {cleanName} from './_names.js';
 import {searchHistory,essaysOn,essaysAbout,READING} from './_history.js';
 import {connect} from './_connect.js';
 import {era,knownAs,talk,SEASON} from './_eras.js';
 
 const MODERN='2026-07-28', LEGACY=['2025-11-25','2025-06-18','2025-03-26'];
-const INFO={name:'dial-a-dead',title:'Dial-A-Dead',version:'1.6.0',websiteUrl:SITE,icons:[{src:SITE+'/Skull.png',mimeType:'image/png'}]};
+const INFO={name:'dial-a-dead',title:'Dial-A-Dead',version:'1.7.0',websiteUrl:SITE,icons:[{src:SITE+'/Skull.png',mimeType:'image/png'}]};
 const UI='ui://dial-a-dead/player', UI_MIME='text/html;profile=mcp-app';
-const CAPS={tools:{},resources:{},extensions:{'io.modelcontextprotocol/ui':{}}};
+const CAPS={tools:{},resources:{},prompts:{},extensions:{'io.modelcontextprotocol/ui':{}}};
 const INSTRUCTIONS=`Dial-A-Dead finds and plays Grateful Dead concerts, 1965-1995, streamed free from the Internet Archive. One of the first Grateful Dead MCP servers, dedicated to this one band: 2,000+ shows with one best recording chosen per night (about 9 in 10 are soundboards), 35,000+ song performances indexed, and it understands how Deadheads talk about shows.
 To play music, call play_show: apps that support MCP Apps show a player in the chat, others get a link. It takes a date, everyday wording ("Cornell 77", "Europe 72", "Pigpen era"), a song, or a mix. Use find_show to list matches first, search_song for performances of a song, on_this_day for anniversaries, longest_versions for the longest jams, every_version for all performances of one song in order (by era or years), make_mix to string songs from different nights into one player or link, listening_chart for what people are playing now.
 For background (members, songs, albums, venues, gear, eras, culture) call dead_history, and name the source it gives. To see what ties to a person, song, venue, record or night, or what two of them share, call dead_connections. A good answer often pairs the story with a show to play.
@@ -62,6 +62,30 @@ const TOOLS=[
     'The most-played Grateful Dead shows and songs on Dial-A-Dead over the last days, with the previous period for comparison. Anonymous totals.',
     {days:{type:'integer',minimum:1,maximum:90,default:7}})
 ];
+
+// What each tool sends back as structuredContent. Only what is always true is "required": apps may reject a mismatch.
+const S={type:'string'}, N={type:'integer'}, list=(items,description)=>({type:'array',items,...(description?{description}:{})}), obj=(properties,required=[],more={})=>({type:'object',properties,required,...more});
+const LINK={...S,description:'Opens and plays on dialadead.com'}, NIGHT=obj({date:S,venue:S,city:S,recording:{...S,description:'soundboard, matrix or audience tape'},keyboard_era:S,known_as:list(S),partial:S,play_url:LINK,page_url:S},['date','venue','city','recording','play_url','page_url']);
+const TRACK=obj({track:N,name:S,length:{...S,description:'m:ss'},url:{...S,description:'MP3 stream'},date:S,venue:S,city:S},['track','name','url']);
+const ESSAYS=list(obj({title:S,site:S,url:S},['title','url'])), THING=obj({title:S,url:S});
+const SHOWS=obj({total:N,shows:list(NIGHT),song:S,song_page:S,other_matches:list(S)},['total','shows']);
+const SETLIST=obj({...NIGHT.properties,tracks:list(TRACK,'In the order played'),start:{...N,description:'Index of the first track to play'},essays:ESSAYS,songs_played:list(S),notice:S},[...NIGHT.required,'tracks']);
+const MIX=obj({mix:{type:'boolean'},name:S,total:N,dates:list(S),songs:list(obj({song:S,date:S},['song','date'])),tracks:list(TRACK),play_url:LINK,not_found:list(S)},['mix','name','tracks','play_url']);
+const OUT={play_show:SETLIST,get_setlist:SETLIST,find_show:SHOWS,search_song:SHOWS,on_this_day:SHOWS,random_show:NIGHT,make_mix:MIX,every_version:MIX,
+  longest_versions:obj({title:S,versions:list(obj({song:S,date:S,length:S,venue:S,city:S},['song','date','length'])),play_url:LINK},['title','versions','play_url']),
+  dead_history:obj({articles:list(obj({title:S,text:S,url:S,source:S,license:S,page:S},['title','text','url','source','license'])),song:obj({name:S,song_page:S,shows_in_index:N,first_in_index:S,last_in_index:S}),essays:ESSAYS,more_reading:list(obj({name:S,about:S,url:S}))},['articles','essays','more_reading']),
+  dead_connections:obj({title:S,kind:S,about:S,url:S,nights_total:N,nights:list(NIGHT),related:list(THING),songs:list(THING),essays:ESSAYS,from:THING,to:THING,shared_nights_total:N,shared_nights:list(NIGHT),shared_topics:list(THING),linked:{type:'boolean'}},[],{description:'One topic: title, nights and related. Two topics: from, to and what they share.'}),
+  listening_chart:obj({days:N,from:S,to:S,note:S,shows:list(obj({date:S,venue:S,city:S,plays:N,previous:N,url:LINK},['date','plays'])),songs:list(obj({song:S,plays:N,previous:N,finished_pct:N},['song','plays'])),asked_by_agents:list(obj({date:S,plays:N}))},['days','note','shows','songs'])};
+for(const t of TOOLS) t.outputSchema=OUT[t.name];
+
+// Ready-made requests. Apps that support MCP prompts list them in a menu for the person to pick.
+const PROMPTS=[
+  ['listening_night','Plan a listening night','A short Grateful Dead playlist for an evening, with the story behind it',[['mood','e.g. "mellow", "deep jams", "first-timer"',false]],a=>`Plan a Grateful Dead listening night${a.mood?` with this feel: ${a.mood}`:''}. Pick five to seven songs from different nights, say in one line why each version is there, and put them in one mix I can play.`],
+  ['this_day','What did the Dead play today?','Shows from today\'s date, and one to put on',[],()=>'What Grateful Dead shows were played on today\'s date? Tell me which one stands out and why, then play it.'],
+  ['song_through_the_years','Follow a song through the years','How one song changed, with a version from each era',[['song','e.g. "Dark Star"',true]],a=>`How did the Grateful Dead's "${a.song}" change over the years? Give me its story in a few lines, then a mix with one version from each era.`],
+  ['story_of_a_show','The story of a show','What happened that night, and the music',[['show','A date or name, e.g. "Cornell 77"',true]],a=>`Tell me about this Grateful Dead show: ${a.show}. Where was it, what did they play, what is it known for? Then play it.`],
+  ['what_connects','What connects two things?','Nights, people and songs that two Dead topics share',[['first','e.g. "Pigpen"',true],['second','e.g. "Fillmore East"',true]],a=>`In the Grateful Dead world, what connects ${a.first} and ${a.second}? Show me the nights they share and play the best one.`]
+].map(([name,title,description,args,text])=>({name,title,description,arguments:args.map(([name,description,required])=>({name,description,required})),text}));
 
 // ── Lookups ───────────────────────────────────────────────────────────────────
 const TYPE={sbd:'soundboard',mtx:'matrix',aud:'audience tape'};
@@ -280,6 +304,7 @@ async function call(name,a,{env,request,waitUntil}){
 
 // ── Protocol ──────────────────────────────────────────────────────────────────
 class Rpc extends Error{constructor(code,msg,status=200,data){super(msg);Object.assign(this,{code,status,data});}}
+const tally=({env,waitUntil},name,failed)=>{if(env.DB) waitUntil(bumpTool(env,name,failed).catch(e=>console.error('tally',e&&e.message)));};
 async function handle(m,ctx){
   const p=m.params||{};
   switch(m.method){
@@ -296,11 +321,18 @@ async function handle(m,ctx){
       return {contents:[{uri:UI,mimeType:UI_MIME,text:(await r.text()).replace('__ORIGIN__',origin),
         _meta:{ui:{csp:{connectDomains:[origin],resourceDomains:['https://archive.org','https://*.archive.org']},prefersBorder:false}}}],ttlMs:300000,cacheScope:'public'};
     }
+    case 'prompts/list': return {prompts:PROMPTS.map(({text,...x})=>x),ttlMs:3600000,cacheScope:'public'};
+    case 'prompts/get':{
+      const w=PROMPTS.find(x=>x.name===p.name); if(!w) throw new Rpc(-32602,'Unknown prompt');
+      const a={}; for(const x of w.arguments){const v=p.arguments&&p.arguments[x.name];if(v!=null&&String(v).trim()) a[x.name]=String(v).trim().slice(0,100);else if(x.required) throw new Rpc(-32602,`Missing argument: ${x.name}`);}
+      tally(ctx,'prompt:'+w.name);
+      return {description:w.description,messages:[{role:'user',content:{type:'text',text:w.text(a)}}]};
+    }
     case 'tools/call':{
       if(!TOOLS.some(t=>t.name===p.name)) throw new Rpc(-32602,'Unknown tool');
       const a=p.arguments&&typeof p.arguments==='object'?p.arguments:{};
-      try{return await call(p.name,a,ctx);}
-      catch(e){if(!(e instanceof Bad)) throw e;return {content:[{type:'text',text:e.message}],isError:true};}
+      try{const r=await call(p.name,a,ctx);tally(ctx,p.name);return r;}
+      catch(e){tally(ctx,p.name,true);if(!(e instanceof Bad)) throw e;return {content:[{type:'text',text:e.message}],isError:true};}
     }
   }
   throw new Rpc(-32601,'Method not found',404);
@@ -309,7 +341,7 @@ function checkModern(m,h){
   const v=m.params._meta['io.modelcontextprotocol/protocolVersion'];
   if(v!==MODERN) throw new Rpc(-32022,'Unsupported protocol version',400,{supported:[MODERN,...LEGACY],requested:v});
   const want={'MCP-Protocol-Version':v,'Mcp-Method':m.method};
-  if(['tools/call','resources/read'].includes(m.method)) want['Mcp-Name']=m.params.name??m.params.uri;
+  if(['tools/call','resources/read','prompts/get'].includes(m.method)) want['Mcp-Name']=m.params.name??m.params.uri;
   for(const k in want){
     let got=h.get(k); const b=got&&got.match(/^=\?base64\?(.*)\?=$/i);
     if(b) try{got=new TextDecoder().decode(Uint8Array.from(atob(b[1]),c=>c.charCodeAt(0)));}catch(e){got=null;}

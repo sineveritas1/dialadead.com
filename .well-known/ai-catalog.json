@@ -3,8 +3,36 @@
   "entries": [
     {
       "identifier": "urn:air:dialadead.com:mcp:player",
+      "displayName": "Dial-A-Dead",
       "type": "application/mcp-server-card+json",
-      "url": "https://dialadead.com/mcp/server-card"
+      "url": "https://dialadead.com/mcp/server-card",
+      "description": "Play any Grateful Dead show and trace how songs, people and venues connect. Free: no key, no wallet.",
+      "version": "1.7.0",
+      "tags": [
+        "music",
+        "live concerts",
+        "grateful dead",
+        "free"
+      ],
+      "representativeQueries": [
+        "Play the Grateful Dead show from Cornell 1977",
+        "Play every version of Dark Star in order",
+        "What did the Grateful Dead play on this day?",
+        "How many times did they play Dark Star at Winterland?",
+        "How did the Wall of Sound work?"
+      ]
+    },
+    {
+      "identifier": "urn:air:dialadead.com:skill:grateful-dead",
+      "displayName": "Grateful Dead shows and connections",
+      "type": "application/agent-skills+md",
+      "url": "https://dialadead.com/.well-known/agent-skills/grateful-dead/SKILL.md",
+      "description": "Find, play and connect Grateful Dead concerts, 1965-1995. Use when someone wants to hear a show, find every version of a song, check a date or venue, or see how people, songs, rooms and records tie together. Free: no key, no wallet.",
+      "representativeQueries": [
+        "Find a Grateful Dead concert by date or venue",
+        "What connects Pigpen and the Fillmore East?",
+        "Link me to a Grateful Dead show I can stream"
+      ]
     }
   ]
 }

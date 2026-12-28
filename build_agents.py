@@ -24,9 +24,15 @@ def main():
             'icons': [{'src': SITE + '/Skull.png', 'mimeType': 'image/png'}],
             'remotes': [{'type': 'streamable-http', 'url': SITE + '/mcp', 'supportedProtocolVersions': ['2026-07-28', '2025-11-25', '2025-06-18', '2025-03-26']}]}
     put('mcp/server-card', card); put('.well-known/mcp/server-card.json', card)
-    put('.well-known/ai-catalog.json', {'specVersion': '1.0', 'entries': [{'identifier': 'urn:air:dialadead.com:mcp:player', 'type': 'application/mcp-server-card+json', 'url': SITE + '/mcp/server-card'}]})
     p = '.well-known/agent-skills/grateful-dead/SKILL.md'; raw = open(p, 'rb').read()
     head = dict(l.split(': ', 1) for l in raw.decode().split('---')[1].strip().split('\n'))
+    # ARD (agenticresourcediscovery.org): registries index an entry by its representativeQueries, so word them as people ask.
+    put('.well-known/ai-catalog.json', {'specVersion': '1.0', 'entries': [
+        {'identifier': 'urn:air:dialadead.com:mcp:player', 'displayName': s['title'], 'type': 'application/mcp-server-card+json', 'url': SITE + '/mcp/server-card', 'description': s['description'], 'version': s['version'],
+         'tags': ['music', 'live concerts', 'grateful dead', 'free'],
+         'representativeQueries': ['Play the Grateful Dead show from Cornell 1977', 'Play every version of Dark Star in order', 'What did the Grateful Dead play on this day?', 'How many times did they play Dark Star at Winterland?', 'How did the Wall of Sound work?']},
+        {'identifier': 'urn:air:dialadead.com:skill:grateful-dead', 'displayName': 'Grateful Dead shows and connections', 'type': 'application/agent-skills+md', 'url': f'{SITE}/{p}', 'description': head['description'],
+         'representativeQueries': ['Find a Grateful Dead concert by date or venue', 'What connects Pigpen and the Fillmore East?', 'Link me to a Grateful Dead show I can stream']}]})
     put('.well-known/agent-skills/index.json', {'$schema': 'https://schemas.agentskills.io/discovery/0.2.0/schema.json',
         'skills': [{'name': head['name'], 'type': 'skill-md', 'description': head['description'], 'url': '/' + p, 'digest': 'sha256:' + hashlib.sha256(raw).hexdigest()}]})
 

@@ -2,8 +2,8 @@
  "openapi": "3.1.0",
  "info": {
   "title": "Dial-A-Dead open data",
-  "version": "1.2.0",
-  "description": "Grateful Dead shows, songs and history. Free, no key. Read-only.",
+  "version": "1.3.0",
+  "description": "Grateful Dead shows, songs and history. Free: no key, no wallet. Read-only.",
   "contact": {
    "name": "NeonDeadhead (publisher, https://neondeadhead.com)",
    "url": "https://dialadead.com/agents"
@@ -226,6 +226,40 @@
       }
      }
     }
+   }
+  },
+  "/api/usage": {
+   "get": {
+    "summary": "How often AI apps used each MCP tool, as totals",
+    "parameters": [
+     {
+      "name": "days",
+      "in": "query",
+      "schema": {
+       "type": "integer",
+       "minimum": 1,
+       "maximum": 90,
+       "default": 30
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK"
+     }
+    },
+    "operationId": "toolUsage"
+   }
+  },
+  "/.well-known/x402": {
+   "get": {
+    "summary": "Price list. Every tool, API and feed is free; the only x402 address is an optional tip",
+    "responses": {
+     "200": {
+      "description": "OK"
+     }
+    },
+    "operationId": "priceList"
    }
   }
  }

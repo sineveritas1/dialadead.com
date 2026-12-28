@@ -1,6 +1,6 @@
 ---
 name: grateful-dead
-description: Find, play and connect Grateful Dead concerts, 1965-1995. Use when someone wants to hear a show, find every version of a song, check a date or venue, or see how people, songs, rooms and records tie together. Free, no key.
+description: Find, play and connect Grateful Dead concerts, 1965-1995. Use when someone wants to hear a show, find every version of a song, check a date or venue, or see how people, songs, rooms and records tie together. Free: no key, no wallet.
 ---
 
 # Grateful Dead shows and connections, from Dial-A-Dead

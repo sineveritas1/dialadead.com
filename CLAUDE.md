@@ -282,6 +282,9 @@ npx wrangler pages dev . --d1 DB=test --persist-to /tmp/dad-state   # run from t
   external assets. Don't introduce a build pipeline.
 - Terse, existing-style JS (short names, packed lines). Match what's there.
 - `escHtml()` any Archive.org / user-derived string before putting it in the DOM.
+- **The front page must not scroll.** Test at the *visible* height, not the screen size: browser bars take 100-180px,
+  so an iPhone is about 390×664, 430×739 or (SE) 375×548. The `ONE SCREEN` block at the end of the CSS shares spare height
+  between the gaps (`--t`) and packs tighter on short screens; check with 0 and 6 saved faves.
 - Two themes: neon (default) and `html.purist`. If you add UI, style **both**.
 - **The look lives in the `MIX B` block at the end of the CSS** (glass panels, light
   show, glossy buttons). Each theme is one set of variables there; new UI should use

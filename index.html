@@ -492,6 +492,7 @@ input.digit::placeholder{color:#FF149333;text-shadow:none;}
 @media (hover:hover){.track-item:hover .track-dl{color:#888;}}
 .track-item.active .track-dl{color:#FF149366;}
 .track-dl.loading{opacity:.4;cursor:wait;}
+.track-dl[hidden]{display:none;}
 /* Sits in the existing row next to DL, so rows keep their height and the page
    keeps its length. Same glyph as SHARE THIS SHOW, so it reads as "share". */
 .track-sh{font-size:clamp(12px,3.2vw,14px);color:#444;flex-shrink:0;background:none;border:none;
@@ -1610,7 +1611,10 @@ async function loadAltRecording(badId,m,d,y,gen){
   }catch(e){return false;}
 }
 // A recording's playable tracks, in order.
+// Soundboards are streaming only on Archive.org, at the band's request, so they get no download buttons here.
+const streamOnly=meta=>String(meta.metadata?.['access-restricted-item'])==='true'||[].concat(meta.metadata?.collection||[]).includes('stream_only');
 function tracksFrom(meta,identifier){
+  const so=streamOnly(meta);
   const allMp3s=(meta.files||[]).filter(f=>f.name.toLowerCase().endsWith('.mp3'));
   // Prefer full-quality over low-bitrate duplicates; filter known low-quality variants
   const hiQ=allMp3s.filter(f=>!/[._](64|128)kb?\.mp3$/i.test(f.name)&&!/_vbr\.mp3$/i.test(f.name));
@@ -1625,7 +1629,7 @@ function tracksFrom(meta,identifier){
   }
   const seen=new Set();
   const mp3s=pool.filter(f=>{const n=trackKey(f.name);if(n===null)return true;if(seen.has(n))return false;seen.add(n);return true;});
-  return mp3s.map((f,i)=>{const n=cleanName(f.title||f.name);return{name:n==='—'?`TRACK ${String(i+1).padStart(2,'0')}`:n,url:`https://archive.org/download/${identifier}/${encodeURIComponent(f.name)}`,duration:f.length||0,no:i+1};});
+  return mp3s.map((f,i)=>{const n=cleanName(f.title||f.name);return{name:n==='—'?`TRACK ${String(i+1).padStart(2,'0')}`:n,url:`https://archive.org/download/${identifier}/${encodeURIComponent(f.name)}`,duration:f.length||0,no:i+1,so};});
 }
 async function loadShow(identifier,m,d,y,venue,city,type,gen=loadGen,skipSources=false,noAlt=false){
   try{
@@ -1647,6 +1651,7 @@ async function loadShow(identifier,m,d,y,venue,city,type,gen=loadGen,skipSources
     document.getElementById('track-count').textContent=`${mp3s.length} TRACKS`;
     setShowSeo(currentShow,m,d,y,mp3s.length,isSbd);
     tracks=mp3s;
+    document.getElementById('show-dl-btn').style.display=mp3s[0].so?'none':'';
     // A shared song link lands on that song. Clamp it — a different recording
     // of the same night can be a different length, and a stale link shouldn't
     // fail, it should just start at the top.
@@ -2173,7 +2178,7 @@ function buildTracklist(){
       <div class="track-name">${escHtml(t.name)}</div>${t.show?`<div class="track-from">${shortDate(t.show.date)}</div>`:''}
       <div class="track-dur">${formatTime(t.duration)}</div>
       <button class="track-add" title="Add to mix" aria-label="Add to mix" onclick="event.stopPropagation();mixAdd(${i})">＋</button>
-      <button class="track-dl" title="Download" aria-label="Download this song" onclick="event.stopPropagation();dlTrack(${i},this)">⬇</button>
+      <button class="track-dl" title="Download" aria-label="Download this song" ${t.so===false?'':'hidden '}onclick="event.stopPropagation();dlTrack(${i},this)">⬇</button>
       <button class="track-sh" title="Share this song" aria-label="Share this song" onclick="event.stopPropagation();shareTrack(${i})">⤴</button>
     </div>`).join('');
 }
@@ -2245,7 +2250,7 @@ async function dlShow(btn){
     for(let i=0;i<tracks.length;i++){
       if(dlShowAbort.signal.aborted) throw new DOMException('cancelled','AbortError');
       btn.innerHTML=`${i+1} / ${tracks.length}<span class="dl-dot"></span>`;
-      if(!await fillTrack(i)) continue;
+      if(!await fillTrack(i)||tracks[i].so!==false) continue;
       const t=tracks[i];
       const r=await fetchWithTimeout(t.url,45000,{cache:'no-store'},dlShowAbort.signal);
       zip.file(`${String(i+1).padStart(2,'0')} ${(t.name||`track-${i+1}`).replace(/[^\w\s-]/g,'').trim()}.mp3`,await r.arrayBuffer());
@@ -2274,7 +2279,7 @@ async function dlShow(btn){
   }
 }
 async function dlTrack(i,btn){
-  if(!await fillTrack(i)) return;
+  if(!await fillTrack(i)||tracks[i].so!==false) return;
   const t={...tracks[i]}; // snapshot at call time — immune to show change mid-download
   const orig=btn.textContent;
   btn.classList.add('loading');btn.textContent='...';
@@ -2937,7 +2942,7 @@ function loadMix(slots,name='',url=''){
   document.getElementById('tracklist-label').textContent='MIX';
   document.getElementById('share-btn').textContent='⤴ SHARE THIS MIX';
   document.getElementById('source-row').style.display='none';
-  document.getElementById('show-dl-btn').style.display=tracks.length>MIX_MAX?'none':'';
+  document.getElementById('show-dl-btn').style.display=tracks.length>MIX_MAX||tracks.some(t=>t.show.type!=='aud')?'none':'';
   document.getElementById('player-panel').classList.add('visible');
   document.getElementById('status-panel').style.display='none';
   currentTrack=0;
@@ -2955,7 +2960,7 @@ function fillTrack(i){
     const f=findSongTrack(tracksFrom(meta,t.show.identifier),t.want);
     if(f) Object.assign(t,f); else t.dead=true;
     const el=list===tracks&&document.getElementById(`trk-${i}`);
-    if(el){el.classList.toggle('dead',!!t.dead);el.querySelector('.track-dur').textContent=formatTime(t.duration);}
+    if(el){el.classList.toggle('dead',!!t.dead);el.querySelector('.track-dur').textContent=formatTime(t.duration);el.querySelector('.track-dl').hidden=t.so!==false;}
     return !!f;
   }).catch(()=>false).finally(()=>{t.wait=null;});
 }

@@ -40,7 +40,7 @@ repo root.
 | `privacy.html`, `terms.html` | Required by app directories. Linked from `/agents`, not the homepage. Keep them true if storage changes. |
 | `longest.json`, `build_lengths.py` | **Generated** top 10 longest versions per song. Lengths that stand out are checked against other tapes of the night (two songs on one track is common); `REAL` lists true ones that check would drop. ~30 min, polite pacing; `--offline` rewrites from `.tracks_cache.json`. Run `build_data.py` after. |
 | `build_icons.py` | **Regenerates** the small `DadIcons` font embedded in `index.html`, which draws every symbol (▶ ★ ♥ ⤴ …). Not part of the served site. |
-| `functions/`     | Cloudflare Pages Functions: `/mcp`, `/api/play`, `/api/charts`, `/api/history`, `/api/connections`, `/feed.xml`, `/feed.json`. See "AI agents and the play counter". |
+| `functions/`     | Cloudflare Pages Functions: `/mcp`, `/api/play`, `/api/charts`, `/api/history`, `/api/connections`, `/api/usage`, `/api/tip`, `/.well-known/x402`, `/feed.xml`, `/feed.json`. See "AI agents and the play counter". |
 | `_routes.json`   | Limits Functions to those paths, so every other request stays plain static (and free). |
 | `today/`, `build_today.py` | **Generated** nights by month and day for the daily feed. Run by `build_pages.py`. |
 | `agents.html`    | Public "connect your AI" page at `/agents`. Hand-written. |
@@ -93,6 +93,8 @@ repo root.
   slots cost 3 requests. Keep the two ahead: a locked phone can't start a track it has
   to look up first. Songs are matched by name, taking the
   longest track. `make_mix` in `functions/mcp.js` writes the same links: change both.
+- **Downloads are for audience tapes only.** Archive.org offers soundboards as streams only, at the band's request, so `streamOnly()`
+  reads the recording's own metadata and the download buttons stay hidden. Don't bring them back.
 - **Extras**: favorites (localStorage, max 6), prev/next-show nav, whole-show
   ZIP download (JSZip, lazy-loaded), single-track download, and a black-and-white
   "PURIST" theme toggle.
@@ -265,6 +267,15 @@ changed dates against the current file.
   (`document.modelContext`). It is a Chrome origin trial: live use needs a token for dialadead.com in
   `<meta http-equiv="origin-trial">`, which only the owner can register. Answers state facts, never instructions. Test in the
   installed Chromium with `--enable-features=WebMCP --enable-blink-features=WebMCP`.
+- **Every tool has an `outputSchema`** (`OUT` in `functions/mcp.js`). Apps may reject a result that doesn't match, so change it with
+  the tool, and list as required only what is always sent. `PROMPTS` are the ready-made requests some apps show as a menu.
+- **Tool tally.** `/api/usage`: uses per tool per day (D1 table `tools`). Never what was asked, or by whom.
+- **402 is for an optional tip and nothing else** (`functions/_x402.js`, `/api/tip`). Everything else is free and must never answer 402.
+  Never put the tip in `/mcp`: Claude's directory generally refuses crypto software and OpenAI's bars crypto transfers. Never charge
+  for music. It is closed until `TIP_WALLET` (a public 0x address on Base, never a private key) is set in the Pages dashboard. When it
+  opens: set it for Production only, send one real tip, add `/api/tip` with `x-payment-info` to `openapi.json`, and mention it in
+  `llms.txt`. Settled by PayAI (`TIP_FACILITATOR` changes it), free for the first 1,000 credits, about 750 tips, then it needs an account.
+  `TIP_NETWORK=eip155:84532` is play money for tests.
 - **Counter.** 30s actually heard is a play; running to the end is `done`. The page
   sends date + song title only. **Never store an IP, user agent, id or time of
   day:** `/agents` promises "plays, not people".

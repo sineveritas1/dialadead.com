@@ -1,4 +1,5 @@
 User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
+Agentmap: https://dialadead.com/.well-known/ai-catalog.json
 Sitemap: https://dialadead.com/sitemap.xml

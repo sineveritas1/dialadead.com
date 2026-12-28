@@ -264,8 +264,8 @@ changed dates against the current file.
   round anniversaries first (`functions/_today.js`). A date's pick and its `guid` must stay stable, or readers and posting
   bots repeat it. Nights with no known venue are left out: they are often mislabeled tapes.
 - **WebMCP.** The end of the script in `index.html` offers six of the page's own controls to an AI in the visitor's browser
-  (`document.modelContext`). It is a Chrome origin trial: live use needs a token for dialadead.com in
-  `<meta http-equiv="origin-trial">`, which only the owner can register. Answers state facts, never instructions. Test in the
+  (`document.modelContext`). It is a Chrome origin trial: live use needs the token for dialadead.com in
+  `<meta http-equiv="origin-trial">`, which only the owner can renew. This one ends 2027-05-25. Answers state facts, never instructions. Test in the
   installed Chromium with `--enable-features=WebMCP --enable-blink-features=WebMCP`.
 - **Every tool has an `outputSchema`** (`OUT` in `functions/mcp.js`). Apps may reject a result that doesn't match, so change it with
   the tool, and list as required only what is always sent. `PROMPTS` are the ready-made requests some apps show as a menu.

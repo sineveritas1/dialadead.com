@@ -356,9 +356,9 @@ class Connections:
         key = lambda i: re.sub(r'^(the|a) |[^a-z0-9 ]', '', self.art[i]['title'].lower())
         n_song, n_room = len(self.song_art), sum(len(r['dates']) > 1 for r in self.rooms.values())
         body = ['<div class="crumbs"><a href="/">Home</a> › Connections</div><h1>Dead Connections</h1>',
-                f'<p>Band history, AI connectors and data. See how the people, songs, rooms and records tie together. Any date we have a tape for is a link you can play.</p>',
+                f'<p>Band history, AI connectors and data products. See how the people, songs, rooms and records tie together. Any date we have a tape for is a link you can play.</p>',
                 '<input id="q" type="search" placeholder="Find a person, song, room or record" aria-label="Search Dead Connections" autocomplete="off"><ul class="shows" id="r" hidden></ul>',
-                f'<div class="tiles"><a href="#history"><b>Band History</b><span>Thirty years, seven eras</span></a><a href="/agents"><b>AI Connectors</b><span>Connect your AI, free</span></a><a href="/data"><b>Data</b><span>Counts, gaps, downloads</span></a><a href="/songs"><b>Songs</b><span>{len(self.songs)} songs, {n_song} with their story</span></a><a href="/venues"><b>Venues</b><span>{len(self.rooms)} rooms, every night</span></a>'
+                f'<div class="tiles"><a href="#history"><b>Band History</b><span>Thirty years, seven eras</span></a><a href="/agents"><b>AI Connectors</b><span>Connect your AI, free</span></a><a href="/data"><b>Data Products</b><span>Counts, gaps, downloads</span></a><a href="/songs"><b>Songs</b><span>{len(self.songs)} songs, {n_song} with their story</span></a><a href="/venues"><b>Venues</b><span>{len(self.rooms)} rooms, every night</span></a>'
                 f'<a href="/connections/essays"><b>Essays</b><span>{len(self.essays):,} articles to read</span></a></div>',
                 self.chips([i for i in START if i in self.art], 'START HERE'), '<h2 id="history">BAND HISTORY</h2>']
         for yrs, name, a, b, text, ids in ERAS:
@@ -382,7 +382,7 @@ r.replaceChildren(...h.map(x=>{const l=document.createElement('li'),e=document.c
 if(!h.length){const l=document.createElement('li');l.textContent='Nothing by that name. Try a shorter word.';r.append(l);}r.hidden=false;};
 const o=()=>{const d=location.hash.length>1&&document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView();}};o();addEventListener('hashchange',o);})();
 </script>''')
-        return page('Dead Connections: Grateful Dead band history, AI connectors and data | DIAL·A·DEAD', f'A Grateful Dead reference wired to the music: {len(self.topics)} topics, {len(self.songs)} songs, {len(self.rooms)} venues and {len(self.essays):,} essays, with every show linked to a free stream.', '/connections', '\n'.join(body))
+        return page('Dead Connections: Grateful Dead band history, AI connectors and data products | DIAL·A·DEAD', f'A Grateful Dead reference wired to the music: {len(self.topics)} topics, {len(self.songs)} songs, {len(self.rooms)} venues and {len(self.essays):,} essays, with every show linked to a free stream.', '/connections', '\n'.join(body))
 
     # ── The same facts as JSON, for the MCP dead_connections tool and /api/connections ──
     def node(self, path, title, kind, i=None, nights=(), basis='', songs=(), essays=()):

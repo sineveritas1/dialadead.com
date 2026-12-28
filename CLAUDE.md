@@ -137,7 +137,7 @@ page joins the text to nights we have on tape, essays elsewhere and related page
 - Every page keeps the Wikipedia link, CC BY-SA 4.0 and what we changed. Don't drop that line.
 - Essays are titles and links only. New rooms or spellings go in `venues.txt`; a topic on the wrong
   shelf goes in `FIX`; years in the band are `TENURE`; the seven eras on `/connections` are `ERAS`.
-- **One front door.** The homepage footer links only to NeonDeadhead and `/connections`
+- **One front door.** The homepage footer links only to NeonDeadhead ("Fan-made site" sits under its name, one link) and `/connections`
   ("Dead Connections: band history, AI connectors, data": the owner's wording and order). Band History, AI
   Connectors, Data, Songs, Venues and Essays are tiles there, with breadcrumbs back. Don't add links to the footer.
 - Say "history", never "lore" (the owner's choice). Quoted Wikipedia text and names keep theirs.

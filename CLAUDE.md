@@ -138,7 +138,7 @@ page joins the text to nights we have on tape, essays elsewhere and related page
 - Essays are titles and links only. New rooms or spellings go in `venues.txt`; a topic on the wrong
   shelf goes in `FIX`; years in the band are `TENURE`; the seven eras on `/connections` are `ERAS`.
 - **One front door.** The homepage footer links only to NeonDeadhead ("Fan-made site" sits under its name, one link) and `/connections`
-  ("DEAD CONNECTIONS", then "Band history, AI connectors, data products": the owner's wording and order). Band
+  ("DEAD CONNECTIONS", then "Band history, AI connectors, data products": the owner's wording and order, in a shiny pill). Band
   History, AI Connectors, Data Products, Songs, Venues and Essays are tiles there, with breadcrumbs back. Don't add links to the footer.
 - Say "history", never "lore" (the owner's choice). Quoted Wikipedia text and names keep theirs.
 - `/connections/find.json` is the search list, fetched when someone clicks the box.

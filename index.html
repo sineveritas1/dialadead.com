@@ -1043,7 +1043,7 @@ html:root:root .faves-grid{overflow:visible;}
 html:root:root .dl-warn{background:var(--pop);border-color:transparent;border-radius:20px;box-shadow:var(--panel-sh);}
 html:root:root :is(.share-toast,.fave-toast){border-radius:18px;color:var(--on);background-image:var(--gloss);box-shadow:var(--key-sh);}
 /* buttons */
-html:root:root :is(.btn-rnd,.btn-share,.btn-fave,.show-dl-btn,.purist-btn,.t-btn,.ytab,.legends a,.dl-warn-btn){background:var(--key);border-color:transparent;background-origin:border-box;box-shadow:var(--key-sh);transition:transform .12s,filter .12s;}
+html:root:root :is(.btn-rnd,.btn-share,.btn-fave,.show-dl-btn,.purist-btn,.t-btn,.ytab,.legends a,.dl-warn-btn,.conn-pill){background:var(--key);border-color:transparent;background-origin:border-box;box-shadow:var(--key-sh);transition:transform .12s,filter .12s;}
 html:root:root :is(.btn-rnd,.btn-engage){border-radius:22px;}
 html:root:root :is(.btn-share,.btn-fave,.purist-btn){border-radius:14px;}
 html:root:root :is(.show-dl-btn,.ytab,.legends a,.dl-warn-btn){border-radius:12px;}
@@ -1054,8 +1054,8 @@ html:root:root .t-btn{border-radius:50%;color:var(--ink);}
 html:root:root .t-btn.play-pause:is(*,:hover,:active,:focus){background:var(--gloss),var(--a);background-origin:border-box;border-color:var(--b);box-shadow:var(--play-sh);}
 html:root:root :is(.btn-fave.saved,.ytab.active,.dl-warn-btn.cancel){background:var(--gloss),var(--a);color:var(--on);}
 html:root:root .ytab.all.active{background:var(--gloss),var(--b);color:var(--on);}
-html:root:root :is(.btn-rnd,.btn-engage,.btn-share,.btn-fave,.show-dl-btn,.purist-btn,.t-btn,.ytab,.dl-warn-btn):active{transform:translateY(1px) scale(.98);filter:brightness(.92);}
-@media (hover:hover){html:root:root :is(.btn-rnd,.btn-engage,.btn-share,.btn-fave,.show-dl-btn,.purist-btn,.t-btn,.ytab,.legends a,.fave-card,.show-item):hover:not(:active){filter:brightness(1.1);}}
+html:root:root :is(.btn-rnd,.btn-engage,.btn-share,.btn-fave,.show-dl-btn,.purist-btn,.t-btn,.ytab,.dl-warn-btn,.conn-pill):active{transform:translateY(1px) scale(.98);filter:brightness(.92);}
+@media (hover:hover){html:root:root :is(.btn-rnd,.btn-engage,.btn-share,.btn-fave,.show-dl-btn,.purist-btn,.t-btn,.ytab,.legends a,.fave-card,.show-item,.conn-pill):hover:not(:active){filter:brightness(1.1);}}
 html:root:root :is(button,a,.show-dl-btn,.t-btn):focus-visible{outline:2px solid var(--c);outline-offset:2px;}
 /* player */
 html:root:root .progress-fill{background:var(--gloss),linear-gradient(90deg,var(--a),var(--fill2));box-shadow:none;}
@@ -1112,7 +1112,7 @@ html:root:root .nav-arrow{font-size:.75em;line-height:1.333;}
 /* ── ONE SCREEN ── The front page must not scroll. --t is the spare height of the
    *visible* screen (svh: with the browser bars showing) shared over nine gaps, so
    tall phones breathe and short ones pack tight. --fit is the packed height. */
-:root{--fit:calc(503px + 40vw);--t:0px;}
+:root{--fit:calc(522px + 40vw);--t:0px;}
 @media (min-width:480px){:root{--fit:700px;}}
 @supports (height:1svh){:root{--t:clamp(0px,calc((100svh - var(--fit)) * .11),9px);}}
 html{overscroll-behavior-y:none;}
@@ -1128,14 +1128,21 @@ body{padding:6px 10px;}
 .faves-empty{padding:calc(3px + var(--t)) 12px;}
 .footer{display:flex;flex-direction:column;align-items:center;gap:calc(7px + var(--t));margin-top:calc(10px + var(--t));line-height:1.25;}
 .footer>br{display:none;}
+.at{position:relative;top:-.1em;}
+.conn-pill{padding:6px 20px 8px;border:1px solid transparent;border-radius:999px;}
+@media (max-height:780px){
+  .footer-phones{display:flex;gap:16px;}
+  .footer-phones br{display:none;}
+}
+@media (max-height:780px) and (max-width:479px){:root{--fit:calc(502px + 40vw);}}
 /* saved faves need room: one row to swipe, phones side by side */
-@media (max-height:890px){
+@media (max-height:905px){
   html:root:root .faves-grid:has(.fave-card){display:flex;overflow-x:auto;scrollbar-width:none;}
   .faves-grid .fave-card{flex:0 0 calc((100% - 10px)/3);}
   .faves-grid .fave-card:not(:nth-last-child(-n+3):first-child,:nth-last-child(-n+3):first-child~*){flex-basis:31%;}
   .machine:has(.fave-card) .footer-phones{display:flex;gap:16px;}
   .machine:has(.fave-card) .footer-phones br{display:none;}
-  :root:has(.fave-card){--fit:calc(543px + 40vw);}
+  :root:has(.fave-card){--fit:calc(560px + 40vw);}
 }
 @media (max-height:720px){
   .fave-card{padding:5px 8px 4px;gap:2px;}
@@ -1143,20 +1150,23 @@ body{padding:6px 10px;}
 }
 @media (max-height:700px){
   .machine:has(.fave-card) .dest-hint{display:none;}
-  :root:has(.fave-card){--fit:calc(500px + 40vw);}
+  :root:has(.fave-card){--fit:calc(518px + 40vw);}
 }
-@media (max-height:648px),(min-width:400px) and (max-height:664px),(min-width:480px) and (max-height:695px){
-  :root{--fit:calc(405px + 40vw);}
-  :root:has(.fave-card){--fit:calc(470px + 40vw);}
+@media (max-height:648px),(min-width:385px) and (max-height:658px),(min-width:400px) and (max-height:668px),(min-width:480px) and (max-height:710px){
+  :root{--fit:calc(421px + 40vw);}
+  :root:has(.fave-card){--fit:calc(486px + 40vw);}
   .leds,.footer-phones br{display:none;}
   .faves-section:has(.faves-empty){display:none !important;}
   .logo{width:34px;height:34px;}
   .footer-phones{display:flex;gap:18px;}
   .footer{font-size:15px;}
 }
-@media (max-height:628px),(min-width:400px) and (max-height:638px),(min-width:480px) and (max-height:660px){
+@media (max-height:628px),(min-width:400px) and (max-height:638px),(min-width:480px) and (max-height:672px){
   .fave-card>:not(.fave-date,.fave-remove),.machine:has(.fave-card) .faves-header{display:none;}
-  .fave-card{padding:7px 8px;}
+  .fave-card{padding:6px 8px;}
+  .dest-hint{display:none;}
+  .conn-pill{padding:3px 18px 5px;}
+  .logo{width:28px;height:28px;}
   .footer{gap:calc(4px + var(--t));margin-top:calc(8px + var(--t));}
 }
 </style>
@@ -1326,12 +1336,12 @@ body{padding:6px 10px;}
   <div class="share-toast" id="share-toast">LINK COPIED!</div>
   <div class="fave-toast" id="fave-toast"></div>
 <div class="footer">
-  <!--email_off--><a href="mailto:hello@neondeadhead.com" style="color:#00BFFF;text-decoration:none;text-shadow:0 0 10px #00BFFF;">HELLO@NEONDEADHEAD.COM</a><!--/email_off--><br>
+  <!--email_off--><a href="mailto:hello@neondeadhead.com" style="color:#00BFFF;text-decoration:none;text-shadow:0 0 10px #00BFFF;">HELLO<span class="at">@</span>NEONDEADHEAD.COM</a><!--/email_off--><br>
   <a href="https://neondeadhead.com" style="color:#39FF14;text-decoration:none;text-shadow:0 0 8px #39FF1466;">NEONDEADHEAD.COM<span class="fan-made">Fan-made site</span></a>
   <div class="footer-phones"><a href="tel:+19048782546" style="color:#FF1493;text-decoration:none;text-shadow:0 0 8px #FF149355;">(904) TRUCKIN'</a><br>
   <a href="tel:+19048782546" style="color:#FF1493;text-decoration:none;text-shadow:0 0 8px #FF149355;">(904) 878-2546</a></div>
   <a href="https://archive.org/details/GratefulDead" style="color:#888;text-decoration:none;">GRATEFUL DEAD ARCHIVE.ORG</a><br>
-  <a href="/connections" style="color:#00BFFF;text-decoration:none;">DEAD CONNECTIONS<span class="fan-made">Band history, AI connectors, data products</span></a>
+  <a class="conn-pill" href="/connections" style="color:#00BFFF;text-decoration:none;">DEAD CONNECTIONS<span class="fan-made">Band history, AI connectors, data products</span></a>
 </div>
 </main>
 

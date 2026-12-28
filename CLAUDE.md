@@ -138,7 +138,7 @@ page joins the text to nights we have on tape, essays elsewhere and related page
 - Essays are titles and links only. New rooms or spellings go in `venues.txt`; a topic on the wrong
   shelf goes in `FIX`; years in the band are `TENURE`; the seven eras on `/connections` are `ERAS`.
 - **One front door.** The homepage footer links only to NeonDeadhead ("Fan-made site" sits under its name, one link) and `/connections`
-  ("DEAD CONNECTIONS", then "Band history, AI connectors, data products": the owner's wording and order). Band
+  ("DEAD CONNECTIONS", then "Band history, AI connectors, data products": the owner's wording and order, in a shiny pill). Band
   History, AI Connectors, Data Products, Songs, Venues and Essays are tiles there, with breadcrumbs back. Don't add links to the footer.
 - Say "history", never "lore" (the owner's choice). Quoted Wikipedia text and names keep theirs.
 - `/connections/find.json` is the search list, fetched when someone clicks the box.
@@ -282,6 +282,9 @@ npx wrangler pages dev . --d1 DB=test --persist-to /tmp/dad-state   # run from t
   external assets. Don't introduce a build pipeline.
 - Terse, existing-style JS (short names, packed lines). Match what's there.
 - `escHtml()` any Archive.org / user-derived string before putting it in the DOM.
+- **The front page must not scroll.** Test at the *visible* height, not the screen size: browser bars take 100-180px,
+  so an iPhone is about 390×664, 430×739 or (SE) 375×548. The `ONE SCREEN` block at the end of the CSS shares spare height
+  between the gaps (`--t`) and packs tighter on short screens; check with 0 and 6 saved faves.
 - Two themes: neon (default) and `html.purist`. If you add UI, style **both**.
 - **The look lives in the `MIX B` block at the end of the CSS** (glass panels, light
   show, glossy buttons). Each theme is one set of variables there; new UI should use

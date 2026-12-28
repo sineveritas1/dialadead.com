@@ -13,6 +13,7 @@ to index. This writes plain HTML that needs no JS to read:
     songs.html             every song, A-Z                  -> /songs
     pages.css              the one stylesheet they share
     sitemap.xml            the homepage, every year, song and show
+    today/MM.json          nights by month and day, for the daily feed (build_today.py)
 
 Cloudflare Pages serves foo.html at /foo, so the links below carry no
 extension. Each show page links into the player at /?date=…; the player sets
@@ -55,16 +56,16 @@ def theme():
 
 # Used by show/, year/, /data, /agents, /privacy and /terms. Bump V when it changes:
 # phones and the edge keep the old file otherwise. The three hand-written pages name it too.
-V = 5
+V = 6
 HEAD = f"""<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Unbounded:wght@700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/pages.css?v={V}">
-<script>try{{if(localStorage.puristMode)document.documentElement.className='purist'}}catch(e){{}}</script>"""
+<script>try{{if(localStorage.puristMode){{document.documentElement.className='purist';document.querySelector('meta[name=color-scheme]').content='only light'}}}}catch(e){{}}</script>"""
 
 CSS = """*{margin:0;padding:0;box-sizing:border-box}
-:root{color-scheme:dark;--bg:#0a0a0c;--txt:#e4e4e4;--l1:#FF149370;--l2:#00BFFF66;--l3:#39FF143d;--line:rgba(255,255,255,.13);--h2:#ff6dbc;--h1:linear-gradient(180deg,#ffb3dc,#ff45aa)}
-html.purist{color-scheme:light;--bg:#fff;--txt:#222;--l1:#CC000038;--l2:#00308740;--l3:#00308730;--line:rgba(0,30,100,.14);--h2:#CC0000;--h1:var(--digit)}
+:root{color-scheme:only dark;--bg:#0a0a0c;--txt:#e4e4e4;--l1:#FF149370;--l2:#00BFFF66;--l3:#39FF143d;--line:rgba(255,255,255,.13);--h2:#ff6dbc;--h1:linear-gradient(180deg,#ffb3dc,#ff45aa)}
+html.purist{color-scheme:only light;--bg:#fff;--txt:#222;--l1:#CC000038;--l2:#00308740;--l3:#00308730;--line:rgba(0,30,100,.14);--h2:#CC0000;--h1:var(--digit)}
 body{background:var(--bg);color:var(--txt);font:500 15px/1.6 var(--fb);display:flex;justify-content:center;padding:10px}
 /* the light show stays put while the glass scrolls over it */
 body::before{content:'';position:fixed;inset:0;z-index:-1;background:radial-gradient(60% 45% at 0 8%,var(--l1),transparent),radial-gradient(60% 45% at 100% 30%,var(--l2),transparent),radial-gradient(65% 45% at 5% 68%,var(--l3),transparent),radial-gradient(65% 45% at 100% 95%,var(--l1),transparent)}
@@ -126,6 +127,8 @@ def page(title, desc, path, body, ld=None):
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{url}">
+<meta name="color-scheme" content="only dark">
+<meta name="darkreader-lock">
 <link rel="icon" type="image/png" sizes="64x64" href="{ICON}">
 <meta name="theme-color" content="#39FF14">
 <meta property="og:type" content="website">
@@ -320,6 +323,7 @@ def main():
     with open('history/index.json', 'w') as f: json.dump(ix, f, ensure_ascii=False, separators=(',', ':'))
     conn.write_data(set(own))
     with open('connections/find.json', 'w') as f: json.dump(conn.find(), f, ensure_ascii=False, separators=(',', ':'))
+    from build_today import main as today; today(shows, songs, longest, where)
     from build_agents import main as agents; agents()
     urls = ['/', '/agents', '/data', '/connections', '/connections/essays', '/songs', '/venues'] + [f'/connections/{i}' for i in conn.topics] + [f'/venue/{k}' for k in own] + [f'/year/{y}' for y in years] + [f'/song/{slug(n)}' for n in names] + [f'/show/{k}' for k in keys]
     with open('sitemap.xml', 'w') as f:

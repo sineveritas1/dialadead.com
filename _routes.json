@@ -1,1 +1,1 @@
-{"version":1,"include":["/mcp","/api/*"],"exclude":[]}
+{"version":1,"include":["/mcp","/api/*","/feed.xml","/feed.json"],"exclude":[]}

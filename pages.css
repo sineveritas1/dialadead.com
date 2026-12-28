@@ -36,8 +36,8 @@ html.purist{
   --digit:linear-gradient(180deg,#e06161 12%,#CC0000 40%,#CC0000 62%,#970000 90%);
 }
 *{margin:0;padding:0;box-sizing:border-box}
-:root{color-scheme:dark;--bg:#0a0a0c;--txt:#e4e4e4;--l1:#FF149370;--l2:#00BFFF66;--l3:#39FF143d;--line:rgba(255,255,255,.13);--h2:#ff6dbc;--h1:linear-gradient(180deg,#ffb3dc,#ff45aa)}
-html.purist{color-scheme:light;--bg:#fff;--txt:#222;--l1:#CC000038;--l2:#00308740;--l3:#00308730;--line:rgba(0,30,100,.14);--h2:#CC0000;--h1:var(--digit)}
+:root{color-scheme:only dark;--bg:#0a0a0c;--txt:#e4e4e4;--l1:#FF149370;--l2:#00BFFF66;--l3:#39FF143d;--line:rgba(255,255,255,.13);--h2:#ff6dbc;--h1:linear-gradient(180deg,#ffb3dc,#ff45aa)}
+html.purist{color-scheme:only light;--bg:#fff;--txt:#222;--l1:#CC000038;--l2:#00308740;--l3:#00308730;--line:rgba(0,30,100,.14);--h2:#CC0000;--h1:var(--digit)}
 body{background:var(--bg);color:var(--txt);font:500 15px/1.6 var(--fb);display:flex;justify-content:center;padding:10px}
 /* the light show stays put while the glass scrolls over it */
 body::before{content:'';position:fixed;inset:0;z-index:-1;background:radial-gradient(60% 45% at 0 8%,var(--l1),transparent),radial-gradient(60% 45% at 100% 30%,var(--l2),transparent),radial-gradient(65% 45% at 5% 68%,var(--l3),transparent),radial-gradient(65% 45% at 100% 95%,var(--l1),transparent)}

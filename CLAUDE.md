@@ -40,8 +40,9 @@ repo root.
 | `privacy.html`, `terms.html` | Required by app directories. Linked from `/agents`, not the homepage. Keep them true if storage changes. |
 | `longest.json`, `build_lengths.py` | **Generated** top 10 longest versions per song. Lengths that stand out are checked against other tapes of the night (two songs on one track is common); `REAL` lists true ones that check would drop. ~30 min, polite pacing; `--offline` rewrites from `.tracks_cache.json`. Run `build_data.py` after. |
 | `build_icons.py` | **Regenerates** the small `DadIcons` font embedded in `index.html`, which draws every symbol (▶ ★ ♥ ⤴ …). Not part of the served site. |
-| `functions/`     | Cloudflare Pages Functions: `/mcp`, `/api/play`, `/api/charts`, `/api/history`, `/api/connections`. See "AI agents and the play counter". |
+| `functions/`     | Cloudflare Pages Functions: `/mcp`, `/api/play`, `/api/charts`, `/api/history`, `/api/connections`, `/feed.xml`, `/feed.json`. See "AI agents and the play counter". |
 | `_routes.json`   | Limits Functions to those paths, so every other request stays plain static (and free). |
+| `today/`, `build_today.py` | **Generated** nights by month and day for the daily feed. Run by `build_pages.py`. |
 | `agents.html`    | Public "connect your AI" page at `/agents`. Hand-written. |
 | `mcp-player.html` | The player shown inside AI chats. Self-contained: it runs in the host app's sandbox. |
 | `server.json`    | Listing file for the official MCP Registry (`mcp-publisher publish`). Bump `version` to republish, with `INFO` in `functions/mcp.js`. |
@@ -257,6 +258,13 @@ changed dates against the current file.
   other apps' tools, and once published the tools are frozen until a new version.
 - **Surprising stats:** check one against the tape before publishing it. Fixes go in `build_songs.py`
   (`not_theirs()`, `ADD`): The Weight (1970-71) and The Same Thing (1971-12-31) were wrong once.
+- **Daily feed.** `/feed.xml` (RSS) and `/feed.json` are "This Day in Dead History": one night a day at 10:00 UTC,
+  round anniversaries first (`functions/_today.js`). A date's pick and its `guid` must stay stable, or readers and posting
+  bots repeat it. Nights with no known venue are left out: they are often mislabeled tapes.
+- **WebMCP.** The end of the script in `index.html` offers six of the page's own controls to an AI in the visitor's browser
+  (`document.modelContext`). It is a Chrome origin trial: live use needs a token for dialadead.com in
+  `<meta http-equiv="origin-trial">`, which only the owner can register. Answers state facts, never instructions. Test in the
+  installed Chromium with `--enable-features=WebMCP --enable-blink-features=WebMCP`.
 - **Counter.** 30s actually heard is a play; running to the end is `done`. The page
   sends date + song title only. **Never store an IP, user agent, id or time of
   day:** `/agents` promises "plays, not people".
@@ -286,6 +294,8 @@ npx wrangler pages dev . --d1 DB=test --persist-to /tmp/dad-state   # run from t
   so an iPhone is about 390×664, 430×739 or (SE) 375×548. The `ONE SCREEN` block at the end of the CSS shares spare height
   between the gaps (`--t`) and packs tighter on short screens; check with 0 and 6 saved faves.
 - Two themes: neon (default) and `html.purist`. If you add UI, style **both**.
+- **Our colours win over a browser's forced dark mode.** `color-scheme` is `only dark` (neon) or `only light` (Purist), in the
+  meta tag and the CSS of every page; plain `dark` still gets dulled. `darkreader-lock` does the same for that extension.
 - **The look lives in the `MIX B` block at the end of the CSS** (glass panels, light
   show, glossy buttons). Each theme is one set of variables there; new UI should use
   them (`--panel`, `--key`, `--card`, `--well`) and add its class to the matching

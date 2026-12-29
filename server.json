@@ -1,9 +1,24 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "com.dialadead/player",
+  "name": "io.github.sineveritas1/dial-a-dead",
   "title": "Dial-A-Dead",
   "description": "Play any Grateful Dead show and trace how songs, people and venues connect. Free: no key, no wallet.",
+  "repository": {
+    "url": "https://github.com/sineveritas1/dialadead.com",
+    "source": "github"
+  },
   "version": "1.7.0",
   "websiteUrl": "https://dialadead.com/agents",
-  "remotes": [{"type": "streamable-http", "url": "https://dialadead.com/mcp"}]
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dialadead.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://dialadead.com/Skull.png",
+      "mimeType": "image/png"
+    }
+  ]
 }

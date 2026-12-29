@@ -46,7 +46,7 @@ repo root.
 | `today/`, `build_today.py` | **Generated** nights by month and day for the daily feed. Run by `build_pages.py`. |
 | `agents.html`    | Public "connect your AI" page at `/agents`. Hand-written. |
 | `mcp-player.html` | The player shown inside AI chats. Self-contained: it runs in the host app's sandbox. |
-| `server.json`    | Listing file for the official MCP Registry (`mcp-publisher publish`). Bump `version` to republish, with `INFO` in `functions/mcp.js`. |
+| `server.json`    | Listing file for the official MCP Registry. Merging a change to it into `main` publishes it (`.github/workflows/publish-mcp.yml`, signed in as the repo by GitHub, no secrets). Bump `version` each time, with `INFO` in `functions/mcp.js`; a published version can't be changed. |
 | `build_agents.py` | Run by `build_pages.py`. Writes the discovery files from `server.json`: `mcp/server-card`, `.well-known/mcp/`, `.well-known/agent-card.json`, `.well-known/ai-catalog.json`, `.well-known/agent-skills/index.json`. The skill itself (`SKILL.md`) is hand-written. |
 | `README.md`      | Public-facing blurb. |
 

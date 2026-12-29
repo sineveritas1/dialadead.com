@@ -19,7 +19,7 @@ show you can play. No account, no ads, no key.
 | **Rooms** | [Every venue](https://dialadead.com/venues) with a surviving tape, by state and country |
 | **History** | [Dead Connections](https://dialadead.com/connections): 594 Wikipedia articles on the people, records, gear and culture, joined to the nights they mention |
 | **Essays** | [2,980 articles](https://dialadead.com/connections/essays) by independent researchers, sorted by year and linked to their own sites |
-| **Data** | [Charts and CSV downloads](https://dialadead.com/data) of shows, songs and performances |
+| **Data** | [Charts and CSV downloads](https://dialadead.com/data) of shows, songs and performances, free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit |
 
 ## Explore it by hand
 

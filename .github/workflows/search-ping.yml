@@ -1,0 +1,26 @@
+# Tells Bing and the other IndexNow search engines which pages changed. See ping_search.py.
+name: Tell search engines
+on:
+  push:
+    branches: [main]
+    paths: ['**.html', '*.txt']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ping:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Wait until the deploy is live
+        run: |
+          k=$(ls | grep -E '^[0-9a-f]{32}\.txt$')
+          sleep 90
+          for i in $(seq 20); do [ "$(curl -fsS --max-time 10 "https://dialadead.com/$k" || true)" = "${k%.txt}" ] && exit 0; sleep 15; done
+          echo "The key file is not live."; exit 1
+      - run: python3 ping_search.py ${{ github.event_name == 'workflow_dispatch' && '--all' || '' }}

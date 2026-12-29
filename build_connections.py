@@ -14,7 +14,7 @@ listed by title and linked, never copied. Every date in the text that we have a 
 link to that night, which is the part Wikipedia can't do.
 """
 import json, os, re
-import build_hotline as hotline
+import build_hotline as hotline, build_cornell as cornell
 from collections import defaultdict
 from datetime import date
 from html import escape
@@ -32,7 +32,7 @@ FIX = {'deadhead': 'culture', 'jefferson-airplane': 'bands', 'san-francisco-soun
        'reunions-of-the-grateful-dead': 'bands', 'jam-band': 'culture', 'freaks-and-geeks': 'media', 'haight-ashbury': 'culture', 'relix': 'media', 'terrapin-part-1': 'records'}
 LABEL = {'people': 'person', 'bands': 'band', 'records': 'record', 'events': 'event', 'media': 'film or book', 'culture': 'culture', 'covers': 'song'}
 # Core reading, shown first on /connections.
-START = ['grateful-dead', 'jerry-garcia', 'wall-of-sound-grateful-dead', 'deadhead', 'ron-pigpen-mckernan', 'owsley-stanley', 'acid-tests', 'europe-72', 'robert-hunter-lyricist', 'taper-concert']
+START = ['cornell-77', 'grateful-dead', 'jerry-garcia', 'wall-of-sound-grateful-dead', 'deadhead', 'ron-pigpen-mckernan', 'owsley-stanley', 'acid-tests', 'europe-72', 'robert-hunter-lyricist', 'taper-concert']
 # Years in the band, from the articles themselves: [(from, to), ...] matched to nights on tape.
 TENURE = {
     'jerry-garcia': [('1965-01-01', '1995-12-31')], 'bob-weir': [('1965-01-01', '1995-12-31')], 'phil-lesh': [('1965-06-01', '1995-12-31')],
@@ -238,6 +238,7 @@ class Connections:
 
     def topic_page(self, page, i, site):
         if i == hotline.ID: return hotline.html(page, self.chips(['grateful-dead-archive', 'deadhead', 'taper-concert', 'jerry-garcia']), site)
+        if i == cornell.ID: return cornell.html(page, self.chips(['cornell-5-8-77', 'betty-cantor-jackson', 'may-1977-get-shown-the-light', 'taper-concert', 'grateful-dead']), site, self.songs, self.shows)
         a = self.art[i]; t = bare(a['title']); sh = self.shelf(i); label = next(x[1] for x in SHELVES if x[0] == sh)
         lead, folds, cut = self.story(i)
         body = [f'<div class="crumbs"><a href="/">Home</a> › <a href="/connections">Connections</a> › <a href="/connections#{sh}">{esc(label.capitalize())}</a></div>', f'<h1>{esc(t)}</h1>', f'<div class="lead">{lead}</div>']
@@ -372,7 +373,7 @@ class Connections:
         for k, label, about in SHELVES:
             ids = sorted(groups.get(k, []), key=key)
             if ids: body.append(f'<details id="{k}"><summary><b>{label}</b> <span class="v">· {len(ids)}</span></summary><div class="in"><p>{esc(about)}.</p><ul class="cols">' + ''.join(f'<li><a href="{self.path[i]}">{esc(bare(self.art[i]["title"]))}</a></li>' for i in ids) + '</ul></div></details>')
-        body.append('<p class="src">The hotline story is ours. The others come from Wikipedia under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, credited on each page. Counts are our own, from tapes on Archive.org. '
+        body.append('<p class="src">The hotline and Cornell ’77 stories are ours. The others come from Wikipedia under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, credited on each page. Counts are our own, from tapes on Archive.org. '
                     'Also worth your time: <a href="https://artsites.ucsc.edu/GDead/agdl/">The Annotated Grateful Dead Lyrics</a>, <a href="https://www.deaddisc.com/">the Family Discography</a>, <a href="https://www.gdao.org/">Grateful Dead Archive Online</a> and <a href="https://www.dead.net/">Dead.net</a>. '
                     'Your AI can search all of this too: <a href="/agents">connect it</a>. For a show from today\'s date every day, follow <a href="/feed.xml">This Day in Dead History</a>.</p>')
         body.append('''<script>

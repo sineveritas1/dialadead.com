@@ -47,12 +47,14 @@ SETS = [('shows.csv', 'Shows', f'{len(shows):,} concerts: date, venue, city, rec
         ('songs.csv', 'Songs', f'{len(songs):,} songs: shows on tape, first and last date, longest gap', 'text/csv'),
         ('longest_versions.csv', 'Longest versions', f'Up to 10 longest tracks for each of {len(longest)} songs', 'text/csv'),
         ('performances.csv', 'Performances', f'{perf:,} rows: every song on every indexed night', 'text/csv')]
-ld = {'@context': 'https://schema.org', '@type': 'DataCatalog', 'name': 'Dead Data', 'url': f'{SITE}/data',
+LICENSE = 'https://creativecommons.org/licenses/by/4.0/'   # ours to give: dates, counts, rankings. Not the music, the Wikipedia text or the essays.
+CITE = f'Dial-A-Dead (NeonDeadhead). “Dead Data: Grateful Dead shows and songs on tape, {min(shows)[:4]}–{max(shows)[:4]}.” dialadead.com/data.'
+ld = {'@context': 'https://schema.org', '@type': 'DataCatalog', 'name': 'Dead Data', 'url': f'{SITE}/data', 'license': LICENSE,
       'description': 'Open data about Grateful Dead concerts and songs, 1965-1995, compiled from recordings on Archive.org.',
       'publisher': {'@type': 'Organization', 'name': 'NeonDeadhead', 'url': 'https://neondeadhead.com'},
       'dataset': [{'@type': 'Dataset', 'name': f'Grateful Dead {n.lower()} on tape, 1965-1995', 'description': f'{d}. Compiled by Dial-A-Dead from Archive.org recordings; covers nights that survive on tape, not every concert played.',
                    'url': f'{SITE}/data', 'isAccessibleForFree': True, 'temporalCoverage': f'{min(shows)}/{max(shows)}', 'creator': {'@type': 'Organization', 'name': 'Dial-A-Dead', 'url': SITE},
-                   'isBasedOn': 'https://archive.org/details/GratefulDead', 'keywords': ['Grateful Dead', 'concerts', 'setlists', 'live music'],
+                   'isBasedOn': 'https://archive.org/details/GratefulDead', 'license': LICENSE, 'creditText': 'Dial-A-Dead, https://dialadead.com/data', 'keywords': ['Grateful Dead', 'concerts', 'setlists', 'live music'],
                    'distribution': [{'@type': 'DataDownload', 'encodingFormat': m, 'contentUrl': f'{SITE}/datasets/{f}'}]} for f, n, d, m in SETS]}
 
 yr = Counter(k[:4] for k in shows); mx = max(yr.values())
@@ -139,6 +141,10 @@ details table{{width:200px}}
 <table><tr><th>File</th><th>Size</th></tr>
 {''.join(f'<tr><td><a href="/datasets/{f}" download>{f}</a><span>{d}</span></td><td>{size(sizes[f])}</td></tr>' for f, n, d, m in SETS)}
 </table>
+<h2>Use it, cite it</h2>
+<p>These files are free for anything, from a school paper to a book or an app, under <a href="{LICENSE}">CC BY 4.0</a>. All we ask is credit with a link. This works:</p>
+<div class="ask"><p>{CITE}</p><button onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent+' Accessed '+new Date().toLocaleDateString('en-US',{{year:'numeric',month:'long',day:'numeric'}})+'.').then(()=>this.textContent='COPIED')">COPY</button></div>
+<p class="dim" style="margin-top:14px">The license covers our dates, counts and rankings. The music, the Wikipedia articles and the essays belong to others and keep their own terms. Found a mistake? <!--email_off--><a href="mailto:hello@neondeadhead.com?subject=Dead%20Data">Tell us</a><!--/email_off--> and we'll check it against the tape.</p>
 <p>AI assistants can also ask about the band's history: {arts} Wikipedia articles and {essays} fan essays, through the <a href="/agents">Dial-A-Dead connector</a> or <a href="/api/history?q=Wall%20of%20Sound">/api/history</a>. The full list of what's open is in <a href="/openapi.json">openapi.json</a>.</p>
 <p class="dim">These counts come from one recording per night on <a href="https://archive.org/details/GratefulDead">Archive.org</a>. Shows nobody taped are missing, and some old tape labels are wrong, so treat them as a very good guide rather than the official record.</p>
 </main>
@@ -178,4 +184,12 @@ $('#q').addEventListener('input',pick);$('#q').addEventListener('focus',e=>e.tar
 </html>
 '''
 open('data.html', 'w').write(page)
+open('datasets/LICENSE.txt', 'w').write(f'''The CSV files in this folder are by Dial-A-Dead (NeonDeadhead), under Creative Commons Attribution 4.0 International.
+{LICENSE}
+
+Use them for anything. Please credit: {CITE}
+
+They were compiled from the tape listings in the Grateful Dead collection at Archive.org and count nights that
+survive on tape, not every concert played. The license does not cover the recordings themselves.
+''')
 print(f'{len(shows)} shows, {len(songs)} songs, {perf} performances', sizes, [(k, g) for g, k in back])

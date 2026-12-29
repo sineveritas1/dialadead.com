@@ -296,6 +296,7 @@ def year_page(y, keys, shows, years, extra=''):
 def main():
     shows = json.load(open('shows.json')); keys = sorted(shows); songs = songs_by_date()
     from build_hotline import add as hotline; hotline()
+    from build_cornell import add as cornell; cornell()
     from build_connections import Connections
     by_year = defaultdict(list)
     for k in keys: by_year[k[:4]].append(k)

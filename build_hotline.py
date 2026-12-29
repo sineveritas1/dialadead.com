@@ -44,18 +44,20 @@ def md(s, link=lambda t, u: f'<a href="{escape(u)}">{t}</a>'):
     import re
     return re.sub(r'\[([^\]]+)\]\(([^)]+)\)', lambda m: link(m[1], m[2]), s)
 
-def add():
-    """Put the article in history/ (build_history.py empties that folder)."""
+def entry(i, title, text, h, b):
+    """Put one of our own articles in history/ (build_history.py empties that folder). h, b: extra search words."""
     from build_history import words
-    text = '\n'.join(x for h, ps in TEXT for x in ([f'== {h} =='] if h else []) + [md(p, lambda t, u: t) for p in ps])
-    art = {'id': ID, 'title': TITLE, 'source': 'NeonDeadhead', 'license': 'Written by NeonDeadhead. Quote it with a link.', 'url': f'https://dialadead.com/connections/{ID}', 'kind': 'culture',
+    text = '\n'.join(x for hd, ps in text for x in ([f'== {hd} =='] if hd else []) + [md(p, lambda t, u: t) for p in ps])
+    art = {'id': i, 'title': title, 'source': 'NeonDeadhead', 'license': 'Written by NeonDeadhead. Quote it with a link.', 'url': f'https://dialadead.com/connections/{i}', 'kind': 'culture',
            'aka': [], 'text': text, 'links': {}, 'own': True}
-    with open(f'history/{ID}.json', 'w', encoding='utf-8') as f: json.dump(art, f, ensure_ascii=False)
-    ix = [e for e in json.load(open('history/index.json', encoding='utf-8')) if e['id'] != ID]
-    ix.append({'id': ID, 'title': TITLE, 'chars': len(text), 't': words(TITLE), 'len': 3, 'h': words(' '.join(h for h, _ in TEXT) + ' dial a dead'), 'i': words(text[:300] + ' phone line hot line'),
-               'b': words('hotline telephone phone number call calling dial dialed dialadead eileen law recorded message tour dates tickets mail order busy signal origin name voice answering machine'), 'own': 1})
+    with open(f'history/{i}.json', 'w', encoding='utf-8') as f: json.dump(art, f, ensure_ascii=False)
+    ix = [e for e in json.load(open('history/index.json', encoding='utf-8')) if e['id'] != i]
+    ix.append({'id': i, 'title': title, 'chars': len(text), 't': words(title), 'len': 3, 'h': words(h), 'i': words(text[:300]), 'b': words(b), 'own': 1})
     ix.sort(key=lambda e: e['title'].lower())
     with open('history/index.json', 'w', encoding='utf-8') as f: json.dump(ix, f, ensure_ascii=False, separators=(',', ':'))
+
+def add():
+    entry(ID, TITLE, TEXT, ' '.join(h for h, _ in TEXT) + ' dial a dead', 'phone line hot line hotline telephone phone number call calling dial dialed dialadead eileen law recorded message tour dates tickets mail order busy signal origin name voice answering machine')
 
 def card():
     return (f'<a class="feature" href="/connections/{ID}"><small>THE STORY BEHIND THE NAME</small><b>{HEAD}</b><span>{SHORT}</span><i>415-457-6388</i></a>')

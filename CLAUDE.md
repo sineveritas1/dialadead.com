@@ -51,6 +51,7 @@ repo root.
 | `mcp-player.html` | The player shown inside AI chats. Self-contained: it runs in the host app's sandbox. |
 | `server.json`    | Listing file for the official MCP Registry. Merging a change to it into `main` publishes it (`.github/workflows/publish-mcp.yml`, signed in as the repo by GitHub, no secrets). Bump `version` each time, with `INFO` in `functions/mcp.js`; a published version can't be changed. |
 | `build_agents.py` | Run by `build_pages.py`. Writes the discovery files from `server.json`: `mcp/server-card`, `.well-known/mcp/`, `.well-known/agent-card.json`, `.well-known/ai-catalog.json`, `.well-known/agent-skills/index.json`. The skill itself (`SKILL.md`) is hand-written. |
+| `build_plugin.py` | Packs the ChatGPT plugin ZIP (listing text, test cases, one skill). Not part of the served site. Directory listings use our own dial icon, because the skull is the band's trademark. |
 | `README.md`      | Public-facing blurb. |
 
 ## Architecture / how it works
@@ -271,6 +272,7 @@ changed dates against the current file.
   (`document.modelContext`). It is a Chrome origin trial: live use needs the token for dialadead.com in
   `<meta http-equiv="origin-trial">`, which only the owner can renew. This one ends 2027-05-25. Answers state facts, never instructions. Test in the
   installed Chromium with `--enable-features=WebMCP --enable-blink-features=WebMCP`.
+- **Player address.** ChatGPT needs `openai/widgetDomain` on the player. `ui.domain` is left out on purpose: Claude and ChatGPT want different values there.
 - **Every tool has an `outputSchema`** (`OUT` in `functions/mcp.js`). Apps may reject a result that doesn't match, so change it with
   the tool, and list as required only what is always sent. `PROMPTS` are the ready-made requests some apps show as a menu.
 - **`/a2a`** (`functions/a2a.js`) is the same lookups as an A2A agent, 1.0 and 0.3, with its card written by `build_agents.py`. `functions/_ask.js` turns

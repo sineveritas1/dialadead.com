@@ -320,7 +320,7 @@ async function handle(m,ctx){
       const origin=new URL(ctx.request.url).origin;
       const r=await ctx.env.ASSETS.fetch(new URL('/mcp-player',origin)); if(!r.ok) throw new Error('player '+r.status);
       return {contents:[{uri:UI,mimeType:UI_MIME,text:(await r.text()).replace('__ORIGIN__',origin),
-        _meta:{ui:{csp:{connectDomains:[origin],resourceDomains:['https://archive.org','https://*.archive.org']},prefersBorder:false}}}],ttlMs:300000,cacheScope:'public'};
+        _meta:{ui:{csp:{connectDomains:[origin],resourceDomains:['https://archive.org','https://*.archive.org']},prefersBorder:false},'openai/widgetDomain':SITE}}],ttlMs:300000,cacheScope:'public'};
     }
     case 'prompts/list': return {prompts:PROMPTS.map(({text,...x})=>x),ttlMs:3600000,cacheScope:'public'};
     case 'prompts/get':{

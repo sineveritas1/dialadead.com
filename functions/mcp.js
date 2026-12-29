@@ -77,6 +77,7 @@ const OUT={play_show:SETLIST,get_setlist:SETLIST,find_show:SHOWS,search_song:SHO
   dead_connections:obj({title:S,kind:S,about:S,url:S,nights_total:N,nights:list(NIGHT),related:list(THING),songs:list(THING),essays:ESSAYS,from:THING,to:THING,shared_nights_total:N,shared_nights:list(NIGHT),shared_topics:list(THING),linked:{type:'boolean'}},[],{description:'One topic: title, nights and related. Two topics: from, to and what they share.'}),
   listening_chart:obj({days:N,from:S,to:S,note:S,shows:list(obj({date:S,venue:S,city:S,plays:N,previous:N,url:LINK},['date','plays'])),songs:list(obj({song:S,plays:N,previous:N,finished_pct:N},['song','plays'])),asked_by_agents:list(obj({date:S,plays:N}))},['days','note','shows','songs'])};
 for(const t of TOOLS) t.outputSchema=OUT[t.name];
+export const TOOL_NAMES=TOOLS.map(t=>t.name);
 
 // Ready-made requests. Apps that support MCP prompts list them in a menu for the person to pick.
 const PROMPTS=[
@@ -94,7 +95,7 @@ const brief=(d,k)=>{const s=d.shows[k];return {date:k,venue:s.venue||'',city:s.c
 const line=s=>`${s.date}: ${[s.venue,s.city].filter(Boolean).join(', ')||'venue unknown'} (${s.recording}${s.known_as?`; ${s.known_as.join(', ')}`:''}) ${s.play_url}`;
 const pick=a=>a[Math.floor(Math.random()*a.length)];
 const clamp=(n,lo,hi,def)=>Number.isFinite(+n)&&n!=null?Math.min(hi,Math.max(lo,Math.floor(+n))):def;
-class Bad extends Error{}                             // message is safe to show the model
+export class Bad extends Error{}                             // message is safe to show the model
 
 function findShows(d,q){
   q=String(q||'').toLowerCase().replace(/[’`]/g,"'").trim();
@@ -172,7 +173,7 @@ function longestTrack(ts,song){
 }
 let lens=null;
 const longest=(env,url)=>lens||=env.ASSETS.fetch(new URL('/longest.json',url)).then(r=>{if(!r.ok) throw new Error('longest '+r.status);return r.json();}).catch(e=>{lens=null;throw e;});
-async function call(name,a,{env,request,waitUntil}){
+export async function call(name,a,{env,request,waitUntil}){
   const d=await load(env,request.url);
   const asked=k=>{if(env.DB) waitUntil(bump(env,k,[''],'agent').catch(e=>console.error('count',e&&e.message)));};
   const inYear=ks=>a.year==null?ks:ks.filter(k=>k.startsWith(a.year+'-'));

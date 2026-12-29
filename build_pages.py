@@ -56,7 +56,7 @@ def theme():
 
 # Used by show/, year/, /data, /agents, /privacy and /terms. Bump V when it changes:
 # phones and the edge keep the old file otherwise. The three hand-written pages name it too.
-V = 6
+V = 7
 HEAD = f"""<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Unbounded:wght@700;800&display=swap" rel="stylesheet">
@@ -100,7 +100,10 @@ details{background:var(--key);box-shadow:var(--key-sh);border-radius:14px;margin
 .lead p:first-child{font-size:17px}h3{font:700 14px/1.4 var(--fb);color:var(--ink);margin:16px 0 0}
 .in{padding:0 14px 12px}.in ul{padding:0;margin-top:8px}.in ul:not(.cols) li{padding:2px 0 2px 12px;text-indent:-12px}.in ul:not(.cols) li::before{content:'· ';color:var(--b)}
 .src{font-size:13px;color:var(--dim)}.src a{color:inherit}.cols{columns:2;column-gap:16px}.cols li{break-inside:avoid}
-.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.tiles a{background:var(--key);box-shadow:var(--key-sh);border-radius:16px;padding:12px 15px}.tiles a:hover{filter:brightness(1.1);text-decoration:none}
+.feature{display:block;margin-top:16px;border-radius:22px;padding:16px 18px;background:var(--gloss),var(--a);color:var(--on);box-shadow:var(--pri-sh)}.feature:hover{filter:brightness(1.06);text-decoration:none}
+.feature small,.feature b,.feature span,.feature i{display:block}.feature small{font:700 12px/1.4 var(--fb);letter-spacing:.5px}.feature b{font:800 clamp(18px,5vw,23px)/1.25 var(--fd);margin:4px 0 6px}.feature i{font:700 17px/1 ui-monospace,Menlo,Consolas,monospace;margin-top:12px}
+.ask{display:flex;align-items:center;gap:12px;background:var(--well);box-shadow:var(--well-sh);border-radius:18px;padding:12px 14px 12px 16px}.ask p{margin:0;flex:1}.ask button{padding:9px 14px;font-size:13px}
+.story{font-size:16px}.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.tiles a{background:var(--key);box-shadow:var(--key-sh);border-radius:16px;padding:12px 15px}.tiles a:hover{filter:brightness(1.1);text-decoration:none}
 .tiles b{display:block;font:700 15px/1.4 var(--fd);color:var(--ink)}.tiles span{font-size:13px;color:var(--dim)}
 input[type=search]{width:100%;margin:16px 0 8px;border:0;border-radius:18px;background:var(--well);box-shadow:var(--well-sh);color:var(--ink);font:500 16px var(--fb);padding:13px 17px;appearance:none}input::placeholder{color:var(--dim);opacity:1}
 p{margin-top:12px}p a,.doc li a,.doc dd a{text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}.foot{margin-top:26px;font-size:13px;color:var(--dim);text-align:center}
@@ -128,6 +131,7 @@ def page(title, desc, path, body, ld=None):
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{url}">
 <meta name="color-scheme" content="only dark">
+<meta name="format-detection" content="telephone=no">
 <meta name="darkreader-lock">
 <link rel="icon" type="image/png" sizes="64x64" href="{ICON}">
 <meta name="theme-color" content="#39FF14">
@@ -169,6 +173,11 @@ def gap(ds):
     p = [date.fromisoformat(d) for d in ds]
     return max(((b - a).days, a.isoformat(), b.isoformat()) for a, b in zip(p, p[1:]))
 
+def ask(prompt):
+    """A request to paste into an AI app. Names our address, so the app knows where to look."""
+    return (f'<h2>ASK YOUR AI</h2><div class="ask"><p>{esc(prompt)}</p><button onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent).then(()=>this.textContent=\'COPIED\')">COPY</button></div>'
+            '<p class="src">Works once your AI is connected to <code>https://dialadead.com/mcp</code>. Free, no key. <a href="/agents">How to connect</a></p>')
+
 def nights(n): return f'{n} night' + ('' if n == 1 else 's')
 
 def song_page(n, ds, shows, longest, prev, nxt, story=('', '')):
@@ -205,6 +214,7 @@ def song_page(n, ds, shows, longest, prev, nxt, story=('', '')):
         f'<details{" open" if len(ds) < 13 else ""}><summary>{y} <span class="v">· {nights(len(x))}</span></summary><ul>'
         + ''.join(f'<li>{link(d)}{v(d)}</li>' for d in x) + '</ul></details>' for y, x in sorted(by.items())))
     body.append(story[1])
+    body.append(ask(f'Use Dial-A-Dead to tell me the story of {n} by the Grateful Dead, then play one version from each era.'))
     body.append('<p>Counted from one recording of each night on Archive.org. The band played more shows than survive on tape, '
                 'and tape labels can be wrong. <!--email_off--><a href="mailto:hello@neondeadhead.com?subject='
                 + quote_plus(f'Fix: {n}').replace('+', '%20') + '">Report a mistake</a><!--/email_off--> · <a href="/data">All the data</a></p>')
@@ -247,6 +257,7 @@ def show_page(k, s, prev, nxt, songs, room='', extra=''):
         body.append(f'<h2>SONGS PLAYED · A–Z ({len(songs)})</h2><ul class="songs">'
                     + ''.join(f'<li><a href="/song/{slug(x)}">{esc(x)}</a></li>' for x in songs) + '</ul>')
     if extra: body.append(extra)
+    body.append(ask(f'Use Dial-A-Dead to tell me about the Grateful Dead show on {ld_date}, then play it.'))
     body.append(f'<p>Every recording Archive.org holds for this night — soundboards, matrixes and '
                 f'audience tapes — is selectable in the player. Source: '
                 f'<a href="https://archive.org/details/{esc(s["id"])}">{esc(s["id"])}</a>.</p>')
@@ -284,6 +295,7 @@ def year_page(y, keys, shows, years, extra=''):
 
 def main():
     shows = json.load(open('shows.json')); keys = sorted(shows); songs = songs_by_date()
+    from build_hotline import add as hotline; hotline()
     from build_connections import Connections
     by_year = defaultdict(list)
     for k in keys: by_year[k[:4]].append(k)

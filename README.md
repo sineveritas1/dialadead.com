@@ -1,11 +1,19 @@
 # DIAL·A·DEAD
 
-**A neon time machine for Deadheads.** Dial in any date from 1965–1995 and the
-Grateful Dead show from that night plays — streamed straight from the
-[Archive.org](https://archive.org/details/GratefulDead) live-music collection.
-Free, no account, no ads.
+**A neon time machine for Deadheads, and a Grateful Dead MCP server for AI agents.**
+Dial in any date from 1965–1995 and the Grateful Dead show from that night plays,
+streamed straight from the [Archive.org](https://archive.org/details/GratefulDead)
+live-music collection. Free, no account, no ads.
 
 ### [▶ Open dialadead.com](https://dialadead.com)
+
+**Connect your AI:** `https://dialadead.com/mcp` (no key, no sign-up). Ask it to "play
+Cornell '77" or "find every Dark Star at Winterland." [How to connect](https://dialadead.com/agents)
+
+**Why "Dial-A-Dead"?** Before the web, Deadheads picked up a phone. From the 1970s the band ran
+hotlines with recorded tour dates and ticket news, 415-457-6388 out west and 201-744-7700 back
+east, usually in the voice of Eileen Law. We heard the name somewhere along the way, and it stuck.
+[Read the story](https://dialadead.com/connections/grateful-dead-hotline)
 
 ## Features
 

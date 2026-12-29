@@ -34,19 +34,20 @@ repo root.
 | `Skull.png`      | Fallback icon / social image (the live logo is served from Cloudinary). |
 | `history/`, `build_history.py` | **Generated** background: 594 Wikipedia articles plus 2,980 essay links. Raw files are for the MCP `dead_history` tool and are noindexed; people read them as `/connections`. See "AI agents". |
 | `connections.html`, `connections/`, `venues.html`, `venue/`, `build_connections.py` | **Generated** readable side of `history/`, joined to our shows and songs. See "Dead Connections". |
+| `build_hotline.py` | Our own article on the band's phone hotline, the story behind the site's name. Leads `/connections`. Run by `build_pages.py`. Every fact must stay in one of its `SOURCES`; no source found calls the line "Dial-a-Dead", so never say one does. |
 | `venues.txt` | Hand-written: one name per room for the many spellings in `shows.json`, with its Wikipedia article. |
 | `data.html`, `datasets/`, `build_data.py` | **Generated** "Dead Data" page at `/data` (song-by-year explorer, longest gaps, CSV downloads). Re-run after changing `shows.json`, `songs.json` or `history/`. |
 | `openapi.json`, `.well-known/api-catalog` | Lists of the open APIs, for agents and catalogs. |
 | `privacy.html`, `terms.html` | Required by app directories. Linked from `/agents`, not the homepage. Keep them true if storage changes. |
 | `longest.json`, `build_lengths.py` | **Generated** top 10 longest versions per song. Lengths that stand out are checked against other tapes of the night (two songs on one track is common); `REAL` lists true ones that check would drop. ~30 min, polite pacing; `--offline` rewrites from `.tracks_cache.json`. Run `build_data.py` after. |
 | `build_icons.py` | **Regenerates** the small `DadIcons` font embedded in `index.html`, which draws every symbol (▶ ★ ♥ ⤴ …). Not part of the served site. |
-| `functions/`     | Cloudflare Pages Functions: `/mcp`, `/api/play`, `/api/charts`, `/api/history`, `/api/connections`, `/api/usage`, `/api/tip`, `/.well-known/x402`, `/feed.xml`, `/feed.json`. See "AI agents and the play counter". |
+| `functions/`     | Cloudflare Pages Functions: `/mcp`, `/a2a`, `/api/play`, `/api/charts`, `/api/history`, `/api/connections`, `/api/shows`, `/api/setlist`, `/api/song` (the MCP lookups over HTTP, `_rest.js`), `/api/usage`, `/api/tip`, `/.well-known/x402`, `/feed.xml`, `/feed.json`. See "AI agents and the play counter". |
 | `_routes.json`   | Limits Functions to those paths, so every other request stays plain static (and free). |
 | `today/`, `build_today.py` | **Generated** nights by month and day for the daily feed. Run by `build_pages.py`. |
 | `agents.html`    | Public "connect your AI" page at `/agents`. Hand-written. |
 | `mcp-player.html` | The player shown inside AI chats. Self-contained: it runs in the host app's sandbox. |
 | `server.json`    | Listing file for the official MCP Registry (`mcp-publisher publish`). Bump `version` to republish, with `INFO` in `functions/mcp.js`. |
-| `build_agents.py` | Run by `build_pages.py`. Writes the discovery files from `server.json`: `mcp/server-card`, `.well-known/mcp/`, `.well-known/ai-catalog.json`, `.well-known/agent-skills/index.json`. The skill itself (`SKILL.md`) is hand-written. |
+| `build_agents.py` | Run by `build_pages.py`. Writes the discovery files from `server.json`: `mcp/server-card`, `.well-known/mcp/`, `.well-known/agent-card.json`, `.well-known/ai-catalog.json`, `.well-known/agent-skills/index.json`. The skill itself (`SKILL.md`) is hand-written. |
 | `README.md`      | Public-facing blurb. |
 
 ## Architecture / how it works
@@ -269,6 +270,9 @@ changed dates against the current file.
   installed Chromium with `--enable-features=WebMCP --enable-blink-features=WebMCP`.
 - **Every tool has an `outputSchema`** (`OUT` in `functions/mcp.js`). Apps may reject a result that doesn't match, so change it with
   the tool, and list as required only what is always sent. `PROMPTS` are the ready-made requests some apps show as a menu.
+- **`/a2a`** (`functions/a2a.js`) is the same lookups as an A2A agent, 1.0 and 0.3, with its card written by `build_agents.py`. `functions/_ask.js` turns
+  plain words into one lookup by pattern; there is no language model, and the card says so. Answers are messages, never tasks, so nothing is stored.
+  Counted in the tool tally as `a2a:<tool>`. Every example in `SKILLS` must route to the right lookup.
 - **Tool tally.** `/api/usage`: uses per tool per day (D1 table `tools`). Never what was asked, or by whom.
 - **402 is for an optional tip and nothing else** (`functions/_x402.js`, `/api/tip`). Everything else is free and must never answer 402.
   Never put the tip in `/mcp`: Claude's directory generally refuses crypto software and OpenAI's bars crypto transfers. Never charge

@@ -6,7 +6,7 @@
       "displayName": "Dial-A-Dead",
       "type": "application/mcp-server-card+json",
       "url": "https://dialadead.com/mcp/server-card",
-      "description": "Equal access for people and AI agents to free Grateful Dead shows, songs, history and data. No key.",
+      "description": "Agent access to play 2,000+ live Grateful Dead shows and explore band history, songs and data. Free.",
       "version": "1.7.0",
       "tags": [
         "music",

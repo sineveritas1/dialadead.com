@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.sineveritas1/dial-a-dead",
   "title": "Dial-A-Dead",
-  "description": "Equal access for people and AI agents to free Grateful Dead shows, songs, history and data. No key.",
+  "description": "Agent access to play 2,000+ live Grateful Dead shows and explore band history, songs and data. Free.",
   "repository": {
     "url": "https://github.com/sineveritas1/dialadead.com",
     "source": "github"

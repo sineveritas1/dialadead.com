@@ -30,7 +30,7 @@ https://:branch.gratefuldead.pages.dev/*
 
 # Homepage (and /?date=...): edge 5 min, browsers always revalidate.
 /
-  Link: </.well-known/api-catalog>; rel="api-catalog", </.well-known/ai-catalog.json>; rel="ai-catalog", </openapi.json>; rel="service-desc", </agents>; rel="service-doc", </llms.txt>; rel="describedby", </feed.xml>; rel="alternate"; type="application/rss+xml"
+  Link: </.well-known/api-catalog>; rel="api-catalog", </.well-known/ai-catalog.json>; rel="ai-catalog", </.well-known/agent-card.json>; rel="agent-card", </openapi.json>; rel="service-desc", </agents>; rel="service-doc", </llms.txt>; rel="describedby", </feed.xml>; rel="alternate"; type="application/rss+xml"
   Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=86400
 
 # Historical archive data: changes only when shows.json is rebuilt.
@@ -97,6 +97,12 @@ https://:branch.gratefuldead.pages.dev/*
 /.well-known/ai-catalog.json
   Content-Type: application/ai-catalog+json
   Access-Control-Allow-Origin: *
+/.well-known/agent-card.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600
+/.well-known/agent.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600
 /.well-known/agent-skills/*
   Access-Control-Allow-Origin: *
 

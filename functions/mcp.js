@@ -77,6 +77,7 @@ const OUT={play_show:SETLIST,get_setlist:SETLIST,find_show:SHOWS,search_song:SHO
   dead_connections:obj({title:S,kind:S,about:S,url:S,nights_total:N,nights:list(NIGHT),related:list(THING),songs:list(THING),essays:ESSAYS,from:THING,to:THING,shared_nights_total:N,shared_nights:list(NIGHT),shared_topics:list(THING),linked:{type:'boolean'}},[],{description:'One topic: title, nights and related. Two topics: from, to and what they share.'}),
   listening_chart:obj({days:N,from:S,to:S,note:S,shows:list(obj({date:S,venue:S,city:S,plays:N,previous:N,url:LINK},['date','plays'])),songs:list(obj({song:S,plays:N,previous:N,finished_pct:N},['song','plays'])),asked_by_agents:list(obj({date:S,plays:N}))},['days','note','shows','songs'])};
 for(const t of TOOLS) t.outputSchema=OUT[t.name];
+export const TOOL_NAMES=TOOLS.map(t=>t.name);
 
 // Ready-made requests. Apps that support MCP prompts list them in a menu for the person to pick.
 const PROMPTS=[

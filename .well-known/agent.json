@@ -1,0 +1,117 @@
+{
+  "name": "Dial-A-Dead",
+  "version": "1.7.0",
+  "description": "Grateful Dead music and history specialist. Finds and plays live concerts from 1965-1995, follows songs through the years, and answers questions about the band with sources. Free, no key. Matches requests by pattern, not with a language model: send one clear request at a time. No tickets, new tours or lyrics.",
+  "supportedInterfaces": [
+    {
+      "url": "https://dialadead.com/a2a",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+    },
+    {
+      "url": "https://dialadead.com/a2a",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "0.3"
+    }
+  ],
+  "url": "https://dialadead.com/a2a",
+  "preferredTransport": "JSONRPC",
+  "protocolVersion": "0.3.0",
+  "provider": {
+    "organization": "NeonDeadhead",
+    "url": "https://neondeadhead.com"
+  },
+  "iconUrl": "https://dialadead.com/Skull.png",
+  "documentationUrl": "https://dialadead.com/agents",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": [
+    "text/plain",
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "text/plain",
+    "application/json"
+  ],
+  "skills": [
+    {
+      "id": "play",
+      "name": "Play a show, a song or a mix",
+      "description": "Finds a Grateful Dead concert or song version and returns a link that plays it, with the track list and MP3 stream links.",
+      "tags": [
+        "music",
+        "playback",
+        "live concerts",
+        "streaming"
+      ],
+      "examples": [
+        "Play Cornell '77",
+        "Play a Dark Star from Europe '72",
+        "Play every Sugar Magnolia Brent played on"
+      ]
+    },
+    {
+      "id": "find-shows",
+      "name": "Find shows and setlists",
+      "description": "Looks up 2,000+ concerts by date, venue, city, year, tour or era in everyday wording, and gives the setlist of a night.",
+      "tags": [
+        "search",
+        "concerts",
+        "setlists",
+        "venues"
+      ],
+      "examples": [
+        "Any Wall of Sound shows in Boston?",
+        "Setlist for August 27, 1972",
+        "What did the Dead play on August 27?"
+      ]
+    },
+    {
+      "id": "follow-songs",
+      "name": "Follow a song through the years",
+      "description": "Every performance of a song on tape, by year, era or venue, and the longest versions.",
+      "tags": [
+        "songs",
+        "music",
+        "statistics"
+      ],
+      "examples": [
+        "Find every Dark Star from 1972",
+        "Every Dark Star at Winterland",
+        "Longest Playing in the Band"
+      ]
+    },
+    {
+      "id": "history",
+      "name": "Grateful Dead history",
+      "description": "Answers questions about the band, crew, songs, records, gear and culture with passages from sourced articles, and links to essays.",
+      "tags": [
+        "history",
+        "music history",
+        "reference",
+        "grateful dead"
+      ],
+      "examples": [
+        "Who was Pigpen?",
+        "How did the Wall of Sound work?",
+        "What was the Grateful Dead hotline?"
+      ]
+    },
+    {
+      "id": "connections",
+      "name": "Connect people, songs, rooms and nights",
+      "description": "Shows what ties to a person, song, venue, record or night, and what two of them share.",
+      "tags": [
+        "history",
+        "relationships",
+        "research"
+      ],
+      "examples": [
+        "What connects Pigpen and the Fillmore East?",
+        "What is Owsley connected to?"
+      ]
+    }
+  ]
+}

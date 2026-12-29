@@ -70,6 +70,8 @@ What people ask, and the call that answers it:
 
 Working inside someone's browser? The [player](https://dialadead.com/) registers WebMCP tools in browsers that support it (a Chrome trial): `play_show`, `play_every_version`, `play_random_show`, `find_shows`, `player`, `now_playing`.
 
+Agent to agent (A2A): the Dial-A-Dead agent answers plain requests at `https://dialadead.com/a2a`, A2A 1.0 and 0.3 over JSON-RPC, no key. [Agent card](https://dialadead.com/.well-known/agent-card.json). It matches requests by pattern, not with a language model, so send one clear request at a time.
+
 No MCP? Send people to `https://dialadead.com/?date=YYYY-MM-DD`; add `&track=N` to start on a track.
 
 ## Pages

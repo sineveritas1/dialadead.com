@@ -53,6 +53,7 @@ repo root.
 | `build_agents.py` | Run by `build_pages.py`. Writes the discovery files from `server.json`: `mcp/server-card`, `.well-known/mcp/`, `.well-known/agent-card.json`, `.well-known/ai-catalog.json`, `.well-known/agent-skills/index.json`. The skill itself (`SKILL.md`) is hand-written. |
 | `build_plugin.py` | Packs the ChatGPT plugin ZIP (listing text, test cases, one skill). Not part of the served site. Directory listings use our own dial icon, because the skull is the band's trademark. |
 | `README.md`      | Public-facing blurb. |
+| `email-worker/`  | Cloudflare **Email Worker** for inbound `*@dialadead.com` mail (forward/bounce). Deployed separately with wrangler or the dashboard, **not** part of the site; `_redirects` keeps it unreachable. Setup: `email-worker/README.md`. No addresses in the code; they live in Worker variables. |
 
 ## Architecture / how it works
 

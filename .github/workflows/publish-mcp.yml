@@ -1,0 +1,38 @@
+# Lists dialadead.com/mcp on the official MCP Registry (registry.modelcontextprotocol.io).
+# Runs when server.json changes on main, or by hand: Actions, "Publish to MCP Registry", Run workflow.
+# GitHub vouches for the repo (OIDC), so there is no password or key to store.
+name: Publish to MCP Registry
+on:
+  push:
+    branches: [main]
+    paths: [server.json]
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write
+concurrency: publish-mcp
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - name: Get mcp-publisher (pinned version and checksum)
+        run: |
+          curl -fsSL --retry 3 -o /tmp/p.tgz https://github.com/modelcontextprotocol/registry/releases/download/v1.8.1/mcp-publisher_linux_amd64.tar.gz
+          echo "a06c9096dcb9727c13555b6be26c7effa707b01f06a4c561ba7a3635443cf2cc  /tmp/p.tgz" | sha256sum -c -
+          tar xzf /tmp/p.tgz -C /tmp mcp-publisher
+      - name: Check that server.json and the live server agree
+        run: |
+          want=$(jq -r .version server.json)
+          for i in $(seq 20); do
+            got=$(curl -fsS --max-time 10 https://dialadead.com/.well-known/mcp/server-card.json | jq -r '.name + " " + .version' || true)
+            [ "$got" = "$(jq -r .name server.json) $want" ] && exit 0
+            sleep 15
+          done
+          echo "The live site says '$got'. Purge the Cloudflare cache or wait for the deploy, then run this again."; exit 1
+      - run: /tmp/mcp-publisher login github-oidc
+      - run: /tmp/mcp-publisher publish

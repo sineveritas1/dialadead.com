@@ -1,6 +1,7 @@
 import {SITE,CORS,json,load,bumpTool} from './_lib.js';
 import {call,Bad,TOOL_NAMES} from './mcp.js';
 import {route} from './_ask.js';
+import {words} from './_history.js';
 // The Dial-A-Dead agent for A2A (Agent2Agent): another agent writes in plain words, this one answers with text,
 // data and links. https://a2a-protocol.org  Card: /.well-known/agent-card.json (build_agents.py).
 // Speaks 1.0 (SendMessage) and 0.3 (message/send). Every answer is ready at once, so it is always a message, never
@@ -18,6 +19,11 @@ class Rpc extends Error{constructor(code,msg,reason){super(msg);this.code=code;t
 const no=()=>new Rpc(-32004,'This operation is not supported','UNSUPPORTED_OPERATION'), gone=()=>new Rpc(-32001,'Task not found: this agent answers with a message and keeps no tasks','TASK_NOT_FOUND');
 const isObj=x=>x&&typeof x==='object'&&!Array.isArray(x);
 
+// "How do I order a pizza?" shares a word with the ticket hotline. An article counts if its title is named, or it covers most of the question.
+const fits=(r,q)=>{
+  const s=r.structuredContent, w=words(q).filter(x=>x.length>2), a=s.articles[0]; if(s.song) return true; if(!a) return false; if(!w.length) return true;
+  const n=t=>w.filter(x=>new RegExp('\\b'+x,'i').test(t)).length; return n(a.title)>0||n(a.text)/w.length>.6;
+};
 async function answer(parts,ctx){
   const d=await load(ctx.env,ctx.request.url), run=(t,a)=>{used=t;return call(t,a,ctx);}; let used='', failed=0, r=null;
   const asked=parts.map(p=>isObj(p)&&(isObj(p.data)?p.data:null)).find(Boolean), text=parts.map(p=>isObj(p)&&typeof p.text==='string'?p.text:'').join(' ').trim();
@@ -30,10 +36,10 @@ async function answer(parts,ctx){
       const go=text?route(text,d):null;
       if(go&&go[0]==='guess'){
         r=go[1].query?await run('find_show',{query:go[1].query}):null;
-        if(!r||!r.structuredContent.total){r=await run('dead_history',{query:go[1].said});if(!r.structuredContent.articles.length) r=null;}
+        if(!r||!r.structuredContent.total){r=await run('dead_history',{query:go[1].said});if(!fits(r,go[1].said)) r=null;}
       }else if(go){
         r=await run(...go);
-        if(go[0]==='dead_history'&&!r.structuredContent.articles.length&&!r.structuredContent.song) r=null;
+        if(go[0]==='dead_history'&&!fits(r,go[1].query)) r=null;
       }
     }
   }catch(e){if(!(e instanceof Bad)) throw e;failed=1;r={content:[{text:e.message}]};}

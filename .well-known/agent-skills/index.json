@@ -4,9 +4,9 @@
     {
       "name": "grateful-dead",
       "type": "skill-md",
-      "description": "Find, play and connect Grateful Dead concerts, 1965-1995. Use when someone wants to hear a show, find every version of a song, check a date or venue, or see how people, songs, rooms and records tie together. Free: no key, no wallet.",
+      "description": "Find, play and connect Grateful Dead concerts, 1965-1995. Use when someone wants to hear a show, find every version of a song, check a date or venue, or see how people, songs, rooms and records tie together. Free, with no key and no wallet.",
       "url": "/.well-known/agent-skills/grateful-dead/SKILL.md",
-      "digest": "sha256:bbe25f383ba6e804f9ab75942571573d9bf7edcde02f4b6c4ad027be05ba519d"
+      "digest": "sha256:cf78d7b77069123f40d461dcb53626e9f5ce967e8bfa9311c97a8fd3063f1912"
     }
   ]
 }

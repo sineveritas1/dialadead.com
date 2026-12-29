@@ -47,7 +47,7 @@
       "displayName": "Grateful Dead shows and connections",
       "type": "application/agent-skills+md",
       "url": "https://dialadead.com/.well-known/agent-skills/grateful-dead/SKILL.md",
-      "description": "Find, play and connect Grateful Dead concerts, 1965-1995. Use when someone wants to hear a show, find every version of a song, check a date or venue, or see how people, songs, rooms and records tie together. Free: no key, no wallet.",
+      "description": "Find, play and connect Grateful Dead concerts, 1965-1995. Use when someone wants to hear a show, find every version of a song, check a date or venue, or see how people, songs, rooms and records tie together. Free, with no key and no wallet.",
       "representativeQueries": [
         "Find a Grateful Dead concert by date or venue",
         "What connects Pigpen and the Fillmore East?",

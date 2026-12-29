@@ -1,7 +1,7 @@
 # DIAL·A·DEAD
 
-**One of the few attempts to gather the free Grateful Dead resources online into one place,
-and to let you explore them by hand or through AI.**
+**One of the first attempts at providing equal access to humans and AI agents to data
+and free resources about the Grateful Dead.**
 
 So much of this band's story is already free: tapes on Archive.org, articles on Wikipedia, decades
 of essays by fans and researchers. It's scattered, and hard to move through. Dial-A-Dead ties it

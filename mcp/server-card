@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
   "name": "io.github.sineveritas1/dial-a-dead",
   "title": "Dial-A-Dead",
-  "description": "Play any Grateful Dead show and trace how songs, people and venues connect. Free: no key, no wallet.",
+  "description": "Equal access for people and AI agents to free Grateful Dead shows, songs, history and data. No key.",
   "version": "1.7.0",
   "websiteUrl": "https://dialadead.com/agents",
   "icons": [

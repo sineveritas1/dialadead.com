@@ -71,6 +71,8 @@ https://:branch.gratefuldead.pages.dev/*
 # Connect page for AI agents, and the in-chat player (functions/mcp.js serves it).
 /agents
   Cache-Control: public, max-age=300, s-maxage=3600
+/agentic-resources
+  Cache-Control: public, max-age=300, s-maxage=3600
 /mcp-player
   X-Robots-Tag: noindex
   Cache-Control: public, max-age=300

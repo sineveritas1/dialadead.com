@@ -37,6 +37,7 @@ repo root.
 | `build_hotline.py` | Our own article on the band's phone hotline, the story behind the site's name. Leads `/connections`. Run by `build_pages.py`. Every fact must stay in one of its `SOURCES`; no source found calls the line "Dial-a-Dead", so never say one does. |
 | `build_cornell.py` | Our own article on May 8, 1977 (`/connections/cornell-77`), made for its 50th anniversary on May 8, 2027. Same rule as the hotline: every fact stays in one of its `SOURCES` or comes from our data. Check its event links before May 2027. |
 | `ping_search.py`, `<32 letters>.txt` | Tells Bing and the other IndexNow engines (not Google) which pages a merge changed. Run by `.github/workflows/search-ping.yml`; the key file is public by design. |
+| `agentic-resources.html`, `build_resources.py` | **Generated** guide at `/agentic-resources`, for the plain searches people type ("grateful dead agentic resources"). Lists other people's sites too: open each link before adding it and keep `CHECKED` true. |
 | `venues.txt` | Hand-written: one name per room for the many spellings in `shows.json`, with its Wikipedia article. |
 | `datasets/LICENSE.txt` | The CSV files are CC BY 4.0 (the owner's choice): our dates, counts and rankings only, never the music, the Wikipedia text or the essays. `build_data.py` writes it and the "Use it, cite it" box. |
 | `data.html`, `datasets/`, `build_data.py` | **Generated** "Dead Data" page at `/data` (song-by-year explorer, longest gaps, CSV downloads). Re-run after changing `shows.json`, `songs.json` or `history/`. |

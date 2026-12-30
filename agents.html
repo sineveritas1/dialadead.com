@@ -35,6 +35,7 @@
 <ul>
 <li><b>Claude:</b> Settings, Connectors, add a custom connector.</li>
 <li><b>Claude Code:</b> <code>claude mcp add --transport http dial-a-dead https://dialadead.com/mcp</code></li>
+<li><b>Cursor:</b> add <code>{"mcpServers":{"dial-a-dead":{"url":"https://dialadead.com/mcp"}}}</code> to <code>~/.cursor/mcp.json</code>.</li>
 <li><b>Gemini:</b> on the web at gemini.google.com, open Settings, Connected Apps, Custom apps, and paste the address. It then works in the phone app too. Google currently limits this to personal accounts, 18+, in the US.</li>
 <li><b>Grok:</b> <a href="https://grok.com/connectors">grok.com/connectors</a>, New Connector, Custom.</li>
 <li><b>Muse:</b> ask it to connect to the MCP server at the address above.</li>
@@ -78,6 +79,9 @@
 
 <h2>Agent to agent</h2>
 <p>If your agent speaks A2A, it can talk to ours directly at <code>https://dialadead.com/a2a</code>. Send “Every Dark Star at Winterland” and it answers with text, data and links that play. There is no key. It matches requests by pattern, not with an AI model, so send one clear request at a time. <a href="/.well-known/agent-card.json">Agent card</a></p>
+
+<h2>More like this</h2>
+<p>See our guide to <a href="/agentic-resources">Grateful Dead agentic resources</a>: AI tools, open data and archives, ours and other people's.</p>
 
 <h2>If you build agents</h2>
 <p>You don't have to like the Dead. This is a small, live MCP server you can point a client at when you want something real to test: audio playback in a chat widget, plain-text fallback, structured results with an output schema for every tool, ready-made prompts, no auth or paywall in the way.</p>

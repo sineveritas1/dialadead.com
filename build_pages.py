@@ -337,8 +337,10 @@ def main():
     conn.write_data(set(own))
     with open('connections/find.json', 'w') as f: json.dump(conn.find(), f, ensure_ascii=False, separators=(',', ':'))
     from build_today import main as today; today(shows, songs, longest, where)
+    import build_resources as res
+    with open('agentic-resources.html', 'w') as f: f.write(res.html(page, SITE, esc))
     from build_agents import main as agents; agents()
-    urls = ['/', '/agents', '/data', '/connections', '/connections/essays', '/songs', '/venues'] + [f'/connections/{i}' for i in conn.topics] + [f'/venue/{k}' for k in own] + [f'/year/{y}' for y in years] + [f'/song/{slug(n)}' for n in names] + [f'/show/{k}' for k in keys]
+    urls = ['/', '/agents', '/agentic-resources', '/data', '/connections', '/connections/essays', '/songs', '/venues'] + [f'/connections/{i}' for i in conn.topics] + [f'/venue/{k}' for k in own] + [f'/year/{y}' for y in years] + [f'/song/{slug(n)}' for n in names] + [f'/show/{k}' for k in keys]
     with open('sitemap.xml', 'w') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

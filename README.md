@@ -10,6 +10,8 @@ show you can play. No account, no ads, no key.
 
 ### [▶ Open dialadead.com](https://dialadead.com)
 
+Looking for tools your AI can use? See [Grateful Dead agentic resources](https://dialadead.com/agentic-resources).
+
 ## What's gathered here
 
 | | |

@@ -1,0 +1,49 @@
+[Home](https://dialadead.com/) › [Connections](https://dialadead.com/connections) › [Bands](https://dialadead.com/connections#bands)
+
+# Jefferson Airplane
+
+Jefferson Airplane was an American rock band formed in San Francisco in 1965. One of the pioneering bands of [psychedelic rock](https://dialadead.com/connections/psychedelic-rock), the group defined the [San Francisco sound](https://dialadead.com/connections/san-francisco-sound) and was the first from the Bay Area to achieve international commercial success. They appeared at the [Monterey Pop](https://dialadead.com/connections/monterey-international-pop-festival) Festival (1967), the first Isle of Wight Festival (1968) as headliners, [Woodstock](https://dialadead.com/connections/woodstock) (1969), and [Altamont Free Concert](https://dialadead.com/connections/altamont-free-concert) (1969). Their 1967 breakout album Surrealistic Pillow was one of the most significant recordings of the [Summer of Love](https://dialadead.com/connections/summer-of-love). Two songs from that album, "Somebody to Love" and "White Rabbit", are among Rolling Stones "500 Greatest Songs of All Time".
+
+## WHERE THE DEAD COME IN
+
+### 1965–1966: Formation and early development
+
+Balin met fellow folk guitarist and singer Paul Kantner during a hootenanny at another local club, the Drinking Gourd, and invited Kantner to join him in putting together a band. A native San Franciscan, Kantner had started out performing on the Bay Area folk circuit in the early 1960s, alongside fellow folkies [Jerry Garcia](https://dialadead.com/connections/jerry-garcia) and [David Crosby](https://dialadead.com/connections/david-crosby). He cited folk groups like the Kingston Trio and the Weavers as strong early influences. He briefly moved to Los Angeles in 1964 to work in a folk duo with future Airplane/Starship member David Freiberg (who subsequently joined [Quicksilver Messenger Service](https://dialadead.com/connections/quicksilver-messenger-service)).
+
+### 1966–1967: Commercial breakthrough
+
+Around the beginning of 1967, [Bill Graham](https://dialadead.com/connections/bill-graham-promoter) took over from Thompson as manager. In January the group made its first visit to the East Coast. On January 14, alongside the [Grateful Dead](https://dialadead.com/connections/grateful-dead) and Quicksilver Messenger Service, Jefferson Airplane headlined the "[Human Be-In](https://dialadead.com/connections/human-be-in)", the famous all-day "happening" in [Golden Gate Park](https://dialadead.com/venue/golden-gate-park-san-francisco), one of the key events leading up to the "Summer of Love".
+
+The group's second LP, Surrealistic Pillow, recorded in Los Angeles with producer Rick Jarrard in 13 days at a cost of $8,000, launched the Airplane to international fame. Released in February 1967, the LP entered the Billboard 200 album chart on March 25 and remained there for over a year, peaking at No. 3. It sold over one million copies, and was awarded a gold disc. The name "Surrealistic Pillow" was suggested by the album's informal producer, Jerry Garcia, when he mentioned that, as a whole, the album sounded "as surrealistic as a pillow is soft." Although RCA did not acknowledge Garcia's contributions to the album with a production credit, he is listed in the album's credits as "spiritual advisor."
+
+In August 1967, the Airplane performed in Montreal, Quebec, Canada, at two free outdoor concerts, along with fellow Bay Area band the Grateful Dead. The first concert was held in downtown Montreal at Place Ville Marie, and the second was at the Youth Pavilion of Expo 67.
+
+### 1967–1970: Heavier sound and improvisation
+
+In December 1969, Jefferson Airplane played at the Altamont Free Concert at Altamont Speedway in California. Following the Grateful Dead's withdrawal from the program, they became the only band to perform at all three of the iconic rock festivals of the 1960s—Monterey Pop, Woodstock and Altamont. Headlined by the Rolling Stones, the concert was marred by violence. Balin was punched on stage during a scuffle with Hells Angels members who had been hired to act as security guards. The event became notorious for the fatal stabbing of teenager Meredith Hunter in front of the stage by Hells Angels after he drew a revolver during the Rolling Stones' performance.
+
+### 1970–1974: Decline and dissolution
+
+Dryden was dismissed from the band in February 1970 by a unanimous vote of the other members. Dryden had political differences with the band and was experiencing burnout after four years on the "acid merry-go-round". He was also deeply disillusioned by the events at Altamont, which, he later recalled, "did not look like a bunch of happy hippies in streaming colors. It looked more like sepia-toned Hieronymus Bosch." He took time off before returning to music the following year as [Mickey Hart](https://dialadead.com/connections/mickey-hart)'s replacement in the [New Riders of the Purple Sage](https://dialadead.com/connections/new-riders-of-the-purple-sage). Dryden was replaced by Hot Tuna drummer Joey Covington, who had already contributed additional percussion to Volunteers and performed select engagements with Jefferson Airplane as a touring second drummer in 1969. Later that year, the band was further augmented by the addition of veteran jazz violinist Papa John Creach, a friend of Covington who officially joined Hot Tuna and Jefferson Airplane for their fall tour in October 1970.
+
+Touring continued throughout 1970, but the group's only new recordings that year were the single "Mexico" backed with the B-side "Have You Seen the Saucers?" Slick's "Mexico" was an attack on President Richard Nixon's Operation Intercept, which had been implemented to curtail the flow of marijuana into the United States. "Have You Seen the Saucers" marked the beginning of the science-fiction themes that Kantner explored in much of his subsequent work, including Blows Against the Empire, his first solo album. Released in November 1970 and credited to "Paul Kantner/Jefferson Starship," this prototypical iteration of Jefferson Starship (alternatively known as the Planet Earth Rock and Roll Orchestra) included Crosby, Graham Nash, Grateful Dead members Jerry Garcia, [Bill Kreutzmann](https://dialadead.com/connections/bill-kreutzmann) and Mickey Hart, session luminary Harvey Brooks, David Freiberg, Slick, Covington and Casady. Blows Against the Empire peaked at No. 20 in the United States and was the first rock album nominated for the Hugo Award.
+
+## READ MORE ELSEWHERE
+
+- [April 14-15, 17, 1967 The Banana Grove, Ambassador Hotel, Los Angeles, CA: Jefferson Airplane/Grateful Dead/Canned Heat (Might Have Been)](https://lostlivedead.blogspot.com/2022/12/april-14-15-17-1967-banana-grove.html) — Lost Live Dead
+- [February 3, 1970 Family Dog on The Great Highway, San Francisco, CA: Jefferson Airplane/Grateful Dead (Lost and Found) [FDGH VII]](https://lostlivedead.blogspot.com/2022/06/february-3-1970-family-dog-on-great.html) — Lost Live Dead
+- [September 6, 1969 Family Dog on The Great Highway, San Francisco, CA: Jefferson Airplane/Grateful Dead (What Do We Know?) [FDGH IV]](https://lostlivedead.blogspot.com/2021/11/september-6-1969-family-dog-on-great.html) — Lost Live Dead
+- [February 4, 1970: Family Dog on The Great Highway, San Francisco, CA: Jefferson Airplane/Grateful Dead/Santana/Kimberly (A Night At The Family Dog)](https://lostlivedead.blogspot.com/2012/02/february-4-1970-family-dog-on-great.html) — Lost Live Dead
+- [April 15, 1970 Winterland, San Francisco Jefferson Airplane/Grateful Dead/Quicksilver Messenger Service--guest performers](https://lostlivedead.blogspot.com/2010/05/april-15-1970-winterland-san-francisco_13.html) — Lost Live Dead
+- [April 15, 1970 Winterland, San Francisco Jefferson Airplane/Grateful Dead/Quicksilver Messenger Service](https://lostlivedead.blogspot.com/2010/05/april-15-1970-winterland-san-francisco.html) — Lost Live Dead
+- [March 17, 1969 Winterland, San Francisco Jefferson Airplane/Grateful Dead/Sons of Champlin "Monster Jam" for Olompali,](https://lostlivedead.blogspot.com/2010/04/march-17-1969-winterland-san-francisco.html) — Lost Live Dead
+- [September 6-7, 1969 Family Dog At The Great Highway, San Francisco Jefferson Airplane/Grateful Dead](https://lostlivedead.blogspot.com/2010/01/september-6-7-1969-family-dog-at-great.html) — Lost Live Dead
+
+## CONNECTED
+
+[Monterey International Pop Festival](https://dialadead.com/connections/monterey-international-pop-festival) · [San Francisco sound](https://dialadead.com/connections/san-francisco-sound) · [Altamont Free Concert](https://dialadead.com/connections/altamont-free-concert) · [Human Be-In](https://dialadead.com/connections/human-be-in) · [Chet Helms](https://dialadead.com/connections/chet-helms) · [Haight-Ashbury](https://dialadead.com/connections/haight-ashbury) · [Jorma Kaukonen](https://dialadead.com/connections/jorma-kaukonen) · [Summer of Love](https://dialadead.com/connections/summer-of-love) · [Woodstock](https://dialadead.com/connections/woodstock) · [David Crosby](https://dialadead.com/connections/david-crosby) · [Golden Gate Park](https://dialadead.com/venue/golden-gate-park-san-francisco) · [Acid Tests](https://dialadead.com/connections/acid-tests) · [Psychedelic rock](https://dialadead.com/connections/psychedelic-rock) · [Quicksilver Messenger Service](https://dialadead.com/connections/quicksilver-messenger-service)
+
+Story from [“Jefferson Airplane” on Wikipedia](https://en.wikipedia.org/wiki/Jefferson_Airplane), by its contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). We show only the opening and the parts about the Dead, as plain text, and added the links.
+
+---
+Source: https://dialadead.com/connections/jefferson-airplane · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt

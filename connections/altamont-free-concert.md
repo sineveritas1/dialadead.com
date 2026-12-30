@@ -1,0 +1,42 @@
+[Home](https://dialadead.com/) › [Connections](https://dialadead.com/connections) › [Events and tours](https://dialadead.com/connections#events)
+
+# Altamont Free Concert
+
+The Altamont Speedway Free Festival was a counterculture rock concert in the United States, held on Saturday, December 6, 1969, at the Altamont Speedway outside of Tracy, California. Approximately 300,000 attended the concert, with some anticipating that it would be a "[Woodstock](https://dialadead.com/connections/woodstock) West". The Woodstock festival had taken place in Bethel, New York, in mid-August, almost four months earlier.
+
+The event is remembered for its use of Hells Angels as security and its significant violence, including the killing of Meredith Hunter and three accidental deaths: two from a hit-and-run car crash, and one from a drowning incident in an irrigation canal. Scores were injured, numerous cars were stolen (and subsequently abandoned), and there was extensive property damage. During the Rolling Stones' headline performance, violence erupted close to the stage, resulting in the fatal stabbing of Hunter, a spectator. MusicRadar noted that the tragedy, captured on film in Gimme Shelter, eclipsed the event and marked a dark ending for the 1960s counterculture. The concert featured performances (in order of appearance) by Santana, [Jefferson Airplane](https://dialadead.com/connections/jefferson-airplane), The Flying Burrito Brothers, and Crosby, Stills, Nash & Young (CSNY), with The Rolling Stones taking the stage as the final act. The [Grateful Dead](https://dialadead.com/connections/grateful-dead) were also scheduled to perform after CSNY, but canceled shortly before their scheduled appearance, citing the increasing violence at the venue. "That's the way things went at Altamont—so badly that the Grateful Dead, the prime organizers and movers of the festival, didn't even get to play," wrote staff at Rolling Stone magazine in a detailed narrative on the event, terming it, in an additional follow-up piece, "rock and roll's all-time worst day, December 6th, a day when everything went perfectly wrong."
+
+## WHERE THE DEAD COME IN
+
+### Jefferson Airplane's account
+
+According to Jefferson Airplane's Spencer Dryden, the idea for "a kind of Woodstock West" began when he and bandmate [Jorma Kaukonen](https://dialadead.com/connections/jorma-kaukonen) discussed the staging of a free concert with the Grateful Dead and Rolling Stones in [Golden Gate Park](https://dialadead.com/venue/golden-gate-park-san-francisco). Referring to the Stones, Dryden said, "Next to the Beatles they were the biggest rock and roll band in the world, and we wanted them to experience what we were experiencing in San Francisco."
+
+### Rolling Stones and the Grateful Dead's account
+
+The concert was originally scheduled to be held at San Jose State University's practice field, as there had recently been a three-day outdoor free festival there with 52 bands and 80,000 attendees. Dirt Cheap Productions was asked to help secure the property again for the Rolling Stones and Grateful Dead to play a free concert. The Stones and the Dead were told the city of San Jose was not in the mood for another large concert and the grounds were out of bounds. Golden Gate Park in San Francisco was next on the list. However, a previously scheduled Chicago Bears–San Francisco 49ers football game at Kezar Stadium, located in Golden Gate Park, made that venue impractical, and permits were never issued for the concert. The venue was then changed to the Sears Point Raceway near Sonoma. However, a dispute with Sears Point's owner, Filmways, arose over a $300,000 up-front cash deposit from the Rolling Stones and film distribution rights, so the festival was moved once again. The Altamont Raceway, just outside of Tracy, was chosen at the suggestion of its owner, local businessman Dick Carter. The concert was to take place on Saturday, December 6; the location was switched on the night of Thursday, December 4.
+
+In making preparations, Grateful Dead manager [Rock Scully](https://dialadead.com/connections/rock-scully) and concert organizer Michael Lang helicoptered over the site before making the selection, much as Lang had done when the Woodstock Festival was moved at the last moment from Wallkill to Bethel, New York.
+
+### Security
+
+By some accounts, the Hells Angels were hired as security by the management of the Rolling Stones, on the recommendation of the Grateful Dead and Jefferson Airplane (who both had previously used the Angels for security at performances without incident), for $500 worth of beer. This story has been denied by some parties who were directly involved. According to the road manager of the Rolling Stones' 1969 US Tour, [Sam Cutler](https://dialadead.com/connections/sam-cutler), "the only agreement there ever was... the Angels would make sure nobody tampered with the generators, but that was the extent of it. But there was no way 'They're going to be the police force' or anything like that. That's all bollocks." The deal was made at a meeting including Cutler, Grateful Dead manager Rock Scully, and Pete Knell, a member of the Hells Angels' San Francisco chapter. According to Cutler, the arrangement was that all the bands were supposed to share the $500 beer cost, "[but] the person who paid it was me, and I never got it back, to this day."
+
+Grateful Dead manager Rock Scully said that if the Angels hadn't been on the stage, "that whole crowd could have easily passed out, and rolled down onto the stage. There was no barrier."
+
+### Situation deteriorates
+
+After the crowd (perhaps accidentally) toppled one of the Angels' motorcycles, the Angels became even more aggressive, including toward the performers. Marty Balin of Jefferson Airplane jumped off the stage to try to sort out the problem, only to be knocked unconscious by an Angel during the band's set. When Jefferson Airplane guitarist Paul Kantner sarcastically thanked the Angels for knocking the singer out, Angel Bill Fritsch took hold of a microphone and argued with him about it. Grateful Dead had been scheduled to play between Crosby, Stills, Nash & Young, and the Rolling Stones, but after hearing about the Balin incident from Santana drummer Michael Shrieve, they refused to play and left the venue, citing the quickly degenerating security situation.
+
+### Reactions
+
+[The Grateful Dead](https://dialadead.com/connections/the-grateful-dead-album) wrote several songs about, or in response to, what lyricist [Robert Hunter](https://dialadead.com/connections/robert-hunter-lyricist) called "the Altamont affair", including "[New Speedway Boogie](https://dialadead.com/song/new-speedway-boogie)" (featuring the line "One way or another, this darkness got to give") and "[Mason's Children](https://dialadead.com/song/masons-children)". Both songs were written and recorded during sessions for the early 1970 album [Workingman's Dead](https://dialadead.com/connections/workingman-s-dead), but "Mason's Children" was not included on the album.
+
+## CONNECTED
+
+[Sam Cutler](https://dialadead.com/connections/sam-cutler) · [New Speedway Boogie](https://dialadead.com/song/new-speedway-boogie) · [Rock Scully](https://dialadead.com/connections/rock-scully) · [Jefferson Airplane](https://dialadead.com/connections/jefferson-airplane) · [Haight-Ashbury](https://dialadead.com/connections/haight-ashbury) · [Jorma Kaukonen](https://dialadead.com/connections/jorma-kaukonen) · [Woodstock](https://dialadead.com/connections/woodstock) · [David Crosby](https://dialadead.com/connections/david-crosby) · [Golden Gate Park](https://dialadead.com/venue/golden-gate-park-san-francisco) · [Acid Tests](https://dialadead.com/connections/acid-tests) · [Psychedelic rock](https://dialadead.com/connections/psychedelic-rock) · [Ken Kesey](https://dialadead.com/connections/ken-kesey) · [Workingman's Dead](https://dialadead.com/connections/workingman-s-dead) · [The Grateful Dead](https://dialadead.com/connections/the-grateful-dead-album)
+
+Story from [“Altamont Free Concert” on Wikipedia](https://en.wikipedia.org/wiki/Altamont_Free_Concert), by its contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). We show only the opening and the parts about the Dead, as plain text, and added the links.
+
+---
+Source: https://dialadead.com/connections/altamont-free-concert · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt

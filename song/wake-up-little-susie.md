@@ -1,0 +1,48 @@
+[Home](https://dialadead.com/) › [Connections](https://dialadead.com/connections) › [Songs](https://dialadead.com/songs) › Wake Up Little Susie
+
+# Wake Up Little Susie
+
+The Grateful Dead played Wake Up Little Susie on 7 nights that survive on tape, from February 13, 1970 to November 8, 1970.
+
+**7** nights on tape
+
+**[Feb 13, 1970](https://dialadead.com/show/1970-02-13)** first on tape
+
+**[Nov 8, 1970](https://dialadead.com/show/1970-11-08)** last on tape
+
+[▶ PLAY EVERY VERSION](https://dialadead.com/?song=Wake+Up+Little+Susie)
+
+## NIGHTS ON TAPE, BY YEAR
+
+1970: 7
+
+## LONGEST VERSIONS ON TAPE
+
+- 4:26[November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theater, Port Chester, NY
+- 2:47[May 1, 1970](https://dialadead.com/show/1970-05-01) — Alfred College, Alfred, NY
+- 2:35[July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York City, NY
+- 2:33[February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York , NY
+- 2:26[February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York , NY
+
+## EVERY NIGHT (7)
+
+### 1970 · 7 nights
+
+- [February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York , NY
+- [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York , NY
+- [April 3, 1970](https://dialadead.com/show/1970-04-03) — Field House, U. of Cincinnati, Cincinnati, OH
+- [May 1, 1970](https://dialadead.com/show/1970-05-01) — Alfred College, Alfred, NY
+- [July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York City, NY
+- [August 19, 1970](https://dialadead.com/show/1970-08-19) — Fillmore West, San Francisco, CA
+- [November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theater, Port Chester, NY
+
+## ASK YOUR AI
+
+Use Dial-A-Dead to tell me the story of Wake Up Little Susie by the Grateful Dead, then play one version from each era.
+
+Works once your AI is connected to `https://dialadead.com/mcp`. Free, no key. [How to connect](https://dialadead.com/agents)
+
+Counted from one recording of each night on Archive.org. The band played more shows than survive on tape, and tape labels can be wrong. [Report a mistake](mailto:hello@neondeadhead.com?subject=Fix%3A%20Wake%20Up%20Little%20Susie) · [All the data](https://dialadead.com/data) · [← A Voice from on High](https://dialadead.com/song/a-voice-from-on-high) · [Walkin' Blues →](https://dialadead.com/song/walkin-blues)
+
+---
+Source: https://dialadead.com/song/wake-up-little-susie · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt

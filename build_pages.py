@@ -345,6 +345,7 @@ def main():
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                 + ''.join(f'  <url><loc>{SITE}{u}</loc></url>\n' for u in urls) + '</urlset>\n')
+    from build_markdown import main as md; md()
     print(f'wrote {len(keys)} show pages, {len(years)} year pages, {len(names)} song pages, {len(conn.topics)} connection pages, {len(own)} venue pages, sitemap with {len(urls)} URLs')
 
 if __name__ == '__main__':

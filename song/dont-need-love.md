@@ -1,0 +1,62 @@
+[Home](https://dialadead.com/) › [Connections](https://dialadead.com/connections) › [Songs](https://dialadead.com/songs) › Don't Need Love
+
+# Don't Need Love
+
+The Grateful Dead played Don't Need Love on 15 nights that survive on tape, from March 28, 1984 to April 13, 1986. The most on tape from one year is 9, in 1984.
+
+**15** nights on tape
+
+**[Mar 28, 1984](https://dialadead.com/show/1984-03-28)** first on tape
+
+**[Apr 13, 1986](https://dialadead.com/show/1986-04-13)** last on tape
+
+[▶ PLAY EVERY VERSION](https://dialadead.com/?song=Don%27t+Need+Love)
+
+## NIGHTS ON TAPE, BY YEAR
+
+1984: 9, 1985: 4, 1986: 2
+
+## LONGEST VERSIONS ON TAPE
+
+- 7:17[July 15, 1984](https://dialadead.com/show/1984-07-15) — Greek Theatre, U. Of California, Berkeley, CA
+- 7:05[April 3, 1986](https://dialadead.com/show/1986-04-03) — Hartford Civic Center, Hartford, CT
+- 6:46[November 20, 1985](https://dialadead.com/show/1985-11-20) — Henry J. Kaiser Convention Center, Oakland, CA
+- 6:41[July 3, 1984](https://dialadead.com/show/1984-07-03) — Starlight Theater, Kansas City, MO
+- 6:27[March 28, 1984](https://dialadead.com/show/1984-03-28) — Marin County Veterans Auditorium, San Rafael, CA
+
+## EVERY NIGHT (15)
+
+### 1984 · 9 nights
+
+- [March 28, 1984](https://dialadead.com/show/1984-03-28) — Marin County Veterans Auditorium, San Rafael, CA
+- [April 14, 1984](https://dialadead.com/show/1984-04-14) — Hampton Coliseum, Hampton, VA
+- [April 21, 1984](https://dialadead.com/show/1984-04-21) — Philadelphia Civic Center, Philadelphia, PA
+- [April 29, 1984](https://dialadead.com/show/1984-04-29) — Nassau Coliseum, Uniondale, NY
+- [June 10, 1984](https://dialadead.com/show/1984-06-10) — Cal Expo, Sacramento, CA
+- [June 26, 1984](https://dialadead.com/show/1984-06-26) — Merriweather Post Pavilion, Columbia, MD
+- [July 3, 1984](https://dialadead.com/show/1984-07-03) — Starlight Theater, Kansas City, MO
+- [July 15, 1984](https://dialadead.com/show/1984-07-15) — Greek Theatre, U. Of California, Berkeley, CA
+- [October 12, 1984](https://dialadead.com/show/1984-10-12) — Augusta Civic Center, Augusta, ME
+
+### 1985 · 4 nights
+
+- [September 3, 1985](https://dialadead.com/show/1985-09-03) — Starlight Theatre, Kansas City, MO
+- [October 26, 1985](https://dialadead.com/show/1985-10-26) — Sun Dome, Tampa, Fl
+- [November 5, 1985](https://dialadead.com/show/1985-11-05) — The Centrum, Worcester, MA
+- [November 20, 1985](https://dialadead.com/show/1985-11-20) — Henry J. Kaiser Convention Center, Oakland, CA
+
+### 1986 · 2 nights
+
+- [April 3, 1986](https://dialadead.com/show/1986-04-03) — Hartford Civic Center, Hartford, CT
+- [April 13, 1986](https://dialadead.com/show/1986-04-13) — Irvine Meadows Amphitheatre, Laguna Hills, CA
+
+## ASK YOUR AI
+
+Use Dial-A-Dead to tell me the story of Don't Need Love by the Grateful Dead, then play one version from each era.
+
+Works once your AI is connected to `https://dialadead.com/mcp`. Free, no key. [How to connect](https://dialadead.com/agents)
+
+Counted from one recording of each night on Archive.org. The band played more shows than survive on tape, and tape labels can be wrong. [Report a mistake](mailto:hello@neondeadhead.com?subject=Fix%3A%20Don%27t%20Need%20Love) · [All the data](https://dialadead.com/data) · [← Don't Ease Me In](https://dialadead.com/song/dont-ease-me-in) · [Down in the Bottom →](https://dialadead.com/song/down-in-the-bottom)
+
+---
+Source: https://dialadead.com/song/dont-need-love · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt

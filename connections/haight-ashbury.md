@@ -1,0 +1,22 @@
+[Home](https://dialadead.com/) › [Connections](https://dialadead.com/connections) › [Sound, gear and culture](https://dialadead.com/connections#culture)
+
+# Haight-Ashbury
+
+Haight-Ashbury is a district of San Francisco, California, named for the intersection of Haight and Ashbury streets. It is also called the Haight and the Upper Haight. The neighborhood is known as one of the main centers of the counterculture of the 1960s.
+
+## WHERE THE DEAD COME IN
+
+### Hippie community
+
+During the 1967 [Summer of Love](https://dialadead.com/connections/summer-of-love), [psychedelic rock](https://dialadead.com/connections/psychedelic-rock) music was entering the mainstream, receiving more and more commercial radio airplay. The Scott McKenzie song "San Francisco (Be Sure to Wear Flowers in Your Hair)," became a hit that year. The Monterey Pop Festival in June further cemented the status of psychedelic music as a part of mainstream culture and elevated local Haight bands such as the [Grateful Dead](https://dialadead.com/connections/grateful-dead), [Big Brother and the Holding Company](https://dialadead.com/connections/big-brother-and-the-holding-company), [Jefferson Airplane](https://dialadead.com/connections/jefferson-airplane) and Country Joe and The Fish to national stardom. A July 7, 1967 Time magazine cover story on "The Hippies: Philosophy of a Subculture", an August CBS News television report on "The Hippie Temptation" and other major media interest in the hippie subculture exposed the Haight-Ashbury district to enormous national attention and popularized the counterculture movement across the country and around the world. In September, Joan Didion published a famous essay on the Haight-Ashbury for The Saturday Evening Post titled "Slouching Towards Bethlehem". Based on her observations and interviews with the neighborhood's residents, the piece climaxes with Didion entering an apartment and seeing a five-year old girl high on acid. The essay, included in Didion's 1968 essay collection of the same name, is one of her most acclaimed and is considered a classic example of the New Journalism style that emerged in the 1960s.
+
+The Summer of Love attracted a wide range of people of various ages: teenagers and college students drawn by their peers and the allure of joining a cultural utopia; middle-class vacationers; and even partying military personnel from bases within driving distance. The Haight-Ashbury could not accommodate this rapid influx of people, and the neighborhood scene quickly deteriorated. Overcrowding, homelessness, hunger, drug problems, and crime afflicted the neighborhood. Many people left in the autumn to resume their college studies. On October 6, 1967, in Buena Vista Park, those remaining in the Haight staged a mock funeral, Digger happening, "The Death of the Hippie" ceremony. News of the event was released by Ron Thelin on October 4, 1967, two days after the arrest of members of the Grateful Dead. Men shaved their beards and filled caskets to symbolize the dead hippie.
+
+## CONNECTED
+
+[Summer of Love](https://dialadead.com/connections/summer-of-love) · [Golden Gate Park](https://dialadead.com/venue/golden-gate-park-san-francisco) · [Psychedelic rock](https://dialadead.com/connections/psychedelic-rock) · [Jefferson Airplane](https://dialadead.com/connections/jefferson-airplane) · [It's All Too Much](https://dialadead.com/song/its-all-too-much) · [San Francisco sound](https://dialadead.com/connections/san-francisco-sound) · [Altamont Free Concert](https://dialadead.com/connections/altamont-free-concert) · [Human Be-In](https://dialadead.com/connections/human-be-in) · [Chet Helms](https://dialadead.com/connections/chet-helms) · [Rock Scully](https://dialadead.com/connections/rock-scully) · [Big Brother and the Holding Company](https://dialadead.com/connections/big-brother-and-the-holding-company) · [David Nelson](https://dialadead.com/connections/david-nelson-musician) · [Deadhead](https://dialadead.com/connections/deadhead) · [John Kahn](https://dialadead.com/connections/john-kahn)
+
+Story from [“Haight-Ashbury” on Wikipedia](https://en.wikipedia.org/wiki/Haight-Ashbury), by its contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). We show only the opening and the parts about the Dead, as plain text, and added the links.
+
+---
+Source: https://dialadead.com/connections/haight-ashbury · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt

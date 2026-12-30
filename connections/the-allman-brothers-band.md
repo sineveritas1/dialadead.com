@@ -1,0 +1,24 @@
+[Home](https://dialadead.com/) › [Connections](https://dialadead.com/connections) › [Bands](https://dialadead.com/connections#bands)
+
+# The Allman Brothers Band
+
+The Allman Brothers Band was an American rock band formed in Jacksonville, Florida, in 1969. Brothers Duane (slide guitar, lead guitar) and Gregg Allman (vocals, keyboards) founded it with Dickey Betts (lead guitar, vocals), Berry Oakley (bass), Butch Trucks (drums), and Jai Johanny "Jaimoe" Johanson (drums). Subsequently based in Macon, Georgia, they incorporated elements of blues, jazz and country music and their live shows featured [jam band](https://dialadead.com/connections/jam-band)-style improvisation and instrumentals.
+
+## WHERE THE DEAD COME IN
+
+### Brothers and Sisters, celebrity, and inner turmoil (1973–1976)
+
+The Allman Brothers Band returned to touring, playing larger venues, receiving more profit and dealing with less friendship, miscommunication, and spiraling drug problems. This culminated in a backstage brawl when the band played with the Grateful Dead at Washington's RFK Stadium in June 1973, which resulted in the firing of three of the band's longtime roadies. The band played arenas and stadiums almost solely as their drug use escalated. In 1974, the band was regularly making $100,000 per show, and was renting the Starship, a customized Boeing 720B used by Led Zeppelin and the Rolling Stones. "When [we] got that goddamn plane, it was the beginning of the end," said Allman. Both Allman and Betts released top-20 solo albums in 1974 (The Gregg Allman Tour and Highway Call).
+
+### Musical style and influences
+
+The group largely infused hints of the blues, jazz, and country into their music. They all avidly shared their record collections with one another during the early days of the band. For example, Betts was into country music and the guitar work of Chuck Berry, while Trucks was largely into groups such as the Rolling Stones and the Grateful Dead. Duane and Gregg Allman grew infatuated with rhythm and blues in their teens, collecting records by James Brown, B.B. King, Sonny Boy Williamson, and Howlin' Wolf. The brothers were also heavily influenced by guitarist Taj Mahal and his 1968 eponymous debut album. It was this influence that led both to their discovery of their now famous slide guitar style. Drummer Jai Johanny "Jaimoe" Johanson largely introduced the group to jazz. While Betts commented that he was interested in artists such as Howard Roberts prior, Jaimoe "really fired us up on it," introducing his bandmates to Miles Davis and John Coltrane. Duane Allman was also inspired by Howard Roberts, Wes Montgomery, Tal Farlow, and Kenny Burrell. The source of the band's modal jamming in their earliest days was Coltrane's rendition of "My Favorite Things" and Davis' "All Blues", which Jaimoe occasionally stole from: "I did a lot of copying, but only from the best." This type of jazz-infused jamming is expressed in the instrumental "In Memory of Elizabeth Reed", which focuses heavily on improvisation. "Whipping Post" was notable for its inclusion of blues-ballad themes, and became one of the most popular (and longest) compositions. Later, Betts generally led the band in a more "country" direction following Duane's passing; their only hit single "Ramblin' Man" was considered so unusually "country" for the group that they were initially reluctant to record it.
+
+## CONNECTED
+
+[Warren Haynes](https://dialadead.com/connections/warren-haynes) · [Oteil Burbridge](https://dialadead.com/connections/oteil-burbridge) · [Jam band](https://dialadead.com/connections/jam-band) · [Madison Square Garden](https://dialadead.com/venue/madison-square-garden-new-york) · [Fillmore East](https://dialadead.com/venue/fillmore-east-new-york) · [Arlene Schnitzer Concert Hall](https://dialadead.com/venue/paramount-theatre-portland) · [Heritage Bank Center](https://dialadead.com/venue/riverfront-arena-cincinnati) · [Kingswood Music Theatre](https://dialadead.com/venue/kingswood-music-theatre-maple) · [Uptown Theatre](https://dialadead.com/venue/uptown-theatre-chicago) · [Boston Tea Party](https://dialadead.com/venue/boston-tea-party-boston) · [Hollywood Sportatorium](https://dialadead.com/venue/sportatorium-pembroke-pines) · [Roosevelt Stadium](https://dialadead.com/venue/roosevelt-stadium-jersey-city) · [The Warehouse](https://dialadead.com/venue/the-warehouse-new-orleans) · [Capitol Theatre](https://dialadead.com/venue/capitol-theatre-passaic)
+
+Story from [“The Allman Brothers Band” on Wikipedia](https://en.wikipedia.org/wiki/The_Allman_Brothers_Band), by its contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). We show only the opening and the parts about the Dead, as plain text, and added the links.
+
+---
+Source: https://dialadead.com/connections/the-allman-brothers-band · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt

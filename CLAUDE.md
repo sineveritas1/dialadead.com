@@ -41,6 +41,8 @@ repo root.
 | `venues.txt` | Hand-written: one name per room for the many spellings in `shows.json`, with its Wikipedia article. |
 | `datasets/LICENSE.txt` | The CSV files are CC BY 4.0 (the owner's choice): our dates, counts and rankings only, never the music, the Wikipedia text or the essays. `build_data.py` writes it and the "Use it, cite it" box. |
 | `data.html`, `datasets/`, `build_data.py` | **Generated** "Dead Data" page at `/data` (song-by-year explorer, longest gaps, CSV downloads). Re-run after changing `shows.json`, `songs.json` or `history/`. |
+| `*.md` beside each page, `index.md`, `build_markdown.py` | **Generated** Markdown copy of every page in the sitemap, made from the finished HTML (`index.md` is `llms.txt`). See "Markdown for agents". |
+| `auth.md` | Hand-written: tells agents there is no login, key or sign-up. Keep it true. |
 | `openapi.json`, `.well-known/api-catalog` | Lists of the open APIs, for agents and catalogs. |
 | `privacy.html`, `terms.html` | Required by app directories. Linked from `/agents`, not the homepage. Keep them true if storage changes. |
 | `longest.json`, `build_lengths.py` | **Generated** top 10 longest versions per song. Lengths that stand out are checked against other tapes of the night (two songs on one track is common); `REAL` lists true ones that check would drop. ~30 min, polite pacing; `--offline` rewrites from `.tracks_cache.json`. Run `build_data.py` after. |
@@ -273,6 +275,13 @@ changed dates against the current file.
   (`document.modelContext`). It is a Chrome origin trial: live use needs the token for dialadead.com in
   `<meta http-equiv="origin-trial">`, which only the owner can renew. This one ends 2027-05-25. Answers state facts, never instructions. Test in the
   installed Chromium with `--enable-features=WebMCP --enable-blink-features=WebMCP`.
+- **Markdown for agents.** Cloudflare's own switch needs the Pro plan, so `build_markdown.py` writes the copies and two URL rewrite
+  rules in the dashboard (Rules, Transform Rules) serve them at the normal address when `Accept` has `text/markdown`: `/` goes to
+  `/index.md`, and page paths get `.md` added. The rules can't run on previews, where only the `.md` addresses work. Each copy names
+  its page as canonical (`_headers`). After editing a hand-written page or `llms.txt`, run `python3 build_markdown.py`.
+- **No OAuth files.** We have no login, and publishing OAuth metadata makes AI apps ask for one. `auth.md` says so.
+- **Cloudflare settings that matter:** Bot Fight Mode off (it can't exempt `/mcp`), Hotlink Protection off (it blocks our icon on
+  directories and in AI apps), Email Obfuscation off (agents can't read the address), AI crawler policies all "do not block".
 - **Player address.** ChatGPT needs `openai/widgetDomain` on the player. `ui.domain` is left out on purpose: Claude and ChatGPT want different values there.
 - **Every tool has an `outputSchema`** (`OUT` in `functions/mcp.js`). Apps may reject a result that doesn't match, so change it with
   the tool, and list as required only what is always sent. `PROMPTS` are the ready-made requests some apps show as a menu.

@@ -115,4 +115,6 @@ Every version of one song, oldest first: `https://dialadead.com/?song=Sugar+Magn
 - [This Day in Dead History](https://dialadead.com/feed.xml): one show from today's date, every day, as RSS. The same as [JSON Feed](https://dialadead.com/feed.json), with a play link for each
 - [Connections](https://dialadead.com/api/connections?topic=Dark%20Star&to=Winterland): JSON, the same answers as `dead_connections`. Any `/connections/`, `/song/` or `/venue/` page also has its data at the same address plus `.json`
 - [MCP server card](https://dialadead.com/mcp/server-card), [AI catalog](https://dialadead.com/.well-known/ai-catalog.json), [agent skill](https://dialadead.com/.well-known/agent-skills/grateful-dead/SKILL.md)
+- Markdown: any page's address plus `.md` gives it as plain text, as in `https://dialadead.com/show/1977-05-08.md`
+- [auth.md](https://dialadead.com/auth.md): no account, key or login is needed
 - [openapi.json](https://dialadead.com/openapi.json), [API catalog](https://dialadead.com/.well-known/api-catalog)

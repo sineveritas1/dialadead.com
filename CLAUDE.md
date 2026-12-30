@@ -285,6 +285,9 @@ changed dates against the current file.
 - **Player address.** ChatGPT needs `openai/widgetDomain` on the player. `ui.domain` is left out on purpose: Claude and ChatGPT want different values there.
 - **Every tool has an `outputSchema`** (`OUT` in `functions/mcp.js`). Apps may reject a result that doesn't match, so change it with
   the tool, and list as required only what is always sent. `PROMPTS` are the ready-made requests some apps show as a menu.
+- **Tool descriptions are graded.** Glama scores each tool and says why on its page (`glama.ai/mcp/connectors/io.github.sineveritas1/dial-a-dead/tools/<name>`);
+  the weakest counts most. Each one says what it does, when to use it, which of our tools to use instead, and what happens with no match.
+  Describe every input. Don't rename tools: saved setups would break.
 - **`/a2a`** (`functions/a2a.js`) is the same lookups as an A2A agent, 1.0 and 0.3, with its card written by `build_agents.py`. `functions/_ask.js` turns
   plain words into one lookup by pattern; there is no language model, and the card says so. Answers are messages, never tasks, so nothing is stored.
   Counted in the tool tally as `a2a:<tool>`. Every example in `SKILLS` must route to the right lookup.

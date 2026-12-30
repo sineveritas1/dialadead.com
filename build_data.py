@@ -193,3 +193,4 @@ They were compiled from the tape listings in the Grateful Dead collection at Arc
 survive on tape, not every concert played. The license does not cover the recordings themselves.
 ''')
 print(f'{len(shows)} shows, {len(songs)} songs, {perf} performances', sizes, [(k, g) for g, k in back])
+from build_markdown import main as md; md()

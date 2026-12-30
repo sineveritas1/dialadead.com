@@ -1,0 +1,55 @@
+[Home](https://dialadead.com/) › [Connections](https://dialadead.com/connections) › [Songs](https://dialadead.com/songs) › Heaven Help the Fool
+
+# Heaven Help the Fool
+
+The Grateful Dead played Heaven Help the Fool on 14 nights that survive on tape, from September 29, 1980 to October 31, 1980. The most on tape from one year is 14, in 1980.
+
+**14** nights on tape
+
+**[Sep 29, 1980](https://dialadead.com/show/1980-09-29)** first on tape
+
+**[Oct 31, 1980](https://dialadead.com/show/1980-10-31)** last on tape
+
+[▶ PLAY EVERY VERSION](https://dialadead.com/?song=Heaven+Help+the+Fool)
+
+## NIGHTS ON TAPE, BY YEAR
+
+1980: 14
+
+## LONGEST VERSIONS ON TAPE
+
+- 8:14[October 31, 1980](https://dialadead.com/show/1980-10-31) — Radio City Music Hall, New York City, NY
+- 7:51[October 18, 1980](https://dialadead.com/show/1980-10-18) — Saenger Performing Arts Center, New Orleans, LA
+- 7:40[October 27, 1980](https://dialadead.com/show/1980-10-27) — Radio City Music Hall, NYC, NY
+- 7:07[October 3, 1980](https://dialadead.com/show/1980-10-03) — Warfield Theatre, San Francisco, CA
+- 6:57[October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
+
+## EVERY NIGHT (14)
+
+### 1980 · 14 nights
+
+- [September 29, 1980](https://dialadead.com/show/1980-09-29) — Warfield Theater, San Francisco, CA
+- [September 30, 1980](https://dialadead.com/show/1980-09-30) — Warfield Theater, San Francisco, CA
+- [October 2, 1980](https://dialadead.com/show/1980-10-02) — Warfield Theater, San Francisco, CA
+- [October 3, 1980](https://dialadead.com/show/1980-10-03) — Warfield Theatre, San Francisco, CA
+- [October 6, 1980](https://dialadead.com/show/1980-10-06) — Warfield Theater, San Francisco, CA
+- [October 10, 1980](https://dialadead.com/show/1980-10-10) — Warfield Theater, San Francisco, CA
+- [October 11, 1980](https://dialadead.com/show/1980-10-11) — Warfield Theater, San Francisco, CA
+- [October 13, 1980](https://dialadead.com/show/1980-10-13) — Warfield Theater, San Francisco, CA
+- [October 18, 1980](https://dialadead.com/show/1980-10-18) — Saenger Performing Arts Center, New Orleans, LA
+- [October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
+- [October 22, 1980](https://dialadead.com/show/1980-10-22) — Radio City Music Hall, New York City, NY
+- [October 27, 1980](https://dialadead.com/show/1980-10-27) — Radio City Music Hall, NYC, NY
+- [October 30, 1980](https://dialadead.com/show/1980-10-30) — Radio City Music Hall, New York, NY
+- [October 31, 1980](https://dialadead.com/show/1980-10-31) — Radio City Music Hall, New York City, NY
+
+## ASK YOUR AI
+
+Use Dial-A-Dead to tell me the story of Heaven Help the Fool by the Grateful Dead, then play one version from each era.
+
+Works once your AI is connected to `https://dialadead.com/mcp`. Free, no key. [How to connect](https://dialadead.com/agents)
+
+Counted from one recording of each night on Archive.org. The band played more shows than survive on tape, and tape labels can be wrong. [Report a mistake](mailto:hello@neondeadhead.com?subject=Fix%3A%20Heaven%20Help%20the%20Fool) · [All the data](https://dialadead.com/data) · [← Heads Up](https://dialadead.com/song/heads-up) · [Hell in a Bucket →](https://dialadead.com/song/hell-in-a-bucket)
+
+---
+Source: https://dialadead.com/song/heaven-help-the-fool · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt

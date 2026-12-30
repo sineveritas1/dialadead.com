@@ -1,0 +1,58 @@
+[Home](https://dialadead.com/) › [Connections](https://dialadead.com/connections) › [Songs](https://dialadead.com/songs) › Supplication Jam
+
+# Supplication Jam
+
+The Grateful Dead played Supplication Jam on 8 nights that survive on tape, from September 4, 1980 to August 14, 1991. The longest gap between tapes is 5.3 years, from April 13, 1986 to August 14, 1991.
+
+**8** nights on tape
+
+**[Sep 4, 1980](https://dialadead.com/show/1980-09-04)** first on tape
+
+**[Aug 14, 1991](https://dialadead.com/show/1991-08-14)** last on tape
+
+[▶ PLAY EVERY VERSION](https://dialadead.com/?song=Supplication+Jam)
+
+## NIGHTS ON TAPE, BY YEAR
+
+1980: 1, 1985: 2, 1986: 4, 1991: 1
+
+## LONGEST VERSIONS ON TAPE
+
+- 5:20[March 29, 1985](https://dialadead.com/show/1985-03-29) — Nassau Coliseum, Uniondale, NY
+- 5:16[March 21, 1986](https://dialadead.com/show/1986-03-21) — Hampton Coliseum, Hampton, VA
+- 4:49[September 4, 1980](https://dialadead.com/show/1980-09-04) — Providence Civic Center, Providence, RI
+- 4:42[April 13, 1986](https://dialadead.com/show/1986-04-13) — Irvine Meadows Amphitheatre, Laguna Hills, CA
+- 4:38[June 27, 1985](https://dialadead.com/show/1985-06-27) — Saratoga Performing Arts Center, Saratoga Springs, NY
+
+## EVERY NIGHT (8)
+
+### 1980 · 1 night
+
+- [September 4, 1980](https://dialadead.com/show/1980-09-04) — Providence Civic Center, Providence, RI
+
+### 1985 · 2 nights
+
+- [March 29, 1985](https://dialadead.com/show/1985-03-29) — Nassau Coliseum, Uniondale, NY
+- [June 27, 1985](https://dialadead.com/show/1985-06-27) — Saratoga Performing Arts Center, Saratoga Springs, NY
+
+### 1986 · 4 nights
+
+- [March 21, 1986](https://dialadead.com/show/1986-03-21) — Hampton Coliseum, Hampton, VA
+- [March 27, 1986](https://dialadead.com/show/1986-03-27) — Cumberland County Civic Center, Portland, ME
+- [April 3, 1986](https://dialadead.com/show/1986-04-03) — Hartford Civic Center, Hartford, CT
+- [April 13, 1986](https://dialadead.com/show/1986-04-13) — Irvine Meadows Amphitheatre, Laguna Hills, CA
+
+### 1991 · 1 night
+
+- [August 14, 1991](https://dialadead.com/show/1991-08-14) — Cal Expo, Sacramento, CA
+
+## ASK YOUR AI
+
+Use Dial-A-Dead to tell me the story of Supplication Jam by the Grateful Dead, then play one version from each era.
+
+Works once your AI is connected to `https://dialadead.com/mcp`. Free, no key. [How to connect](https://dialadead.com/agents)
+
+Counted from one recording of each night on Archive.org. The band played more shows than survive on tape, and tape labels can be wrong. [Report a mistake](mailto:hello@neondeadhead.com?subject=Fix%3A%20Supplication%20Jam) · [All the data](https://dialadead.com/data) · [← Supplication](https://dialadead.com/song/supplication) · [Swing Low, Sweet Chariot →](https://dialadead.com/song/swing-low-sweet-chariot)
+
+---
+Source: https://dialadead.com/song/supplication-jam · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt

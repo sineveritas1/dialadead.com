@@ -1,0 +1,20 @@
+[Home](https://dialadead.com/) › [Connections](https://dialadead.com/connections) › [Bands](https://dialadead.com/connections#bands)
+
+# The Other Ones
+
+The Other Ones was an American rock band formed in 1998 by former [Grateful Dead](https://dialadead.com/connections/grateful-dead) members [Bob Weir](https://dialadead.com/connections/bob-weir), [Phil Lesh](https://dialadead.com/connections/phil-lesh), and [Mickey Hart](https://dialadead.com/connections/mickey-hart), along with part-time Grateful Dead collaborator [Bruce Hornsby](https://dialadead.com/connections/bruce-hornsby). In 2000, [Bill Kreutzmann](https://dialadead.com/connections/bill-kreutzmann), another Grateful Dead alumnus, joined the group, while Phil Lesh dropped out. In 2002, Lesh rejoined the band, and Hornsby left. At different times the shifting lineup of the Other Ones also included Mark Karan, [Steve Kimock](https://dialadead.com/connections/steve-kimock), John Molo, Dave Ellis, Alphonso Johnson, Jimmy Herring, [Rob Barraco](https://dialadead.com/connections/rob-barraco), [Jeff Chimenti](https://dialadead.com/connections/jeff-chimenti), and Susan Tedeschi. In 2003, the Other Ones changed their name to [The Dead](https://dialadead.com/connections/the-dead-band).
+
+The Other Ones continued the musical legacy of the Grateful Dead after [Jerry Garcia](https://dialadead.com/connections/jerry-garcia) died in 1995, playing many Grateful Dead songs and utilizing a similar [jam band](https://dialadead.com/connections/jam-band) style that emphasized musical improvisation. The name of the band was taken from the title of the Grateful Dead song "[That's It for the Other One](https://dialadead.com/song/thats-it-for-the-other-one)", from 1968's [Anthem of the Sun](https://dialadead.com/connections/anthem-of-the-sun).
+
+In 1999, the Other Ones released [The Strange Remain](https://dialadead.com/connections/the-strange-remain), a two-disc CD recorded live during their 1998 Furthur Festival tour.
+
+To celebrate the release of the album, on February 8, 1999, the Other Ones performed a live webcast (the first for members of the Grateful Dead), from Herbie Herbert's Sy Klopps Studios in San Francisco. The event, produced by Chime Interactive (then named Evolve Internet Solutions), featured a live conversation with online fans moderated by Steve Silberman with band members Bob Weir, Mickey Hart, Mark Karan and Dave Ellis. The event began with a live performance of "[Friend of the Devil](https://dialadead.com/song/friend-of-the-devil)", the first time members of the Grateful Dead participated in live streaming.
+
+## CONNECTED
+
+[Rob Barraco](https://dialadead.com/connections/rob-barraco) · [The Strange Remain](https://dialadead.com/connections/the-strange-remain) · [Jeff Chimenti](https://dialadead.com/connections/jeff-chimenti) · [Steve Kimock](https://dialadead.com/connections/steve-kimock) · [Jam band](https://dialadead.com/connections/jam-band) · [Bruce Hornsby](https://dialadead.com/connections/bruce-hornsby) · [The Dead](https://dialadead.com/connections/the-dead-band) · [List of Grateful Dead members](https://dialadead.com/connections/list-of-grateful-dead-members) · [Love Will See You Through](https://dialadead.com/connections/love-will-see-you-through) · [Reunions of the Grateful Dead](https://dialadead.com/connections/reunions-of-the-grateful-dead) · [Hampton Coliseum](https://dialadead.com/venue/hampton-coliseum-hampton) · [Drums and Space](https://dialadead.com/song/drums) · [The Bonnie Lass o' Fyvie](https://dialadead.com/song/peggy-o) · [Anthem of the Sun](https://dialadead.com/connections/anthem-of-the-sun)
+
+Story from [“The Other Ones” on Wikipedia](https://en.wikipedia.org/wiki/The_Other_Ones), by its contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). We turned it into plain text, left out tables and references, and added the links.
+
+---
+Source: https://dialadead.com/connections/the-other-ones · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt

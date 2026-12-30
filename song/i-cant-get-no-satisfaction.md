@@ -1,0 +1,93 @@
+[Home](https://dialadead.com/) › [Connections](https://dialadead.com/connections) › [Songs](https://dialadead.com/songs) › (I Can't Get No) Satisfaction
+
+# (I Can't Get No) Satisfaction
+
+The Grateful Dead played (I Can't Get No) Satisfaction on 28 nights that survive on tape, from November 26, 1980 to August 1, 1994. The most on tape from one year is 9, in 1982. The longest gap between tapes is 5.9 years, from July 7, 1986 to June 18, 1992.
+
+**28** nights on tape
+
+**[Nov 26, 1980](https://dialadead.com/show/1980-11-26)** first on tape
+
+**[Aug 1, 1994](https://dialadead.com/show/1994-08-01)** last on tape
+
+[▶ PLAY EVERY VERSION](https://dialadead.com/?song=%28I+Can%27t+Get+No%29+Satisfaction)
+
+## NIGHTS ON TAPE, BY YEAR
+
+1980: 2, 1981: 7, 1982: 9, 1983: 3, 1984: 1, 1985: 3, 1986: 1, 1992: 1, 1994: 1
+
+## LONGEST VERSIONS ON TAPE
+
+- 7:36[February 17, 1982](https://dialadead.com/show/1982-02-17) — Warfield Theater, San Francisco, CA
+- 7:16[April 25, 1983](https://dialadead.com/show/1983-04-25) — The Spectrum, Philadelphia, PA
+- 7:15[August 8, 1982](https://dialadead.com/show/1982-08-08) — Alpine Valley Music Theatre, East Troy, WI
+- 7:09[August 31, 1983](https://dialadead.com/show/1983-08-31) — Silva Hall, Hult Center, Eugene, OR
+- 6:59[June 18, 1992](https://dialadead.com/show/1992-06-18) — Charlotte Coliseum, Charlotte, NC
+
+## EVERY NIGHT (28)
+
+### 1980 · 2 nights
+
+- [November 26, 1980](https://dialadead.com/show/1980-11-26) — The Sportatorium, Pembroke Pines, FL
+- [December 31, 1980](https://dialadead.com/show/1980-12-31) — Oakland Auditorium Arena, Oakland, CA
+
+### 1981 · 7 nights
+
+- [March 10, 1981](https://dialadead.com/show/1981-03-10) — Madison Square Garden, New York, NY
+- [May 11, 1981](https://dialadead.com/show/1981-05-11) — Veterans' Memorial Coliseum, New Haven, CT
+- [July 13, 1981](https://dialadead.com/show/1981-07-13) — McNichols Sports Arena, Denver, CO
+- [September 13, 1981](https://dialadead.com/show/1981-09-13) — Greek Theater, UC Berkeley, Berkeley, CA
+- [October 13, 1981](https://dialadead.com/show/1981-10-13) — Walter Koebel Halle, Russelsheim, Germany
+- [November 29, 1981](https://dialadead.com/show/1981-11-29) — Civic Arena, Pittsburgh, PA
+- [December 9, 1981](https://dialadead.com/show/1981-12-09) — Events Center, U of Colorado, Boulder, CO
+
+### 1982 · 9 nights
+
+- [February 17, 1982](https://dialadead.com/show/1982-02-17) — Warfield Theater, San Francisco, CA
+- [April 9, 1982](https://dialadead.com/show/1982-04-09) — War Memorial Auditorium, Rochester, NY
+- [April 12, 1982](https://dialadead.com/show/1982-04-12) — Nassau Coliseum, Uniondale, NY
+- [May 23, 1982](https://dialadead.com/show/1982-05-23) — Greek Theatre, U. Of California, Berkeley, CA
+- [July 18, 1982](https://dialadead.com/show/1982-07-18) — Ventura County Fairgrounds, Ventura, CA
+- [August 8, 1982](https://dialadead.com/show/1982-08-08) — Alpine Valley Music Theatre, East Troy, WI
+- [September 5, 1982](https://dialadead.com/show/1982-09-05) — Glen Helen Regional Park, Devore, CA
+- [October 10, 1982](https://dialadead.com/show/1982-10-10) — Frost Amphitheatre, Palo Alto, CA
+- [December 28, 1982](https://dialadead.com/show/1982-12-28) — Oakland Auditorium Arena, Oakland, CA
+
+### 1983 · 3 nights
+
+- [April 9, 1983](https://dialadead.com/show/1983-04-09) — Hampton Coliseum, Hampton, VA
+- [April 25, 1983](https://dialadead.com/show/1983-04-25) — The Spectrum, Philadelphia, PA
+- [August 31, 1983](https://dialadead.com/show/1983-08-31) — Silva Hall, Hult Center, Eugene, OR
+
+### 1984 · 1 night
+
+- [June 24, 1984](https://dialadead.com/show/1984-06-24) — Saratoga Performing Arts Center, Saratoga Springs, NY
+
+### 1985 · 3 nights
+
+- [July 1, 1985](https://dialadead.com/show/1985-07-01) — Merriweather Post Pavilion, Columbia, MD
+- [September 15, 1985](https://dialadead.com/show/1985-09-15) — Devore Field, Chula Vista, CA
+- [November 8, 1985](https://dialadead.com/show/1985-11-08) — Community War Memorial Auditorium, Rochester, NY
+
+### 1986 · 1 night
+
+- [July 7, 1986](https://dialadead.com/show/1986-07-07) — Robert F. Kennedy Stadium, Washington, DC
+
+### 1992 · 1 night
+
+- [June 18, 1992](https://dialadead.com/show/1992-06-18) — Charlotte Coliseum, Charlotte, NC
+
+### 1994 · 1 night
+
+- [August 1, 1994](https://dialadead.com/show/1994-08-01) — The Palace, Auburn Hills, MI
+
+## ASK YOUR AI
+
+Use Dial-A-Dead to tell me the story of (I Can't Get No) Satisfaction by the Grateful Dead, then play one version from each era.
+
+Works once your AI is connected to `https://dialadead.com/mcp`. Free, no key. [How to connect](https://dialadead.com/agents)
+
+Counted from one recording of each night on Archive.org. The band played more shows than survive on tape, and tape labels can be wrong. [Report a mistake](mailto:hello@neondeadhead.com?subject=Fix%3A%20%28I%20Can%27t%20Get%20No%29%20Satisfaction) · [All the data](https://dialadead.com/data) · [← I Ain't Superstitious](https://dialadead.com/song/i-aint-superstitious) · [I Fought the Law →](https://dialadead.com/song/i-fought-the-law)
+
+---
+Source: https://dialadead.com/song/i-cant-get-no-satisfaction · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt

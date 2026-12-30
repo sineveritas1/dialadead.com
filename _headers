@@ -16,6 +16,7 @@ https://:branch.gratefuldead.pages.dev/*
 /*
   Strict-Transport-Security: max-age=31536000
   X-Frame-Options: SAMEORIGIN
+  Vary: Accept
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
 
 # Caching. Nothing here is fingerprinted (no hashed file names), so nothing
@@ -118,3 +119,33 @@ https://:branch.gratefuldead.pages.dev/*
   Cache-Control: public, max-age=86400, s-maxage=604800
 /Skull.png
   Cache-Control: public, max-age=604800, s-maxage=604800
+
+# Markdown copies for AI agents (build_markdown.py). The normal page is the one that ranks.
+/show/:p.md
+  Link: <https://dialadead.com/show/:p>; rel="canonical"
+/year/:p.md
+  Link: <https://dialadead.com/year/:p>; rel="canonical"
+/song/:p.md
+  Link: <https://dialadead.com/song/:p>; rel="canonical"
+/venue/:p.md
+  Link: <https://dialadead.com/venue/:p>; rel="canonical"
+/connections/:p.md
+  Link: <https://dialadead.com/connections/:p>; rel="canonical"
+/songs.md
+  Link: <https://dialadead.com/songs>; rel="canonical"
+/venues.md
+  Link: <https://dialadead.com/venues>; rel="canonical"
+/connections.md
+  Link: <https://dialadead.com/connections>; rel="canonical"
+/data.md
+  Link: <https://dialadead.com/data>; rel="canonical"
+/agents.md
+  Link: <https://dialadead.com/agents>; rel="canonical"
+/agentic-resources.md
+  Link: <https://dialadead.com/agentic-resources>; rel="canonical"
+/privacy.md
+  Link: <https://dialadead.com/privacy>; rel="canonical"
+/terms.md
+  Link: <https://dialadead.com/terms>; rel="canonical"
+/index.md
+  Link: <https://dialadead.com/>; rel="canonical"

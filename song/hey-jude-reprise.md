@@ -1,0 +1,55 @@
+[Home](https://dialadead.com/) › [Connections](https://dialadead.com/connections) › [Songs](https://dialadead.com/songs) › Hey Jude Reprise
+
+# Hey Jude Reprise
+
+The Grateful Dead played Hey Jude Reprise on 11 nights that survive on tape, from March 31, 1988 to December 31, 1989. The most on tape from one year is 6, in 1988.
+
+**11** nights on tape
+
+**[Mar 31, 1988](https://dialadead.com/show/1988-03-31)** first on tape
+
+**[Dec 31, 1989](https://dialadead.com/show/1989-12-31)** last on tape
+
+[▶ PLAY EVERY VERSION](https://dialadead.com/?song=Hey+Jude+Reprise)
+
+## NIGHTS ON TAPE, BY YEAR
+
+1988: 6, 1989: 5
+
+## LONGEST VERSIONS ON TAPE
+
+- 2:53[July 3, 1988](https://dialadead.com/show/1988-07-03) — Oxford Plains Speedway, Oxford, ME
+- 2:48[June 26, 1988](https://dialadead.com/show/1988-06-26) — Civic Arena, Pittsburgh, PA
+- 2:30[July 18, 1989](https://dialadead.com/show/1989-07-18) — Alpine Valley Music Theatre, East Troy, WI
+- 2:23[September 22, 1988](https://dialadead.com/show/1988-09-22) — Madison Square Garden, NYC, NY
+- 2:22[September 16, 1988](https://dialadead.com/show/1988-09-16) — Madison Square Garden, New York, NY
+
+## EVERY NIGHT (11)
+
+### 1988 · 6 nights
+
+- [March 31, 1988](https://dialadead.com/show/1988-03-31) — Meadowlands Arena, East Rutherford, NJ
+- [April 23, 1988](https://dialadead.com/show/1988-04-23) — Irvine Meadows, Irvine, CA
+- [June 26, 1988](https://dialadead.com/show/1988-06-26) — Civic Arena, Pittsburgh, PA
+- [July 3, 1988](https://dialadead.com/show/1988-07-03) — Oxford Plains Speedway, Oxford, ME
+- [September 16, 1988](https://dialadead.com/show/1988-09-16) — Madison Square Garden, New York, NY
+- [September 22, 1988](https://dialadead.com/show/1988-09-22) — Madison Square Garden, NYC, NY
+
+### 1989 · 5 nights
+
+- [April 2, 1989](https://dialadead.com/show/1989-04-02) — Civic Arena, Pittsburgh, PA
+- [July 18, 1989](https://dialadead.com/show/1989-07-18) — Alpine Valley Music Theatre, East Troy, WI
+- [October 9, 1989](https://dialadead.com/show/1989-10-09) — Hampton Coliseum, Hampton, VA
+- [October 19, 1989](https://dialadead.com/show/1989-10-19) — The Spectrum, Philadelphia, PA
+- [December 31, 1989](https://dialadead.com/show/1989-12-31) — Oakland Coliseum Arena, Oakland, CA
+
+## ASK YOUR AI
+
+Use Dial-A-Dead to tell me the story of Hey Jude Reprise by the Grateful Dead, then play one version from each era.
+
+Works once your AI is connected to `https://dialadead.com/mcp`. Free, no key. [How to connect](https://dialadead.com/agents)
+
+Counted from one recording of each night on Archive.org. The band played more shows than survive on tape, and tape labels can be wrong. [Report a mistake](mailto:hello@neondeadhead.com?subject=Fix%3A%20Hey%20Jude%20Reprise) · [All the data](https://dialadead.com/data) · [← Hey Jude](https://dialadead.com/song/hey-jude) · [Hey Little One →](https://dialadead.com/song/hey-little-one)
+
+---
+Source: https://dialadead.com/song/hey-jude-reprise · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt

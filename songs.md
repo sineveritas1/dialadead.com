@@ -1,0 +1,408 @@
+[Home](https://dialadead.com/) › [Connections](https://dialadead.com/connections) › Songs
+
+# Every Grateful Dead song on tape
+
+384 songs, with the number of nights each one survives on tape. Pick one for every date, its longest versions and a play-all button.
+
+## MOST NIGHTS ON TAPE
+
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 585
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 576
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 569
+- [The Other One](https://dialadead.com/song/the-other-one) 532
+- [Not Fade Away](https://dialadead.com/song/not-fade-away) 527
+- [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 522
+- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 518
+- [Truckin'](https://dialadead.com/song/truckin) 508
+- [Jack Straw](https://dialadead.com/song/jack-straw) 455
+- [Mexicali Blues](https://dialadead.com/song/mexicali-blues) 411
+
+## ALL SONGS, A–Z
+
+- [Alabama Getaway](https://dialadead.com/song/alabama-getaway) 125
+- [All Along the Watchtower](https://dialadead.com/song/all-along-the-watchtower) 121
+- [Alligator](https://dialadead.com/song/alligator) 49
+- [Althea](https://dialadead.com/song/althea) 253
+- [And We Bid You Goodnight](https://dialadead.com/song/and-we-bid-you-goodnight) 49
+- [Around and Around](https://dialadead.com/song/around-and-around) 398
+- [Attics of My Life](https://dialadead.com/song/attics-of-my-life) 49
+- [Baba O'Riley](https://dialadead.com/song/baba-oriley) 11
+- [Baby What You Want Me to Do](https://dialadead.com/song/baby-what-you-want-me-to-do) 5
+- [Ballad of a Thin Man](https://dialadead.com/song/ballad-of-a-thin-man) 6
+- [Ballad of Casey Jones](https://dialadead.com/song/ballad-of-casey-jones) 2
+- [The Ballad Of Frankie Lee And Judas Priest](https://dialadead.com/song/the-ballad-of-frankie-lee-and-judas-priest) 2
+- [Banana Boat Song (Day-O)](https://dialadead.com/song/banana-boat-song-day-o) 2
+- [Barbed Wire Whipping Party](https://dialadead.com/song/barbed-wire-whipping-party) 2
+- [Beat It On Down the Line](https://dialadead.com/song/beat-it-on-down-the-line) 301
+- [Beer Barrel Polka](https://dialadead.com/song/beer-barrel-polka) 11
+- [Believe It or Not](https://dialadead.com/song/believe-it-or-not) 8
+- [Bertha](https://dialadead.com/song/bertha) 384
+- [Bid You Goodnight Jam](https://dialadead.com/song/bid-you-goodnight-jam) 2
+- [Big Boss Man](https://dialadead.com/song/big-boss-man) 71
+- [Big Boy Pete](https://dialadead.com/song/big-boy-pete) 8
+- [Big Railroad Blues](https://dialadead.com/song/big-railroad-blues) 165
+- [Big River](https://dialadead.com/song/big-river) 371
+- [Bird Song](https://dialadead.com/song/bird-song) 290
+- [Black Muddy River](https://dialadead.com/song/black-muddy-river) 65
+- [Black Peter](https://dialadead.com/song/black-peter) 331
+- [Black Queen](https://dialadead.com/song/black-queen) 2
+- [Black Throated Wind](https://dialadead.com/song/black-throated-wind) 151
+- [Blackbird](https://dialadead.com/song/blackbird) 2
+- [Blow Away](https://dialadead.com/song/blow-away) 21
+- [Blue Suede Shoes](https://dialadead.com/song/blue-suede-shoes) 3
+- [Blues for Allah](https://dialadead.com/song/blues-for-allah) 7
+- [Bob Star](https://dialadead.com/song/bob-star) 2
+- [Born Cross-Eyed](https://dialadead.com/song/born-cross-eyed) 10
+- [Box of Rain](https://dialadead.com/song/box-of-rain) 152
+- [Brokedown Palace](https://dialadead.com/song/brokedown-palace) 197
+- [Broken Arrow](https://dialadead.com/song/broken-arrow) 33
+- [Brown-Eyed Handsome Man](https://dialadead.com/song/brown-eyed-handsome-man) 2
+- [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) 325
+- [Built to Last](https://dialadead.com/song/built-to-last) 19
+- [The Butcher Is Back](https://dialadead.com/song/the-butcher-is-back) 2
+- [California Earthquake](https://dialadead.com/song/california-earthquake) 2
+- [Candyman](https://dialadead.com/song/candyman) 251
+- [Cardboard Cowboy](https://dialadead.com/song/cardboard-cowboy) 3
+- [Casey Jones](https://dialadead.com/song/casey-jones) 285
+- [Cassidy](https://dialadead.com/song/cassidy) 319
+- [Caution (Do Not Stop on Tracks)](https://dialadead.com/song/caution-do-not-stop-on-tracks) 49
+- [Caution Jam](https://dialadead.com/song/caution-jam) 12
+- [C.C. Rider](https://dialadead.com/song/cc-rider) 122
+- [Childhood's End](https://dialadead.com/song/childhoods-end) 11
+- [Chimes of Freedom](https://dialadead.com/song/chimes-of-freedom) 4
+- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 518
+- [China Cat Sunflower Jam](https://dialadead.com/song/china-cat-sunflower-jam) 5
+- [China Doll](https://dialadead.com/song/china-doll) 115
+- [Chinatown Shuffle](https://dialadead.com/song/chinatown-shuffle) 27
+- [Clementine](https://dialadead.com/song/clementine) 4
+- [Clementine Jam](https://dialadead.com/song/clementine-jam) 2
+- [Cold Jordan](https://dialadead.com/song/cold-jordan) 8
+- [Cold Rain and Snow](https://dialadead.com/song/cold-rain-and-snow) 227
+- [Comes a Time](https://dialadead.com/song/comes-a-time) 67
+- [Corrina](https://dialadead.com/song/corrina) 76
+- [Cosmic Charlie](https://dialadead.com/song/cosmic-charlie) 38
+- [Cowboy Song](https://dialadead.com/song/cowboy-song) 2
+- [Crazy Fingers](https://dialadead.com/song/crazy-fingers) 144
+- [Cream Puff War](https://dialadead.com/song/cream-puff-war) 12
+- [Cryptical Envelopment](https://dialadead.com/song/cryptical-envelopment) 100
+- [Cryptical Envelopment Reprise](https://dialadead.com/song/cryptical-envelopment-reprise) 5
+- [Cumberland Blues](https://dialadead.com/song/cumberland-blues) 208
+- [Dancing in the Street](https://dialadead.com/song/dancing-in-the-street) 115
+- [Dark Hollow](https://dialadead.com/song/dark-hollow) 31
+- [Dark Star](https://dialadead.com/song/dark-star) 205
+- [Dark Star Jam](https://dialadead.com/song/dark-star-jam) 13
+- [Darkness Jam](https://dialadead.com/song/darkness-jam) 4
+- [Day Tripper](https://dialadead.com/song/day-tripper) 5
+- [Days Between](https://dialadead.com/song/days-between) 41
+- [Deal](https://dialadead.com/song/deal) 390
+- [Dear Mr. Fantasy](https://dialadead.com/song/dear-mr-fantasy) 55
+- [Dear Prudence Jam](https://dialadead.com/song/dear-prudence-jam) 2
+- [Death Don't Have No Mercy](https://dialadead.com/song/death-dont-have-no-mercy) 44
+- [Deep Elem Blues](https://dialadead.com/song/deep-elem-blues) 37
+- [Desolation Row](https://dialadead.com/song/desolation-row) 55
+- [Dire Wolf](https://dialadead.com/song/dire-wolf) 213
+- [Doin' That Rag](https://dialadead.com/song/doin-that-rag) 39
+- [Don't Ease Me In](https://dialadead.com/song/dont-ease-me-in) 293
+- [Don't Need Love](https://dialadead.com/song/dont-need-love) 15
+- [Down in the Bottom](https://dialadead.com/song/down-in-the-bottom) 6
+- [Drums](https://dialadead.com/song/drums) 1498
+- [Dupree's Diamond Blues](https://dialadead.com/song/duprees-diamond-blues) 77
+- [Early Morning Rain](https://dialadead.com/song/early-morning-rain) 2
+- [Easy Answers](https://dialadead.com/song/easy-answers) 41
+- [Easy to Love You](https://dialadead.com/song/easy-to-love-you) 43
+- [Easy Wind](https://dialadead.com/song/easy-wind) 40
+- [El Paso](https://dialadead.com/song/el-paso) 366
+- [The Eleven](https://dialadead.com/song/the-eleven) 80
+- [The Eleven Jam](https://dialadead.com/song/the-eleven-jam) 8
+- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 371
+- [Eternity](https://dialadead.com/song/eternity) 43
+- [Eyes of the World](https://dialadead.com/song/eyes-of-the-world) 366
+- [Far from Me](https://dialadead.com/song/far-from-me) 68
+- [Feedback](https://dialadead.com/song/feedback) 43
+- [Feel Like a Stranger](https://dialadead.com/song/feel-like-a-stranger) 194
+- [Fire on the Mountain](https://dialadead.com/song/fire-on-the-mountain) 248
+- [Foolish Heart](https://dialadead.com/song/foolish-heart) 82
+- [Franklin's Tower](https://dialadead.com/song/franklins-tower) 218
+- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 285
+- [From the Heart of Me](https://dialadead.com/song/from-the-heart-of-me) 24
+- [The Frozen Logger](https://dialadead.com/song/the-frozen-logger) 6
+- [Funiculi Funicula](https://dialadead.com/song/funiculi-funicula) 16
+- [Gimme Some Lovin'](https://dialadead.com/song/gimme-some-lovin) 84
+- [Girl From Ipanema Jam](https://dialadead.com/song/girl-from-ipanema-jam) 2
+- [Gloria](https://dialadead.com/song/gloria) 13
+- [Goin' Down the Road Feeling Bad](https://dialadead.com/song/goin-down-the-road-feeling-bad) 288
+- [The Golden Road (To Unlimited Devotion)](https://dialadead.com/song/the-golden-road-to-unlimited-devotion) 2
+- [Good Golly Miss Molly](https://dialadead.com/song/good-golly-miss-molly) 3
+- [Good Lovin'](https://dialadead.com/song/good-lovin) 404
+- [Good Morning Little Schoolgirl](https://dialadead.com/song/good-morning-little-schoolgirl) 55
+- [Got My Mojo Workin](https://dialadead.com/song/got-my-mojo-workin) 2
+- [Gotta Serve Somebody](https://dialadead.com/song/gotta-serve-somebody) 2
+- [Greatest Story Ever Told](https://dialadead.com/song/greatest-story-ever-told) 265
+- [Green, Green Grass of Home](https://dialadead.com/song/green-green-grass-of-home) 4
+- [Hard to Handle](https://dialadead.com/song/hard-to-handle) 104
+- [He Was a Friend of Mine](https://dialadead.com/song/he-was-a-friend-of-mine) 18
+- [Heads Up](https://dialadead.com/song/heads-up) 2
+- [Heaven Help the Fool](https://dialadead.com/song/heaven-help-the-fool) 14
+- [Hell in a Bucket](https://dialadead.com/song/hell-in-a-bucket) 205
+- [Help on the Way](https://dialadead.com/song/help-on-the-way) 110
+- [Here Comes Sunshine](https://dialadead.com/song/here-comes-sunshine) 62
+- [He's Gone](https://dialadead.com/song/hes-gone) 318
+- [Hey Bo Diddley](https://dialadead.com/song/hey-bo-diddley) 4
+- [Hey Jude](https://dialadead.com/song/hey-jude) 16
+- [Hey Jude Reprise](https://dialadead.com/song/hey-jude-reprise) 11
+- [Hey Little One](https://dialadead.com/song/hey-little-one) 4
+- [Hey Pocky Way](https://dialadead.com/song/hey-pocky-way) 24
+- [Hide Away](https://dialadead.com/song/hide-away) 4
+- [High Time](https://dialadead.com/song/high-time) 124
+- [How Long Blues](https://dialadead.com/song/how-long-blues) 5
+- [I Ain't Superstitious](https://dialadead.com/song/i-aint-superstitious) 6
+- [(I Can't Get No) Satisfaction](https://dialadead.com/song/i-cant-get-no-satisfaction) 28
+- [I Fought the Law](https://dialadead.com/song/i-fought-the-law) 35
+- [I Just Want to Make Love to You](https://dialadead.com/song/i-just-want-to-make-love-to-you) 4
+- [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 522
+- [I Need a Miracle](https://dialadead.com/song/i-need-a-miracle) 262
+- [I Second That Emotion](https://dialadead.com/song/i-second-that-emotion) 6
+- [I Want to Tell You](https://dialadead.com/song/i-want-to-tell-you) 6
+- [I Want You](https://dialadead.com/song/i-want-you) 2
+- [I Will Take You Home](https://dialadead.com/song/i-will-take-you-home) 35
+- [If I Had the World to Give](https://dialadead.com/song/if-i-had-the-world-to-give) 4
+- [If the Shoe Fits](https://dialadead.com/song/if-the-shoe-fits) 16
+- [Iko Iko](https://dialadead.com/song/iko-iko) 181
+- [I'll Be Your Baby Tonight](https://dialadead.com/song/ill-be-your-baby-tonight) 4
+- [I'm a Hog for You Baby](https://dialadead.com/song/im-a-hog-for-you-baby) 3
+- [I'm a King Bee](https://dialadead.com/song/im-a-king-bee) 34
+- [I'm a Man](https://dialadead.com/song/im-a-man) 2
+- [I'm a Road Runner](https://dialadead.com/song/im-a-road-runner) 2
+- [In the Midnight Hour](https://dialadead.com/song/in-the-midnight-hour) 38
+- [It Hurts Me Too](https://dialadead.com/song/it-hurts-me-too) 51
+- [It Must Have Been the Roses](https://dialadead.com/song/it-must-have-been-the-roses) 149
+- [It Takes a Lot to Laugh, It Takes a Train to Cry](https://dialadead.com/song/it-takes-a-lot-to-laugh-it-takes-a-train-to-cry) 6
+- [It's a Man's Man's Man's World](https://dialadead.com/song/its-a-mans-mans-mans-world) 9
+- [It's a Sin](https://dialadead.com/song/its-a-sin) 12
+- [It's All Over Now](https://dialadead.com/song/its-all-over-now) 154
+- [It's All Over Now, Baby Blue](https://dialadead.com/song/its-all-over-now-baby-blue) 139
+- [It's All Too Much](https://dialadead.com/song/its-all-too-much) 5
+- [I've Been All Around This World](https://dialadead.com/song/ive-been-all-around-this-world) 21
+- [Jack Straw](https://dialadead.com/song/jack-straw) 455
+- [Jack-A-Roe](https://dialadead.com/song/jack-a-roe) 118
+- [Joey](https://dialadead.com/song/joey) 3
+- [John Brown](https://dialadead.com/song/john-brown) 3
+- [Johnny B. Goode](https://dialadead.com/song/johnny-b-goode) 268
+- [Just a Little Light](https://dialadead.com/song/just-a-little-light) 19
+- [Just Like Tom Thumb's Blues](https://dialadead.com/song/just-like-tom-thumbs-blues) 54
+- [Kansas City](https://dialadead.com/song/kansas-city) 2
+- [Katie Mae](https://dialadead.com/song/katie-mae) 9
+- [Keep On Growing](https://dialadead.com/song/keep-on-growing) 4
+- [Keep Your Day Job](https://dialadead.com/song/keep-your-day-job) 53
+- [King Solomon's Marbles](https://dialadead.com/song/king-solomons-marbles) 2
+- [Knockin' on Heaven's Door](https://dialadead.com/song/knockin-on-heavens-door) 69
+- [La Bamba](https://dialadead.com/song/la-bamba) 5
+- [Lady Di And I](https://dialadead.com/song/lady-di-and-i) 2
+- [The Last Time](https://dialadead.com/song/the-last-time) 69
+- [Lazy Lightnin'](https://dialadead.com/song/lazy-lightnin) 105
+- [Lazy River Road](https://dialadead.com/song/lazy-river-road) 63
+- [Let It Grow](https://dialadead.com/song/let-it-grow) 258
+- [Let Me In](https://dialadead.com/song/let-me-in) 3
+- [Let Me Sing Your Blues Away](https://dialadead.com/song/let-me-sing-your-blues-away) 5
+- [Let the Good Times Roll](https://dialadead.com/song/let-the-good-times-roll) 44
+- [Liberty](https://dialadead.com/song/liberty) 54
+- [Lindy](https://dialadead.com/song/lindy) 3
+- [Little Red Rooster](https://dialadead.com/song/little-red-rooster) 259
+- [Little Sadie](https://dialadead.com/song/little-sadie) 7
+- [Long Black Limousine](https://dialadead.com/song/long-black-limousine) 4
+- [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 391
+- [Loose Lucy](https://dialadead.com/song/loose-lucy) 94
+- [Loser](https://dialadead.com/song/loser) 328
+- [Lost Sailor](https://dialadead.com/song/lost-sailor) 135
+- [Louie Louie](https://dialadead.com/song/louie-louie) 7
+- [Lucy in the Sky with Diamonds](https://dialadead.com/song/lucy-in-the-sky-with-diamonds) 18
+- [Maggie's Farm](https://dialadead.com/song/maggies-farm) 41
+- [The Main Ten](https://dialadead.com/song/the-main-ten) 6
+- [Mama Tried](https://dialadead.com/song/mama-tried) 276
+- [Man of Peace](https://dialadead.com/song/man-of-peace) 3
+- [Man Smart (Woman Smarter)](https://dialadead.com/song/man-smart-woman-smarter) 194
+- [Mason's Children](https://dialadead.com/song/masons-children) 17
+- [Matilda](https://dialadead.com/song/matilda) 5
+- [Maybe You Know](https://dialadead.com/song/maybe-you-know) 6
+- [Me and Bobby McGee](https://dialadead.com/song/me-and-bobby-mcgee) 115
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 585
+- [Merry Go Round Broke Down](https://dialadead.com/song/merry-go-round-broke-down) 2
+- [Mexicali Blues](https://dialadead.com/song/mexicali-blues) 411
+- [Might as Well](https://dialadead.com/song/might-as-well) 104
+- [The Mighty Quinn (Quinn the Eskimo)](https://dialadead.com/song/the-mighty-quinn-quinn-the-eskimo) 56
+- [Mind Left Body Jam](https://dialadead.com/song/mind-left-body-jam) 13
+- [Mindbender](https://dialadead.com/song/mindbender) 2
+- [Mission in the Rain](https://dialadead.com/song/mission-in-the-rain) 5
+- [Mississippi Half-Step](https://dialadead.com/song/mississippi-half-step) 219
+- [Mona](https://dialadead.com/song/mona) 2
+- [Money Money](https://dialadead.com/song/money-money) 4
+- [Monkey and the Engineer](https://dialadead.com/song/monkey-and-the-engineer) 35
+- [Morning Dew](https://dialadead.com/song/morning-dew) 237
+- [Mountain Jam](https://dialadead.com/song/mountain-jam) 2
+- [Mountains of the Moon](https://dialadead.com/song/mountains-of-the-moon) 12
+- [Mr. Charlie](https://dialadead.com/song/mr-charlie) 45
+- [The Music Never Stopped](https://dialadead.com/song/the-music-never-stopped) 213
+- [The Music Never Stopped Jam](https://dialadead.com/song/the-music-never-stopped-jam) 2
+- [My Brother Esau](https://dialadead.com/song/my-brother-esau) 100
+- [Never Trust a Woman](https://dialadead.com/song/never-trust-a-woman) 35
+- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 392
+- [New Orleans](https://dialadead.com/song/new-orleans) 3
+- [New Potato Caboose](https://dialadead.com/song/new-potato-caboose) 21
+- [New Speedway Boogie](https://dialadead.com/song/new-speedway-boogie) 47
+- [Next Time You See Me](https://dialadead.com/song/next-time-you-see-me) 79
+- [Next Time You See Me Jam](https://dialadead.com/song/next-time-you-see-me-jam) 2
+- [Nobody's Fault But Mine](https://dialadead.com/song/nobodys-fault-but-mine) 16
+- [Nobody's Fault But Mine Jam](https://dialadead.com/song/nobodys-fault-but-mine-jam) 14
+- [Not Fade Away](https://dialadead.com/song/not-fade-away) 527
+- [Not Fade Away Jam](https://dialadead.com/song/not-fade-away-jam) 2
+- [Oh Babe It Ain't No Lie](https://dialadead.com/song/oh-babe-it-aint-no-lie) 17
+- [Oh Boy](https://dialadead.com/song/oh-boy) 6
+- [Ollin Arageed](https://dialadead.com/song/ollin-arageed) 11
+- [Ollin Arageed Jam](https://dialadead.com/song/ollin-arageed-jam) 2
+- [On the Road Again](https://dialadead.com/song/on-the-road-again) 41
+- [One Kind Favor](https://dialadead.com/song/one-kind-favor) 3
+- [One More Saturday Night](https://dialadead.com/song/one-more-saturday-night) 314
+- [Operator](https://dialadead.com/song/operator) 4
+- [The Other One](https://dialadead.com/song/the-other-one) 532
+- [The Other One Jam](https://dialadead.com/song/the-other-one-jam) 11
+- [Pain In My Heart](https://dialadead.com/song/pain-in-my-heart) 2
+- [Passenger](https://dialadead.com/song/passenger) 91
+- [Peggy-O](https://dialadead.com/song/peggy-o) 236
+- [Picasso Moon](https://dialadead.com/song/picasso-moon) 74
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 576
+- [Playing in the Band Jam](https://dialadead.com/song/playing-in-the-band-jam) 26
+- [Playing in the Band Reprise](https://dialadead.com/song/playing-in-the-band-reprise) 51
+- [Prisoner Blues](https://dialadead.com/song/prisoner-blues) 2
+- [Promised Land](https://dialadead.com/song/promised-land) 396
+- [Queen Jane Approximately](https://dialadead.com/song/queen-jane-approximately) 122
+- [The Race Is On](https://dialadead.com/song/the-race-is-on) 58
+- [Rain](https://dialadead.com/song/rain) 20
+- [Rainy Day Women #12 And #35](https://dialadead.com/song/rainy-day-women-12-and-35) 2
+- [Ramble On Rose](https://dialadead.com/song/ramble-on-rose) 298
+- [Reuben and Cherise](https://dialadead.com/song/reuben-and-cherise) 3
+- [Revolution](https://dialadead.com/song/revolution) 12
+- [Rip It Up](https://dialadead.com/song/rip-it-up) 2
+- [Ripple](https://dialadead.com/song/ripple) 39
+- [Rockin' Pneumonia](https://dialadead.com/song/rockin-pneumonia) 4
+- [Rollin' & Tumblin'](https://dialadead.com/song/rollin-and-tumblin) 2
+- [Rosalie McFall](https://dialadead.com/song/rosalie-mcfall) 17
+- [Rosemary](https://dialadead.com/song/rosemary) 2
+- [Row Jimmy](https://dialadead.com/song/row-jimmy) 255
+- [The Rub](https://dialadead.com/song/the-rub) 8
+- [Run Rudolph Run](https://dialadead.com/song/run-rudolph-run) 7
+- [Runnin' Back to You](https://dialadead.com/song/runnin-back-to-you) 2
+- [Sage And Spirit](https://dialadead.com/song/sage-and-spirit) 2
+- [Saint of Circumstance](https://dialadead.com/song/saint-of-circumstance) 210
+- [Salt Lake City](https://dialadead.com/song/salt-lake-city) 2
+- [Samba in the Rain](https://dialadead.com/song/samba-in-the-rain) 37
+- [The Same Thing](https://dialadead.com/song/the-same-thing) 47
+- [Samson and Delilah](https://dialadead.com/song/samson-and-delilah) 345
+- [Saw Mill](https://dialadead.com/song/saw-mill) 5
+- [Scarlet Begonias](https://dialadead.com/song/scarlet-begonias) 303
+- [Searchin'](https://dialadead.com/song/searchin) 3
+- [Seasons of My Heart](https://dialadead.com/song/seasons-of-my-heart) 7
+- [Seastones](https://dialadead.com/song/seastones) 16
+- [Send Me To The Moon](https://dialadead.com/song/send-me-to-the-moon) 2
+- [The Seven](https://dialadead.com/song/the-seven) 4
+- [Shakedown Street](https://dialadead.com/song/shakedown-street) 162
+- [She Belongs to Me](https://dialadead.com/song/she-belongs-to-me) 9
+- [She's Mine](https://dialadead.com/song/shes-mine) 2
+- [Ship of Fools](https://dialadead.com/song/ship-of-fools) 217
+- [Silver Threads and Golden Needles](https://dialadead.com/song/silver-threads-and-golden-needles) 10
+- [Simple Twist of Fate](https://dialadead.com/song/simple-twist-of-fate) 2
+- [Sing Me Back Home](https://dialadead.com/song/sing-me-back-home) 35
+- [Sitting on Top of the World](https://dialadead.com/song/sitting-on-top-of-the-world) 39
+- [Slewfoot](https://dialadead.com/song/slewfoot) 6
+- [Slipknot!](https://dialadead.com/song/slipknot) 110
+- [Slipknot! Jam](https://dialadead.com/song/slipknot-jam) 3
+- [Slow Train](https://dialadead.com/song/slow-train) 2
+- [Smokestack Lightning](https://dialadead.com/song/smokestack-lightning) 59
+- [So Many Roads](https://dialadead.com/song/so-many-roads) 54
+- [Something On Your Mind](https://dialadead.com/song/something-on-your-mind) 2
+- [Space](https://dialadead.com/song/space) 1138
+- [Spanish Jam](https://dialadead.com/song/spanish-jam) 44
+- [Spoonful](https://dialadead.com/song/spoonful) 51
+- [Spoonful jam](https://dialadead.com/song/spoonful-jam) 3
+- [St. Stephen](https://dialadead.com/song/st-stephen) 146
+- [St. Stephen Jam](https://dialadead.com/song/st-stephen-jam) 4
+- [Stagger Lee](https://dialadead.com/song/stagger-lee) 141
+- [Stander on the Mountain](https://dialadead.com/song/stander-on-the-mountain) 3
+- [Standing on the Corner](https://dialadead.com/song/standing-on-the-corner) 3
+- [Standing on the Moon](https://dialadead.com/song/standing-on-the-moon) 73
+- [Stars And Stripes Forever](https://dialadead.com/song/stars-and-stripes-forever) 2
+- [Stealin'](https://dialadead.com/song/stealin) 11
+- [Stella Blue](https://dialadead.com/song/stella-blue) 319
+- [Stir It Up Jam](https://dialadead.com/song/stir-it-up-jam) 2
+- [The Stranger (Two Souls in Communion)](https://dialadead.com/song/the-stranger-two-souls-in-communion) 12
+- [Stronger Than Dirt](https://dialadead.com/song/stronger-than-dirt) 8
+- [Stuck Inside of Mobile with the Memphis Blues Again](https://dialadead.com/song/stuck-inside-of-mobile-with-the-memphis-blues-again) 72
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 569
+- [Sugaree](https://dialadead.com/song/sugaree) 343
+- [Sunrise](https://dialadead.com/song/sunrise) 27
+- [Sunshine Daydream](https://dialadead.com/song/sunshine-daydream) 38
+- [Supplication](https://dialadead.com/song/supplication) 107
+- [Supplication Jam](https://dialadead.com/song/supplication-jam) 8
+- [Swing Low, Sweet Chariot](https://dialadead.com/song/swing-low-sweet-chariot) 7
+- [Take Me to the River](https://dialadead.com/song/take-me-to-the-river) 3
+- [Tell It to Me](https://dialadead.com/song/tell-it-to-me) 2
+- [Tell Mama](https://dialadead.com/song/tell-mama) 2
+- [Tennessee Jed](https://dialadead.com/song/tennessee-jed) 406
+- [Terrapin Station](https://dialadead.com/song/terrapin-station) 292
+- [That Would Be Something](https://dialadead.com/song/that-would-be-something) 17
+- [That's It for the Other One](https://dialadead.com/song/thats-it-for-the-other-one) 26
+- [They Love Each Other](https://dialadead.com/song/they-love-each-other) 208
+- [Thirty Days](https://dialadead.com/song/thirty-days) 2
+- [Throwing Stones](https://dialadead.com/song/throwing-stones) 259
+- [Till the Morning Comes](https://dialadead.com/song/till-the-morning-comes) 4
+- [The Times They Are A-Changin'](https://dialadead.com/song/the-times-they-are-a-changin) 2
+- [To Lay Me Down](https://dialadead.com/song/to-lay-me-down) 63
+- [Together Again](https://dialadead.com/song/together-again) 2
+- [Tomorrow Is Forever](https://dialadead.com/song/tomorrow-is-forever) 7
+- [Tomorrow Never Knows](https://dialadead.com/song/tomorrow-never-knows) 11
+- [Tons of Steel](https://dialadead.com/song/tons-of-steel) 29
+- [Touch of Grey](https://dialadead.com/song/touch-of-grey) 206
+- [Truckin'](https://dialadead.com/song/truckin) 508
+- [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 313
+- [Turn On Your Love Light Jam](https://dialadead.com/song/turn-on-your-love-light-jam) 2
+- [Unbroken Chain](https://dialadead.com/song/unbroken-chain) 11
+- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 305
+- [Uncle John's Band Jam](https://dialadead.com/song/uncle-johns-band-jam) 3
+- [Uncle John's Band Reprise](https://dialadead.com/song/uncle-johns-band-reprise) 2
+- [U.S. Blues](https://dialadead.com/song/us-blues) 290
+- [The Valley Road](https://dialadead.com/song/the-valley-road) 6
+- [Victim or the Crime](https://dialadead.com/song/victim-or-the-crime) 93
+- [Viola Lee Blues](https://dialadead.com/song/viola-lee-blues) 27
+- [Visions of Johanna](https://dialadead.com/song/visions-of-johanna) 8
+- [A Voice from on High](https://dialadead.com/song/a-voice-from-on-high) 3
+- [Wake Up Little Susie](https://dialadead.com/song/wake-up-little-susie) 7
+- [Walkin' Blues](https://dialadead.com/song/walkin-blues) 138
+- [Walking the Dog](https://dialadead.com/song/walking-the-dog) 6
+- [Wang Dang Doodle](https://dialadead.com/song/wang-dang-doodle) 90
+- [Wave That Flag](https://dialadead.com/song/wave-that-flag) 14
+- [Wave to the Wind](https://dialadead.com/song/wave-to-the-wind) 21
+- [Way to Go Home](https://dialadead.com/song/way-to-go-home) 89
+- [We Can Run](https://dialadead.com/song/we-can-run) 22
+- [Weather Report Suite](https://dialadead.com/song/weather-report-suite) 20
+- [Weather Report Suite Part 1](https://dialadead.com/song/weather-report-suite-part-1) 20
+- [Weather Report Suite Prelude](https://dialadead.com/song/weather-report-suite-prelude) 31
+- [The Weight](https://dialadead.com/song/the-weight) 38
+- [Werewolves of London](https://dialadead.com/song/werewolves-of-london) 11
+- [West L.A. Fadeaway](https://dialadead.com/song/west-la-fadeaway) 135
+- [Wharf Rat](https://dialadead.com/song/wharf-rat) 386
+- [The Wheel](https://dialadead.com/song/the-wheel) 249
+- [When I Paint My Masterpiece](https://dialadead.com/song/when-i-paint-my-masterpiece) 142
+- [When Push Comes to Shove](https://dialadead.com/song/when-push-comes-to-shove) 55
+- [Who Do You Love](https://dialadead.com/song/who-do-you-love) 4
+- [Why Don't We Do It in the Road](https://dialadead.com/song/why-dont-we-do-it-in-the-road) 7
+- [William Tell](https://dialadead.com/song/william-tell) 7
+- [Willie and the Hand Jive](https://dialadead.com/song/willie-and-the-hand-jive) 6
+- [Winin' Boy Blues](https://dialadead.com/song/winin-boy-blues) 2
+- [Workingman's Blues](https://dialadead.com/song/workingmans-blues) 7
+- [You Ain't Woman Enough](https://dialadead.com/song/you-aint-woman-enough) 14
+- [You Don't Have to Ask](https://dialadead.com/song/you-dont-have-to-ask) 6
+- [You Don't Love Me](https://dialadead.com/song/you-dont-love-me) 2
+- [You See a Broken Heart](https://dialadead.com/song/you-see-a-broken-heart) 2
+- [You Win Again](https://dialadead.com/song/you-win-again) 22
+
+---
+Source: https://dialadead.com/songs · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt

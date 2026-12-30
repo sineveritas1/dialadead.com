@@ -61,6 +61,8 @@ If your agent speaks A2A, it can talk to ours directly at `https://dialadead.com
 
 See our guide to [Grateful Dead agentic resources](https://dialadead.com/agentic-resources): AI tools, open data and archives, ours and other people's.
 
+Dial-A-Dead has a [page on Glama](https://glama.ai/mcp/connectors/io.github.sineveritas1/dial-a-dead), a directory that checks MCP servers and scores their tools. You can look through the tools there before you connect.
+
 ## If you build agents
 
 You don't have to like the Dead. This is a small, live MCP server you can point a client at when you want something real to test: audio playback in a chat widget, plain-text fallback, structured results with an output schema for every tool, ready-made prompts, no auth or paywall in the way.

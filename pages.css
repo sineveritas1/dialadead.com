@@ -58,6 +58,7 @@ html.purist .brand{color:#CC0000}
 html.purist .brand img{content:url(https://res.cloudinary.com/dmbeoutyi/image/upload/w_72,h_72,c_fill,f_auto,q_auto/v1774725492/Untitled_design_21_aakkji.png)}
 .crumbs{font-size:13px;color:var(--dim);margin-bottom:12px}
 h1{font:800 clamp(20px,5.6vw,27px)/1.25 var(--fd);margin-bottom:8px;text-wrap:balance;background:var(--h1);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+h1 .day{display:block;font-size:.6em;margin-top:4px}
 h2{font:700 14px/1.35 var(--fd);color:var(--b);margin:24px 0 10px}
 .where{color:var(--c);font-size:16px}.meta{color:var(--b);font-size:14px;margin-top:2px}
 .play,button{display:inline-block;border:0;border-radius:22px;background:var(--gloss),var(--a);color:var(--on);font:700 15px/1.3 var(--fd);padding:13px 22px;box-shadow:var(--pri-sh);cursor:pointer;transition:transform .12s,filter .12s}

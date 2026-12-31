@@ -46,6 +46,12 @@ def long_date(k):
     y, m, d = map(int, k.split('-')); return f'{MONTHS[m-1]} {d}, {y}'
 def short_date(k):
     y, m, d = map(int, k.split('-')); return f'{MONTHS[m-1][:3]} {d}, {y}'
+def num_date(k):
+    """10/31/80: how most people type a show into Google, so it leads the title and heading of every show page."""
+    y, m, d = map(int, k.split('-')); return f'{m}/{d}/{y % 100}'
+def show_title(k, w, sets):
+    return f'Grateful Dead {num_date(k)}{" setlist" if sets else ""} — {long_date(k)}' + (f', {w}' if w else '') + ' | DIAL·A·DEAD'
+def show_h1(k): return f'<h1>Grateful Dead {num_date(k)} <span class="day">{esc(long_date(k))}</span></h1>'
 def where(s): return ', '.join(x for x in (real(s.get('venue')), real(s.get('city'))) if x)
 
 # Our own copies of the fonts (fonts/, SIL Open Font License). The homepage lists its own in index.html.
@@ -69,7 +75,7 @@ def theme():
 
 # Used by show/, year/, /data, /agents, /privacy and /terms. Bump V when it changes:
 # phones and the edge keep the old file otherwise. The three hand-written pages name it too.
-V = 9
+V = 10
 HEAD = f"""<link rel="preload" href="/fonts/outfit-v15.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/unbounded-v12.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/pages.css?v={V}">
@@ -90,6 +96,7 @@ html.purist .brand{color:#CC0000}
 html.purist .brand img{content:url(https://res.cloudinary.com/dmbeoutyi/image/upload/w_72,h_72,c_fill,f_auto,q_auto/v1774725492/Untitled_design_21_aakkji.png)}
 .crumbs{font-size:13px;color:var(--dim);margin-bottom:12px}
 h1{font:800 clamp(20px,5.6vw,27px)/1.25 var(--fd);margin-bottom:8px;text-wrap:balance;background:var(--h1);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+h1 .day{display:block;font-size:.6em;margin-top:4px}
 h2{font:700 14px/1.35 var(--fd);color:var(--b);margin:24px 0 10px}
 .where{color:var(--c);font-size:16px}.meta{color:var(--b);font-size:14px;margin-top:2px}
 .play,button{display:inline-block;border:0;border-radius:22px;background:var(--gloss),var(--a);color:var(--on);font:700 15px/1.3 var(--fd);padding:13px 22px;box-shadow:var(--pri-sh);cursor:pointer;transition:transform .12s,filter .12s}
@@ -257,14 +264,14 @@ def show_page(k, s, prev, nxt, songs, room='', extra='', sets=(), known=()):
     import setlist_pages as SL
     y = k[:4]; ld_date = long_date(k); w = where(s); sbd = s.get('type') == 'sbd'
     rec = 'Soundboard' if sbd else 'Audience'
-    title = f'Grateful Dead {"setlist, " if sets else ""}{ld_date}' + (f' — {w}' if w else '') + ' | DIAL·A·DEAD'
+    title = show_title(k, w, sets)
     desc = (f'Stream the Grateful Dead concert from {ld_date}' + (f' at {w}' if w else '')
             + f'. {rec} recording, free from Archive.org' + (f' — {len(songs)} songs incl. '
             + ', '.join(songs[:3]) if songs else '') + '.')
     if sets: desc = (f'What the Grateful Dead played on {ld_date}' + (f' at {w}' if w else '') + f': {SL.line(sets)}. '
                      f'The setlist in order, and the {rec.lower()} recording to play free.')
     body = [f'<div class="crumbs"><a href="/">Home</a> › <a href="/shows">Shows</a> › <a href="/year/{y}">{y}</a> › {esc(ld_date)}</div>',
-            f'<h1>Grateful Dead — {esc(ld_date)}</h1>']
+            show_h1(k)]
     if w: body.append(f'<div class="where">{f'<a href="{room}">{esc(w)}</a>' if room else esc(w)}</div>')
     body.append(f'<div class="meta">{rec} recording · Archive.org</div>')
     body.append(f'<a class="play" href="/?date={k}">▶ PLAY THIS SHOW</a>')
@@ -281,7 +288,7 @@ def show_page(k, s, prev, nxt, songs, room='', extra='', sets=(), known=()):
                 + (f'<a href="/show/{prev}">← {esc(long_date(prev))}</a>' if prev else '<span></span>')
                 + (f'<a href="/show/{nxt}">{esc(long_date(nxt))} →</a>' if nxt else '<span></span>') + '</div>')
     ld = {'@context': 'https://schema.org', '@type': 'MusicEvent',
-          'name': f'Grateful Dead — {ld_date}', 'startDate': k, 'endDate': k,
+          'name': f'Grateful Dead — {ld_date}', 'alternateName': f'Grateful Dead {num_date(k)}', 'startDate': k, 'endDate': k,
           'description': desc, 'image': LOGO,
           'eventStatus': 'https://schema.org/EventScheduled',
           'eventAttendanceMode': 'https://schema.org/OfflineEventAttendanceMode',

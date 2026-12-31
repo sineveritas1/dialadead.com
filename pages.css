@@ -62,7 +62,7 @@ li{overflow-wrap:anywhere}ul{list-style:none}.songs,.shows{background:var(--well
 .nav a,.years>*{background:var(--key);box-shadow:var(--key-sh);border-radius:14px;padding:8px 13px;font-size:14px}
 .years{display:flex;flex-wrap:wrap;gap:8px}.years>*{border-radius:12px;padding:5px 11px;color:var(--ink)}.years span{background:var(--gloss),var(--a);color:var(--on)}
 .nav a:hover,.years a:hover{filter:brightness(1.1);text-decoration:none}
-.songs a{color:inherit}.songs .v{color:var(--dim)}
+.set{margin-top:8px}.set li{padding:3px 0;border:0}.songs a,.set a{color:inherit}.songs .v{color:var(--dim)}
 .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 4px}.facts b{display:block;color:var(--ink);font-size:clamp(16px,4.4vw,21px);line-height:1.25}.facts span{font-size:13px;color:var(--dim)}
 .bars{display:flex;height:120px;border-bottom:1px solid var(--line)}.bars i{flex:1;display:flex;align-items:flex-end;justify-content:center}
 .bars b{display:block;width:calc(100% - 2px);max-width:16px;background:linear-gradient(90deg,rgba(255,255,255,.45),transparent 45%,rgba(0,0,0,.25)),var(--b);border-radius:5px 5px 0 0}

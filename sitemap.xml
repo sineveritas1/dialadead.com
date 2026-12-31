@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://dialadead.com/</loc></url>
+  <url><loc>https://dialadead.com/shows</loc></url>
   <url><loc>https://dialadead.com/agents</loc></url>
   <url><loc>https://dialadead.com/agentic-resources</loc></url>
   <url><loc>https://dialadead.com/data</loc></url>
@@ -990,11 +991,17 @@
   <url><loc>https://dialadead.com/song/you-dont-love-me</loc></url>
   <url><loc>https://dialadead.com/song/you-see-a-broken-heart</loc></url>
   <url><loc>https://dialadead.com/song/you-win-again</loc></url>
+  <url><loc>https://dialadead.com/show/1965-05-26</loc></url>
   <url><loc>https://dialadead.com/show/1965-11-01</loc></url>
   <url><loc>https://dialadead.com/show/1965-11-03</loc></url>
+  <url><loc>https://dialadead.com/show/1965-12-18</loc></url>
+  <url><loc>https://dialadead.com/show/1966-01-07</loc></url>
   <url><loc>https://dialadead.com/show/1966-01-08</loc></url>
+  <url><loc>https://dialadead.com/show/1966-01-13</loc></url>
+  <url><loc>https://dialadead.com/show/1966-01-28</loc></url>
   <url><loc>https://dialadead.com/show/1966-01-29</loc></url>
   <url><loc>https://dialadead.com/show/1966-02-05</loc></url>
+  <url><loc>https://dialadead.com/show/1966-02-06</loc></url>
   <url><loc>https://dialadead.com/show/1966-02-12</loc></url>
   <url><loc>https://dialadead.com/show/1966-02-25</loc></url>
   <url><loc>https://dialadead.com/show/1966-03-09</loc></url>
@@ -1002,36 +1009,71 @@
   <url><loc>https://dialadead.com/show/1966-03-12</loc></url>
   <url><loc>https://dialadead.com/show/1966-03-19</loc></url>
   <url><loc>https://dialadead.com/show/1966-03-25</loc></url>
+  <url><loc>https://dialadead.com/show/1966-04-22</loc></url>
+  <url><loc>https://dialadead.com/show/1966-04-24</loc></url>
+  <url><loc>https://dialadead.com/show/1966-05-07</loc></url>
   <url><loc>https://dialadead.com/show/1966-05-19</loc></url>
+  <url><loc>https://dialadead.com/show/1966-05-29</loc></url>
   <url><loc>https://dialadead.com/show/1966-06-01</loc></url>
+  <url><loc>https://dialadead.com/show/1966-06-03</loc></url>
   <url><loc>https://dialadead.com/show/1966-07-01</loc></url>
   <url><loc>https://dialadead.com/show/1966-07-03</loc></url>
+  <url><loc>https://dialadead.com/show/1966-07-15</loc></url>
   <url><loc>https://dialadead.com/show/1966-07-16</loc></url>
   <url><loc>https://dialadead.com/show/1966-07-17</loc></url>
   <url><loc>https://dialadead.com/show/1966-07-29</loc></url>
   <url><loc>https://dialadead.com/show/1966-07-30</loc></url>
+  <url><loc>https://dialadead.com/show/1966-07-31</loc></url>
+  <url><loc>https://dialadead.com/show/1966-08-05</loc></url>
+  <url><loc>https://dialadead.com/show/1966-09-11</loc></url>
   <url><loc>https://dialadead.com/show/1966-09-16</loc></url>
   <url><loc>https://dialadead.com/show/1966-10-02</loc></url>
   <url><loc>https://dialadead.com/show/1966-10-07</loc></url>
+  <url><loc>https://dialadead.com/show/1966-10-23</loc></url>
   <url><loc>https://dialadead.com/show/1966-10-31</loc></url>
   <url><loc>https://dialadead.com/show/1966-11-18</loc></url>
   <url><loc>https://dialadead.com/show/1966-11-19</loc></url>
   <url><loc>https://dialadead.com/show/1966-11-29</loc></url>
   <url><loc>https://dialadead.com/show/1966-12-01</loc></url>
   <url><loc>https://dialadead.com/show/1966-12-05</loc></url>
+  <url><loc>https://dialadead.com/show/1966-12-23</loc></url>
+  <url><loc>https://dialadead.com/show/1966-12-28</loc></url>
   <url><loc>https://dialadead.com/show/1967-01-14</loc></url>
   <url><loc>https://dialadead.com/show/1967-01-27</loc></url>
   <url><loc>https://dialadead.com/show/1967-02-12</loc></url>
   <url><loc>https://dialadead.com/show/1967-03-18</loc></url>
   <url><loc>https://dialadead.com/show/1967-04-08</loc></url>
+  <url><loc>https://dialadead.com/show/1967-04-09</loc></url>
+  <url><loc>https://dialadead.com/show/1967-04-12</loc></url>
+  <url><loc>https://dialadead.com/show/1967-04-28</loc></url>
+  <url><loc>https://dialadead.com/show/1967-04-29</loc></url>
   <url><loc>https://dialadead.com/show/1967-05-05</loc></url>
+  <url><loc>https://dialadead.com/show/1967-05-12</loc></url>
+  <url><loc>https://dialadead.com/show/1967-05-18</loc></url>
+  <url><loc>https://dialadead.com/show/1967-05-29</loc></url>
+  <url><loc>https://dialadead.com/show/1967-06-01</loc></url>
+  <url><loc>https://dialadead.com/show/1967-06-06</loc></url>
+  <url><loc>https://dialadead.com/show/1967-06-07</loc></url>
   <url><loc>https://dialadead.com/show/1967-06-18</loc></url>
+  <url><loc>https://dialadead.com/show/1967-06-21</loc></url>
+  <url><loc>https://dialadead.com/show/1967-06-28</loc></url>
+  <url><loc>https://dialadead.com/show/1967-07-02</loc></url>
+  <url><loc>https://dialadead.com/show/1967-07-18</loc></url>
+  <url><loc>https://dialadead.com/show/1967-07-22</loc></url>
   <url><loc>https://dialadead.com/show/1967-07-23</loc></url>
+  <url><loc>https://dialadead.com/show/1967-07-31</loc></url>
   <url><loc>https://dialadead.com/show/1967-08-04</loc></url>
   <url><loc>https://dialadead.com/show/1967-08-05</loc></url>
+  <url><loc>https://dialadead.com/show/1967-08-06</loc></url>
+  <url><loc>https://dialadead.com/show/1967-08-19</loc></url>
+  <url><loc>https://dialadead.com/show/1967-08-28</loc></url>
   <url><loc>https://dialadead.com/show/1967-09-03</loc></url>
   <url><loc>https://dialadead.com/show/1967-09-04</loc></url>
   <url><loc>https://dialadead.com/show/1967-09-15</loc></url>
+  <url><loc>https://dialadead.com/show/1967-09-29</loc></url>
+  <url><loc>https://dialadead.com/show/1967-09-30</loc></url>
+  <url><loc>https://dialadead.com/show/1967-10-01</loc></url>
+  <url><loc>https://dialadead.com/show/1967-10-14</loc></url>
   <url><loc>https://dialadead.com/show/1967-10-20</loc></url>
   <url><loc>https://dialadead.com/show/1967-10-22</loc></url>
   <url><loc>https://dialadead.com/show/1967-10-31</loc></url>
@@ -1039,44 +1081,89 @@
   <url><loc>https://dialadead.com/show/1967-11-10</loc></url>
   <url><loc>https://dialadead.com/show/1967-11-11</loc></url>
   <url><loc>https://dialadead.com/show/1967-11-14</loc></url>
+  <url><loc>https://dialadead.com/show/1967-12-08</loc></url>
+  <url><loc>https://dialadead.com/show/1967-12-26</loc></url>
   <url><loc>https://dialadead.com/show/1968-01-17</loc></url>
   <url><loc>https://dialadead.com/show/1968-01-20</loc></url>
   <url><loc>https://dialadead.com/show/1968-01-22</loc></url>
   <url><loc>https://dialadead.com/show/1968-01-23</loc></url>
+  <url><loc>https://dialadead.com/show/1968-01-26</loc></url>
   <url><loc>https://dialadead.com/show/1968-01-27</loc></url>
+  <url><loc>https://dialadead.com/show/1968-01-30</loc></url>
   <url><loc>https://dialadead.com/show/1968-02-02</loc></url>
   <url><loc>https://dialadead.com/show/1968-02-03</loc></url>
   <url><loc>https://dialadead.com/show/1968-02-14</loc></url>
+  <url><loc>https://dialadead.com/show/1968-02-17</loc></url>
+  <url><loc>https://dialadead.com/show/1968-02-22</loc></url>
+  <url><loc>https://dialadead.com/show/1968-02-23</loc></url>
+  <url><loc>https://dialadead.com/show/1968-02-24</loc></url>
+  <url><loc>https://dialadead.com/show/1968-03-02</loc></url>
   <url><loc>https://dialadead.com/show/1968-03-03</loc></url>
+  <url><loc>https://dialadead.com/show/1968-03-08</loc></url>
+  <url><loc>https://dialadead.com/show/1968-03-11</loc></url>
   <url><loc>https://dialadead.com/show/1968-03-16</loc></url>
+  <url><loc>https://dialadead.com/show/1968-03-17</loc></url>
+  <url><loc>https://dialadead.com/show/1968-03-20</loc></url>
   <url><loc>https://dialadead.com/show/1968-03-29</loc></url>
   <url><loc>https://dialadead.com/show/1968-03-30</loc></url>
   <url><loc>https://dialadead.com/show/1968-03-31</loc></url>
+  <url><loc>https://dialadead.com/show/1968-04-03</loc></url>
+  <url><loc>https://dialadead.com/show/1968-04-21</loc></url>
+  <url><loc>https://dialadead.com/show/1968-05-03</loc></url>
+  <url><loc>https://dialadead.com/show/1968-05-04</loc></url>
+  <url><loc>https://dialadead.com/show/1968-05-05</loc></url>
+  <url><loc>https://dialadead.com/show/1968-05-07</loc></url>
+  <url><loc>https://dialadead.com/show/1968-05-09</loc></url>
+  <url><loc>https://dialadead.com/show/1968-05-17</loc></url>
   <url><loc>https://dialadead.com/show/1968-05-18</loc></url>
+  <url><loc>https://dialadead.com/show/1968-05-25</loc></url>
+  <url><loc>https://dialadead.com/show/1968-06-01</loc></url>
+  <url><loc>https://dialadead.com/show/1968-06-07</loc></url>
   <url><loc>https://dialadead.com/show/1968-06-08</loc></url>
   <url><loc>https://dialadead.com/show/1968-06-14</loc></url>
+  <url><loc>https://dialadead.com/show/1968-06-15</loc></url>
+  <url><loc>https://dialadead.com/show/1968-06-19</loc></url>
+  <url><loc>https://dialadead.com/show/1968-08-04</loc></url>
+  <url><loc>https://dialadead.com/show/1968-08-20</loc></url>
   <url><loc>https://dialadead.com/show/1968-08-21</loc></url>
   <url><loc>https://dialadead.com/show/1968-08-22</loc></url>
   <url><loc>https://dialadead.com/show/1968-08-23</loc></url>
+  <url><loc>https://dialadead.com/show/1968-08-24</loc></url>
   <url><loc>https://dialadead.com/show/1968-08-28</loc></url>
+  <url><loc>https://dialadead.com/show/1968-09-01</loc></url>
   <url><loc>https://dialadead.com/show/1968-09-02</loc></url>
   <url><loc>https://dialadead.com/show/1968-09-12</loc></url>
   <url><loc>https://dialadead.com/show/1968-09-20</loc></url>
   <url><loc>https://dialadead.com/show/1968-09-21</loc></url>
+  <url><loc>https://dialadead.com/show/1968-09-22</loc></url>
   <url><loc>https://dialadead.com/show/1968-10-08</loc></url>
   <url><loc>https://dialadead.com/show/1968-10-10</loc></url>
+  <url><loc>https://dialadead.com/show/1968-10-11</loc></url>
   <url><loc>https://dialadead.com/show/1968-10-12</loc></url>
   <url><loc>https://dialadead.com/show/1968-10-13</loc></url>
   <url><loc>https://dialadead.com/show/1968-10-20</loc></url>
   <url><loc>https://dialadead.com/show/1968-10-30</loc></url>
   <url><loc>https://dialadead.com/show/1968-11-01</loc></url>
   <url><loc>https://dialadead.com/show/1968-11-06</loc></url>
+  <url><loc>https://dialadead.com/show/1968-11-10</loc></url>
+  <url><loc>https://dialadead.com/show/1968-11-15</loc></url>
   <url><loc>https://dialadead.com/show/1968-11-22</loc></url>
+  <url><loc>https://dialadead.com/show/1968-11-27</loc></url>
+  <url><loc>https://dialadead.com/show/1968-11-28</loc></url>
+  <url><loc>https://dialadead.com/show/1968-11-29</loc></url>
+  <url><loc>https://dialadead.com/show/1968-11-30</loc></url>
+  <url><loc>https://dialadead.com/show/1968-12-01</loc></url>
   <url><loc>https://dialadead.com/show/1968-12-07</loc></url>
+  <url><loc>https://dialadead.com/show/1968-12-13</loc></url>
   <url><loc>https://dialadead.com/show/1968-12-16</loc></url>
   <url><loc>https://dialadead.com/show/1968-12-20</loc></url>
   <url><loc>https://dialadead.com/show/1968-12-21</loc></url>
+  <url><loc>https://dialadead.com/show/1968-12-28</loc></url>
   <url><loc>https://dialadead.com/show/1968-12-29</loc></url>
+  <url><loc>https://dialadead.com/show/1968-12-31</loc></url>
+  <url><loc>https://dialadead.com/show/1969-01-02</loc></url>
+  <url><loc>https://dialadead.com/show/1969-01-03</loc></url>
+  <url><loc>https://dialadead.com/show/1969-01-05</loc></url>
   <url><loc>https://dialadead.com/show/1969-01-17</loc></url>
   <url><loc>https://dialadead.com/show/1969-01-18</loc></url>
   <url><loc>https://dialadead.com/show/1969-01-24</loc></url>
@@ -1087,6 +1174,7 @@
   <url><loc>https://dialadead.com/show/1969-02-05</loc></url>
   <url><loc>https://dialadead.com/show/1969-02-06</loc></url>
   <url><loc>https://dialadead.com/show/1969-02-07</loc></url>
+  <url><loc>https://dialadead.com/show/1969-02-11</loc></url>
   <url><loc>https://dialadead.com/show/1969-02-12</loc></url>
   <url><loc>https://dialadead.com/show/1969-02-14</loc></url>
   <url><loc>https://dialadead.com/show/1969-02-15</loc></url>
@@ -1117,13 +1205,16 @@
   <url><loc>https://dialadead.com/show/1969-04-25</loc></url>
   <url><loc>https://dialadead.com/show/1969-04-26</loc></url>
   <url><loc>https://dialadead.com/show/1969-04-27</loc></url>
+  <url><loc>https://dialadead.com/show/1969-05-02</loc></url>
   <url><loc>https://dialadead.com/show/1969-05-03</loc></url>
   <url><loc>https://dialadead.com/show/1969-05-07</loc></url>
+  <url><loc>https://dialadead.com/show/1969-05-09</loc></url>
   <url><loc>https://dialadead.com/show/1969-05-10</loc></url>
   <url><loc>https://dialadead.com/show/1969-05-11</loc></url>
   <url><loc>https://dialadead.com/show/1969-05-16</loc></url>
   <url><loc>https://dialadead.com/show/1969-05-23</loc></url>
   <url><loc>https://dialadead.com/show/1969-05-24</loc></url>
+  <url><loc>https://dialadead.com/show/1969-05-28</loc></url>
   <url><loc>https://dialadead.com/show/1969-05-29</loc></url>
   <url><loc>https://dialadead.com/show/1969-05-30</loc></url>
   <url><loc>https://dialadead.com/show/1969-05-31</loc></url>
@@ -1144,6 +1235,7 @@
   <url><loc>https://dialadead.com/show/1969-07-04</loc></url>
   <url><loc>https://dialadead.com/show/1969-07-05</loc></url>
   <url><loc>https://dialadead.com/show/1969-07-07</loc></url>
+  <url><loc>https://dialadead.com/show/1969-07-08</loc></url>
   <url><loc>https://dialadead.com/show/1969-07-11</loc></url>
   <url><loc>https://dialadead.com/show/1969-07-12</loc></url>
   <url><loc>https://dialadead.com/show/1969-08-02</loc></url>
@@ -1163,6 +1255,8 @@
   <url><loc>https://dialadead.com/show/1969-09-27</loc></url>
   <url><loc>https://dialadead.com/show/1969-09-29</loc></url>
   <url><loc>https://dialadead.com/show/1969-09-30</loc></url>
+  <url><loc>https://dialadead.com/show/1969-10-03</loc></url>
+  <url><loc>https://dialadead.com/show/1969-10-05</loc></url>
   <url><loc>https://dialadead.com/show/1969-10-24</loc></url>
   <url><loc>https://dialadead.com/show/1969-10-25</loc></url>
   <url><loc>https://dialadead.com/show/1969-10-26</loc></url>
@@ -1194,6 +1288,7 @@
   <url><loc>https://dialadead.com/show/1970-01-10</loc></url>
   <url><loc>https://dialadead.com/show/1970-01-16</loc></url>
   <url><loc>https://dialadead.com/show/1970-01-17</loc></url>
+  <url><loc>https://dialadead.com/show/1970-01-18</loc></url>
   <url><loc>https://dialadead.com/show/1970-01-23</loc></url>
   <url><loc>https://dialadead.com/show/1970-01-24</loc></url>
   <url><loc>https://dialadead.com/show/1970-01-30</loc></url>
@@ -1209,21 +1304,33 @@
   <url><loc>https://dialadead.com/show/1970-02-12</loc></url>
   <url><loc>https://dialadead.com/show/1970-02-13</loc></url>
   <url><loc>https://dialadead.com/show/1970-02-14</loc></url>
+  <url><loc>https://dialadead.com/show/1970-02-20</loc></url>
+  <url><loc>https://dialadead.com/show/1970-02-21</loc></url>
+  <url><loc>https://dialadead.com/show/1970-02-22</loc></url>
   <url><loc>https://dialadead.com/show/1970-02-23</loc></url>
   <url><loc>https://dialadead.com/show/1970-02-27</loc></url>
   <url><loc>https://dialadead.com/show/1970-02-28</loc></url>
   <url><loc>https://dialadead.com/show/1970-03-01</loc></url>
   <url><loc>https://dialadead.com/show/1970-03-07</loc></url>
   <url><loc>https://dialadead.com/show/1970-03-08</loc></url>
+  <url><loc>https://dialadead.com/show/1970-03-17</loc></url>
   <url><loc>https://dialadead.com/show/1970-03-20</loc></url>
   <url><loc>https://dialadead.com/show/1970-03-21</loc></url>
+  <url><loc>https://dialadead.com/show/1970-03-22</loc></url>
+  <url><loc>https://dialadead.com/show/1970-03-23</loc></url>
   <url><loc>https://dialadead.com/show/1970-03-24</loc></url>
   <url><loc>https://dialadead.com/show/1970-04-03</loc></url>
   <url><loc>https://dialadead.com/show/1970-04-09</loc></url>
+  <url><loc>https://dialadead.com/show/1970-04-10</loc></url>
   <url><loc>https://dialadead.com/show/1970-04-11</loc></url>
   <url><loc>https://dialadead.com/show/1970-04-12</loc></url>
   <url><loc>https://dialadead.com/show/1970-04-15</loc></url>
+  <url><loc>https://dialadead.com/show/1970-04-17</loc></url>
+  <url><loc>https://dialadead.com/show/1970-04-18</loc></url>
+  <url><loc>https://dialadead.com/show/1970-04-19</loc></url>
   <url><loc>https://dialadead.com/show/1970-04-24</loc></url>
+  <url><loc>https://dialadead.com/show/1970-04-25</loc></url>
+  <url><loc>https://dialadead.com/show/1970-04-26</loc></url>
   <url><loc>https://dialadead.com/show/1970-05-01</loc></url>
   <url><loc>https://dialadead.com/show/1970-05-02</loc></url>
   <url><loc>https://dialadead.com/show/1970-05-03</loc></url>
@@ -1231,6 +1338,7 @@
   <url><loc>https://dialadead.com/show/1970-05-07</loc></url>
   <url><loc>https://dialadead.com/show/1970-05-08</loc></url>
   <url><loc>https://dialadead.com/show/1970-05-09</loc></url>
+  <url><loc>https://dialadead.com/show/1970-05-10</loc></url>
   <url><loc>https://dialadead.com/show/1970-05-14</loc></url>
   <url><loc>https://dialadead.com/show/1970-05-15</loc></url>
   <url><loc>https://dialadead.com/show/1970-05-16</loc></url>
@@ -1239,29 +1347,43 @@
   <url><loc>https://dialadead.com/show/1970-06-05</loc></url>
   <url><loc>https://dialadead.com/show/1970-06-06</loc></url>
   <url><loc>https://dialadead.com/show/1970-06-07</loc></url>
+  <url><loc>https://dialadead.com/show/1970-06-12</loc></url>
   <url><loc>https://dialadead.com/show/1970-06-13</loc></url>
+  <url><loc>https://dialadead.com/show/1970-06-19</loc></url>
   <url><loc>https://dialadead.com/show/1970-06-21</loc></url>
   <url><loc>https://dialadead.com/show/1970-06-24</loc></url>
+  <url><loc>https://dialadead.com/show/1970-06-27</loc></url>
+  <url><loc>https://dialadead.com/show/1970-06-28</loc></url>
   <url><loc>https://dialadead.com/show/1970-07-01</loc></url>
+  <url><loc>https://dialadead.com/show/1970-07-04</loc></url>
+  <url><loc>https://dialadead.com/show/1970-07-08</loc></url>
+  <url><loc>https://dialadead.com/show/1970-07-09</loc></url>
   <url><loc>https://dialadead.com/show/1970-07-10</loc></url>
   <url><loc>https://dialadead.com/show/1970-07-11</loc></url>
   <url><loc>https://dialadead.com/show/1970-07-12</loc></url>
   <url><loc>https://dialadead.com/show/1970-07-14</loc></url>
   <url><loc>https://dialadead.com/show/1970-07-16</loc></url>
+  <url><loc>https://dialadead.com/show/1970-07-28</loc></url>
   <url><loc>https://dialadead.com/show/1970-07-30</loc></url>
   <url><loc>https://dialadead.com/show/1970-08-05</loc></url>
   <url><loc>https://dialadead.com/show/1970-08-17</loc></url>
   <url><loc>https://dialadead.com/show/1970-08-18</loc></url>
   <url><loc>https://dialadead.com/show/1970-08-19</loc></url>
+  <url><loc>https://dialadead.com/show/1970-08-23</loc></url>
   <url><loc>https://dialadead.com/show/1970-08-30</loc></url>
   <url><loc>https://dialadead.com/show/1970-09-17</loc></url>
   <url><loc>https://dialadead.com/show/1970-09-18</loc></url>
   <url><loc>https://dialadead.com/show/1970-09-19</loc></url>
   <url><loc>https://dialadead.com/show/1970-09-20</loc></url>
+  <url><loc>https://dialadead.com/show/1970-09-25</loc></url>
+  <url><loc>https://dialadead.com/show/1970-09-26</loc></url>
   <url><loc>https://dialadead.com/show/1970-10-04</loc></url>
+  <url><loc>https://dialadead.com/show/1970-10-05</loc></url>
   <url><loc>https://dialadead.com/show/1970-10-10</loc></url>
   <url><loc>https://dialadead.com/show/1970-10-11</loc></url>
+  <url><loc>https://dialadead.com/show/1970-10-16</loc></url>
   <url><loc>https://dialadead.com/show/1970-10-17</loc></url>
+  <url><loc>https://dialadead.com/show/1970-10-18</loc></url>
   <url><loc>https://dialadead.com/show/1970-10-23</loc></url>
   <url><loc>https://dialadead.com/show/1970-10-24</loc></url>
   <url><loc>https://dialadead.com/show/1970-10-30</loc></url>
@@ -1274,13 +1396,18 @@
   <url><loc>https://dialadead.com/show/1970-11-10</loc></url>
   <url><loc>https://dialadead.com/show/1970-11-11</loc></url>
   <url><loc>https://dialadead.com/show/1970-11-12</loc></url>
+  <url><loc>https://dialadead.com/show/1970-11-13</loc></url>
+  <url><loc>https://dialadead.com/show/1970-11-14</loc></url>
   <url><loc>https://dialadead.com/show/1970-11-16</loc></url>
   <url><loc>https://dialadead.com/show/1970-11-20</loc></url>
   <url><loc>https://dialadead.com/show/1970-11-21</loc></url>
+  <url><loc>https://dialadead.com/show/1970-11-22</loc></url>
   <url><loc>https://dialadead.com/show/1970-11-23</loc></url>
+  <url><loc>https://dialadead.com/show/1970-11-27</loc></url>
   <url><loc>https://dialadead.com/show/1970-11-29</loc></url>
   <url><loc>https://dialadead.com/show/1970-12-12</loc></url>
   <url><loc>https://dialadead.com/show/1970-12-17</loc></url>
+  <url><loc>https://dialadead.com/show/1970-12-22</loc></url>
   <url><loc>https://dialadead.com/show/1970-12-23</loc></url>
   <url><loc>https://dialadead.com/show/1970-12-26</loc></url>
   <url><loc>https://dialadead.com/show/1970-12-27</loc></url>
@@ -1296,7 +1423,9 @@
   <url><loc>https://dialadead.com/show/1971-02-23</loc></url>
   <url><loc>https://dialadead.com/show/1971-02-24</loc></url>
   <url><loc>https://dialadead.com/show/1971-03-03</loc></url>
+  <url><loc>https://dialadead.com/show/1971-03-13</loc></url>
   <url><loc>https://dialadead.com/show/1971-03-14</loc></url>
+  <url><loc>https://dialadead.com/show/1971-03-17</loc></url>
   <url><loc>https://dialadead.com/show/1971-03-18</loc></url>
   <url><loc>https://dialadead.com/show/1971-03-20</loc></url>
   <url><loc>https://dialadead.com/show/1971-03-21</loc></url>
@@ -1329,10 +1458,12 @@
   <url><loc>https://dialadead.com/show/1971-08-04</loc></url>
   <url><loc>https://dialadead.com/show/1971-08-05</loc></url>
   <url><loc>https://dialadead.com/show/1971-08-06</loc></url>
+  <url><loc>https://dialadead.com/show/1971-08-07</loc></url>
   <url><loc>https://dialadead.com/show/1971-08-14</loc></url>
   <url><loc>https://dialadead.com/show/1971-08-15</loc></url>
   <url><loc>https://dialadead.com/show/1971-08-21</loc></url>
   <url><loc>https://dialadead.com/show/1971-08-23</loc></url>
+  <url><loc>https://dialadead.com/show/1971-08-24</loc></url>
   <url><loc>https://dialadead.com/show/1971-08-26</loc></url>
   <url><loc>https://dialadead.com/show/1971-09-28</loc></url>
   <url><loc>https://dialadead.com/show/1971-09-30</loc></url>
@@ -1759,6 +1890,7 @@
   <url><loc>https://dialadead.com/show/1978-10-21</loc></url>
   <url><loc>https://dialadead.com/show/1978-10-22</loc></url>
   <url><loc>https://dialadead.com/show/1978-11-08</loc></url>
+  <url><loc>https://dialadead.com/show/1978-11-11</loc></url>
   <url><loc>https://dialadead.com/show/1978-11-13</loc></url>
   <url><loc>https://dialadead.com/show/1978-11-14</loc></url>
   <url><loc>https://dialadead.com/show/1978-11-16</loc></url>

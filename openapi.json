@@ -58,7 +58,7 @@
     },
     "/api/setlist": {
       "get": {
-        "summary": "One concert: tracks in the order played, lengths and MP3 stream links",
+        "summary": "One concert: the setlist set by set, plus tracks, lengths and MP3 stream links where there is a recording",
         "operationId": "getSetlist",
         "parameters": [
           {

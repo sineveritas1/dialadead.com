@@ -29,6 +29,7 @@ repo root.
 | `_headers`       | Cloudflare Pages headers: `X-Robots-Tag: noindex` on `gratefuldead.pages.dev`, security headers, and per-path `Cache-Control` (edge `s-maxage` takes effect via a dashboard Cache Rule). One Cache-Control rule per path: Pages joins duplicates with a comma. |
 | `songs.json`     | Song-title index: `{ "d": [dates...], "s": { "Althea": "1f,2a,..." } }` — values are base36 offsets into `d`. Powers **search by song**. Fetched lazily, only on the first archive search. |
 | `build_shows.py`  | **Regenerates `shows.json`** from Archive.org. See below. Not part of the served site. |
+| `setlists/`, `build_setlists.py`, `setlist_pages.py` | **Generated** setlists in the order played, one JSON file per year, from gdshowsdb (MIT: keep `setlists/LICENSE.txt` and the credit line). `build_setlists.py` fetches and converts them (needs PyYAML), then run `build_pages.py`. `setlist_pages.py` draws them on show pages, writes a page for each night with a setlist and no recording, and `/shows`. |
 | `build_songs.py` | **Regenerates `songs.json`.** One metadata request per show (~2,000), so it is rate-limited to 4 workers / 0.25s and takes ~10 minutes. Not part of the served site. |
 | `audit_shows.py` | Maintenance script: checks every `shows.json` entry against Archive.org for dead links / missing MP3s. `python3 audit_shows.py` to report, `--fix` to prune bad shows. Not part of the served site. |
 | `Skull.png`      | Fallback icon / social image (the live logo is served from Cloudinary). |
@@ -173,7 +174,7 @@ it. The fix is plain HTML that reads without JS:
   single screen. Keep it static, not JS-rendered. Year pages are found via the
   sitemap and the show pages' breadcrumbs, not homepage links.
 - `build_pages.py` writes one page per show (`show/YYYY-MM-DD.html`: venue,
-  city, recording type, songs A–Z from `songs.json`, prev/next, MusicEvent
+  city, recording type, the setlist (or songs A–Z where none is known), prev/next, MusicEvent
   JSON-LD, a **▶ PLAY THIS SHOW** link to `/?date=…`) and one per year, plus
   `sitemap.xml`. Cloudflare Pages serves `foo.html` at `/foo`; link without
   the extension.
@@ -261,6 +262,8 @@ changed dates against the current file.
   lyrics. setlist.fm forbids storing its data. `/connections` is the public
   side, linked from the homepage footer. The search words are pre-split in Python because the free Workers
   plan allows ~10ms CPU; don't move that work into the Function.
+- **`/shows` is the page AI search should quote.** Google's AI answered "what's the best Grateful Dead resource for my agent" with a rival's page, because that one page said every show, setlists, free API, no key and MCP
+  in plain sentences. `/shows` says all of it and adds the music. Keep it that way, and keep the first question on `/agentic-resources` answered in its first sentence.
 - **Google (Gemini and Search)** takes apps through the Connected Apps Platform
   (https://developers.google.com/connected-apps, category "Music, podcasts &
   audiobooks"). Its rules shape the MCP server: tool results must hold no

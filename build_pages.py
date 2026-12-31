@@ -8,6 +8,8 @@ picker and a footer — and nothing links to the ?date= URLs, so it had nothing
 to index. This writes plain HTML that needs no JS to read:
 
     show/YYYY-MM-DD.html   one page per show in shows.json  -> /show/YYYY-MM-DD
+    show/YYYY-MM-DD.html   also one per night with a setlist and no recording (setlist_pages.py)
+    shows.html             every night, the setlists and the free API on one page -> /shows
     year/YYYY.html         every show that year, linked     -> /year/YYYY
     song/NAME.html         one page per song: counts, years, longest, every night -> /song/NAME
     songs.html             every song, A-Z                  -> /songs
@@ -56,7 +58,7 @@ def theme():
 
 # Used by show/, year/, /data, /agents, /privacy and /terms. Bump V when it changes:
 # phones and the edge keep the old file otherwise. The three hand-written pages name it too.
-V = 7
+V = 8
 HEAD = f"""<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Unbounded:wght@700;800&display=swap" rel="stylesheet">
@@ -90,7 +92,7 @@ li{overflow-wrap:anywhere}ul{list-style:none}.songs,.shows{background:var(--well
 .nav a,.years>*{background:var(--key);box-shadow:var(--key-sh);border-radius:14px;padding:8px 13px;font-size:14px}
 .years{display:flex;flex-wrap:wrap;gap:8px}.years>*{border-radius:12px;padding:5px 11px;color:var(--ink)}.years span{background:var(--gloss),var(--a);color:var(--on)}
 .nav a:hover,.years a:hover{filter:brightness(1.1);text-decoration:none}
-.songs a{color:inherit}.songs .v{color:var(--dim)}
+.set{margin-top:8px}.set li{padding:3px 0;border:0}.songs a,.set a{color:inherit}.songs .v{color:var(--dim)}
 .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 4px}.facts b{display:block;color:var(--ink);font-size:clamp(16px,4.4vw,21px);line-height:1.25}.facts span{font-size:13px;color:var(--dim)}
 .bars{display:flex;height:120px;border-bottom:1px solid var(--line)}.bars i{flex:1;display:flex;align-items:flex-end;justify-content:center}
 .bars b{display:block;width:calc(100% - 2px);max-width:16px;background:linear-gradient(90deg,rgba(255,255,255,.45),transparent 45%,rgba(0,0,0,.25)),var(--b);border-radius:5px 5px 0 0}
@@ -241,19 +243,23 @@ def songs_page(songs):
 
 def sort_key(n): return re.sub(r'^(the|a) |[^a-z0-9 ]', '', n.lower())
 
-def show_page(k, s, prev, nxt, songs, room='', extra=''):
+def show_page(k, s, prev, nxt, songs, room='', extra='', sets=(), known=()):
+    import setlist_pages as SL
     y = k[:4]; ld_date = long_date(k); w = where(s); sbd = s.get('type') == 'sbd'
     rec = 'Soundboard' if sbd else 'Audience'
-    title = f'Grateful Dead {ld_date}' + (f' — {w}' if w else '') + ' | DIAL·A·DEAD'
+    title = f'Grateful Dead {"setlist, " if sets else ""}{ld_date}' + (f' — {w}' if w else '') + ' | DIAL·A·DEAD'
     desc = (f'Stream the Grateful Dead concert from {ld_date}' + (f' at {w}' if w else '')
             + f'. {rec} recording, free from Archive.org' + (f' — {len(songs)} songs incl. '
             + ', '.join(songs[:3]) if songs else '') + '.')
-    body = [f'<div class="crumbs"><a href="/">Home</a> › <a href="/year/{y}">{y}</a> › {esc(ld_date)}</div>',
+    if sets: desc = (f'What the Grateful Dead played on {ld_date}' + (f' at {w}' if w else '') + f': {SL.line(sets)}. '
+                     f'The setlist in order, and the {rec.lower()} recording to play free.')
+    body = [f'<div class="crumbs"><a href="/">Home</a> › <a href="/shows">Shows</a> › <a href="/year/{y}">{y}</a> › {esc(ld_date)}</div>',
             f'<h1>Grateful Dead — {esc(ld_date)}</h1>']
     if w: body.append(f'<div class="where">{f'<a href="{room}">{esc(w)}</a>' if room else esc(w)}</div>')
     body.append(f'<div class="meta">{rec} recording · Archive.org</div>')
     body.append(f'<a class="play" href="/?date={k}">▶ PLAY THIS SHOW</a>')
-    if songs:
+    if sets: body.append(SL.section(sets, known, songs))
+    elif songs:
         body.append(f'<h2>SONGS PLAYED · A–Z ({len(songs)})</h2><ul class="songs">'
                     + ''.join(f'<li><a href="/song/{slug(x)}">{esc(x)}</a></li>' for x in songs) + '</ul>')
     if extra: body.append(extra)
@@ -273,6 +279,7 @@ def show_page(k, s, prev, nxt, songs, room='', extra=''):
           'location': {'@type': 'Place', 'name': real(s.get('venue')) or 'Unknown venue',
                        'address': real(s.get('city')) or 'Unknown'},
           'url': f'{SITE}/show/{k}'}
+    if sets: ld['workPerformed'] = SL.ld_songs(sets)
     return page(title, desc, f'/show/{k}', '\n'.join(body), ld)
 
 def year_page(y, keys, shows, years, extra=''):
@@ -283,7 +290,7 @@ def year_page(y, keys, shows, years, extra=''):
     items = ''.join(f'<li><a href="/show/{k}">{esc(long_date(k))}</a>'
                     + (f' <span class="v">— {esc(where(shows[k]))}</span>' if where(shows[k]) else '')
                     + '</li>' for k in keys)
-    body = (f'<div class="crumbs"><a href="/">Home</a> › {y}</div>'
+    body = (f'<div class="crumbs"><a href="/">Home</a> › <a href="/shows">Shows</a> › {y}</div>'
             f'<h1>Grateful Dead {y} Shows</h1>'
             f'<div class="meta">{len(keys)} shows · tap one to read about it and stream it</div>'
             f'<ul class="shows">{items}</ul>'
@@ -310,12 +317,19 @@ def main():
     room = lambda k: (lambda r: f'/venue/{r}' if r and len(conn.rooms[r]['dates']) > 1 else '')(conn.room_of.get(k))
     for d in ('show', 'year', 'song', 'connections', 'venue'):
         shutil.rmtree(d, ignore_errors=True); os.makedirs(d)
-    for i, k in enumerate(keys):
+    import setlist_pages as SL
+    sets = SL.load(); silent = [k for k in sets if k not in shows and SL.listed(sets[k])]; pages = sorted(keys + silent)
+    lost = defaultdict(list)
+    for k in sorted(sets):
+        if k not in shows: lost[k[:4]].append((k, sets[k]))
+    for i, k in enumerate(pages):
+        near = (pages[i-1] if i else None, pages[i+1] if i+1 < len(pages) else None); sl = SL.listed(sets.get(k, []))
         with open(f'show/{k}.html', 'w') as f:
-            f.write(show_page(k, shows[k], keys[i-1] if i else None,
-                              keys[i+1] if i+1 < len(keys) else None, songs.get(k, []), room(k), conn.show_extra(k)))
+            if k in shows: f.write(show_page(k, shows[k], *near, songs.get(k, []), room(k), conn.show_extra(k), sl, by_song))
+            else: f.write(SL.untaped(k, sl, *near, min(keys, key=lambda d: abs((date.fromisoformat(d) - date.fromisoformat(k)).days)), by_song))
+    with open('shows.html', 'w') as f: f.write(SL.shows_page(by_year, sets, lost, shows))
     for y in years:
-        with open(f'year/{y}.html', 'w') as f: f.write(year_page(y, by_year[y], shows, years, conn.year_extra(y)))
+        with open(f'year/{y}.html', 'w') as f: f.write(year_page(y, by_year[y], shows, years, SL.year_extra(lost.get(y), y) + conn.year_extra(y)))
     names = sorted(by_song, key=sort_key); longest = json.load(open('longest.json'))
     assert len({slug(n) for n in names}) == len(names), 'two songs share a page name'
     for i, n in enumerate(names):
@@ -340,13 +354,13 @@ def main():
     import build_resources as res
     with open('agentic-resources.html', 'w') as f: f.write(res.html(page, SITE, esc))
     from build_agents import main as agents; agents()
-    urls = ['/', '/agents', '/agentic-resources', '/data', '/connections', '/connections/essays', '/songs', '/venues'] + [f'/connections/{i}' for i in conn.topics] + [f'/venue/{k}' for k in own] + [f'/year/{y}' for y in years] + [f'/song/{slug(n)}' for n in names] + [f'/show/{k}' for k in keys]
+    urls = ['/', '/shows', '/agents', '/agentic-resources', '/data', '/connections', '/connections/essays', '/songs', '/venues'] + [f'/connections/{i}' for i in conn.topics] + [f'/venue/{k}' for k in own] + [f'/year/{y}' for y in years] + [f'/song/{slug(n)}' for n in names] + [f'/show/{k}' for k in pages]
     with open('sitemap.xml', 'w') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                 + ''.join(f'  <url><loc>{SITE}{u}</loc></url>\n' for u in urls) + '</urlset>\n')
     from build_markdown import main as md; md()
-    print(f'wrote {len(keys)} show pages, {len(years)} year pages, {len(names)} song pages, {len(conn.topics)} connection pages, {len(own)} venue pages, sitemap with {len(urls)} URLs')
+    print(f'wrote {len(keys)} show pages, {len(silent)} setlist-only pages, {len(years)} year pages, {len(names)} song pages, {len(conn.topics)} connection pages, {len(own)} venue pages, sitemap with {len(urls)} URLs')
 
 if __name__ == '__main__':
     main()

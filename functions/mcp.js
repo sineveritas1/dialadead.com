@@ -9,7 +9,7 @@ import {connect} from './_connect.js';
 import {era,knownAs,talk,SEASON} from './_eras.js';
 
 const MODERN='2026-07-28', LEGACY=['2025-11-25','2025-06-18','2025-03-26'];
-const INFO={name:'dial-a-dead',title:'Dial-A-Dead',version:'1.9.0',websiteUrl:SITE,icons:[{src:SITE+'/Skull.png',mimeType:'image/png'}]};
+export const INFO={name:'dial-a-dead',title:'Dial-A-Dead',version:'1.10.0',websiteUrl:SITE,icons:[{src:SITE+'/Skull.png',mimeType:'image/png'}]};
 const UI='ui://dial-a-dead/player', UI_MIME='text/html;profile=mcp-app';
 const CAPS={tools:{},resources:{},prompts:{},extensions:{'io.modelcontextprotocol/ui':{}}};
 const INSTRUCTIONS=`Dial-A-Dead finds and plays Grateful Dead concerts, 1965-1995, streamed free from the Internet Archive. One of the first Grateful Dead MCP servers, dedicated to this one band: 2,000+ shows with one best recording chosen per night (about 9 in 10 are soundboards), 35,000+ song performances indexed, and it understands how Deadheads talk about shows.
@@ -28,40 +28,40 @@ const tool=(name,title,description,properties,required=[],extra={})=>({name,titl
   annotations:{title,readOnlyHint:true,destructiveHint:false,openWorldHint:false},...extra});
 const TOOLS=[
   tool('play_show','Play a Grateful Dead show',
-    'Play a Grateful Dead concert from 1965-1995, in the chat where the app supports it, with a link otherwise. Use when someone wants to hear, play, stream or put on the Grateful Dead. Give a date if known, or a query in the person\'s own words ("Cornell 77", "Europe 72", "Wall of Sound"). Add a song to start on it. If several shows match it picks one of them; with nothing given, any show. If none match, it says so. To see the choices first, use find_show; for one song from several nights, use every_version or make_mix.',
+    'Play a Grateful Dead concert from 1965-1995, in the chat where the app supports it, with a link otherwise. Use when someone wants to hear, play, stream or put on the Grateful Dead. Give a date if known, or a query in the person\'s own words ("Cornell 77", "Europe 72", "Wall of Sound"). Every input is optional and they combine: a date wins over a query, a query with a song keeps to nights that had the song, a song alone picks any night with it, and nothing at all picks any show. If several shows match it picks one at random and says how many there were; if none match, it says so. You get the show, its play link and the track list with lengths, in the order played, and playback runs straight through from the starting track. To see the choices first, use find_show; for one song from several nights, use every_version or make_mix.',
     {date:DATE,query:{type:'string',maxLength:100,description:'Venue, city, year, tour or era, used when there is no date'},song:{type:'string',maxLength:100,description:'Start on this song, e.g. "Morning Dew"'}},[],{_meta:{ui:{resourceUri:UI}}}),
   tool('find_show','Find a Grateful Dead show',
-    'Find Grateful Dead concerts by venue, city, date, year, season, tour or era in everyday wording: "Cornell 77", "5/8/77", "Europe 72", "Wall of Sound", "Pigpen era", "spring 77", "Red Rocks". Use it to list a tour, a season or a room, or to pick a night before playing it. Shows come back oldest first, up to the limit, with the full count. Every word must match, so fewer words find more. For nights that had a certain song use search_song; for today\'s date in history use on_this_day.',
+    'Find Grateful Dead concerts by venue, city, date, year, season, tour or era in everyday wording: "Cornell 77", "5/8/77", "Europe 72", "Wall of Sound", "Pigpen era", "spring 77", "Red Rocks". Use it to list a tour, a season or a room, or to pick a night before playing it. Shows come back oldest first, up to the limit, with the full count. The query can mix a place with a time ("Boston 1974"), years can be short ("77"), and dates read month first. Every word must match, so fewer words find more; no match gives a count of 0, not an error. With recording set, "soundboard" also takes in matrix tapes, which blend both kinds. For nights that had a certain song use search_song; for today\'s date in history use on_this_day.',
     {query:{type:'string',maxLength:100,description:'Venue, city, date, year, season, tour or era, e.g. "Winterland 1974"'},recording:{type:'string',enum:['soundboard','audience'],description:'Only nights whose recommended recording is this kind. Leave out for both'},limit:LIMIT},['query']),
   tool('search_song','Find performances of a song',
-    'List the concerts where the Grateful Dead played a song, e.g. every "Dark Star" from 1972. Use it for a list to read: when, where and how often on tape. Shows come back oldest first, up to the limit, with the full count. A partial title gets the closest match, and other titles that fit are listed too. To play the versions in a row use every_version; to rank them by length use longest_versions; for a show by place or tour use find_show.',
+    'List the concerts where the Grateful Dead played a song, e.g. every "Dark Star" from 1972. Use it for a list to read: when, where and how often on tape. Shows come back oldest first, up to the limit, with the full count. Part of a title is enough: "dew" finds "Morning Dew". When several titles fit, the one played most is used and the others are named. Add a year to keep to that year; no match gives a count of 0, not an error. To play the versions in a row use every_version; to rank them by length use longest_versions; for a show by place or tour use find_show.',
     {song:SONG,year:YEAR,limit:LIMIT},['song']),
   tool('on_this_day','Grateful Dead on this day',
-    'Grateful Dead concerts played on a given month and day, across all years. Pass the person\'s local date if you know it; the default is today in UTC. Use it for anniversaries and birthdays without a year; for one exact date use find_show.',
+    'Grateful Dead concerts played on a given month and day, across all years. Give month_day as two digits each, so May 8 is "05-08"; pass the person\'s local date if you know it, because the default is today in UTC. Shows come back oldest first with the full count, all of them up to 50, and a day with none gives a count of 0. Use it for anniversaries and birthdays without a year; for one exact date use find_show.',
     {month_day:{type:'string',pattern:'^\\d{2}-\\d{2}$',description:'MM-DD'}}),
-  tool('random_show','Random Grateful Dead show','Pick a random Grateful Dead concert, optionally from one year. Use it when someone wants a surprise and has nothing in mind. Each call can give a different show. It returns the show and its play link; to put a random show straight on, use play_show with nothing given.',{year:YEAR}),
+  tool('random_show','Random Grateful Dead show','Pick a random Grateful Dead concert, optionally from one year. Use it when someone wants a surprise and has nothing in mind. Each call can give a different show. Every night in the index is equally likely; a year narrows the draw to its shows, and a year outside 1965-1995 gets an error that says the range. It returns one show with its venue, kind of recording and play link; to put a random show straight on, use play_show with nothing given.',{year:YEAR}),
   tool('get_setlist','Get a setlist with audio links',
-    'Track list of one Grateful Dead concert in the order played, with track lengths and a direct MP3 stream link for each track, plus the setlist set by set (first set, second set, encore) where it is known. Use it to answer what was played, or to get one track\'s own link; to put the show on, use play_show. It needs an exact date, so find one with find_show first. A night with no recording gets its setlist alone if one is known, otherwise the nearest dates that have a recording. If the Internet Archive does not answer, there are no track links, and a notice says so.',{date:DATE},['date']),
+    'Track list of one Grateful Dead concert in the order played, with track lengths and a direct MP3 stream link for each track, plus the setlist set by set (first set, second set, encore) where it is known. Use it to answer what was played, or to get one track\'s own link; to put the show on, use play_show. The date must be exact and is the night of the show, so 5/8/77 is "1977-05-08"; find it with find_show if you only have a place or tour. With no recording you get the setlist alone if known, otherwise the nearest recorded dates. If the Internet Archive does not answer, a notice says the track links are missing.',{date:DATE},['date']),
   tool('make_mix','Make a mix of songs from different shows',
-    'Put songs from different Grateful Dead concerts into one playlist that plays straight through, in the chat where the app supports it, with one shareable link otherwise. Good for "best Dark Stars", one song through the years, or a dream setlist. Each entry is a song and the date it was played; leave out the date for any night. One entry plays a single track. Nothing is created or saved: the link itself holds the list. Songs not in the index on that date are left out and named. For every performance of one song use every_version; for the longest ones use longest_versions.',
+    'Put songs from different Grateful Dead concerts into one playlist that plays straight through, in the chat where the app supports it, with one shareable link otherwise. Good for "best Dark Stars", one song through the years, or a dream setlist. Each entry is a song and the date it was played, and entries play in the order you give them. Part of a title works. Leave out the date and it picks any night with that song, which can differ each time. One entry plays a single track. The name becomes the title people see on the player and the link. Nothing is created or saved: the link itself holds the list. Songs not in the index on that date are left out and named. For every performance of one song use every_version; for the longest ones use longest_versions.',
     {songs:{type:'array',minItems:1,maxItems:15,description:'Up to 15 songs, in playing order',items:{type:'object',properties:{song:{type:'string',maxLength:80,description:'Song title, e.g. "Morning Dew"'},date:DATE},required:['song'],additionalProperties:false}},name:{type:'string',maxLength:60,description:'Title for the mix, e.g. "Ten Longest Dark Stars"'}},['songs'],{_meta:{ui:{resourceUri:UI}}}),
   tool('every_version','Play every version of a song, in order',
-    'One playlist of every Grateful Dead performance of a song on tape, oldest first unless asked otherwise. Narrow it by dates or by era in everyday wording: "1970s", "Brent era", "Europe 72", "Wall of Sound". Example: every Sugar Magnolia Brent played on. The link plays them all; the in-chat player gets the first ten. Use it when someone wants to listen; for a list of nights to read use search_song, for the longest ones use longest_versions, and for a hand-picked set use make_mix.',
+    'One playlist of every Grateful Dead performance of a song on tape, oldest first unless asked otherwise. Narrow it with era in everyday wording ("1970s", "Brent era", "Europe 72"), or with from and to, which take a year or a full date and include both ends; given together, all of them apply. The link plays them all, or the first 25 when the era is a season or place; the in-chat player gets the first ten. If there is none in that time, it says so. Use it when someone wants to listen; for a list of nights to read use search_song, for the longest ones use longest_versions, and for a hand-picked set use make_mix.',
     {song:SONG,era:{type:'string',maxLength:60,description:'e.g. "Brent era", "1970s", "1977", "spring 77"'},
      from:{type:'string',pattern:'^\\d{4}(-\\d{2}-\\d{2})?$',description:'First year or date, inclusive'},to:{type:'string',pattern:'^\\d{4}(-\\d{2}-\\d{2})?$',description:'Last year or date, inclusive'},
      order:{type:'string',enum:['oldest','newest','random'],default:'oldest',description:'Playing order'}},['song'],{_meta:{ui:{resourceUri:UI}}}),
   tool('longest_versions','Longest versions of a song',
-    'The longest Grateful Dead performances on tape, for one song or across all songs, with lengths, dates and one link that plays them in a row. Counts tracks that hold a single song on the recommended recording of each night. Use it for "longest" or "biggest jam" questions; for every performance use every_version.',
+    'The longest Grateful Dead performances on tape, for one song or across all songs, with lengths, dates and one link that plays them in a row. Name a song, or part of its title, to rank that song alone; leave it out to rank every song together, where one song can appear more than once. Results run longest first, ten at most. Counts tracks that hold a single song on the recommended recording of each night, so times are track lengths and can include tuning. The ranking is worked out ahead of time, so the same question gets the same answer. A song with no lengths gets an error that says so. Use it for "longest" or "biggest jam" questions; for every performance use every_version.',
     {song:{type:'string',maxLength:100,description:'Leave out for the longest of any song'},limit:{type:'integer',minimum:1,maximum:10,default:10,description:'How many to rank, longest first'}}),
   tool('dead_history','Grateful Dead history',
-    'Answer questions about the Grateful Dead beyond the music itself: band members, crew, songs and who wrote them, albums, venues, the Wall of Sound, Acid Tests, Deadheads, side projects. Returns passages from Wikipedia articles with sources, a page to read with every show linked, links to deeper essays, and shows to play when the topic is a song. For what two topics share use dead_connections; for dates and setlists use find_show or get_setlist.',
+    'Answer questions about the Grateful Dead beyond the music itself: people, songs and who wrote them, albums, venues, gear, culture. Ask in a full sentence to get the paragraphs that answer it, or give a bare name ("Pigpen") for an overview; one topic per call works best. Returns up to three passages from Wikipedia articles, best match first, with sources, a page to read, links to deeper essays, and how many shows had the song when the topic is one. With no match the list is empty and only reading links come back. For what two topics share use dead_connections; for dates and setlists use find_show or get_setlist.',
     {query:{type:'string',maxLength:200,description:'The question or topic, e.g. "How did the Wall of Sound work?", "Pigpen", "Dark Star"'}},['query']),
   tool('dead_connections','Dead Connections',
-    'Show how things in the Grateful Dead world tie together. Give one topic (a person, song, venue, record, band, event or concert date) to get the nights, related topics, songs and essays connected to it. Give a second one in "to" to get what they share, e.g. every night "Dark Star" was played at "Winterland", or the nights Pigpen was in the band at the Fillmore East. With one topic, the nights listed are the ones its story names, where it has a story, plus the full count; for every night at a room use find_show, and for every night of a song use search_song. For the story itself use dead_history.',
+    'Show how things in the Grateful Dead world tie together. Give one topic (a person, song, venue, record, band, event or concert date) to get the nights, related topics, songs and essays connected to it. Give a second one in "to" to get what they share, e.g. every night "Dark Star" was played at "Winterland", or the nights Pigpen was in the band at the Fillmore East. Nights come back oldest first, up to the limit, which does not change the full count; a name it does not know gets an error that says which one. With one topic, the nights listed are the ones its story names, where it has a story; for every night at a room use find_show, and for every night of a song use search_song. For the story itself use dead_history.',
     {topic:{type:'string',maxLength:100,description:'e.g. "Owsley Stanley", "Ripple", "Red Rocks", "Europe 72", "1977-05-08"'},to:{type:'string',maxLength:100,description:'A second topic, to find what the two share'},limit:LIMIT},['topic']),
   tool('listening_chart','What Deadheads are playing now',
-    'List the most-played Grateful Dead shows and songs on Dial-A-Dead over the last days, with the previous period for comparison. Anonymous totals. Use it for what is popular or trending with listeners now; it says nothing about how often the band played a song, which search_song answers. The two periods are the same length. A play is 30 seconds or more of listening.',
-    {days:{type:'integer',minimum:1,maximum:90,default:7,description:'How many days back to count. The same number of days before that is the comparison'}})
+    'List the most-played Grateful Dead shows and songs on Dial-A-Dead over the last days, with the previous period for comparison. Anonymous totals. Use it for what is popular or trending with listeners now; it says nothing about how often the band played a song, which search_song answers. Most played first, up to 25 shows and 25 songs, with ties in date or title order. Set days to 1 for today, 7 for a week or 30 for a month, counted back from today in UTC; a short window can come back empty. A play is 30 seconds or more of listening.',
+    {days:{type:'integer',minimum:1,maximum:90,default:7,description:'Days to count, ending today'}})
 ];
 
 // What each tool sends back as structuredContent. Only what is always true is "required": apps may reject a mismatch.
@@ -321,8 +321,18 @@ export async function call(name,a,{env,request,waitUntil}){
 // ── Protocol ──────────────────────────────────────────────────────────────────
 class Rpc extends Error{constructor(code,msg,status=200,data){super(msg);Object.assign(this,{code,status,data});}}
 const tally=({env,waitUntil},name,failed)=>{if(env.DB) waitUntil(bumpTool(env,name,failed).catch(e=>console.error('tally',e&&e.message)));};
-async function handle(m,ctx){
+async function handle(m,ctx,lean){
   const p=m.params||{};
+  if(lean) switch(m.method){                          // /mcp/lean: its own short list, nothing else to load
+    case 'server/discover': return {supportedVersions:[MODERN,...LEGACY],capabilities:{tools:{}},instructions:lean.instructions,ttlMs:3600000,cacheScope:'public'};
+    case 'initialize': return {protocolVersion:LEGACY.includes(p.protocolVersion)?p.protocolVersion:LEGACY[0],capabilities:{tools:{}},serverInfo:lean.info,instructions:lean.instructions};
+    case 'ping': return {};
+    case 'tools/list': return {tools:lean.tools,ttlMs:3600000,cacheScope:'public'};
+    case 'tools/call':
+      if(!lean.tools.some(t=>t.name===p.name)) throw new Rpc(-32602,'Unknown tool');
+      return lean.run(p.name,p.arguments&&typeof p.arguments==='object'?p.arguments:{},ctx);
+    default: throw new Rpc(-32601,'Method not found',404);
+  }
   switch(m.method){
     case 'server/discover': return {supportedVersions:[MODERN,...LEGACY],capabilities:CAPS,instructions:INSTRUCTIONS,ttlMs:3600000,cacheScope:'public'};
     case 'initialize': return {protocolVersion:LEGACY.includes(p.protocolVersion)?p.protocolVersion:LEGACY[0],capabilities:CAPS,serverInfo:INFO,instructions:INSTRUCTIONS};
@@ -364,11 +374,12 @@ function checkModern(m,h){
     if(got!==want[k]) throw new Rpc(-32020,`Header mismatch: ${k} is missing or does not match the request body`,400);
   }
 }
-export async function onRequest(ctx){
+export const onRequest=ctx=>serve(ctx);
+export async function serve(ctx,lean){
   const {request}=ctx;
   if(request.method==='OPTIONS') return new Response(null,{status:204,headers:CORS});
   // A person who opens the address in a browser gets the how-to page.
-  if(request.method==='GET'&&/text\/html/.test(request.headers.get('Accept')||'')) return Response.redirect(new URL('/agents',request.url),302);
+  if(request.method==='GET'&&/text\/html/.test(request.headers.get('Accept')||'')) return Response.redirect(new URL(lean?'/agents#lean':'/agents',request.url),302);
   if(request.method!=='POST') return json({error:`This is an MCP server: POST JSON-RPC here. How to connect: ${SITE}/agents`},405,{Allow:'POST, OPTIONS'});
   // Any Origin is fine: everything here is public and read-only, and there is no
   // login or cookie another site could borrow.
@@ -379,8 +390,8 @@ export async function onRequest(ctx){
   const modern=!!m.params?._meta?.['io.modelcontextprotocol/protocolVersion'];
   try{
     if(modern) checkModern(m,request.headers);
-    const r=await handle(m,ctx);
-    return json({jsonrpc:'2.0',id:m.id,result:modern?{resultType:'complete',...r,_meta:{'io.modelcontextprotocol/serverInfo':INFO}}:r});
+    const r=await handle(m,ctx,lean);
+    return json({jsonrpc:'2.0',id:m.id,result:modern?{resultType:'complete',...r,_meta:{'io.modelcontextprotocol/serverInfo':lean?lean.info:INFO}}:r});
   }catch(e){
     if(!(e instanceof Rpc)){console.error('mcp',e&&e.stack);e=new Rpc(-32603,'Internal error');}
     return json({jsonrpc:'2.0',id:m.id,error:{code:e.code,message:e.message,...(e.data?{data:e.data}:{})}},modern||e.status!==404?e.status:200);

@@ -73,6 +73,10 @@ Things an AI agent can use for you, and not only read about: tools it can call, 
 
 Yes. Connect Dial-A-Dead to your AI app and ask for a date, a place or a song. Apps that show players in the chat play it there. Others give you a link that starts the show.
 
+### Is there a lean MCP server for the Grateful Dead?
+
+Yes. Lean MCP at https://dialadead.com/mcp/lean takes under 500 tokens to connect. It has two tools that take plain words, play_dead and ask_dead, and gives short text answers with links. For the in-chat player and all 12 tools, use the main server at https://dialadead.com/mcp.
+
 ### Is there a Grateful Dead MCP server?
 
 Yes. Dial-A-Dead runs one at https://dialadead.com/mcp. MCP, the Model Context Protocol, is the common way AI apps connect to outside tools. Your app may call it a connector, a plugin, an integration or a custom app.

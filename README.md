@@ -33,6 +33,7 @@ person to the nights they played. Build a mix from different shows and share it 
 | | |
 |---|---|
 | **MCP server** | `https://dialadead.com/mcp`: finds and plays shows inside AI chats. [How to connect](https://dialadead.com/agents) |
+| **Lean MCP** | `https://dialadead.com/mcp/lean`: the same lookups in two tools, under 500 tokens to connect. [Details](https://dialadead.com/agents#lean) |
 | **A2A agent** | `https://dialadead.com/a2a`: other agents ask in plain words. [Agent card](https://dialadead.com/.well-known/agent-card.json) |
 | **Open API** | Shows, setlists, songs, history and connections as JSON. [openapi.json](https://dialadead.com/openapi.json) |
 | **For models that browse** | [llms.txt](https://dialadead.com/llms.txt), plus WebMCP tools in browsers that support it |

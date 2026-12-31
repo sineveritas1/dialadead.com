@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.sineveritas1/dial-a-dead-lean",
+  "title": "Dial-A-Dead Lean",
+  "description": "Lean MCP: Grateful Dead shows, setlists and history in two tools. Under 500 tokens to connect.",
+  "version": "1.10.0",
+  "websiteUrl": "https://dialadead.com/agents#lean",
+  "icons": [
+    {
+      "src": "https://dialadead.com/Skull.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dialadead.com/mcp/lean",
+      "supportedProtocolVersions": [
+        "2026-07-28",
+        "2025-11-25",
+        "2025-06-18",
+        "2025-03-26"
+      ]
+    }
+  ]
+}

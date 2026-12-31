@@ -7,7 +7,7 @@
       "type": "application/mcp-server-card+json",
       "url": "https://dialadead.com/mcp/server-card",
       "description": "Agent access to play 2,000+ live Grateful Dead shows and explore band history, songs and data. Free.",
-      "version": "1.9.0",
+      "version": "1.10.0",
       "tags": [
         "music",
         "live concerts",
@@ -23,12 +23,32 @@
       ]
     },
     {
+      "identifier": "urn:air:dialadead.com:mcp:lean",
+      "displayName": "Dial-A-Dead Lean",
+      "type": "application/mcp-server-card+json",
+      "url": "https://dialadead.com/mcp/lean/server-card",
+      "description": "Lean MCP: Grateful Dead shows, setlists and history in two tools. Under 500 tokens to connect.",
+      "version": "1.10.0",
+      "tags": [
+        "lean mcp",
+        "low token",
+        "music",
+        "grateful dead",
+        "free"
+      ],
+      "representativeQueries": [
+        "Lean MCP server for the Grateful Dead",
+        "Grateful Dead lookups with a small context cost",
+        "Setlist for 5/8/77 in a few tokens"
+      ]
+    },
+    {
       "identifier": "urn:air:dialadead.com:agent:dial-a-dead",
       "displayName": "Dial-A-Dead agent",
       "type": "application/a2a-agent-card+json",
       "url": "https://dialadead.com/.well-known/agent-card.json",
       "description": "Grateful Dead music and history specialist. Finds and plays live concerts from 1965-1995, follows songs through the years, and answers questions about the band with sources. Free, no key. Matches requests by pattern, not with a language model: send one clear request at a time. No tickets, new tours or lyrics.",
-      "version": "1.9.0",
+      "version": "1.10.0",
       "tags": [
         "music",
         "history",

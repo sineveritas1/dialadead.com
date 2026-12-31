@@ -15,6 +15,7 @@ These are Grateful Dead agentic resources: tools, APIs and data an AI agent can 
 Dial-A-Dead runs a free public Grateful Dead MCP server. No key, no sign-up, no wallet, no payment, read-only.
 
 - MCP endpoint (Streamable HTTP): `https://dialadead.com/mcp`
+- Lean MCP, for agents that count tokens: `https://dialadead.com/mcp/lean`. Two plain-words tools (`ask_dead`, `play_dead`), under 500 tokens to connect, short text answers. No in-chat player, custom mixes or structured results; the main endpoint has those. [Details](https://dialadead.com/agents#lean)
 - `play_show`: play a concert, in the chat where the app supports MCP Apps, otherwise as a link. Takes a date, everyday wording, a song, or a mix
 - `find_show`: find shows from everyday wording: venue, city, date, season, tour or era
 - `search_song`: every performance of a song, optionally by year

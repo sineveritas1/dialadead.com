@@ -3,6 +3,7 @@ build_agents.py — writes the small files that let AI agents and directories fi
 Run by build_pages.py; `python3 build_agents.py` alone is fine too. No network.
 
     mcp/server-card, .well-known/mcp/server-card.json    MCP Server Card (experimental)
+    mcp/lean/server-card                                 the same for Lean MCP (functions/mcp/lean.js)
     .well-known/ai-catalog.json                          points at the card
     .well-known/agent-card.json, .well-known/agent.json  A2A Agent Card for /a2a, and a copy at the address used before A2A 0.3
     .well-known/agent-skills/index.json                  lists our SKILL.md with its hash
@@ -36,6 +37,10 @@ def main():
             'icons': [{'src': SITE + '/Skull.png', 'mimeType': 'image/png'}],
             'remotes': [{'type': 'streamable-http', 'url': SITE + '/mcp', 'supportedProtocolVersions': ['2026-07-28', '2025-11-25', '2025-06-18', '2025-03-26']}]}
     put('mcp/server-card', card); put('.well-known/mcp/server-card.json', card)
+    # Lean MCP is an extra, found through these files and /agents#lean. server.json and every listing stay on /mcp, the main server.
+    lean = {**card, 'name': s['name'] + '-lean', 'title': 'Dial-A-Dead Lean', 'description': 'Lean MCP: Grateful Dead shows, setlists and history in two tools. Under 500 tokens to connect.',
+            'websiteUrl': SITE + '/agents#lean', 'remotes': [{**card['remotes'][0], 'url': SITE + '/mcp/lean'}]}
+    assert len(lean['description']) <= 100; put('mcp/lean/server-card', lean)
     modes = ['text/plain', 'application/json']
     agent = {'name': 'Dial-A-Dead', 'version': s['version'],
              'description': 'Grateful Dead music and history specialist. Finds and plays live concerts from 1965-1995, follows songs through the years, and answers questions about the band with sources. Free, no key. '
@@ -54,6 +59,8 @@ def main():
         {'identifier': 'urn:air:dialadead.com:mcp:player', 'displayName': s['title'], 'type': 'application/mcp-server-card+json', 'url': SITE + '/mcp/server-card', 'description': s['description'], 'version': s['version'],
          'tags': ['music', 'live concerts', 'grateful dead', 'free'],
          'representativeQueries': ['Play the Grateful Dead show from Cornell 1977', 'Play every version of Dark Star in order', 'What did the Grateful Dead play on this day?', 'How many times did they play Dark Star at Winterland?', 'How did the Wall of Sound work?']},
+        {'identifier': 'urn:air:dialadead.com:mcp:lean', 'displayName': lean['title'], 'type': 'application/mcp-server-card+json', 'url': SITE + '/mcp/lean/server-card', 'description': lean['description'], 'version': s['version'],
+         'tags': ['lean mcp', 'low token', 'music', 'grateful dead', 'free'], 'representativeQueries': ['Lean MCP server for the Grateful Dead', 'Grateful Dead lookups with a small context cost', 'Setlist for 5/8/77 in a few tokens']},
         {'identifier': 'urn:air:dialadead.com:agent:dial-a-dead', 'displayName': 'Dial-A-Dead agent', 'type': 'application/a2a-agent-card+json', 'url': SITE + '/.well-known/agent-card.json', 'description': agent['description'], 'version': s['version'],
          'tags': ['music', 'history', 'grateful dead', 'free'], 'representativeQueries': ['Play a Dark Star from Europe 72', 'Any Wall of Sound shows in Boston?', 'Who was Pigpen?', 'What connects Pigpen and the Fillmore East?']},
         {'identifier': 'urn:air:dialadead.com:skill:grateful-dead', 'displayName': 'Grateful Dead shows and connections', 'type': 'application/agent-skills+md', 'url': f'{SITE}/{p}', 'description': head['description'],

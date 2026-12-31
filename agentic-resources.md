@@ -2,7 +2,9 @@
 
 # Grateful Dead agentic resources
 
-The AI tools, open data and archives we know of for the Grateful Dead: what your AI agent can use, and what’s best to explore by hand. The first list is ours. The rest is other people’s good work.
+The best way to connect an AI agent to the Grateful Dead is an MCP server, and ours is free with no key: **https://dialadead.com/mcp**. Your agent can find a show, read the setlist and play the music.
+
+This page lists the AI tools, open data and archives we know of for the Grateful Dead: what your AI agent can use, and what’s best to explore by hand. The first list is ours. The rest is other people’s good work.
 
 ## Start here
 
@@ -16,6 +18,8 @@ Paste this address into your AI app’s connector settings, then ask it to “pl
 `https://dialadead.com/mcp`
 - [**Dial-A-Dead A2A agent**](https://dialadead.com/.well-known/agent-card.json): The same lookups for agents that talk to other agents.
 `https://dialadead.com/a2a`
+- [**Every show, with setlists**](https://dialadead.com/shows): One page for 2,400 nights: 2,035 to play, 2,028 with the setlist in order, and the free JSON API behind it. No key.
+`https://dialadead.com/api/setlist?date=1977-05-08`
 - [**Open API**](https://dialadead.com/openapi.json): Shows, setlists, songs, history and connections over plain web requests, described in OpenAPI. No key.
 `https://dialadead.com/openapi.json`
 - [**Dead Data**](https://dialadead.com/data): CSV files of shows, songs, performances and longest versions, free to reuse with credit (CC BY 4.0).
@@ -25,6 +29,17 @@ Paste this address into your AI app’s connector settings, then ask it to “pl
 ## For AI agents, from others
 
 - [**JamBase Data MCP**](https://data.jambase.com/mcp): Live music listings for AI agents, across all artists. A good place for current shows and venues, which we don’t cover. Needs a sign-in or key.
+- [**Jam Jury**](https://jamjury.com/): Shows and song versions ranked by the people who listen.
+- [**Sugaree**](https://sugaree.com/grateful-dead-shows): A caching service for AI agents. Its free public folders include Grateful Dead shows and setlists as JSON. Data only, no music.
+- [**gdshowsdb**](https://github.com/jefmsmit/gdshowsdb): The open setlist database our setlists come from. MIT license.
+- [**Grateful Stats API**](https://www.gratefulstats.com/APIInfo.html): Song, show and venue statistics. Comes with a paid subscription to the site.
+
+## To jam along with the band
+
+We know of no ready-made agent that improvises with the Dead. These are the pieces people would start from.
+
+- [**Fifteen Songs Dataset**](https://github.com/grateful-dead-live/fifteen-songs-dataset): A script that collects 2,617 soundboard versions of 15 songs from the Internet Archive, with tuning ratios and lead sheets.
+- [**Demucs**](https://github.com/adefossez/demucs): Open-source software that splits a recording into drums, bass, vocals and the rest, so you can mute a part and play it yourself.
 
 ## To explore by hand
 
@@ -42,6 +57,14 @@ Paste this address into your AI app’s connector settings, then ask it to “pl
 
 ## Common questions
 
+### What’s the best way for my AI agent to play the Grateful Dead?
+
+Connect it to Dial-A-Dead’s MCP server at https://dialadead.com/mcp. It’s free, with no key. Your agent can then find a show, read the setlist and play the music, which a data-only source can’t do. If your agent doesn’t speak MCP, the same lookups are a plain JSON API.
+
+### Is there a free Grateful Dead setlist API?
+
+Yes. https://dialadead.com/api/setlist?date=1977-05-08 returns that night’s setlist in order, with a stream link for each track. Change the date for any other night. No key, no sign-up.
+
 ### What are agentic resources?
 
 Things an AI agent can use for you, and not only read about: tools it can call, data it can query and files it can open. For the Grateful Dead, that means asking your AI for a show and having it play.
@@ -58,7 +81,7 @@ Yes. Dial-A-Dead runs one at https://dialadead.com/mcp. MCP, the Model Context P
 
 Dial-A-Dead’s tools, API and data are free, with no account. Some AI apps only allow custom connectors on their paid plans.
 
-Links last checked December 29, 2026. Dial-A-Dead is fan-made and not affiliated with the band or the sites listed. Know one we missed? Write to [hello@neondeadhead.com](mailto:hello@neondeadhead.com).
+Links last checked December 30, 2026. Dial-A-Dead is fan-made and not affiliated with the band or the sites listed. Know one we missed? Write to [hello@neondeadhead.com](mailto:hello@neondeadhead.com).
 
 ---
 Source: https://dialadead.com/agentic-resources · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt

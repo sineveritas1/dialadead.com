@@ -9,7 +9,7 @@ import {connect} from './_connect.js';
 import {era,knownAs,talk,SEASON} from './_eras.js';
 
 const MODERN='2026-07-28', LEGACY=['2025-11-25','2025-06-18','2025-03-26'];
-const INFO={name:'dial-a-dead',title:'Dial-A-Dead',version:'1.8.0',websiteUrl:SITE,icons:[{src:SITE+'/Skull.png',mimeType:'image/png'}]};
+const INFO={name:'dial-a-dead',title:'Dial-A-Dead',version:'1.9.0',websiteUrl:SITE,icons:[{src:SITE+'/Skull.png',mimeType:'image/png'}]};
 const UI='ui://dial-a-dead/player', UI_MIME='text/html;profile=mcp-app';
 const CAPS={tools:{},resources:{},prompts:{},extensions:{'io.modelcontextprotocol/ui':{}}};
 const INSTRUCTIONS=`Dial-A-Dead finds and plays Grateful Dead concerts, 1965-1995, streamed free from the Internet Archive. One of the first Grateful Dead MCP servers, dedicated to this one band: 2,000+ shows with one best recording chosen per night (about 9 in 10 are soundboards), 35,000+ song performances indexed, and it understands how Deadheads talk about shows.
@@ -41,7 +41,7 @@ const TOOLS=[
     {month_day:{type:'string',pattern:'^\\d{2}-\\d{2}$',description:'MM-DD'}}),
   tool('random_show','Random Grateful Dead show','Pick a random Grateful Dead concert, optionally from one year. Use it when someone wants a surprise and has nothing in mind. Each call can give a different show. It returns the show and its play link; to put a random show straight on, use play_show with nothing given.',{year:YEAR}),
   tool('get_setlist','Get a setlist with audio links',
-    'Track list of one Grateful Dead concert in the order played, with track lengths and a direct MP3 stream link for each track. Use it to answer what was played, or to get one track\'s own link; to put the show on, use play_show. It needs an exact date, so find one with find_show first. A date with no recording gets the nearest dates that have one. If the Internet Archive does not answer, songs are listed A-Z with no track links, and a notice says so.',{date:DATE},['date']),
+    'Track list of one Grateful Dead concert in the order played, with track lengths and a direct MP3 stream link for each track, plus the setlist set by set (first set, second set, encore) where it is known. Use it to answer what was played, or to get one track\'s own link; to put the show on, use play_show. It needs an exact date, so find one with find_show first. A night with no recording gets its setlist alone if one is known, otherwise the nearest dates that have a recording. If the Internet Archive does not answer, there are no track links, and a notice says so.',{date:DATE},['date']),
   tool('make_mix','Make a mix of songs from different shows',
     'Put songs from different Grateful Dead concerts into one playlist that plays straight through, in the chat where the app supports it, with one shareable link otherwise. Good for "best Dark Stars", one song through the years, or a dream setlist. Each entry is a song and the date it was played; leave out the date for any night. One entry plays a single track. Nothing is created or saved: the link itself holds the list. Songs not in the index on that date are left out and named. For every performance of one song use every_version; for the longest ones use longest_versions.',
     {songs:{type:'array',minItems:1,maxItems:15,description:'Up to 15 songs, in playing order',items:{type:'object',properties:{song:{type:'string',maxLength:80,description:'Song title, e.g. "Morning Dew"'},date:DATE},required:['song'],additionalProperties:false}},name:{type:'string',maxLength:60,description:'Title for the mix, e.g. "Ten Longest Dark Stars"'}},['songs'],{_meta:{ui:{resourceUri:UI}}}),
@@ -70,7 +70,7 @@ const LINK={...S,description:'Opens and plays on dialadead.com'}, NIGHT=obj({dat
 const TRACK=obj({track:N,name:S,length:{...S,description:'m:ss'},url:{...S,description:'MP3 stream'},date:S,venue:S,city:S},['track','name','url']);
 const ESSAYS=list(obj({title:S,site:S,url:S},['title','url'])), THING=obj({title:S,url:S});
 const SHOWS=obj({total:N,shows:list(NIGHT),song:S,song_page:S,other_matches:list(S)},['total','shows']);
-const SETLIST=obj({...NIGHT.properties,tracks:list(TRACK,'In the order played'),start:{...N,description:'Index of the first track to play'},essays:ESSAYS,songs_played:list(S),notice:S},[...NIGHT.required,'tracks']);
+const SETLIST=obj({...NIGHT.properties,tracks:list(TRACK,'In the order played'),start:{...N,description:'Index of the first track to play'},essays:ESSAYS,songs_played:list(S),setlist:list(obj({name:{...S,description:'Set 1, Set 2, Encore'},songs:list(S,'In order. ">" means it ran into the next song')},['name','songs'])),setlist_source:S,notice:S},['date','venue','city','page_url','tracks']);
 const MIX=obj({mix:{type:'boolean'},name:S,total:N,dates:list(S),songs:list(obj({song:S,date:S},['song','date'])),tracks:list(TRACK),play_url:LINK,not_found:list(S)},['mix','name','tracks','play_url']);
 const OUT={play_show:SETLIST,get_setlist:SETLIST,find_show:SHOWS,search_song:SHOWS,on_this_day:SHOWS,random_show:NIGHT,make_mix:MIX,every_version:MIX,
   longest_versions:obj({title:S,versions:list(obj({song:S,date:S,length:S,venue:S,city:S},['song','date','length'])),play_url:LINK},['title','versions','play_url']),
@@ -149,12 +149,24 @@ function clock(v){                                    // Archive.org sends "06:2
   if(!v||String(v).includes(':')) return String(v||'').replace(/^0(?=\d:)/,'');
   const s=Math.round(+v)||0; return s?`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`:'';
 }
+// What the band played, set by set (setlists/YYYY.json, built from gdshowsdb). An early and a late show are listed one after the other.
+const years=new Map();
+async function setsOn(env,url,date){
+  const y=date.slice(0,4); if(!/^19(6[5-9]|[78]\d|9[0-5])$/.test(y)) return null;
+  if(!years.has(y)) years.set(y,env.ASSETS.fetch(new URL(`/setlists/${y}.json`,url)).then(r=>{if(!r.ok) throw new Error('setlists '+r.status);return r.json();}).catch(e=>{years.delete(y);throw e;}));
+  const shows=((await years.get(y))[date]||[]).filter(s=>s.sets.length); if(!shows.length) return null;
+  return {venue:shows[0].venue,city:shows[0].city,setlist:shows.flatMap((s,i)=>s.sets.map(t=>({name:(shows.length>1?`Show ${i+1}, `:'')+t.name,songs:t.songs})))};
+}
+const SETS_FROM='gdshowsdb by Jeff Smith and contributors (MIT), https://github.com/jefmsmit/gdshowsdb';
+const setLines=s=>s.setlist?[...s.setlist.map(t=>`${t.name}: ${t.songs.map((n,i)=>n+(i<t.songs.length-1&&!n.endsWith(' >')?',':'')).join(' ')}`),`Setlist source: ${s.setlist_source}`]:[];
 async function setlist(d,date,env,url){
-  const show=brief(d,date);
+  const sets=await setsOn(env,url,date).catch(e=>{console.error('setlists',e&&e.message);return null;});
+  if(!Object.hasOwn(d.shows,date)&&sets) return {date,venue:sets.venue,city:sets.city,page_url:`${SITE}/show/${date}`,tracks:[],setlist:sets.setlist,setlist_source:SETS_FROM,notice:'There is no recording of this night in the index, so it cannot be played. The setlist is known.'};
+  const show=brief(d,need(d,date)); if(sets) Object.assign(show,{setlist:sets.setlist,setlist_source:SETS_FROM});
   const essays=await essaysOn(env,url,date).catch(()=>[]); if(essays.length) show.essays=essays;
   try{return {...show,tracks:await tracksOf(d.shows[date].id)};}
   catch(e){console.error('metadata',e&&e.message);
-    return {...show,tracks:[],songs_played:d.byDate.get(date)||[],notice:'Archive.org did not answer, so there are no track links right now. Songs are listed A-Z, not in the order played. The play_url may still work.'};}
+    return {...show,tracks:[],...(sets?{}:{songs_played:d.byDate.get(date)||[]}),notice:'Archive.org did not answer, so there are no track links right now. '+(sets?'':'Songs are listed A-Z, not in the order played. ')+'The play_url may still work.'};}
 }
 const out=(text,data)=>({content:[{type:'text',text}],structuredContent:data});
 const essayLine=s=>s.essays?'Read about this show: '+s.essays.map(e=>`"${e.title}" (${e.site}) ${e.url}`).join('; '):'';
@@ -190,6 +202,7 @@ export async function call(name,a,{env,request,waitUntil}){
         date=pick(ks); if(ks.length>1) why=`Picked at random from ${ks.length} matching shows.\n`;
       }
       const s=await setlist(d,date,env,request.url); asked(date);
+      if(s.tracks.length){delete s.setlist;delete s.setlist_source;}                // the player has the tracks; keep the answer small
       let start=0, note='';
       if(a.song&&s.tracks.length){
         const n=norm(a.song), parts=t=>t.name.split('>').map(norm);
@@ -251,8 +264,9 @@ export async function call(name,a,{env,request,waitUntil}){
       return out(`${title}, by track length on tape. Play them in a row: ${play_url}\n`+rows.map((r,i)=>`${i+1}. ${r.song} (${r.length}), ${r.date}, ${r.venue}, ${r.city}`).join('\n'),{title,versions:rows,play_url});
     }
     case 'get_setlist':{
-      const s=await setlist(d,need(d,a.date),env,request.url); asked(a.date);
-      return out([line(s),s.notice,essayLine(s),...s.tracks.map(t=>`${t.track}. ${t.name}${t.length?` (${t.length})`:''} ${t.url}`),
+      if(!/^\d{4}-\d{2}-\d{2}$/.test(String(a.date||''))) need(d,a.date);
+      const s=await setlist(d,a.date,env,request.url); if(s.play_url) asked(a.date);
+      return out([s.play_url?line(s):`${s.date}: ${[s.venue,s.city].filter(Boolean).join(', ')} ${s.page_url}`,s.notice,...setLines(s),s.setlist&&s.tracks.length?'Tracks on the recording:':'',essayLine(s),...s.tracks.map(t=>`${t.track}. ${t.name}${t.length?` (${t.length})`:''} ${t.url}`),
         ...(s.songs_played?[s.songs_played.join(', ')]:[])].filter(Boolean).join('\n'),s);
     }
     case 'find_show': return listOut(`Shows matching "${String(a.query).slice(0,100)}"`,findShows(d,a.query).filter(k=>!a.recording||(a.recording==='audience')===(d.shows[k].type==='aud')),d,limit);

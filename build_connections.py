@@ -362,7 +362,7 @@ class Connections:
                 f'<p>Band history, AI connectors and data products. See how the people, songs, rooms and records tie together. Any date we have a tape for is a link you can play.</p>',
                 hotline.card(),
                 '<input id="q" type="search" placeholder="Find a person, song, room or record" aria-label="Search Dead Connections" autocomplete="off"><ul class="shows" id="r" hidden></ul>',
-                f'<div class="tiles"><a href="#history"><b>Band History</b><span>Thirty years, seven eras</span></a><a href="/agents"><b>AI Connectors</b><span>Connect your AI, free</span></a><a href="/data"><b>Data Products</b><span>Counts, gaps, downloads</span></a><a href="/songs"><b>Songs</b><span>{len(self.songs)} songs, {n_song} with their story</span></a><a href="/venues"><b>Venues</b><span>{len(self.rooms)} rooms, every night</span></a>'
+                f'<div class="tiles"><a href="#history"><b>Band History</b><span>Thirty years, seven eras</span></a><a href="/agents"><b>AI Connectors</b><span>Connect your AI, free</span></a><a href="/data"><b>Data Products</b><span>Counts, gaps, downloads</span></a><a href="/shows"><b>Shows</b><span>Every night, with setlists</span></a><a href="/songs"><b>Songs</b><span>{len(self.songs)} songs, {n_song} with their story</span></a><a href="/venues"><b>Venues</b><span>{len(self.rooms)} rooms, every night</span></a>'
                 f'<a href="/connections/essays"><b>Essays</b><span>{len(self.essays):,} articles to read</span></a></div>',
                 self.chips([i for i in START if i in self.art], 'START HERE'), '<h2 id="history">BAND HISTORY</h2>']
         for yrs, name, a, b, text, ids in ERAS:

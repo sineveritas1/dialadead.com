@@ -18,7 +18,7 @@ Dial-A-Dead runs a free public Grateful Dead MCP server. No key, no sign-up, no 
 - `play_show`: play a concert, in the chat where the app supports MCP Apps, otherwise as a link. Takes a date, everyday wording, a song, or a mix
 - `find_show`: find shows from everyday wording: venue, city, date, season, tour or era
 - `search_song`: every performance of a song, optionally by year
-- `on_this_day`, `random_show`, `get_setlist` (track list with MP3 stream links)
+- `on_this_day`, `random_show`, `get_setlist` (what was played, set by set, and a track list with MP3 stream links)
 - `make_mix`: songs from different nights in one player, with one shareable link
 - `every_version`: every performance of a song in order, for any era or years
 - `longest_versions`: the longest takes of a song, or of any song, with a link that plays them in a row
@@ -110,6 +110,7 @@ Every version of one song, oldest first: `https://dialadead.com/?song=Sugar+Magn
 - [Dead Data](https://dialadead.com/data): when each song was played, year by year, with downloads
 - [shows.csv](https://dialadead.com/datasets/shows.csv), [songs.csv](https://dialadead.com/datasets/songs.csv), [performances.csv](https://dialadead.com/datasets/performances.csv), [longest_versions.csv](https://dialadead.com/datasets/longest_versions.csv) Free to reuse under CC BY 4.0: credit "Dial-A-Dead, https://dialadead.com/data".
 - [Cornell '77](https://dialadead.com/connections/cornell-77): our own article on May 8, 1977, from named sources: the night, the two famous tapes, the setlist with play links, and the 50th anniversary on May 8, 2027.
+- [Every Grateful Dead show](https://dialadead.com/shows): 2,400 nights, 2,035 with music to play and 2,028 with a setlist in the order played. Setlists come as one JSON file per year, no key: https://dialadead.com/setlists/1977.json (1965 to 1995; source: gdshowsdb, MIT license)
 - [Show search](https://dialadead.com/api/shows?q=Wall%20of%20Sound%20Boston), [setlist](https://dialadead.com/api/setlist?date=1977-05-08), [song versions](https://dialadead.com/api/song?name=Dark%20Star&year=1972): JSON, the same answers as `find_show`, `get_setlist` and `search_song`
 - [History search](https://dialadead.com/api/history?q=Wall%20of%20Sound): JSON, the same answers as `dead_history`
 - [This Day in Dead History](https://dialadead.com/feed.xml): one show from today's date, every day, as RSS. The same as [JSON Feed](https://dialadead.com/feed.json), with a play link for each

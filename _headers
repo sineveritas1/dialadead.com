@@ -37,6 +37,11 @@ https://:branch.gratefuldead.pages.dev/*
 # Historical archive data: changes only when shows.json is rebuilt.
 /show/*
   Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800
+/shows
+  Cache-Control: public, max-age=300, s-maxage=3600
+/setlists/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600, s-maxage=86400
 /year/*
   Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800
 /song/*

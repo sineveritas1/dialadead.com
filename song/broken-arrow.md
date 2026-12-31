@@ -32,6 +32,16 @@ Story from [“Broken Arrow (Robbie Robertson song)” on Wikipedia](https://en.
 - 6:40[May 26, 1993](https://dialadead.com/show/1993-05-26) — Cal Expo, Sacramento, CA
 - 6:40[December 19, 1994](https://dialadead.com/show/1994-12-19) — Sports Arena, Los Angeles, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Broken Arrow in the same set, out of 35 times in the setlists we have.
+
+- [Loose Lucy](https://dialadead.com/song/loose-lucy) 3
+- [Tennessee Jed](https://dialadead.com/song/tennessee-jed) 3
+- [Easy Answers](https://dialadead.com/song/easy-answers) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (33)
 
 ### 1993 · 21 nights

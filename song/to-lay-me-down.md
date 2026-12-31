@@ -24,6 +24,18 @@ The Grateful Dead played To Lay Me Down on 63 nights that survive on tape, from 
 - 10:28[April 9, 1982](https://dialadead.com/show/1982-04-09) — War Memorial Auditorium, Rochester, NY
 - 9:56[February 10, 1989](https://dialadead.com/show/1989-02-10) — Great Western LA Forum, Inglewood, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed To Lay Me Down in the same set, out of 62 times in the setlists we have.
+
+- [Let It Grow](https://dialadead.com/song/let-it-grow) 7
+- [Heaven Help the Fool](https://dialadead.com/song/heaven-help-the-fool) 6
+- [Cassidy](https://dialadead.com/song/cassidy) 5
+- [El Paso](https://dialadead.com/song/el-paso) 4
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 4
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (63)
 
 ### 1970 · 3 nights

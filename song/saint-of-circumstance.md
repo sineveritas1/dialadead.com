@@ -24,6 +24,18 @@ The Grateful Dead played Saint of Circumstance on 210 nights that survive on tap
 - 12:09[September 17, 1993](https://dialadead.com/show/1993-09-17) — Madison Square Garden, New York , NY
 - 12:01[February 19, 1982](https://dialadead.com/show/1982-02-19) — Golden Hall - San Diego Community Concourse, San Diego, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Saint of Circumstance in the same set, out of 203 times in the setlists we have.
+
+- [Terrapin Station](https://dialadead.com/song/terrapin-station) 28
+- [Deal](https://dialadead.com/song/deal) 25
+- [He's Gone](https://dialadead.com/song/hes-gone) 20
+- [Drums](https://dialadead.com/song/drums) 19
+- Jam 16
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (210)
 
 ### 1979 · 19 nights

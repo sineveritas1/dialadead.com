@@ -24,6 +24,15 @@ The Grateful Dead played Hey Pocky Way on 24 nights that survive on tape, from S
 - 7:00[July 22, 1990](https://dialadead.com/show/1990-07-22) — World Music Theater, Tinley Park, IL
 - 6:56[March 30, 1988](https://dialadead.com/show/1988-03-30) — Meadowlands Arena, East Rutherford, NJ
 
+## WHAT CAME NEXT
+
+The songs that most often followed Hey Pocky Way in the same set, out of 26 times in the setlists we have.
+
+- [Jack Straw](https://dialadead.com/song/jack-straw) 3
+- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (24)
 
 ### 1987 · 8 nights

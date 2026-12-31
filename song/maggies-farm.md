@@ -24,6 +24,18 @@ The Grateful Dead played Maggie's Farm on 41 nights that survive on tape, from J
 - 9:13[June 14, 1991](https://dialadead.com/show/1991-06-14) — Robert F. Kennedy Stadium, Washington, DC
 - 9:12[September 8, 1991](https://dialadead.com/show/1991-09-08) — Madison Square Garden, New York, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Maggie's Farm in the same set, out of 40 times in the setlists we have.
+
+- [Row Jimmy](https://dialadead.com/song/row-jimmy) 5
+- [Cumberland Blues](https://dialadead.com/song/cumberland-blues) 4
+- [Loose Lucy](https://dialadead.com/song/loose-lucy) 4
+- [Bird Song](https://dialadead.com/song/bird-song) 4
+- [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (41)
 
 ### 1987 · 5 nights

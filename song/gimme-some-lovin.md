@@ -24,6 +24,18 @@ The Grateful Dead played Gimme Some Lovin' on 84 nights that survive on tape, fr
 - 6:07[March 28, 1989](https://dialadead.com/show/1989-03-28) — The Omni, Atlanta, GA
 - 6:02[July 22, 1990](https://dialadead.com/show/1990-07-22) — World Music Theater, Tinley Park, IL
 
+## WHAT CAME NEXT
+
+The songs that most often followed Gimme Some Lovin' in the same set, out of 86 times in the setlists we have.
+
+- [All Along the Watchtower](https://dialadead.com/song/all-along-the-watchtower) 15
+- [Wharf Rat](https://dialadead.com/song/wharf-rat) 10
+- [Morning Dew](https://dialadead.com/song/morning-dew) 10
+- [Stella Blue](https://dialadead.com/song/stella-blue) 7
+- [Black Peter](https://dialadead.com/song/black-peter) 5
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (84)
 
 ### 1984 · 2 nights

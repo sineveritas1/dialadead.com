@@ -24,6 +24,15 @@ The Grateful Dead played Slipknot! on 110 nights that survive on tape, from June
 - 11:25[June 4, 1976](https://dialadead.com/show/1976-06-04) — Paramount Theatre, Portland, OR
 - 11:19[December 31, 1976](https://dialadead.com/show/1976-12-31) — Cow Palace, Daly City, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Slipknot! in the same set, out of 113 times in the setlists we have.
+
+- [Franklin's Tower](https://dialadead.com/song/franklins-tower) 107
+- [Drums](https://dialadead.com/song/drums) 4
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (110)
 
 ### 1974 · 1 night

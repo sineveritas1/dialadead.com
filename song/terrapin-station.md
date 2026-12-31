@@ -24,6 +24,18 @@ The Grateful Dead played Terrapin Station on 292 nights that survive on tape, fr
 - 22:49[March 15, 1990](https://dialadead.com/show/1990-03-15) — Capital Centre, Landover, MD
 - 22:46[December 6, 1989](https://dialadead.com/show/1989-12-06) — Oakland-Alameda County Coliseum, Oakland, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Terrapin Station in the same set, out of 293 times in the setlists we have.
+
+- [Drums](https://dialadead.com/song/drums) 112
+- Jam 74
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 60
+- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 5
+- [Man Smart (Woman Smarter)](https://dialadead.com/song/man-smart-woman-smarter) 5
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (292)
 
 ### 1977 · 29 nights

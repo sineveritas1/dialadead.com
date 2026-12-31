@@ -62,6 +62,18 @@ Story from [“Box of Rain” on Wikipedia](https://en.wikipedia.org/wiki/Box_of
 - 6:31[December 31, 1972](https://dialadead.com/show/1972-12-31) — Winterland Arena, San Francisco, CA
 - 6:17[June 9, 1973](https://dialadead.com/show/1973-06-09) — Robert F. Kennedy Stadium, Washington, DC
 
+## WHAT CAME NEXT
+
+The songs that most often followed Box of Rain in the same set, out of 122 times in the setlists we have.
+
+- [Victim or the Crime](https://dialadead.com/song/victim-or-the-crime) 8
+- [Iko Iko](https://dialadead.com/song/iko-iko) 6
+- [Don't Ease Me In](https://dialadead.com/song/dont-ease-me-in) 5
+- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 4
+- [Deal](https://dialadead.com/song/deal) 4
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (152)
 
 ### 1972 · 15 nights

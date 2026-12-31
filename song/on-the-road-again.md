@@ -24,6 +24,18 @@ The Grateful Dead played On the Road Again on 41 nights that survive on tape, fr
 - 4:28[April 19, 1982](https://dialadead.com/show/1982-04-19) — Baltimore Civic Center, Baltimore, MD
 - 4:27[October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
 
+## WHAT CAME NEXT
+
+The songs that most often followed On the Road Again in the same set, out of 38 times in the setlists we have.
+
+- [Bird Song](https://dialadead.com/song/bird-song) 8
+- [Jack-A-Roe](https://dialadead.com/song/jack-a-roe) 5
+- [It Must Have Been the Roses](https://dialadead.com/song/it-must-have-been-the-roses) 5
+- [I've Been All Around This World](https://dialadead.com/song/ive-been-all-around-this-world) 3
+- [Dire Wolf](https://dialadead.com/song/dire-wolf) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (41)
 
 ### 1966 · 1 night

@@ -24,6 +24,15 @@ The Grateful Dead played Mason's Children on 17 nights that survive on tape, fro
 - 8:18[December 31, 1969](https://dialadead.com/show/1969-12-31) — Boston Tea Party, Boston, MA
 - 7:29[December 20, 1969](https://dialadead.com/show/1969-12-20) — Fillmore Auditorium, San Francisco, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Mason's Children in the same set, out of 17 times in the setlists we have.
+
+- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 4
+- [Black Peter](https://dialadead.com/song/black-peter) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (17)
 
 ### 1969 · 6 nights

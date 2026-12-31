@@ -46,6 +46,18 @@ Story from [“My Brother Esau” on Wikipedia](https://en.wikipedia.org/wiki/My
 - 7:03[April 15, 1983](https://dialadead.com/show/1983-04-15) — War Memorial Auditorium, Rochester, NY
 - 7:03[April 16, 1983](https://dialadead.com/show/1983-04-16) — Brendan Byrne Arena, East Rutherford , NJ
 
+## WHAT CAME NEXT
+
+The songs that most often followed My Brother Esau in the same set, out of 102 times in the setlists we have.
+
+- [Big Railroad Blues](https://dialadead.com/song/big-railroad-blues) 13
+- [Bird Song](https://dialadead.com/song/bird-song) 10
+- [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) 8
+- [Tennessee Jed](https://dialadead.com/song/tennessee-jed) 8
+- [Deal](https://dialadead.com/song/deal) 7
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (100)
 
 ### 1983 · 33 nights

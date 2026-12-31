@@ -38,6 +38,18 @@ Story from [“Brown-Eyed Women” on Wikipedia](https://en.wikipedia.org/wiki/B
 - 8:05[April 29, 1977](https://dialadead.com/show/1977-04-29) — The Palladium, New York, NY
 - 8:01[June 10, 1976](https://dialadead.com/show/1976-06-10) — Boston Music Hall, Boston, MA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Brown-Eyed Women in the same set, out of 349 times in the setlists we have.
+
+- [Beat It On Down the Line](https://dialadead.com/song/beat-it-on-down-the-line) 28
+- [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 23
+- [Cassidy](https://dialadead.com/song/cassidy) 23
+- [Mexicali Blues](https://dialadead.com/song/mexicali-blues) 20
+- [El Paso](https://dialadead.com/song/el-paso) 18
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (325)
 
 ### 1971 · 18 nights

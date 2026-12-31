@@ -24,6 +24,15 @@ The Grateful Dead played Seastones on 16 nights that survive on tape, from June 
 - 24:32[June 28, 1974](https://dialadead.com/show/1974-06-28) — Boston Garden, Boston, MA
 - 23:54[October 16, 1974](https://dialadead.com/show/1974-10-16) — Winterland Arena, San Francisco, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Seastones in the same set, out of 24 times in the setlists we have.
+
+- Jam 4
+- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (16)
 
 ### 1974 · 16 nights

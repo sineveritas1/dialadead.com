@@ -36,6 +36,18 @@ Story from [“Big River (Johnny Cash song)” on Wikipedia](https://en.wikipedi
 - 9:10[May 4, 1977](https://dialadead.com/show/1977-05-04) — The Palladium, New York, NY
 - 9:02[August 15, 1987](https://dialadead.com/show/1987-08-15) — Town Park, Telluride, CO
 
+## WHAT CAME NEXT
+
+The songs that most often followed Big River in the same set, out of 397 times in the setlists we have.
+
+- [Althea](https://dialadead.com/song/althea) 25
+- [Tennessee Jed](https://dialadead.com/song/tennessee-jed) 24
+- [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) 24
+- [Ramble On Rose](https://dialadead.com/song/ramble-on-rose) 23
+- [Loser](https://dialadead.com/song/loser) 23
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (371)
 
 ### 1971 · 1 night

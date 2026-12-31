@@ -24,6 +24,16 @@ The Grateful Dead played From the Heart of Me on 24 nights that survive on tape,
 - 5:16[December 21, 1978](https://dialadead.com/show/1978-12-21) — The Summit, Houston, TX
 - 5:11[August 31, 1978](https://dialadead.com/show/1978-08-31) — Red Rocks Ampitheatre, Morrison, CO
 
+## WHAT CAME NEXT
+
+The songs that most often followed From the Heart of Me in the same set, out of 26 times in the setlists we have.
+
+- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 5
+- [Terrapin Station](https://dialadead.com/song/terrapin-station) 4
+- [Ship of Fools](https://dialadead.com/song/ship-of-fools) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (24)
 
 ### 1978 · 11 nights

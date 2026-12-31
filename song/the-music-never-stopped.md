@@ -44,6 +44,18 @@ Story from [“The Music Never Stopped (song)” on Wikipedia](https://en.wikipe
 - 10:37[April 21, 1978](https://dialadead.com/show/1978-04-21) — Rupp Arena, Lexington Center, Lexington, KY
 - 10:33[September 18, 1994](https://dialadead.com/show/1994-09-18) — Shoreline Amphitheatre, Mountain View, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed The Music Never Stopped in the same set, out of 74 times in the setlists we have.
+
+- [Don't Ease Me In](https://dialadead.com/song/dont-ease-me-in) 16
+- [Sugaree](https://dialadead.com/song/sugaree) 11
+- [Scarlet Begonias](https://dialadead.com/song/scarlet-begonias) 6
+- [Might as Well](https://dialadead.com/song/might-as-well) 6
+- [It Must Have Been the Roses](https://dialadead.com/song/it-must-have-been-the-roses) 4
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (213)
 
 ### 1975 · 3 nights

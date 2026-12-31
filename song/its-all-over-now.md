@@ -24,6 +24,18 @@ The Grateful Dead played It's All Over Now on 154 nights that survive on tape, f
 - 10:47[April 17, 1982](https://dialadead.com/show/1982-04-17) — Hartford Civic Center, Hartford, CT
 - 10:46[February 17, 1982](https://dialadead.com/show/1982-02-17) — Warfield Theater, San Francisco, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed It's All Over Now in the same set, out of 159 times in the setlists we have.
+
+- [Loser](https://dialadead.com/song/loser) 17
+- [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) 14
+- [Row Jimmy](https://dialadead.com/song/row-jimmy) 12
+- [Bird Song](https://dialadead.com/song/bird-song) 9
+- [Tennessee Jed](https://dialadead.com/song/tennessee-jed) 8
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (154)
 
 ### 1969 · 1 night

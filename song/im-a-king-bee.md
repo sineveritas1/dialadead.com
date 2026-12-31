@@ -36,6 +36,17 @@ Story from [“I'm a King Bee” on Wikipedia](https://en.wikipedia.org/wiki/I'm
 - 9:13[July 4, 1969](https://dialadead.com/show/1969-07-04) — Electric Theater, Chicago, IL
 - 9:12[February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theater, Port Chester, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed I'm a King Bee in the same set, out of 35 times in the setlists we have.
+
+- [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 3
+- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 3
+- [Beat It On Down the Line](https://dialadead.com/song/beat-it-on-down-the-line) 3
+- [Bertha](https://dialadead.com/song/bertha) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (34)
 
 ### 1966 · 5 nights

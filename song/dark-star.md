@@ -98,6 +98,18 @@ Story from [“Dark Star (song)” on Wikipedia](https://en.wikipedia.org/wiki/D
 - 35:46[November 11, 1973](https://dialadead.com/show/1973-11-11) — Winterland Arena, San Francisco, CA
 - 34:30[May 25, 1972](https://dialadead.com/show/1972-05-25) — Strand Lyceum, London, England
 
+## WHAT CAME NEXT
+
+The songs that most often followed Dark Star in the same set, out of 269 times in the setlists we have.
+
+- [St. Stephen](https://dialadead.com/song/st-stephen) 88
+- [Drums](https://dialadead.com/song/drums) 33
+- [Morning Dew](https://dialadead.com/song/morning-dew) 12
+- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 11
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 10
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (205)
 
 ### 1967 · 1 night

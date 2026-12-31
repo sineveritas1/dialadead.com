@@ -50,6 +50,18 @@ Story from [“Queen Jane Approximately” on Wikipedia](https://en.wikipedia.or
 - 8:29[December 6, 1989](https://dialadead.com/show/1989-12-06) — Oakland-Alameda County Coliseum, Oakland, CA
 - 8:24[June 17, 1990](https://dialadead.com/show/1990-06-17) — Shoreline Amphitheatre, Mountain View, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Queen Jane Approximately in the same set, out of 124 times in the setlists we have.
+
+- [Bird Song](https://dialadead.com/song/bird-song) 15
+- [Tennessee Jed](https://dialadead.com/song/tennessee-jed) 14
+- [Ramble On Rose](https://dialadead.com/song/ramble-on-rose) 12
+- [Loser](https://dialadead.com/song/loser) 9
+- [Loose Lucy](https://dialadead.com/song/loose-lucy) 8
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (122)
 
 ### 1984 · 1 night

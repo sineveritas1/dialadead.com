@@ -48,6 +48,18 @@ Story from [“Sugaree” on Wikipedia](https://en.wikipedia.org/wiki/Sugaree), 
 - 18:17[May 5, 1977](https://dialadead.com/show/1977-05-05) — Veterans' Memorial Coliseum, New Haven, CT
 - 17:56[December 28, 1979](https://dialadead.com/show/1979-12-28) — Oakland Auditorium Arena, Oakland, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Sugaree in the same set, out of 358 times in the setlists we have.
+
+- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 33
+- [El Paso](https://dialadead.com/song/el-paso) 32
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 31
+- [Mexicali Blues](https://dialadead.com/song/mexicali-blues) 29
+- [Walkin' Blues](https://dialadead.com/song/walkin-blues) 24
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (343)
 
 ### 1971 · 29 nights

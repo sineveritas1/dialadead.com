@@ -24,6 +24,18 @@ The Grateful Dead played Corrina on 76 nights that survive on tape, from Februar
 - 14:54[December 8, 1994](https://dialadead.com/show/1994-12-08) — Oakland-Alameda County Coliseum, Oakland, CA
 - 14:50[July 9, 1995](https://dialadead.com/show/1995-07-09) — Soldier Field, Chicago, IL
 
+## WHAT CAME NEXT
+
+The songs that most often followed Corrina in the same set, out of 74 times in the setlists we have.
+
+- [Drums](https://dialadead.com/song/drums) 32
+- [Terrapin Station](https://dialadead.com/song/terrapin-station) 7
+- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 7
+- Jam 6
+- [Matilda](https://dialadead.com/song/matilda) 5
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (76)
 
 ### 1992 · 19 nights

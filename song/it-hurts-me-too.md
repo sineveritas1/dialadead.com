@@ -36,6 +36,18 @@ Story from [“It Hurts Me Too” on Wikipedia](https://en.wikipedia.org/wiki/It
 - 9:26[March 22, 1972](https://dialadead.com/show/1972-03-22) — Academy of Music, New York, NY
 - 8:49[December 15, 1971](https://dialadead.com/show/1971-12-15) — Hill Auditorium, Ann Arbor, MI
 
+## WHAT CAME NEXT
+
+The songs that most often followed It Hurts Me Too in the same set, out of 60 times in the setlists we have.
+
+- [Cumberland Blues](https://dialadead.com/song/cumberland-blues) 6
+- [Beat It On Down the Line](https://dialadead.com/song/beat-it-on-down-the-line) 5
+- [Cryptical Envelopment](https://dialadead.com/song/cryptical-envelopment) 5
+- [Dark Star](https://dialadead.com/song/dark-star) 4
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 4
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (51)
 
 ### 1966 · 3 nights

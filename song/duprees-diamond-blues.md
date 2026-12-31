@@ -58,6 +58,18 @@ Story from [“Dupree's Diamond Blues” on Wikipedia](https://en.wikipedia.org/
 - 7:54[April 6, 1985](https://dialadead.com/show/1985-04-06) — The Spectrum, Philadelphia, PA
 - 7:50[December 28, 1984](https://dialadead.com/show/1984-12-28) — San Francisco Civic Auditorium, San Francisco, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Dupree's Diamond Blues in the same set, out of 78 times in the setlists we have.
+
+- [Mountains of the Moon](https://dialadead.com/song/mountains-of-the-moon) 10
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 7
+- [Let It Grow](https://dialadead.com/song/let-it-grow) 6
+- [C.C. Rider](https://dialadead.com/song/cc-rider) 6
+- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 5
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (77)
 
 ### 1969 · 16 nights

@@ -44,6 +44,16 @@ Story from [“Death Don't Have No Mercy” on Wikipedia](https://en.wikipedia.o
 - 11:29[November 2, 1969](https://dialadead.com/show/1969-11-02) — Family Dog at the Great Highway, San Francisco, CA
 - 11:25[March 2, 1969](https://dialadead.com/show/1969-03-02) — Fillmore West, San Francisco, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Death Don't Have No Mercy in the same set, out of 34 times in the setlists we have.
+
+- [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 10
+- [Alligator](https://dialadead.com/song/alligator) 6
+- [Cryptical Envelopment](https://dialadead.com/song/cryptical-envelopment) 5
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (44)
 
 ### 1966 · 4 nights

@@ -24,6 +24,18 @@ The Grateful Dead played Row Jimmy on 255 nights that survive on tape, from Febr
 - 13:44[May 8, 1977](https://dialadead.com/show/1977-05-08) — Barton Hall, Cornell University, Ithaca, NY
 - 13:44[December 19, 1978](https://dialadead.com/show/1978-12-19) — Memorial Coliseum, Mississippi State Fairgrounds, Jackson, MS
 
+## WHAT CAME NEXT
+
+The songs that most often followed Row Jimmy in the same set, out of 277 times in the setlists we have.
+
+- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 18
+- [Jack Straw](https://dialadead.com/song/jack-straw) 16
+- [Weather Report Suite Prelude](https://dialadead.com/song/weather-report-suite-prelude) 15
+- [Big River](https://dialadead.com/song/big-river) 14
+- [El Paso](https://dialadead.com/song/el-paso) 14
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (255)
 
 ### 1973 · 58 nights

@@ -36,6 +36,18 @@ Story from [“Me and Bobby McGee” on Wikipedia](https://en.wikipedia.org/wiki
 - 8:21[April 6, 1971](https://dialadead.com/show/1971-04-06) — Manhattan Center, New York, NY
 - 8:17[February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theater, Port Chester, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Me and Bobby McGee in the same set, out of 121 times in the setlists we have.
+
+- [Loser](https://dialadead.com/song/loser) 8
+- [Cumberland Blues](https://dialadead.com/song/cumberland-blues) 7
+- [Casey Jones](https://dialadead.com/song/casey-jones) 7
+- [Tennessee Jed](https://dialadead.com/song/tennessee-jed) 7
+- [Next Time You See Me](https://dialadead.com/song/next-time-you-see-me) 6
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (115)
 
 ### 1970 · 5 nights

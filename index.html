@@ -2526,8 +2526,40 @@ audio.addEventListener('error',()=>{
   if(idx!==resumeIdx){resumeIdx=idx;resumeTries=0;}
   // Every error is a dropout until proven otherwise: retry this track.
   if(resumeTries<MAX_RESUME){resumeCurrent(pos,gen,idx);return;}
-  // Retried and still nothing — this file really is unplayable, so move on. But
-  // a run of dead tracks means the connection is gone, not that the show is.
+  // Retried and still nothing: this file really is unplayable. Look for the same song on
+  // another tape of the night, once per song and not in a run of failures (that's the connection).
+  if(!deadSkips&&tracks[idx]&&!tracks[idx].alt) otherTape(idx,pos,gen).then(ok=>{if(!ok&&gen===playGen&&currentTrack===idx) giveUp(idx,gen);});
+  else giveUp(idx,gen);
+});
+async function otherTape(idx,pos,gen){
+  const t=tracks[idx], s=t.show||currentShow, name=t.want||t.name, here=()=>gen===playGen&&currentTrack===idx&&tracks[idx]===t;
+  t.alt=true;
+  if(!s||/^TRACK \d+$/.test(name)) return false;      // unnamed: can't be matched on another tape
+  toast('⟳ THIS TAPE STOPPED — TRYING ANOTHER',8000);
+  try{
+    let ids=(sourcesByDate[s.date]||[]).map(x=>x.identifier);
+    if(!ids.length){
+      const r=await fetchWithTimeout(`https://archive.org/advancedsearch.php?q=${encodeURIComponent(`collection:(GratefulDead) AND date:${s.date}`)}&fl[]=identifier&sort[]=downloads+desc&rows=20&output=json`,8000);
+      ids=((await r.json()).response?.docs||[]).map(x=>x.identifier);
+    }
+    for(const id of ids.filter(x=>x&&!t.url.includes(`/${x}/`)).slice(0,2)){
+      if(!here()) return true;
+      const meta=await fetchMeta(id,loadGen,1).catch(()=>null), f=meta&&findSongTrack(tracksFrom(meta,id),name);
+      if(!here()) return true;
+      if(!f) continue;
+      delete t.fast; t.url=f.url; t.duration=f.duration; t.so=f.so;
+      const el=document.getElementById(`trk-${idx}`);
+      if(el){el.querySelector('.track-dur').textContent=formatTime(t.duration);el.querySelector('.track-dl').hidden=t.so!==false;}
+      if(t.so) document.getElementById('show-dl-btn').style.display='none';   // a soundboard can't go in the ZIP
+      toast('♪ SAME SONG, ANOTHER TAPE OF THIS NIGHT',4000);
+      resumeTries=0; resumeCurrent(pos,gen,idx);
+      return true;
+    }
+  }catch(e){}
+  return false;
+}
+// Nothing plays this song, so move on. But a run of dead tracks means the connection is gone, not that the show is.
+function giveUp(idx,gen){
   if(++deadSkips>MAX_SKIP){
     document.getElementById('play-pause-btn').classList.add('paused');
     setStatus('err','☠ LOST THE SIGNAL<br><span style="font-size:10px">ARCHIVE.ORG STOPPED ANSWERING — HIT PLAY TO PICK IT BACK UP</span>');
@@ -2538,7 +2570,14 @@ audio.addEventListener('error',()=>{
   }else{
     document.getElementById('play-pause-btn').classList.add('paused');
   }
+}
+// Silence for 8s with nothing wrong yet: say whose delay it is. Once per song.
+let slowTimer, slowGen=-1;
+audio.addEventListener('waiting',()=>{
+  clearTimeout(slowTimer);
+  if(slowGen!==playGen) slowTimer=setTimeout(()=>{if(!audio.paused&&audio.readyState<3){slowGen=playGen;toast('⟳ ARCHIVE.ORG IS SLOW RIGHT NOW — STILL TRYING',5000);}},8000);
 });
+['playing','pause'].forEach(e=>audio.addEventListener(e,()=>clearTimeout(slowTimer)));
 let seeking=false, rafPending=false;
 // ── Play counter ──────────────────────────────────────────────────────────────
 // Counts plays, not people: sends the show date and song title, no id of any
@@ -2811,7 +2850,10 @@ function todayShow(){
 }
 
 function shareShow(){
-  if(mix){copyLink(mix.url,'♪ MIX LINK COPIED');return;}
+  if(mix){
+    const q=new URLSearchParams(mix.url.split('?')[1]), s=q.get('song'); q.delete('song');   // "every version" has a page to preview; a mix doesn't
+    sendLink(s?`${location.origin}/song/${pageSlug(s)}?play${q.size?'&'+q:''}`:mix.url,mix.name||'A Grateful Dead mix','♪ MIX LINK COPIED');return;
+  }
   // Share whatever is actually loaded, not what's typed — with wildcards the
   // date fields can be blank while a real show is playing.
   let date=currentShow&&currentShow.date;
@@ -2822,27 +2864,35 @@ function shareShow(){
     if(!m||!d||!y) return;
     date=`${y}-${String(parseInt(m)).padStart(2,'0')}-${String(parseInt(d)).padStart(2,'0')}`;
   }
-  copyLink(`${window.location.origin}${window.location.pathname}?date=${date}`,'LINK COPIED!');
+  sendLink(showLink(date),`Grateful Dead ${shortDate(date)}`,'LINK COPIED!');
+}
+// Shared links go to the show's own page, so a chat or a post previews that night. ?play there
+// sends a person straight on to the player (build_pages.py, forward()); preview bots don't run scripts.
+const showLink=(date,q='')=>SHOW_MAP[date]?`${location.origin}/show/${date}?play${q}`:`${location.origin}/?date=${date}${q}`;
+const pageSlug=n=>n.toLowerCase().replace(/['.]/g,'').replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');   // same as slug() in build_pages.py
+// A phone gets its own share menu; a computer gets the link copied.
+function sendLink(url,title,msg){
+  if(!navigator.share||!matchMedia('(pointer:coarse)').matches) return copyLink(url,msg);
+  navigator.share({title,url}).catch(e=>{if(e.name!=='AbortError') copyLink(url,msg);});
+}
+let toastTimer;
+function toast(msg,ms=2500){
+  const t=document.getElementById('share-toast');
+  t.textContent=msg; t.classList.add('show');
+  clearTimeout(toastTimer); toastTimer=setTimeout(()=>t.classList.remove('show'),ms);
 }
 function copyLink(url,msg){
-  const done=()=>{
-    const t=document.getElementById('share-toast');
-    t.textContent=msg;
-    t.classList.add('show');
-    setTimeout(()=>t.classList.remove('show'),2500);
-  };
-  navigator.clipboard.writeText(url).then(done).catch(()=>{ prompt('Copy this link:',url); });
+  navigator.clipboard.writeText(url).then(()=>toast(msg)).catch(()=>{ prompt('Copy this link:',url); });
 }
 // Share one song. The link carries the recording too, not just the date — a
 // track number only means anything against the recording it was counted in,
 // and the listener may have switched away from the indexed one.
 function shareTrack(i){
-  if(mix){copyLink(mixUrl([{date:tracks[i].show.date,song:tracks[i].name}]),'♪ SONG LINK COPIED');return;}
+  if(mix){sendLink(mixUrl([{date:tracks[i].show.date,song:tracks[i].name}]),`${tracks[i].name}, ${shortDate(tracks[i].show.date)}`,'♪ SONG LINK COPIED');return;}
   const date=currentShow&&currentShow.date;
   if(!date||!tracks[i]) return;
   const src=currentShow.identifier?`&src=${encodeURIComponent(currentShow.identifier)}`:'';
-  copyLink(`${window.location.origin}${window.location.pathname}?date=${date}&track=${i+1}${src}`,
-           '♪ SONG LINK COPIED');
+  sendLink(showLink(date,`&track=${i+1}${src}`),`${tracks[i].name}, Grateful Dead ${shortDate(date)}`,'♪ SONG LINK COPIED');
 }
 
 // ── Per-show page metadata ────────────────────────────────────────────────────

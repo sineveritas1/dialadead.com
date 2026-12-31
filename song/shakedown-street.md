@@ -53,6 +53,18 @@ Story from [“Shakedown Street (song)” on Wikipedia](https://en.wikipedia.org
 - 17:43[May 29, 1995](https://dialadead.com/show/1995-05-29) — Portland Meadows, Portland, OR
 - 17:08[October 18, 1989](https://dialadead.com/show/1989-10-18) — The Spectrum, Philadelphia, PA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Shakedown Street in the same set, out of 153 times in the setlists we have.
+
+- [Samson and Delilah](https://dialadead.com/song/samson-and-delilah) 22
+- [Little Red Rooster](https://dialadead.com/song/little-red-rooster) 15
+- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 14
+- [Man Smart (Woman Smarter)](https://dialadead.com/song/man-smart-woman-smarter) 8
+- [Walkin' Blues](https://dialadead.com/song/walkin-blues) 8
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (162)
 
 ### 1978 · 12 nights

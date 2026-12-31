@@ -40,6 +40,18 @@ Story from [“Jack Straw (song)” on Wikipedia](https://en.wikipedia.org/wiki/
 - 9:08[July 26, 1972](https://dialadead.com/show/1972-07-26) — Paramount Theatre, Portland, Oregon
 - 8:54[August 16, 1991](https://dialadead.com/show/1991-08-16) — Shoreline Amphitheatre, Mountain View, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Jack Straw in the same set, out of 456 times in the setlists we have.
+
+- [They Love Each Other](https://dialadead.com/song/they-love-each-other) 43
+- [Sugaree](https://dialadead.com/song/sugaree) 34
+- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 30
+- [Tennessee Jed](https://dialadead.com/song/tennessee-jed) 27
+- [Peggy-O](https://dialadead.com/song/peggy-o) 26
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (455)
 
 ### 1971 · 30 nights

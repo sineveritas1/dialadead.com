@@ -42,6 +42,18 @@ Story from [“Going Down the Road Feeling Bad” on Wikipedia](https://en.wikip
 - 9:54[August 14, 1971](https://dialadead.com/show/1971-08-14) — Berkeley Community Theater, Berkeley, CA
 - 9:52[April 8, 1971](https://dialadead.com/show/1971-04-08) — Boston Music Hall, Boston, MA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Goin' Down the Road Feeling Bad in the same set, out of 292 times in the setlists we have.
+
+- [Not Fade Away](https://dialadead.com/song/not-fade-away) 98
+- [One More Saturday Night](https://dialadead.com/song/one-more-saturday-night) 40
+- [Around and Around](https://dialadead.com/song/around-and-around) 19
+- [Good Lovin'](https://dialadead.com/song/good-lovin) 16
+- [Johnny B. Goode](https://dialadead.com/song/johnny-b-goode) 15
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (288)
 
 ### 1970 · 16 nights

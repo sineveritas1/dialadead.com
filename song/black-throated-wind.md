@@ -36,6 +36,18 @@ Story from [“Black-Throated Wind” on Wikipedia](https://en.wikipedia.org/wik
 - 8:30[March 23, 1972](https://dialadead.com/show/1972-03-23) — Academy of Music, New York, NY
 - 8:26[October 27, 1990](https://dialadead.com/show/1990-10-27) — The Zenith, Paris, France
 
+## WHAT CAME NEXT
+
+The songs that most often followed Black Throated Wind in the same set, out of 159 times in the setlists we have.
+
+- [Tennessee Jed](https://dialadead.com/song/tennessee-jed) 20
+- [Bird Song](https://dialadead.com/song/bird-song) 13
+- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 11
+- [Big Railroad Blues](https://dialadead.com/song/big-railroad-blues) 8
+- [Chinatown Shuffle](https://dialadead.com/song/chinatown-shuffle) 7
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (151)
 
 ### 1972 · 68 nights

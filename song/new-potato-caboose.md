@@ -24,6 +24,15 @@ The Grateful Dead played New Potato Caboose on 21 nights that survive on tape, f
 - 13:15[August 22, 1968](https://dialadead.com/show/1968-08-22) — Fillmore West, San Francisco, CA
 - 11:42[March 1, 1969](https://dialadead.com/show/1969-03-01) — Fillmore West, San Francisco, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed New Potato Caboose in the same set, out of 29 times in the setlists we have.
+
+- [Alligator](https://dialadead.com/song/alligator) 7
+- [Born Cross-Eyed](https://dialadead.com/song/born-cross-eyed) 7
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (21)
 
 ### 1967 · 4 nights

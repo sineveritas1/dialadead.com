@@ -36,6 +36,18 @@ Story from [“Dear Mr. Fantasy” on Wikipedia](https://en.wikipedia.org/wiki/D
 - 7:35[October 11, 1984](https://dialadead.com/show/1984-10-11) — Augusta Civic Center, Augusta, ME
 - 7:31[October 19, 1989](https://dialadead.com/show/1989-10-19) — The Spectrum, Philadelphia, PA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Dear Mr. Fantasy in the same set, out of 58 times in the setlists we have.
+
+- [Hey Jude Reprise](https://dialadead.com/song/hey-jude-reprise) 28
+- [Wharf Rat](https://dialadead.com/song/wharf-rat) 4
+- [Throwing Stones](https://dialadead.com/song/throwing-stones) 3
+- [Goin' Down the Road Feeling Bad](https://dialadead.com/song/goin-down-the-road-feeling-bad) 3
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (55)
 
 ### 1984 · 5 nights

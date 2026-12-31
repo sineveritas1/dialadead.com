@@ -71,6 +71,18 @@ Story from [“Uncle John's Band” on Wikipedia](https://en.wikipedia.org/wiki/
 - 16:57[May 21, 1982](https://dialadead.com/show/1982-05-21) — Greek Theatre, U. Of California, Berkeley, CA
 - 16:07[February 27, 1994](https://dialadead.com/show/1994-02-27) — Oakland-Alameda County Coliseum, Oakland, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Uncle John's Band in the same set, out of 258 times in the setlists we have.
+
+- [Drums](https://dialadead.com/song/drums) 58
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 49
+- Jam 21
+- [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 7
+- [Johnny B. Goode](https://dialadead.com/song/johnny-b-goode) 7
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (305)
 
 ### 1969 · 7 nights

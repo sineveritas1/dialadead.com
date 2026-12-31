@@ -32,6 +32,18 @@ Story from [“Man Smart (Woman Smarter)” on Wikipedia](https://en.wikipedia.o
 - 10:44[September 27, 1994](https://dialadead.com/show/1994-09-27) — Boston Garden, Boston, MA
 - 10:29[April 3, 1985](https://dialadead.com/show/1985-04-03) — Providence Civic Center, Providence, RI
 
+## WHAT CAME NEXT
+
+The songs that most often followed Man Smart (Woman Smarter) in the same set, out of 196 times in the setlists we have.
+
+- [Ship of Fools](https://dialadead.com/song/ship-of-fools) 42
+- [Drums](https://dialadead.com/song/drums) 36
+- [He's Gone](https://dialadead.com/song/hes-gone) 22
+- [Terrapin Station](https://dialadead.com/song/terrapin-station) 20
+- [Eyes of the World](https://dialadead.com/song/eyes-of-the-world) 7
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (194)
 
 ### 1981 · 12 nights

@@ -46,6 +46,18 @@ Story from [“Next Time You See Me” on Wikipedia](https://en.wikipedia.org/wi
 - 5:44[December 12, 1969](https://dialadead.com/show/1969-12-12) — Thelma Theater, Los Angeles, CA
 - 5:43[May 6, 1970](https://dialadead.com/show/1970-05-06) — Kresge Plaza, Massachusetts Institute of Technology, Cambridge, MA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Next Time You See Me in the same set, out of 80 times in the setlists we have.
+
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 8
+- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 6
+- [Morning Dew](https://dialadead.com/song/morning-dew) 6
+- [Me and Bobby McGee](https://dialadead.com/song/me-and-bobby-mcgee) 4
+- [Loser](https://dialadead.com/song/loser) 4
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (79)
 
 ### 1966 · 10 nights

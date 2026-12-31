@@ -24,6 +24,18 @@ The Grateful Dead played He's Gone on 318 nights that survive on tape, from Apri
 - 21:58[November 29, 1981](https://dialadead.com/show/1981-11-29) — Civic Arena, Pittsburgh, PA
 - 21:46[November 4, 1979](https://dialadead.com/show/1979-11-04) — Providence Civic Center, Providence, RI
 
+## WHAT CAME NEXT
+
+The songs that most often followed He's Gone in the same set, out of 329 times in the setlists we have.
+
+- [Drums](https://dialadead.com/song/drums) 135
+- [Truckin'](https://dialadead.com/song/truckin) 56
+- Jam 35
+- [The Other One](https://dialadead.com/song/the-other-one) 23
+- [Spoonful](https://dialadead.com/song/spoonful) 12
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (318)
 
 ### 1972 · 45 nights

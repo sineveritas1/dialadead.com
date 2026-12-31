@@ -54,6 +54,17 @@ Story from [“China Cat Sunflower” on Wikipedia](https://en.wikipedia.org/wik
 - 11:05[June 30, 1974](https://dialadead.com/show/1974-06-30) — Springfield Civic Center, Springfield, MA
 - 10:57[March 30, 1995](https://dialadead.com/show/1995-03-30) — The Omni, Atlanta, GA
 
+## WHAT CAME NEXT
+
+The songs that most often followed China Cat Sunflower in the same set, out of 571 times in the setlists we have.
+
+- [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 541
+- [The Eleven](https://dialadead.com/song/the-eleven) 13
+- [Doin' That Rag](https://dialadead.com/song/doin-that-rag) 5
+- [High Time](https://dialadead.com/song/high-time) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (518)
 
 ### 1968 · 6 nights

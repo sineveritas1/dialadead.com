@@ -24,6 +24,18 @@ The Grateful Dead played It Must Have Been the Roses on 149 nights that survive 
 - 10:20[May 18, 1977](https://dialadead.com/show/1977-05-18) — Fox Theatre, Atlanta, GA
 - 9:54[October 1, 1977](https://dialadead.com/show/1977-10-01) — Paramount Theatre, Portland, OR
 
+## WHAT CAME NEXT
+
+The songs that most often followed It Must Have Been the Roses in the same set, out of 158 times in the setlists we have.
+
+- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 19
+- [Cassidy](https://dialadead.com/song/cassidy) 8
+- [El Paso](https://dialadead.com/song/el-paso) 7
+- [Jack Straw](https://dialadead.com/song/jack-straw) 7
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 7
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (149)
 
 ### 1969 · 1 night

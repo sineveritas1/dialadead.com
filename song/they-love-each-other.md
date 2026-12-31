@@ -24,6 +24,18 @@ The Grateful Dead played They Love Each Other on 208 nights that survive on tape
 - 10:38[October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
 - 10:31[September 3, 1985](https://dialadead.com/show/1985-09-03) — Starlight Theatre, Kansas City, MO
 
+## WHAT CAME NEXT
+
+The songs that most often followed They Love Each Other in the same set, out of 230 times in the setlists we have.
+
+- [Mama Tried](https://dialadead.com/song/mama-tried) 30
+- [Cassidy](https://dialadead.com/song/cassidy) 24
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 23
+- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 22
+- [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 19
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (208)
 
 ### 1973 · 41 nights

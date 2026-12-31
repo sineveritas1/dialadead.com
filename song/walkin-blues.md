@@ -32,6 +32,18 @@ Story from [“Walkin' Blues” on Wikipedia](https://en.wikipedia.org/wiki/Walk
 - 9:07[May 10, 1991](https://dialadead.com/show/1991-05-10) — Shoreline Amphitheatre, Mountain View, CA
 - 9:03[March 24, 1990](https://dialadead.com/show/1990-03-24) — Knickerbocker Arena, Albany, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Walkin' Blues in the same set, out of 139 times in the setlists we have.
+
+- [Candyman](https://dialadead.com/song/candyman) 18
+- [Jack-A-Roe](https://dialadead.com/song/jack-a-roe) 11
+- [Ramble On Rose](https://dialadead.com/song/ramble-on-rose) 11
+- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 11
+- [It Must Have Been the Roses](https://dialadead.com/song/it-must-have-been-the-roses) 7
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (138)
 
 ### 1982 · 1 night

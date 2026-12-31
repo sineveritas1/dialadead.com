@@ -63,6 +63,18 @@ Story from [“Sugar Magnolia” on Wikipedia](https://en.wikipedia.org/wiki/Sug
 - 13:08[April 22, 1978](https://dialadead.com/show/1978-04-22) — Nashville Municipal Auditorium, Nashville, TN
 - 13:06[January 8, 1978](https://dialadead.com/show/1978-01-08) — Golden Hall, Community Concourse, San Diego, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Sugar Magnolia in the same set, out of 202 times in the setlists we have.
+
+- [Casey Jones](https://dialadead.com/song/casey-jones) 22
+- [Not Fade Away](https://dialadead.com/song/not-fade-away) 20
+- [Scarlet Begonias](https://dialadead.com/song/scarlet-begonias) 12
+- [Goin' Down the Road Feeling Bad](https://dialadead.com/song/goin-down-the-road-feeling-bad) 10
+- [Sing Me Back Home](https://dialadead.com/song/sing-me-back-home) 8
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (569)
 
 ### 1970 · 20 nights

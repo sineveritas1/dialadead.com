@@ -40,6 +40,14 @@ Story from [“Built to Last (Grateful Dead song)” on Wikipedia](https://en.wi
 - 6:32[March 27, 1989](https://dialadead.com/show/1989-03-27) — The Omni, Atlanta, GA
 - 6:26[October 1, 1989](https://dialadead.com/show/1989-10-01) — Shoreline Amphitheatre, Mountain View, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Built to Last in the same set, out of 18 times in the setlists we have.
+
+- [Victim or the Crime](https://dialadead.com/song/victim-or-the-crime) 4
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (19)
 
 ### 1988 · 2 nights

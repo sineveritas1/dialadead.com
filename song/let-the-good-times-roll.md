@@ -24,6 +24,18 @@ The Grateful Dead played Let the Good Times Roll on 44 nights that survive on ta
 - 5:38[June 16, 1990](https://dialadead.com/show/1990-06-16) — Shoreline Amphitheatre, Mountain View, CA
 - 5:34[May 6, 1989](https://dialadead.com/show/1989-05-06) — Frost Amphitheatre, Palo Alto, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Let the Good Times Roll in the same set, out of 47 times in the setlists we have.
+
+- [Feel Like a Stranger](https://dialadead.com/song/feel-like-a-stranger) 19
+- [Hell in a Bucket](https://dialadead.com/song/hell-in-a-bucket) 4
+- [Jack Straw](https://dialadead.com/song/jack-straw) 4
+- [Franklin's Tower](https://dialadead.com/song/franklins-tower) 3
+- [Bertha](https://dialadead.com/song/bertha) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (44)
 
 ### 1988 · 9 nights

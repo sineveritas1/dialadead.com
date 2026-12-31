@@ -24,6 +24,18 @@ The Grateful Dead played Looks Like Rain on 391 nights that survive on tape, fro
 - 11:04[May 9, 1979](https://dialadead.com/show/1979-05-09) — Broome County Arena, Binghamton, NY
 - 11:00[September 2, 1983](https://dialadead.com/show/1983-09-02) — Boise Pavillion Boise State University, Boise, ID
 
+## WHAT CAME NEXT
+
+The songs that most often followed Looks Like Rain in the same set, out of 416 times in the setlists we have.
+
+- [Deal](https://dialadead.com/song/deal) 55
+- [Tennessee Jed](https://dialadead.com/song/tennessee-jed) 30
+- [Don't Ease Me In](https://dialadead.com/song/dont-ease-me-in) 27
+- [He's Gone](https://dialadead.com/song/hes-gone) 27
+- [Terrapin Station](https://dialadead.com/song/terrapin-station) 27
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (391)
 
 ### 1972 · 11 nights

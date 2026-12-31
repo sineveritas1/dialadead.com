@@ -60,6 +60,18 @@ Story from [“Foolish Heart (Grateful Dead song)” on Wikipedia](https://en.wi
 - 14:10[May 25, 1995](https://dialadead.com/show/1995-05-25) — Memorial Stadium, Seattle, WA
 - 14:03[March 22, 1995](https://dialadead.com/show/1995-03-22) — Charlotte Coliseum, Charlotte, NC
 
+## WHAT CAME NEXT
+
+The songs that most often followed Foolish Heart in the same set, out of 79 times in the setlists we have.
+
+- [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 12
+- [Man Smart (Woman Smarter)](https://dialadead.com/song/man-smart-woman-smarter) 12
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 10
+- [Saint of Circumstance](https://dialadead.com/song/saint-of-circumstance) 6
+- [Victim or the Crime](https://dialadead.com/song/victim-or-the-crime) 5
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (82)
 
 ### 1988 · 15 nights

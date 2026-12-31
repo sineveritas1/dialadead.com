@@ -52,6 +52,18 @@ Story from [“Turn On Your Love Light” on Wikipedia](https://en.wikipedia.org
 - 38:42[August 16, 1969](https://dialadead.com/show/1969-08-16) — Max Yasgur's Farm, Bethel, NY
 - 37:08[July 7, 1969](https://dialadead.com/show/1969-07-07) — Piedmont Park, Atlanta, GA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Turn On Your Love Light in the same set, out of 103 times in the setlists we have.
+
+- [Drums](https://dialadead.com/song/drums) 40
+- [Cryptical Envelopment](https://dialadead.com/song/cryptical-envelopment) 9
+- [Dark Star](https://dialadead.com/song/dark-star) 6
+- [Not Fade Away](https://dialadead.com/song/not-fade-away) 6
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 5
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (313)
 
 ### 1967 · 3 nights

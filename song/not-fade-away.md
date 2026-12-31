@@ -36,6 +36,18 @@ Story from [“Not Fade Away (song)” on Wikipedia](https://en.wikipedia.org/wi
 - 16:46[May 26, 1977](https://dialadead.com/show/1977-05-26) — Baltimore Civic Center, Baltimore, MD
 - 16:46[May 28, 1977](https://dialadead.com/show/1977-05-28) — Hartford Civic Center, Hartford, CT
 
+## WHAT CAME NEXT
+
+The songs that most often followed Not Fade Away in the same set, out of 385 times in the setlists we have.
+
+- [Goin' Down the Road Feeling Bad](https://dialadead.com/song/goin-down-the-road-feeling-bad) 123
+- [Black Peter](https://dialadead.com/song/black-peter) 53
+- [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 29
+- [Wharf Rat](https://dialadead.com/song/wharf-rat) 25
+- [Stella Blue](https://dialadead.com/song/stella-blue) 24
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (527)
 
 ### 1969 · 4 nights

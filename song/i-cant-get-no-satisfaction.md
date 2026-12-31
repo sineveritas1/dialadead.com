@@ -24,6 +24,15 @@ The Grateful Dead played (I Can't Get No) Satisfaction on 28 nights that survive
 - 7:09[August 31, 1983](https://dialadead.com/show/1983-08-31) — Silva Hall, Hult Center, Eugene, OR
 - 6:59[June 18, 1992](https://dialadead.com/show/1992-06-18) — Charlotte Coliseum, Charlotte, NC
 
+## WHAT CAME NEXT
+
+The songs that most often followed (I Can't Get No) Satisfaction in the same set, out of 10 times in the setlists we have.
+
+- [Brokedown Palace](https://dialadead.com/song/brokedown-palace) 6
+- [It's All Over Now, Baby Blue](https://dialadead.com/song/its-all-over-now-baby-blue) 4
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (28)
 
 ### 1980 · 2 nights

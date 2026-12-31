@@ -42,6 +42,18 @@ Story from [“Bertha (song)” on Wikipedia](https://en.wikipedia.org/wiki/Bert
 - 9:28[April 6, 1971](https://dialadead.com/show/1971-04-06) — Manhattan Center, New York, NY
 - 9:22[October 19, 1994](https://dialadead.com/show/1994-10-19) — Madison Square Garden, New York, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Bertha in the same set, out of 381 times in the setlists we have.
+
+- [Good Lovin'](https://dialadead.com/song/good-lovin) 76
+- [Greatest Story Ever Told](https://dialadead.com/song/greatest-story-ever-told) 63
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 43
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 22
+- [Promised Land](https://dialadead.com/song/promised-land) 18
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (384)
 
 ### 1971 · 55 nights

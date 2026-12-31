@@ -44,6 +44,18 @@ Story from [“Cassidy (song)” on Wikipedia](https://en.wikipedia.org/wiki/Cas
 - 8:33[September 10, 1991](https://dialadead.com/show/1991-09-10) — Madison Square Garden, New York, NY
 - 8:31[February 25, 1990](https://dialadead.com/show/1990-02-25) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Cassidy in the same set, out of 317 times in the setlists we have.
+
+- [Don't Ease Me In](https://dialadead.com/song/dont-ease-me-in) 35
+- [Deal](https://dialadead.com/song/deal) 33
+- [Tennessee Jed](https://dialadead.com/song/tennessee-jed) 27
+- [Loser](https://dialadead.com/song/loser) 20
+- [Peggy-O](https://dialadead.com/song/peggy-o) 14
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (319)
 
 ### 1974 · 1 night

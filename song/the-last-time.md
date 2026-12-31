@@ -24,6 +24,18 @@ The Grateful Dead played The Last Time on 69 nights that survive on tape, from F
 - 7:31[June 25, 1994](https://dialadead.com/show/1994-06-25) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - 7:26[September 17, 1991](https://dialadead.com/show/1991-09-17) — Madison Square Garden, NYC, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed The Last Time in the same set, out of 67 times in the setlists we have.
+
+- [Stella Blue](https://dialadead.com/song/stella-blue) 15
+- [Black Peter](https://dialadead.com/song/black-peter) 11
+- [Morning Dew](https://dialadead.com/song/morning-dew) 7
+- [Standing on the Moon](https://dialadead.com/song/standing-on-the-moon) 7
+- [Days Between](https://dialadead.com/song/days-between) 6
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (69)
 
 ### 1990 · 7 nights

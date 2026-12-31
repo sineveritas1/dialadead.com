@@ -36,6 +36,18 @@ Story from [“Hard to Handle (song)” on Wikipedia](https://en.wikipedia.org/w
 - 11:30[April 28, 1971](https://dialadead.com/show/1971-04-28) — Fillmore East, New York, NY
 - 11:23[November 5, 1970](https://dialadead.com/show/1970-11-05) — Capitol Theater, Port Chester, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Hard to Handle in the same set, out of 119 times in the setlists we have.
+
+- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 10
+- [Cumberland Blues](https://dialadead.com/song/cumberland-blues) 10
+- [Mama Tried](https://dialadead.com/song/mama-tried) 7
+- [Casey Jones](https://dialadead.com/song/casey-jones) 7
+- [Cold Rain and Snow](https://dialadead.com/song/cold-rain-and-snow) 6
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (104)
 
 ### 1969 · 33 nights

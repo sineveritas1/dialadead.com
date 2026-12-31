@@ -24,6 +24,18 @@ The Grateful Dead played Way to Go Home on 89 nights that survive on tape, from 
 - 7:18[April 1, 1993](https://dialadead.com/show/1993-04-01) — Nassau Coliseum, Uniondale, NY
 - 7:16[June 18, 1995](https://dialadead.com/show/1995-06-18) — Giants Stadium, East Rutherford, NJ
 
+## WHAT CAME NEXT
+
+The songs that most often followed Way to Go Home in the same set, out of 92 times in the setlists we have.
+
+- [Corrina](https://dialadead.com/song/corrina) 14
+- [Truckin'](https://dialadead.com/song/truckin) 12
+- [Saint of Circumstance](https://dialadead.com/song/saint-of-circumstance) 8
+- [Crazy Fingers](https://dialadead.com/song/crazy-fingers) 7
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 7
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (89)
 
 ### 1992 · 22 nights

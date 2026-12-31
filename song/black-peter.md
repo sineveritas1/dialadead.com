@@ -42,6 +42,18 @@ Story from [“Black Peter (song)” on Wikipedia](https://en.wikipedia.org/wiki
 - 13:17[October 12, 1977](https://dialadead.com/show/1977-10-12) — Manor Downs, Austin, TX
 - 13:16[January 31, 1978](https://dialadead.com/show/1978-01-31) — Uptown Theater, Chicago, IL
 
+## WHAT CAME NEXT
+
+The songs that most often followed Black Peter in the same set, out of 348 times in the setlists we have.
+
+- [Around and Around](https://dialadead.com/song/around-and-around) 88
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 70
+- [Good Lovin'](https://dialadead.com/song/good-lovin) 22
+- [Throwing Stones](https://dialadead.com/song/throwing-stones) 22
+- [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 21
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (331)
 
 ### 1969 · 14 nights

@@ -69,6 +69,18 @@ Story from [“Touch of Grey” on Wikipedia](https://en.wikipedia.org/wiki/Touc
 - 8:55[November 1, 1990](https://dialadead.com/show/1990-11-01) — Wembley Arena, London, EN
 - 8:53[June 16, 1990](https://dialadead.com/show/1990-06-16) — Shoreline Amphitheatre, Mountain View, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Touch of Grey in the same set, out of 169 times in the setlists we have.
+
+- [Greatest Story Ever Told](https://dialadead.com/song/greatest-story-ever-told) 27
+- [Man Smart (Woman Smarter)](https://dialadead.com/song/man-smart-woman-smarter) 15
+- [Little Red Rooster](https://dialadead.com/song/little-red-rooster) 15
+- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 15
+- [Samson and Delilah](https://dialadead.com/song/samson-and-delilah) 14
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (206)
 
 ### 1982 · 9 nights

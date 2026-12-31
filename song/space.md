@@ -16,6 +16,18 @@ The Grateful Dead played Space on 1138 nights that survive on tape, from January
 
 1968: 1, 1972: 1, 1973: 1, 1974: 3, 1975: 1, 1976: 3, 1977: 3, 1978: 39, 1979: 58, 1980: 66, 1981: 70, 1982: 57, 1983: 59, 1984: 62, 1985: 67, 1986: 39, 1987: 82, 1988: 78, 1989: 70, 1990: 66, 1991: 71, 1992: 46, 1993: 75, 1994: 77, 1995: 43
 
+## WHAT CAME NEXT
+
+The songs that most often followed Space in the same set, out of 1,241 times in the setlists we have.
+
+- [The Other One](https://dialadead.com/song/the-other-one) 208
+- [The Wheel](https://dialadead.com/song/the-wheel) 189
+- [I Need a Miracle](https://dialadead.com/song/i-need-a-miracle) 109
+- [Truckin'](https://dialadead.com/song/truckin) 89
+- [Not Fade Away](https://dialadead.com/song/not-fade-away) 78
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (1138)
 
 ### 1968 · 1 night

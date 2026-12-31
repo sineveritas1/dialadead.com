@@ -36,6 +36,16 @@ Story from [“You Win Again (Hank Williams song)” on Wikipedia](https://en.wi
 - 5:17[July 26, 1972](https://dialadead.com/show/1972-07-26) — Paramount Theatre, Portland, Oregon
 - 4:58[April 14, 1972](https://dialadead.com/show/1972-04-14) — Tivoli Theater, Copenhagen, Denmark
 
+## WHAT CAME NEXT
+
+The songs that most often followed You Win Again in the same set, out of 25 times in the setlists we have.
+
+- [Not Fade Away](https://dialadead.com/song/not-fade-away) 4
+- [Jack Straw](https://dialadead.com/song/jack-straw) 4
+- [El Paso](https://dialadead.com/song/el-paso) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (22)
 
 ### 1971 · 10 nights

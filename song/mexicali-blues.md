@@ -38,6 +38,18 @@ Story from [“Mexicali Blues (song)” on Wikipedia](https://en.wikipedia.org/w
 - 7:32[December 27, 1991](https://dialadead.com/show/1991-12-27) — Oakland-Alameda County Coliseum, Oakland, CA
 - 7:32[June 13, 1993](https://dialadead.com/show/1993-06-13) — Rich Stadium, Orchard Park, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Mexicali Blues in the same set, out of 440 times in the setlists we have.
+
+- [Tennessee Jed](https://dialadead.com/song/tennessee-jed) 32
+- [Althea](https://dialadead.com/song/althea) 31
+- [Loser](https://dialadead.com/song/loser) 26
+- [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) 23
+- [Row Jimmy](https://dialadead.com/song/row-jimmy) 22
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (411)
 
 ### 1971 · 29 nights

@@ -24,6 +24,17 @@ The Grateful Dead played Mind Left Body Jam on 13 nights that survive on tape, f
 - 6:12[March 10, 1993](https://dialadead.com/show/1993-03-10) — Rosemont Horizon, Rosemont, IL
 - 3:27[December 30, 1983](https://dialadead.com/show/1983-12-30) — San Francisco Civic Auditorium, San Francisco, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Mind Left Body Jam in the same set, out of 29 times in the setlists we have.
+
+- [Drums](https://dialadead.com/song/drums) 6
+- [Morning Dew](https://dialadead.com/song/morning-dew) 3
+- [Dark Star](https://dialadead.com/song/dark-star) 3
+- [Wharf Rat](https://dialadead.com/song/wharf-rat) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (13)
 
 ### 1973 · 5 nights

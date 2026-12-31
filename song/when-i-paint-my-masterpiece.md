@@ -36,6 +36,18 @@ Story from [“When I Paint My Masterpiece” on Wikipedia](https://en.wikipedia
 - 7:15[February 22, 1993](https://dialadead.com/show/1993-02-22) — Oakland-Alameda County Coliseum, Oakland, CA
 - 7:11[July 4, 1989](https://dialadead.com/show/1989-07-04) — Rich Stadium, Orchard Park, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed When I Paint My Masterpiece in the same set, out of 141 times in the setlists we have.
+
+- [Bird Song](https://dialadead.com/song/bird-song) 39
+- [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) 9
+- [Tennessee Jed](https://dialadead.com/song/tennessee-jed) 8
+- [Loose Lucy](https://dialadead.com/song/loose-lucy) 8
+- [Ramble On Rose](https://dialadead.com/song/ramble-on-rose) 6
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (142)
 
 ### 1987 · 20 nights

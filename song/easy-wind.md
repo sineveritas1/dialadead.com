@@ -24,6 +24,18 @@ The Grateful Dead played Easy Wind on 40 nights that survive on tape, from Augus
 - 10:33[January 30, 1970](https://dialadead.com/show/1970-01-30) — The Warehouse, New Orleans, LA
 - 10:17[February 19, 1971](https://dialadead.com/show/1971-02-19) — Capitol Theatre, Port Chester, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Easy Wind in the same set, out of 46 times in the setlists we have.
+
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 5
+- [Cumberland Blues](https://dialadead.com/song/cumberland-blues) 4
+- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 3
+- [Mama Tried](https://dialadead.com/song/mama-tried) 3
+- [Candyman](https://dialadead.com/song/candyman) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (40)
 
 ### 1969 · 17 nights

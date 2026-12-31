@@ -24,6 +24,18 @@ The Grateful Dead played Doin' That Rag on 39 nights that survive on tape, from 
 - 8:14[May 30, 1969](https://dialadead.com/show/1969-05-30) — Springer's Inn, Portland, OR
 - 8:02[April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
 
+## WHAT CAME NEXT
+
+The songs that most often followed Doin' That Rag in the same set, out of 41 times in the setlists we have.
+
+- [Cryptical Envelopment](https://dialadead.com/song/cryptical-envelopment) 6
+- [He Was a Friend of Mine](https://dialadead.com/song/he-was-a-friend-of-mine) 5
+- [Cosmic Charlie](https://dialadead.com/song/cosmic-charlie) 3
+- [I'm a King Bee](https://dialadead.com/song/im-a-king-bee) 3
+- [Dark Star](https://dialadead.com/song/dark-star) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (39)
 
 ### 1969 · 39 nights

@@ -60,6 +60,18 @@ Story from [“Scarlet Begonias” on Wikipedia](https://en.wikipedia.org/wiki/S
 - 15:15[October 8, 1981](https://dialadead.com/show/1981-10-08) — Forum Theater, Copenhagen, DE
 - 15:09[June 24, 1991](https://dialadead.com/show/1991-06-24) — Sandstone Ampitheatre, Bonner Springs, KS
 
+## WHAT CAME NEXT
+
+The songs that most often followed Scarlet Begonias in the same set, out of 309 times in the setlists we have.
+
+- [Fire on the Mountain](https://dialadead.com/song/fire-on-the-mountain) 238
+- [Touch of Grey](https://dialadead.com/song/touch-of-grey) 8
+- [Mexicali Blues](https://dialadead.com/song/mexicali-blues) 4
+- [Black Throated Wind](https://dialadead.com/song/black-throated-wind) 4
+- [Promised Land](https://dialadead.com/song/promised-land) 4
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (303)
 
 ### 1974 · 28 nights

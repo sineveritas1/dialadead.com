@@ -24,6 +24,15 @@ The Grateful Dead played Wake Up Little Susie on 7 nights that survive on tape, 
 - 2:33[February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York , NY
 - 2:26[February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York , NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Wake Up Little Susie in the same set, out of 13 times in the setlists we have.
+
+- [Black Peter](https://dialadead.com/song/black-peter) 4
+- [New Speedway Boogie](https://dialadead.com/song/new-speedway-boogie) 4
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (7)
 
 ### 1970 · 7 nights

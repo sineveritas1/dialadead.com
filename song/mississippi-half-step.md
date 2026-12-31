@@ -42,6 +42,18 @@ Story from [“Mississippi Half-Step Uptown Toodeloo” on Wikipedia](https://en
 - 13:18[April 27, 1977](https://dialadead.com/show/1977-04-27) — Capitol Theater, Passaic, NJ
 - 13:03[March 21, 1991](https://dialadead.com/show/1991-03-21) — Capital Centre, Landover, MD
 
+## WHAT CAME NEXT
+
+The songs that most often followed Mississippi Half-Step in the same set, out of 234 times in the setlists we have.
+
+- [Franklin's Tower](https://dialadead.com/song/franklins-tower) 40
+- [Little Red Rooster](https://dialadead.com/song/little-red-rooster) 14
+- [Big River](https://dialadead.com/song/big-river) 12
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 11
+- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 10
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (219)
 
 ### 1972 · 24 nights

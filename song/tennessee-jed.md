@@ -24,6 +24,18 @@ The Grateful Dead played Tennessee Jed on 406 nights that survive on tape, from 
 - 12:13[May 28, 1977](https://dialadead.com/show/1977-05-28) — Hartford Civic Center, Hartford, CT
 - 11:51[May 5, 1977](https://dialadead.com/show/1977-05-05) — Veterans' Memorial Coliseum, New Haven, CT
 
+## WHAT CAME NEXT
+
+The songs that most often followed Tennessee Jed in the same set, out of 429 times in the setlists we have.
+
+- [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 38
+- [El Paso](https://dialadead.com/song/el-paso) 29
+- [The Music Never Stopped](https://dialadead.com/song/the-music-never-stopped) 28
+- [Jack Straw](https://dialadead.com/song/jack-straw) 25
+- [Let It Grow](https://dialadead.com/song/let-it-grow) 22
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (406)
 
 ### 1971 · 28 nights

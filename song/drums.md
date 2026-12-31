@@ -28,6 +28,18 @@ Notable performances of "Space" include a "Close Encounters"-themed performance 
 
 Story from [“Drums and Space” on Wikipedia](https://en.wikipedia.org/wiki/Drums_and_Space), by its contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). We turned it into plain text, left out tables and references, and added the links.
 
+## WHAT CAME NEXT
+
+The songs that most often followed Drums in the same set, out of 1,763 times in the setlists we have.
+
+- [Space](https://dialadead.com/song/space) 1197
+- [The Other One](https://dialadead.com/song/the-other-one) 209
+- [Good Lovin'](https://dialadead.com/song/good-lovin) 91
+- [Not Fade Away](https://dialadead.com/song/not-fade-away) 46
+- [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 42
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (1498)
 
 ### 1967 · 2 nights

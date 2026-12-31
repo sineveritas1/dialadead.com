@@ -24,6 +24,18 @@ The Grateful Dead played The Other One on 532 nights that survive on tape, from 
 - 30:53[September 3, 1972](https://dialadead.com/show/1972-09-03) — Folsom Field, U of Colorado, Boulder, CO
 - 29:51[May 24, 1972](https://dialadead.com/show/1972-05-24) — Strand Lyceum, London, England
 
+## WHAT CAME NEXT
+
+The songs that most often followed The Other One in the same set, out of 653 times in the setlists we have.
+
+- [Wharf Rat](https://dialadead.com/song/wharf-rat) 162
+- [Cryptical Envelopment](https://dialadead.com/song/cryptical-envelopment) 123
+- [Stella Blue](https://dialadead.com/song/stella-blue) 83
+- [Black Peter](https://dialadead.com/song/black-peter) 37
+- [Drums](https://dialadead.com/song/drums) 30
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (532)
 
 ### 1967 · 4 nights

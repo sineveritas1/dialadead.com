@@ -42,6 +42,18 @@ Story from [“Stella Blue” on Wikipedia](https://en.wikipedia.org/wiki/Stella
 - 12:54[September 29, 1977](https://dialadead.com/show/1977-09-29) — Paramount Northwest Theater, Seattle, WA
 - 12:46[January 18, 1978](https://dialadead.com/show/1978-01-18) — Stockton Civic Auditorium, Stockton, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Stella Blue in the same set, out of 327 times in the setlists we have.
+
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 81
+- [Around and Around](https://dialadead.com/song/around-and-around) 56
+- [Throwing Stones](https://dialadead.com/song/throwing-stones) 42
+- [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 24
+- [Good Lovin'](https://dialadead.com/song/good-lovin) 19
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (319)
 
 ### 1972 · 19 nights

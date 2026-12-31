@@ -24,6 +24,18 @@ The Grateful Dead played Let It Grow on 258 nights that survive on tape, from Se
 - 17:20[June 27, 1976](https://dialadead.com/show/1976-06-27) — Auditorium Theatre, Chicago, IL
 - 15:49[April 15, 1978](https://dialadead.com/show/1978-04-15) — William and Mary College Hall, Williamsburg, VA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Let It Grow in the same set, out of 136 times in the setlists we have.
+
+- [Deal](https://dialadead.com/song/deal) 24
+- [Don't Ease Me In](https://dialadead.com/song/dont-ease-me-in) 16
+- [Drums](https://dialadead.com/song/drums) 15
+- [Wharf Rat](https://dialadead.com/song/wharf-rat) 7
+- [Stella Blue](https://dialadead.com/song/stella-blue) 6
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (258)
 
 ### 1973 · 21 nights

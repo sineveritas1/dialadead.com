@@ -24,6 +24,15 @@ The Grateful Dead played Playing in the Band Reprise on 51 nights that survive o
 - 8:52[December 6, 1992](https://dialadead.com/show/1992-12-06) — Compton Terrace Amphitheatre, Tempe, AZ
 - 8:36[March 21, 1986](https://dialadead.com/show/1986-03-21) — Hampton Coliseum, Hampton, VA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Playing in the Band Reprise in the same set, out of 18 times in the setlists we have.
+
+- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 4
+- [Drums](https://dialadead.com/song/drums) 4
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (51)
 
 ### 1973 · 1 night

@@ -59,6 +59,16 @@ Story from [“Alabama Getaway” on Wikipedia](https://en.wikipedia.org/wiki/Al
 - 7:41[August 19, 1980](https://dialadead.com/show/1980-08-19) — Upltown Theater, Chicago, IL
 - 7:34[March 7, 1981](https://dialadead.com/show/1981-03-07) — Cole Field House, U of Maryland, College Park, MD
 
+## WHAT CAME NEXT
+
+The songs that most often followed Alabama Getaway in the same set, out of 132 times in the setlists we have.
+
+- [Greatest Story Ever Told](https://dialadead.com/song/greatest-story-ever-told) 59
+- [Promised Land](https://dialadead.com/song/promised-land) 58
+- [Johnny B. Goode](https://dialadead.com/song/johnny-b-goode) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (125)
 
 ### 1979 · 14 nights

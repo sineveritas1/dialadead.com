@@ -24,6 +24,15 @@ The Grateful Dead played Wave That Flag on 14 nights that survive on tape, from 
 - 6:45[March 26, 1973](https://dialadead.com/show/1973-03-26) — Baltimore Civic Center, Baltimore, MD
 - 6:37[February 22, 1973](https://dialadead.com/show/1973-02-22) — Assembly Hall, U. of Il., Champaign-Urbana, IL
 
+## WHAT CAME NEXT
+
+The songs that most often followed Wave That Flag in the same set, out of 15 times in the setlists we have.
+
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 3
+- [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (14)
 
 ### 1973 · 14 nights

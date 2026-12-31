@@ -24,6 +24,18 @@ The Grateful Dead played Spanish Jam on 44 nights that survive on tape, from Jan
 - 8:59[May 16, 1981](https://dialadead.com/show/1981-05-16) — Barton Hall, Cornell University, Ithica, NY
 - 8:43[January 20, 1968](https://dialadead.com/show/1968-01-20) — The Eureka Municipal Auditorium, Eureka, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Spanish Jam in the same set, out of 52 times in the setlists we have.
+
+- [The Other One](https://dialadead.com/song/the-other-one) 14
+- [Truckin'](https://dialadead.com/song/truckin) 9
+- [Wharf Rat](https://dialadead.com/song/wharf-rat) 4
+- [Drums](https://dialadead.com/song/drums) 3
+- [The Wheel](https://dialadead.com/song/the-wheel) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (44)
 
 ### 1968 · 7 nights

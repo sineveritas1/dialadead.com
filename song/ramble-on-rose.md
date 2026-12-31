@@ -24,6 +24,18 @@ The Grateful Dead played Ramble On Rose on 298 nights that survive on tape, from
 - 10:51[February 23, 1992](https://dialadead.com/show/1992-02-23) — Oakland-Alameda County Coliseum, Oakland, CA
 - 10:41[December 27, 1987](https://dialadead.com/show/1987-12-27) — Oakland-Alameda County Coliseum, Oakland, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Ramble On Rose in the same set, out of 317 times in the setlists we have.
+
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 24
+- [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 20
+- [Let It Grow](https://dialadead.com/song/let-it-grow) 20
+- [El Paso](https://dialadead.com/song/el-paso) 19
+- [Cassidy](https://dialadead.com/song/cassidy) 14
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (298)
 
 ### 1971 · 23 nights

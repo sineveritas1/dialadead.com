@@ -24,6 +24,17 @@ The Grateful Dead played Spoonful on 51 nights that survive on tape, from Octobe
 - 6:55[October 31, 1991](https://dialadead.com/show/1991-10-31) — Oakland-Alameda County Coliseum, Oakland, CA
 - 6:55[July 31, 1994](https://dialadead.com/show/1994-07-31) — The Palace, Auburn Hills, MI
 
+## WHAT CAME NEXT
+
+The songs that most often followed Spoonful in the same set, out of 53 times in the setlists we have.
+
+- [Drums](https://dialadead.com/song/drums) 14
+- [He's Gone](https://dialadead.com/song/hes-gone) 6
+- [Black Peter](https://dialadead.com/song/black-peter) 5
+- [Jack-A-Roe](https://dialadead.com/song/jack-a-roe) 4
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (51)
 
 ### 1981 · 1 night

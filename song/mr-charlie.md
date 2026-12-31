@@ -24,6 +24,18 @@ The Grateful Dead played Mr. Charlie on 45 nights that survive on tape, from Jul
 - 6:00[August 4, 1971](https://dialadead.com/show/1971-08-04) — Terminal Island Correctional Facility, San Pedro, CA
 - 5:48[May 26, 1972](https://dialadead.com/show/1972-05-26) — The Strand Lyceum, London, England
 
+## WHAT CAME NEXT
+
+The songs that most often followed Mr. Charlie in the same set, out of 53 times in the setlists we have.
+
+- [Sugaree](https://dialadead.com/song/sugaree) 11
+- [Beat It On Down the Line](https://dialadead.com/song/beat-it-on-down-the-line) 9
+- [Black Throated Wind](https://dialadead.com/song/black-throated-wind) 7
+- [Jack Straw](https://dialadead.com/song/jack-straw) 5
+- [Tennessee Jed](https://dialadead.com/song/tennessee-jed) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (45)
 
 ### 1971 · 18 nights

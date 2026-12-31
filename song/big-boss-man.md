@@ -36,6 +36,18 @@ Story from [“Big Boss Man (song)” on Wikipedia](https://en.wikipedia.org/wik
 - 7:56[April 13, 1971](https://dialadead.com/show/1971-04-13) — Catholic Youth Center, Scranton, PA
 - 7:56[May 30, 1971](https://dialadead.com/show/1971-05-30) — Winterland Arena, San Francisco, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Big Boss Man in the same set, out of 80 times in the setlists we have.
+
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 7
+- [Cryptical Envelopment](https://dialadead.com/song/cryptical-envelopment) 5
+- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 4
+- [Mama Tried](https://dialadead.com/song/mama-tried) 3
+- [Casey Jones](https://dialadead.com/song/casey-jones) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (71)
 
 ### 1966 · 5 nights

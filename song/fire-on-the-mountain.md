@@ -54,6 +54,18 @@ Story from [“Fire on the Mountain (Grateful Dead song)” on Wikipedia](https:
 - 20:32[September 1, 1979](https://dialadead.com/show/1979-09-01) — Holleder Memorial Stadium, Rochester, NY
 - 20:18[March 30, 1994](https://dialadead.com/show/1994-03-30) — The Omni, Atlanta, GA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Fire on the Mountain in the same set, out of 247 times in the setlists we have.
+
+- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 66
+- [Samson and Delilah](https://dialadead.com/song/samson-and-delilah) 33
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 25
+- [Man Smart (Woman Smarter)](https://dialadead.com/song/man-smart-woman-smarter) 19
+- [Drums](https://dialadead.com/song/drums) 13
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (248)
 
 ### 1977 · 23 nights

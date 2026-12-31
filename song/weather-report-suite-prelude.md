@@ -24,6 +24,14 @@ The Grateful Dead played Weather Report Suite Prelude on 31 nights that survive 
 - 6:00[November 19, 1972](https://dialadead.com/show/1972-11-19) — Hofheinz Pavilion, Houston, TX
 - 5:05[February 24, 1974](https://dialadead.com/show/1974-02-24) — Winterland Arena, San Francisco, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Weather Report Suite Prelude in the same set, out of 53 times in the setlists we have.
+
+- [Weather Report Suite Part 1](https://dialadead.com/song/weather-report-suite-part-1) 47
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (31)
 
 ### 1972 · 2 nights

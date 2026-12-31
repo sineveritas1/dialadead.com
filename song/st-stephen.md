@@ -36,6 +36,18 @@ Story from [“St. Stephen (song)” on Wikipedia](https://en.wikipedia.org/wiki
 - 10:44[June 15, 1976](https://dialadead.com/show/1976-06-15) — Beacon Theatre, New York, NY
 - 9:57[June 13, 1969](https://dialadead.com/show/1969-06-13) — Fresno Convention Center, Fresno, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed St. Stephen in the same set, out of 193 times in the setlists we have.
+
+- [The Eleven](https://dialadead.com/song/the-eleven) 77
+- [Not Fade Away](https://dialadead.com/song/not-fade-away) 47
+- [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 9
+- [Drums](https://dialadead.com/song/drums) 7
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 5
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (146)
 
 ### 1968 · 15 nights

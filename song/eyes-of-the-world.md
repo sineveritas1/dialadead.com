@@ -55,6 +55,18 @@ Story from [“Eyes of the World (Grateful Dead song)” on Wikipedia](https://e
 - 23:09[June 30, 1974](https://dialadead.com/show/1974-06-30) — Springfield Civic Center, Springfield, MA
 - 22:56[March 31, 1991](https://dialadead.com/show/1991-03-31) — Greensboro Coliseum, Greensboro, NC
 
+## WHAT CAME NEXT
+
+The songs that most often followed Eyes of the World in the same set, out of 379 times in the setlists we have.
+
+- [Drums](https://dialadead.com/song/drums) 187
+- [China Doll](https://dialadead.com/song/china-doll) 25
+- Jam 20
+- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 14
+- [Stella Blue](https://dialadead.com/song/stella-blue) 12
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (366)
 
 ### 1973 · 48 nights

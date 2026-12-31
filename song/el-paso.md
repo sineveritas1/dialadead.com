@@ -36,6 +36,18 @@ Story from [“El Paso (song)” on Wikipedia](https://en.wikipedia.org/wiki/El_
 - 8:02[April 26, 1972](https://dialadead.com/show/1972-04-26) — Jahrhunderthalle, Frankfurt, West Germany
 - 7:57[March 22, 1972](https://dialadead.com/show/1972-03-22) — Academy of Music, New York, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed El Paso in the same set, out of 395 times in the setlists we have.
+
+- [Tennessee Jed](https://dialadead.com/song/tennessee-jed) 37
+- [Row Jimmy](https://dialadead.com/song/row-jimmy) 31
+- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 20
+- [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) 19
+- [Ramble On Rose](https://dialadead.com/song/ramble-on-rose) 18
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (366)
 
 ### 1970 · 6 nights

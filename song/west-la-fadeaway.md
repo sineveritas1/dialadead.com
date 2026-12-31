@@ -57,6 +57,18 @@ Story from [“West L.A. Fadeaway” on Wikipedia](https://en.wikipedia.org/wiki
 - 10:13[August 24, 1985](https://dialadead.com/show/1985-08-24) — Boreal Ridge Ski Resort, Donner's Summit, CA
 - 10:07[June 25, 1992](https://dialadead.com/show/1992-06-25) — Soldier Field, Chicago, IL
 
+## WHAT CAME NEXT
+
+The songs that most often followed West L.A. Fadeaway in the same set, out of 137 times in the setlists we have.
+
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 13
+- [Little Red Rooster](https://dialadead.com/song/little-red-rooster) 12
+- [Mama Tried](https://dialadead.com/song/mama-tried) 11
+- [My Brother Esau](https://dialadead.com/song/my-brother-esau) 11
+- [Queen Jane Approximately](https://dialadead.com/song/queen-jane-approximately) 11
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (135)
 
 ### 1982 · 8 nights

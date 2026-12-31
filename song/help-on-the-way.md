@@ -24,6 +24,14 @@ The Grateful Dead played Help on the Way on 110 nights that survive on tape, fro
 - 6:52[April 29, 1977](https://dialadead.com/show/1977-04-29) — The Palladium, New York, NY
 - 6:05[June 24, 1991](https://dialadead.com/show/1991-06-24) — Sandstone Ampitheatre, Bonner Springs, KS
 
+## WHAT CAME NEXT
+
+The songs that most often followed Help on the Way in the same set, out of 110 times in the setlists we have.
+
+- [Slipknot!](https://dialadead.com/song/slipknot) 110
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (110)
 
 ### 1975 · 4 nights

@@ -36,6 +36,18 @@ Story from [“See See Rider” on Wikipedia](https://en.wikipedia.org/wiki/See_
 - 10:12[April 3, 1982](https://dialadead.com/show/1982-04-03) — The Scope, Norfolk, VA
 - 10:07[June 13, 1984](https://dialadead.com/show/1984-06-13) — Red Rocks Amphitheatre, Morrison, CO
 
+## WHAT CAME NEXT
+
+The songs that most often followed C.C. Rider in the same set, out of 127 times in the setlists we have.
+
+- [Althea](https://dialadead.com/song/althea) 16
+- [Bird Song](https://dialadead.com/song/bird-song) 13
+- [Ramble On Rose](https://dialadead.com/song/ramble-on-rose) 12
+- [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) 9
+- [Loser](https://dialadead.com/song/loser) 9
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (122)
 
 ### 1979 · 2 nights

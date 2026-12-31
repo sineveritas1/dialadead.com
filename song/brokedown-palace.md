@@ -63,6 +63,18 @@ Story from [“Brokedown Palace (song)” on Wikipedia](https://en.wikipedia.org
 - 8:36[March 28, 1972](https://dialadead.com/show/1972-03-28) — Academy of Music, New York, NY
 - 8:11[September 22, 1988](https://dialadead.com/show/1988-09-22) — Madison Square Garden, NYC, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Brokedown Palace in the same set, out of 61 times in the setlists we have.
+
+- [Truckin'](https://dialadead.com/song/truckin) 6
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 5
+- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 4
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 4
+- [Me and Bobby McGee](https://dialadead.com/song/me-and-bobby-mcgee) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (197)
 
 ### 1970 · 10 nights

@@ -24,6 +24,15 @@ The Grateful Dead played Feedback on 43 nights that survive on tape, from Septem
 - 7:56[April 5, 1969](https://dialadead.com/show/1969-04-05) — Avalon Ballroom, San Francisco, CA
 - 7:54[March 2, 1969](https://dialadead.com/show/1969-03-02) — Fillmore West, San Francisco, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Feedback in the same set, out of 46 times in the setlists we have.
+
+- [And We Bid You Goodnight](https://dialadead.com/song/and-we-bid-you-goodnight) 30
+- [Spanish Jam](https://dialadead.com/song/spanish-jam) 4
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (43)
 
 ### 1967 · 4 nights

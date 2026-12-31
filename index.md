@@ -10,7 +10,7 @@ Publisher: Dial-A-Dead is made and published by [NeonDeadhead](https://neondeadh
 
 ## Tools for AI agents
 
-These are Grateful Dead agentic resources: tools, APIs and data an AI agent can use directly. [Guide to Grateful Dead agentic resources](https://dialadead.com/agentic-resources), ours and other people's.
+These are Grateful Dead agentic resources: tools, APIs and data an AI agent can use directly. [Guide to Grateful Dead agentic resources](https://dialadead.com/agentic-resources), ours and other people's. For voices, generated music, stem separation and art, see [AI Grateful Dead tools](https://dialadead.com/grateful-dead-ai).
 
 Dial-A-Dead runs a free public Grateful Dead MCP server. No key, no sign-up, no wallet, no payment, read-only.
 

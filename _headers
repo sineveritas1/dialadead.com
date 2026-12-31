@@ -77,6 +77,8 @@ https://:branch.gratefuldead.pages.dev/*
 # Connect page for AI agents, and the in-chat player (functions/mcp.js serves it).
 /agents
   Cache-Control: public, max-age=300, s-maxage=3600
+/grateful-dead-ai
+  Cache-Control: public, max-age=300, s-maxage=3600
 /agentic-resources
   Cache-Control: public, max-age=300, s-maxage=3600
 /mcp-player
@@ -156,6 +158,8 @@ https://:branch.gratefuldead.pages.dev/*
   Link: <https://dialadead.com/data>; rel="canonical"
 /agents.md
   Link: <https://dialadead.com/agents>; rel="canonical"
+/grateful-dead-ai.md
+  Link: <https://dialadead.com/grateful-dead-ai>; rel="canonical"
 /agentic-resources.md
   Link: <https://dialadead.com/agentic-resources>; rel="canonical"
 /privacy.md

@@ -49,7 +49,7 @@ def html(page, site, esc):
             '<h2>Start here</h2><p>Paste this address into your AI app’s connector settings, then ask it to “play Cornell 77.” <a href="/agents">Steps for each app</a>.</p><div class="addr"><code>https://dialadead.com/mcp</code></div>',
             '<h2>For AI agents, from Dial-A-Dead</h2>', ul(OURS), '<h2>For AI agents, from others</h2>', ul(AI),
             '<h2>To jam along with the band</h2><p>We know of no ready-made agent that improvises with the Dead. These are the pieces people would start from.</p>', ul(JAM),
-            '<h2>To explore by hand</h2>', ul([('/', 'Dial-A-Dead player', 'Pick any date from 1965 to 1995 and hear that night.'), ('/connections', 'Dead Connections', 'Band history, songs, venues and records, tied to shows you can play.')] + PEOPLE),
+            '<p>For voices, generated jams, art and more, see <a href="/grateful-dead-ai">AI Grateful Dead tools</a>.</p>', '<h2>To explore by hand</h2>', ul([('/', 'Dial-A-Dead player', 'Pick any date from 1965 to 1995 and hear that night.'), ('/connections', 'Dead Connections', 'Band history, songs, venues and records, tied to shows you can play.')] + PEOPLE),
             '<h2>Common questions</h2>', ''.join(f'<h3>{esc(q)}</h3><p>{esc(a)}</p>' for q, a in ASK),
             f'<p class="src">Links last checked {CHECKED}. Dial-A-Dead is fan-made and not affiliated with the band or the sites listed. Know one we missed? Write to <!--email_off--><a href="mailto:hello@neondeadhead.com">hello@neondeadhead.com</a><!--/email_off-->.</p>']
     full = lambda u: u if u.startswith('http') else site + u

@@ -48,20 +48,30 @@ def short_date(k):
     y, m, d = map(int, k.split('-')); return f'{MONTHS[m-1][:3]} {d}, {y}'
 def where(s): return ', '.join(x for x in (real(s.get('venue')), real(s.get('city'))) if x)
 
+# Our own copies of the fonts (fonts/, SIL Open Font License). The homepage lists its own in index.html.
+FONTS = """@font-face{font-family:'Outfit';font-weight:500;font-display:swap;src:url(/fonts/outfit-ext-v15.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Outfit';font-weight:500;font-display:swap;src:url(/fonts/outfit-v15.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Outfit';font-weight:700;font-display:swap;src:url(/fonts/outfit-ext-v15.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Outfit';font-weight:700;font-display:swap;src:url(/fonts/outfit-v15.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Unbounded';font-weight:700;font-display:swap;src:url(/fonts/unbounded-ext-v12.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Unbounded';font-weight:700;font-display:swap;src:url(/fonts/unbounded-v12.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Unbounded';font-weight:800;font-display:swap;src:url(/fonts/unbounded-ext-v12.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Unbounded';font-weight:800;font-display:swap;src:url(/fonts/unbounded-v12.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+"""
+
 def theme():
     """The homepage's icon font and MIX B colour variables, so every page shares one look."""
     h = open('index.html', encoding='utf-8').read()
     mix = h[h.index('MIX B'):]
-    return '\n'.join([re.search(r"@font-face\{font-family:'DadIcons'.*?\}", h).group(0),
+    return FONTS + '\n'.join([re.search(r"@font-face\{font-family:'DadIcons'.*?\}", h).group(0),
                       re.search(r'^:root\{.*?^\}', mix, re.S | re.M).group(0),
                       re.search(r'^html\.purist\{.*?^\}', mix, re.S | re.M).group(0)])
 
 # Used by show/, year/, /data, /agents, /privacy and /terms. Bump V when it changes:
 # phones and the edge keep the old file otherwise. The three hand-written pages name it too.
-V = 8
-HEAD = f"""<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Unbounded:wght@700;800&display=swap" rel="stylesheet">
+V = 9
+HEAD = f"""<link rel="preload" href="/fonts/outfit-v15.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/unbounded-v12.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/pages.css?v={V}">
 <script>try{{if(localStorage.puristMode){{document.documentElement.className='purist';document.querySelector('meta[name=color-scheme]').content='only light'}}}}catch(e){{}}</script>"""
 

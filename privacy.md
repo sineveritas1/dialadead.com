@@ -22,7 +22,7 @@ Your AI app sends us only the tool request, such as a date, a song or a search p
 
 ## Services involved
 
-Cloudflare delivers the site and runs the connector. Audio comes straight from the Internet Archive, images from Cloudinary and fonts from Google. Like any web host, they see your IP address when your device loads something from them, under their own policies.
+Cloudflare delivers the site and runs the connector. Audio comes straight from the Internet Archive and images from Cloudinary. Like any web host, they see your IP address when your device loads something from them, under their own policies.
 
 The site has an address for optional crypto tips, which may be switched on later. If you or your agent sends one, the payment goes through a payment service and is recorded on a public blockchain, including the sending wallet's address. We don't keep our own list of who tipped.
 

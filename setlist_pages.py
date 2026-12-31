@@ -47,13 +47,13 @@ def nav(prev, nxt):
 def untaped(k, sets, prev, nxt, near, known):
     """A night with a setlist and no recording: say so plainly, and offer the nearest night that has one."""
     d, y, w = long_date(k), k[:4], place(sets[0])
-    title = f'Grateful Dead setlist, {d}' + (f' — {w}' if w else '') + ' | DIAL·A·DEAD'
+    title = P.show_title(k, w, sets)
     desc = f'What the Grateful Dead played on {d}' + (f' at {w}' if w else '') + f': {line(sets)}. We have the setlist, but no recording to play.'
-    body = (f'<div class="crumbs"><a href="/">Home</a> › <a href="/shows">Shows</a> › <a href="/year/{y}">{y}</a> › {esc(d)}</div><h1>Grateful Dead — {esc(d)}</h1>'
+    body = (f'<div class="crumbs"><a href="/">Home</a> › <a href="/shows">Shows</a> › <a href="/year/{y}">{y}</a> › {esc(d)}</div>' + P.show_h1(k)
             + (f'<div class="where">{esc(w)}</div>' if w else '') + '<div class="meta">Setlist only · we have no recording of this night</div>'
             + section(sets, known) + ('<p>Setlists from the early years are often partial.</p>' if y < '1971' else '')
             + f'<h2>HEAR THE NEAREST NIGHT ON TAPE</h2><a class="play" href="/?date={near}">▶ PLAY {esc(long_date(near).upper())}</a>' + nav(prev, nxt))
-    ld = {'@context': 'https://schema.org', '@type': 'MusicEvent', 'name': f'Grateful Dead — {d}', 'startDate': k, 'endDate': k, 'description': desc,
+    ld = {'@context': 'https://schema.org', '@type': 'MusicEvent', 'name': f'Grateful Dead — {d}', 'alternateName': f'Grateful Dead {P.num_date(k)}', 'startDate': k, 'endDate': k, 'description': desc,
           'performer': {'@type': 'MusicGroup', 'name': 'Grateful Dead'}, 'workPerformed': ld_songs(sets), 'url': f'{SITE}/show/{k}',
           'location': {'@type': 'Place', 'name': real(sets[0]['venue']) or 'Unknown venue', 'address': real(sets[0]['city']) or 'Unknown'}}
     return P.page(title, desc, f'/show/{k}', body, ld)

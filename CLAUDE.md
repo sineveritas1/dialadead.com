@@ -179,6 +179,8 @@ it. The fix is plain HTML that reads without JS:
   JSON-LD, a **▶ PLAY THIS SHOW** link to `/?date=…`) and one per year, plus
   `sitemap.xml`. Cloudflare Pages serves `foo.html` at `/foo`; link without
   the extension.
+- Show titles and headings lead with the date as numbers (`5/8/77`, `num_date()`): over half the searches Search Console listed in
+  December 2026 were typed that way. Keep the written-out date beside it.
 - When the player loads a show that is in `shows.json`, `setShowSeo()` sets the
   canonical to `/show/<date>`, so the static page is the one that ranks.
 
@@ -292,6 +294,7 @@ changed dates against the current file.
 - **Tool descriptions are graded.** Glama scores each tool and says why on its page (`glama.ai/mcp/connectors/io.github.sineveritas1/dial-a-dead/tools/<name>`);
   the weakest counts most. Each one says what it does, when to use it, which of our tools to use instead, and what happens with no match.
   Describe every input. Don't rename tools: saved setups would break.
+  Scores move between scans by themselves (the same names got 5/5, then 3/5, on December 30, 2026): compare the scan time with the merge time before blaming a change.
 - **Lean MCP** (`/mcp/lean`, `functions/mcp/lean.js`): two plain-words tools over `_ask.js`, short text answers, no player or schemas. `/mcp` stays the main server and the only one in
   `server.json` and listings; lean is found through its card, the catalogs, `llms.txt` and `/agents#lean`. Those say "under 500 tokens to connect", so recount after changing its tools (414 in o200k at launch).
   Counted as `lean:<tool>`.

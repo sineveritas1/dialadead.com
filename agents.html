@@ -77,6 +77,17 @@
 </ul>
 <p>Not here: tickets, new tours, lyrics, or studio albums to stream.</p>
 
+<h2 id="lean">Lean MCP</h2>
+<p>Most people should use the main address above: it has every tool and the player. If your agent counts tokens, there is a lean one too:</p>
+<pre>https://dialadead.com/mcp/lean</pre>
+<ul>
+<li><b>Under 500 tokens to connect.</b> The main server takes about 7,000, because it describes 12 tools and all their results.</li>
+<li><b>Two tools, plain words.</b> <code>play_dead</code> gives a link that plays. <code>ask_dead</code> covers shows, setlists, songs, history and connections.</li>
+<li><b>Short answers.</b> Plain text with links and sources, and no audio file lists.</li>
+<li><b>Same shows and data,</b> free, with no key.</li>
+</ul>
+<p>What it leaves out: the in-chat player, custom mixes and structured results. It matches requests by pattern, so send one clear request at a time. We counted the tokens with OpenAI's o200k tokenizer on December 31, 2026; other models count a little differently. <a href="/mcp/lean/server-card">Server card</a></p>
+
 <h2>Agent to agent</h2>
 <p>If your agent speaks A2A, it can talk to ours directly at <code>https://dialadead.com/a2a</code>. Send “Every Dark Star at Winterland” and it answers with text, data and links that play. There is no key. It matches requests by pattern, not with an AI model, so send one clear request at a time. <a href="/.well-known/agent-card.json">Agent card</a></p>
 

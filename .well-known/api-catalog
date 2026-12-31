@@ -33,6 +33,21 @@
      "type": "application/mcp-server-card+json"
     }
    ]
+  },
+  {
+   "anchor": "https://dialadead.com/mcp/lean",
+   "service-doc": [
+    {
+     "href": "https://dialadead.com/agents#lean",
+     "type": "text/html"
+    }
+   ],
+   "service-desc": [
+    {
+     "href": "https://dialadead.com/mcp/lean/server-card",
+     "type": "application/mcp-server-card+json"
+    }
+   ]
   }
  ]
 }

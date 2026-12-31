@@ -100,6 +100,13 @@ https://:branch.gratefuldead.pages.dev/*
   Access-Control-Allow-Headers: Content-Type, If-None-Match
   Access-Control-Expose-Headers: ETag
   Cache-Control: public, max-age=3600
+/mcp/lean/server-card
+  Content-Type: application/mcp-server-card+json
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET
+  Access-Control-Allow-Headers: Content-Type, If-None-Match
+  Access-Control-Expose-Headers: ETag
+  Cache-Control: public, max-age=3600
 /.well-known/mcp/*
   Access-Control-Allow-Origin: *
 /.well-known/ai-catalog.json

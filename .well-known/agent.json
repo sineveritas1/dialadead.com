@@ -1,6 +1,6 @@
 {
   "name": "Dial-A-Dead",
-  "version": "1.9.0",
+  "version": "1.10.0",
   "description": "Grateful Dead music and history specialist. Finds and plays live concerts from 1965-1995, follows songs through the years, and answers questions about the band with sources. Free, no key. Matches requests by pattern, not with a language model: send one clear request at a time. No tickets, new tours or lyrics.",
   "supportedInterfaces": [
     {

@@ -24,7 +24,7 @@ const fits=(r,q)=>{
   const s=r.structuredContent, w=words(q).filter(x=>x.length>2), a=s.articles[0]; if(s.song) return true; if(!a) return false; if(!w.length) return true;
   const n=t=>w.filter(x=>new RegExp('\\b'+x,'i').test(t)).length; return n(a.title)>0||n(a.text)/w.length>.6;
 };
-async function answer(parts,ctx){
+export async function answer(parts,ctx,via='a2a'){
   const d=await load(ctx.env,ctx.request.url), run=(t,a)=>{used=t;return call(t,a,ctx);}; let used='', failed=0, r=null;
   const asked=parts.map(p=>isObj(p)&&(isObj(p.data)?p.data:null)).find(Boolean), text=parts.map(p=>isObj(p)&&typeof p.text==='string'?p.text:'').join(' ').trim();
   if(!asked&&!text) throw new Rpc(-32005,'Send a text part or a data part','CONTENT_TYPE_NOT_SUPPORTED');
@@ -43,8 +43,8 @@ async function answer(parts,ctx){
       }
     }
   }catch(e){if(!(e instanceof Bad)) throw e;failed=1;r={content:[{text:e.message}]};}
-  if(used&&ctx.env.DB) ctx.waitUntil(bumpTool(ctx.env,'a2a:'+used,failed||!r).catch(e=>console.error('tally',e&&e.message)));
-  return r?{text:r.content[0].text,data:r.structuredContent,tool:used}:{text:HELP};
+  if(used&&ctx.env.DB) ctx.waitUntil(bumpTool(ctx.env,via+':'+used,failed||!r).catch(e=>console.error('tally',e&&e.message)));
+  return r?{text:r.content[0].text,data:r.structuredContent,tool:used,failed}:{text:HELP};
 }
 // null when the caller names formats and none is one of ours
 function formats(want){

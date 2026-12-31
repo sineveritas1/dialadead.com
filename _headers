@@ -19,7 +19,7 @@ https://:branch.gratefuldead.pages.dev/*
   Vary: Accept
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
 
-# Caching. Nothing here is fingerprinted (no hashed file names), so nothing
+# Caching. Only fonts carry a version in their file name, so nothing else
 # gets "immutable": a long browser TTL on pages.css would keep old styles on
 # phones for a year after a deploy. Each path gets one Cache-Control line only;
 # Pages joins duplicate headers with a comma, so rules must not overlap.
@@ -129,6 +129,9 @@ https://:branch.gratefuldead.pages.dev/*
 # Static assets (not fingerprinted, so a day in browsers, a week at the edge).
 /pages.css
   Cache-Control: public, max-age=86400, s-maxage=604800
+# Fonts carry their version in the name, so they can stay cached for a year. A new version needs a new name.
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
 /Skull.png
   Cache-Control: public, max-age=604800, s-maxage=604800
 

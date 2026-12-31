@@ -47,6 +47,7 @@ repo root.
 | `openapi.json`, `.well-known/api-catalog` | Lists of the open APIs, for agents and catalogs. |
 | `privacy.html`, `terms.html` | Required by app directories. Linked from `/agents`, not the homepage. Keep them true if storage changes. |
 | `longest.json`, `build_lengths.py` | **Generated** top 10 longest versions per song. Lengths that stand out are checked against other tapes of the night (two songs on one track is common); `REAL` lists true ones that check would drop. ~30 min, polite pacing; `--offline` rewrites from `.tracks_cache.json`. Run `build_data.py` after. |
+| `fonts/` | Outfit and Unbounded, served by us (SIL Open Font License: keep the `OFL-*.txt` files). Cached for a year, so a new version needs a new file name. The homepage uses the smaller `outfit-600`; every other page gets `FONTS` from `build_pages.py`. |
 | `build_icons.py` | **Regenerates** the small `DadIcons` font embedded in `index.html`, which draws every symbol (▶ ★ ♥ ⤴ …). Not part of the served site. |
 | `functions/`     | Cloudflare Pages Functions: `/mcp`, `/a2a`, `/api/play`, `/api/charts`, `/api/history`, `/api/connections`, `/api/shows`, `/api/setlist`, `/api/song` (the MCP lookups over HTTP, `_rest.js`), `/api/usage`, `/api/tip`, `/.well-known/x402`, `/feed.xml`, `/feed.json`. See "AI agents and the play counter". |
 | `_routes.json`   | Limits Functions to those paths, so every other request stays plain static (and free). |
@@ -325,8 +326,8 @@ npx wrangler pages dev . --d1 DB=test --persist-to /tmp/dad-state   # run from t
 ## Conventions — keep it this way
 
 - **One self-contained `index.html`.** No bundler, no npm deps, no external JS
-  except CDN libraries loaded on demand (JSZip). Fonts + logo are the only other
-  external assets. Don't introduce a build pipeline.
+  except CDN libraries loaded on demand (JSZip). The logo is the only other
+  external asset. Don't introduce a build pipeline.
 - Terse, existing-style JS (short names, packed lines). Match what's there.
 - `escHtml()` any Archive.org / user-derived string before putting it in the DOM.
 - **The front page must not scroll.** Test at the *visible* height, not the screen size: browser bars take 100-180px,

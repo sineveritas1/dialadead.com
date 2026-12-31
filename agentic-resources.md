@@ -41,6 +41,8 @@ We know of no ready-made agent that improvises with the Dead. These are the piec
 - [**Fifteen Songs Dataset**](https://github.com/grateful-dead-live/fifteen-songs-dataset): A script that collects 2,617 soundboard versions of 15 songs from the Internet Archive, with tuning ratios and lead sheets.
 - [**Demucs**](https://github.com/adefossez/demucs): Open-source software that splits a recording into drums, bass, vocals and the rest, so you can mute a part and play it yourself.
 
+For voices, generated jams, art and more, see [AI Grateful Dead tools](https://dialadead.com/grateful-dead-ai).
+
 ## To explore by hand
 
 - [**Dial-A-Dead player**](https://dialadead.com/): Pick any date from 1965 to 1995 and hear that night.

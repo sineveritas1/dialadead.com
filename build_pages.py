@@ -377,8 +377,10 @@ def main():
     from build_today import main as today; today(shows, songs, longest, where)
     import build_resources as res
     with open('agentic-resources.html', 'w') as f: f.write(res.html(page, SITE, esc))
+    import build_ai as ai
+    with open('grateful-dead-ai.html', 'w') as f: f.write(ai.html(page, SITE, esc))
     from build_agents import main as agents; agents()
-    urls = ['/', '/shows', '/agents', '/agentic-resources', '/data', '/connections', '/connections/essays', '/songs', '/venues'] + [f'/connections/{i}' for i in conn.topics] + [f'/venue/{k}' for k in own] + [f'/year/{y}' for y in years] + [f'/song/{slug(n)}' for n in names] + [f'/show/{k}' for k in pages]
+    urls = ['/', '/shows', '/agents', '/agentic-resources', '/grateful-dead-ai', '/data', '/connections', '/connections/essays', '/songs', '/venues'] + [f'/connections/{i}' for i in conn.topics] + [f'/venue/{k}' for k in own] + [f'/year/{y}' for y in years] + [f'/song/{slug(n)}' for n in names] + [f'/show/{k}' for k in pages]
     with open('sitemap.xml', 'w') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

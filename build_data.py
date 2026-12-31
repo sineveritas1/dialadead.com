@@ -9,7 +9,7 @@ on tape, so it never says how often the band really played something.
 import csv, html, json, os, urllib.parse
 from collections import Counter
 from datetime import date
-from build_pages import BRAND, HEAD, slug
+from build_pages import BRAND, EASY, HEAD, slug
 
 SITE = 'https://dialadead.com'
 shows = json.load(open('shows.json')); raw = json.load(open('songs.json')); D = raw['d']
@@ -107,7 +107,7 @@ details table{{width:200px}}
 </head>
 <body>
 <main class="machine doc">
-<a class="brand" href="/"><img src="{BRAND}" alt="" width="36" height="36">DIAL·A·DEAD</a>
+<a class="brand" href="/"><img src="{BRAND}" alt="" width="36" height="36">DIAL·A·DEAD</a>{EASY}
 <div class="crumbs"><a href="/">Home</a> › <a href="/connections">Connections</a> › Data Products</div>
 <h1>Every song had a life. Look one up.</h1>
 <p>Pick a song to see the years it was played, when it vanished and when it came back. Counted from {len(shows):,} nights on tape.</p>

@@ -351,6 +351,7 @@ npx wrangler pages dev . --d1 DB=test --persist-to /tmp/dad-state   # run from t
   them (`--panel`, `--key`, `--card`, `--well`) and add its class to the matching
   `:is(…)` list. Rules above that block set layout and box sizes. Don't use ⚡: phones
   force it to a colour emoji, so the bolt is `ϟ`, drawn by `DadIcons` (and 📅 is `▦`).
+- **Easy read** (`html.read`, localStorage `readMode`) is the switch at the top of every page but the homepage: quiet colours, bigger text, dark or paper to match the theme. It is one set of variables at the end of `CSS` in `build_pages.py`, so new page UI must use the variables. The button is `EASY`; the three hand-written pages hold a copy of it and its script.
 - **Every other page shares that look through `pages.css`** (show, year, `/data`, `/agents`,
   `/privacy`, `/terms`). `build_pages.py` copies the colour variables and icon font out of
   `index.html`, so change them there and re-run it, then `build_data.py`. When `pages.css`

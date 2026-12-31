@@ -45,7 +45,7 @@ ASK = [('What AI tools are there for the Grateful Dead?', 'Six kinds: tools that
 
 
 def html(page, site, esc):
-    ul = lambda rows: '<ul>' + ''.join(f'<li><a href="{u}"><b>{esc(t)}</b></a>: {esc(d)}</li>' for u, t, d in rows) + '</ul>'
+    ul = lambda rows: '<ul class="shows">' + ''.join(f'<li><a href="{u}"><b>{esc(t)}</b></a>: {esc(d)}</li>' for u, t, d in rows) + '</ul>'
     body = ['<div class="crumbs"><a href="/">Home</a> › <a href="/connections">Connections</a> › AI and the Grateful Dead</div><h1>AI Grateful Dead tools</h1>',
             '<p>AI meets the Grateful Dead in a few places. You can ask an AI app to play real shows, have Jerry Garcia’s recreated voice read you a book, generate Dead-style jams, split a tape into its parts, or make a poster. This page lists the tools we know of for each, ours and other people’s, and says what they do.</p>',
             '<p>If you want to <b>hear the band</b>, start with <a href="/agents">Dial-A-Dead for AI apps</a>. It’s ours, it’s free, and it plays real concerts, not generated ones.</p>']

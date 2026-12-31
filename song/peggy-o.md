@@ -48,6 +48,18 @@ Story from [“The Bonnie Lass o' Fyvie” on Wikipedia](https://en.wikipedia.or
 - 10:35[June 17, 1975](https://dialadead.com/show/1975-06-17) — Winterland Arena, San Francisco, CA
 - 10:29[October 22, 1978](https://dialadead.com/show/1978-10-22) — Winterland Arena, San Francisco, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Peggy-O in the same set, out of 264 times in the setlists we have.
+
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 25
+- [Cassidy](https://dialadead.com/song/cassidy) 25
+- [El Paso](https://dialadead.com/song/el-paso) 19
+- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 19
+- [Little Red Rooster](https://dialadead.com/song/little-red-rooster) 15
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (236)
 
 ### 1973 · 2 nights

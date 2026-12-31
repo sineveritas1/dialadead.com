@@ -36,6 +36,18 @@ Story from [“Mama Tried (song)” on Wikipedia](https://en.wikipedia.org/wiki/
 - 4:43[July 31, 1971](https://dialadead.com/show/1971-07-31) — Yale Bowl, Yale University, New Haven, CT
 - 4:40[June 28, 1969](https://dialadead.com/show/1969-06-28) — Veterans Auditorium, Santa Rosa, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Mama Tried in the same set, out of 304 times in the setlists we have.
+
+- [Mexicali Blues](https://dialadead.com/song/mexicali-blues) 133
+- [Big River](https://dialadead.com/song/big-river) 36
+- [High Time](https://dialadead.com/song/high-time) 13
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 11
+- [Hard to Handle](https://dialadead.com/song/hard-to-handle) 10
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (276)
 
 ### 1969 · 26 nights

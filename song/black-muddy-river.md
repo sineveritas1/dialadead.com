@@ -49,6 +49,14 @@ Story from [“Black Muddy River” on Wikipedia](https://en.wikipedia.org/wiki/
 - 7:54[May 10, 1987](https://dialadead.com/show/1987-05-10) — Laguna Seca Recreation Area, Monterey, CA
 - 7:32[August 18, 1987](https://dialadead.com/show/1987-08-18) — Compton Terrace Amphitheatre, Tempe, AZ
 
+## WHAT CAME NEXT
+
+The songs that most often followed Black Muddy River in the same set, out of 12 times in the setlists we have.
+
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (65)
 
 ### 1984 · 1 night

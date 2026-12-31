@@ -24,6 +24,14 @@ The Grateful Dead played Lazy Lightnin' on 105 nights that survive on tape, from
 - 4:52[March 23, 1981](https://dialadead.com/show/1981-03-23) — Rainbow Theater, London, England
 - 4:29[December 31, 1977](https://dialadead.com/show/1977-12-31) — Winterland Arena, San Francisco, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Lazy Lightnin' in the same set, out of 111 times in the setlists we have.
+
+- [Supplication](https://dialadead.com/song/supplication) 111
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (105)
 
 ### 1975 · 1 night

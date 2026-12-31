@@ -32,6 +32,18 @@ Story from [“Beat It On Down the Line” on Wikipedia](https://en.wikipedia.or
 - 5:56[January 13, 1978](https://dialadead.com/show/1978-01-13) — Arlington Theater, Santa Barbara, CA
 - 5:30[June 16, 1974](https://dialadead.com/show/1974-06-16) — Des Moines State Fair Grandstand, Des Moines, IA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Beat It On Down the Line in the same set, out of 338 times in the setlists we have.
+
+- [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) 24
+- [Loser](https://dialadead.com/song/loser) 20
+- [Tennessee Jed](https://dialadead.com/song/tennessee-jed) 16
+- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 15
+- [Sugaree](https://dialadead.com/song/sugaree) 13
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (301)
 
 ### 1966 · 8 nights

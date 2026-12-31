@@ -24,6 +24,16 @@ The Grateful Dead played Easy to Love You on 43 nights that survive on tape, fro
 - 6:32[March 15, 1990](https://dialadead.com/show/1990-03-15) — Capital Centre, Landover, MD
 - 6:25[June 17, 1990](https://dialadead.com/show/1990-06-17) — Shoreline Amphitheatre, Mountain View, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Easy to Love You in the same set, out of 45 times in the setlists we have.
+
+- [Althea](https://dialadead.com/song/althea) 8
+- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 6
+- [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) 4
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (43)
 
 ### 1979 · 20 nights

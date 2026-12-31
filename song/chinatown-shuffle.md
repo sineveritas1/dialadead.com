@@ -24,6 +24,17 @@ The Grateful Dead played Chinatown Shuffle on 27 nights that survive on tape, fr
 - 4:25[March 22, 1972](https://dialadead.com/show/1972-03-22) — Academy of Music, New York, NY
 - 4:21[April 16, 1972](https://dialadead.com/show/1972-04-16) — Stakladen, Aarhus University, Aarhus, Denmark
 
+## WHAT CAME NEXT
+
+The songs that most often followed Chinatown Shuffle in the same set, out of 28 times in the setlists we have.
+
+- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 7
+- [Black Throated Wind](https://dialadead.com/song/black-throated-wind) 5
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 3
+- [Loser](https://dialadead.com/song/loser) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (27)
 
 ### 1971 · 1 night

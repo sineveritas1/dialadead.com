@@ -24,6 +24,18 @@ The Grateful Dead played Greatest Story Ever Told on 265 nights that survive on 
 - 7:38[October 2, 1972](https://dialadead.com/show/1972-10-02) — Springfield Civic Center, Springfield, MA
 - 7:32[April 26, 1972](https://dialadead.com/show/1972-04-26) — Jahrhunderthalle, Frankfurt, West Germany
 
+## WHAT CAME NEXT
+
+The songs that most often followed Greatest Story Ever Told in the same set, out of 277 times in the setlists we have.
+
+- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 22
+- [Johnny B. Goode](https://dialadead.com/song/johnny-b-goode) 17
+- [Peggy-O](https://dialadead.com/song/peggy-o) 17
+- [West L.A. Fadeaway](https://dialadead.com/song/west-la-fadeaway) 17
+- [They Love Each Other](https://dialadead.com/song/they-love-each-other) 16
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (265)
 
 ### 1971 · 17 nights

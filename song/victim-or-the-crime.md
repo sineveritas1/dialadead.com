@@ -77,6 +77,18 @@ Story from [“Victim or the Crime” on Wikipedia](https://en.wikipedia.org/wik
 - 11:38[October 19, 1989](https://dialadead.com/show/1989-10-19) — The Spectrum, Philadelphia, PA
 - 11:11[May 4, 1991](https://dialadead.com/show/1991-05-04) — Cal Expo, Sacramento, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Victim or the Crime in the same set, out of 95 times in the setlists we have.
+
+- [Foolish Heart](https://dialadead.com/song/foolish-heart) 22
+- [Crazy Fingers](https://dialadead.com/song/crazy-fingers) 12
+- [Scarlet Begonias](https://dialadead.com/song/scarlet-begonias) 7
+- [Eyes of the World](https://dialadead.com/song/eyes-of-the-world) 5
+- [Standing on the Moon](https://dialadead.com/song/standing-on-the-moon) 4
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (93)
 
 ### 1988 · 17 nights

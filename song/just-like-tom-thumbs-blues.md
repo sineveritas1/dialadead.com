@@ -64,6 +64,18 @@ Story from [“Just Like Tom Thumb's Blues” on Wikipedia](https://en.wikipedia
 - 6:57[March 15, 1990](https://dialadead.com/show/1990-03-15) — Capital Centre, Landover, MD
 - 6:47[June 16, 1993](https://dialadead.com/show/1993-06-16) — Freedom Hall, Louisville, KY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Just Like Tom Thumb's Blues in the same set, out of 58 times in the setlists we have.
+
+- [Let It Grow](https://dialadead.com/song/let-it-grow) 6
+- [Tennessee Jed](https://dialadead.com/song/tennessee-jed) 4
+- [Bird Song](https://dialadead.com/song/bird-song) 3
+- [The Music Never Stopped](https://dialadead.com/song/the-music-never-stopped) 3
+- [Black Throated Wind](https://dialadead.com/song/black-throated-wind) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (54)
 
 ### 1985 · 5 nights

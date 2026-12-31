@@ -38,6 +38,18 @@ Story from [“I Know You Rider” on Wikipedia](https://en.wikipedia.org/wiki/I
 - 10:03[November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theater, Port Chester, NY
 - 9:58[October 31, 1979](https://dialadead.com/show/1979-10-31) — Nassau Coliseum, Uniondale, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed I Know You Rider in the same set, out of 501 times in the setlists we have.
+
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 46
+- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 34
+- [Man Smart (Woman Smarter)](https://dialadead.com/song/man-smart-woman-smarter) 33
+- [Samson and Delilah](https://dialadead.com/song/samson-and-delilah) 28
+- [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 25
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (522)
 
 ### 1965 · 1 night

@@ -24,6 +24,16 @@ The Grateful Dead played Sunrise on 27 nights that survive on tape, from May 10,
 - 5:26[October 2, 1977](https://dialadead.com/show/1977-10-02) — Paramount Theater, Portland, OR
 - 4:31[November 4, 1977](https://dialadead.com/show/1977-11-04) — Cotterrell Gym, Colgate U, Hamilton, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Sunrise in the same set, out of 30 times in the setlists we have.
+
+- [Terrapin Station](https://dialadead.com/song/terrapin-station) 6
+- [Deal](https://dialadead.com/song/deal) 4
+- [Scarlet Begonias](https://dialadead.com/song/scarlet-begonias) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (27)
 
 ### 1969 · 1 night

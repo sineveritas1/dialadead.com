@@ -46,6 +46,18 @@ Story from [“Estimated Prophet” on Wikipedia](https://en.wikipedia.org/wiki/
 - 17:15[January 6, 1978](https://dialadead.com/show/1978-01-06) — Swing Auditorium, San Bernardino, CA
 - 16:50[June 12, 1980](https://dialadead.com/show/1980-06-12) — Portland Memorial Coliseum, Portland, OR
 
+## WHAT CAME NEXT
+
+The songs that most often followed Estimated Prophet in the same set, out of 390 times in the setlists we have.
+
+- [Eyes of the World](https://dialadead.com/song/eyes-of-the-world) 177
+- [He's Gone](https://dialadead.com/song/hes-gone) 66
+- [Terrapin Station](https://dialadead.com/song/terrapin-station) 33
+- [Drums](https://dialadead.com/song/drums) 28
+- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 9
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (371)
 
 ### 1977 · 47 nights

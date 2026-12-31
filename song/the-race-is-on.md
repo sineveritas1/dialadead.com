@@ -36,6 +36,18 @@ Story from [“The Race Is On” on Wikipedia](https://en.wikipedia.org/wiki/The
 - 4:02[June 16, 1974](https://dialadead.com/show/1974-06-16) — Des Moines State Fair Grandstand, Des Moines, IA
 - 4:00[May 5, 1990](https://dialadead.com/show/1990-05-05) — Cal State Dominguez Hills, Carson, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed The Race Is On in the same set, out of 57 times in the setlists we have.
+
+- [Row Jimmy](https://dialadead.com/song/row-jimmy) 7
+- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 5
+- [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) 4
+- [Loser](https://dialadead.com/song/loser) 3
+- [Bird Song](https://dialadead.com/song/bird-song) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (58)
 
 ### 1969 · 1 night

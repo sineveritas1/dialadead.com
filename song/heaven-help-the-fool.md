@@ -24,6 +24,16 @@ The Grateful Dead played Heaven Help the Fool on 14 nights that survive on tape,
 - 7:07[October 3, 1980](https://dialadead.com/show/1980-10-03) — Warfield Theatre, San Francisco, CA
 - 6:57[October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Heaven Help the Fool in the same set, out of 17 times in the setlists we have.
+
+- [China Doll](https://dialadead.com/song/china-doll) 3
+- [Bird Song](https://dialadead.com/song/bird-song) 3
+- [Oh Babe It Ain't No Lie](https://dialadead.com/song/oh-babe-it-aint-no-lie) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (14)
 
 ### 1980 · 14 nights

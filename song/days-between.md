@@ -24,6 +24,18 @@ The Grateful Dead played Days Between on 41 nights that survive on tape, from Fe
 - 13:59[June 24, 1995](https://dialadead.com/show/1995-06-24) — Robert F. Kennedy Stadium, Washington, DC
 - 13:41[April 8, 1994](https://dialadead.com/show/1994-04-08) — Miami Arena, Miami, FL
 
+## WHAT CAME NEXT
+
+The songs that most often followed Days Between in the same set, out of 42 times in the setlists we have.
+
+- [Throwing Stones](https://dialadead.com/song/throwing-stones) 12
+- [Around and Around](https://dialadead.com/song/around-and-around) 5
+- [Good Lovin'](https://dialadead.com/song/good-lovin) 5
+- [Not Fade Away](https://dialadead.com/song/not-fade-away) 5
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 5
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (41)
 
 ### 1993 · 18 nights

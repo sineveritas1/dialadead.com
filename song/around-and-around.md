@@ -36,6 +36,18 @@ Story from [“Around and Around” on Wikipedia](https://en.wikipedia.org/wiki/
 - 10:40[July 1, 1978](https://dialadead.com/show/1978-07-01) — Arrowhead Stadium, Kansas City, MO
 - 10:25[June 11, 1992](https://dialadead.com/show/1992-06-11) — Knickerbocker Arena, Albany, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Around and Around in the same set, out of 238 times in the setlists we have.
+
+- [Good Lovin'](https://dialadead.com/song/good-lovin) 72
+- [Johnny B. Goode](https://dialadead.com/song/johnny-b-goode) 47
+- [One More Saturday Night](https://dialadead.com/song/one-more-saturday-night) 21
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 14
+- [Goin' Down the Road Feeling Bad](https://dialadead.com/song/goin-down-the-road-feeling-bad) 9
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (398)
 
 ### 1970 · 4 nights

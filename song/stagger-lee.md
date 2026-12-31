@@ -36,6 +36,18 @@ Story from [“Stagger Lee” on Wikipedia](https://en.wikipedia.org/wiki/Stagge
 - 9:40[December 8, 1993](https://dialadead.com/show/1993-12-08) — Sports Arena, Los Angeles, CA
 - 9:26[January 15, 1979](https://dialadead.com/show/1979-01-15) — Springfield Civic Center, Springfield, MA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Stagger Lee in the same set, out of 145 times in the setlists we have.
+
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 14
+- [Passenger](https://dialadead.com/song/passenger) 10
+- [Cassidy](https://dialadead.com/song/cassidy) 10
+- [Queen Jane Approximately](https://dialadead.com/song/queen-jane-approximately) 10
+- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 7
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (141)
 
 ### 1978 · 21 nights

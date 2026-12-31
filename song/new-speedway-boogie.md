@@ -42,6 +42,18 @@ Story from [“New Speedway Boogie” on Wikipedia](https://en.wikipedia.org/wik
 - 10:56[June 24, 1995](https://dialadead.com/show/1995-06-24) — Robert F. Kennedy Stadium, Washington, DC
 - 10:55[May 3, 1970](https://dialadead.com/show/1970-05-03) — Field House, Wesleyan University, Middletown, CT
 
+## WHAT CAME NEXT
+
+The songs that most often followed New Speedway Boogie in the same set, out of 50 times in the setlists we have.
+
+- [Drums](https://dialadead.com/song/drums) 6
+- [Cold Jordan](https://dialadead.com/song/cold-jordan) 4
+- [Truckin'](https://dialadead.com/song/truckin) 4
+- [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 3
+- [Casey Jones](https://dialadead.com/song/casey-jones) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (47)
 
 ### 1969 · 3 nights

@@ -38,6 +38,15 @@ Story from [“Dark Hollow (song)” on Wikipedia](https://en.wikipedia.org/wiki
 - 4:55[April 25, 1981](https://dialadead.com/show/1981-04-25) — The Stone, San Francisco, CA
 - 4:42[October 26, 1980](https://dialadead.com/show/1980-10-26) — Radio City Music Hall, New York, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Dark Hollow in the same set, out of 28 times in the setlists we have.
+
+- Rosa Lee McFall 7
+- [I've Been All Around This World](https://dialadead.com/song/ive-been-all-around-this-world) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (31)
 
 ### 1970 · 10 nights

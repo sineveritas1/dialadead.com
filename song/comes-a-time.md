@@ -24,6 +24,18 @@ The Grateful Dead played Comes a Time on 67 nights that survive on tape, from Oc
 - 11:44[May 21, 1977](https://dialadead.com/show/1977-05-21) — Lakeland Civic Center, Lakeland, FL
 - 11:32[May 9, 1977](https://dialadead.com/show/1977-05-09) — Buffalo Memorial Auditorium, Buffalo, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Comes a Time in the same set, out of 69 times in the setlists we have.
+
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 11
+- [Around and Around](https://dialadead.com/song/around-and-around) 7
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 5
+- [Truckin'](https://dialadead.com/song/truckin) 4
+- [Mexicali Blues](https://dialadead.com/song/mexicali-blues) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (67)
 
 ### 1971 · 11 nights

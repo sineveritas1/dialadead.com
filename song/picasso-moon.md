@@ -49,6 +49,18 @@ Story from [“Picasso Moon” on Wikipedia](https://en.wikipedia.org/wiki/Picas
 - 9:18[February 19, 1991](https://dialadead.com/show/1991-02-19) — Oakland-Alameda County Coliseum, Oakland, CA
 - 8:51[June 24, 1990](https://dialadead.com/show/1990-06-24) — Autzen Stadium, U. of Oregon, Eugene, OR
 
+## WHAT CAME NEXT
+
+The songs that most often followed Picasso Moon in the same set, out of 62 times in the setlists we have.
+
+- [Don't Ease Me In](https://dialadead.com/song/dont-ease-me-in) 6
+- [Bird Song](https://dialadead.com/song/bird-song) 5
+- [Sugaree](https://dialadead.com/song/sugaree) 5
+- [Deal](https://dialadead.com/song/deal) 4
+- [Peggy-O](https://dialadead.com/song/peggy-o) 4
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (74)
 
 ### 1989 · 6 nights

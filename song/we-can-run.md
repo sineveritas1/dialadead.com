@@ -24,6 +24,14 @@ The Grateful Dead played We Can Run on 22 nights that survive on tape, from Febr
 - 7:23[August 19, 1989](https://dialadead.com/show/1989-08-19) — Greek Theatre, U. Of California, Berkeley, CA
 - 7:21[July 10, 1990](https://dialadead.com/show/1990-07-10) — Carter-Finley Stadium, Raleigh, NC
 
+## WHAT CAME NEXT
+
+The songs that most often followed We Can Run in the same set, out of 22 times in the setlists we have.
+
+- [Bird Song](https://dialadead.com/song/bird-song) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (22)
 
 ### 1989 · 17 nights

@@ -24,6 +24,18 @@ The Grateful Dead played Loser on 328 nights that survive on tape, from February
 - 10:28[April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York City, NY
 - 10:13[January 6, 1978](https://dialadead.com/show/1978-01-06) — Swing Auditorium, San Bernardino, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Loser in the same set, out of 351 times in the setlists we have.
+
+- [Beat It On Down the Line](https://dialadead.com/song/beat-it-on-down-the-line) 25
+- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 24
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 23
+- [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 21
+- [Cassidy](https://dialadead.com/song/cassidy) 20
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (328)
 
 ### 1971 · 56 nights

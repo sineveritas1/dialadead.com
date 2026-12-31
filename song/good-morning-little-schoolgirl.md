@@ -36,6 +36,18 @@ Story from [“Good Morning, School Girl” on Wikipedia](https://en.wikipedia.o
 - 13:49[January 17, 1968](https://dialadead.com/show/1968-01-17) — Carousel Ballroom, San Francisco, CA
 - 13:38[October 20, 1968](https://dialadead.com/show/1968-10-20) — Greek Theatre, U. Of California, Berkeley, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Good Morning Little Schoolgirl in the same set, out of 71 times in the setlists we have.
+
+- [Dark Star](https://dialadead.com/song/dark-star) 12
+- [Doin' That Rag](https://dialadead.com/song/doin-that-rag) 10
+- [Morning Dew](https://dialadead.com/song/morning-dew) 6
+- [Cryptical Envelopment](https://dialadead.com/song/cryptical-envelopment) 6
+- [Cold Rain and Snow](https://dialadead.com/song/cold-rain-and-snow) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (55)
 
 ### 1966 · 5 nights

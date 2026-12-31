@@ -24,6 +24,18 @@ The Grateful Dead played China Doll on 115 nights that survive on tape, from Feb
 - 9:28[September 10, 1983](https://dialadead.com/show/1983-09-10) — Santa Fe Downs, Santa Fe, NM
 - 8:39[May 19, 1977](https://dialadead.com/show/1977-05-19) — Fox Theater, Atlanta, GA
 
+## WHAT CAME NEXT
+
+The songs that most often followed China Doll in the same set, out of 110 times in the setlists we have.
+
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 15
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 11
+- [Around and Around](https://dialadead.com/song/around-and-around) 10
+- [Drums](https://dialadead.com/song/drums) 10
+- Jam 9
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (115)
 
 ### 1973 · 17 nights

@@ -51,6 +51,18 @@ Story from [“Dancing in the Street” on Wikipedia](https://en.wikipedia.org/w
 - 19:04[May 15, 1977](https://dialadead.com/show/1977-05-15) — St. Louis Arena, St. Louis, MO
 - 19:00[May 4, 1977](https://dialadead.com/show/1977-05-04) — The Palladium, New York, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Dancing in the Street in the same set, out of 118 times in the setlists we have.
+
+- [Drums](https://dialadead.com/song/drums) 16
+- [Wharf Rat](https://dialadead.com/song/wharf-rat) 7
+- [Dire Wolf](https://dialadead.com/song/dire-wolf) 6
+- [Around and Around](https://dialadead.com/song/around-and-around) 5
+- [The Wheel](https://dialadead.com/song/the-wheel) 5
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (115)
 
 ### 1966 · 5 nights

@@ -24,6 +24,18 @@ The Grateful Dead played Far from Me on 68 nights that survive on tape, from Mar
 - 6:08[July 6, 1987](https://dialadead.com/show/1987-07-06) — Civic Arena, Pittsburgh, PA
 - 6:03[June 23, 1990](https://dialadead.com/show/1990-06-23) — Autzen Stadium, U. of Oregon, Eugene, OR
 
+## WHAT CAME NEXT
+
+The songs that most often followed Far from Me in the same set, out of 72 times in the setlists we have.
+
+- [Let It Grow](https://dialadead.com/song/let-it-grow) 4
+- [Althea](https://dialadead.com/song/althea) 3
+- [The Music Never Stopped](https://dialadead.com/song/the-music-never-stopped) 3
+- [Lost Sailor](https://dialadead.com/song/lost-sailor) 3
+- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (68)
 
 ### 1980 · 20 nights

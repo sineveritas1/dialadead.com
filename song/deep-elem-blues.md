@@ -24,6 +24,18 @@ The Grateful Dead played Deep Elem Blues on 37 nights that survive on tape, from
 - 6:56[December 3, 1981](https://dialadead.com/show/1981-12-03) — Dane County Coliseum, Madison, WI
 - 6:54[November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theater, Port Chester, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Deep Elem Blues in the same set, out of 47 times in the setlists we have.
+
+- [Candyman](https://dialadead.com/song/candyman) 8
+- [Cumberland Blues](https://dialadead.com/song/cumberland-blues) 4
+- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 3
+- [Monkey and the Engineer](https://dialadead.com/song/monkey-and-the-engineer) 3
+- [Cassidy](https://dialadead.com/song/cassidy) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (37)
 
 ### 1966 · 1 night

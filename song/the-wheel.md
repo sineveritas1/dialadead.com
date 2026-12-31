@@ -24,6 +24,18 @@ The Grateful Dead played The Wheel on 249 nights that survive on tape, from June
 - 10:26[May 7, 1977](https://dialadead.com/show/1977-05-07) — Boston Garden, Boston, MA
 - 8:35[October 1, 1976](https://dialadead.com/show/1976-10-01) — Market Square Arena, Indianapolis, IN
 
+## WHAT CAME NEXT
+
+The songs that most often followed The Wheel in the same set, out of 257 times in the setlists we have.
+
+- [All Along the Watchtower](https://dialadead.com/song/all-along-the-watchtower) 34
+- [I Need a Miracle](https://dialadead.com/song/i-need-a-miracle) 32
+- [Gimme Some Lovin'](https://dialadead.com/song/gimme-some-lovin) 31
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 23
+- [Throwing Stones](https://dialadead.com/song/throwing-stones) 23
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (249)
 
 ### 1976 · 19 nights

@@ -24,6 +24,18 @@ The Grateful Dead played Here Comes Sunshine on 62 nights that survive on tape, 
 - 13:10[November 14, 1973](https://dialadead.com/show/1973-11-14) — San Diego Sports Arena, San Diego, CA
 - 12:42[May 26, 1973](https://dialadead.com/show/1973-05-26) — Kezar Stadium, San Francisco, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Here Comes Sunshine in the same set, out of 65 times in the setlists we have.
+
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 5
+- [El Paso](https://dialadead.com/song/el-paso) 5
+- [Walkin' Blues](https://dialadead.com/song/walkin-blues) 5
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 4
+- [Way to Go Home](https://dialadead.com/song/way-to-go-home) 4
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (62)
 
 ### 1973 · 29 nights

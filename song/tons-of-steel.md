@@ -24,6 +24,14 @@ The Grateful Dead played Tons of Steel on 29 nights that survive on tape, from D
 - 6:05[December 28, 1984](https://dialadead.com/show/1984-12-28) — San Francisco Civic Auditorium, San Francisco, CA
 - 5:50[June 14, 1987](https://dialadead.com/show/1987-06-14) — Ventura County Fairgrounds, Ventura, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Tons of Steel in the same set, out of 26 times in the setlists we have.
+
+- [Desolation Row](https://dialadead.com/song/desolation-row) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (29)
 
 ### 1984 · 1 night

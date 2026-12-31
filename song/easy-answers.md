@@ -24,6 +24,16 @@ The Grateful Dead played Easy Answers on 41 nights that survive on tape, from Ju
 - 8:05[March 30, 1995](https://dialadead.com/show/1995-03-30) — The Omni, Atlanta, GA
 - 7:59[March 23, 1995](https://dialadead.com/show/1995-03-23) — Charlotte Coliseum, Charlotte, NC
 
+## WHAT CAME NEXT
+
+The songs that most often followed Easy Answers in the same set, out of 38 times in the setlists we have.
+
+- [Don't Ease Me In](https://dialadead.com/song/dont-ease-me-in) 10
+- [Deal](https://dialadead.com/song/deal) 8
+- [Lazy River Road](https://dialadead.com/song/lazy-river-road) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (41)
 
 ### 1993 · 14 nights

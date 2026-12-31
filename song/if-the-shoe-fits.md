@@ -24,6 +24,14 @@ The Grateful Dead played If the Shoe Fits on 16 nights that survive on tape, fro
 - 7:16[December 11, 1994](https://dialadead.com/show/1994-12-11) — Oakland-Alameda County Coliseum, Oakland, CA
 - 6:56[August 3, 1994](https://dialadead.com/show/1994-08-03) — Giants Stadium, East Rutherford, NJ
 
+## WHAT CAME NEXT
+
+The songs that most often followed If the Shoe Fits in the same set, out of 17 times in the setlists we have.
+
+- [Bird Song](https://dialadead.com/song/bird-song) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (16)
 
 ### 1994 · 14 nights

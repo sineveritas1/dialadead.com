@@ -24,6 +24,15 @@ The Grateful Dead played Viola Lee Blues on 27 nights that survive on tape, from
 - 19:09[January 27, 1967](https://dialadead.com/show/1967-01-27) — Avalon Ballroom, San Francisco, CA
 - 18:54[July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York City, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Viola Lee Blues in the same set, out of 35 times in the setlists we have.
+
+- [Feedback](https://dialadead.com/song/feedback) 7
+- [Alligator](https://dialadead.com/song/alligator) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (27)
 
 ### 1966 · 9 nights

@@ -56,6 +56,18 @@ Story from [“Passenger (Grateful Dead song)” on Wikipedia](https://en.wikipe
 - 7:35[October 31, 1979](https://dialadead.com/show/1979-10-31) — Nassau Coliseum, Uniondale, NY
 - 7:25[November 24, 1978](https://dialadead.com/show/1978-11-24) — Capitol Theater, Passaic, NJ
 
+## WHAT CAME NEXT
+
+The songs that most often followed Passenger in the same set, out of 91 times in the setlists we have.
+
+- [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) 11
+- [Peggy-O](https://dialadead.com/song/peggy-o) 8
+- [Deal](https://dialadead.com/song/deal) 8
+- [Candyman](https://dialadead.com/song/candyman) 7
+- [Ramble On Rose](https://dialadead.com/song/ramble-on-rose) 6
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (91)
 
 ### 1977 · 18 nights

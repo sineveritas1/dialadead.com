@@ -24,6 +24,18 @@ The Grateful Dead played Deal on 390 nights that survive on tape, from February 
 - 11:05[April 1, 1994](https://dialadead.com/show/1994-04-01) — The Omni, Atlanta, GA
 - 11:01[June 22, 1983](https://dialadead.com/show/1983-06-22) — City Island, Harrisburg, PA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Deal in the same set, out of 181 times in the setlists we have.
+
+- [El Paso](https://dialadead.com/song/el-paso) 16
+- [Mexicali Blues](https://dialadead.com/song/mexicali-blues) 16
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 15
+- [Jack Straw](https://dialadead.com/song/jack-straw) 12
+- [Beat It On Down the Line](https://dialadead.com/song/beat-it-on-down-the-line) 11
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (390)
 
 ### 1971 · 36 nights

@@ -24,6 +24,18 @@ The Grateful Dead played Supplication on 107 nights that survive on tape, from M
 - 8:45[August 30, 1983](https://dialadead.com/show/1983-08-30) — Silva Hall, Hult Center, Eugene, OR
 - 8:22[May 22, 1977](https://dialadead.com/show/1977-05-22) — The Sportatorium, Pembroke Pines, FL
 
+## WHAT CAME NEXT
+
+The songs that most often followed Supplication in the same set, out of 99 times in the setlists we have.
+
+- [Deal](https://dialadead.com/song/deal) 21
+- [Might as Well](https://dialadead.com/song/might-as-well) 9
+- [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) 7
+- [High Time](https://dialadead.com/song/high-time) 5
+- [Althea](https://dialadead.com/song/althea) 5
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (107)
 
 ### 1976 · 25 nights

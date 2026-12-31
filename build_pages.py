@@ -138,7 +138,12 @@ pre{border-radius:16px;box-shadow:var(--well-sh);padding:15px 17px;overflow-x:au
 dt{color:var(--b);font-weight:700}dd{margin:0 0 11px}
 @media(max-width:420px){.songs,.cols{columns:1}}"""
 
-def page(title, desc, path, body, ld=None):
+def forward(key, val):
+    """Shared links are /show/DATE?play: apps preview this page, and a person goes straight on to the player."""
+    v = json.dumps(val, ensure_ascii=False).replace('<', '\\u003c')
+    return f"<script>{{const p=new URLSearchParams(location.search);if(p.has('play')){{p.delete('play');p.set('{key}',{v});location.replace('/?'+p)}}}}</script>\n"
+
+def page(title, desc, path, body, ld=None, head=''):
     url = SITE + path
     lds = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n' if ld else ''
     return f"""<!DOCTYPE html>
@@ -161,7 +166,7 @@ def page(title, desc, path, body, ld=None):
 <meta property="og:image" content="{LOGO}">
 <meta property="og:site_name" content="DIAL·A·DEAD">
 <meta name="twitter:card" content="summary">
-{lds}{HEAD}
+{head}{lds}{HEAD}
 </head>
 <body>
 <main class="machine">
@@ -199,7 +204,7 @@ def ask(prompt):
 
 def nights(n): return f'{n} night' + ('' if n == 1 else 's')
 
-def song_page(n, ds, shows, longest, prev, nxt, story=('', '')):
+def song_page(n, ds, shows, longest, prev, nxt, story=('', ''), after=''):
     """Counts are of surviving tapes, and every sentence says so: the band played more nights than these."""
     by = defaultdict(list)
     for d in ds: by[d[:4]].append(d)
@@ -229,6 +234,7 @@ def song_page(n, ds, shows, longest, prev, nxt, story=('', '')):
     if len(top5) > 1:
         body.append('<h2>LONGEST VERSIONS ON TAPE</h2><ul class="shows">' + ''.join(
             f'<li><span class="t">{s // 60}:{s % 60:02d}</span>{link(d)}{v(d)}</li>' for d, s in top5) + '</ul>')
+    body.append(after)
     body.append(f'<h2>EVERY NIGHT ({len(ds)})</h2>' + ''.join(
         f'<details{" open" if len(ds) < 13 else ""}><summary>{y} <span class="v">· {nights(len(x))}</span></summary><ul>'
         + ''.join(f'<li>{link(d)}{v(d)}</li>' for d in x) + '</ul></details>' for y, x in sorted(by.items())))
@@ -246,7 +252,7 @@ def song_page(n, ds, shows, longest, prev, nxt, story=('', '')):
         {'@type': 'BreadcrumbList', 'itemListElement': [
             {'@type': 'ListItem', 'position': 1, 'name': 'Songs', 'item': f'{SITE}/songs'},
             {'@type': 'ListItem', 'position': 2, 'name': n, 'item': url}]}]}
-    return page(title, desc, f'/song/{slug(n)}', '\n'.join(body), ld)
+    return page(title, desc, f'/song/{slug(n)}', '\n'.join(body), ld, forward('song', n))
 
 def songs_page(songs):
     top = sorted((n for n in songs if n not in ('Drums', 'Space')), key=lambda n: -len(songs[n]))[:10]
@@ -297,7 +303,7 @@ def show_page(k, s, prev, nxt, songs, room='', extra='', sets=(), known=()):
                        'address': real(s.get('city')) or 'Unknown'},
           'url': f'{SITE}/show/{k}'}
     if sets: ld['workPerformed'] = SL.ld_songs(sets)
-    return page(title, desc, f'/show/{k}', '\n'.join(body), ld)
+    return page(title, desc, f'/show/{k}', '\n'.join(body), ld, forward('date', k))
 
 def year_page(y, keys, shows, years, extra=''):
     i = years.index(y); prev = years[i-1] if i else None; nxt = years[i+1] if i+1 < len(years) else None
@@ -347,11 +353,12 @@ def main():
     with open('shows.html', 'w') as f: f.write(SL.shows_page(by_year, sets, lost, shows))
     for y in years:
         with open(f'year/{y}.html', 'w') as f: f.write(year_page(y, by_year[y], shows, years, SL.year_extra(lost.get(y), y) + conn.year_extra(y)))
+    follows = SL.follows(sets)
     names = sorted(by_song, key=sort_key); longest = json.load(open('longest.json'))
     assert len({slug(n) for n in names}) == len(names), 'two songs share a page name'
     for i, n in enumerate(names):
         with open(f'song/{slug(n)}.html', 'w') as f:
-            f.write(song_page(n, by_song[n], shows, longest.get(n, []), names[i-1], names[(i+1) % len(names)], conn.song_story(n)))
+            f.write(song_page(n, by_song[n], shows, longest.get(n, []), names[i-1], names[(i+1) % len(names)], conn.song_story(n), SL.after(n, follows, by_song)))
     with open('songs.html', 'w') as f: f.write(songs_page(by_song))
     for i in conn.topics:
         with open(f'connections/{i}.html', 'w') as f: f.write(conn.topic_page(page, i, SITE))

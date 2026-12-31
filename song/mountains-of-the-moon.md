@@ -24,6 +24,14 @@ The Grateful Dead played Mountains of the Moon on 12 nights that survive on tape
 - 6:04[December 20, 1968](https://dialadead.com/show/1968-12-20) — Shrine Exhibition Hall, Los Angeles, CA
 - 5:35[June 7, 1969](https://dialadead.com/show/1969-06-07) — Fillmore West, San Francisco, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Mountains of the Moon in the same set, out of 13 times in the setlists we have.
+
+- [Dark Star](https://dialadead.com/song/dark-star) 8
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (12)
 
 ### 1968 · 1 night

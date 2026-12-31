@@ -42,6 +42,18 @@ Story from [“Cumberland Blues” on Wikipedia](https://en.wikipedia.org/wiki/C
 - 9:04[June 18, 1989](https://dialadead.com/show/1989-06-18) — Shoreline Amphitheatre, Mountain View, CA
 - 8:56[November 3, 1984](https://dialadead.com/show/1984-11-03) — Berkeley Community Theater, Berkeley, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Cumberland Blues in the same set, out of 229 times in the setlists we have.
+
+- [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 12
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 10
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 8
+- [El Paso](https://dialadead.com/song/el-paso) 8
+- [Casey Jones](https://dialadead.com/song/casey-jones) 7
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (208)
 
 ### 1969 · 13 nights

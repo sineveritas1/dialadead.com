@@ -40,6 +40,18 @@ Story from [“Me and My Uncle” on Wikipedia](https://en.wikipedia.org/wiki/Me
 - 6:26[September 11, 1974](https://dialadead.com/show/1974-09-11) — Alexandra Palace, London, EN
 - 6:18[July 31, 1971](https://dialadead.com/show/1971-07-31) — Yale Bowl, Yale University, New Haven, CT
 
+## WHAT CAME NEXT
+
+The songs that most often followed Me and My Uncle in the same set, out of 627 times in the setlists we have.
+
+- [Big River](https://dialadead.com/song/big-river) 175
+- [Mexicali Blues](https://dialadead.com/song/mexicali-blues) 86
+- [Sugaree](https://dialadead.com/song/sugaree) 19
+- [Maggie's Farm](https://dialadead.com/song/maggies-farm) 18
+- [Deal](https://dialadead.com/song/deal) 15
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (585)
 
 ### 1966 · 2 nights

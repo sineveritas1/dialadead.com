@@ -36,6 +36,18 @@ Story from [“Good Lovin'” on Wikipedia](https://en.wikipedia.org/wiki/Good_L
 - 24:32[April 18, 1971](https://dialadead.com/show/1971-04-18) — Lusk Field House, S.U.C.N.Y, Cortland, NY
 - 23:46[March 27, 1972](https://dialadead.com/show/1972-03-27) — Academy of Music, New York, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Good Lovin' in the same set, out of 298 times in the setlists we have.
+
+- [Drums](https://dialadead.com/song/drums) 83
+- [Casey Jones](https://dialadead.com/song/casey-jones) 14
+- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 12
+- [Ship of Fools](https://dialadead.com/song/ship-of-fools) 11
+- [Dire Wolf](https://dialadead.com/song/dire-wolf) 10
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (404)
 
 ### 1966 · 1 night

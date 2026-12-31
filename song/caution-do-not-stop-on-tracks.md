@@ -24,6 +24,17 @@ The Grateful Dead played Caution (Do Not Stop on Tracks) on 49 nights that survi
 - 22:15[November 10, 1967](https://dialadead.com/show/1967-11-10) — Shrine Auditorium, Los Angeles, CA
 - 20:38[April 29, 1972](https://dialadead.com/show/1972-04-29) — Musikhalle, Hamburg, Germany
 
+## WHAT CAME NEXT
+
+The songs that most often followed Caution (Do Not Stop on Tracks) in the same set, out of 62 times in the setlists we have.
+
+- [Feedback](https://dialadead.com/song/feedback) 38
+- [Drums](https://dialadead.com/song/drums) 5
+- [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 3
+- [And We Bid You Goodnight](https://dialadead.com/song/and-we-bid-you-goodnight) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (49)
 
 ### 1965 · 1 night

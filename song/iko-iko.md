@@ -32,6 +32,18 @@ Story from [“Iko Iko” on Wikipedia](https://en.wikipedia.org/wiki/Iko_Iko), 
 - 12:49[March 27, 1995](https://dialadead.com/show/1995-03-27) — The Omni, Atlanta, GA
 - 12:40[October 2, 1994](https://dialadead.com/show/1994-10-02) — Boston Garden, Boston, MA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Iko Iko in the same set, out of 176 times in the setlists we have.
+
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 18
+- [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 17
+- [Little Red Rooster](https://dialadead.com/song/little-red-rooster) 11
+- [Saint of Circumstance](https://dialadead.com/song/saint-of-circumstance) 10
+- [Walkin' Blues](https://dialadead.com/song/walkin-blues) 9
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (181)
 
 ### 1977 · 3 nights

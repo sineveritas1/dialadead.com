@@ -40,6 +40,18 @@ Story from [“Throwing Stones” on Wikipedia](https://en.wikipedia.org/wiki/Th
 - 10:35[June 19, 1989](https://dialadead.com/show/1989-06-19) — Shoreline Amphitheatre, Mountain View, CA
 - 10:27[May 25, 1993](https://dialadead.com/show/1993-05-25) — Cal Expo, Sacramento, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Throwing Stones in the same set, out of 261 times in the setlists we have.
+
+- [Not Fade Away](https://dialadead.com/song/not-fade-away) 161
+- [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 46
+- [One More Saturday Night](https://dialadead.com/song/one-more-saturday-night) 11
+- [Black Peter](https://dialadead.com/song/black-peter) 7
+- [Touch of Grey](https://dialadead.com/song/touch-of-grey) 6
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (259)
 
 ### 1982 · 14 nights

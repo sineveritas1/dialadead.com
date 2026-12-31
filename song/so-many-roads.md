@@ -44,6 +44,18 @@ Story from [“So Many Roads (song)” on Wikipedia](https://en.wikipedia.org/wi
 - 10:15[May 21, 1995](https://dialadead.com/show/1995-05-21) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - 10:07[August 4, 1994](https://dialadead.com/show/1994-08-04) — Giants Stadium, East Rutherford, NJ
 
+## WHAT CAME NEXT
+
+The songs that most often followed So Many Roads in the same set, out of 53 times in the setlists we have.
+
+- [Promised Land](https://dialadead.com/song/promised-land) 7
+- [Just Like Tom Thumb's Blues](https://dialadead.com/song/just-like-tom-thumbs-blues) 5
+- [The Music Never Stopped](https://dialadead.com/song/the-music-never-stopped) 4
+- [When I Paint My Masterpiece](https://dialadead.com/song/when-i-paint-my-masterpiece) 3
+- [Eternity](https://dialadead.com/song/eternity) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (54)
 
 ### 1992 · 18 nights

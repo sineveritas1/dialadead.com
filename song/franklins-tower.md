@@ -64,6 +64,18 @@ Story from [“Franklin's Tower (song)” on Wikipedia](https://en.wikipedia.org
 - 19:11[June 24, 1991](https://dialadead.com/show/1991-06-24) — Sandstone Ampitheatre, Bonner Springs, KS
 - 18:33[June 22, 1995](https://dialadead.com/show/1995-06-22) — Knickerbocker Arena, Albany, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Franklin's Tower in the same set, out of 213 times in the setlists we have.
+
+- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 26
+- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 19
+- [Little Red Rooster](https://dialadead.com/song/little-red-rooster) 16
+- [Walkin' Blues](https://dialadead.com/song/walkin-blues) 13
+- [Mama Tried](https://dialadead.com/song/mama-tried) 11
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (218)
 
 ### 1975 · 6 nights

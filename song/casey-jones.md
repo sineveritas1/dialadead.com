@@ -24,6 +24,18 @@ The Grateful Dead played Casey Jones on 285 nights that survive on tape, from Ju
 - 8:49[July 7, 1969](https://dialadead.com/show/1969-07-07) — Piedmont Park, Atlanta, GA
 - 8:48[August 2, 1969](https://dialadead.com/show/1969-08-02) — Family Dog at the Great Highway, San Francisco, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Casey Jones in the same set, out of 160 times in the setlists we have.
+
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 14
+- [One More Saturday Night](https://dialadead.com/song/one-more-saturday-night) 14
+- [Mama Tried](https://dialadead.com/song/mama-tried) 13
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 10
+- [Hard to Handle](https://dialadead.com/song/hard-to-handle) 8
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (285)
 
 ### 1969 · 30 nights

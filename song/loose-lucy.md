@@ -24,6 +24,18 @@ The Grateful Dead played Loose Lucy on 94 nights that survive on tape, from Febr
 - 10:14[March 27, 1991](https://dialadead.com/show/1991-03-27) — Nassau Coliseum, Uniondale, NY
 - 9:48[June 9, 1990](https://dialadead.com/show/1990-06-09) — Cal Expo, Sacramento, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Loose Lucy in the same set, out of 96 times in the setlists we have.
+
+- [Cassidy](https://dialadead.com/song/cassidy) 10
+- [El Paso](https://dialadead.com/song/el-paso) 7
+- [Big River](https://dialadead.com/song/big-river) 6
+- [Mexicali Blues](https://dialadead.com/song/mexicali-blues) 5
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 5
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (94)
 
 ### 1973 · 19 nights

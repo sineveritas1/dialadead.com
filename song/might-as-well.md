@@ -24,6 +24,15 @@ The Grateful Dead played Might as Well on 104 nights that survive on tape, from 
 - 7:54[June 29, 1976](https://dialadead.com/show/1976-06-29) — Auditorium Theatre, Chicago, IL
 - 7:29[June 19, 1976](https://dialadead.com/show/1976-06-19) — Capitol Theater, Passaic, NJ
 
+## WHAT CAME NEXT
+
+The songs that most often followed Might as Well in the same set, out of 27 times in the setlists we have.
+
+- [Samson and Delilah](https://dialadead.com/song/samson-and-delilah) 8
+- [Mama Tried](https://dialadead.com/song/mama-tried) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (104)
 
 ### 1976 · 19 nights

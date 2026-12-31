@@ -24,6 +24,14 @@ The Grateful Dead played Weather Report Suite Part 1 on 20 nights that survive o
 - 4:45[September 10, 1974](https://dialadead.com/show/1974-09-10) — Alexandra Palace, London, EN
 - 4:34[September 12, 1973](https://dialadead.com/show/1973-09-12) — William and Mary College Hall, Williamsburg, VA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Weather Report Suite Part 1 in the same set, out of 47 times in the setlists we have.
+
+- [Let It Grow](https://dialadead.com/song/let-it-grow) 47
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (20)
 
 ### 1973 · 13 nights

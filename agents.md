@@ -123,6 +123,8 @@ curl -s https://dialadead.com/mcp \
        "params":{"name":"find_show","arguments":{"query":"Cornell 77"}}}'
 ```
 
+Prefer a skill to MCP? [SKILL.md](https://dialadead.com/.well-known/agent-skills/grateful-dead/SKILL.md) is one small file that shows a coding agent how to use the same lookups over plain web addresses.
+
 It is stateless Streamable HTTP and speaks MCP 2026-07-28 as well as the older handshake versions. The raw data is open too: [Dead Data](https://dialadead.com/data), [shows.json](https://dialadead.com/shows.json), [songs.json](https://dialadead.com/songs.json), [history search](https://dialadead.com/api/history?q=Wall%20of%20Sound), [connections](https://dialadead.com/api/connections?topic=Dark%20Star&to=Winterland), [the listening chart](https://dialadead.com/api/charts?days=7), [openapi.json](https://dialadead.com/openapi.json) and [llms.txt](https://dialadead.com/llms.txt).
 
 ## Free means free

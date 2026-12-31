@@ -24,6 +24,18 @@ The Grateful Dead played Bird Song on 290 nights that survive on tape, from Febr
 - 17:38[March 7, 1981](https://dialadead.com/show/1981-03-07) — Cole Field House, U of Maryland, College Park, MD
 - 16:43[December 12, 1994](https://dialadead.com/show/1994-12-12) — Oakland-Alameda County Coliseum, Oakland, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Bird Song in the same set, out of 246 times in the setlists we have.
+
+- [Promised Land](https://dialadead.com/song/promised-land) 43
+- [Hell in a Bucket](https://dialadead.com/song/hell-in-a-bucket) 13
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 12
+- [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 12
+- [Jack Straw](https://dialadead.com/song/jack-straw) 11
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (290)
 
 ### 1971 · 14 nights

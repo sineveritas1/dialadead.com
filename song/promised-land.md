@@ -36,6 +36,18 @@ Story from [“Promised Land (Chuck Berry song)” on Wikipedia](https://en.wiki
 - 6:59[November 29, 1979](https://dialadead.com/show/1979-11-29) — Cleveland Public Auditorium, Cleveland, OH
 - 6:52[April 6, 1982](https://dialadead.com/show/1982-04-06) — The Spectrum, Philadelphia, PA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Promised Land in the same set, out of 283 times in the setlists we have.
+
+- [Sugaree](https://dialadead.com/song/sugaree) 50
+- [They Love Each Other](https://dialadead.com/song/they-love-each-other) 33
+- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 18
+- [Deal](https://dialadead.com/song/deal) 17
+- [Candyman](https://dialadead.com/song/candyman) 17
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (396)
 
 ### 1971 · 7 nights

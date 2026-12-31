@@ -50,6 +50,16 @@ Story from [“One More Saturday Night (song)” on Wikipedia](https://en.wikipe
 - 8:22[March 26, 1988](https://dialadead.com/show/1988-03-26) — Hampton Coliseum, Hampton, VA
 - 8:20[October 14, 1989](https://dialadead.com/show/1989-10-14) — Meadowlands Arena, East Rutherford, NJ
 
+## WHAT CAME NEXT
+
+The songs that most often followed One More Saturday Night in the same set, out of 33 times in the setlists we have.
+
+- [Casey Jones](https://dialadead.com/song/casey-jones) 5
+- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 4
+- [Brokedown Palace](https://dialadead.com/song/brokedown-palace) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (314)
 
 ### 1971 · 27 nights

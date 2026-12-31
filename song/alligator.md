@@ -24,6 +24,17 @@ The Grateful Dead played Alligator on 49 nights that survive on tape, from Janua
 - 13:19[February 15, 1969](https://dialadead.com/show/1969-02-15) — Electric Factory, Philadelphia, PA
 - 11:28[August 5, 1967](https://dialadead.com/show/1967-08-05) — O'Keefe Center, Toronto, ON
 
+## WHAT CAME NEXT
+
+The songs that most often followed Alligator in the same set, out of 101 times in the setlists we have.
+
+- [Drums](https://dialadead.com/song/drums) 47
+- [Caution (Do Not Stop on Tracks)](https://dialadead.com/song/caution-do-not-stop-on-tracks) 31
+- [Feedback](https://dialadead.com/song/feedback) 7
+- [The Other One](https://dialadead.com/song/the-other-one) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (49)
 
 ### 1967 · 9 nights

@@ -24,6 +24,18 @@ The Grateful Dead played Little Red Rooster on 259 nights that survive on tape, 
 - 11:45[September 24, 1988](https://dialadead.com/show/1988-09-24) — Madison Square Garden, New York , NY
 - 11:42[September 13, 1983](https://dialadead.com/show/1983-09-13) — Manor Downs, Austin, TX
 
+## WHAT CAME NEXT
+
+The songs that most often followed Little Red Rooster in the same set, out of 271 times in the setlists we have.
+
+- [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) 34
+- [Tennessee Jed](https://dialadead.com/song/tennessee-jed) 22
+- [Althea](https://dialadead.com/song/althea) 21
+- [Stagger Lee](https://dialadead.com/song/stagger-lee) 19
+- [Ramble On Rose](https://dialadead.com/song/ramble-on-rose) 17
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (259)
 
 ### 1980 · 17 nights

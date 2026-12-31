@@ -24,6 +24,18 @@ The Grateful Dead played Feel Like a Stranger on 194 nights that survive on tape
 - 12:28[September 6, 1980](https://dialadead.com/show/1980-09-06) — State Fairgrounds, Lewiston, ME
 - 12:20[May 6, 1980](https://dialadead.com/show/1980-05-06) — Rec Hall, Penn State U, State College, PA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Feel Like a Stranger in the same set, out of 201 times in the setlists we have.
+
+- [Franklin's Tower](https://dialadead.com/song/franklins-tower) 34
+- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 19
+- [Peggy-O](https://dialadead.com/song/peggy-o) 13
+- [They Love Each Other](https://dialadead.com/song/they-love-each-other) 12
+- [Althea](https://dialadead.com/song/althea) 10
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (194)
 
 ### 1980 · 39 nights

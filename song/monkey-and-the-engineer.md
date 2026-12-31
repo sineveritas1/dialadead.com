@@ -24,6 +24,18 @@ The Grateful Dead played Monkey and the Engineer on 35 nights that survive on ta
 - 3:40[December 31, 1980](https://dialadead.com/show/1980-12-31) — Oakland Auditorium Arena, Oakland, CA
 - 3:38[December 19, 1969](https://dialadead.com/show/1969-12-19) — Fillmore Auditorium, San Francisco, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Monkey and the Engineer in the same set, out of 37 times in the setlists we have.
+
+- [Little Sadie](https://dialadead.com/song/little-sadie) 5
+- [I've Been All Around This World](https://dialadead.com/song/ive-been-all-around-this-world) 4
+- [To Lay Me Down](https://dialadead.com/song/to-lay-me-down) 4
+- [It Must Have Been the Roses](https://dialadead.com/song/it-must-have-been-the-roses) 3
+- [Jack-A-Roe](https://dialadead.com/song/jack-a-roe) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (35)
 
 ### 1969 · 2 nights

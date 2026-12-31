@@ -62,6 +62,18 @@ Story from [“Candyman (Grateful Dead song)” on Wikipedia](https://en.wikiped
 - 9:46[February 18, 1971](https://dialadead.com/show/1971-02-18) — Capitol Theater, Port Chester, NY
 - 9:46[January 13, 1978](https://dialadead.com/show/1978-01-13) — Arlington Theater, Santa Barbara, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Candyman in the same set, out of 282 times in the setlists we have.
+
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 37
+- [Little Red Rooster](https://dialadead.com/song/little-red-rooster) 16
+- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 15
+- [El Paso](https://dialadead.com/song/el-paso) 13
+- [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 11
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (251)
 
 ### 1970 · 31 nights

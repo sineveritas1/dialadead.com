@@ -65,6 +65,18 @@ Story from [“Truckin'” on Wikipedia](https://en.wikipedia.org/wiki/Truckin')
 - 18:21[April 16, 1972](https://dialadead.com/show/1972-04-16) — Stakladen, Aarhus University, Aarhus, Denmark
 - 18:03[October 29, 1973](https://dialadead.com/show/1973-10-29) — Kiel Auditorium, St. Louis, MO
 
+## WHAT CAME NEXT
+
+The songs that most often followed Truckin' in the same set, out of 524 times in the setlists we have.
+
+- [Drums](https://dialadead.com/song/drums) 90
+- [The Other One](https://dialadead.com/song/the-other-one) 45
+- [Nobody's Fault But Mine](https://dialadead.com/song/nobodys-fault-but-mine) 34
+- [Wharf Rat](https://dialadead.com/song/wharf-rat) 34
+- [Black Peter](https://dialadead.com/song/black-peter) 32
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (508)
 
 ### 1969 · 1 night

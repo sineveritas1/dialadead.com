@@ -24,6 +24,18 @@ The Grateful Dead played Big Railroad Blues on 165 nights that survive on tape, 
 - 8:00[April 19, 1984](https://dialadead.com/show/1984-04-19) — Philadelphia Civic Center, Philadelphia, PA
 - 7:43[October 21, 1983](https://dialadead.com/show/1983-10-21) — The Centrum, Worcester, MA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Big Railroad Blues in the same set, out of 175 times in the setlists we have.
+
+- [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 17
+- [The Music Never Stopped](https://dialadead.com/song/the-music-never-stopped) 12
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 10
+- [El Paso](https://dialadead.com/song/el-paso) 10
+- [Let It Grow](https://dialadead.com/song/let-it-grow) 10
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (165)
 
 ### 1969 · 1 night

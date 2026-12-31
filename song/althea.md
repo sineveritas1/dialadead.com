@@ -105,6 +105,18 @@ Story from [“Althea (song)” on Wikipedia](https://en.wikipedia.org/wiki/Alth
 - 11:26[December 11, 1979](https://dialadead.com/show/1979-12-11) — Soldiers' and Sailors' Memorial Hall, Kansas City, KS
 - 11:23[December 3, 1979](https://dialadead.com/show/1979-12-03) — Uptown Theater, Chicago, IL
 
+## WHAT CAME NEXT
+
+The songs that most often followed Althea in the same set, out of 269 times in the setlists we have.
+
+- [Lost Sailor](https://dialadead.com/song/lost-sailor) 28
+- [Let It Grow](https://dialadead.com/song/let-it-grow) 23
+- [Little Red Rooster](https://dialadead.com/song/little-red-rooster) 23
+- [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 20
+- [When I Paint My Masterpiece](https://dialadead.com/song/when-i-paint-my-masterpiece) 16
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (253)
 
 ### 1979 · 19 nights

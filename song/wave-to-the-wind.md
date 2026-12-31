@@ -24,6 +24,15 @@ The Grateful Dead played Wave to the Wind on 21 nights that survive on tape, fro
 - 9:09[February 22, 1992](https://dialadead.com/show/1992-02-22) — Oakland-Alameda County Coliseum, Oakland, CA
 - 8:42[March 23, 1992](https://dialadead.com/show/1992-03-23) — The Palace, Auburn Hills, MI
 
+## WHAT CAME NEXT
+
+The songs that most often followed Wave to the Wind in the same set, out of 22 times in the setlists we have.
+
+- [Drums](https://dialadead.com/song/drums) 5
+- [Terrapin Station](https://dialadead.com/song/terrapin-station) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (21)
 
 ### 1992 · 7 nights

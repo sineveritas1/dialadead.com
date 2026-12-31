@@ -6,6 +6,7 @@ the data is setlists/YYYY.json from build_setlists.py.
 AI search quotes a page that says the whole thing itself, so keep the claims, the address and the curl lines there.
 """
 import json
+from collections import Counter, defaultdict
 import build_pages as P
 from build_pages import SITE, esc, long_date, real, slug
 
@@ -39,6 +40,24 @@ def section(sets, known, tape=()):
     seg = any(s != bare(s) for x in sets for t in x['sets'] for s in t['songs'])
     return h + '<p class="src">' + (f'Also labeled on our tape: {", ".join(song_link(x, known) for x in more)}. ' if more else '') + (
         'A &gt; means it ran into the next song. ' if seg else '') + f'Setlist from {CREDIT}.</p>'
+
+def follows(sets):
+    """For each song, what came right after it in the same set, and how often."""
+    out = defaultdict(Counter)
+    for v in sets.values():
+        for x in listed(v):
+            for t in x['sets']:
+                s = [bare(y) for y in t['songs']]
+                for a, b in zip(s, s[1:]):
+                    if a != b and UNKNOWN not in (a, b): out[a][b] += 1
+    return out
+
+def after(n, table, known):
+    """Song page: the songs that most often came next. Needs a pattern, so ten or more, and three or more of a kind."""
+    c = table.get(n) or Counter(); total = c.total(); top = [(b, k) for b, k in c.most_common(5) if k > 2]
+    if total < 10 or not top: return ''
+    return (f'<h2>WHAT CAME NEXT</h2><p>The songs that most often followed {esc(n)} in the same set, out of {total:,} times in the setlists we have.</p><ul class="songs">'
+            + ''.join(f'<li>{song_link(b, known)} <span class="v">{k}</span></li>' for b, k in top) + f'</ul><p class="src">From {CREDIT}.</p>')
 
 def nav(prev, nxt):
     return ('<div class="nav">' + (f'<a href="/show/{prev}">← {esc(long_date(prev))}</a>' if prev else '<span></span>')

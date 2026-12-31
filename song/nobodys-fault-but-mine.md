@@ -24,6 +24,18 @@ The Grateful Dead played Nobody's Fault But Mine on 16 nights that survive on ta
 - 5:14[December 8, 1973](https://dialadead.com/show/1973-12-08) — Cameron Indoor Stadium, Duke U, Durham, NC
 - 5:14[May 17, 1974](https://dialadead.com/show/1974-05-17) — P.N.E. Coliseum, Vancouver, BC, Canada
 
+## WHAT CAME NEXT
+
+The songs that most often followed Nobody's Fault But Mine in the same set, out of 44 times in the setlists we have.
+
+- [The Other One](https://dialadead.com/song/the-other-one) 6
+- [Drums](https://dialadead.com/song/drums) 5
+- [Eyes of the World](https://dialadead.com/song/eyes-of-the-world) 5
+- [Black Peter](https://dialadead.com/song/black-peter) 4
+- [Not Fade Away](https://dialadead.com/song/not-fade-away) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (16)
 
 ### 1966 · 2 nights

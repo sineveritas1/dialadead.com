@@ -103,6 +103,11 @@ repo root.
   slots cost 3 requests. Keep the two ahead: a locked phone can't start a track it has
   to look up first. Songs are matched by name, taking the
   longest track. `make_mix` in `functions/mcp.js` writes the same links: change both.
+- **Shared links** are `/show/DATE?play` (or `/song/NAME?play` for every version of a song), so a chat or a post previews that night. `forward()` in
+  `build_pages.py` sends a person on to the player; preview bots don't run scripts, so they read the page. Phones get their share menu, computers a copied link.
+  A mix has no page of its own, so its link is still `/?mix=`. `pageSlug()` in `index.html` must match `slug()` in `build_pages.py`.
+- **A song that keeps failing** is looked for once on two other tapes of the night (`otherTape()`) before the player skips it. If the tape found is a
+  soundboard, its download button and the ZIP button go away. Not tried again in a run of failures: that is the connection, not the tape.
 - **Downloads are for audience tapes only.** Archive.org offers soundboards as streams only, at the band's request, so `streamOnly()`
   reads the recording's own metadata and the download buttons stay hidden. Don't bring them back.
 - **Extras**: favorites (localStorage, max 6), prev/next-show nav, whole-show
@@ -134,7 +139,8 @@ apart. `SONG_CANON` in `index.html` is the one table of spellings; `build_songs.
 from there and `functions/_names.js` holds a verbatim copy. To merge a new spelling, add it to
 both, then run `build_songs.py --offline`, `build_pages.py` and `build_data.py`. `not_theirs()`
 drops the opening band's songs (New Riders, 1970-71 tapes), `SKIP` drops stage talk, and `ADD`
-holds checked songs the tape labels miss. Song pages say "on tape", never "played N times".
+holds checked songs the tape labels miss. Song pages say "on tape", never "played N times". The one exception is WHAT CAME NEXT
+(`follows()` in `setlist_pages.py`), which counts setlists and says so.
 
 The browser fetches it **only on the first search**, so it costs nothing on a normal
 visit, and if the fetch fails, search silently falls back to venue/city/date.

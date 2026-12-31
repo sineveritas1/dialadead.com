@@ -24,6 +24,15 @@ The Grateful Dead played Cosmic Charlie on 38 nights that survive on tape, from 
 - 8:43[September 25, 1976](https://dialadead.com/show/1976-09-25) — Capital Centre, Landover, MD
 - 8:39[April 5, 1969](https://dialadead.com/show/1969-04-05) — Avalon Ballroom, San Francisco, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Cosmic Charlie in the same set, out of 26 times in the setlists we have.
+
+- [St. Stephen](https://dialadead.com/song/st-stephen) 3
+- [Casey Jones](https://dialadead.com/song/casey-jones) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (38)
 
 ### 1968 · 1 night

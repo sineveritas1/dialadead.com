@@ -24,6 +24,18 @@ The Grateful Dead played High Time on 124 nights that survive on tape, from June
 - 11:06[June 19, 1976](https://dialadead.com/show/1976-06-19) — Capitol Theater, Passaic, NJ
 - 10:36[June 12, 1976](https://dialadead.com/show/1976-06-12) — Boston Music Hall, Boston, MA
 
+## WHAT CAME NEXT
+
+The songs that most often followed High Time in the same set, out of 132 times in the setlists we have.
+
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 9
+- [Dire Wolf](https://dialadead.com/song/dire-wolf) 9
+- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 7
+- [Mama Tried](https://dialadead.com/song/mama-tried) 6
+- [Good Lovin'](https://dialadead.com/song/good-lovin) 6
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (124)
 
 ### 1969 · 32 nights

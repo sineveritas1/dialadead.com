@@ -36,6 +36,18 @@ Story from [“Jack Monroe (song)” on Wikipedia](https://en.wikipedia.org/wiki
 - 7:22[January 15, 1979](https://dialadead.com/show/1979-01-15) — Springfield Civic Center, Springfield, MA
 - 7:16[November 6, 1979](https://dialadead.com/show/1979-11-06) — The Spectrum, Philadelphia, PA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Jack-A-Roe in the same set, out of 115 times in the setlists we have.
+
+- [It's All Over Now](https://dialadead.com/song/its-all-over-now) 11
+- [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 7
+- [Cassidy](https://dialadead.com/song/cassidy) 7
+- [Little Red Rooster](https://dialadead.com/song/little-red-rooster) 7
+- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 5
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (118)
 
 ### 1977 · 7 nights

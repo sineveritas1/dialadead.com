@@ -24,6 +24,16 @@ The Grateful Dead played Hey Jude Reprise on 11 nights that survive on tape, fro
 - 2:23[September 22, 1988](https://dialadead.com/show/1988-09-22) — Madison Square Garden, NYC, NY
 - 2:22[September 16, 1988](https://dialadead.com/show/1988-09-16) — Madison Square Garden, New York, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Hey Jude Reprise in the same set, out of 24 times in the setlists we have.
+
+- [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 5
+- [Throwing Stones](https://dialadead.com/song/throwing-stones) 3
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (11)
 
 ### 1988 · 6 nights

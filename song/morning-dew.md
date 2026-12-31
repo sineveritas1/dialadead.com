@@ -40,6 +40,18 @@ Story from [“Morning Dew” on Wikipedia](https://en.wikipedia.org/wiki/Mornin
 - 14:39[March 25, 1993](https://dialadead.com/show/1993-03-25) — Dean Smith Center, Chapel Hill, NC
 - 14:29[November 30, 1973](https://dialadead.com/show/1973-11-30) — Boston Music Hall, Boston, MA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Morning Dew in the same set, out of 196 times in the setlists we have.
+
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 29
+- [Around and Around](https://dialadead.com/song/around-and-around) 15
+- [Throwing Stones](https://dialadead.com/song/throwing-stones) 14
+- [Good Morning Little Schoolgirl](https://dialadead.com/song/good-morning-little-schoolgirl) 12
+- [Cryptical Envelopment](https://dialadead.com/song/cryptical-envelopment) 11
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (237)
 
 ### 1967 · 6 nights

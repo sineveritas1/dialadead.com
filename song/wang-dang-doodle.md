@@ -36,6 +36,18 @@ Story from [“Wang Dang Doodle” on Wikipedia](https://en.wikipedia.org/wiki/W
 - 9:21[July 29, 1994](https://dialadead.com/show/1994-07-29) — Buckeye Lake Music Center, Hebron, OH
 - 9:11[December 30, 1991](https://dialadead.com/show/1991-12-30) — Oakland Coliseum Arena, Oakland, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Wang Dang Doodle in the same set, out of 95 times in the setlists we have.
+
+- [Peggy-O](https://dialadead.com/song/peggy-o) 10
+- [Row Jimmy](https://dialadead.com/song/row-jimmy) 8
+- [Althea](https://dialadead.com/song/althea) 8
+- [Jack-A-Roe](https://dialadead.com/song/jack-a-roe) 7
+- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 5
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (90)
 
 ### 1973 · 1 night

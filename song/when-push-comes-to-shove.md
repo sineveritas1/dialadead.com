@@ -24,6 +24,18 @@ The Grateful Dead played When Push Comes to Shove on 55 nights that survive on t
 - 6:55[March 22, 1987](https://dialadead.com/show/1987-03-22) — Hampton Coliseum, Hampton, VA
 - 6:51[March 1, 1987](https://dialadead.com/show/1987-03-01) — Henry J. Kaiser Convention Center, Oakland, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed When Push Comes to Shove in the same set, out of 53 times in the setlists we have.
+
+- [The Music Never Stopped](https://dialadead.com/song/the-music-never-stopped) 6
+- [Cassidy](https://dialadead.com/song/cassidy) 6
+- [Beat It On Down the Line](https://dialadead.com/song/beat-it-on-down-the-line) 4
+- [Let It Grow](https://dialadead.com/song/let-it-grow) 4
+- [Queen Jane Approximately](https://dialadead.com/song/queen-jane-approximately) 4
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (55)
 
 ### 1986 · 7 nights

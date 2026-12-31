@@ -49,6 +49,14 @@ Story from [“Born Cross-Eyed” on Wikipedia](https://en.wikipedia.org/wiki/Bo
 - 2:30[January 17, 1968](https://dialadead.com/show/1968-01-17) — Carousel Ballroom, San Francisco, CA
 - 1:40[January 22, 1968](https://dialadead.com/show/1968-01-22) — Eagles Auditorium, Seattle, WA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Born Cross-Eyed in the same set, out of 10 times in the setlists we have.
+
+- [Feedback](https://dialadead.com/song/feedback) 4
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (10)
 
 ### 1967 · 1 night

@@ -36,6 +36,18 @@ Story from [“Samson and Delilah (traditional song)” on Wikipedia](https://en
 - 11:26[February 5, 1978](https://dialadead.com/show/1978-02-05) — Uni Dome, U of Northern Iowa, Cedar Falls, IA
 - 11:14[December 11, 1994](https://dialadead.com/show/1994-12-11) — Oakland-Alameda County Coliseum, Oakland, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Samson and Delilah in the same set, out of 360 times in the setlists we have.
+
+- [Ship of Fools](https://dialadead.com/song/ship-of-fools) 68
+- [Terrapin Station](https://dialadead.com/song/terrapin-station) 36
+- [He's Gone](https://dialadead.com/song/hes-gone) 31
+- [It Must Have Been the Roses](https://dialadead.com/song/it-must-have-been-the-roses) 17
+- [High Time](https://dialadead.com/song/high-time) 13
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (345)
 
 ### 1976 · 38 nights

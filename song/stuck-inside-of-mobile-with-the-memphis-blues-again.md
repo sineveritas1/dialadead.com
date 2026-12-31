@@ -24,6 +24,18 @@ The Grateful Dead played Stuck Inside of Mobile with the Memphis Blues Again on 
 - 11:11[August 5, 1989](https://dialadead.com/show/1989-08-05) — Cal Expo Amphitheatre, Sacramento, CA
 - 11:04[March 17, 1992](https://dialadead.com/show/1992-03-17) — The Spectrum, Philadelphia, PA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Stuck Inside of Mobile with the Memphis Blues Again in the same set, out of 70 times in the setlists we have.
+
+- [Tennessee Jed](https://dialadead.com/song/tennessee-jed) 8
+- [Row Jimmy](https://dialadead.com/song/row-jimmy) 7
+- [Bird Song](https://dialadead.com/song/bird-song) 7
+- [To Lay Me Down](https://dialadead.com/song/to-lay-me-down) 4
+- [Deal](https://dialadead.com/song/deal) 4
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (72)
 
 ### 1987 · 5 nights

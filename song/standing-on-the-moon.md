@@ -42,6 +42,18 @@ Story from [“Standing on the Moon” on Wikipedia](https://en.wikipedia.org/wi
 - 10:39[December 6, 1989](https://dialadead.com/show/1989-12-06) — Oakland-Alameda County Coliseum, Oakland, CA
 - 10:34[May 19, 1995](https://dialadead.com/show/1995-05-19) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 
+## WHAT CAME NEXT
+
+The songs that most often followed Standing on the Moon in the same set, out of 67 times in the setlists we have.
+
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 12
+- [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 11
+- [Throwing Stones](https://dialadead.com/song/throwing-stones) 9
+- [One More Saturday Night](https://dialadead.com/song/one-more-saturday-night) 8
+- [Not Fade Away](https://dialadead.com/song/not-fade-away) 4
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (73)
 
 ### 1989 · 15 nights

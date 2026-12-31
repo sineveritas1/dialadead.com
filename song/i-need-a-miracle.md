@@ -42,6 +42,18 @@ Story from [“I Need a Miracle (Grateful Dead song)” on Wikipedia](https://en
 - 9:52[August 30, 1978](https://dialadead.com/show/1978-08-30) — Red Rocks Amphitheatre, Morrison, CO
 - 8:05[January 14, 1979](https://dialadead.com/show/1979-01-14) — Utica Memorial Coliseum, Utica, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed I Need a Miracle in the same set, out of 264 times in the setlists we have.
+
+- [Bertha](https://dialadead.com/song/bertha) 42
+- [Stella Blue](https://dialadead.com/song/stella-blue) 31
+- [Standing on the Moon](https://dialadead.com/song/standing-on-the-moon) 27
+- [Black Peter](https://dialadead.com/song/black-peter) 24
+- [Dear Mr. Fantasy](https://dialadead.com/song/dear-mr-fantasy) 21
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (262)
 
 ### 1978 · 18 nights

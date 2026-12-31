@@ -42,6 +42,17 @@ Story from [“Attics of My Life” on Wikipedia](https://en.wikipedia.org/wiki/
 - 7:10[August 18, 1970](https://dialadead.com/show/1970-08-18) — Fillmore West, San Francisco, CA
 - 6:46[November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theater, Port Chester, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Attics of My Life in the same set, out of 45 times in the setlists we have.
+
+- [Good Lovin'](https://dialadead.com/song/good-lovin) 7
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 6
+- [Throwing Stones](https://dialadead.com/song/throwing-stones) 4
+- [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (49)
 
 ### 1970 · 16 nights

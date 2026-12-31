@@ -24,6 +24,14 @@ The Grateful Dead played Oh Babe It Ain't No Lie on 17 nights that survive on ta
 - 6:25[September 30, 1980](https://dialadead.com/show/1980-09-30) — Warfield Theater, San Francisco, CA
 - 6:23[February 17, 1981](https://dialadead.com/show/1981-02-17) — Club Front, San Rafael, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Oh Babe It Ain't No Lie in the same set, out of 13 times in the setlists we have.
+
+- [Ripple](https://dialadead.com/song/ripple) 11
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (17)
 
 ### 1980 · 9 nights

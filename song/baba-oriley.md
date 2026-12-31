@@ -24,6 +24,14 @@ The Grateful Dead played Baba O'Riley on 11 nights that survive on tape, from Ma
 - 3:36[May 21, 1993](https://dialadead.com/show/1993-05-21) — Shoreline Amphitheatre, Mountain View, CA
 - 3:20[June 20, 1992](https://dialadead.com/show/1992-06-20) — Robert F. Kennedy Stadium, Washington, DC
 
+## WHAT CAME NEXT
+
+The songs that most often followed Baba O'Riley in the same set, out of 12 times in the setlists we have.
+
+- [Tomorrow Never Knows](https://dialadead.com/song/tomorrow-never-knows) 12
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (11)
 
 ### 1992 · 7 nights

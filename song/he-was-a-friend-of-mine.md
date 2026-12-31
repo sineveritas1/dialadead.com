@@ -24,6 +24,14 @@ The Grateful Dead played He Was a Friend of Mine on 18 nights that survive on ta
 - 13:01[July 3, 1969](https://dialadead.com/show/1969-07-03) — Reed's Ranch, Colorado Springs, CO
 - 12:32[April 12, 1969](https://dialadead.com/show/1969-04-12) — Student Union Ballroom, U. Utah, Salt Lake City, UT
 
+## WHAT CAME NEXT
+
+The songs that most often followed He Was a Friend of Mine in the same set, out of 21 times in the setlists we have.
+
+- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (18)
 
 ### 1966 · 2 nights

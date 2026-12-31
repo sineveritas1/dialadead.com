@@ -44,6 +44,18 @@ Story from [“Wharf Rat (song)” on Wikipedia](https://en.wikipedia.org/wiki/W
 - 14:23[October 2, 1980](https://dialadead.com/show/1980-10-02) — Warfield Theater, San Francisco, CA
 - 14:22[May 7, 1977](https://dialadead.com/show/1977-05-07) — Boston Garden, Boston, MA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Wharf Rat in the same set, out of 395 times in the setlists we have.
+
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 94
+- [Around and Around](https://dialadead.com/song/around-and-around) 79
+- [Throwing Stones](https://dialadead.com/song/throwing-stones) 53
+- [Good Lovin'](https://dialadead.com/song/good-lovin) 25
+- [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 19
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (386)
 
 ### 1971 · 25 nights

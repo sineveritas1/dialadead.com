@@ -24,6 +24,17 @@ The Grateful Dead played Eternity on 43 nights that survive on tape, from Februa
 - 11:00[May 26, 1995](https://dialadead.com/show/1995-05-26) — Memorial Stadium, Seattle, WA
 - 10:44[July 24, 1994](https://dialadead.com/show/1994-07-24) — Soldier Field, Chicago, IL
 
+## WHAT CAME NEXT
+
+The songs that most often followed Eternity in the same set, out of 38 times in the setlists we have.
+
+- [Don't Ease Me In](https://dialadead.com/song/dont-ease-me-in) 12
+- [Liberty](https://dialadead.com/song/liberty) 6
+- [Deal](https://dialadead.com/song/deal) 4
+- [Loose Lucy](https://dialadead.com/song/loose-lucy) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (43)
 
 ### 1993 · 18 nights

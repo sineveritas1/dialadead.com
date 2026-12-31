@@ -24,6 +24,14 @@ The Grateful Dead played Don't Need Love on 15 nights that survive on tape, from
 - 6:41[July 3, 1984](https://dialadead.com/show/1984-07-03) — Starlight Theater, Kansas City, MO
 - 6:27[March 28, 1984](https://dialadead.com/show/1984-03-28) — Marin County Veterans Auditorium, San Rafael, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Don't Need Love in the same set, out of 16 times in the setlists we have.
+
+- [Drums](https://dialadead.com/song/drums) 14
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (15)
 
 ### 1984 · 9 nights

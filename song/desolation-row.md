@@ -40,6 +40,18 @@ Story from [“Desolation Row” on Wikipedia](https://en.wikipedia.org/wiki/Des
 - 13:23[May 20, 1992](https://dialadead.com/show/1992-05-20) — Cal Expo Amphitheatre, Sacramento, CA
 - 13:18[September 24, 1991](https://dialadead.com/show/1991-09-24) — Boston Garden, Boston, MA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Desolation Row in the same set, out of 57 times in the setlists we have.
+
+- [Don't Ease Me In](https://dialadead.com/song/dont-ease-me-in) 9
+- [Tennessee Jed](https://dialadead.com/song/tennessee-jed) 8
+- [Deal](https://dialadead.com/song/deal) 6
+- [Ramble On Rose](https://dialadead.com/song/ramble-on-rose) 5
+- [Bird Song](https://dialadead.com/song/bird-song) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (55)
 
 ### 1986 · 10 nights

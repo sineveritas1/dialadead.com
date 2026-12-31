@@ -24,6 +24,18 @@ The Grateful Dead played Ship of Fools on 217 nights that survive on tape, from 
 - 11:17[January 11, 1979](https://dialadead.com/show/1979-01-11) — Nassau Coliseum, Uniondale, NY
 - 11:16[May 18, 1977](https://dialadead.com/show/1977-05-18) — Fox Theatre, Atlanta, GA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Ship of Fools in the same set, out of 222 times in the setlists we have.
+
+- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 61
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 32
+- [Truckin'](https://dialadead.com/song/truckin) 20
+- [Man Smart (Woman Smarter)](https://dialadead.com/song/man-smart-woman-smarter) 12
+- [Samson and Delilah](https://dialadead.com/song/samson-and-delilah) 8
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (217)
 
 ### 1974 · 26 nights

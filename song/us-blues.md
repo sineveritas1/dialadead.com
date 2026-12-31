@@ -42,6 +42,18 @@ Story from [“U.S. Blues” on Wikipedia](https://en.wikipedia.org/wiki/U.S._Bl
 - 8:57[August 4, 1974](https://dialadead.com/show/1974-08-04) — Philadelphia Civic Arena, Philadelphia, PA
 - 8:29[October 28, 1979](https://dialadead.com/show/1979-10-28) — Cape Cod Coliseum, South Yarmouth, MA
 
+## WHAT CAME NEXT
+
+The songs that most often followed U.S. Blues in the same set, out of 47 times in the setlists we have.
+
+- [One More Saturday Night](https://dialadead.com/song/one-more-saturday-night) 4
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 4
+- [(I Can't Get No) Satisfaction](https://dialadead.com/song/i-cant-get-no-satisfaction) 4
+- [Promised Land](https://dialadead.com/song/promised-land) 3
+- [Brokedown Palace](https://dialadead.com/song/brokedown-palace) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (290)
 
 ### 1973 · 1 night

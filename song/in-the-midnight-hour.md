@@ -36,6 +36,14 @@ Story from [“In the Midnight Hour” on Wikipedia](https://en.wikipedia.org/wi
 - 12:34[April 10, 1971](https://dialadead.com/show/1971-04-10) — East Hall, Franklin & Marshall College, Lancaster, PA
 - 11:50[February 14, 1968](https://dialadead.com/show/1968-02-14) — Carousel Ballroom, San Francisco, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed In the Midnight Hour in the same set, out of 29 times in the setlists we have.
+
+- [Beat It On Down the Line](https://dialadead.com/song/beat-it-on-down-the-line) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (38)
 
 ### 1966 · 3 nights

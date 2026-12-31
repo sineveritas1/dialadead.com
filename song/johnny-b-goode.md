@@ -36,6 +36,15 @@ Story from [“Johnny B. Goode” on Wikipedia](https://en.wikipedia.org/wiki/Jo
 - 6:54[April 6, 1971](https://dialadead.com/show/1971-04-06) — Manhattan Center, New York, NY
 - 6:48[October 13, 1994](https://dialadead.com/show/1994-10-13) — Madison Square Garden, NYC, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Johnny B. Goode in the same set, out of 30 times in the setlists we have.
+
+- [And We Bid You Goodnight](https://dialadead.com/song/and-we-bid-you-goodnight) 6
+- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 5
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (268)
 
 ### 1971 · 41 nights

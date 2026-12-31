@@ -24,6 +24,18 @@ The Grateful Dead played Lazy River Road on 63 nights that survive on tape, from
 - 8:32[June 19, 1993](https://dialadead.com/show/1993-06-19) — Soldier Field, Chicago, Il
 - 8:22[June 25, 1994](https://dialadead.com/show/1994-06-25) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 
+## WHAT CAME NEXT
+
+The songs that most often followed Lazy River Road in the same set, out of 67 times in the setlists we have.
+
+- [Eternity](https://dialadead.com/song/eternity) 8
+- [When I Paint My Masterpiece](https://dialadead.com/song/when-i-paint-my-masterpiece) 8
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 6
+- [El Paso](https://dialadead.com/song/el-paso) 5
+- [Corrina](https://dialadead.com/song/corrina) 4
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (63)
 
 ### 1993 · 30 nights

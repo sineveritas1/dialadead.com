@@ -24,6 +24,18 @@ The Grateful Dead played The Same Thing on 47 nights that survive on tape, from 
 - 10:19[March 5, 1992](https://dialadead.com/show/1992-03-05) — Hampton Coliseum, Hampton, VA
 - 9:50[November 19, 1966](https://dialadead.com/show/1966-11-19) — Fillmore Auditorium, San Francisco, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed The Same Thing in the same set, out of 46 times in the setlists we have.
+
+- [Loose Lucy](https://dialadead.com/song/loose-lucy) 6
+- [Peggy-O](https://dialadead.com/song/peggy-o) 5
+- [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) 4
+- [Althea](https://dialadead.com/song/althea) 4
+- [Lazy River Road](https://dialadead.com/song/lazy-river-road) 4
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (47)
 
 ### 1966 · 5 nights

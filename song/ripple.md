@@ -56,6 +56,14 @@ Story from [“Ripple (song)” on Wikipedia](https://en.wikipedia.org/wiki/Ripp
 - 5:39[February 20, 1971](https://dialadead.com/show/1971-02-20) — Capitol Theater, Port Chester, NY
 - 5:33[November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theater, Port Chester, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Ripple in the same set, out of 11 times in the setlists we have.
+
+- [Brokedown Palace](https://dialadead.com/song/brokedown-palace) 4
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (39)
 
 ### 1970 · 5 nights

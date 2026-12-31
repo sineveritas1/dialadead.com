@@ -24,6 +24,18 @@ The Grateful Dead played Cryptical Envelopment on 100 nights that survive on tap
 - 10:45[November 11, 1967](https://dialadead.com/show/1967-11-11) — Shrine Auditorium, Los Angeles, CA
 - 10:32[March 2, 1969](https://dialadead.com/show/1969-03-02) — Fillmore West, San Francisco, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Cryptical Envelopment in the same set, out of 264 times in the setlists we have.
+
+- [Drums](https://dialadead.com/song/drums) 121
+- [The Other One](https://dialadead.com/song/the-other-one) 30
+- [New Potato Caboose](https://dialadead.com/song/new-potato-caboose) 23
+- [Cosmic Charlie](https://dialadead.com/song/cosmic-charlie) 18
+- [Dark Star](https://dialadead.com/song/dark-star) 9
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (100)
 
 ### 1967 · 4 nights

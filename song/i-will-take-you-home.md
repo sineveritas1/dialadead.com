@@ -24,6 +24,18 @@ The Grateful Dead played I Will Take You Home on 35 nights that survive on tape,
 - 5:23[October 23, 1989](https://dialadead.com/show/1989-10-23) — Charlotte Coliseum, Charlotte, NC
 - 4:47[October 18, 1988](https://dialadead.com/show/1988-10-18) — Keifer Lakefront Arena, New Orleans, LA
 
+## WHAT CAME NEXT
+
+The songs that most often followed I Will Take You Home in the same set, out of 34 times in the setlists we have.
+
+- [The Other One](https://dialadead.com/song/the-other-one) 11
+- [All Along the Watchtower](https://dialadead.com/song/all-along-the-watchtower) 7
+- [Goin' Down the Road Feeling Bad](https://dialadead.com/song/goin-down-the-road-feeling-bad) 5
+- [Drums](https://dialadead.com/song/drums) 4
+- [I Need a Miracle](https://dialadead.com/song/i-need-a-miracle) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (35)
 
 ### 1988 · 11 nights

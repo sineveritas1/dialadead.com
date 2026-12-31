@@ -36,6 +36,17 @@ Story from [“Sitting on Top of the World” on Wikipedia](https://en.wikipedia
 - 4:36[November 5, 1970](https://dialadead.com/show/1970-11-05) — Capitol Theater, Port Chester, NY
 - 4:32[August 23, 1969](https://dialadead.com/show/1969-08-23) — Pelletier Farm, St. Helens, OR
 
+## WHAT CAME NEXT
+
+The songs that most often followed Sitting on Top of the World in the same set, out of 43 times in the setlists we have.
+
+- [Dark Star](https://dialadead.com/song/dark-star) 6
+- [Cryptical Envelopment](https://dialadead.com/song/cryptical-envelopment) 3
+- [Morning Dew](https://dialadead.com/song/morning-dew) 3
+- [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (39)
 
 ### 1966 · 5 nights

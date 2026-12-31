@@ -24,6 +24,17 @@ The Grateful Dead played Sing Me Back Home on 35 nights that survive on tape, fr
 - 11:28[May 4, 1972](https://dialadead.com/show/1972-05-04) — L'Olympia, Paris, France
 - 11:21[July 2, 1971](https://dialadead.com/show/1971-07-02) — Fillmore West, San Francisco, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Sing Me Back Home in the same set, out of 39 times in the setlists we have.
+
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 13
+- [Not Fade Away](https://dialadead.com/song/not-fade-away) 5
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 5
+- [One More Saturday Night](https://dialadead.com/song/one-more-saturday-night) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (35)
 
 ### 1971 · 14 nights

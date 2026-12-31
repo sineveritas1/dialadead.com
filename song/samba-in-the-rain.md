@@ -24,6 +24,18 @@ The Grateful Dead played Samba in the Rain on 37 nights that survive on tape, fr
 - 8:10[July 20, 1994](https://dialadead.com/show/1994-07-20) — Deer Creek Music Center, Noblesville, IN
 - 8:07[August 1, 1994](https://dialadead.com/show/1994-08-01) — The Palace, Auburn Hills, MI
 
+## WHAT CAME NEXT
+
+The songs that most often followed Samba in the Rain in the same set, out of 38 times in the setlists we have.
+
+- [Truckin'](https://dialadead.com/song/truckin) 5
+- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 5
+- [He's Gone](https://dialadead.com/song/hes-gone) 4
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 3
+- [Corrina](https://dialadead.com/song/corrina) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (37)
 
 ### 1994 · 21 nights

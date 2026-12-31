@@ -56,6 +56,18 @@ Story from [“Crazy Fingers” on Wikipedia](https://en.wikipedia.org/wiki/Craz
 - 14:14[September 23, 1976](https://dialadead.com/show/1976-09-23) — Cameron Indoor Stadium, Duke U, Durham, NC
 - 13:47[June 18, 1976](https://dialadead.com/show/1976-06-18) — Capitol Theater, Passaic, NJ
 
+## WHAT CAME NEXT
+
+The songs that most often followed Crazy Fingers in the same set, out of 144 times in the setlists we have.
+
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 39
+- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 16
+- [Truckin'](https://dialadead.com/song/truckin) 12
+- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 11
+- [Corrina](https://dialadead.com/song/corrina) 11
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (144)
 
 ### 1975 · 2 nights

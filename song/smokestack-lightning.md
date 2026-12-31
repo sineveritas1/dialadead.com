@@ -24,6 +24,18 @@ The Grateful Dead played Smokestack Lightning on 59 nights that survive on tape,
 - 13:12[June 6, 1969](https://dialadead.com/show/1969-06-06) — Fillmore West, San Francisco, CA
 - 13:01[March 25, 1972](https://dialadead.com/show/1972-03-25) — Academy of Music, New York, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Smokestack Lightning in the same set, out of 60 times in the setlists we have.
+
+- [Drums](https://dialadead.com/song/drums) 15
+- [He's Gone](https://dialadead.com/song/hes-gone) 5
+- [Comes a Time](https://dialadead.com/song/comes-a-time) 4
+- [Morning Dew](https://dialadead.com/song/morning-dew) 3
+- [Black Peter](https://dialadead.com/song/black-peter) 3
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (59)
 
 ### 1966 · 1 night

@@ -24,6 +24,18 @@ The Grateful Dead played New Minglewood Blues on 392 nights that survive on tape
 - 10:27[June 24, 1984](https://dialadead.com/show/1984-06-24) — Saratoga Performing Arts Center, Saratoga Springs, NY
 - 10:17[August 12, 1991](https://dialadead.com/show/1991-08-12) — Cal Expo, Sacramento, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed New Minglewood Blues in the same set, out of 425 times in the setlists we have.
+
+- [Candyman](https://dialadead.com/song/candyman) 34
+- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 32
+- [Ramble On Rose](https://dialadead.com/song/ramble-on-rose) 29
+- [Row Jimmy](https://dialadead.com/song/row-jimmy) 28
+- [Peggy-O](https://dialadead.com/song/peggy-o) 26
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (392)
 
 ### 1966 · 5 nights

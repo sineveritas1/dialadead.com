@@ -36,6 +36,14 @@ Story from [“Silver Threads and Golden Needles” on Wikipedia](https://en.wik
 - 3:53[May 9, 1970](https://dialadead.com/show/1970-05-09) — Worcester Polytechnic Institute, Worcester, MA
 - 3:49[May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East (Late Show), New York, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Silver Threads and Golden Needles in the same set, out of 17 times in the setlists we have.
+
+- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 5
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (10)
 
 ### 1966 · 1 night

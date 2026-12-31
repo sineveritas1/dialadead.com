@@ -49,6 +49,18 @@ Story from [“Hell in a Bucket” on Wikipedia](https://en.wikipedia.org/wiki/H
 - 9:08[February 12, 1989](https://dialadead.com/show/1989-02-12) — Great Western Forum, Inglewood, CA
 - 8:47[October 25, 1989](https://dialadead.com/show/1989-10-25) — Miami Arena, Miami, FL
 
+## WHAT CAME NEXT
+
+The songs that most often followed Hell in a Bucket in the same set, out of 205 times in the setlists we have.
+
+- [Sugaree](https://dialadead.com/song/sugaree) 66
+- [Bertha](https://dialadead.com/song/bertha) 12
+- [West L.A. Fadeaway](https://dialadead.com/song/west-la-fadeaway) 9
+- [Don't Ease Me In](https://dialadead.com/song/dont-ease-me-in) 8
+- [Might as Well](https://dialadead.com/song/might-as-well) 7
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (205)
 
 ### 1983 · 25 nights

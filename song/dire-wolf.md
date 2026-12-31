@@ -46,6 +46,18 @@ Story from [“Dire Wolf (song)” on Wikipedia](https://en.wikipedia.org/wiki/D
 - 6:42[September 17, 1969](https://dialadead.com/show/1969-09-17) — Alembic Studios, San Francisco, CA
 - 6:33[May 7, 1978](https://dialadead.com/show/1978-05-07) — Field House, Rensselaer Polytechnic Institute, Troy, NY
 
+## WHAT CAME NEXT
+
+The songs that most often followed Dire Wolf in the same set, out of 227 times in the setlists we have.
+
+- [Cassidy](https://dialadead.com/song/cassidy) 18
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 15
+- [Beat It On Down the Line](https://dialadead.com/song/beat-it-on-down-the-line) 10
+- [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 10
+- [Little Red Rooster](https://dialadead.com/song/little-red-rooster) 9
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (213)
 
 ### 1969 · 20 nights

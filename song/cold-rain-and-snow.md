@@ -36,6 +36,18 @@ Story from [“Rain and Snow” on Wikipedia](https://en.wikipedia.org/wiki/Rain
 - 8:49[September 5, 1985](https://dialadead.com/show/1985-09-05) — Red Rocks Amphitheatre, Morrison, CO
 - 8:46[April 9, 1991](https://dialadead.com/show/1991-04-09) — Orlando Arena, Orlando, FL
 
+## WHAT CAME NEXT
+
+The songs that most often followed Cold Rain and Snow in the same set, out of 250 times in the setlists we have.
+
+- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 19
+- [Little Red Rooster](https://dialadead.com/song/little-red-rooster) 16
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 15
+- [Beat It On Down the Line](https://dialadead.com/song/beat-it-on-down-the-line) 13
+- [Wang Dang Doodle](https://dialadead.com/song/wang-dang-doodle) 13
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (227)
 
 ### 1966 · 11 nights

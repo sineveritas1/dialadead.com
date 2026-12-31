@@ -90,6 +90,18 @@ Story from [“Friend of the Devil” on Wikipedia](https://en.wikipedia.org/wik
 - 12:10[September 6, 1980](https://dialadead.com/show/1980-09-06) — State Fairgrounds, Lewiston, ME
 - 12:04[February 20, 1991](https://dialadead.com/show/1991-02-20) — Oakland-Alameda County Coliseum, Oakland, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Friend of the Devil in the same set, out of 303 times in the setlists we have.
+
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 28
+- [Mama Tried](https://dialadead.com/song/mama-tried) 18
+- [El Paso](https://dialadead.com/song/el-paso) 18
+- [Cassidy](https://dialadead.com/song/cassidy) 16
+- [C.C. Rider](https://dialadead.com/song/cc-rider) 16
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (285)
 
 ### 1970 · 27 nights

@@ -46,6 +46,18 @@ Story from [“Playing in the Band” on Wikipedia](https://en.wikipedia.org/wik
 - 29:17[June 16, 1974](https://dialadead.com/show/1974-06-16) — Des Moines State Fair Grandstand, Des Moines, IA
 - 29:17[July 19, 1974](https://dialadead.com/show/1974-07-19) — Selland Arena, Fresno, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Playing in the Band in the same set, out of 645 times in the setlists we have.
+
+- [Drums](https://dialadead.com/song/drums) 168
+- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 83
+- [Terrapin Station](https://dialadead.com/song/terrapin-station) 43
+- [China Doll](https://dialadead.com/song/china-doll) 30
+- [Casey Jones](https://dialadead.com/song/casey-jones) 21
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (576)
 
 ### 1971 · 63 nights

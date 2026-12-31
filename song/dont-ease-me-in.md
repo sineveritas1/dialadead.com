@@ -24,6 +24,18 @@ The Grateful Dead played Don't Ease Me In on 293 nights that survive on tape, fr
 - 5:25[December 12, 1972](https://dialadead.com/show/1972-12-12) — Winterland Arena, San Francisco, CA
 - 5:25[December 31, 1972](https://dialadead.com/show/1972-12-31) — Winterland Arena, San Francisco, CA
 
+## WHAT CAME NEXT
+
+The songs that most often followed Don't Ease Me In in the same set, out of 107 times in the setlists we have.
+
+- [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 8
+- [Black Throated Wind](https://dialadead.com/song/black-throated-wind) 7
+- [Mexicali Blues](https://dialadead.com/song/mexicali-blues) 6
+- [Beat It On Down the Line](https://dialadead.com/song/beat-it-on-down-the-line) 6
+- [Big River](https://dialadead.com/song/big-river) 4
+
+From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
+
 ## EVERY NIGHT (293)
 
 ### 1966 · 1 night

@@ -8,13 +8,13 @@ This is what 237 versions of one song look like. Each picture runs from the star
 
 Barton Hall, Cornell University, Ithaca, NY
 
-**Measured:** Starts at a medium level, drops to very quiet around 7:23, then takes about 2:18 to build back up. Loudest around 13:02.
+**Measured:** Starts at a medium level, drops to very quiet around 7:23, then takes about 2:18 to build back up. Loudest around 13:02. About 63 beats a minute.
 
 **In the band then:** Jerry Garcia (lead guitar, vocals), Bob Weir (rhythm guitar, vocals), Phil Lesh (bass, vocals), Bill Kreutzmann (drums), Mickey Hart (drums, percussion), Keith Godchaux (piano, keyboards), Donna Jean Godchaux (vocals)
 
 **In the show:** Set 2, after St. Stephen, to end the set.
 
-[▶ PLAY THIS ONE](https://dialadead.com/?mix=1977-05-08:Morning+Dew) · [About this night](https://dialadead.com/show/1977-05-08)
+[Open in the full player](https://dialadead.com/?mix=1977-05-08:Morning+Dew) · [About this night](https://dialadead.com/show/1977-05-08)
 
 ## What the shape shows
 
@@ -47,9 +47,55 @@ Every version from each era, averaged into one shape.
 **1990–1995** The last years
 37 versions, usually about 12:00
 
+## How fast
+
+It was quick in 1967, going by the one tape we could time. It slowed until the early ’70s, then slowly picked up again. Each dot is a night, and the line is the middle of each year. Tap a dot.
+
+1969: about 76 beats a minute. 1972 to 1974: about 59. 1993 to 1995: about 76.
+
+### See the numbers, and how we checked them
+
+165 nights have a reading. Archive.org made most of them with a program called Essentia, which often counts this song double. So we timed how long the chords take to come round again on 11 fan-made tapes. It is 16 beats every time, from 1967 to 1994, which shows what the real count is.
+
+1967: one round of the chords takes 10.2 seconds, or 94 beats a minute
+1968: one round of the chords takes 11.9 seconds, or 81 beats a minute
+1969: one round of the chords takes 13.2 seconds, or 73 beats a minute
+1970: one round of the chords takes 12.4 seconds, or 77 beats a minute
+1972: one round of the chords takes 16.0 seconds, or 60 beats a minute
+1977: one round of the chords takes 14.8 seconds, or 65 beats a minute
+1980: one round of the chords takes 14.4 seconds, or 67 beats a minute
+1984: one round of the chords takes 14.0 seconds, or 69 beats a minute
+1987: one round of the chords takes 15.8 seconds, or 61 beats a minute
+1990: one round of the chords takes 13.7 seconds, or 70 beats a minute
+1994: one round of the chords takes 11.5 seconds, or 83 beats a minute
+
+Middle of each year: 1967: 94, 1968: 84, 1969: 76, 1970: 77, 1971: 66, 1972: 59, 1973: 58, 1974: 55, 1977: 62, 1978: 68, 1979: 60, 1980: 66, 1981: 65, 1982: 74, 1983: 72, 1984: 69, 1985: 67, 1986: 74, 1987: 62, 1988: 64, 1989: 63, 1990: 68, 1991: 68, 1992: 72, 1993: 75, 1994: 76, 1995: 77.
+
+## What others found
+
+**[Ethan Hein, music teacher](https://www.ethanhein.com/wp/2021/morning-dew/)** (harmony). The song is in D Mixolydian and turns toward D minor at the F chord, nine bars into each verse. His favorite part of Cornell ’77 is about eight minutes in, when the band goes quiet. We measured the quietest point at 7:23.
+
+**[Grateful Dead Guide, essay by Stev Lenon](https://deadessays.blogspot.com/2017/03/morning-dew-guest-post.html)** (history). The first album took it too fast, it began to slow by late 1968, and the early ’70s made it stately. Our tempo readings show the same slowdown.
+
+**[Kyoto University, ISMIR 2022](https://doi.org/10.5281/zenodo.7342596)** (tempo). Researchers measured 15 other Dead songs and found they sped up by more than 10% in the 1980s. Morning Dew got quicker in the early ’80s too.
+
+**[SongBPM](https://songbpm.com/@grateful-dead/morning-dew)** (tempo). Lists the 1967 studio version at 93 beats a minute, close to the 94 we found on a tape from that year. It gives the key as G, which Hein’s reading doesn’t support.
+
+**[Music I Want](https://musiciwant.com/song/morning-dew-grateful-dead)** (tempo). Lists the studio version at 70 and calls it an estimate. It doesn’t fit what we hear on the 1967 tape.
+
+## Fans’ favorites
+
+The top five on [headyversion](https://headyversion.com/song/184/grateful-dead/morning-dew/), where Deadheads vote, on January 1, 2027. Tap one to see its shape.
+
+- [May 8, 1977](https://dialadead.com/show/1977-05-08) · 254 votes · 63 beats a minute, 13:50 long
+- [May 26, 1972](https://dialadead.com/show/1972-05-26) · 215 votes · 54 beats a minute, 11:49 long
+- [September 18, 1987](https://dialadead.com/show/1987-09-18) · 196 votes · 61 beats a minute, 11:09 long
+- [October 18, 1974](https://dialadead.com/show/1974-10-18) · 162 votes, 13:18 long
+- [May 22, 1977](https://dialadead.com/show/1977-05-22) · 160 votes, 14:21 long
+
 ## The song
 
-Bonnie Dobson wrote it in Los Angeles after an evening of talk about nuclear war, with the film “On the Beach” in mind. Two people, the last ones left, talk about what they can and can’t hear outside. The Dead first played it in January 1967. [The full story and every night](https://dialadead.com/song/morning-dew) · [The Annotated Grateful Dead Lyrics](https://artsites.ucsc.edu/GDead/agdl/), on another site.
+Bonnie Dobson wrote it in Los Angeles after an evening of talk about nuclear war, with the film “On the Beach” in mind. Two people, the last ones left, talk about what they can and can’t hear outside. The Dead recorded it in January 1967, for their first album. [The full story and every night](https://dialadead.com/song/morning-dew) · [The Annotated Grateful Dead Lyrics](https://artsites.ucsc.edu/GDead/agdl/), on another site.
 
 ## Every version
 
@@ -299,14 +345,15 @@ An AI that only reads text can follow this too. Here is the version at the top o
 ▃▅▃▃▃▃▃▃▃▄▂▃▆▄▄▄▆▆▇▆▆▇▇▇▇▇▆▃▃▃▂▂▂▂▃▃▃▂▄▄▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇█▄▁
 ```
 
-All 237 versions are in one free file, with the quietest and loudest moments in seconds, who was in the band, and what came before and after: [https://dialadead.com/shape/morning-dew.json](https://dialadead.com/shape/morning-dew.json). Each fact is marked **measured** or **documented**. What it feels like is left to whoever is listening.
+All 237 versions are in one free file, with the quietest and loudest moments in seconds, the tempo, who was in the band, what came before and after, and what other sites say: [https://dialadead.com/shape/morning-dew.json](https://dialadead.com/shape/morning-dew.json). Each fact is marked **measured** or **documented**. What it feels like is left to whoever is listening.
 
 ## How we measured, and what it can’t tell you
 
-- Archive.org draws a small picture of the sound of every track. We read the height of that picture. We didn’t download the music.
+- Archive.org draws a small picture of the sound of every track. For the shapes we read the height of that picture, without downloading the music. To check the tempo we listened by computer to 11 fan-made tapes, which are free to download.
 - It shows loudness and nothing else: no notes, no mood, no soloist.
 - Each version is compared with its own loudest moment. Tapes were made differently, so this can’t say which night was louder.
 - Some tracks start early or run on, so the edges can be tuning or applause. We use one recording for each night, and leave out nights where the song shares a track or has no picture.
+- The earliest tape here is labeled January 14, 1967. Some researchers doubt the song was played that day.
 - Setlists come from [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors. “In the band then” means a member at the time. It isn’t proof of who played that night.
 
 ---

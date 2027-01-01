@@ -12,6 +12,7 @@ Say "measured" only for what this file measures. Who was in the band and what ca
 like is for the listener. Loudness is relative to that version's own peak, and tapes differ, so never rank versions by volume."""
 import io, json, os, statistics, sys, threading, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
+import urllib.parse
 from urllib.parse import quote
 import build_songs as B
 
@@ -105,6 +106,11 @@ def words(m):
     mid = f"drops to {how} around {clock(m['quietest_at'])}" if how else 'never gets very quiet'
     return f"{start}, {mid}" + (f", then takes about {clock(m['climb_seconds'])} to build back up" if how and m["climb_seconds"] >= 20 else '') + f". Loudest around {clock(m['loudest_at'])}."
 
+def by_year(nights):
+    y = {}
+    for d, (b, _) in nights.items(): y.setdefault(d[:4], []).append(b)
+    return {k: {'median_bpm': round(statistics.median(v)), 'nights': len(v)} for k, v in y.items()}
+
 def slug(song):
     from build_pages import slug as f; return f(song)
 
@@ -112,14 +118,17 @@ def write(song, shows):
     from build_connections import ERAS, TENURE
     import setlist_pages as SL
     SITE, path = 'https://dialadead.com', f'shape/{slug(song)}.json'; sets = SL.load(); got = {}
-    if os.path.exists(CACHE): got = {d: measure(r) for d, r in json.load(open(CACHE)).get(song, {}).items() if 'h' in r and '>' not in r['name']}
-    if not got: got = {v['date']: v['measured'] for v in json.load(open(path))['versions']}      # no cache here: keep what was measured
+    if os.path.exists(CACHE): got = {d: {**measure(r), 'file': f"{r['id']}/{r['file']}"} for d, r in json.load(open(CACHE)).get(song, {}).items() if 'h' in r and '>' not in r['name']}
+    if not got: got = {v['date']: {**v['measured'], 'file': urllib.parse.unquote(v['stream_url'].split('/download/')[1])} for v in json.load(open(path))['versions']}      # no cache here: keep what was measured
+    tempo = json.load(open('shape/tempo.json')).get(song) if os.path.exists('shape/tempo.json') else None; from shape_pages import SONGS as INFO; info = INFO[song]
     vs = []
     for d, m in sorted(got.items()):
         if d not in shows: continue
-        w = shows[d]; m = {k: x for k, x in m.items() if k not in ('shape', 'words', 'length')}
+        w = shows[d]; m = {k: x for k, x in m.items() if k not in ('shape', 'words', 'length', 'bpm')}; file = m.pop('file')
+        if tempo and d in tempo['nights']: m['bpm'] = tempo['nights'][d][0]
         vs.append({'date': d, 'venue': w['venue'], 'city': w['city'], 'recording': KIND.get(w['type'], w['type']), 'page_url': f'{SITE}/show/{d}',
-                   'play_url': f'{SITE}/?mix={d}:{quote(song).replace("%20", "+")}', 'measured': {'length': clock(m['seconds']), 'shape': blocks(m['levels']), 'words': words(m), **m},
+                   'play_url': f'{SITE}/?mix={d}:{quote(song).replace("%20", "+")}', 'stream_url': 'https://archive.org/download/' + quote(file),
+                   'measured': {'length': clock(m['seconds']), 'shape': blocks(m['levels']), 'words': words(m), **m},
                    'documented': {'in_the_band': [f'{n} ({p})' for k, (n, p) in PLAYS.items() if any(a <= d <= b for a, b in TENURE[k])], **beside(song, sets.get(d))}})
     eras = []
     for yrs, name, a, b, *_ in ERAS:
@@ -129,11 +138,12 @@ def write(song, shows):
         eras.append({'years': yrs, 'name': name, 'versions': len(x), 'median_length': clock(mid('seconds')), 'median_quietest_level': mid('quietest_level'), 'shape': blocks(avg), 'levels': avg})
     out = {'song': song, 'what': 'How loud each version is from start to end, measured from the waveform picture Archive.org makes of every track.',
            'how_to_read': {'shape': 'Sixty blocks, left to right, from the start of the track to the end. Taller is louder.', 'levels': f'{N} numbers. 100 is the loudest slice of that same version.',
-                           'quietest_at': 'Seconds from the start, in the middle of the song.', 'measured': 'Calculated from the recording.',
+                           'quietest_at': 'Seconds from the start, in the middle of the song. Add &t=SECONDS to a play_url to start there.', 'bpm': 'Beats per minute, where a tape of that night has a reading.', 'measured': 'Calculated from the recording.',
                            'documented': 'From setlists (gdshowsdb) and the band’s history. in_the_band is who was a member then, not proof of who played.'},
            'limits': ['Loudness only: it does not show notes, mood or who is soloing.', 'Each version is compared with its own peak, and tapes were made differently, so do not rank versions by volume.',
                       'Tracks can start early or end late, so the edges may be tuning or crowd noise.'],
-           'page_url': f'{SITE}/shape/{slug(song)}', 'song_page': f'{SITE}/song/{slug(song)}', 'license': 'https://creativecommons.org/licenses/by/4.0/', 'eras': eras, 'versions': vs}
+           'page_url': f'{SITE}/shape/{slug(song)}', 'song_page': f'{SITE}/song/{slug(song)}', 'license': 'https://creativecommons.org/licenses/by/4.0/', **({'tempo': {'by_year': by_year(tempo['nights']), 'how': f"Readings Archive.org made with Essentia, with double counting fixed. Checked on {len(tempo['checked'])} fan-made tapes: the chords come round every {tempo['beats_per_round']} beats on each.", 'checked': tempo['checked']}} if tempo else {}),
+           'elsewhere': info['elsewhere'], 'fan_favorites': info['fans'], 'eras': eras, 'versions': vs}
     os.makedirs('shape', exist_ok=True)
     with open(path, 'w', encoding='utf-8') as f: json.dump(out, f, ensure_ascii=False, separators=(',', ':'))
     print(f'{path}: {len(vs)} versions, {os.path.getsize(path) // 1024} KB')

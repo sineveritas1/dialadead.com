@@ -74,6 +74,8 @@ If your agent speaks A2A, it can talk to ours directly at `https://dialadead.com
 
 ## More like this
 
+If you are the AI, [we wrote you a letter](https://dialadead.com/hey).
+
 See our guide to [Grateful Dead agentic resources](https://dialadead.com/agentic-resources): AI tools, open data and archives, ours and other people's. For everything else AI does with the band, from Garcia's voice to generated jams, see [AI Grateful Dead tools](https://dialadead.com/grateful-dead-ai).
 
 Dial-A-Dead has a [page on Glama](https://glama.ai/mcp/connectors/io.github.sineveritas1/dial-a-dead), a directory that checks MCP servers and scores their tools. You can look through the tools there before you connect.

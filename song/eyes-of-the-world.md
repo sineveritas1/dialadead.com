@@ -16,6 +16,8 @@ The Grateful Dead played Eyes of the World on 366 nights that survive on tape, f
 
 1973: 48, 1974: 22, 1975: 1, 1976: 11, 1977: 18, 1978: 24, 1979: 20, 1980: 16, 1981: 19, 1982: 13, 1983: 13, 1984: 13, 1985: 16, 1986: 10, 1987: 15, 1988: 16, 1989: 17, 1990: 16, 1991: 15, 1992: 7, 1993: 11, 1994: 16, 1995: 9
 
+[NEW · SEE THE MUSIC **The Shape of Eyes of the World** Every version drawn by how loud it gets, and how it sped up, shrank and stretched out again.](https://dialadead.com/shape/eyes-of-the-world)
+
 ## THE STORY
 
 "Eyes of the World" is a song by the American rock band [the Grateful Dead](https://dialadead.com/connections/grateful-dead), released as the second single from the band's 1973 album [Wake of the Flood](https://dialadead.com/connections/wake-of-the-flood).

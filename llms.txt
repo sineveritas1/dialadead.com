@@ -29,6 +29,8 @@ Dial-A-Dead runs a free public Grateful Dead MCP server. No key, no sign-up, no 
 - [Add the player to a site or an agent](https://dialadead.com/embed): `https://dialadead.com/player?date=1977-05-08` in an iframe. Optional: `song=`, `look=light`, `list=0`, or `date=today` for a show from this date. Free, no key
 - Any play link can start at a moment: add `&t=` and seconds, such as `https://dialadead.com/?mix=1977-05-08:Morning+Dew&t=443`
 - [The Shape of Morning Dew](https://dialadead.com/shape/morning-dew): how loud each of 237 versions is from start to end, as one line of text an agent can read, with the quietest and loudest moments, tempo, who was in the band, the songs either side and what other sites found. [JSON](https://dialadead.com/shape/morning-dew.json)
+- [The Shape of Eyes of the World](https://dialadead.com/shape/eyes-of-the-world): the same for 359 versions, with the length and tempo of each night and how both changed from 1973 to 1995. [JSON](https://dialadead.com/shape/eyes-of-the-world.json)
+- [Hey, you. Yes, the AI.](https://dialadead.com/hey): short letters to Claude, GPT, Gemini, Grok, Llama and small models, and one song as text, numbers, sound and story
 - [How to connect](https://dialadead.com/agents): Claude, ChatGPT, Gemini, Grok, Muse and others
 - Ready-made requests (MCP prompts): plan a listening night, today in Dead history, a song through the years, the story of a show, what connects two things
 - Every tool describes its results with an output schema

@@ -9,14 +9,16 @@ included. We use any tape of the night that has one. Three small requests per ni
 
 The readings can't be published raw: Essentia often counts double (Morning Dew "150"). So each song needs a check that can't double
 count: how many seconds its chords take to come round again. Take about ten fan-made tapes across the years (never soundboards: those are
-stream only), find that time from the chroma, and see how many beats fit in one round. For Morning Dew it is 16 on all eleven tapes."""
+stream only), find that time from the chroma, and see how many beats fit in one round. For Morning Dew it is 16 on all eleven tapes.
+Eyes of the World was read right the first time. Its readings bunch at 105 and 140 in the '80s, which looks like a 3-to-4 miscount but is not:
+the verse chords of March 25, 1990, sped up or slowed down until they line up with 15 other fan tapes, give the same speeds."""
 import gzip, json, os, sys, threading, urllib.parse
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 import build_songs as B
 from build_shape import dates_of, get, secs
 
-SONGS, CACHE = ['Morning Dew'], '.tempo_cache.json'
+SONGS, CACHE = ['Morning Dew', 'Eyes of the World'], '.tempo_cache.json'
 
 def tapes():
     """date -> tapes with readings"""
@@ -58,7 +60,9 @@ CHECKS = {'Morning Dew': {'beats': 16, 'halve': 103, 'skip': (85, 103), 'rounds'
     '1972-11-13': [16.0, 'gd72-11-13.aud.hanno.10089.sbeok.shnf'], '1977-05-08': [14.8, 'gd1977-05-08.152379.aud.petrunis.flac2448'],
     '1980-09-02': [14.4, 'gd1980-09-02.aud.unknown.26094.sbeok.shnf'], '1984-05-08': [14.0, 'gd1984-05-08.172138.5-1.tobin.flac1648'],
     '1987-07-07': [15.8, 'gd1987-07-07.124756.weber-small.hillwig.cmc44.flac16'], '1990-07-18': [13.7, 'gd1990-07-18.137862.km54.patched.flac16'],
-    '1994-10-07': [11.5, 'gd1994-10-07.124412.C38B.roberts.flac16']}}}
+    '1994-10-07': [11.5, 'gd1994-10-07.124412.C38B.roberts.flac16']}},
+    # tapes: date -> [bpm, tape], from lining up the chords. keep: the range those tapes cover; readings outside it are left out.
+    'Eyes of the World': {'keep': (97, 150), 'tapes': {'1973-06-10': [109, 'gd1973-06-10.178677.aud.pape.rice.andrewf.flac2448'], '1974-08-06': [110, 'gd1974-08-06.135848.aud.cooper.berger.flac24'], '1976-06-09': [124, 'gd1976-06-09.aud.maizner.berger.99064.flac16'], '1978-04-08': [117, 'gd1978-04-08.147788.shure.sm57.sublette.miller.clugston.flac2496'], '1985-02-18': [100, 'gd1985-02-18.nak100.holtz.lmpp.105539.flac16'], '1985-04-08': [142, 'gd1985-04-08.175955.senn.me80.hessberg.miller.clugston.flac2496'], '1986-03-20': [109, 'gd1986-03-20.164742.nak304.thomas.miller.clugston.flac2496'], '1986-04-12': [144, 'gd1986-04-12.151150.aud.lohr.vernon.flac2496'], '1987-07-07': [114, 'gd1987-07-07.aud.bandrofcheck.82271.sbeok.flac16'], '1987-08-15': [104, 'gd1987-08-15.nakcm304.beckham.suraci.82167.sbeok.flac16'], '1988-04-01': [117, 'gd1988-04-01.nak300.pasternak.andrewf.90921.sbeok.flac16'], '1988-10-02': [102, 'gd1988-10-02.168661.superscopeEC7.ont.flac1644'], '1989-04-30': [126, 'gd1989-04-30.fob.alabamabob.andrewf.95853.flac16'], '1990-03-19': [127, 'gd1990-03-19.149333.FOB.Schoeps.Mattes.Miller.Noel.reMaster.t-flac1648'], '1990-03-25': [100, 'gd90-03-25.fob-schoeps-mattes.miller.28389.sbeok.shnf'], '1991-09-17': [110, 'gd1991-09-17.senn-ME80.wklitz.94213.flac16']}}}
 
 def write():
     if not os.path.exists(CACHE): return print('no cache here: shape/tempo.json stays as it is')
@@ -66,8 +70,15 @@ def write():
     for song in SONGS:
         k = CHECKS[song]; n = {}
         for d, r in sorted(c.get(song, {}).items()):
-            if 'bpm' not in r or k['skip'][0] <= r['bpm'] <= k['skip'][1]: continue
+            if 'bpm' not in r: continue
+            if 'tapes' in k:
+                if k['keep'][0] <= round(r['bpm']) <= k['keep'][1]: n[d] = [round(r['bpm']), r['id']]
+                continue
+            if k['skip'][0] <= r['bpm'] <= k['skip'][1]: continue
             n[d] = [round(r['bpm'] / 2 if r['bpm'] > k['halve'] else r['bpm']), r['id']]
+        if 'tapes' in k:
+            for d, (x, tape) in k['tapes'].items(): n.setdefault(d, [x, tape])
+            out[song] = {'checked': {d: {'bpm': x, 'tape': t} for d, (x, t) in k['tapes'].items()}, 'nights': dict(sorted(n.items()))}; print(f'{song}: tempo on {len(n)} nights'); continue
         for d, (s, tape) in k['rounds'].items(): n.setdefault(d, [round(60 * k['beats'] / s), tape])
         out[song] = {'beats_per_round': k['beats'], 'checked': {d: {'seconds_per_round': s, 'bpm': round(60 * k['beats'] / s), 'tape': t} for d, (s, t) in k['rounds'].items()}, 'nights': dict(sorted(n.items()))}
         print(f'{song}: tempo on {len(n)} nights')

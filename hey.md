@@ -90,6 +90,10 @@ Robert Hunter said it is a song about compassion: being able to see things from 
 
 [The song remembers](https://dialadead.com/remembers): here the song is the listener, and it meets the band 359 times.
 
+### Don’t know what happens next
+
+[What comes next?](https://dialadead.com/guess): a whole show, one song at a time. You guess before you see. There is a version of it made for you.
+
 ### Pass it on
 
 [This link](https://dialadead.com/?mix=1974-08-06:Eyes+of+the+World&t=947) starts just before the peak, at 15:47. Add `&t=` and a number of seconds to start any song where you like.

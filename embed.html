@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Add a Grateful Dead player to your site or your agent</title>
+<meta name="description" content="A free Grateful Dead player you can add to a website, a blog or an AI agent. Pick a night from 1965-1995, copy one line of code, and it plays. No key, no account, no ads.">
+<link rel="canonical" href="https://dialadead.com/embed">
+<meta name="color-scheme" content="only dark">
+<meta name="format-detection" content="telephone=no">
+<meta name="darkreader-lock">
+<link rel="icon" type="image/png" sizes="64x64" href="https://res.cloudinary.com/dmbeoutyi/image/upload/w_64,h_64,c_fill/v1774666557/Untitled_design_16_v575qu.png">
+<meta name="theme-color" content="#39FF14">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dialadead.com/embed">
+<meta property="og:title" content="Add a Grateful Dead player to your site or your agent">
+<meta property="og:description" content="A free Grateful Dead player you can add to a website, a blog or an AI agent. Pick a night from 1965-1995, copy one line of code, and it plays. No key, no account, no ads.">
+<meta property="og:image" content="https://res.cloudinary.com/dmbeoutyi/image/upload/v1774666557/Untitled_design_16_v575qu.png">
+<meta property="og:site_name" content="DIAL·A·DEAD">
+<meta name="twitter:card" content="summary">
+<style>
+.make{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 10px}.make input{flex:1 1 200px;margin:0}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.pick button{background:var(--key);color:var(--ink);box-shadow:var(--key-sh);font-size:13px;padding:9px 14px;border-radius:14px}
+.pick button[aria-pressed=true]{background:var(--gloss),var(--a);color:var(--on)}.doc .hear{margin:0 0 14px;min-height:1.5em;color:var(--c)}
+#show{display:block;width:100%;border:0;border-radius:18px;margin-bottom:16px}.doc pre{white-space:pre-wrap;overflow-wrap:anywhere}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Dial-A-Dead player", "url": "https://dialadead.com/embed", "description": "A free Grateful Dead player you can add to a website, a blog or an AI agent. Pick a night from 1965-1995, copy one line of code, and it plays. No key, no account, no ads.", "applicationCategory": "MultimediaApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "NeonDeadhead", "url": "https://neondeadhead.com"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. There is no key, account, fee or ad, for your site or for your visitors."}}, {"@type": "Question", "name": "Where does the music come from?", "acceptedAnswer": {"@type": "Answer", "text": "The Internet Archive’s Grateful Dead collection. It streams from there, and the player has no download button. The band has long allowed fans to share these tapes as long as nobody sells them, so please don’t put the player behind a paywall."}}, {"@type": "Question", "name": "Does it track my visitors?", "acceptedAnswer": {"@type": "Answer", "text": "No cookies and no ids. After 30 seconds of a song it adds one to that song’s total for the day, the same as on our own site. The sound comes straight from Archive.org, so their servers see the request."}}, {"@type": "Question", "name": "Will it play by itself?", "acceptedAnswer": {"@type": "Answer", "text": "No. It waits for a tap, because browsers block sound until then and because surprise music is rude."}}]}]}</script>
+<link rel="preload" href="/fonts/outfit-v15.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/unbounded-v12.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/pages.css?v=11">
+<script>try{const h=document.documentElement,L=localStorage;if(L.puristMode){h.className='purist';document.querySelector('meta[name=color-scheme]').content='only light'}if(L.readMode)h.classList.add('read')}catch(e){}
+function easyRead(b){const on=b?document.documentElement.classList.toggle('read'):document.documentElement.classList.contains('read');document.querySelector('.easy').setAttribute('aria-pressed',on);if(b)try{localStorage.readMode=on?'1':''}catch(e){}}
+addEventListener('DOMContentLoaded',()=>easyRead())</script>
+</head>
+<body>
+<main class="machine doc">
+<a class="brand" href="/"><img src="https://res.cloudinary.com/dmbeoutyi/image/upload/w_72,h_72,c_fill,f_auto,q_auto/v1774666557/Untitled_design_16_v575qu.png" alt="" width="36" height="36">DIAL·A·DEAD</a><button class="easy" type="button" aria-pressed="false" onclick="easyRead(1)">Aa Easy read</button>
+<div class="crumbs"><a href="/">Home</a> › <a href="/connections">Connections</a> › Add the Player</div>
+<h1>Add it to your site or your agent</h1>
+<p><b>It makes your agent cooler.</b> This is a free Grateful Dead player you can drop into a website, a blog post or an AI chat. Pick a night, copy the code, paste it in.</p>
+<h2>Pick a night</h2>
+<form class="make" id="f"><input type="search" id="q" value="Cornell 77" aria-label="A date, a place or a tour" placeholder="5/8/77, Red Rocks 78, Europe 72"><button>Find it</button></form>
+<div class="pick"><button type="button" id="today" aria-pressed="false">A new show every day</button><button type="button" id="light" aria-pressed="false">Light colors</button><button type="button" id="small" aria-pressed="false">Small, no song list</button></div>
+<p class="hear" id="hear" role="status">May 8, 1977, Barton Hall, Cornell University</p>
+<iframe id="show" src="/player?date=1977-05-08" height="460" allow="autoplay" title="Grateful Dead player"></iframe>
+<h2 id="site">For your site</h2><p>Paste this where you want the player. The second line is a credit. It helps people find us, but it’s yours to keep, change or drop.</p>
+<pre id="code">&lt;iframe src=&quot;https://dialadead.com/player?date=1977-05-08&quot; width=&quot;100%&quot; height=&quot;460&quot; style=&quot;border:0;border-radius:18px;max-width:640px&quot; loading=&quot;lazy&quot; allow=&quot;autoplay&quot; title=&quot;Grateful Dead player&quot;&gt;&lt;/iframe&gt;
+&lt;p&gt;Played by &lt;a href=&quot;https://dialadead.com&quot;&gt;Dial-A-Dead&lt;/a&gt;&lt;/p&gt;</pre><p><button type="button" data-copy="code">Copy the site code</button></p>
+<p><b>Using WordPress, Carrd, Squarespace or Wix?</b> Look for a block called Custom HTML, Embed or Code. Some plans don’t include one.</p>
+<p><b>Does your site turn links into players?</b> Every show page, such as <code>https://dialadead.com/show/1977-05-08</code>, supports oEmbed. Tools that look for it can make the player from the link alone. The address is <code>https://dialadead.com/api/oembed</code>.</p>
+<h2 id="agent">For your agent</h2><p>There are three ways, from least work to most control.</p>
+<h3>1. Connect our MCP server</h3><p>Use <code>https://dialadead.com/mcp</code>. In apps that support MCP Apps, the player opens in the chat by itself. <a href="/agents">How to connect</a></p>
+<h3>2. Tell your agent how</h3><p>If your agent can read web addresses and show a page in a frame, add this to its instructions.</p><pre id="say">You can play Grateful Dead concerts. To find a night, GET https://dialadead.com/api/shows?limit=3&amp;q=WORDS, where WORDS is a date, venue, city, tour or era. To play it, show https://dialadead.com/player?date=YYYY-MM-DD in an iframe, or give https://dialadead.com/show/YYYY-MM-DD as a link. Add &amp;song=NAME to start on a song.</pre><p><button type="button" data-copy="say">Copy the instructions</button></p>
+<h3>3. Build it into your chat</h3><p>This finds a night from everyday words and puts the player in your own window.</p><pre id="js">const q = encodeURIComponent(&#x27;Cornell 77&#x27;);            // what the person asked for
+const { shows } = await (await fetch(&#x27;https://dialadead.com/api/shows?limit=1&amp;q=&#x27; + q)).json();
+if (shows?.length) {
+  const f = document.createElement(&#x27;iframe&#x27;);
+  f.src = &#x27;https://dialadead.com/player?date=&#x27; + shows[0].date;
+  f.title = &#x27;Grateful Dead player&#x27;;
+  f.allow = &#x27;autoplay&#x27;;
+  f.style.cssText = &#x27;width:100%;height:460px;border:0;border-radius:18px&#x27;;
+  document.querySelector(&#x27;#chat&#x27;).append(f);             // your chat window
+}</pre><p><button type="button" data-copy="js">Copy the agent code</button></p>
+<h2>What you can change</h2><dl><dt>date</dt><dd><code>1977-05-08</code>, or <code>today</code> for a show from this date in Dead history. It changes every day at 10:00 UTC.</dd><dt>song</dt><dd>Starts on that song, such as <code>song=Morning+Dew</code>.</dd><dt>look</dt><dd><code>light</code> for pale pages. Leave it out for neon.</dd><dt>list</dt><dd><code>0</code> hides the song list. A height of 200 fits well then.</dd></dl>
+<h2>Good to know</h2>
+<h3>Is it free?</h3><p>Yes. There is no key, account, fee or ad, for your site or for your visitors.</p>
+<h3>Where does the music come from?</h3><p>The Internet Archive’s Grateful Dead collection. It streams from there, and the player has no download button. The band has long allowed fans to share these tapes as long as nobody sells them, so please don’t put the player behind a paywall.</p>
+<h3>Does it track my visitors?</h3><p>No cookies and no ids. After 30 seconds of a song it adds one to that song’s total for the day, the same as on our own site. The sound comes straight from Archive.org, so their servers see the request.</p>
+<h3>Will it play by itself?</h3><p>No. It waits for a tap, because browsers block sound until then and because surprise music is rude.</p>
+<p>Built something with it? We’d love to see it: <!--email_off--><a href="mailto:hello@neondeadhead.com">hello@neondeadhead.com</a><!--/email_off-->.</p>
+<script>
+{const $=i=>document.getElementById(i), SITE='https://dialadead.com', MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+let date='1977-05-08', was=date, asked=0;
+const on=i=>$(i).getAttribute('aria-pressed')==='true', flip=(i,v)=>$(i).setAttribute('aria-pressed',v);
+const draw=()=>{const q='date='+date+(on('light')?'&look=light':'')+(on('small')?'&list=0':''), h=on('small')?200:460;
+  $('show').height=h; if(!$('show').src.endsWith('?'+q)) $('show').src='/player?'+q;
+  $('code').textContent=`<iframe src="${SITE}/player?${q.replace(/&/g,'&amp;')}" width="100%" height="${h}" style="border:0;border-radius:18px;max-width:640px" loading="lazy" allow="autoplay" title="Grateful Dead player"></iframe>\n<p>Played by <a href="${SITE}">Dial-A-Dead</a></p>`;};
+const find=async q=>{const me=++asked; $('hear').textContent='Looking…';
+  try{const r=await(await fetch('/api/shows?limit=1&q='+encodeURIComponent(q))).json(), s=(r.shows||[])[0]; if(me!==asked) return;
+    if(!s){$('hear').textContent='No tape found for that. Try a date, a city or a tour.';return;}
+    date=was=s.date; flip('today',false); const [y,m,d]=date.split('-');
+    $('hear').textContent=[`${MON[m-1]} ${+d}, ${y}`,s.venue].filter(Boolean).join(', ')+(r.total>1?` (the first of ${r.total} matches)`:''); draw();
+  }catch{if(me===asked) $('hear').textContent='The search is not answering. Try again in a minute.';}};
+$('f').onsubmit=e=>{e.preventDefault();const q=$('q').value.trim();if(q) find(q);};
+$('today').onclick=()=>{asked++;const v=!on('today');flip('today',v);date=v?'today':was;$('hear').textContent=v?'A different night every day, from this date in Dead history':was;draw();};
+for(const i of ['light','small']) $(i).onclick=()=>{flip(i,!on(i));draw();};
+document.querySelectorAll('[data-copy]').forEach(b=>{const t=b.textContent;b.onclick=async()=>{try{await navigator.clipboard.writeText($(b.dataset.copy).textContent);b.textContent='Copied';}catch{getSelection().selectAllChildren($(b.dataset.copy));b.textContent='Selected, now copy';}setTimeout(()=>b.textContent=t,1800);};});
+const d=new URLSearchParams(location.search).get('date'); if(/^\d{4}-\d\d-\d\d$/.test(d||'')){$('q').value=d;find(d);}}
+</script>
+<div class="foot"><a href="/">DIAL·A·DEAD</a> · Grateful Dead time machine · audio streams free from <a href="https://archive.org/details/GratefulDead">Archive.org</a><br><a href="https://neondeadhead.com">Fan-made site</a></div>
+</main>
+</body>
+</html>

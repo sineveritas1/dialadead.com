@@ -306,6 +306,7 @@ def show_page(k, s, prev, nxt, songs, room='', extra='', sets=(), known=()):
     body.append(f'<p>Every recording Archive.org holds for this night — soundboards, matrixes and '
                 f'audience tapes — is selectable in the player. Source: '
                 f'<a href="https://archive.org/details/{esc(s["id"])}">{esc(s["id"])}</a>.</p>')
+    body.append(f'<p><a href="/embed?date={k}">Add this show to your site or your agent</a></p>')
     body.append('<div class="nav">'
                 + (f'<a href="/show/{prev}">← {esc(long_date(prev))}</a>' if prev else '<span></span>')
                 + (f'<a href="/show/{nxt}">{esc(long_date(nxt))} →</a>' if nxt else '<span></span>') + '</div>')
@@ -319,7 +320,8 @@ def show_page(k, s, prev, nxt, songs, room='', extra='', sets=(), known=()):
                        'address': real(s.get('city')) or 'Unknown'},
           'url': f'{SITE}/show/{k}'}
     if sets: ld['workPerformed'] = SL.ld_songs(sets)
-    return page(title, desc, f'/show/{k}', '\n'.join(body), ld, forward('date', k))
+    return page(title, desc, f'/show/{k}', '\n'.join(body), ld, forward('date', k)
+                + f'<link rel="alternate" type="application/json+oembed" title="{esc(title)}" href="{SITE}/api/oembed?url={SITE.replace(":", "%3A").replace("/", "%2F")}%2Fshow%2F{k}">\n')
 
 def year_page(y, keys, shows, years, extra=''):
     i = years.index(y); prev = years[i-1] if i else None; nxt = years[i+1] if i+1 < len(years) else None
@@ -395,8 +397,11 @@ def main():
     with open('agentic-resources.html', 'w') as f: f.write(res.html(page, SITE, esc))
     import build_ai as ai
     with open('grateful-dead-ai.html', 'w') as f: f.write(ai.html(page, SITE, esc))
+    import build_embed as em
+    with open('embed.html', 'w') as f: f.write(em.html(page, SITE, esc))
+    with open('player.html', 'w') as f: f.write(em.player())
     from build_agents import main as agents; agents()
-    urls = ['/', '/shows', '/agents', '/agentic-resources', '/grateful-dead-ai', '/data', '/connections', '/connections/essays', '/songs', '/venues'] + [f'/connections/{i}' for i in conn.topics] + [f'/venue/{k}' for k in own] + [f'/year/{y}' for y in years] + [f'/song/{slug(n)}' for n in names] + [f'/show/{k}' for k in pages]
+    urls = ['/', '/shows', '/agents', '/embed', '/agentic-resources', '/grateful-dead-ai', '/data', '/connections', '/connections/essays', '/songs', '/venues'] + [f'/connections/{i}' for i in conn.topics] + [f'/venue/{k}' for k in own] + [f'/year/{y}' for y in years] + [f'/song/{slug(n)}' for n in names] + [f'/show/{k}' for k in pages]
     with open('sitemap.xml', 'w') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

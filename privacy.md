@@ -4,7 +4,7 @@ This covers dialadead.com and the Dial-A-Dead connector for AI apps. Last update
 
 ## What we store
 
-Daily totals. After 30 seconds of a song we add one to that song's count for the day, and one more if it plays to the end. When an AI app looks up a show, we add one to a separate count. We also count how many times a day each AI tool is used, and how often it finds nothing, but not what it was asked. Each total holds a concert date, a song title, the day, and whether it came from the site, a chat player or an AI lookup.
+Daily totals. After 30 seconds of a song we add one to that song's count for the day, and one more if it plays to the end. When an AI app looks up a show, we add one to a separate count. We also count how many times a day each AI tool is used, and how often it finds nothing, but not what it was asked. Each total holds a concert date, a song title, the day, and whether it came from our site, a chat player, our player on another site, or an AI lookup.
 
 We don't store your name, account, IP address, location, device, cookies, or what you asked your AI app. There is no sign-up. We don't sell data or show ads.
 

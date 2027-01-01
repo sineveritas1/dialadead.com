@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Dial-A-Dead open data",
-    "version": "1.4.0",
+    "version": "1.5.0",
     "description": "Grateful Dead shows, songs and history. Free: no key, no wallet. Read-only.",
     "contact": {
       "name": "NeonDeadhead (publisher, https://neondeadhead.com)",
@@ -229,6 +229,106 @@
           }
         },
         "operationId": "listeningChart"
+      }
+    },
+    "/player": {
+      "get": {
+        "summary": "A Grateful Dead player as a web page, made to be shown in an iframe on any site or in any agent",
+        "operationId": "player",
+        "parameters": [
+          {
+            "name": "date",
+            "in": "query",
+            "required": false,
+            "description": "YYYY-MM-DD, or today for a show from this date. Default: today",
+            "schema": {
+              "type": "string"
+            },
+            "example": "1977-05-08"
+          },
+          {
+            "name": "song",
+            "in": "query",
+            "required": false,
+            "description": "Start on this song",
+            "schema": {
+              "type": "string"
+            },
+            "example": "Morning Dew"
+          },
+          {
+            "name": "look",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "light"
+              ]
+            }
+          },
+          {
+            "name": "list",
+            "in": "query",
+            "required": false,
+            "description": "0 hides the song list",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "0"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/html": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/oembed": {
+      "get": {
+        "summary": "oEmbed 1.0 for show links: title, size and the iframe code",
+        "operationId": "oembed",
+        "parameters": [
+          {
+            "name": "url",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "https://dialadead.com/show/1977-05-08"
+          },
+          {
+            "name": "maxwidth",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "maxheight",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "404": {
+            "description": "No match"
+          }
+        }
       }
     },
     "/shows.json": {

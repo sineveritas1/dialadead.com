@@ -26,6 +26,7 @@ Dial-A-Dead runs a free public Grateful Dead MCP server. No key, no sign-up, no 
 - `dead_history`: members, songs, albums, venues, gear and culture, from 594 Wikipedia articles with sources, plus links to 2,980 essays by fans and researchers
 - `dead_connections`: Dead Connections, how the people, songs, venues, records and nights tie together. One topic gives everything linked to it; two give what they share
 - `listening_chart`: what people are playing now, as anonymous totals
+- [Add the player to a site or an agent](https://dialadead.com/embed): `https://dialadead.com/player?date=1977-05-08` in an iframe. Optional: `song=`, `look=light`, `list=0`, or `date=today` for a show from this date. Free, no key
 - [How to connect](https://dialadead.com/agents): Claude, ChatGPT, Gemini, Grok, Muse and others
 - Ready-made requests (MCP prompts): plan a listening night, today in Dead history, a song through the years, the story of a show, what connects two things
 - Every tool describes its results with an output schema

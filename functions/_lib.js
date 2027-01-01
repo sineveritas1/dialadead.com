@@ -31,7 +31,7 @@ export const norm=s=>rawKey(canonSong(s||''));
 // ── Play counter (D1, binding name DB) ────────────────────────────────────────
 // One row per day + show + song + source, holding a tally. No IP, cookie, user
 // agent, time of day or visitor id goes in, so no row describes a person.
-// song '' is the show itself. src: web = the site, chat = the in-chat player,
+// song '' is the show itself. src: web = the site, chat = the in-chat player, embed = the player on other sites,
 // agent = an AI tool asked for the show (a lookup, not a listen).
 const SCHEMA=`CREATE TABLE IF NOT EXISTS plays(day TEXT NOT NULL,date TEXT NOT NULL,song TEXT NOT NULL DEFAULT '',
 src TEXT NOT NULL,n INTEGER NOT NULL DEFAULT 0,done INTEGER NOT NULL DEFAULT 0,PRIMARY KEY(day,date,song,src)) WITHOUT ROWID`;

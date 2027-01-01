@@ -246,7 +246,7 @@ def song_page(n, ds, shows, longest, prev, nxt, story=('', ''), after=''):
             f'<h2>NIGHTS ON TAPE, BY YEAR</h2><div class="bars" role="img" aria-label="Nights on tape by year. The full list is below.">{bars}</div>'
             '<div class="ax"><span>1965</span><span>1975</span><span>1985</span><span>1995</span></div>']
     import shape_pages as SH
-    if n in SH.SONGS: body.append(f'<a class="feature" href="/shape/{slug(n)}"><small>NEW · SEE THE MUSIC</small><b>The Shape of {esc(n)}</b><span>Every version drawn by how loud it gets: the valley, the climb and how they changed.</span></a>')
+    if n in SH.SONGS: body.append(f'<a class="feature" href="/shape/{slug(n)}"><small>NEW · SEE THE MUSIC</small><b>The Shape of {esc(n)}</b><span>{SH.SONGS[n]["card"]}</span></a>')
     body.append(story[0])
     top5 = [x for x in longest if x[0] in shows][:5]
     if len(top5) > 1:
@@ -399,6 +399,8 @@ def main():
     with open('agentic-resources.html', 'w') as f: f.write(res.html(page, SITE, esc))
     import build_ai as ai
     with open('grateful-dead-ai.html', 'w') as f: f.write(ai.html(page, SITE, esc))
+    import build_hey as hey, shape_pages
+    with open('hey.html', 'w') as f: f.write(hey.html(page, SITE, esc, long_date, where, shape_pages))
     import shape_pages as SH
     for n in SH.SONGS:
         with open(f'shape/{slug(n)}.html', 'w') as f: f.write(SH.html(n, page, SITE, esc, slug, long_date, where))
@@ -406,7 +408,7 @@ def main():
     with open('embed.html', 'w') as f: f.write(em.html(page, SITE, esc))
     with open('player.html', 'w') as f: f.write(em.player())
     from build_agents import main as agents; agents()
-    urls = ['/', '/shows', '/agents', '/embed', *(f'/shape/{slug(n)}' for n in SH.SONGS), '/agentic-resources', '/grateful-dead-ai', '/data', '/connections', '/connections/essays', '/songs', '/venues'] + [f'/connections/{i}' for i in conn.topics] + [f'/venue/{k}' for k in own] + [f'/year/{y}' for y in years] + [f'/song/{slug(n)}' for n in names] + [f'/show/{k}' for k in pages]
+    urls = ['/', '/shows', '/agents', '/hey', '/embed', *(f'/shape/{slug(n)}' for n in SH.SONGS), '/agentic-resources', '/grateful-dead-ai', '/data', '/connections', '/connections/essays', '/songs', '/venues'] + [f'/connections/{i}' for i in conn.topics] + [f'/venue/{k}' for k in own] + [f'/year/{y}' for y in years] + [f'/song/{slug(n)}' for n in names] + [f'/show/{k}' for k in pages]
     with open('sitemap.xml', 'w') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

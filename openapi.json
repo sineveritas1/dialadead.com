@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Dial-A-Dead open data",
-    "version": "1.6.0",
+    "version": "1.7.0",
     "description": "Grateful Dead shows, songs and history. Free: no key, no wallet. Read-only.",
     "contact": {
       "name": "NeonDeadhead (publisher, https://neondeadhead.com)",
@@ -335,6 +335,20 @@
       "get": {
         "summary": "How loud each of 237 versions of Morning Dew is from start to end, with the quietest and loudest moments, who was in the band and the songs either side",
         "operationId": "shapeMorningDew",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/shape/eyes-of-the-world.json": {
+      "get": {
+        "summary": "How loud each of 359 versions of Eyes of the World is from start to end, with the quietest and loudest moments, tempo, who was in the band and the songs either side",
+        "operationId": "shapeEyesOfTheWorld",
         "responses": {
           "200": {
             "description": "OK",

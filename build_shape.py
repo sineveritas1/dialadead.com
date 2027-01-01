@@ -16,7 +16,7 @@ import urllib.parse
 from urllib.parse import quote
 import build_songs as B
 
-SONGS = ['Morning Dew']
+SONGS = ['Morning Dew', 'Eyes of the World']
 CACHE, W = '.shape_cache.json', 800
 B.UA = 'song-shape-index/1.0 (4 workers, rate-limited)'
 
@@ -111,6 +111,7 @@ def by_year(nights):
     for d, (b, _) in nights.items(): y.setdefault(d[:4], []).append(b)
     return {k: {'median_bpm': round(statistics.median(v)), 'nights': len(v)} for k, v in y.items()}
 
+PIECES = {('Eyes of the World', '1973-08-04'), ('Eyes of the World', '1975-08-13')}      # the tape splits the song, so this track is only part of it
 def slug(song):
     from build_pages import slug as f; return f(song)
 
@@ -118,7 +119,7 @@ def write(song, shows):
     from build_connections import ERAS, TENURE
     import setlist_pages as SL
     SITE, path = 'https://dialadead.com', f'shape/{slug(song)}.json'; sets = SL.load(); got = {}
-    if os.path.exists(CACHE): got = {d: {**measure(r), 'file': f"{r['id']}/{r['file']}"} for d, r in json.load(open(CACHE)).get(song, {}).items() if 'h' in r and '>' not in r['name']}
+    if os.path.exists(CACHE): got = {d: {**measure(r), 'file': f"{r['id']}/{r['file']}"} for d, r in json.load(open(CACHE)).get(song, {}).items() if 'h' in r and '>' not in r['name'] and (song, d) not in PIECES}
     if not got: got = {v['date']: {**v['measured'], 'file': urllib.parse.unquote(v['stream_url'].split('/download/')[1])} for v in json.load(open(path))['versions']}      # no cache here: keep what was measured
     tempo = json.load(open('shape/tempo.json')).get(song) if os.path.exists('shape/tempo.json') else None; from shape_pages import SONGS as INFO; info = INFO[song]
     vs = []
@@ -142,7 +143,7 @@ def write(song, shows):
                            'documented': 'From setlists (gdshowsdb) and the band’s history. in_the_band is who was a member then, not proof of who played.'},
            'limits': ['Loudness only: it does not show notes, mood or who is soloing.', 'Each version is compared with its own peak, and tapes were made differently, so do not rank versions by volume.',
                       'Tracks can start early or end late, so the edges may be tuning or crowd noise.'],
-           'page_url': f'{SITE}/shape/{slug(song)}', 'song_page': f'{SITE}/song/{slug(song)}', 'license': 'https://creativecommons.org/licenses/by/4.0/', **({'tempo': {'by_year': by_year(tempo['nights']), 'how': f"Readings Archive.org made with Essentia, with double counting fixed. Checked on {len(tempo['checked'])} fan-made tapes: the chords come round every {tempo['beats_per_round']} beats on each.", 'checked': tempo['checked']}} if tempo else {}),
+           'page_url': f'{SITE}/shape/{slug(song)}', 'song_page': f'{SITE}/song/{slug(song)}', 'license': 'https://creativecommons.org/licenses/by/4.0/', **({'tempo': {'by_year': by_year(tempo['nights']), 'how': f"Readings Archive.org made with Essentia, with double counting fixed where it happens. Checked on {len(tempo['checked'])} fan-made tapes: " + (f"the chords come round every {tempo['beats_per_round']} beats on each." if 'beats_per_round' in tempo else 'the verse chords of one night, sped up or slowed down to line up with the others, give the same speeds.'), 'checked': tempo['checked']}} if tempo else {}),
            'elsewhere': info['elsewhere'], 'fan_favorites': info['fans'], 'eras': eras, 'versions': vs}
     os.makedirs('shape', exist_ok=True)
     with open(path, 'w', encoding='utf-8') as f: json.dump(out, f, ensure_ascii=False, separators=(',', ':'))

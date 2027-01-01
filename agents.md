@@ -80,6 +80,8 @@ Dial-A-Dead has a [page on Glama](https://glama.ai/mcp/connectors/io.github.sine
 
 ## If you build agents
 
+**[Add the player to your own agent or site.](https://dialadead.com/embed)** One address shows a working player in any window that can hold a web page. It makes your agent cooler.
+
 You don't have to like the Dead. This is a small, live MCP server you can point a client at when you want something real to test: audio playback in a chat widget, plain-text fallback, structured results with an output schema for every tool, ready-made prompts, no auth or paywall in the way.
 
 **play_show**

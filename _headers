@@ -11,7 +11,7 @@ https://:branch.gratefuldead.pages.dev/*
 
 # Security headers for every page. HSTS: browsers stay on https for a year
 # (no includeSubDomains/preload, so future subdomains aren't locked in).
-# SAMEORIGIN stops other sites framing the player; the Permissions-Policy
+# SAMEORIGIN stops other sites framing our pages (all but /player, below); the Permissions-Policy
 # turns off device APIs the site never uses.
 /*
   Strict-Transport-Security: max-age=31536000
@@ -81,6 +81,13 @@ https://:branch.gratefuldead.pages.dev/*
   Cache-Control: public, max-age=300, s-maxage=3600
 /agentic-resources
   Cache-Control: public, max-age=300, s-maxage=3600
+/embed
+  Cache-Control: public, max-age=300, s-maxage=3600
+# The one page other sites may frame: it only plays music, so there is nothing to trick a click out of.
+/player
+  ! X-Frame-Options
+  X-Robots-Tag: noindex
+  Cache-Control: public, max-age=300
 /mcp-player
   X-Robots-Tag: noindex
   Cache-Control: public, max-age=300
@@ -158,6 +165,8 @@ https://:branch.gratefuldead.pages.dev/*
   Link: <https://dialadead.com/data>; rel="canonical"
 /agents.md
   Link: <https://dialadead.com/agents>; rel="canonical"
+/embed.md
+  Link: <https://dialadead.com/embed>; rel="canonical"
 /grateful-dead-ai.md
   Link: <https://dialadead.com/grateful-dead-ai>; rel="canonical"
 /agentic-resources.md

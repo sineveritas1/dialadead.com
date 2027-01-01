@@ -91,7 +91,7 @@ const PROMPTS=[
 
 // ── Lookups ───────────────────────────────────────────────────────────────────
 const TYPE={sbd:'soundboard',mtx:'matrix',aud:'audience tape'};
-const brief=(d,k)=>{const s=d.shows[k];return {date:k,venue:s.venue||'',city:s.city||'',recording:TYPE[s.type]||s.type||'',keyboard_era:era(k),...(knownAs(k).length?{known_as:knownAs(k)}:{}),
+export const brief=(d,k)=>{const s=d.shows[k];return {date:k,venue:s.venue||'',city:s.city||'',recording:TYPE[s.type]||s.type||'',keyboard_era:era(k),...(knownAs(k).length?{known_as:knownAs(k)}:{}),
   ...(s.partial?{partial:String(s.partial)}:{}),play_url:`${SITE}/?date=${k}`,page_url:`${SITE}/show/${k}`};};
 const line=s=>`${s.date}: ${[s.venue,s.city].filter(Boolean).join(', ')||'venue unknown'} (${s.recording}${s.known_as?`; ${s.known_as.join(', ')}`:''}) ${s.play_url}`;
 const pick=a=>a[Math.floor(Math.random()*a.length)];
@@ -124,7 +124,7 @@ function findSong(d,q){
   const hit=names.filter(s=>norm(s)===n);
   return hit.length?hit:names.filter(s=>norm(s).includes(n)).sort((a,b)=>d.songs.get(b).length-d.songs.get(a).length).slice(0,5);
 }
-function need(d,date){
+export function need(d,date){
   if(!/^\d{4}-\d{2}-\d{2}$/.test(String(date||''))) throw new Bad('date must be YYYY-MM-DD.');
   if(!Object.hasOwn(d.shows,date)){
     const t=Date.parse(date), near=Number.isNaN(t)?[]:[...d.dates].sort((a,b)=>Math.abs(Date.parse(a)-t)-Math.abs(Date.parse(b)-t)).slice(0,3).sort();
@@ -133,7 +133,7 @@ function need(d,date){
   return date;
 }
 // Same file rules as loadShow() in index.html: MP3s, best quality, one per track.
-async function tracksOf(id){
+export async function tracksOf(id){
   const r=await fetch(`https://archive.org/metadata/${id}`,{signal:AbortSignal.timeout(12000),cf:{cacheTtl:86400,cacheEverything:true}});
   if(!r.ok) throw new Error('archive.org '+r.status);
   const all=((await r.json()).files||[]).filter(f=>/\.mp3$/i.test(f.name));

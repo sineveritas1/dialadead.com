@@ -4,7 +4,7 @@ from urllib.parse import quote_plus
 
 STYLE = '''<style>
 .wave{display:block;width:100%;fill:var(--a)}#big .wave{height:150px}.now{background:var(--well);box-shadow:var(--well-sh);border-radius:22px;padding:16px 18px;scroll-margin-top:12px}
-.now h3{margin:0;font-size:18px}.doc .now p{margin:6px 0 0}.now .ax{margin:4px 0 8px}.now .play{margin:14px 0 2px}.now ul{margin:10px 0 0}.now b{color:var(--ink)}
+#more{display:inline-block;padding:8px 4px;white-space:nowrap}.now h3{margin:0;font-size:18px}.doc .now p{margin:6px 0 0}.now .ax{margin:4px 0 8px}.now .play{margin:14px 0 2px}.now ul{margin:10px 0 0}.now b{color:var(--ink)}
 .era{display:grid;grid-template-columns:1fr 1fr;gap:12px}.era div{background:var(--key);box-shadow:var(--key-sh);border-radius:16px;padding:12px 14px}.era .wave{height:58px;fill:var(--b)}.era b{display:block;color:var(--ink);line-height:1.35}.era span{font-size:13px;color:var(--dim)}
 .sort{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.sort button{background:var(--key);color:var(--ink);box-shadow:var(--key-sh);font-size:13px;padding:9px 14px;border-radius:14px}.sort button[aria-pressed=true]{background:var(--gloss),var(--a);color:var(--on)}
 .doc .rows{list-style:none;padding:8px 12px;background:var(--well);box-shadow:var(--well-sh);border-radius:18px}.doc .rows li{margin:0}.doc .rows a{display:grid;grid-template-columns:78px 1fr 44px;gap:10px;align-items:end;padding:5px 2px;text-decoration:none;color:var(--txt);font-size:13px;border-bottom:1px solid var(--line)}
@@ -40,7 +40,7 @@ def html(song, page, SITE, esc, slug, long_date, where):
         f'<p id="says"><b>Measured:</b> {esc(M(v)["words"])}</p>'
         f'<p id="band"><b>In the band then:</b> {esc(", ".join(v["documented"]["in_the_band"]))}</p>'
         f'<p id="near"><b>In the show:</b> {esc(near(v["documented"]))}</p>'
-        f'<a class="play" id="play" href="/?mix={v["date"]}:{quote_plus(song)}">▶ PLAY THIS ONE</a> &nbsp; <a id="more" href="/show/{v["date"]}">About this night</a>')
+        f'<a class="play" id="play" href="/?mix={v["date"]}:{quote_plus(song)}">▶ PLAY THIS ONE</a> <a id="more" href="/show/{v["date"]}">About this night</a>')
     rows = ''.join(f'<li><a href="/show/{v["date"]}" data-d="{v["date"]}"><span>{num(v["date"])}</span>{svg(half(M(v)["levels"]), f""" style="width:{M(v)["seconds"] / top * 100:.1f}%" """)}<em>{M(v)["length"]}</em></a></li>' for v in V)
     eras = ''.join(f'<div>{svg(e["levels"])}<b>{e["years"]}</b><span>{esc(e["name"])}<br>{e["versions"]} versions, usually about {e["median_length"]}</span></div>' for e in d['eras'])
     body = [f'<div class="crumbs"><a href="/">Home</a> › <a href="/connections">Connections</a> › <a href="/song/{s}">{esc(song)}</a> › Shape</div>', f'<h1>{esc(title)}</h1>',

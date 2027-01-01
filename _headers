@@ -93,6 +93,11 @@ https://:branch.gratefuldead.pages.dev/*
   Cache-Control: public, max-age=300
 
 # Open data, and the list agents look for at a fixed address (RFC 9727).
+/shape/:p.md
+  Link: <https://dialadead.com/shape/:p>; rel="canonical"
+/shape/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300, s-maxage=3600
 /datasets/*
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=3600, s-maxage=86400

@@ -14,7 +14,7 @@ from html.parser import HTMLParser
 SITE = 'https://dialadead.com'
 VOID = {'option', 'br', 'img', 'input', 'meta', 'link', 'hr'}
 SKIP = {'script', 'style', 'button', 'datalist', 'select', 'input', 'label', 'img', 'svg'}
-SKIP_CLASS = {'brand', 'foot', 'bars', 'ax', 'plot'}          # page furniture and drawn charts
+SKIP_CLASS = {'brand', 'foot', 'bars', 'ax', 'plot', 'dots'}          # page furniture and drawn charts
 BLOCK = {'p', 'div', 'ul', 'ol', 'dl', 'table', 'details', 'section'}
 HEAD = {'h1': '# ', 'h2': '## ', 'h3': '### ', 'summary': '### '}
 

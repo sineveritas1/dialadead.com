@@ -1121,6 +1121,12 @@ html:root:root .show-nav-btn{color:var(--a);}
 html:root:root .nav-label{letter-spacing:0;color:var(--a);}
 html:root:root .nav-arrow{font-size:.75em;line-height:1.333;}
 
+/* the progress bar in the shape of the song (showWave) */
+html:root:root .progress-wrap.wave{height:38px;background:none;box-shadow:none;border:0;border-radius:0;container-type:inline-size;}
+.progress-wrap.wave::before{content:'';position:absolute;inset:0;background:var(--ink);opacity:.3;}
+.progress-wrap.wave::before,.progress-wrap.wave .progress-fill{-webkit-mask:var(--wave) 0 0/100cqw 100% no-repeat;mask:var(--wave) 0 0/100cqw 100% no-repeat;}
+html:root:root .progress-wrap.wave .progress-fill{position:relative;border-radius:0;background:linear-gradient(90deg,var(--a),var(--fill2)) 0 0/100cqw 100%;}
+html:root:root .progress-wrap.wave .progress-thumb{width:3px;height:100%;border-radius:2px;background:var(--ink);box-shadow:none;}
 /* ── ONE SCREEN ── The front page must not scroll. --t is the spare height of the
    *visible* screen (svh: with the browser bars showing) shared over nine gaps, so
    tall phones breathe and short ones pack tight. --fit is the packed height. */
@@ -1634,9 +1640,11 @@ function tracksFrom(meta,identifier){
     if(!track) return null;
     return (disc?disc[1]+'_':'')+track[1];
   }
+  const pics=new Set((meta.files||[]).filter(f=>f.format==='PNG').map(f=>f.name));   // Archive.org's waveform of each track
+  const wave=n=>{const p=n.replace(/\.mp3$/i,'.png');return pics.has(p)?`https://archive.org/download/${identifier}/${encodeURIComponent(p)}`:'';};
   const seen=new Set();
   const mp3s=pool.filter(f=>{const n=trackKey(f.name);if(n===null)return true;if(seen.has(n))return false;seen.add(n);return true;});
-  return mp3s.map((f,i)=>{const n=cleanName(f.title||f.name);return{name:n==='—'?`TRACK ${String(i+1).padStart(2,'0')}`:n,url:`https://archive.org/download/${identifier}/${encodeURIComponent(f.name)}`,duration:f.length||0,no:i+1,so};});
+  return mp3s.map((f,i)=>{const n=cleanName(f.title||f.name);return{name:n==='—'?`TRACK ${String(i+1).padStart(2,'0')}`:n,url:`https://archive.org/download/${identifier}/${encodeURIComponent(f.name)}`,duration:f.length||0,no:i+1,so,wave:wave(f.name)};});
 }
 async function loadShow(identifier,m,d,y,venue,city,type,gen=loadGen,skipSources=false,noAlt=false){
   try{
@@ -2335,6 +2343,7 @@ function scrollActiveIntoView(smooth){
   list.scrollTo({top:Math.max(0,Math.min(top,max)),behavior:smooth===false?'auto':'smooth'});
 }
 document.addEventListener('visibilitychange',()=>{
+  showWave();
   if(document.visibilityState==='visible'&&pendingScroll){
     pendingScroll=false;
     scrollActiveIntoView(false);
@@ -2432,12 +2441,33 @@ function playTrack(i,auto){
     fillAhead(i);
   }
   audio.src=t.fast||t.url; delete t.fast;
+  if(startAt){const at=startAt;startAt=0;audio.addEventListener('loadedmetadata',()=>{if(gen===playGen&&at<audio.duration) audio.currentTime=at;},{once:true});}   // a link to a moment: &t=443
+  showWave();
   const p=audio.play();
   if(p) p.catch(e=>{if(gen!==playGen||e.name==='AbortError') return;});
   document.getElementById('play-pause-btn').classList.remove('paused');
   resumeIdx=-1;resumeTries=0;lastPos=0;playFrom=0;   // fresh track, fresh dropout budget
   updateActive();
   updateMediaSession();
+}
+// The bar takes the shape of the song: Archive.org's own waveform picture, turned into an outline
+// that the CSS uses as a mask. No picture, or no answer: the plain bar stays.
+let startAt=Math.max(0,parseInt(new URLSearchParams(location.search).get('t'),10)||0), waveFor='';
+function showWave(){
+  const u=tracks[currentTrack]?.wave||'', w=document.getElementById('progress-wrap');
+  if(document.hidden||u===waveFor) return;
+  waveFor=u; w.classList.remove('wave'); if(!u) return;
+  const im=new Image(); im.crossOrigin='anonymous';
+  im.onload=()=>{if(waveFor!==u) return; try{
+    const c=document.createElement('canvas'),W=c.width=im.width,H=c.height=im.height,x=c.getContext('2d'); x.drawImage(im,0,0);
+    const px=x.getImageData(0,0,W,H).data,N=160,v=Array(N).fill(0);          // the sound is the see-through part
+    for(let i=0;i<W;i++){let n=0;for(let y=0;y<H;y+=2) if(px[(y*W+i)*4+3]<128) n++; v[Math.floor(i*N/W)]+=n;}
+    const top=Math.max(...v); if(!top) return;
+    const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${N} 100" preserveAspectRatio="none"><path d="M0 100${v.map((n,i)=>`L${i+.5} ${Math.round(94-n/top*94)}`).join('')}L${N} 100Z"/></svg>`;
+    w.style.setProperty('--wave',`url("data:image/svg+xml,${encodeURIComponent(svg)}")`); w.classList.add('wave');
+  }catch(e){}};
+  im.onerror=()=>{if(waveFor===u) waveFor='';};
+  im.src=u;
 }
 function togglePlay(){
   if(!tracks.length) return;

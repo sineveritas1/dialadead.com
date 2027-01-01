@@ -16,6 +16,8 @@ The Grateful Dead played Morning Dew on 237 nights that survive on tape, from Ja
 
 1967: 6, 1968: 8, 1969: 38, 1970: 16, 1971: 6, 1972: 15, 1973: 14, 1974: 6, 1976: 2, 1977: 5, 1978: 1, 1979: 1, 1980: 3, 1981: 7, 1982: 7, 1983: 6, 1984: 7, 1985: 7, 1986: 1, 1987: 17, 1988: 13, 1989: 9, 1990: 8, 1991: 8, 1992: 8, 1993: 8, 1994: 7, 1995: 3
 
+[NEW · SEE THE MUSIC **The Shape of Morning Dew** Every version drawn by how loud it gets: the valley, the climb and how they changed.](https://dialadead.com/shape/morning-dew)
+
 ## THE STORY
 
 "Morning Dew", also known as "(Walk Me Out in the) Morning Dew", is a contemporary folk song by Canadian singer-songwriter Bonnie Dobson. The lyrics relate a fictional conversation in a post-nuclear holocaust world. Originally recorded as a solo performance, Dobson's vocal is accompanied by her finger-picked acoustic guitar playing.

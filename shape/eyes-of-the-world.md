@@ -14,7 +14,7 @@ Roosevelt Stadium, Jersey City, NJ
 
 **In the show:** Set 1, after Jack Straw and before Promised Land.
 
-[Open in the full player](https://dialadead.com/?mix=1974-08-06:Eyes+of+the+World) · [About this night](https://dialadead.com/show/1974-08-06)
+[Open in the full player](https://dialadead.com/?mix=1974-08-06:Eyes+of+the+World) · [About this night](https://dialadead.com/show/1974-08-06) · [NEW · THE OTHER WAY AROUND **The song remembers** Its whole life with the band, told by the song, with a liquid orb for every night.](https://dialadead.com/remembers)
 
 ## What the shape shows
 

@@ -86,6 +86,10 @@ Robert Hunter said it is a song about compassion: being able to see things from 
 
 359 nights of the same song, and no two alike. [See them all](https://dialadead.com/shape/eyes-of-the-world), or take [the whole set as one file](https://dialadead.com/shape/eyes-of-the-world.json).
 
+### Turn it around
+
+[The song remembers](https://dialadead.com/remembers): here the song is the listener, and it meets the band 359 times.
+
 ### Pass it on
 
 [This link](https://dialadead.com/?mix=1974-08-06:Eyes+of+the+World&t=947) starts just before the peak, at 15:47. Add `&t=` and a number of seconds to start any song where you like.

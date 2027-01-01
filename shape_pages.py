@@ -76,7 +76,7 @@ SONGS = {'Morning Dew': {'theme': 'Bonnie Dobson wrote it in Los Angeles after a
              'top': [['1977-05-08', 254], ['1972-05-26', 215], ['1987-09-18', 196], ['1974-10-18', 162], ['1977-05-22', 160]]}, 'words': ('The Annotated Grateful Dead Lyrics', 'https://artsites.ucsc.edu/GDead/agdl/')},
  'Eyes of the World': {'theme': 'Robert Hunter said it is a song about compassion: being able to see things from someone else’s point of view. Jerry Garcia kept the words on his desk for years before he found music for them, and said he wanted the feel of a samba. They first played it on February 9, 1973, and it came out that year on “Wake of the Flood.”',
     'start': '1974-08-06', 'key': 'E major', 'card': 'Every version drawn by how loud it gets, and how it sped up, shrank and stretched out again.',
-    'desc': 'See how it sped up, shrank and stretched out again.', 'bpm': (90, 150, (140, 120, 100)), 'finds': eyes_finds, 'more': eyes_long,
+    'after': '<a class="feature" href="/remembers"><small>NEW · THE OTHER WAY AROUND</small><b>The song remembers</b><span>Its whole life with the band, told by the song, with a liquid orb for every night.</span></a>', 'desc': 'See how it sped up, shrank and stretched out again.', 'bpm': (90, 150, (140, 120, 100)), 'finds': eyes_finds, 'more': eyes_long,
     'limits': '<li>Two nights are left out because the tape splits the song into pieces: August 4, 1973 and August 13, 1975.</li>',
     'pace': 'It settled near 108 in 1973 and 1974, and came back from the 1975 break faster. In the mid-’80s it was anyone’s guess: in 1985 one night ran at 101 and another at 144. Then, between March 19 and March 25, 1990, it dropped from about 128 to 101 and mostly stayed there.', 'paces': lambda c: f'1973 and 1974: about {c.mid("1973", "1974")} beats a minute. 1986 to 1989: about {c.mid("1986", "1987", "1988", "1989")}. 1991 to 1995: about {c.mid("1991", "1992", "1993", "1994", "1995")}.',
     'check': lambda c: f'Archive.org made most of them with a program called Essentia. Some years bunch near 105 and 140, which can be a sign of miscounting, so we checked. We took the chords of one night, March 25, 1990, and sped them up or slowed them down until they lined up with {len(c.T["checked"]) - 1} other fan-made tapes. The speeds matched to within a few beats every time. We left out the few readings below 97 or above 150, because no tape we checked goes there.',
@@ -124,7 +124,7 @@ def html(song, page, SITE, esc, slug, long_date, where):
     body = [f'<div class="crumbs"><a href="/">Home</a> › <a href="/connections">Connections</a> › <a href="/song/{s}">{esc(song)}</a> › Shape</div>', f'<h1>{esc(title)}</h1>',
         f'<p>This is what {len(V)} versions of one song look like. Each picture runs from the start of the song to the end, and taller means louder. Tap any version to see it up close.</p>',
         f'<section class="now" id="now">{facts(pick)}</section>',
-        '<h2>What the shape shows</h2><ul>' + info['finds'](C) + '</ul>',
+        info.get('after', ''), '<h2>What the shape shows</h2><ul>' + info['finds'](C) + '</ul>',
         f'<h2>How it changed</h2><p>Every version from each era, averaged into one shape.</p><div class="era">{eras}</div>',
         f'<h2 id="tempo">How fast</h2><p>{info["pace"]} Each dot is a night, and the line is the middle of each year. Tap a dot.</p>{chart}<p id="dot" role="status">{info["paces"](C)}</p>'
         f'<details><summary>See the numbers, and how we checked them</summary><div class="in"><p>{len(B)} nights have a reading. {info["check"](C)}</p><p>'

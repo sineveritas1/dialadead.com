@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Dial-A-Dead open data",
-    "version": "1.9.0",
+    "version": "1.8.0",
     "description": "Grateful Dead shows, songs and history. Free: no key, no wallet. Read-only.",
     "contact": {
       "name": "NeonDeadhead (publisher, https://neondeadhead.com)",
@@ -52,65 +52,6 @@
           },
           "404": {
             "description": "No match"
-          }
-        }
-      }
-    },
-    "/api/guess": {
-      "get": {
-        "summary": "Guess a setlist one song at a time: what has been played so far, then, with a guess, what came next and how surprising it was. The date stays hidden until the end",
-        "operationId": "guessNextSong",
-        "parameters": [
-          {
-            "name": "night",
-            "in": "query",
-            "required": false,
-            "description": "Number of a night. Leave it out for a random one",
-            "schema": {
-              "type": "integer"
-            },
-            "example": 812
-          },
-          {
-            "name": "date",
-            "in": "query",
-            "required": false,
-            "description": "Pick the night by date instead",
-            "schema": {
-              "type": "string"
-            },
-            "example": "1977-05-08"
-          },
-          {
-            "name": "heard",
-            "in": "query",
-            "required": false,
-            "description": "How many songs have been played so far",
-            "schema": {
-              "type": "integer"
-            },
-            "example": 4
-          },
-          {
-            "name": "guess",
-            "in": "query",
-            "required": false,
-            "description": "Your guess for the next song. With it, the answer is shown",
-            "schema": {
-              "type": "string"
-            },
-            "example": "Dark Star"
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "OK"
-          },
-          "400": {
-            "description": "Something in the request is not valid"
-          },
-          "404": {
-            "description": "That night is not in the game"
           }
         }
       }

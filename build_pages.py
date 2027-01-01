@@ -400,7 +400,6 @@ def main():
     import build_ai as ai
     with open('grateful-dead-ai.html', 'w') as f: f.write(ai.html(page, SITE, esc))
     import build_hey as hey, shape_pages, build_remembers; build_remembers.build(page, SITE, esc, long_date, slug)
-    import build_guess; build_guess.build(page, SITE, esc, long_date, shows, slug)
     with open('hey.html', 'w') as f: f.write(hey.html(page, SITE, esc, long_date, where, shape_pages))
     import shape_pages as SH
     for n in SH.SONGS:
@@ -409,7 +408,7 @@ def main():
     with open('embed.html', 'w') as f: f.write(em.html(page, SITE, esc))
     with open('player.html', 'w') as f: f.write(em.player())
     from build_agents import main as agents; agents()
-    urls = ['/', '/shows', '/agents', '/hey', '/remembers', '/guess', '/embed', *(f'/shape/{slug(n)}' for n in SH.SONGS), '/agentic-resources', '/grateful-dead-ai', '/data', '/connections', '/connections/essays', '/songs', '/venues'] + [f'/connections/{i}' for i in conn.topics] + [f'/venue/{k}' for k in own] + [f'/year/{y}' for y in years] + [f'/song/{slug(n)}' for n in names] + [f'/show/{k}' for k in pages]
+    urls = ['/', '/shows', '/agents', '/hey', '/remembers', '/embed', *(f'/shape/{slug(n)}' for n in SH.SONGS), '/agentic-resources', '/grateful-dead-ai', '/data', '/connections', '/connections/essays', '/songs', '/venues'] + [f'/connections/{i}' for i in conn.topics] + [f'/venue/{k}' for k in own] + [f'/year/{y}' for y in years] + [f'/song/{slug(n)}' for n in names] + [f'/show/{k}' for k in pages]
     with open('sitemap.xml', 'w') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

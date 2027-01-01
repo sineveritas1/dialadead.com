@@ -85,18 +85,39 @@ def png(V):
     part = lambda t, d: struct.pack('>I', len(d)) + t + d + struct.pack('>I', zlib.crc32(t + d))
     return b'\x89PNG\r\n\x1a\n' + part(b'IHDR', struct.pack('>IIBBBBB', w, h, 8, 2, 0, 0, 0)) + part(b'IDAT', zlib.compress(raw, 9)) + part(b'IEND', b'')
 
-ORB_CSS = '''.ring{position:relative;max-width:460px;margin:0 auto;aspect-ratio:1;user-select:none;-webkit-user-select:none}.ring canvas{position:absolute;inset:0;width:100%;height:100%;border-radius:50%;touch-action:none;cursor:grab;-webkit-tap-highlight-color:transparent}.ring canvas:active{cursor:grabbing}
+STYLE = '''<style>
+.ring{position:relative;max-width:460px;margin:0 auto;aspect-ratio:1;user-select:none;-webkit-user-select:none}.ring canvas{position:absolute;inset:0;width:100%;height:100%;border-radius:50%;touch-action:none;cursor:grab;-webkit-tap-highlight-color:transparent}.ring canvas:active{cursor:grabbing}
 .ring.still::before{content:"";position:absolute;inset:12%;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff8,transparent 22%),conic-gradient(var(--o0,#7030ff),var(--o1,#00c4d6),var(--o2,#14d66e),var(--o3,#ff8a14),var(--o4,#ff1e6e),var(--o0,#7030ff))}
 .ring div{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;pointer-events:none;text-shadow:0 1px 2px #000c,0 2px 14px #000b,0 0 30px #0008}.ring b{font:800 clamp(18px,5.4vw,25px)/1.2 var(--fd);max-width:54%;text-wrap:balance}.ring span{font-size:15px;font-weight:600;margin-top:4px}.ring em{font-style:normal;font-weight:700;font-size:16px;margin-top:6px}
-'''
-STYLE = '''<style>
-@@CSS@@.doc #mem{min-height:8.6em;font-size:19px;line-height:1.5;text-align:center;margin:6px auto 0;max-width:30em;color:var(--ink)}#mem span{display:block}
+.doc #mem{min-height:8.6em;font-size:19px;line-height:1.5;text-align:center;margin:6px auto 0;max-width:30em;color:var(--ink)}#mem span{display:block}
 .go{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0}.go button{padding:10px 16px;font-size:14px}.go .alt{background:var(--key);color:var(--ink);box-shadow:var(--key-sh)}.doc #live{text-align:center;min-height:1.6em;color:var(--c);font-weight:700;margin:0}
 .map{position:relative;cursor:pointer;margin:8px 0 0 44px;height:540px}.map img{width:100%;height:100%;display:block;image-rendering:pixelated;border-radius:6px}.map i{position:absolute;left:-4px;right:-4px;height:4px;margin-top:-2px;background:#fff;box-shadow:0 0 0 1px #000;top:0}.map u{position:absolute;left:-44px;font-size:12px;line-height:1;color:var(--dim);text-decoration:none}
 .keyc{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin:10px 0}.keyc i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
 </style>
 '''
-ORB = r'''// The orb: a small liquid solver after the owner's hopeful.vision and Planet Pulse. A finger pushes the gel; an elastic pull brings it back, and a round glass wall (W) keeps it inside.
+# The orb is WebGL2 with half-float textures. No sin() hash noise in it: phones round that differently and draw a seam (it happened).
+JS = r'''<script>
+{const $=i=>document.getElementById(i), MON=['January','February','March','April','May','June','July','August','September','October','November','December'], calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let N, i=START, auto=0, E=.5, level=.5, want=FIRST, flow=.1, draw=()=>{};
+const hex=h=>[1,3,5].map(k=>parseInt(h.slice(k,k+2),16)/255), clk=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+const get=()=>N?Promise.resolve(N):fetch('/remembers.json').then(r=>r.json()).then(j=>N=j.nights);
+const au=new Audio(); au.preload='none'; let heard=0,last=0,sent=false;
+const stop=()=>{au.pause();au.removeAttribute('src');au.load();heard=last=0;sent=false;$('live').textContent='';$('hear').textContent='▶ HEAR THIS NIGHT';E=.5;};
+const show=(k,keep)=>{i=Math.max(0,Math.min(N.length-1,k));const v=N[i],[y,m,d]=v.date.split('-');if(!keep&&au.getAttribute('src')) stop();
+  $('when').textContent=`${MON[m-1]} ${+d}, ${y}`;$('num').textContent=`Night ${v.n} of ${N.length}`;$('word').textContent=v.word;want=READS.map(k=>v.colors[k]);flow=.1+(v.unusual||0)/220;want.forEach((c,k)=>$('ring').style.setProperty('--o'+k,c));$('five').querySelectorAll('i').forEach((x,k)=>x.style.background=want[k]);
+  $('mem').replaceChildren(...v.memory.map(t=>{const s=document.createElement('span');s.textContent=t;return s;}));$('line').style.top=(i+.5)/N.length*100+'%';$('full').href='/show/'+v.date;$('glyph').textContent=v.shape;$('gd').textContent=$('when').textContent;draw();};
+const halt=()=>{clearInterval(auto);auto=0;$('all').textContent='Live through all of it';};
+const step=n=>get().then(()=>{halt();show(i+n);}).catch(()=>{$('live').textContent='The memories did not load. Try again.';});
+$('next').onclick=()=>step(1);$('prev').onclick=()=>step(-1);
+$('all').onclick=()=>{if(auto) return halt();get().then(()=>{if(i>=N.length-1) i=-1;$('all').textContent='Pause';auto=setInterval(()=>{if(i>=N.length-1) return halt();show(i+1);},900);show(i+1);}).catch(()=>{});};
+const tally=e=>{try{navigator.sendBeacon('/api/play',JSON.stringify({d:N[i].date,s:'SONGNAME',e,n:0,v:'web'}));}catch(x){}};
+$('hear').onclick=()=>get().then(()=>{halt();if(au.getAttribute('src')) return au.paused?au.play().catch(()=>{}):au.pause();au.src=N[i].stream_url;$('live').textContent='Loading…';au.play().catch(e=>{if(e.name!=='AbortError') $('live').textContent='Archive.org is not answering. Try again in a minute.';});}).catch(()=>{});
+au.onplay=au.onpause=()=>{$('hear').textContent=!au.getAttribute('src')||au.paused?'▶ HEAR THIS NIGHT':'❚❚ PAUSE';};
+au.ontimeupdate=()=>{if(!au.getAttribute('src')) return;const t=au.currentTime,d=t-last,L=N[i].levels;last=t;if(d>0&&d<5) heard+=d;if(!sent&&heard>=30){sent=true;tally('play');}E=+L[Math.min(L.length-1,Math.floor(t/(au.duration||1)*L.length))]/9;$('live').textContent=clk(t)+' of '+N[i].length;};
+au.onended=()=>{if(sent&&heard>=au.duration*.5) tally('done');};
+au.onerror=()=>{if(au.getAttribute('src')) $('live').textContent='Archive.org is not answering. Try again in a minute.';};
+$('map').onclick=e=>{const r=$('map').getBoundingClientRect();get().then(()=>{halt();show(Math.floor((e.clientY-r.top)/r.height*N.length));}).catch(()=>{});};
+// The orb: a small liquid solver after the owner's hopeful.vision and Planet Pulse. A finger pushes the gel; an elastic pull brings it back, and a round glass wall (W) keeps it inside.
 // D is how far the gel at a point has been carried. Colors are drawn in the gel's own coordinates, so pushing never changes or muddies them.
 const cv=$('cv'), gl=cv.getContext('webgl2',{premultipliedAlpha:true,alpha:true,antialias:false}), ptr=new Map();
 if(gl&&(gl.getExtension('EXT_color_buffer_float')||gl.getExtension('EXT_color_buffer_half_float'))){
@@ -121,12 +142,12 @@ float in_=1.-smoothstep(1.-3.*px/R,1.,l),k=exp(-max(l-1.,0.)*7.)*(.34+.4*E)*(1.-
   gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);
   const run=([p,U],to,a,b,set)=>{gl.useProgram(p);gl.bindFramebuffer(gl.FRAMEBUFFER,to?to.f:null);const n=to?to.n:cv.width;gl.viewport(0,0,n,n);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,a.t);gl.uniform1i(U.A,0);if(b){gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,b.t);gl.uniform1i(U.B,1);}if(set) set(U);gl.drawArrays(gl.TRIANGLES,0,3);};
   const P=new Float32Array(24), K=new Float32Array(6);
-  const step1=dt=>{P.fill(0);K.fill(0);let n=0;for(const [id,f] of ptr){if(n<6){const k=Math.min(1,dt*18);f.vx+=((f.x-f.lx)/dt-f.vx)*k;f.vy+=((f.y-f.ly)/dt-f.vy)*k;f.lx=f.x;f.ly=f.y;P.set([f.x,f.y,f.vx*1.15,f.vy*1.15],n*4);K[n++]=f.poke?-9*(f.hit||1):f.down||f.hover?24:0;f.poke=false;}if(!f.down&&!f.hover) ptr.delete(id);}
+  const step1=dt=>{P.fill(0);K.fill(0);let n=0;for(const [id,f] of ptr){if(n<6){const k=Math.min(1,dt*18);f.vx+=((f.x-f.lx)/dt-f.vx)*k;f.vy+=((f.y-f.ly)/dt-f.vy)*k;f.lx=f.x;f.ly=f.y;P.set([f.x,f.y,f.vx*1.15,f.vy*1.15],n*4);K[n++]=f.poke?-9:f.down||f.hover?24:0;f.poke=false;}if(!f.down&&!f.hover) ptr.delete(id);}
     run(push,V[1],V[0],M[0],U=>{gl.uniform1f(U.dt,dt);gl.uniform4fv(U.P,P);gl.uniform1fv(U.K,K);});V.reverse();run(div,X,V[0]);for(let i=0;i<14;i++){run(prs,Q[1],Q[0],X);Q.reverse();}run(sub,V[1],V[0],Q[0]);V.reverse();run(map,M[1],M[0],V[0],U=>gl.uniform1f(U.dt,dt));M.reverse();};
   const paint=()=>{const s=Math.min(900,Math.round(cv.clientWidth*Math.min(res,devicePixelRatio)));if(cv.width!==s) cv.width=cv.height=s;run(show2,null,M[0],null,U=>{gl.uniform3fv(U.C,now5.flat());gl.uniform1f(U.T,T);gl.uniform1f(U.E,level);gl.uniform1f(U.R,.76+.02*level);gl.uniform1f(U.px,2/s);});};
   const tick=t=>{const gap=t-was,dt=Math.min(.033,Math.max(.004,gap/1000));was=t;slow=gap>26?slow+1:Math.max(0,slow-1);if(slow>40&&res>.8) res*=.75,slow=0;if(!calm) T+=dt*flow*4;level+=(E-level)*Math.min(1,dt*4);now5=now5.map((c,i)=>{const w=hex(want[i]);return c.map((x,k)=>x+(w[k]-x)*Math.min(1,dt*3));});step1(dt);paint();
     if(seen&&(!calm||t<wake)) requestAnimationFrame(tick);else on=false;};
-  const go=()=>{wake=performance.now()+4000;if(!on&&seen){on=true;requestAnimationFrame(t=>{was=t-16;tick(t);});}};draw=go;kick=n=>{for(let i=0;i<Math.min(5,1+n/2);i++){const a=Math.random()*6.3;ptr.set('k'+i,{x:.3*Math.cos(a),y:.3*Math.sin(a),lx:0,ly:0,vx:0,vy:0,poke:true,hit:.5+n/5});}go();};
+  const go=()=>{wake=performance.now()+4000;if(!on&&seen){on=true;requestAnimationFrame(t=>{was=t-16;tick(t);});}};draw=go;
   const at=(e,f)=>{const r=cv.getBoundingClientRect();f.x=(e.clientX-r.left)/r.width*2-1;f.y=1-(e.clientY-r.top)/r.height*2;const d=Math.hypot(f.x,f.y);if(d>.74){const k=(.74+.1*(1-Math.exp((.74-d)*5)))/d;f.x*=k;f.y*=k;}return f;};
   const fresh=(e,o)=>{const f=at(e,{vx:0,vy:0,...o});f.lx=f.x;f.ly=f.y;ptr.set(e.pointerId,f);go();};
   cv.onpointerdown=e=>{try{cv.setPointerCapture(e.pointerId);}catch(x){}fresh(e,{down:true,poke:true});};
@@ -135,30 +156,7 @@ float in_=1.-smoothstep(1.-3.*px/R,1.,l),k=exp(-max(l-1.,0.)*7.)*(.34+.4*E)*(1.-
   cv.addEventListener('webglcontextlost',()=>cv.parentNode.classList.add('still'));
   new IntersectionObserver(x=>{seen=x[0].isIntersecting;if(seen) go();}).observe(cv);
 }else cv.parentNode.classList.add('still');
-'''
-# The orb is WebGL2 with half-float textures. No sin() hash noise in it: phones round that differently and draw a seam (it happened).
-JS = r'''<script>
-{const $=i=>document.getElementById(i), MON=['January','February','March','April','May','June','July','August','September','October','November','December'], calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-let N, i=START, auto=0, E=.5, level=.5, want=FIRST, flow=.1, draw=()=>{}, kick=()=>{};
-const hex=h=>[1,3,5].map(k=>parseInt(h.slice(k,k+2),16)/255), clk=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
-const get=()=>N?Promise.resolve(N):fetch('/remembers.json').then(r=>r.json()).then(j=>N=j.nights);
-const au=new Audio(); au.preload='none'; let heard=0,last=0,sent=false;
-const stop=()=>{au.pause();au.removeAttribute('src');au.load();heard=last=0;sent=false;$('live').textContent='';$('hear').textContent='▶ HEAR THIS NIGHT';E=.5;};
-const show=(k,keep)=>{i=Math.max(0,Math.min(N.length-1,k));const v=N[i],[y,m,d]=v.date.split('-');if(!keep&&au.getAttribute('src')) stop();
-  $('when').textContent=`${MON[m-1]} ${+d}, ${y}`;$('num').textContent=`Night ${v.n} of ${N.length}`;$('word').textContent=v.word;want=READS.map(k=>v.colors[k]);flow=.1+(v.unusual||0)/220;want.forEach((c,k)=>$('ring').style.setProperty('--o'+k,c));$('five').querySelectorAll('i').forEach((x,k)=>x.style.background=want[k]);
-  $('mem').replaceChildren(...v.memory.map(t=>{const s=document.createElement('span');s.textContent=t;return s;}));$('line').style.top=(i+.5)/N.length*100+'%';$('full').href='/show/'+v.date;$('glyph').textContent=v.shape;$('gd').textContent=$('when').textContent;draw();};
-const halt=()=>{clearInterval(auto);auto=0;$('all').textContent='Live through all of it';};
-const step=n=>get().then(()=>{halt();show(i+n);}).catch(()=>{$('live').textContent='The memories did not load. Try again.';});
-$('next').onclick=()=>step(1);$('prev').onclick=()=>step(-1);
-$('all').onclick=()=>{if(auto) return halt();get().then(()=>{if(i>=N.length-1) i=-1;$('all').textContent='Pause';auto=setInterval(()=>{if(i>=N.length-1) return halt();show(i+1);},900);show(i+1);}).catch(()=>{});};
-const tally=e=>{try{navigator.sendBeacon('/api/play',JSON.stringify({d:N[i].date,s:'SONGNAME',e,n:0,v:'web'}));}catch(x){}};
-$('hear').onclick=()=>get().then(()=>{halt();if(au.getAttribute('src')) return au.paused?au.play().catch(()=>{}):au.pause();au.src=N[i].stream_url;$('live').textContent='Loading…';au.play().catch(e=>{if(e.name!=='AbortError') $('live').textContent='Archive.org is not answering. Try again in a minute.';});}).catch(()=>{});
-au.onplay=au.onpause=()=>{$('hear').textContent=!au.getAttribute('src')||au.paused?'▶ HEAR THIS NIGHT':'❚❚ PAUSE';};
-au.ontimeupdate=()=>{if(!au.getAttribute('src')) return;const t=au.currentTime,d=t-last,L=N[i].levels;last=t;if(d>0&&d<5) heard+=d;if(!sent&&heard>=30){sent=true;tally('play');}E=+L[Math.min(L.length-1,Math.floor(t/(au.duration||1)*L.length))]/9;$('live').textContent=clk(t)+' of '+N[i].length;};
-au.onended=()=>{if(sent&&heard>=au.duration*.5) tally('done');};
-au.onerror=()=>{if(au.getAttribute('src')) $('live').textContent='Archive.org is not answering. Try again in a minute.';};
-$('map').onclick=e=>{const r=$('map').getBoundingClientRect();get().then(()=>{halt();show(Math.floor((e.clientY-r.top)/r.height*N.length));}).catch(()=>{});};
-@@ORB@@get().then(()=>{const h=N.findIndex(v=>v.date===location.hash.slice(1));show(h<0?i:h);}).catch(()=>{});}
+get().then(()=>{const h=N.findIndex(v=>v.date===location.hash.slice(1));show(h<0?i:h);}).catch(()=>{});}
 </script>'''
 
 def build(page, site, esc, long_date, slug):
@@ -184,9 +182,9 @@ def build(page, site, esc, long_date, slug):
         '<p>The five strangest nights, by that measure:</p><ul id="odd">' + ''.join(f'<li><a href="/show/{x["date"]}" data-n="{x["n"]}">{long_date(x["date"])}</a> · {x["length"]}' + (f' · {x["bpm"]} beats a minute' if 'bpm' in x else '') + '</li>' for x in odd) + '</ul>',
         f'<h2>A whole life at once</h2><p>One row for each night and one color for each moment: blue is quiet, red is loud. You hear a life in order. An AI can hold all of it at the same time. Tap any row.</p><div class="map" id="map"><img src="/remembers.png" alt="Heat map of how loud each of {len(N)} nights was, from the start of the song to the end" width="120" height="{len(N)}"><i id="line"></i>{marks}</div>',
         '<h2>Who were they?</h2><p>That is the question the song is left with. It met the same people again and again, in different rooms, in different moods, as some left and others came. It never knew which night was the last. There is no right answer, and nothing to send us.</p>',
-        f'<h2>For AI agents</h2><p>All {len(N)} memories are in one free file, in order: <a href="/remembers.json">{site}/remembers.json</a>. Each has the facts, the number, the color and the night’s shape on one line. This is <span id="gd">{long_date(v["date"])}</span>, from its first second to its last:</p><pre class="glyph" id="glyph">{v["shape"]}</pre><p><a id="full" href="/show/{v["date"]}">About this night</a> · <a href="/guess">Guess the next song</a> · <a href="/hey">Letters to AI models</a></p>',
+        f'<h2>For AI agents</h2><p>All {len(N)} memories are in one free file, in order: <a href="/remembers.json">{site}/remembers.json</a>. Each has the facts, the number, the color and the night’s shape on one line. This is <span id="gd">{long_date(v["date"])}</span>, from its first second to its last:</p><pre class="glyph" id="glyph">{v["shape"]}</pre><p><a id="full" href="/show/{v["date"]}">About this night</a> · <a href="/hey">Letters to AI models</a></p>',
         '<h2>How it works</h2><ul><li>For each night we compare five things with the song’s own recent past: its length, its tempo, its quietest level, where the peak falls and its overall shape. Older nights fade by half every 30 nights.</li><li>It measures difference, not quality. A strange number can also mean an odd tape.</li><li>Counts are nights on tape or in setlists, so the real number of times may be higher. Setlists come from <a href="https://github.com/jefmsmit/gdshowsdb">gdshowsdb</a>.</li></ul>',
-        JS.replace('@@ORB@@', ORB).replace('START', '0', 1).replace('FIRST', json.dumps(NEW)).replace('READS.map', json.dumps(READS) + '.map').replace('SONGNAME', SONG), "<script>document.getElementById('odd').onclick=e=>{const a=e.target.closest('a');if(a){e.preventDefault();const m=document.getElementById('map'),r=m.getBoundingClientRect();m.dispatchEvent(new MouseEvent('click',{clientY:r.top+(a.dataset.n-.5)/" + str(len(N)) + "*r.height}));document.querySelector('.ring').scrollIntoView({block:'center'});}};document.getElementById('map').addEventListener('click',e=>{if(e.isTrusted) document.querySelector('.ring').scrollIntoView({block:'start'});});</script>"]
+        JS.replace('START', '0', 1).replace('FIRST', json.dumps(NEW)).replace('READS.map', json.dumps(READS) + '.map').replace('SONGNAME', SONG), "<script>document.getElementById('odd').onclick=e=>{const a=e.target.closest('a');if(a){e.preventDefault();const m=document.getElementById('map'),r=m.getBoundingClientRect();m.dispatchEvent(new MouseEvent('click',{clientY:r.top+(a.dataset.n-.5)/" + str(len(N)) + "*r.height}));document.querySelector('.ring').scrollIntoView({block:'center'});}};document.getElementById('map').addEventListener('click',e=>{if(e.isTrusted) document.querySelector('.ring').scrollIntoView({block:'start'});});</script>"]
     from shape_pages import GLYPH
     ld = {'@context': 'https://schema.org', '@type': 'WebPage', 'name': TITLE, 'url': site + PATH, 'description': DESC, 'about': [{'@type': 'MusicGroup', 'name': 'Grateful Dead'}, {'@type': 'MusicComposition', 'name': SONG}], 'publisher': {'@type': 'Organization', 'name': 'NeonDeadhead', 'url': 'https://neondeadhead.com'}}
-    with open('remembers.html', 'w', encoding='utf-8') as f: f.write(page(f'{TITLE}: Eyes of the World and the Grateful Dead', DESC, PATH, '\n'.join(body), ld, GLYPH + STYLE.replace('@@CSS@@', ORB_CSS)).replace('<main class="machine">', '<main class="machine doc">', 1))
+    with open('remembers.html', 'w', encoding='utf-8') as f: f.write(page(f'{TITLE}: Eyes of the World and the Grateful Dead', DESC, PATH, '\n'.join(body), ld, GLYPH + STYLE).replace('<main class="machine">', '<main class="machine doc">', 1))

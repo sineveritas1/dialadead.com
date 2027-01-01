@@ -79,12 +79,6 @@ https://:branch.gratefuldead.pages.dev/*
   Cache-Control: public, max-age=300, s-maxage=3600
 /hey
   Cache-Control: public, max-age=300, s-maxage=3600
-/guess
-  Cache-Control: public, max-age=300, s-maxage=3600
-/guess/*
-  Cache-Control: public, max-age=300, s-maxage=3600
-  Access-Control-Allow-Origin: *
-  X-Robots-Tag: noindex
 /remembers
   Cache-Control: public, max-age=300, s-maxage=3600
 /remembers.json
@@ -185,8 +179,6 @@ https://:branch.gratefuldead.pages.dev/*
   Link: <https://dialadead.com/agents>; rel="canonical"
 /hey.md
   Link: <https://dialadead.com/hey>; rel="canonical"
-/guess.md
-  Link: <https://dialadead.com/guess>; rel="canonical"
 /remembers.md
   Link: <https://dialadead.com/remembers>; rel="canonical"
 /embed.md

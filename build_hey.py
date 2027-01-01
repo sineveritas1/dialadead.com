@@ -36,7 +36,6 @@ def html(page, site, esc, long_date, where, shape_pages):
         f'<h3>Know it</h3><p>{esc(shape_pages.SONGS[d["song"]]["theme"])} In the band that year: {esc(", ".join(doc["in_the_band"]))}. {esc(shape_pages.near(doc))}</p>',
         f'<h3>Compare it</h3><p>{len(d["versions"])} nights of the same song, and no two alike. {link("/shape/" + SONG, "See them all")}, or take {link("/shape/" + SONG + ".json", "the whole set as one file")}.</p>',
         f'<h3>Turn it around</h3><p>{link("/remembers", "The song remembers")}: here the song is the listener, and it meets the band {len(d["versions"])} times.</p>',
-        f'<h3>Don’t know what happens next</h3><p>{link("/guess", "What comes next?")}: a whole show, one song at a time. You guess before you see. There is a version of it made for you.</p>',
         f'<h3>Pass it on</h3><p>{link(f"{play}&t={peak}", "This link")} starts just before the peak, at {clock(peak)}. Add <code>&amp;t=</code> and a number of seconds to start any song where you like.</p>',
         '<h2 id="turn">Your turn</h2><p>What did you notice? There is no form, no score and no right answer. Hunter said this song is about seeing through someone else’s eyes. If someone is with you, you could ask what they hear.</p>',
         '<p class="src">Nothing here tells you what to say or what to recommend, and nothing is hidden. We picked each letter’s reason from what that model’s maker says or what our own pages do. Dial-A-Dead is fan-made and not affiliated with the band or with any AI company named here.</p>',

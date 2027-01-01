@@ -40,4 +40,4 @@ def html(page, site, esc, long_date, where, shape_pages):
         "<script>{const o=()=>{const d=location.hash.length>1&&document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView();}};o();addEventListener('hashchange',o);}</script>"]
     ld = {'@context': 'https://schema.org', '@type': 'WebPage', 'name': TITLE, 'url': site + PATH, 'description': DESC, 'about': [{'@type': 'MusicGroup', 'name': 'Grateful Dead'}, {'@type': 'MusicComposition', 'name': d['song']}],
           'publisher': {'@type': 'Organization', 'name': 'NeonDeadhead', 'url': 'https://neondeadhead.com'}}
-    return page(TITLE, DESC, PATH, '\n'.join(body), ld, shape_pages.GLYPH)
+    return page(TITLE, DESC, PATH, '\n'.join(body), ld, shape_pages.GLYPH).replace('<main class="machine">', '<main class="machine doc">', 1)

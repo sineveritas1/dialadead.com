@@ -38,7 +38,7 @@ All 359 memories are in one free file, in order: [https://dialadead.com/remember
 ▆▆▆▇▆▇▇▇█▇▇▇▇▇▇██▇▇▇▇▇▇▇▇▇█▆▆▇▆▆▆▆▆▆▆▆▆▇▇▇▆▆▆▆▇▆▆▇▇▇▇▆▆▆▇▆▇▆
 ```
 
-[About this night](https://dialadead.com/show/1973-02-09) · [Letters to AI models](https://dialadead.com/hey)
+[About this night, and the orb for the whole show](https://dialadead.com/show/1973-02-09) · [Letters to AI models](https://dialadead.com/hey)
 
 ## How it works
 

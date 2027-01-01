@@ -69,7 +69,7 @@ def untaped(k, sets, prev, nxt, near, known):
     title = P.show_title(k, w, sets)
     desc = f'What the Grateful Dead played on {d}' + (f' at {w}' if w else '') + f': {line(sets)}. We have the setlist, but no recording to play.'
     body = (f'<div class="crumbs"><a href="/">Home</a> › <a href="/shows">Shows</a> › <a href="/year/{y}">{y}</a> › {esc(d)}</div>' + P.show_h1(k)
-            + (f'<div class="where">{esc(w)}</div>' if w else '') + '<div class="meta">Setlist only · we have no recording of this night</div>'
+            + (f'<div class="where">{esc(w)}</div>' if w else '') + '<div class="meta">Setlist only · we have no recording of this night</div>' + __import__('build_orbs').html(k, P.num_date(k))
             + section(sets, known) + ('<p>Setlists from the early years are often partial.</p>' if y < '1971' else '')
             + f'<h2>HEAR THE NEAREST NIGHT ON TAPE</h2><a class="play" href="/?date={near}">▶ PLAY {esc(long_date(near).upper())}</a>' + nav(prev, nxt))
     ld = {'@context': 'https://schema.org', '@type': 'MusicEvent', 'name': f'Grateful Dead — {d}', 'alternateName': f'Grateful Dead {P.num_date(k)}', 'startDate': k, 'endDate': k, 'description': desc,

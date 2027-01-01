@@ -299,10 +299,12 @@ def show_page(k, s, prev, nxt, songs, room='', extra='', sets=(), known=()):
     if w: body.append(f'<div class="where">{f'<a href="{room}">{esc(w)}</a>' if room else esc(w)}</div>')
     body.append(f'<div class="meta">{rec} recording · Archive.org</div>')
     body.append(f'<a class="play" href="/?date={k}">▶ PLAY THIS SHOW</a>')
+    import build_orbs; body.append(build_orbs.html(k, num_date(k)))
     if sets: body.append(SL.section(sets, known, songs))
     elif songs:
         body.append(f'<h2>SONGS PLAYED · A–Z ({len(songs)})</h2><ul class="songs">'
                     + ''.join(f'<li><a href="/song/{slug(x)}">{esc(x)}</a></li>' for x in songs) + '</ul>')
+    if k in REMEMBERS: body.append(f'<a class="feature" href="/remembers#{k}"><small>EYES OF THE WORLD</small><b>The song remembers this night</b><span>Its whole life with the band, told by the song.</span></a>')
     if extra: body.append(extra)
     body.append(ask(f'Use Dial-A-Dead to tell me about the Grateful Dead show on {ld_date}, then play it.'))
     body.append(f'<p>Every recording Archive.org holds for this night — soundboards, matrixes and '
@@ -325,18 +327,21 @@ def show_page(k, s, prev, nxt, songs, room='', extra='', sets=(), known=()):
     return page(title, desc, f'/show/{k}', '\n'.join(body), ld, forward('date', k)
                 + f'<link rel="alternate" type="application/json+oembed" title="{esc(title)}" href="{SITE}/api/oembed?url={SITE.replace(":", "%3A").replace("/", "%2F")}%2Fshow%2F{k}">\n')
 
+REMEMBERS = set()     # nights with a memory on /remembers, filled by main()
+
 def year_page(y, keys, shows, years, extra=''):
     i = years.index(y); prev = years[i-1] if i else None; nxt = years[i+1] if i+1 < len(years) else None
     title = f'Grateful Dead {y} Shows — Stream All {len(keys)} Concerts | DIAL·A·DEAD'
     desc = (f'All {len(keys)} Grateful Dead concerts from {y}, free to stream from Archive.org: '
             f'{", ".join(long_date(k) for k in keys[:3])} and more.')
-    items = ''.join(f'<li><a href="/show/{k}">{esc(long_date(k))}</a>'
+    import build_orbs
+    items = build_orbs.DOT_CSS + ''.join(f'<li>{build_orbs.dot(k)}<a href="/show/{k}">{esc(long_date(k))}</a>'
                     + (f' <span class="v">— {esc(where(shows[k]))}</span>' if where(shows[k]) else '')
                     + '</li>' for k in keys)
     body = (f'<div class="crumbs"><a href="/">Home</a> › <a href="/shows">Shows</a> › {y}</div>'
             f'<h1>Grateful Dead {y} Shows</h1>'
             f'<div class="meta">{len(keys)} shows · tap one to read about it and stream it</div>'
-            f'<ul class="shows">{items}</ul>'
+            f'<p>Each show has its own orb. Its five colors are five numbers from that night, so no two are alike. An empty circle means we don’t know enough about the night.</p><ul class="shows">{items}</ul>'
             + extra + '<div class="nav">'
             + (f'<a href="/year/{prev}">← {prev}</a>' if prev else '<span></span>')
             + (f'<a href="/year/{nxt}">{nxt} →</a>' if nxt else '<span></span>') + '</div>'
@@ -345,6 +350,8 @@ def year_page(y, keys, shows, years, extra=''):
 
 def main():
     shows = json.load(open('shows.json')); keys = sorted(shows); songs = songs_by_date()
+    import build_orbs; build_orbs.write()
+    if os.path.exists('remembers.json'): REMEMBERS.update(v['date'] for v in json.load(open('remembers.json', encoding='utf-8'))['nights'])
     from build_hotline import add as hotline; hotline()
     from build_cornell import add as cornell; cornell()
     from build_connections import Connections

@@ -117,23 +117,23 @@ au.ontimeupdate=()=>{if(!au.getAttribute('src')) return;const t=au.currentTime,d
 au.onended=()=>{if(sent&&heard>=au.duration*.5) tally('done');};
 au.onerror=()=>{if(au.getAttribute('src')) $('live').textContent='Archive.org is not answering. Try again in a minute.';};
 $('map').onclick=e=>{const r=$('map').getBoundingClientRect();get().then(()=>{halt();show(Math.floor((e.clientY-r.top)/r.height*N.length));}).catch(()=>{});};
-// The orb: a small liquid solver after the owner's hopeful.vision and Planet Pulse. A finger pushes the gel; an elastic pull brings it back.
+// The orb: a small liquid solver after the owner's hopeful.vision and Planet Pulse. A finger pushes the gel; an elastic pull brings it back, and a round glass wall (W) keeps it inside.
 // D is how far the gel at a point has been carried. Colors are drawn in the gel's own coordinates, so pushing never changes or muddies them.
 const cv=$('cv'), gl=cv.getContext('webgl2',{premultipliedAlpha:true,alpha:true,antialias:false}), ptr=new Map();
 if(gl&&(gl.getExtension('EXT_color_buffer_float')||gl.getExtension('EXT_color_buffer_half_float'))){
-  const H='#version 300 es\nprecision highp float;precision highp sampler2D;in vec2 u;out vec4 o;uniform sampler2D A,B;uniform float dt;const float e=1./128.;\n', mk=f=>{const p=gl.createProgram();[[gl.VERTEX_SHADER,'#version 300 es\nlayout(location=0) in vec2 a;out vec2 u;void main(){u=a*.5+.5;gl_Position=vec4(a,0.,1.);}'],[gl.FRAGMENT_SHADER,H+f]].forEach(([t,s])=>{const h=gl.createShader(t);gl.shaderSource(h,s);gl.compileShader(h);gl.attachShader(p,h);});gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS)) throw Error('orb '+gl.getProgramInfoLog(p));return [p,new Proxy({},{get:(c,k)=>k in c?c[k]:c[k]=gl.getUniformLocation(p,k)})];};
+  const H='#version 300 es\nprecision highp float;precision highp sampler2D;in vec2 u;out vec4 o;uniform sampler2D A,B;uniform float dt;const float e=1./128.,W=.93;vec2 wall(vec2 v,vec2 p){float r=length(p);vec2 n=p/max(r,1e-4);v-=n*max(dot(v,n),0.)*smoothstep(W-.22,W,r);return v*(1.-smoothstep(W,W+.07,r));}\n', mk=f=>{const p=gl.createProgram();[[gl.VERTEX_SHADER,'#version 300 es\nlayout(location=0) in vec2 a;out vec2 u;void main(){u=a*.5+.5;gl_Position=vec4(a,0.,1.);}'],[gl.FRAGMENT_SHADER,H+f]].forEach(([t,s])=>{const h=gl.createShader(t);gl.shaderSource(h,s);gl.compileShader(h);gl.attachShader(p,h);});gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS)) throw Error('orb '+gl.getProgramInfoLog(p));return [p,new Proxy({},{get:(c,k)=>k in c?c[k]:c[k]=gl.getUniformLocation(p,k)})];};
   const push=mk(`uniform vec4 P[6];uniform float K[6];void main(){vec2 p=u*2.-1.,v=texture(A,u).xy;v=texture(A,u-v*dt*.5).xy;v+=texture(B,u).xy*13.*dt;v*=exp(-dt*2.1);
-for(int i=0;i<6;i++){vec2 d=p-P[i].xy;float g=exp(-dot(d,d)*16.);v=mix(v,P[i].zw,g*min(1.,K[i]*dt));if(K[i]<0.) v+=d*g*-K[i];}float l=length(v);o=vec4(v*min(1.,4./max(l,1e-4)),0.,1.);}`),
+for(int i=0;i<6;i++){vec2 d=p-P[i].xy;float g=exp(-dot(d,d)*16.);v=mix(v,P[i].zw,g*min(1.,K[i]*dt));if(K[i]<0.) v+=d*g*-K[i];}v=wall(v,p);o=vec4(v/sqrt(1.+dot(v,v)*.03),0.,1.);}`),
   div=mk('void main(){o=vec4((texture(A,u+vec2(e,0)).x-texture(A,u-vec2(e,0)).x+texture(A,u+vec2(0,e)).y-texture(A,u-vec2(0,e)).y)*.5,0.,0.,1.);}'),
   prs=mk('void main(){o=vec4((texture(A,u+vec2(e,0)).x+texture(A,u-vec2(e,0)).x+texture(A,u+vec2(0,e)).x+texture(A,u-vec2(0,e)).x-texture(B,u).x)*.25,0.,0.,1.);}'),
-  sub=mk('void main(){o=vec4(texture(A,u).xy-.5*vec2(texture(B,u+vec2(e,0)).x-texture(B,u-vec2(e,0)).x,texture(B,u+vec2(0,e)).x-texture(B,u-vec2(0,e)).x),0.,1.);}'),
-  map=mk('void main(){vec2 v=texture(B,u).xy*dt,d=(texture(A,u-v*.5).xy-v)*exp(-dt*.3);float l=length(d);o=vec4(d*min(1.,1.1/max(l,1e-4)),0.,1.);}'),
+  sub=mk('void main(){o=vec4(wall(texture(A,u).xy-.5*vec2(texture(B,u+vec2(e,0)).x-texture(B,u-vec2(e,0)).x,texture(B,u+vec2(0,e)).x-texture(B,u-vec2(0,e)).x),u*2.-1.),0.,1.);}'),
+  map=mk('void main(){vec2 v=texture(B,u).xy*dt,k=u-v*.5,y=vec2(e*.5,0.),d=(mix(texture(A,k).xy,(texture(A,k+y).xy+texture(A,k-y).xy+texture(A,k+y.yx).xy+texture(A,k-y.yx).xy)*.25,min(.5,dt*9.))-v)*exp(-dt*.3);float l=length(d);o=vec4(d*(1.-dt*6.*smoothstep(.55,1.1,l)),0.,1.);}'),
   show2=mk(`uniform vec3 C[5];uniform float T,E,R;uniform float px;
 vec2 warp(vec2 q,float z){vec2 s=q*(1.-.34*z);for(int i=1;i<6;i++){float f=float(i);s+=.4/f*sin(f*1.55*s.yx+vec2(T*.5+f*1.3,-T*.41+f*2.1));}return s;}
 float hh(vec2 p){vec2 q=(p+texture(A,p*.5+.5).xy)/R;vec2 s=warp(q,sqrt(max(0.,1.-min(dot(q,q),1.))));return sin(s.x*3.1+T*.3)+sin(s.y*3.4-T*.26);}
-void main(){vec2 p=u*2.-1.,D=texture(A,u).xy,q=(p+D)/R;float l=length(p+D*.62)/R,z=sqrt(max(0.,1.-min(l*l,1.)));
+void main(){vec2 p=u*2.-1.,D=texture(A,u).xy,q=(p+D)/R;float l=length(p+D*.62)/R,gw=1.+(length(p)-W)/R,bl=max(.2-abs(l-gw),0.)/.2;l=max(l,gw)+bl*bl*.05;float z=sqrt(max(0.,1.-min(l*l,1.)));
 vec2 s=warp(q,z);vec3 c=vec3(0.);float W=0.;for(int i=0;i<5;i++){float a=float(i)*1.2566+T*.09;vec2 d=s-.72*vec2(cos(a),sin(a));float w=exp(-dot(d,d)*4.6)+.002;c+=C[i]*C[i]*w;W+=w;}c=sqrt(c/W);float m=sin(s.x*2.6-s.y*1.9+T*.35),k2=sin(s.y*3.1+s.x*1.4-T*.3);c=mix(c,c.brg,.24*smoothstep(.1,1.,m));c=mix(c,c.gbr,.18*smoothstep(.2,1.,k2));c=clamp(mix(vec3(dot(c,vec3(.3,.5,.2))),c,1.5),0.,1.);
-float h=hh(p),e2=.02,rim=smoothstep(.12,.5,z);vec2 g=vec2(hh(p+vec2(e2,0))-h,hh(p+vec2(0,e2))-h)/e2*rim;vec3 n=normalize(vec3(p/R-g*.055,z+.12));
+float h=hh(p),e2=.02,rim=smoothstep(.12,.5,z);vec2 g=vec2(hh(p+vec2(e2,0))-h,hh(p+vec2(0,e2))-h)/e2*rim;g/=sqrt(1.+dot(g,g)*.012);vec3 n=normalize(vec3(p/R-g*.055,z+.12));
 vec3 b=c*(.5+.42*z+.13*h*z)*(.85+.4*E);b+=c*pow(1.-z,2.2)*.75;b*=1.-.34*exp(-dot(p*vec2(1.,1.5),p*vec2(1.,1.5))*6.);
 b+=rim*(pow(max(dot(n,normalize(vec3(-.45,.62,.64))),0.),42.)*.62+pow(max(dot(n,normalize(vec3(.5,-.6,.6))),0.),18.)*.1);
 float in_=1.-smoothstep(1.-3.*px/R,1.,l),k=exp(-max(l-1.,0.)*7.)*(.34+.4*E)*(1.-smoothstep(.84,.99,length(p)));o=vec4(mix(c*k,min(b,vec3(1.)),in_),mix(k,1.,in_));}`);
@@ -148,7 +148,7 @@ float in_=1.-smoothstep(1.-3.*px/R,1.,l),k=exp(-max(l-1.,0.)*7.)*(.34+.4*E)*(1.-
   const tick=t=>{const gap=t-was,dt=Math.min(.033,Math.max(.004,gap/1000));was=t;slow=gap>26?slow+1:Math.max(0,slow-1);if(slow>40&&res>.8) res*=.75,slow=0;if(!calm) T+=dt*flow*4;level+=(E-level)*Math.min(1,dt*4);now5=now5.map((c,i)=>{const w=hex(want[i]);return c.map((x,k)=>x+(w[k]-x)*Math.min(1,dt*3));});step1(dt);paint();
     if(seen&&(!calm||t<wake)) requestAnimationFrame(tick);else on=false;};
   const go=()=>{wake=performance.now()+4000;if(!on&&seen){on=true;requestAnimationFrame(t=>{was=t-16;tick(t);});}};draw=go;
-  const at=(e,f)=>{const r=cv.getBoundingClientRect();f.x=(e.clientX-r.left)/r.width*2-1;f.y=1-(e.clientY-r.top)/r.height*2;return f;};
+  const at=(e,f)=>{const r=cv.getBoundingClientRect();f.x=(e.clientX-r.left)/r.width*2-1;f.y=1-(e.clientY-r.top)/r.height*2;const d=Math.hypot(f.x,f.y);if(d>.74){const k=(.74+.1*(1-Math.exp((.74-d)*5)))/d;f.x*=k;f.y*=k;}return f;};
   const fresh=(e,o)=>{const f=at(e,{vx:0,vy:0,...o});f.lx=f.x;f.ly=f.y;ptr.set(e.pointerId,f);go();};
   cv.onpointerdown=e=>{try{cv.setPointerCapture(e.pointerId);}catch(x){}fresh(e,{down:true,poke:true});};
   cv.onpointermove=e=>{const f=ptr.get(e.pointerId);if(f) at(e,f),go();else if(e.pointerType==='mouse') fresh(e,{hover:true});};

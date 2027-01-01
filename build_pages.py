@@ -341,7 +341,7 @@ def year_page(y, keys, shows, years, extra=''):
     body = (f'<div class="crumbs"><a href="/">Home</a> › <a href="/shows">Shows</a> › {y}</div>'
             f'<h1>Grateful Dead {y} Shows</h1>'
             f'<div class="meta">{len(keys)} shows · tap one to read about it and stream it</div>'
-            f'<p>Each show has its own orb. Its five colors are five numbers from that night, so no two are alike. An empty circle means we don’t know enough about the night.</p><ul class="shows">{items}</ul>'
+            f'<p>Each show has its own orb. Its five colors are five numbers from that night, so no two are alike.</p><ul class="shows">{items}</ul>'
             + extra + '<div class="nav">'
             + (f'<a href="/year/{prev}">← {prev}</a>' if prev else '<span></span>')
             + (f'<a href="/year/{nxt}">{nxt} →</a>' if nxt else '<span></span>') + '</div>'

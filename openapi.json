@@ -375,7 +375,7 @@
     },
     "/orbs.json": {
       "get": {
-        "summary": "Five measured numbers and five colors for 1,929 shows, each ranked against the shows around it",
+        "summary": "Up to five measured numbers and five colors for every show, each ranked against the shows around it",
         "operationId": "showOrbs",
         "responses": {
           "200": {

@@ -6,11 +6,13 @@ You have heard the band play the song. This is the song meeting the band: 359 ni
 
 This is my first night. Six people are finding out what I am.  I woke up out of Truckin', for the first time.  I turned into China Doll.
 
-## The ring
+## The orb
 
-Its color is how unusual the night was for this song, judged against the nights it had just lived through. Play a night and the ring follows the loudness. The color is measured. The mood is yours.
+Push it around. It is made of gel, and it always finds its way back. Its five colors are five things we measured that night, each against what was usual for the song just then. Cool colors mean less than usual, green means usual, and warm colors mean more. On its first nights it has every color, because it does not know what is usual yet.
 
-familiar  at ease  a little new  awake  surprised  far from home  never like this
+how long  how fast  how loud at its quietest  how late the peak  how different the shape
+
+The word is all five together, from **familiar** to **never like this**. A stranger night flows faster. Play one and the orb glows with the loudness. The five colors are measured, the swirls between them are just light, and the mood is yours.
 
 The five strangest nights, by that measure:
 

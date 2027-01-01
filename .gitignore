@@ -17,4 +17,5 @@ __pycache__/
 
 # track lengths cache written by build_lengths.py
 .tracks_cache.json*
+.shape_cache.json
 .setlists_cache/

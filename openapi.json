@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Dial-A-Dead open data",
-    "version": "1.5.0",
+    "version": "1.6.0",
     "description": "Grateful Dead shows, songs and history. Free: no key, no wallet. Read-only.",
     "contact": {
       "name": "NeonDeadhead (publisher, https://neondeadhead.com)",
@@ -327,6 +327,20 @@
           },
           "404": {
             "description": "No match"
+          }
+        }
+      }
+    },
+    "/shape/morning-dew.json": {
+      "get": {
+        "summary": "How loud each of 237 versions of Morning Dew is from start to end, with the quietest and loudest moments, who was in the band and the songs either side",
+        "operationId": "shapeMorningDew",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {}
+            }
           }
         }
       }

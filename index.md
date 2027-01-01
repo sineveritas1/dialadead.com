@@ -27,6 +27,7 @@ Dial-A-Dead runs a free public Grateful Dead MCP server. No key, no sign-up, no 
 - `dead_connections`: Dead Connections, how the people, songs, venues, records and nights tie together. One topic gives everything linked to it; two give what they share
 - `listening_chart`: what people are playing now, as anonymous totals
 - [Add the player to a site or an agent](https://dialadead.com/embed): `https://dialadead.com/player?date=1977-05-08` in an iframe. Optional: `song=`, `look=light`, `list=0`, or `date=today` for a show from this date. Free, no key
+- [The Shape of Morning Dew](https://dialadead.com/shape/morning-dew): how loud each of 237 versions is from start to end, as one line of text an agent can read, with the quietest and loudest moments, who was in the band and the songs either side. [JSON](https://dialadead.com/shape/morning-dew.json)
 - [How to connect](https://dialadead.com/agents): Claude, ChatGPT, Gemini, Grok, Muse and others
 - Ready-made requests (MCP prompts): plan a listening night, today in Dead history, a song through the years, the story of a show, what connects two things
 - Every tool describes its results with an output schema

@@ -112,32 +112,71 @@ def main():
     print(f'{len(out)} orbs')
 
 # drawing ------------------------------------------------------------------------------------------------------------------------------
-LOW = ['a short night', 'short, tight songs', 'songs that stood on their own', 'songs they were playing every week', 'a Bobby night']
-HIGH = ['a long night', 'long, stretched-out songs', 'songs that ran together', 'a song back from way out', 'a Jerry night']
 _O = {}
 def orbs():
     if not _O: _O.update(json.load(open('orbs.json', encoding='utf-8'))['shows'])
     return _O
 
-def line(o):
-    tape = ' We have no full setlist, so this is read from the tape.' if o.get('from') else ''; by = 'Next to the other nights we only know in part' if o.get('partial') else 'Next to the shows around it'
-    if tape and (o.get('unnamed') or o['numbers'].get('songs', 0) < 3): return 'We only have a piece of this night, so its orb comes from that piece.'
-    far = sorted(((abs(v - 50), READS.index(a), v) for a, v in o['rank'].items() if not (tape and a == 'length')), key=lambda x: (-x[0], x[1])); far = [(LOW if v < 50 else HIGH)[i] for d, i, v in far if d >= 25][:2]
-    return f'{by}: {" and ".join(far)}.{tape}' if far else f'{by}, an even-keeled night.{tape}'
+_F, _T = {}, {}
+NTH = ['Longest'] + [f'{x}-longest' for x in 'Second Third Fourth Fifth Sixth Seventh Eighth Ninth Tenth'.split()]
+clock = lambda x: f'{x // 60}:{x % 60:02d}'
+def standouts():
+    """The one true thing on top of each orb: the best reason we have to play that night. First kind that fits wins; within a kind, the rarer fact, then the better-known song."""
+    if _F: return _F
+    J = json.load(open('songs.json', encoding='utf-8')); on = {k: sorted(J['d'][int(x, 36)] for x in v.split(',')) for k, v in J['s'].items()}; best = {}
+    def add(d, kind, rank, text):
+        if d not in best or (kind, rank) < best[d][:2]: best[d] = (kind, rank, text)
+    O = orbs(); ok = lambda s: not re.match(r'(Drums|Space)$', s)
+    for d, o in O.items():
+        n = o['numbers']
+        if n.get('back', 0) >= 50 and not o.get('from'): add(d, 1, -n['back'], f'{n["song"]} came back after {n["back"]:,} shows')
+        if 'top' in n: m = n['top'][1] // 60; add(d, 5, 0, f'{"An" if m in (8, 11, 18) or 80 <= m < 90 else "A"} {m}-minute {n["top"][0]}')
+        elif not o.get('partial'): add(d, 6, 0, f'{n["song"]}, first time in {n["back"]:,} shows' if n.get('back', 0) > 9 else '')      # nothing stands out: no line, not filler
+    for s, v in json.load(open('longest.json', encoding='utf-8')).items():
+        if ok(s) and len(on.get(s, [])) >= 30:
+            for i, (d, t) in enumerate(v[:10]): add(d, 2, (i, -len(on[s])), f'{NTH[i]} {s} on tape, {clock(t)}')
+    for s, v in on.items():
+        if ok(s) and len(v) >= 10: add(v[0], 3, -len(v), f'First {s} on tape'); add(v[-1], 3, -len(v), f'Last {s} on tape')
+    for y in sorted({d[:4] for d in O}):
+        for i, (a, what) in enumerate((('length', 'Longest show'), ('stretch', 'Longest songs'))):
+            r = sorted((-o['numbers'][a], d) for d, o in O.items() if d[:4] == y and a in o['numbers'] and not o.get('partial'))
+            if len(r) >= 15: add(r[0][1], 4, i, f'{what} of {y}')
+    _F.update({d: x[2] for d, x in best.items()}); return _F
+def line(k): return standouts().get(k, 'We only have part of this night')
+
+def twin(k):
+    """The full night that measured most like this one: (date, venue, city, colors). The same sum as alike() in functions/_feel.js."""
+    if not _T:
+        shows = json.load(open('shows.json', encoding='utf-8')); O = orbs(); R = {d: [o['rank'].get(a) for a in READS] for d, o in O.items() if d in shows and not o.get('partial')}
+        for a, v in R.items():
+            have = [i for i in range(5) if v[i] is not None]; near = (999, '')
+            for b, w in R.items():
+                s = 0
+                for i in have:
+                    if w[i] is None: break
+                    s += abs(v[i] - w[i])
+                    if s > near[0]: break
+                else:
+                    if b != a and (s, b) < near: near = (s, b)
+            if near[1]: b = near[1]; _T[a] = [b, shows[b]['venue'], shows[b]['city'], O[b]['colors']]
+    return _T.get(k)
 
 def facts(o):
     n = o['numbers']; w = ('track' if o.get('unnamed') else 'song') + 's' * (n['songs'] != 1) + (' on the tape' if o.get('from') else '')
-    t = lambda m: f'{m // 60} hr {m % 60} min' if m > 59 else f'{m} min'; c = lambda x: f'{x // 60}:{x % 60:02d}'
-    return [f'{n["songs"]} {w}' + (f', {t(n["length"])}' if 'length' in n else ', length not known'), (f'{n["stretch"]:.1f} minutes a song' if 'stretch' in n else 'song length not known') + (f', up to {c(n["top"][1])} for {n["top"][0]}' if 'top' in n else ''),
-            f'{n["flow"] * 100:.0f}% ran into the next' if 'flow' in n else 'not known if songs ran together', (f'{n["song"]}, first time in {n["back"]:,} shows' if n['back'] > 1 else 'every song came from the show before') if 'back' in n else 'no comeback known',
+    t = lambda m: f'{m // 60} hr {m % 60} min' if m > 59 else f'{m} min'
+    return [f'{n["songs"]} {w}' + (f', {t(n["length"])}' if 'length' in n else ', length not known'), (f'{n["stretch"]:.1f} minutes a song on average' if 'stretch' in n else 'song length not known') + (f', up to {clock(n["top"][1])} for {n["top"][0]}' if 'top' in n else ''),
+            f'{n["flow"] * 100:.0f}% ran together' if 'flow' in n else 'not known if songs ran together', (f'{n["song"]}, first time in {n["back"]:,} shows' if n['back'] > 1 else 'every song came from the show before') if 'back' in n else 'no comeback known',
             f'{n["split"][0]} Jerry, {n["split"][1]} Bobby' if 'split' in n else 'Jerry or Bobby not known']
 
+short = lambda k: f'{int(k[5:7])}/{int(k[8:])}/{k[2:4]}'
+ball = lambda c: f'radial-gradient(circle at 32% 26%,#fffc,#fff0 34%),radial-gradient(circle,#0000 52%,#0005),conic-gradient({",".join(c + c[:1])})'
 def html(k, label):
     o = orbs().get(k)
     if not o: return ''
     c = o['colors']; v = ';'.join(f'--o{i}:{x}' for i, x in enumerate(c))
     return (STYLE + f'<div class="ring" id="ring" data-c="{",".join(c)}" style="{v}"><canvas id="cv" aria-hidden="true"></canvas><div><b>{label}</b></div></div>'
-            f'<p class="orbl">{line(o)}</p><details class="orbd"><summary>What the colors mean</summary><div class="keyc">' + ''.join(f'<span><i style="background:{x}"></i>{t}</span>' for x, t in zip(c, facts(o))) + '</div><p>Every show has its own orb, and no two are alike. Each color is one number from this night, set against ' + ('the other nights we only know in part.' if o.get('partial') else 'the 30 shows before and the 30 after.') + (' What we don’t know borrows a color from what we do.' if len(o['rank']) < 5 else '') + ' Violet and blue are low, green is the middle, orange and pink are high. The last color runs from Bobby (violet) to Jerry (pink). Comebacks count the shows whose setlists we know. They are measured. The mood is yours. Push it around.</p></details>'
+            + (f'<p class="orbl">{line(k)}</p>' if line(k) else '') + f'<div class="keyc">' + ''.join(f'<span><i style="background:{x}"></i>{t}</span>' for x, t in zip(c, facts(o))) + '</div>'
+            + (f'<a class="twin" href="/show/{w[0]}"><i style="background:{ball(w[3])}"></i><span>Most like it<b>{short(w[0])} · {w[1]}</b>{w[2]}</span></a>' if (w := twin(k)) else '') +
             f'<script src="/orb.js?v={VER}" defer></script>')
 
 def dot(k):
@@ -150,7 +189,7 @@ from build_remembers import ORB, ORB_CSS
 SCRIPT = ("// Written by build_orbs.py from ORB in build_remembers.py. The orb on every show page: push it.\n{const $=i=>document.getElementById(i), calm=matchMedia('(prefers-reduced-motion: reduce)').matches, hex=h=>[1,3,5].map(k=>parseInt(h.slice(k,k+2),16)/255);\n"
           "let E=.55, level=.55, want=$('ring').dataset.c.split(','), flow=.15, draw=()=>{};\n" + ORB + 'window.setOrb=c=>{want=c;draw();};\n}\n')
 VER = hashlib.sha1(SCRIPT.encode()).hexdigest()[:8]
-STYLE = '<style>' + ORB_CSS + '.ring{max-width:min(300px,74vw);margin-top:2px}.ring canvas{touch-action:pan-y}.ring b{font-size:clamp(24px,7.4vw,32px)}.orbl{text-align:center;font-weight:600;color:var(--ink);margin:0 auto 8px;max-width:30em}.keyc{display:flex;flex-wrap:wrap;gap:5px 14px;justify-content:center;font-size:14px;margin:8px 0}.keyc i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}.orbd{text-align:center;font-size:14px;margin:4px 0 14px}.orbd summary{cursor:pointer;color:var(--c)}.orbd p{text-align:left}</style>'
+STYLE = '<style>' + ORB_CSS + '.ring{max-width:min(300px,74vw);margin-top:2px}.ring canvas{touch-action:pan-y}.ring b{font-size:clamp(24px,7.4vw,32px)}.orbl{text-align:center;font-weight:700;font-size:19px;color:var(--ink);margin:0 auto 8px;max-width:30em;text-wrap:balance}.keyc{display:flex;flex-wrap:wrap;gap:5px 14px;justify-content:center;text-align:center;font-size:14px;margin:8px 0}.keyc i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}.twin{display:flex;align-items:center;gap:12px;width:fit-content;max-width:100%;margin:14px auto 18px;text-align:left;font-size:13px;color:var(--dim);text-decoration:none}.twin i{width:46px;height:46px;border-radius:50%;flex:none}.twin b{display:block;font-size:15px;color:var(--c)}</style>'
 # What feel_show draws inside an AI chat. Like mcp-player.html it runs in the host app's sandbox, so nothing may load from outside.
 CHAT = r'''<!DOCTYPE html>
 <html lang="en">
@@ -177,8 +216,7 @@ a:focus-visible{outline:2px solid #00BFFF;outline-offset:1px}
 ul{list-style:none;max-width:26em;margin:0 auto}
 li{display:flex;gap:10px;align-items:center;padding:5px 0}
 li i{width:14px;height:14px;border-radius:50%;flex:none}
-p{color:#bbb;font-size:12px;text-align:center;margin-top:10px}
-#twin{display:block;width:fit-content;margin:12px auto 0}[hidden]{display:none!important}
+#twin{display:flex;align-items:center;gap:12px;width:fit-content;max-width:100%;margin:12px auto 0;padding:8px 16px 8px 8px;border-radius:30px;text-align:left}#twin i{width:42px;height:42px;border-radius:50%;flex:none}#twin b{display:block;font-size:14px}[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -188,7 +226,6 @@ p{color:#bbb;font-size:12px;text-align:center;margin-top:10px}
 <div id="line" role="status"></div>
 <ul id="facts"></ul>
 <a id="twin" target="_blank" rel="noopener" hidden></a>
-<p id="note" hidden>Violet is low for its time, pink is high. Measured from the tape and the setlist. The mood is yours. Push it around.</p>
 <script>
 // Host messages (MCP Apps: JSON-RPC over postMessage), as in mcp-player.html.
 const by=i=>document.getElementById(i), waiting={}; let id=0;
@@ -212,8 +249,9 @@ function render(s){
   by('date').textContent=day(s.date); by('venue').textContent=[s.venue,s.city].filter(Boolean).join(' · '); by('line').textContent=s.feel;
   by('facts').replaceChildren(...s.numbers.map((n,i)=>{const li=document.createElement('li'),b=document.createElement('i');b.style.background=c[i];li.append(b,n.value);return li;}));
   const go=s.play_url||s.page_url, t=s.most_like; if(ours(go)) by('open').href=go; if(!s.play_url) by('open').textContent='See this show';
-  by('twin').hidden=!t; if(t&&ours(t.play_url)){by('twin').href=t.play_url;by('twin').textContent='Most like it: '+day(t.date)+', '+t.venue;}
-  by('note').hidden=false;
+  by('twin').hidden=!t; if(t&&ours(t.play_url)){by('twin').href=t.play_url;const i=document.createElement('i'), x=document.createElement('span'), b=document.createElement('b'), g=(t.colors||[]).filter(x=>/^#[0-9a-f]{6}$/i.test(x));
+    if(g.length===5) i.style.background=`radial-gradient(circle at 32% 26%,#fffc,#fff0 34%),radial-gradient(circle,#0000 52%,#0005),conic-gradient(${[...g,g[0]].join()})`;
+    b.textContent=day(t.date)+' · '+t.venue; x.append('Most like it',b,t.city||''); by('twin').replaceChildren(i,x);}
 }
 document.onclick=e=>{const a=e.target.closest('a');if(!a) return;e.preventDefault();ask('ui/open-link',{url:a.href}).catch(()=>window.open(a.href,'_blank','noopener'));};
 </script>
@@ -227,9 +265,9 @@ def write():
     # orb.js is cached for a year, so the homepage has to ask for this version of it.
     h = open('index.html', encoding='utf-8').read(); n = re.sub(r'/orb\.js\?v=\w+', '/orb.js?v=' + VER, h)
     if n != h: open('index.html', 'w', encoding='utf-8').write(n)
-    # For the player on the homepage: one small file a year, [colors, line, facts] by date, in the same words as the show pages.
+    # For the player on the homepage: one small file a year, [colors, top line, facts, most like it] by date, in the same words as the show pages.
     os.makedirs('orb', exist_ok=True); by = {}
-    for k, o in orbs().items(): by.setdefault(k[:4], {})[k] = [o['colors'], line(o), facts(o)]
+    for k, o in orbs().items(): by.setdefault(k[:4], {})[k] = [o['colors'], line(k), facts(o), *([twin(k)] if twin(k) else [])]
     for y, v in by.items():
         with open(f'orb/{y}.json', 'w', encoding='utf-8') as f: json.dump(v, f, ensure_ascii=False, separators=(',', ':'))
     # For the MCP tools feel_show and match_show (functions/_feel.js): the five ranks of every full night with a recording.

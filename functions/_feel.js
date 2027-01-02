@@ -13,8 +13,8 @@ export const FIVE=[
   {name:'Jerry or Bobby',ask:'singer',low:'bobby',high:'jerry',say:['a Bobby night','a Jerry night']}];
 export async function feelOf(env,url,date){
   const o=(await file(env,url,`/orb/${date.slice(0,4)}.json`))[date]; if(!o) return null;
-  const r=(await ranks(env,url))[date], [colors,feel,facts]=o;
-  return {feel,colors,numbers:FIVE.map((f,i)=>({name:f.name,value:facts[i],...(r&&r[i]!=null?{rank:r[i]}:{}),color:colors[i]}))};
+  const r=(await ranks(env,url))[date], [colors,feel,facts,twin]=o;
+  return {feel,colors,...(twin?{twin:twin[0],twinColors:twin[3]}:{}),numbers:FIVE.map((f,i)=>({name:f.name,value:facts[i],...(r&&r[i]!=null?{rank:r[i]}:{}),color:colors[i]}))};
 }
 // The nights whose five ranks sit closest to this one's: [[date, average gap in points]...]
 export async function alike(env,url,date,ok=()=>true){

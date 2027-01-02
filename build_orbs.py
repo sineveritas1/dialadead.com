@@ -121,7 +121,7 @@ _F, _T = {}, {}
 NTH = ['Longest'] + [f'{x}-longest' for x in 'Second Third Fourth Fifth Sixth Seventh Eighth Ninth Tenth'.split()]
 clock = lambda x: f'{x // 60}:{x % 60:02d}'
 def standouts():
-    """The one true thing on top of each orb: the best reason we have to play that night. First kind that fits wins; within a kind, the rarer fact, then the better-known song."""
+    """The one true thing on top of each orb: the best reason we have to play that night. The owner's order: first or last time on tape, a comeback of 50+ shows, longest of its year, top 10 longest on tape. Nights with none get no line: the longest song and the comeback have their own lines below. Within a kind, the rarer fact, then the better-known song."""
     if _F: return _F
     J = json.load(open('songs.json', encoding='utf-8')); on = {k: sorted(J['d'][int(x, 36)] for x in v.split(',')) for k, v in J['s'].items()}; best = {}
     def add(d, kind, rank, text):
@@ -129,20 +129,18 @@ def standouts():
     O = orbs(); ok = lambda s: not re.match(r'(Drums|Space)$', s)
     for d, o in O.items():
         n = o['numbers']
-        if n.get('back', 0) >= 50 and not o.get('from'): add(d, 1, -n['back'], f'{n["song"]} came back after {n["back"]:,} shows')
-        if 'top' in n: m = n['top'][1] // 60; add(d, 5, 0, f'{"An" if m in (8, 11, 18) or 80 <= m < 90 else "A"} {m}-minute {n["top"][0]}')
-        elif not o.get('partial'): add(d, 6, 0, f'{n["song"]}, first time in {n["back"]:,} shows' if n.get('back', 0) > 9 else '')      # nothing stands out: no line, not filler
+        if n.get('back', 0) >= 50 and not o.get('from'): add(d, 2, -n['back'], f'{n["song"]} came back after {n["back"]:,} shows')
     for s, v in json.load(open('longest.json', encoding='utf-8')).items():
         if ok(s) and len(on.get(s, [])) >= 30:
-            for i, (d, t) in enumerate(v[:10]): add(d, 2, (i, -len(on[s])), f'{NTH[i]} {s} on tape, {clock(t)}')
+            for i, (d, t) in enumerate(v[:10]): add(d, 4, (i, -len(on[s])), f'{NTH[i]} {s} on tape, {clock(t)}')
     for s, v in on.items():
-        if ok(s) and len(v) >= 10: add(v[0], 3, -len(v), f'First {s} on tape'); add(v[-1], 3, -len(v), f'Last {s} on tape')
+        if ok(s) and len(v) >= 10: add(v[0], 1, -len(v), f'First {s} on tape'); add(v[-1], 1, -len(v), f'Last {s} on tape')
     for y in sorted({d[:4] for d in O}):
         for i, (a, what) in enumerate((('length', 'Longest show'), ('stretch', 'Longest songs'))):
             r = sorted((-o['numbers'][a], d) for d, o in O.items() if d[:4] == y and a in o['numbers'] and not o.get('partial'))
-            if len(r) >= 15: add(r[0][1], 4, i, f'{what} of {y}')
+            if len(r) >= 15: add(r[0][1], 3, i, f'{what} of {y}')
     _F.update({d: x[2] for d, x in best.items()}); return _F
-def line(k): return standouts().get(k, 'We only have part of this night')
+def line(k): return standouts().get(k, 'We only have part of this night' if orbs()[k].get('partial') else '')
 
 def twin(k):
     """The full night that measured most like this one: (date, venue, city, colors). The same sum as alike() in functions/_feel.js."""

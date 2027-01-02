@@ -69,7 +69,9 @@ Story from [“Uncle John's Band” on Wikipedia](https://en.wikipedia.org/wiki/
 - 17:36[October 5, 1994](https://dialadead.com/show/1994-10-05) — The Spectrum, Philadelphia, PA
 - 17:17[April 23, 1984](https://dialadead.com/show/1984-04-23) — Veterans Memorial Coliseum, New Haven, CT
 - 16:57*[May 21, 1982](https://dialadead.com/show/1982-05-21) — Greek Theatre, University of California, Berkeley, CA
-- 16:07[February 27, 1994](https://dialadead.com/show/1994-02-27) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 15:53[September 27, 1994](https://dialadead.com/show/1994-09-27) — Boston Garden, Boston, MA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 * Probably includes the jam that followed: the tape keeps both on one track.
 
@@ -124,7 +126,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 4, 1970](https://dialadead.com/show/1970-06-04) — Fillmore West, San Francisco, CA
 - [June 5, 1970](https://dialadead.com/show/1970-06-05) — Fillmore West, San Francisco, CA
 - [June 6, 1970](https://dialadead.com/show/1970-06-06) — Fillmore West, San Francisco, CA
-- [June 13, 1970](https://dialadead.com/show/1970-06-13) — Red Vest, Oahu, HI
+- [June 13, 1970](https://dialadead.com/show/1970-06-13) — Honolulu Civic Auditorium, Honolulu, HI
 - [June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theatre, Port Chester, NY
 - [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York, NY
 - [July 14, 1970](https://dialadead.com/show/1970-07-14) — Euphoria Ballroom, San Rafael, CA
@@ -181,7 +183,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 22, 1972](https://dialadead.com/show/1972-03-22) — Academy of Music, New York, NY
 - [April 29, 1972](https://dialadead.com/show/1972-04-29) — Musikhalle, Hamburg, Germany
 - [May 4, 1972](https://dialadead.com/show/1972-05-04) — L'Olympia, Paris, France
-- [May 11, 1972](https://dialadead.com/show/1972-05-11) — Rotterdam Civic Hall, Rotterdam, Netherlands
+- [May 11, 1972](https://dialadead.com/show/1972-05-11) — De Doelen, Rotterdam, Netherlands
 - [May 23, 1972](https://dialadead.com/show/1972-05-23) — The Strand Lyceum, London, England
 - [May 25, 1972](https://dialadead.com/show/1972-05-25) — The Strand Lyceum, London, England
 - [July 22, 1972](https://dialadead.com/show/1972-07-22) — Paramount Northwest Theater, Seattle, WA
@@ -196,7 +198,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 23, 1972](https://dialadead.com/show/1972-10-23) — Milwaukee Performing Arts Center, Milwaukee, WI
 - [October 27, 1972](https://dialadead.com/show/1972-10-27) — Veterans' Memorial Hall, Columbus, OH
 - [October 30, 1972](https://dialadead.com/show/1972-10-30) — Ford Auditorium, Detroit, MI
-- [November 14, 1972](https://dialadead.com/show/1972-11-14) — Oklahoma City Music Hall, Oklahoma City, OK
+- [November 14, 1972](https://dialadead.com/show/1972-11-14) — Civic Center Music Hall, Oklahoma City, OK
 - [November 17, 1972](https://dialadead.com/show/1972-11-17) — Century II Convention Hall, Wichita, KS
 - [November 18, 1972](https://dialadead.com/show/1972-11-18) — Hofheinz Pavilion, Houston, TX
 - [November 22, 1972](https://dialadead.com/show/1972-11-22) — Austin Municipal Auditorium, Austin, TX
@@ -291,7 +293,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1983 · 7 nights
 
-- [April 10, 1983](https://dialadead.com/show/1983-04-10) — Morgantown Civic Center, Morgantown, WV
+- [April 10, 1983](https://dialadead.com/show/1983-04-10) — West Virginia University Coliseum, Morgantown, WV
 - [April 16, 1983](https://dialadead.com/show/1983-04-16) — Brendan Byrne Arena, East Rutherford, NJ
 - [June 25, 1983](https://dialadead.com/show/1983-06-25) — St. Paul Civic Center, St. Paul, MN
 - [August 27, 1983](https://dialadead.com/show/1983-08-27) — Seattle Center Coliseum, Seattle, WA

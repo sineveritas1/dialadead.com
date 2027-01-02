@@ -52,10 +52,12 @@ Story from [“Eyes of the World (Grateful Dead song)” on Wikipedia](https://e
 ## LONGEST VERSIONS ON TAPE
 
 - 25:11[October 17, 1994](https://dialadead.com/show/1994-10-17) — Madison Square Garden, New York, NY
-- 23:57[December 4, 1973](https://dialadead.com/show/1973-12-04) — Cincinnati Gardens, Cincinnati, OH
-- 23:11[November 5, 1979](https://dialadead.com/show/1979-11-05) — The Spectrum, Philadelphia, PA
-- 23:09[June 30, 1974](https://dialadead.com/show/1974-06-30) — Springfield Civic Center Arena, Springfield, MA
-- 22:56[March 31, 1991](https://dialadead.com/show/1991-03-31) — Greensboro Coliseum, Greensboro, NC
+- 23:43[December 4, 1973](https://dialadead.com/show/1973-12-04) — Cincinnati Gardens, Cincinnati, OH
+- 23:01[November 5, 1979](https://dialadead.com/show/1979-11-05) — The Spectrum, Philadelphia, PA
+- 22:51[March 31, 1991](https://dialadead.com/show/1991-03-31) — Greensboro Coliseum, Greensboro, NC
+- 22:19[June 30, 1974](https://dialadead.com/show/1974-06-30) — Springfield Civic Center Arena, Springfield, MA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -89,7 +91,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 30, 1973](https://dialadead.com/show/1973-03-30) — Rochester Community War Memorial Auditorium, Rochester, NY
 - [April 2, 1973](https://dialadead.com/show/1973-04-02) — Boston Garden, Boston, MA
 - [May 13, 1973](https://dialadead.com/show/1973-05-13) — Des Moines State Fairgrounds, Des Moines, IA
-- [May 20, 1973](https://dialadead.com/show/1973-05-20) — Stadium, U.C Santa Barbara, Santa Barbara, CA
+- [May 20, 1973](https://dialadead.com/show/1973-05-20) — Harder Stadium, UC Santa Barbara, Santa Barbara, CA
 - [May 26, 1973](https://dialadead.com/show/1973-05-26) — Kezar Stadium, San Francisco, CA
 - [June 9, 1973](https://dialadead.com/show/1973-06-09) — Robert F. Kennedy Stadium, Washington, DC
 - [June 10, 1973](https://dialadead.com/show/1973-06-10) — Robert F. Kennedy Stadium, Washington, DC
@@ -131,7 +133,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 8, 1974](https://dialadead.com/show/1974-06-08) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
 - [June 16, 1974](https://dialadead.com/show/1974-06-16) — Des Moines State Fair Grandstand, Des Moines, IA
 - [June 18, 1974](https://dialadead.com/show/1974-06-18) — Freedom Hall, Louisville, KY
-- [June 20, 1974](https://dialadead.com/show/1974-06-20) — Atlanta Municipal Auditorium, Atlanta, GA
+- [June 20, 1974](https://dialadead.com/show/1974-06-20) — The Omni, Atlanta, GA
 - [June 22, 1974](https://dialadead.com/show/1974-06-22) — Jai-Alai Fronton, Miami, FL
 - [June 26, 1974](https://dialadead.com/show/1974-06-26) — Providence Civic Center, Providence, RI
 - [June 30, 1974](https://dialadead.com/show/1974-06-30) — Springfield Civic Center Arena, Springfield, MA
@@ -139,7 +141,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 31, 1974](https://dialadead.com/show/1974-07-31) — Dillon Stadium, Hartford, CT
 - [August 6, 1974](https://dialadead.com/show/1974-08-06) — Roosevelt Stadium, Jersey City, NJ
 - [September 11, 1974](https://dialadead.com/show/1974-09-11) — Alexandra Palace, London, England
-- [September 14, 1974](https://dialadead.com/show/1974-09-14) — Olympia Halle, Munich, Germany
+- [September 14, 1974](https://dialadead.com/show/1974-09-14) — Olympiahalle, Munich, Germany
 - [September 18, 1974](https://dialadead.com/show/1974-09-18) — Parc des Expositions, Dijon, France
 - [September 20, 1974](https://dialadead.com/show/1974-09-20) — Palais Des Sports, Paris, France
 - [September 21, 1974](https://dialadead.com/show/1974-09-21) — Palais Des Sports, Paris, France
@@ -200,7 +202,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 5, 1978](https://dialadead.com/show/1978-05-05) — Thompson Arena, Dartmouth College, Hanover, NH
 - [May 10, 1978](https://dialadead.com/show/1978-05-10) — Veterans Memorial Coliseum, New Haven, CT
 - [May 14, 1978](https://dialadead.com/show/1978-05-14) — Providence Civic Center, Providence, RI
-- [June 4, 1978](https://dialadead.com/show/1978-06-04) — Campus Stadium - University Of California, Santa Barbara, CA
+- [June 4, 1978](https://dialadead.com/show/1978-06-04) — Harder Stadium, UC Santa Barbara, Santa Barbara, CA
 - [June 25, 1978](https://dialadead.com/show/1978-06-25) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [July 5, 1978](https://dialadead.com/show/1978-07-05) — Omaha Civic Auditorium, Omaha, NE
 - [July 8, 1978](https://dialadead.com/show/1978-07-08) — Red Rocks Amphitheatre, Morrison, CO
@@ -393,7 +395,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 1, 1988](https://dialadead.com/show/1988-05-01) — Frost Amphitheatre, Stanford University, Palo Alto, CA
 - [June 17, 1988](https://dialadead.com/show/1988-06-17) — Metropolitan Sports Center, Bloomington, MN
 - [July 3, 1988](https://dialadead.com/show/1988-07-03) — Oxford Plains Speedway, Oxford, ME
-- [July 30, 1988](https://dialadead.com/show/1988-07-30) — Laguna Seca Recreation Area, Monterey, CA
+- [July 30, 1988](https://dialadead.com/show/1988-07-30) — Laguna Seca Raceway, Monterey, CA
 - [September 3, 1988](https://dialadead.com/show/1988-09-03) — Capital Centre, Landover, MD
 - [September 12, 1988](https://dialadead.com/show/1988-09-12) — The Spectrum, Philadelphia, PA
 - [September 22, 1988](https://dialadead.com/show/1988-09-22) — Madison Square Garden, New York, NY

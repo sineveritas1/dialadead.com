@@ -21,6 +21,8 @@ The Grateful Dead played I Ain't Superstitious on 9 nights that survive on tape,
 - 5:27[October 31, 1984](https://dialadead.com/show/1984-10-31) — Berkeley Community Theatre, Berkeley, CA
 - 2:38[June 21, 1985](https://dialadead.com/show/1985-06-21) — Alpine Valley Music Theatre, East Troy, WI
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (9)
 
 ### 1984 · 2 nights

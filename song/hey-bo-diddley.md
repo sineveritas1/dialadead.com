@@ -31,9 +31,11 @@ Story from [“Hey! Bo Diddley” on Wikipedia](https://en.wikipedia.org/wiki/He
 ## LONGEST VERSIONS ON TAPE
 
 - 5:41[February 11, 1986](https://dialadead.com/show/1986-02-11) — Henry J. Kaiser Convention Center, Oakland, CA
-- 5:08[July 16, 1972](https://dialadead.com/show/1972-07-16) — Dillon Stadium, Hartford, CT
+- 4:43[July 16, 1972](https://dialadead.com/show/1972-07-16) — Dillon Stadium, Hartford, CT
 - 4:14[May 23, 1972](https://dialadead.com/show/1972-05-23) — The Strand Lyceum, London, England
 - 3:47[August 22, 1972](https://dialadead.com/show/1972-08-22) — Berkeley Community Theatre, Berkeley, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (5)
 

@@ -18,11 +18,13 @@ The Grateful Dead played Samba in the Rain on 38 nights that survive on tape, fr
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:03[December 16, 1994](https://dialadead.com/show/1994-12-16) — Los Angeles Sports Arena, Los Angeles, CA
-- 8:32[July 23, 1994](https://dialadead.com/show/1994-07-23) — Soldier Field, Chicago, IL
-- 8:26[July 29, 1994](https://dialadead.com/show/1994-07-29) — Buckeye Lake Music Center, Hebron, OH
-- 8:10[July 20, 1994](https://dialadead.com/show/1994-07-20) — Deer Creek Music Center, Noblesville, IN
-- 8:06[August 1, 1994](https://dialadead.com/show/1994-08-01) — The Palace, Auburn Hills, MI
+- 8:51[December 16, 1994](https://dialadead.com/show/1994-12-16) — Los Angeles Sports Arena, Los Angeles, CA
+- 8:10[July 29, 1994](https://dialadead.com/show/1994-07-29) — Buckeye Lake Music Center, Hebron, OH
+- 8:00[August 1, 1994](https://dialadead.com/show/1994-08-01) — The Palace, Auburn Hills, MI
+- 7:58[July 26, 1994](https://dialadead.com/show/1994-07-26) — Riverport Amphitheatre, Maryland Heights, MO
+- 7:50[October 7, 1994](https://dialadead.com/show/1994-10-07) — The Spectrum, Philadelphia, PA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

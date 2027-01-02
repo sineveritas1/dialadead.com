@@ -2,22 +2,22 @@
 
 # Every room they played, on tape
 
-479 places with a surviving tape. The number is nights on tape. Rooms with two or more nights have their own page.
+472 places with a surviving tape. The number is nights on tape. Rooms with two or more nights have their own page.
 
 ## MOST NIGHTS ON TAPE
 
 - [Oakland Coliseum (arena and stadium)](https://dialadead.com/venue/oakland-coliseum-oakland) Oakland, CA · 71
 - [Henry J. Kaiser Convention Center (Oakland Auditorium)](https://dialadead.com/venue/henry-j-kaiser-convention-center-oakland) Oakland, CA · 56
-- [Winterland](https://dialadead.com/venue/winterland-san-francisco) San Francisco, CA · 52
 - [The Spectrum](https://dialadead.com/venue/the-spectrum-philadelphia) Philadelphia, PA · 52
 - [Madison Square Garden](https://dialadead.com/venue/madison-square-garden-new-york) New York, NY · 52
+- [Winterland](https://dialadead.com/venue/winterland-san-francisco) San Francisco, CA · 50
 - [Nassau Coliseum](https://dialadead.com/venue/nassau-coliseum-uniondale) Uniondale, NY · 42
 - [Shoreline Amphitheatre](https://dialadead.com/venue/shoreline-amphitheatre-mountain-view) Mountain View, CA · 39
 - [Fillmore West](https://dialadead.com/venue/fillmore-west-san-francisco) San Francisco, CA · 30
 - [Capital Centre](https://dialadead.com/venue/capital-centre-landover) Landover, MD · 29
 - [Greek Theatre](https://dialadead.com/venue/greek-theatre-berkeley) Berkeley, CA · 28
 - [Cal Expo](https://dialadead.com/venue/cal-expo-sacramento) Sacramento, CA · 26
-- [Fillmore East](https://dialadead.com/venue/fillmore-east-new-york) New York, NY · 24
+- [The Omni](https://dialadead.com/venue/the-omni-atlanta) Atlanta, GA · 25
 
 ## BY STATE AND COUNTRY
 
@@ -40,11 +40,11 @@
 - [Feyline Field](https://dialadead.com/show/1973-11-25) Tempe, AZ · 1
 - [Activity Center. Arizona State U](https://dialadead.com/show/1977-10-06) Tempe, AZ · 1
 
-### California · 659 nights
+### California · 657 nights
 
 - [Oakland Coliseum (arena and stadium)](https://dialadead.com/venue/oakland-coliseum-oakland) Oakland, CA · 71
 - [Henry J. Kaiser Convention Center (Oakland Auditorium)](https://dialadead.com/venue/henry-j-kaiser-convention-center-oakland) Oakland, CA · 56
-- [Winterland](https://dialadead.com/venue/winterland-san-francisco) San Francisco, CA · 52
+- [Winterland](https://dialadead.com/venue/winterland-san-francisco) San Francisco, CA · 50
 - [Shoreline Amphitheatre](https://dialadead.com/venue/shoreline-amphitheatre-mountain-view) Mountain View, CA · 39
 - [Fillmore West](https://dialadead.com/venue/fillmore-west-san-francisco) San Francisco, CA · 30
 - [Greek Theatre](https://dialadead.com/venue/greek-theatre-berkeley) Berkeley, CA · 28
@@ -53,9 +53,9 @@
 - [Warfield Theatre](https://dialadead.com/venue/warfield-theatre-san-francisco) San Francisco, CA · 21
 - [Club Front (rehearsals)](https://dialadead.com/venue/club-front-san-rafael) San Rafael, CA · 20
 - [Irvine Meadows](https://dialadead.com/venue/irvine-meadows-irvine) Irvine, CA · 15
+- [Fillmore Auditorium](https://dialadead.com/venue/fillmore-auditorium-san-francisco) San Francisco, CA · 14
 - [Family Dog at the Great Highway](https://dialadead.com/venue/family-dog-at-the-great-highway-san-francisco) San Francisco, CA · 14
 - [Frost Amphitheatre](https://dialadead.com/venue/frost-amphitheatre-stanford) Stanford, CA · 14
-- [Fillmore Auditorium](https://dialadead.com/venue/fillmore-auditorium-san-francisco) San Francisco, CA · 13
 - [Avalon Ballroom](https://dialadead.com/venue/avalon-ballroom-san-francisco) San Francisco, CA · 13
 - [Long Beach Arena](https://dialadead.com/venue/long-beach-arena-long-beach) Long Beach, CA · 13
 - [Ace's Studio (rehearsals)](https://dialadead.com/venue/aces-studio-mill-valley) Mill Valley, CA · 11
@@ -63,7 +63,7 @@
 - [San Francisco Civic Auditorium](https://dialadead.com/venue/san-francisco-civic-auditorium-san-francisco) San Francisco, CA · 11
 - [Golden Hall](https://dialadead.com/venue/golden-hall-san-diego) San Diego, CA · 10
 - [Shrine Auditorium and Exhibition Hall](https://dialadead.com/venue/shrine-auditorium-and-exhibition-hall-los-angeles) Los Angeles, CA · 9
-- [The Matrix](https://dialadead.com/venue/the-matrix-san-francisco) San Francisco, CA · 8
+- [The Matrix](https://dialadead.com/venue/the-matrix-san-francisco) San Francisco, CA · 7
 - [Carousel Ballroom](https://dialadead.com/venue/carousel-ballroom-san-francisco) San Francisco, CA · 7
 - [Great Western Forum](https://dialadead.com/venue/great-western-forum-inglewood) Inglewood, CA · 7
 - [Marin Veterans Memorial Auditorium](https://dialadead.com/venue/marin-veterans-memorial-auditorium-san-rafael) San Rafael, CA · 7
@@ -76,49 +76,47 @@
 - [Hollywood Palladium](https://dialadead.com/venue/hollywood-palladium-hollywood) Hollywood, CA · 4
 - [San Diego Sports Arena](https://dialadead.com/venue/san-diego-sports-arena-san-diego) San Diego, CA · 4
 - [Hollywood Bowl](https://dialadead.com/venue/hollywood-bowl-hollywood) Hollywood, CA · 3
+- [Robertson Gym, UC Santa Barbara](https://dialadead.com/venue/robertson-gym-uc-santa-barbara-santa-barbara) Santa Barbara, CA · 3
+- [Selland Arena](https://dialadead.com/venue/selland-arena-fresno) Fresno, CA · 3
 - [Thelma Theater](https://dialadead.com/venue/thelma-theatre-los-angeles) Los Angeles, CA · 3
 - [Legion Stadium](https://dialadead.com/venue/legion-stadium-el-monte) El Monte, CA · 3
 - [Sacramento Memorial Auditorium](https://dialadead.com/venue/sacramento-memorial-auditorium-sacramento) Sacramento, CA · 3
-- [UC Santa Barbara Stadium](https://dialadead.com/venue/uc-santa-barbara-stadium-santa-barbara) Santa Barbara, CA · 3
+- [Harder Stadium, UC Santa Barbara](https://dialadead.com/venue/harder-stadium-uc-santa-barbara-santa-barbara) Santa Barbara, CA · 3
 - [Universal Amphitheatre](https://dialadead.com/venue/universal-amphitheatre-universal-city) Universal City, CA · 3
 - [Practice session](https://dialadead.com/venue/practice-session-los-angeles) Los Angeles, CA · 2
 - [Dance Hall](https://dialadead.com/venue/dance-hall-rio-nido) Rio Nido, CA · 2
 - [Dream Bowl](https://dialadead.com/venue/dream-bowl-vallejo) Vallejo, CA · 2
 - [Rose Palace](https://dialadead.com/venue/rose-palace-pasadena) Pasadena, CA · 2
-- [Robertson Gym, U.C.S.B.](https://dialadead.com/venue/robertson-gym-ucsb-santa-barbara) Santa Barbara, CA · 2
 - [Veterans Auditorium](https://dialadead.com/venue/veterans-auditorium-santa-rosa) Santa Rosa, CA · 2
 - [Euphoria Ballroom](https://dialadead.com/venue/euphoria-ballroom-san-rafael) San Rafael, CA · 2
 - [Harding Theater](https://dialadead.com/venue/harding-theatre-san-francisco) San Francisco, CA · 2
 - [Kezar Stadium](https://dialadead.com/venue/kezar-stadium-san-francisco) San Francisco, CA · 2
 - [Cow Palace](https://dialadead.com/venue/cow-palace-daly-city) Daly City, CA · 2
-- [Selland Arena](https://dialadead.com/venue/selland-arena-fresno) Fresno, CA · 2
 - [Calaveras Co. Fairgrounds](https://dialadead.com/venue/calaveras-co-fairgrounds-angels-camp) Angel's Camp, CA · 2
 - [Cal State Dominguez Hills](https://dialadead.com/venue/cal-state-dominguez-hills-carson) Carson, CA · 2
-- [363 6th Street](https://dialadead.com/show/1966-01-29) San Francisco, CA · 1
 - [The Questing Beast](https://dialadead.com/show/1966-02-05) Berkeley, CA · 1
 - [Youth Opportunities Center](https://dialadead.com/show/1966-02-12) Compton, CA · 1
-- [Ivar Theater](https://dialadead.com/show/1966-02-25) Los Angeles, CA · 1
 - [Danish Center](https://dialadead.com/show/1966-03-12) Los Angeles, CA · 1
 - [Trouper's Hall](https://dialadead.com/show/1966-03-25) Los Angeles, CA · 1
 - [San Francisco State University](https://dialadead.com/show/1966-10-02) San Francisco, CA · 1
+- [Acid Test film soundtrack](https://dialadead.com/show/1966-10-31) San Francisco, CA · 1
 - [Monterey Fairgrounds](https://dialadead.com/show/1967-06-18) Monterey, CA · 1
 - [Straight Theater, Haight Street](https://dialadead.com/show/1967-07-23) San Francisco, CA · 1
 - [The Eureka Municipal Auditorium](https://dialadead.com/show/1968-01-20) Eureka, CA · 1
 - [Santa Clara County Fairgrounds](https://dialadead.com/show/1968-05-18) San Jose, CA · 1
 - [Practice session](https://dialadead.com/show/1968-09-12) San Francisco, CA · 1
 - [The Silver Dollar Fair](https://dialadead.com/show/1968-11-01) Chico, CA · 1
-- [Civic Auditorium](https://dialadead.com/show/1969-01-17) Santa Barbara, CA · 1
 - [Hilton Hotel](https://dialadead.com/show/1969-03-15) San Francisco, CA · 1
 - [Student Center](https://dialadead.com/show/1969-03-28) Modesto, CA · 1
 - [Aztec Bowl, San Diego State U.](https://dialadead.com/show/1969-05-11) San Diego, CA · 1
 - [Campolindo High School](https://dialadead.com/show/1969-05-16) Moraga, CA · 1
 - [California Hall](https://dialadead.com/show/1969-06-11) San Francisco, CA · 1
-- [Fresno Convention Center](https://dialadead.com/show/1969-06-13) Fresno, CA · 1
 - [Monterey Performing Arts Center](https://dialadead.com/show/1969-06-14) Monterey, CA · 1
 - [San Jose State University](https://dialadead.com/show/1969-10-31) San Jose, CA · 1
 - [Lanai Theater](https://dialadead.com/show/1969-11-15) Crockett, CA · 1
 - [Civic Auditorium](https://dialadead.com/show/1970-03-07) Santa Monica, CA · 1
 - [Pauley Ballroom, U. of California](https://dialadead.com/show/1970-06-21) Berkeley, CA · 1
+- [Lion's Share](https://dialadead.com/show/1970-07-30) San Anselmo, CA · 1
 - [Santa Rosa Fairgrounds](https://dialadead.com/show/1970-12-12) Santa Rosa, CA · 1
 - [Freeborn Hall, University of California](https://dialadead.com/show/1971-01-21) Davis, CA · 1
 - [Terminal Island Correctional Facility](https://dialadead.com/show/1971-08-04) San Pedro, CA · 1
@@ -172,9 +170,9 @@
 - [Miami Arena](https://dialadead.com/venue/miami-arena-miami) Miami, FL · 6
 - [Curtis Hixon Convention Hall](https://dialadead.com/venue/curtis-hixon-convention-hall-tampa) Tampa, FL · 4
 - [Sportatorium](https://dialadead.com/venue/sportatorium-pembroke-pines) Pembroke Pines, FL · 4
+- [Orlando Arena](https://dialadead.com/venue/orlando-arena-orlando) Orlando, FL · 4
 - [Jai-Alai Fronton](https://dialadead.com/venue/jai-alai-fronton-miami) Miami, FL · 3
 - [Lakeland Civic Center](https://dialadead.com/venue/lakeland-civic-center-lakeland) Lakeland, FL · 3
-- [Orlando Arena](https://dialadead.com/venue/orlando-arena-orlando) Orlando, FL · 3
 - [Seminole Indian Village](https://dialadead.com/venue/seminole-indian-village-hollywood) Hollywood, FL · 2
 - [Bayfront Center](https://dialadead.com/venue/bayfront-center-st-petersburg) St. Petersburg, FL · 2
 - [Gulfstream Park Race Track](https://dialadead.com/show/1968-12-29) Hallandale, FL · 1
@@ -184,20 +182,18 @@
 - [Alligator Alley Gymnasium, University Of Florida](https://dialadead.com/show/1980-11-29) Gainesville, FL · 1
 - [West Palm Beach Auditorium](https://dialadead.com/show/1982-09-11) West Palm Beach, FL · 1
 - [Sun Dome](https://dialadead.com/show/1985-10-26) Tampa, FL · 1
-- [Sports Arena](https://dialadead.com/show/1994-04-04) Orlando, FL · 1
 - [Tampa Stadium](https://dialadead.com/show/1995-04-07) Tampa, FL · 1
 
 ### Georgia · 36 nights
 
-- [The Omni](https://dialadead.com/venue/the-omni-atlanta) Atlanta, GA · 24
+- [The Omni](https://dialadead.com/venue/the-omni-atlanta) Atlanta, GA · 25
 - [Fox Theatre](https://dialadead.com/venue/fox-theatre-atlanta) Atlanta, GA · 9
-- [Atlanta Municipal Auditorium](https://dialadead.com/venue/atlanta-municipal-auditorium-atlanta) Atlanta, GA · 2
 - [Piedmont Park](https://dialadead.com/show/1969-07-07) Atlanta, GA · 1
+- [Atlanta Municipal Auditorium](https://dialadead.com/show/1971-11-11) Atlanta, GA · 1
 
 ### Hawaii · 3 nights
 
-- [Honolulu Civic Auditorium](https://dialadead.com/venue/honolulu-civic-auditorium-honolulu) Honolulu, HI · 2
-- [Red Vest](https://dialadead.com/show/1970-06-13) Oahu, HI · 1
+- [Honolulu Civic Auditorium](https://dialadead.com/venue/honolulu-civic-auditorium-honolulu) Honolulu, HI · 3
 
 ### Idaho · 1 night
 
@@ -209,7 +205,7 @@
 - [Rosemont Horizon](https://dialadead.com/venue/rosemont-horizon-rosemont) Rosemont, IL · 13
 - [Auditorium Theatre](https://dialadead.com/venue/auditorium-theatre-chicago) Chicago, IL · 9
 - [Soldier Field](https://dialadead.com/venue/soldier-field-chicago) Chicago, IL · 9
-- [Electric Theater (Kinetic Playground)](https://dialadead.com/venue/electric-theatre-chicago) Chicago, IL · 4
+- [Kinetic Playground](https://dialadead.com/venue/kinetic-playground-chicago) Chicago, IL · 4
 - [Assembly Hall, University of Illinois](https://dialadead.com/venue/assembly-hall-university-of-illinois-champaign) Champaign, IL · 3
 - [UIC Pavilion](https://dialadead.com/venue/uic-pavilion-chicago) Chicago, IL · 3
 - [World Music Theater](https://dialadead.com/venue/world-music-theatre-tinley-park) Tinley Park, IL · 3
@@ -438,10 +434,11 @@
 - [Buckeye Lake Music Center](https://dialadead.com/venue/buckeye-lake-music-center-hebron) Hebron, OH · 5
 - [Riverfront Arena](https://dialadead.com/venue/riverfront-arena-cincinnati) Cincinnati, OH · 2
 - [Blossom Music Center](https://dialadead.com/venue/blossom-music-center-cuyahoga-falls) Cuyahoga Falls, OH · 2
+- [Riverbend Music Center](https://dialadead.com/venue/riverbend-music-center-cincinnati) Cincinnati, OH · 2
 - [Columbus Veterans Hall](https://dialadead.com/show/1968-11-22) Columbus, OH · 1
 - [Field House, U. of Cincinnati](https://dialadead.com/show/1970-04-03) Cincinnati, OH · 1
 - [Club Agora](https://dialadead.com/show/1970-11-29) Columbus, OH · 1
-- [Allan Theater](https://dialadead.com/show/1971-10-29) Cleveland, OH · 1
+- [Allen Theatre](https://dialadead.com/show/1971-10-29) Cleveland, OH · 1
 - [Taft Auditorium](https://dialadead.com/show/1971-10-30) Cincinnati, OH · 1
 - [Ohio Theatre](https://dialadead.com/show/1971-10-31) Columbus, OH · 1
 - [Music Hall](https://dialadead.com/show/1972-10-26) Cincinnati, OH · 1
@@ -450,15 +447,12 @@
 - [Mershon Auditorium, OSU](https://dialadead.com/show/1976-09-30) Columbus, OH · 1
 - [Veterans Memorial Auditorium](https://dialadead.com/show/1978-04-19) Columbus, OH · 1
 - [Hara Arena](https://dialadead.com/show/1981-11-30) Dayton, OH · 1
-- [River Bend Music Center](https://dialadead.com/show/1985-06-24) Cincinnati, OH · 1
-- [Riverbend Music Center](https://dialadead.com/show/1986-06-30) Cincinnati, OH · 1
 - [Rubber Bowl, University of Akron](https://dialadead.com/show/1986-07-02) Akron, OH · 1
 
 ### Oklahoma · 8 nights
 
 - [Zoo Amphitheater](https://dialadead.com/venue/zoo-amphitheater-oklahoma-city) Oklahoma City, OK · 3
-- [Oklahoma City Music Hall](https://dialadead.com/show/1972-11-14) Oklahoma City, OK · 1
-- [Civic Center Music Hall](https://dialadead.com/show/1972-11-15) Oklahoma City, OK · 1
+- [Civic Center Music Hall](https://dialadead.com/venue/civic-center-music-hall-oklahoma-city) Oklahoma City, OK · 2
 - [Oklahoma City Fairgrounds Arena](https://dialadead.com/show/1973-10-19) Oklahoma City, OK · 1
 - [Lloyd Noble Center, U of Oklahoma](https://dialadead.com/show/1977-10-11) Norman, OK · 1
 - [Tulsa Fairgrounds Pavilion](https://dialadead.com/show/1979-02-06) Tulsa, OK · 1
@@ -484,10 +478,9 @@
 - [The Spectrum](https://dialadead.com/venue/the-spectrum-philadelphia) Philadelphia, PA · 52
 - [Civic Arena](https://dialadead.com/venue/civic-arena-pittsburgh) Pittsburgh, PA · 9
 - [Stanley Theatre](https://dialadead.com/venue/stanley-theatre-pittsburgh) Pittsburgh, PA · 5
+- [Philadelphia Civic Center](https://dialadead.com/venue/philadelphia-civic-center-philadelphia) Philadelphia, PA · 5
 - [Tower Theatre](https://dialadead.com/venue/tower-theatre-upper-darby) Upper Darby, PA · 4
-- [Philadelphia Civic Center](https://dialadead.com/venue/philadelphia-civic-center-philadelphia) Philadelphia, PA · 3
 - [Electric Factory](https://dialadead.com/venue/electric-factory-philadelphia) Philadelphia, PA · 2
-- [Philadelphia Civic Arena](https://dialadead.com/venue/philadelphia-civic-arena-philadelphia) Philadelphia, PA · 2
 - [Rec Hall, Penn State U](https://dialadead.com/venue/rec-hall-penn-state-u-state-college) State College, PA · 2
 - [City Island](https://dialadead.com/venue/city-island-harrisburg) Harrisburg, PA · 2
 - [John F. Kennedy Stadium](https://dialadead.com/venue/john-f-kennedy-stadium-philadelphia) Philadelphia, PA · 2
@@ -577,7 +570,7 @@
 ### West Virginia · 2 nights
 
 - [Huntington Civic Center](https://dialadead.com/show/1978-04-16) Huntington, WV · 1
-- [Morgantown Civic Center](https://dialadead.com/show/1983-04-10) Morgantown, WV · 1
+- [West Virginia University Coliseum](https://dialadead.com/show/1983-04-10) Morgantown, WV · 1
 
 ### Wisconsin · 34 nights
 
@@ -660,7 +653,7 @@
 
 - [Melkweg](https://dialadead.com/venue/melkweg-amsterdam) Amsterdam, Netherlands · 3
 - [Concertgebouw](https://dialadead.com/show/1972-05-10) Amsterdam, Netherlands · 1
-- [Rotterdam Civic Hall](https://dialadead.com/show/1972-05-11) Rotterdam, Netherlands · 1
+- [De Doelen](https://dialadead.com/show/1972-05-11) Rotterdam, Netherlands · 1
 
 ### Scotland · 1 night
 

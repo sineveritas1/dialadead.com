@@ -34,11 +34,13 @@ Story from [“Desolation Row” on Wikipedia](https://en.wikipedia.org/wiki/Des
 
 ## LONGEST VERSIONS ON TAPE
 
-- 13:54[June 15, 1990](https://dialadead.com/show/1990-06-15) — Shoreline Amphitheatre, Mountain View, CA
-- 13:36[July 19, 1990](https://dialadead.com/show/1990-07-19) — Deer Creek Music Center, Noblesville, IN
-- 13:23[September 18, 1990](https://dialadead.com/show/1990-09-18) — Madison Square Garden, New York, NY
-- 13:23[May 20, 1992](https://dialadead.com/show/1992-05-20) — Cal Expo Amphitheatre, Sacramento, CA
-- 13:18[September 24, 1991](https://dialadead.com/show/1991-09-24) — Boston Garden, Boston, MA
+- 12:20[June 15, 1990](https://dialadead.com/show/1990-06-15) — Shoreline Amphitheatre, Mountain View, CA
+- 12:10[September 24, 1991](https://dialadead.com/show/1991-09-24) — Boston Garden, Boston, MA
+- 11:58[September 18, 1990](https://dialadead.com/show/1990-09-18) — Madison Square Garden, New York, NY
+- 11:57[July 19, 1989](https://dialadead.com/show/1989-07-19) — Alpine Valley Music Theatre, East Troy, WI
+- 11:43[July 19, 1990](https://dialadead.com/show/1990-07-19) — Deer Creek Music Center, Noblesville, IN
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -73,7 +75,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 31, 1987](https://dialadead.com/show/1987-03-31) — The Spectrum, Philadelphia, PA
 - [April 11, 1987](https://dialadead.com/show/1987-04-11) — UIC Pavilion, University of Illinois, Chicago, IL
 - [April 17, 1987](https://dialadead.com/show/1987-04-17) — Irvine Meadows Amphitheatre, Irvine, CA
-- [May 10, 1987](https://dialadead.com/show/1987-05-10) — Laguna Seca Recreation Area, Monterey, CA
+- [May 10, 1987](https://dialadead.com/show/1987-05-10) — Laguna Seca Raceway, Monterey, CA
 - [June 12, 1987](https://dialadead.com/show/1987-06-12) — Ventura County Fairgrounds, Ventura, CA
 - [June 19, 1987](https://dialadead.com/show/1987-06-19) — Greek Theatre, University of California, Berkeley, CA
 - [July 6, 1987](https://dialadead.com/show/1987-07-06) — Pittsburgh Civic Arena, Pittsburgh, PA

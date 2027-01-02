@@ -18,11 +18,13 @@ The Grateful Dead played Chinatown Shuffle on 28 nights that survive on tape, fr
 
 ## LONGEST VERSIONS ON TAPE
 
-- 4:48[March 27, 1972](https://dialadead.com/show/1972-03-27) — Academy of Music, New York, NY
-- 4:37[March 28, 1972](https://dialadead.com/show/1972-03-28) — Academy of Music, New York, NY
-- 4:25[March 22, 1972](https://dialadead.com/show/1972-03-22) — Academy of Music, New York, NY
-- 4:21[April 16, 1972](https://dialadead.com/show/1972-04-16) — Stakladen, Aarhus University, Aarhus, Denmark
-- 3:57[March 23, 1972](https://dialadead.com/show/1972-03-23) — Academy of Music, New York, NY
+- 2:52[May 11, 1972](https://dialadead.com/show/1972-05-11) — De Doelen, Rotterdam, Netherlands
+- 2:49[March 22, 1972](https://dialadead.com/show/1972-03-22) — Academy of Music, New York, NY
+- 2:49[May 10, 1972](https://dialadead.com/show/1972-05-10) — Concertgebouw, Amsterdam, Netherlands
+- 2:49[May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, Germany
+- 2:48[April 16, 1972](https://dialadead.com/show/1972-04-16) — Stakladen, Aarhus University, Aarhus, Denmark
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -62,7 +64,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 4, 1972](https://dialadead.com/show/1972-05-04) — L'Olympia, Paris, France
 - [May 7, 1972](https://dialadead.com/show/1972-05-07) — Bickershaw Festival, Wigan, England
 - [May 10, 1972](https://dialadead.com/show/1972-05-10) — Concertgebouw, Amsterdam, Netherlands
-- [May 11, 1972](https://dialadead.com/show/1972-05-11) — Rotterdam Civic Hall, Rotterdam, Netherlands
+- [May 11, 1972](https://dialadead.com/show/1972-05-11) — De Doelen, Rotterdam, Netherlands
 - [May 13, 1972](https://dialadead.com/show/1972-05-13) — Lille Fairgrounds, Lille, France
 - [May 16, 1972](https://dialadead.com/show/1972-05-16) — Radio Luxembourg, Luxembourg, Luxembourg
 - [May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, Germany

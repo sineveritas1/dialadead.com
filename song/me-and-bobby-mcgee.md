@@ -30,11 +30,13 @@ Story from [“Me and Bobby McGee” on Wikipedia](https://en.wikipedia.org/wiki
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:58[October 24, 1971](https://dialadead.com/show/1971-10-24) — Eastown Theater, Detroit, MI
-- 10:42[June 8, 1974](https://dialadead.com/show/1974-06-08) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
-- 8:55[April 28, 1971](https://dialadead.com/show/1971-04-28) — Fillmore East, New York, NY
-- 8:21[April 6, 1971](https://dialadead.com/show/1971-04-06) — Manhattan Center, New York, NY
-- 8:19[February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theatre, Port Chester, NY
+- 7:05[July 31, 1973](https://dialadead.com/show/1973-07-31) — Roosevelt Stadium, Jersey City, NJ
+- 6:55[August 14, 1971](https://dialadead.com/show/1971-08-14) — Berkeley Community Theatre, Berkeley, CA
+- 6:49[June 28, 1974](https://dialadead.com/show/1974-06-28) — Boston Garden, Boston, MA
+- 6:23[November 11, 1971](https://dialadead.com/show/1971-11-11) — Atlanta Municipal Auditorium, Atlanta, GA
+- 6:22[April 6, 1971](https://dialadead.com/show/1971-04-06) — Manhattan Center, New York, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -144,7 +146,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 28, 1972](https://dialadead.com/show/1972-10-28) — Cleveland Public Hall, Cleveland, OH
 - [November 12, 1972](https://dialadead.com/show/1972-11-12) — Soldiers and Sailors Memorial Hall, Kansas City, KS
 - [November 13, 1972](https://dialadead.com/show/1972-11-13) — Soldiers and Sailors Memorial Hall, Kansas City, KS
-- [November 14, 1972](https://dialadead.com/show/1972-11-14) — Oklahoma City Music Hall, Oklahoma City, OK
+- [November 14, 1972](https://dialadead.com/show/1972-11-14) — Civic Center Music Hall, Oklahoma City, OK
 - [November 15, 1972](https://dialadead.com/show/1972-11-15) — Civic Center Music Hall, Oklahoma City, OK
 - [November 26, 1972](https://dialadead.com/show/1972-11-26) — San Antonio Civic Auditorium, San Antonio, TX
 - [December 11, 1972](https://dialadead.com/show/1972-12-11) — Winterland Ballroom, San Francisco, CA
@@ -182,7 +184,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 28, 1974](https://dialadead.com/show/1974-06-28) — Boston Garden, Boston, MA
 - [July 19, 1974](https://dialadead.com/show/1974-07-19) — Selland Arena, Fresno, CA
 - [July 27, 1974](https://dialadead.com/show/1974-07-27) — Roanoke Civic Center, Roanoke, VA
-- [August 5, 1974](https://dialadead.com/show/1974-08-05) — Philadelphia Civic Arena, Philadelphia, PA
+- [August 5, 1974](https://dialadead.com/show/1974-08-05) — Philadelphia Civic Center, Philadelphia, PA
 - [October 16, 1974](https://dialadead.com/show/1974-10-16) — Winterland Arena, San Francisco, CA
 
 ## CONNECTED

@@ -18,11 +18,13 @@ The Grateful Dead played Mission in the Rain on 5 nights that survive on tape, f
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:19[June 18, 1976](https://dialadead.com/show/1976-06-18) — Capitol Theatre, Passaic, NJ
-- 9:02[June 10, 1976](https://dialadead.com/show/1976-06-10) — Boston Music Hall, Boston, MA
 - 8:17[June 12, 1976](https://dialadead.com/show/1976-06-12) — Boston Music Hall, Boston, MA
-- 7:06[June 4, 1976](https://dialadead.com/show/1976-06-04) — Paramount Theatre, Portland, OR
-- 7:01[June 29, 1976](https://dialadead.com/show/1976-06-29) — Auditorium Theatre, Chicago, IL
+- 7:30[June 18, 1976](https://dialadead.com/show/1976-06-18) — Capitol Theatre, Passaic, NJ
+- 7:04[June 4, 1976](https://dialadead.com/show/1976-06-04) — Paramount Theatre, Portland, OR
+- 6:55[June 10, 1976](https://dialadead.com/show/1976-06-10) — Boston Music Hall, Boston, MA
+- 6:53[June 29, 1976](https://dialadead.com/show/1976-06-29) — Auditorium Theatre, Chicago, IL
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (5)
 

@@ -18,11 +18,13 @@ The Grateful Dead played Walking the Dog on 6 nights that survive on tape, from 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:23[March 29, 1984](https://dialadead.com/show/1984-03-29) — Marin Veterans Memorial Auditorium, San Rafael, CA
 - 5:08[November 21, 1985](https://dialadead.com/show/1985-11-21) — Henry J. Kaiser Convention Center, Oakland, CA
 - 5:07[November 11, 1985](https://dialadead.com/show/1985-11-11) — Meadowlands Arena, East Rutherford, NJ
 - 5:06[November 9, 1970](https://dialadead.com/show/1970-11-09) — Action House, Island Park, NY
 - 4:59[November 13, 1970](https://dialadead.com/show/1970-11-13) — 46th Street Rock Palace, Brooklyn, NY
+- 4:47[March 29, 1984](https://dialadead.com/show/1984-03-29) — Marin Veterans Memorial Auditorium, San Rafael, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (6)
 

@@ -18,11 +18,13 @@ The Grateful Dead played Slewfoot on 7 nights that survive on tape, from June 27
 
 ## LONGEST VERSIONS ON TAPE
 
-- 4:47[December 31, 1969](https://dialadead.com/show/1969-12-31) — Boston Tea Party, Boston, MA
-- 4:45[June 28, 1969](https://dialadead.com/show/1969-06-28) — Veterans Auditorium, Santa Rosa, CA
-- 3:58[July 4, 1969](https://dialadead.com/show/1969-07-04) — Electric Theater, Chicago, IL
-- 3:21[June 27, 1969](https://dialadead.com/show/1969-06-27) — Veterans Auditorium, Santa Rosa, CA
-- 3:15[July 3, 1969](https://dialadead.com/show/1969-07-03) — Reed's Ranch, Colorado Springs, CO
+- 3:22[December 31, 1969](https://dialadead.com/show/1969-12-31) — Boston Tea Party, Boston, MA
+- 3:18[June 28, 1969](https://dialadead.com/show/1969-06-28) — Veterans Auditorium, Santa Rosa, CA
+- 3:17[June 27, 1969](https://dialadead.com/show/1969-06-27) — Veterans Auditorium, Santa Rosa, CA
+- 3:14[July 3, 1969](https://dialadead.com/show/1969-07-03) — Reed's Ranch, Colorado Springs, CO
+- 3:04[August 2, 1969](https://dialadead.com/show/1969-08-02) — Family Dog at the Great Highway, San Francisco, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (7)
 
@@ -31,7 +33,7 @@ The Grateful Dead played Slewfoot on 7 nights that survive on tape, from June 27
 - [June 27, 1969](https://dialadead.com/show/1969-06-27) — Veterans Auditorium, Santa Rosa, CA
 - [June 28, 1969](https://dialadead.com/show/1969-06-28) — Veterans Auditorium, Santa Rosa, CA
 - [July 3, 1969](https://dialadead.com/show/1969-07-03) — Reed's Ranch, Colorado Springs, CO
-- [July 4, 1969](https://dialadead.com/show/1969-07-04) — Electric Theater, Chicago, IL
+- [July 4, 1969](https://dialadead.com/show/1969-07-04) — Kinetic Playground, Chicago, IL
 - [July 12, 1969](https://dialadead.com/show/1969-07-12) — NY State Pavilion, Flushing Meadows Park, Queens, NY
 - [August 2, 1969](https://dialadead.com/show/1969-08-02) — Family Dog at the Great Highway, San Francisco, CA
 - [December 31, 1969](https://dialadead.com/show/1969-12-31) — Boston Tea Party, Boston, MA

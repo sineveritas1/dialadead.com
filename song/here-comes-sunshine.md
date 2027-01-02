@@ -18,11 +18,13 @@ The Grateful Dead played Here Comes Sunshine on 64 nights that survive on tape, 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 15:43[December 6, 1973](https://dialadead.com/show/1973-12-06) — Cleveland Public Hall, Cleveland, OH
-- 14:30[December 19, 1973](https://dialadead.com/show/1973-12-19) — Curtis Hixon Convention Hall, Tampa, FL
-- 13:10[November 14, 1973](https://dialadead.com/show/1973-11-14) — San Diego Sports Arena, San Diego, CA
-- 12:42[May 26, 1973](https://dialadead.com/show/1973-05-26) — Kezar Stadium, San Francisco, CA
-- 12:19[September 21, 1973](https://dialadead.com/show/1973-09-21) — The Spectrum, Philadelphia, PA
+- 15:41[December 6, 1973](https://dialadead.com/show/1973-12-06) — Cleveland Public Hall, Cleveland, OH
+- 14:22[December 19, 1973](https://dialadead.com/show/1973-12-19) — Curtis Hixon Convention Hall, Tampa, FL
+- 12:32[November 14, 1973](https://dialadead.com/show/1973-11-14) — San Diego Sports Arena, San Diego, CA
+- 11:44[November 30, 1973](https://dialadead.com/show/1973-11-30) — Boston Music Hall, Boston, MA
+- 11:42[June 26, 1973](https://dialadead.com/show/1973-06-26) — Seattle Center Arena, Seattle, WA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -51,7 +53,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 28, 1973](https://dialadead.com/show/1973-03-28) — Springfield Civic Center Arena, Springfield, MA
 - [April 2, 1973](https://dialadead.com/show/1973-04-02) — Boston Garden, Boston, MA
 - [May 13, 1973](https://dialadead.com/show/1973-05-13) — Des Moines State Fairgrounds, Des Moines, IA
-- [May 20, 1973](https://dialadead.com/show/1973-05-20) — Stadium, U.C Santa Barbara, Santa Barbara, CA
+- [May 20, 1973](https://dialadead.com/show/1973-05-20) — Harder Stadium, UC Santa Barbara, Santa Barbara, CA
 - [May 26, 1973](https://dialadead.com/show/1973-05-26) — Kezar Stadium, San Francisco, CA
 - [June 10, 1973](https://dialadead.com/show/1973-06-10) — Robert F. Kennedy Stadium, Washington, DC
 - [June 22, 1973](https://dialadead.com/show/1973-06-22) — P.N.E. Coliseum, Vancouver, BC, Canada

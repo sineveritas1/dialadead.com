@@ -18,11 +18,13 @@ The Grateful Dead played Cosmic Charlie on 42 nights that survive on tape, from 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 11:54[June 19, 1976](https://dialadead.com/show/1976-06-19) — Capitol Theatre, Passaic, NJ
-- 9:35[June 14, 1976](https://dialadead.com/show/1976-06-14) — Beacon Theatre, New York, NY
-- 9:08[June 23, 1976](https://dialadead.com/show/1976-06-23) — Tower Theatre, Upper Darby, PA
-- 8:43[September 25, 1976](https://dialadead.com/show/1976-09-25) — Capital Centre, Landover, MD
-- 8:39[April 5, 1969](https://dialadead.com/show/1969-04-05) — Avalon Ballroom, San Francisco, CA
+- 8:33[September 25, 1976](https://dialadead.com/show/1976-09-25) — Capital Centre, Landover, MD
+- 8:26[June 23, 1976](https://dialadead.com/show/1976-06-23) — Tower Theatre, Upper Darby, PA
+- 8:20[June 19, 1976](https://dialadead.com/show/1976-06-19) — Capitol Theatre, Passaic, NJ
+- 8:20[July 16, 1976](https://dialadead.com/show/1976-07-16) — Orpheum Theatre, San Francisco, CA
+- 7:58[July 14, 1970](https://dialadead.com/show/1970-07-14) — Euphoria Ballroom, San Rafael, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -41,7 +43,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1969 · 20 nights
 
-- [January 17, 1969](https://dialadead.com/show/1969-01-17) — Civic Auditorium, Santa Barbara, CA
+- [January 17, 1969](https://dialadead.com/show/1969-01-17) — Robertson Gym, UC Santa Barbara, Santa Barbara, CA
 - [January 25, 1969](https://dialadead.com/show/1969-01-25) — Avalon Ballroom, San Francisco, CA
 - [February 15, 1969](https://dialadead.com/show/1969-02-15) — Electric Factory, Philadelphia, PA
 - [February 27, 1969](https://dialadead.com/show/1969-02-27) — Fillmore West, San Francisco, CA

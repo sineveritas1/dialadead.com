@@ -18,11 +18,13 @@ The Grateful Dead played Beer Barrel Polka on 12 nights that survive on tape, fr
 
 ## LONGEST VERSIONS ON TAPE
 
-- 2:37[May 1, 1977](https://dialadead.com/show/1977-05-01) — The Palladium, New York, NY
-- 2:06[August 16, 1987](https://dialadead.com/show/1987-08-16) — Town Park, Telluride, CO
+- 2:07[May 1, 1977](https://dialadead.com/show/1977-05-01) — The Palladium, New York, NY
 - 2:02[June 14, 1994](https://dialadead.com/show/1994-06-14) — Memorial Stadium, Seattle, WA
-- 1:53[February 17, 1973](https://dialadead.com/show/1973-02-17) — St. Paul Auditorium, St. Paul, MN
 - 1:51[June 22, 1976](https://dialadead.com/show/1976-06-22) — Tower Theatre, Upper Darby, PA
+- 1:35[September 7, 1973](https://dialadead.com/show/1973-09-07) — Nassau Veterans Memorial Coliseum, Uniondale, NY
+- 1:32[August 16, 1987](https://dialadead.com/show/1987-08-16) — Town Park, Telluride, CO
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (12)
 

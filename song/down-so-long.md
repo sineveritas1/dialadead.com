@@ -18,8 +18,10 @@ The Grateful Dead played Down So Long on 2 nights that survive on tape, from Nov
 
 ## LONGEST VERSIONS ON TAPE
 
-- 3:56[December 1, 1966](https://dialadead.com/show/1966-12-01) — The Matrix, San Francisco, CA
-- 3:45[November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
+- 3:39[November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
+- 3:34[December 1, 1966](https://dialadead.com/show/1966-12-01) — The Matrix, San Francisco, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (2)
 

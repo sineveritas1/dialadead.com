@@ -18,9 +18,11 @@ The Grateful Dead played Rockin' Pneumonia on 4 nights that survive on tape, fro
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:27[May 24, 1972](https://dialadead.com/show/1972-05-24) — The Strand Lyceum, London, England
+- 5:18[May 24, 1972](https://dialadead.com/show/1972-05-24) — The Strand Lyceum, London, England
 - 4:50[September 3, 1972](https://dialadead.com/show/1972-09-03) — Folsom Field, University of Colorado, Boulder, CO
 - 4:21[May 23, 1972](https://dialadead.com/show/1972-05-23) — The Strand Lyceum, London, England
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (4)
 

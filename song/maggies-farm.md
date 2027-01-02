@@ -18,11 +18,13 @@ The Grateful Dead played Maggie's Farm on 42 nights that survive on tape, from J
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:58[May 10, 1991](https://dialadead.com/show/1991-05-10) — Shoreline Amphitheatre, Mountain View, CA
-- 9:30[June 20, 1991](https://dialadead.com/show/1991-06-20) — Pine Knob Music Theatre, Clarkston, MI
-- 9:20[June 7, 1991](https://dialadead.com/show/1991-06-07) — Deer Creek Music Center, Noblesville, IN
-- 9:13[June 14, 1991](https://dialadead.com/show/1991-06-14) — Robert F. Kennedy Stadium, Washington, DC
-- 9:12[September 8, 1991](https://dialadead.com/show/1991-09-08) — Madison Square Garden, New York, NY
+- 8:25[May 10, 1991](https://dialadead.com/show/1991-05-10) — Shoreline Amphitheatre, Mountain View, CA
+- 7:52[June 19, 1993](https://dialadead.com/show/1993-06-19) — Soldier Field, Chicago, IL
+- 7:47[June 7, 1991](https://dialadead.com/show/1991-06-07) — Deer Creek Music Center, Noblesville, IN
+- 7:37[March 20, 1992](https://dialadead.com/show/1992-03-20) — Copps Coliseum, Hamilton, Ontario, Canada
+- 7:32[June 20, 1991](https://dialadead.com/show/1991-06-20) — Pine Knob Music Theatre, Clarkston, MI
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -48,7 +50,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1990 · 6 nights
 
-- [October 17, 1990](https://dialadead.com/show/1990-10-17) — Gruga Halle, Essen, Germany
+- [October 17, 1990](https://dialadead.com/show/1990-10-17) — Grugahalle, Essen, Germany
 - [October 28, 1990](https://dialadead.com/show/1990-10-28) — The Zenith, Paris, France
 - [November 1, 1990](https://dialadead.com/show/1990-11-01) — Wembley Arena, London, England
 - [December 9, 1990](https://dialadead.com/show/1990-12-09) — Compton Terrace Amphitheatre, Tempe, AZ

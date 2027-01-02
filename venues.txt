@@ -72,7 +72,7 @@ Auditorium Theatre|Chicago, IL|^auditorium theatre, chicago|Auditorium Theatre
 Soldier Field|Chicago, IL|^soldier field|Soldier Field
 UIC Pavilion|Chicago, IL|^uic pavilion|Credit Union 1 Arena
 International Amphitheatre|Chicago, IL|^international amphi|International Amphitheatre
-Electric Theater (Kinetic Playground)|Chicago, IL|^electric theater, chicago|Kinetic Playground
+Kinetic Playground|Chicago, IL|^kinetic playground|Kinetic Playground
 Rosemont Horizon|Rosemont, IL|^rosemont horizon|Allstate Arena
 Alpine Valley Music Theatre|East Troy, WI|^alpine valley|Alpine Valley Music Theatre
 Dane County Coliseum|Madison, WI|^dane county|Alliant Energy Center
@@ -132,7 +132,7 @@ Swing Auditorium|San Bernardino, CA|^swing auditorium|Swing Auditorium
 Golden Hall|San Diego, CA|^golden hall|San Diego Concourse
 San Diego Sports Arena|San Diego, CA|^san diego (international )?sports arena|Pechanga Arena
 Marin Veterans Memorial Auditorium|San Rafael, CA|^marin .*veterans|Marin County Civic Center
-UC Santa Barbara Stadium|Santa Barbara, CA|(campus stadium|^stadium, u\.c santa)|Harder Stadium
+Harder Stadium, UC Santa Barbara|Santa Barbara, CA|^harder stadium|Harder Stadium
 Autzen Stadium|Eugene, OR|^autzen|Autzen Stadium
 McArthur Court|Eugene, OR|^ma?carthur court|McArthur Court
 Hult Center|Eugene, OR|hult center|Hult Center for the Performing Arts
@@ -154,7 +154,7 @@ Le Zénith|Paris, France|^the zenith|Zénith Paris
 Melkweg|Amsterdam, Netherlands|melk weg|Melkweg
 Concertgebouw|Amsterdam, Netherlands|^concertgebouw|Concertgebouw
 Tivoli Concert Hall|Copenhagen, Denmark|^tivoli|Tivoli Concert Hall
-Olympiahalle|Munich, Germany|^olympia halle|Olympiahalle
+Olympiahalle|Munich, Germany|^olympiahalle|Olympiahalle
 Grugahalle|Essen, Germany|^gruga|Grugahalle
 Sound and Light Theatre, Giza Pyramids|Giza, Egypt|gizah sound|Giza pyramid complex
 Copps Coliseum|Hamilton, Ontario|^copps|FirstOntario Centre

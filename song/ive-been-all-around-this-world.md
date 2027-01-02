@@ -18,11 +18,13 @@ The Grateful Dead played I've Been All Around This World on 23 nights that survi
 
 ## LONGEST VERSIONS ON TAPE
 
-- 6:26[December 31, 1980](https://dialadead.com/show/1980-12-31) — Oakland Auditorium Arena, Oakland, CA
-- 5:52[September 25, 1980](https://dialadead.com/show/1980-09-25) — Warfield Theatre, San Francisco, CA
 - 5:45[October 27, 1980](https://dialadead.com/show/1980-10-27) — Radio City Music Hall, New York, NY
-- 5:28[September 29, 1980](https://dialadead.com/show/1980-09-29) — Warfield Theatre, San Francisco, CA
-- 5:21[October 18, 1980](https://dialadead.com/show/1980-10-18) — Saenger Performing Arts Center, New Orleans, LA
+- 5:15[December 26, 1969](https://dialadead.com/show/1969-12-26) — McFarlin Auditorium, S.M.U., Dallas, TX
+- 5:02[December 31, 1980](https://dialadead.com/show/1980-12-31) — Oakland Auditorium Arena, Oakland, CA
+- 5:01[October 18, 1980](https://dialadead.com/show/1980-10-18) — Saenger Performing Arts Center, New Orleans, LA
+- 4:57[October 30, 1980](https://dialadead.com/show/1980-10-30) — Radio City Music Hall, New York, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

@@ -19,9 +19,11 @@ The Grateful Dead played I Just Want to Make Love to You on 4 nights that surviv
 ## LONGEST VERSIONS ON TAPE
 
 - 9:02[October 8, 1984](https://dialadead.com/show/1984-10-08) — The Centrum, Worcester, MA
-- 5:03[July 22, 1984](https://dialadead.com/show/1984-07-22) — Ventura County Fairgrounds, Ventura, CA
+- 5:01[July 22, 1984](https://dialadead.com/show/1984-07-22) — Ventura County Fairgrounds, Ventura, CA
 - 4:33[February 21, 1995](https://dialadead.com/show/1995-02-21) — Delta Center, Salt Lake City, UT
 - 3:26[November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (4)
 

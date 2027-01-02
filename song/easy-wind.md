@@ -19,10 +19,12 @@ The Grateful Dead played Easy Wind on 41 nights that survive on tape, from Augus
 ## LONGEST VERSIONS ON TAPE
 
 - 12:09[March 21, 1970](https://dialadead.com/show/1970-03-21) — Capitol Theatre, Port Chester, NY
-- 11:15[April 4, 1971](https://dialadead.com/show/1971-04-04) — Manhattan Center, New York, NY
-- 10:58[October 26, 1969](https://dialadead.com/show/1969-10-26) — Winterland Arena, San Francisco, CA
-- 10:50[August 23, 1969](https://dialadead.com/show/1969-08-23) — Pelletier Farm, St. Helens, OR
-- 10:33[January 30, 1970](https://dialadead.com/show/1970-01-30) — The Warehouse, New Orleans, LA
+- 10:44[August 23, 1969](https://dialadead.com/show/1969-08-23) — Pelletier Farm, St. Helens, OR
+- 10:16[January 30, 1970](https://dialadead.com/show/1970-01-30) — The Warehouse, New Orleans, LA
+- 10:09[October 26, 1969](https://dialadead.com/show/1969-10-26) — Winterland Arena, San Francisco, CA
+- 10:02[June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theatre, Port Chester, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -69,7 +71,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 7, 1970](https://dialadead.com/show/1970-05-07) — Dupont Gymnasium M.I.T., Cambridge, MA
 - [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
 - [June 5, 1970](https://dialadead.com/show/1970-06-05) — Fillmore West, San Francisco, CA
-- [June 13, 1970](https://dialadead.com/show/1970-06-13) — Red Vest, Oahu, HI
+- [June 13, 1970](https://dialadead.com/show/1970-06-13) — Honolulu Civic Auditorium, Honolulu, HI
 - [June 21, 1970](https://dialadead.com/show/1970-06-21) — Pauley Ballroom, U. of California, Berkeley, CA
 - [June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theatre, Port Chester, NY
 - [July 1, 1970](https://dialadead.com/show/1970-07-01) — Winnipeg Fairgrounds, Winnipeg, Manitoba, Canada

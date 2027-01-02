@@ -38,11 +38,13 @@ Story from [“Cassidy (song)” on Wikipedia](https://en.wikipedia.org/wiki/Cas
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:19[October 11, 1989](https://dialadead.com/show/1989-10-11) — Meadowlands Arena, East Rutherford, NJ
-- 8:56[June 25, 1993](https://dialadead.com/show/1993-06-25) — Robert F. Kennedy Stadium, Washington, DC
-- 8:42[April 19, 1987](https://dialadead.com/show/1987-04-19) — Irvine Meadows Amphitheatre, Irvine, CA
-- 8:33[September 10, 1991](https://dialadead.com/show/1991-09-10) — Madison Square Garden, New York, NY
-- 8:31[February 25, 1990](https://dialadead.com/show/1990-02-25) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 8:04[March 24, 1994](https://dialadead.com/show/1994-03-24) — Nassau Veterans Memorial Coliseum, Uniondale, NY
+- 8:00[April 4, 1994](https://dialadead.com/show/1994-04-04) — Orlando Arena, Orlando, FL
+- 7:56[October 31, 1980](https://dialadead.com/show/1980-10-31) — Radio City Music Hall, New York, NY
+- 7:55[November 21, 1978](https://dialadead.com/show/1978-11-21) — Rochester Community War Memorial Auditorium, Rochester, NY
+- 7:54[July 23, 1994](https://dialadead.com/show/1994-07-23) — Soldier Field, Chicago, IL
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -352,7 +354,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 20, 1988](https://dialadead.com/show/1988-06-20) — Alpine Valley Music Theatre, East Troy, WI
 - [June 25, 1988](https://dialadead.com/show/1988-06-25) — Buckeye Lake Music Center, Hebron, OH
 - [July 15, 1988](https://dialadead.com/show/1988-07-15) — Greek Theatre, University of California, Berkeley, CA
-- [July 29, 1988](https://dialadead.com/show/1988-07-29) — Laguna Seca Recreation Area, Monterey, CA
+- [July 29, 1988](https://dialadead.com/show/1988-07-29) — Laguna Seca Raceway, Monterey, CA
 - [September 6, 1988](https://dialadead.com/show/1988-09-06) — Capital Centre, Landover, MD
 - [September 12, 1988](https://dialadead.com/show/1988-09-12) — The Spectrum, Philadelphia, PA
 - [September 15, 1988](https://dialadead.com/show/1988-09-15) — Madison Square Garden, New York, NY
@@ -391,7 +393,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 8, 1990](https://dialadead.com/show/1990-09-08) — Richfield Coliseum, Richfield, OH
 - [September 14, 1990](https://dialadead.com/show/1990-09-14) — Madison Square Garden, New York, NY
 - [September 16, 1990](https://dialadead.com/show/1990-09-16) — Madison Square Garden, New York, NY
-- [October 17, 1990](https://dialadead.com/show/1990-10-17) — Gruga Halle, Essen, Germany
+- [October 17, 1990](https://dialadead.com/show/1990-10-17) — Grugahalle, Essen, Germany
 - [October 28, 1990](https://dialadead.com/show/1990-10-28) — The Zenith, Paris, France
 - [November 1, 1990](https://dialadead.com/show/1990-11-01) — Wembley Arena, London, England
 - [December 3, 1990](https://dialadead.com/show/1990-12-03) — Oakland-Alameda County Coliseum Arena, Oakland, CA
@@ -440,7 +442,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [February 25, 1994](https://dialadead.com/show/1994-02-25) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [March 24, 1994](https://dialadead.com/show/1994-03-24) — Nassau Veterans Memorial Coliseum, Uniondale, NY
-- [April 4, 1994](https://dialadead.com/show/1994-04-04) — Sports Arena, Orlando, FL
+- [April 4, 1994](https://dialadead.com/show/1994-04-04) — Orlando Arena, Orlando, FL
 - [June 8, 1994](https://dialadead.com/show/1994-06-08) — Cal Expo Amphitheatre, Sacramento, CA
 - [June 25, 1994](https://dialadead.com/show/1994-06-25) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - [July 23, 1994](https://dialadead.com/show/1994-07-23) — Soldier Field, Chicago, IL

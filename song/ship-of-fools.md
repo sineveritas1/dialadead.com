@@ -18,11 +18,13 @@ The Grateful Dead played Ship of Fools on 224 nights that survive on tape, from 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 13:27[December 5, 1979](https://dialadead.com/show/1979-12-05) — Uptown Theatre, Chicago, IL
-- 12:26[August 17, 1989](https://dialadead.com/show/1989-08-17) — Greek Theatre, University of California, Berkeley, CA
-- 11:57[May 15, 1977](https://dialadead.com/show/1977-05-15) — St. Louis Arena, St. Louis, MO
-- 11:17[January 11, 1979](https://dialadead.com/show/1979-01-11) — Nassau Veterans Memorial Coliseum, Uniondale, NY
-- 11:16[May 18, 1977](https://dialadead.com/show/1977-05-18) — Fox Theatre, Atlanta, GA
+- 11:09[January 11, 1979](https://dialadead.com/show/1979-01-11) — Nassau Veterans Memorial Coliseum, Uniondale, NY
+- 10:08[June 14, 1980](https://dialadead.com/show/1980-06-14) — Spokane Coliseum, Spokane, WA
+- 10:04[December 11, 1979](https://dialadead.com/show/1979-12-11) — Soldiers and Sailors Memorial Hall, Kansas City, KS
+- 10:00[November 24, 1979](https://dialadead.com/show/1979-11-24) — Golden Hall, San Diego Community Concourse, San Diego, CA
+- 10:00[December 5, 1979](https://dialadead.com/show/1979-12-05) — Uptown Theatre, Chicago, IL
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -48,10 +50,10 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 17, 1974](https://dialadead.com/show/1974-05-17) — P.N.E. Coliseum, Vancouver, BC, Canada
 - [May 19, 1974](https://dialadead.com/show/1974-05-19) — Portland Memorial Coliseum, Portland, OR
 - [May 21, 1974](https://dialadead.com/show/1974-05-21) — Edmundson Pavilion, U of Washington, Seattle, WA
-- [May 25, 1974](https://dialadead.com/show/1974-05-25) — Campus Stadium, UC Santa Barbara, Goleta, CA
+- [May 25, 1974](https://dialadead.com/show/1974-05-25) — Harder Stadium, UC Santa Barbara, Santa Barbara, CA
 - [June 8, 1974](https://dialadead.com/show/1974-06-08) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
 - [June 16, 1974](https://dialadead.com/show/1974-06-16) — Des Moines State Fair Grandstand, Des Moines, IA
-- [June 20, 1974](https://dialadead.com/show/1974-06-20) — Atlanta Municipal Auditorium, Atlanta, GA
+- [June 20, 1974](https://dialadead.com/show/1974-06-20) — The Omni, Atlanta, GA
 - [June 22, 1974](https://dialadead.com/show/1974-06-22) — Jai-Alai Fronton, Miami, FL
 - [June 23, 1974](https://dialadead.com/show/1974-06-23) — Jai-Alai Fronton, Miami, FL
 - [June 26, 1974](https://dialadead.com/show/1974-06-26) — Providence Civic Center, Providence, RI
@@ -59,7 +61,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 21, 1974](https://dialadead.com/show/1974-07-21) — Hollywood Bowl, Hollywood, CA
 - [July 25, 1974](https://dialadead.com/show/1974-07-25) — International Amphitheatre, Chicago, IL
 - [July 31, 1974](https://dialadead.com/show/1974-07-31) — Dillon Stadium, Hartford, CT
-- [August 4, 1974](https://dialadead.com/show/1974-08-04) — Philadelphia Civic Arena, Philadelphia, PA
+- [August 4, 1974](https://dialadead.com/show/1974-08-04) — Philadelphia Civic Center, Philadelphia, PA
 - [August 6, 1974](https://dialadead.com/show/1974-08-06) — Roosevelt Stadium, Jersey City, NJ
 - [September 9, 1974](https://dialadead.com/show/1974-09-09) — Alexandra Palace, London, England
 - [September 11, 1974](https://dialadead.com/show/1974-09-11) — Alexandra Palace, London, England
@@ -107,7 +109,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 9, 1978](https://dialadead.com/show/1978-05-09) — Onondaga County War Memorial, Syracuse, NY
 - [May 14, 1978](https://dialadead.com/show/1978-05-14) — Providence Civic Center, Providence, RI
 - [May 16, 1978](https://dialadead.com/show/1978-05-16) — Uptown Theatre, Chicago, IL
-- [June 4, 1978](https://dialadead.com/show/1978-06-04) — Campus Stadium - University Of California, Santa Barbara, CA
+- [June 4, 1978](https://dialadead.com/show/1978-06-04) — Harder Stadium, UC Santa Barbara, Santa Barbara, CA
 - [July 5, 1978](https://dialadead.com/show/1978-07-05) — Omaha Civic Auditorium, Omaha, NE
 - [July 8, 1978](https://dialadead.com/show/1978-07-08) — Red Rocks Amphitheatre, Morrison, CO
 - [August 31, 1978](https://dialadead.com/show/1978-08-31) — Red Rocks Amphitheatre, Morrison, CO
@@ -161,7 +163,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 9, 1981](https://dialadead.com/show/1981-03-09) — Madison Square Garden, New York, NY
 - [March 14, 1981](https://dialadead.com/show/1981-03-14) — Hartford Civic Center, Hartford, CT
 - [March 21, 1981](https://dialadead.com/show/1981-03-21) — Rainbow Theater, London, England
-- [March 28, 1981](https://dialadead.com/show/1981-03-28) — Gruga Halle, Essen, Germany
+- [March 28, 1981](https://dialadead.com/show/1981-03-28) — Grugahalle, Essen, Germany
 - [May 9, 1981](https://dialadead.com/show/1981-05-09) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [May 12, 1981](https://dialadead.com/show/1981-05-12) — New Haven Coliseum, New Haven, CT
 - [May 17, 1981](https://dialadead.com/show/1981-05-17) — Onondaga County War Memorial, Syracuse, NY
@@ -170,7 +172,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [August 14, 1981](https://dialadead.com/show/1981-08-14) — Seattle Center Coliseum, Seattle, WA
 - [August 30, 1981](https://dialadead.com/show/1981-08-30) — Compton Terrace Amphitheatre, Tempe, AZ
 - [September 30, 1981](https://dialadead.com/show/1981-09-30) — Playhouse Theater, Edinburgh, Scotland
-- [October 12, 1981](https://dialadead.com/show/1981-10-12) — Olympia Halle, Munich, Germany
+- [October 12, 1981](https://dialadead.com/show/1981-10-12) — Olympiahalle, Munich, Germany
 - [November 29, 1981](https://dialadead.com/show/1981-11-29) — Pittsburgh Civic Arena, Pittsburgh, PA
 - [December 28, 1981](https://dialadead.com/show/1981-12-28) — Oakland Auditorium Arena, Oakland, CA
 

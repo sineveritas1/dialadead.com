@@ -18,11 +18,13 @@ The Grateful Dead played He's Gone on 329 nights that survive on tape, from Apri
 
 ## LONGEST VERSIONS ON TAPE
 
-- 23:47*[February 9, 1979](https://dialadead.com/show/1979-02-09) — Soldiers and Sailors Memorial Hall, Kansas City, KS
+- 23:06*[February 9, 1979](https://dialadead.com/show/1979-02-09) — Soldiers and Sailors Memorial Hall, Kansas City, KS
 - 21:58*[November 29, 1981](https://dialadead.com/show/1981-11-29) — Pittsburgh Civic Arena, Pittsburgh, PA
 - 21:46*[November 4, 1979](https://dialadead.com/show/1979-11-04) — Providence Civic Center, Providence, RI
 - 21:13*[August 23, 1980](https://dialadead.com/show/1980-08-23) — Alpine Valley Music Theatre, East Troy, WI
-- 20:23*[September 4, 1979](https://dialadead.com/show/1979-09-04) — Madison Square Garden, New York, NY
+- 20:18*[September 4, 1979](https://dialadead.com/show/1979-09-04) — Madison Square Garden, New York, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 * Probably includes the jam that followed: the tape keeps both on one track.
 
@@ -82,7 +84,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 24, 1972](https://dialadead.com/show/1972-10-24) — Milwaukee Performing Arts Center, Milwaukee, WI
 - [October 28, 1972](https://dialadead.com/show/1972-10-28) — Cleveland Public Hall, Cleveland, OH
 - [November 12, 1972](https://dialadead.com/show/1972-11-12) — Soldiers and Sailors Memorial Hall, Kansas City, KS
-- [November 14, 1972](https://dialadead.com/show/1972-11-14) — Oklahoma City Music Hall, Oklahoma City, OK
+- [November 14, 1972](https://dialadead.com/show/1972-11-14) — Civic Center Music Hall, Oklahoma City, OK
 - [November 17, 1972](https://dialadead.com/show/1972-11-17) — Century II Convention Hall, Wichita, KS
 - [November 18, 1972](https://dialadead.com/show/1972-11-18) — Hofheinz Pavilion, Houston, TX
 - [November 22, 1972](https://dialadead.com/show/1972-11-22) — Austin Municipal Auditorium, Austin, TX
@@ -123,7 +125,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [February 23, 1974](https://dialadead.com/show/1974-02-23) — Winterland Arena, San Francisco, CA
 - [July 19, 1974](https://dialadead.com/show/1974-07-19) — Selland Arena, Fresno, CA
 - [July 29, 1974](https://dialadead.com/show/1974-07-29) — Capital Centre, Landover, MD
-- [August 5, 1974](https://dialadead.com/show/1974-08-05) — Philadelphia Civic Arena, Philadelphia, PA
+- [August 5, 1974](https://dialadead.com/show/1974-08-05) — Philadelphia Civic Center, Philadelphia, PA
 - [August 6, 1974](https://dialadead.com/show/1974-08-06) — Roosevelt Stadium, Jersey City, NJ
 - [September 18, 1974](https://dialadead.com/show/1974-09-18) — Parc des Expositions, Dijon, France
 - [October 17, 1974](https://dialadead.com/show/1974-10-17) — Winterland Arena, San Francisco, CA
@@ -209,7 +211,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 12, 1981](https://dialadead.com/show/1981-03-12) — Boston Garden, Boston, MA
 - [March 20, 1981](https://dialadead.com/show/1981-03-20) — Rainbow Theater, London, England
 - [March 24, 1981](https://dialadead.com/show/1981-03-24) — Rainbow Theater, London, England
-- [March 28, 1981](https://dialadead.com/show/1981-03-28) — Gruga Halle, Essen, Germany
+- [March 28, 1981](https://dialadead.com/show/1981-03-28) — Grugahalle, Essen, Germany
 - [May 1, 1981](https://dialadead.com/show/1981-05-01) — Hampton Coliseum, Hampton, VA
 - [May 6, 1981](https://dialadead.com/show/1981-05-06) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [May 12, 1981](https://dialadead.com/show/1981-05-12) — New Haven Coliseum, New Haven, CT
@@ -279,7 +281,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 31, 1985](https://dialadead.com/show/1985-03-31) — Cumberland County Civic Center, Portland, ME
 - [April 4, 1985](https://dialadead.com/show/1985-04-04) — Providence Civic Center, Providence, RI
 - [April 14, 1985](https://dialadead.com/show/1985-04-14) — Irvine Meadows Amphitheatre, Irvine, CA
-- [June 24, 1985](https://dialadead.com/show/1985-06-24) — River Bend Music Center, Cincinnati, OH
+- [June 24, 1985](https://dialadead.com/show/1985-06-24) — Riverbend Music Center, Cincinnati, OH
 - [June 30, 1985](https://dialadead.com/show/1985-06-30) — Merriweather Post Pavilion, Columbia, MD
 - [August 24, 1985](https://dialadead.com/show/1985-08-24) — Boreal Ridge Ski Resort, Donner Summit, CA
 - [September 6, 1985](https://dialadead.com/show/1985-09-06) — Red Rocks Amphitheatre, Morrison, CO
@@ -358,7 +360,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [August 28, 1990](https://dialadead.com/show/1990-08-28) — Club Front Studio, San Rafael, CA
 - [September 11, 1990](https://dialadead.com/show/1990-09-11) — The Spectrum, Philadelphia, PA
 - [September 16, 1990](https://dialadead.com/show/1990-09-16) — Madison Square Garden, New York, NY
-- [October 17, 1990](https://dialadead.com/show/1990-10-17) — Gruga Halle, Essen, Germany
+- [October 17, 1990](https://dialadead.com/show/1990-10-17) — Grugahalle, Essen, Germany
 - [October 24, 1990](https://dialadead.com/show/1990-10-24) — Sporthalle, Hamburg, Germany
 - [October 31, 1990](https://dialadead.com/show/1990-10-31) — Wembley Arena, London, England
 - [December 9, 1990](https://dialadead.com/show/1990-12-09) — Compton Terrace Amphitheatre, Tempe, AZ

@@ -18,8 +18,10 @@ The Grateful Dead played You See a Broken Heart on 2 nights that survive on tape
 
 ## LONGEST VERSIONS ON TAPE
 
-- 3:25[March 19, 1966](https://dialadead.com/show/1966-03-19) — Carthay Studios, Los Angeles, CA
+- 3:20[March 19, 1966](https://dialadead.com/show/1966-03-19) — Carthay Studios, Los Angeles, CA
 - 3:18[March 12, 1966](https://dialadead.com/show/1966-03-12) — Danish Center, Los Angeles, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (2)
 

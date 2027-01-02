@@ -21,8 +21,10 @@ The Grateful Dead played Terrapin Station on 303 nights that survive on tape, fr
 - 24:28*[June 23, 1993](https://dialadead.com/show/1993-06-23) — Deer Creek Music Center, Noblesville, IN
 - 23:19*[June 26, 1994](https://dialadead.com/show/1994-06-26) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - 22:49*[March 15, 1990](https://dialadead.com/show/1990-03-15) — Capital Centre, Landover, MD
-- 22:46*[December 6, 1989](https://dialadead.com/show/1989-12-06) — Oakland-Alameda County Coliseum Arena, Oakland, CA
-- 20:23*[February 21, 1991](https://dialadead.com/show/1991-02-21) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 22:27*[December 6, 1989](https://dialadead.com/show/1989-12-06) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 20:20*[February 21, 1991](https://dialadead.com/show/1991-02-21) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 * Probably includes the jam that followed: the tape keeps both on one track.
 
@@ -44,7 +46,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [February 17, 1977](https://dialadead.com/show/1977-02-17) — Sound City, Van Nuys, CA
 - [February 26, 1977](https://dialadead.com/show/1977-02-26) — Swing Auditorium, San Bernardino, CA
-- [February 27, 1977](https://dialadead.com/show/1977-02-27) — Robertson Gym, U.C.S.B., Santa Barbara, CA
+- [February 27, 1977](https://dialadead.com/show/1977-02-27) — Robertson Gym, UC Santa Barbara, Santa Barbara, CA
 - [March 18, 1977](https://dialadead.com/show/1977-03-18) — Winterland Arena, San Francisco, CA
 - [March 19, 1977](https://dialadead.com/show/1977-03-19) — Winterland Arena, San Francisco, CA
 - [March 20, 1977](https://dialadead.com/show/1977-03-20) — Winterland Arena, San Francisco, CA
@@ -271,7 +273,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 25, 1988](https://dialadead.com/show/1988-06-25) — Buckeye Lake Music Center, Hebron, OH
 - [July 2, 1988](https://dialadead.com/show/1988-07-02) — Oxford Plains Speedway, Oxford, ME
 - [July 16, 1988](https://dialadead.com/show/1988-07-16) — Greek Theatre, University of California, Berkeley, CA
-- [July 31, 1988](https://dialadead.com/show/1988-07-31) — Laguna Seca Recreation Area, Monterey, CA
+- [July 31, 1988](https://dialadead.com/show/1988-07-31) — Laguna Seca Raceway, Monterey, CA
 - [August 28, 1988](https://dialadead.com/show/1988-08-28) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [September 2, 1988](https://dialadead.com/show/1988-09-02) — Capital Centre, Landover, MD
 - [September 9, 1988](https://dialadead.com/show/1988-09-09) — The Spectrum, Philadelphia, PA
@@ -376,7 +378,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [February 26, 1994](https://dialadead.com/show/1994-02-26) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [March 24, 1994](https://dialadead.com/show/1994-03-24) — Nassau Veterans Memorial Coliseum, Uniondale, NY
-- [April 4, 1994](https://dialadead.com/show/1994-04-04) — Sports Arena, Orlando, FL
+- [April 4, 1994](https://dialadead.com/show/1994-04-04) — Orlando Arena, Orlando, FL
 - [April 7, 1994](https://dialadead.com/show/1994-04-07) — Miami Arena, Miami, FL
 - [June 13, 1994](https://dialadead.com/show/1994-06-13) — Memorial Stadium, Seattle, WA
 - [June 26, 1994](https://dialadead.com/show/1994-06-26) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV

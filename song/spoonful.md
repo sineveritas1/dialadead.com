@@ -22,7 +22,9 @@ The Grateful Dead played Spoonful on 51 nights that survive on tape, from Octobe
 - 7:38[March 13, 1985](https://dialadead.com/show/1985-03-13) — Berkeley Community Theatre, Berkeley, CA
 - 7:10[July 1, 1992](https://dialadead.com/show/1992-07-01) — Buckeye Lake Music Center, Hebron, OH
 - 6:55[October 31, 1991](https://dialadead.com/show/1991-10-31) — Oakland-Alameda County Coliseum Arena, Oakland, CA
-- 6:55[July 31, 1994](https://dialadead.com/show/1994-07-31) — The Palace, Auburn Hills, MI
+- 6:53[September 11, 1990](https://dialadead.com/show/1990-09-11) — The Spectrum, Philadelphia, PA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

@@ -17,6 +17,7 @@ __pycache__/
 
 # track lengths cache written by build_lengths.py
 .tracks_cache.json*
+.wave_cache.json*
 .shape_cache.json
 .tempo_cache.json
 .setlists_cache/

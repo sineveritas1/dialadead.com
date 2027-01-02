@@ -20,9 +20,11 @@ The Grateful Dead played Viola Lee Blues on 28 nights that survive on tape, from
 
 - 22:50[September 3, 1967](https://dialadead.com/show/1967-09-03) — Dance Hall, Rio Nido, CA
 - 21:07[March 3, 1968](https://dialadead.com/show/1968-03-03) — Haight Street, San Francisco, CA
-- 20:20[August 4, 1967](https://dialadead.com/show/1967-08-04) — O'Keefe Center, Toronto, Ontario, Canada
+- 20:18[August 4, 1967](https://dialadead.com/show/1967-08-04) — O'Keefe Center, Toronto, Ontario, Canada
 - 19:09[January 27, 1967](https://dialadead.com/show/1967-01-27) — Avalon Ballroom, San Francisco, CA
-- 18:54[July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York, NY
+- 18:53[July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -68,7 +70,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [April 6, 1969](https://dialadead.com/show/1969-04-06) — Avalon Ballroom, San Francisco, CA
 - [April 21, 1969](https://dialadead.com/show/1969-04-21) — The Ark, Boston, MA
-- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
+- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Kinetic Playground, Chicago, IL
 
 ### 1970 · 5 nights
 

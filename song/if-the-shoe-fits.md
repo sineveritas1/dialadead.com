@@ -18,11 +18,13 @@ The Grateful Dead played If the Shoe Fits on 17 nights that survive on tape, fro
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:37[March 24, 1995](https://dialadead.com/show/1995-03-24) — Charlotte Coliseum, Charlotte, NC
-- 7:23[October 2, 1994](https://dialadead.com/show/1994-10-02) — Boston Garden, Boston, MA
-- 7:19[October 6, 1994](https://dialadead.com/show/1994-10-06) — The Spectrum, Philadelphia, PA
-- 7:16[December 11, 1994](https://dialadead.com/show/1994-12-11) — Oakland-Alameda County Coliseum Arena, Oakland, CA
-- 6:53[July 24, 1994](https://dialadead.com/show/1994-07-24) — Soldier Field, Chicago, IL
+- 7:00[October 2, 1994](https://dialadead.com/show/1994-10-02) — Boston Garden, Boston, MA
+- 6:41[December 11, 1994](https://dialadead.com/show/1994-12-11) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 6:40[October 6, 1994](https://dialadead.com/show/1994-10-06) — The Spectrum, Philadelphia, PA
+- 6:33[September 16, 1994](https://dialadead.com/show/1994-09-16) — Shoreline Amphitheatre, Mountain View, CA
+- 6:32[August 3, 1994](https://dialadead.com/show/1994-08-03) — Giants Stadium, East Rutherford, NJ
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

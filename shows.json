@@ -21,9 +21,10 @@
   },
   "1966-01-29": {
     "id": "gd1966-01-29.sbd.bershaw.5411.shnf",
-    "venue": "363 6th Street",
+    "venue": "Sound City Recording Studios",
     "city": "San Francisco, CA",
-    "type": "sbd"
+    "type": "sbd",
+    "other": 1
   },
   "1966-02-05": {
     "id": "gd1966-02-05.136661.sbd.bruno.flac16",
@@ -40,9 +41,10 @@
   },
   "1966-02-25": {
     "id": "gd66-02-25.sbd.unknown.1593.sbefail.shnf",
-    "venue": "Ivar Theater",
+    "venue": "Empire Studios, Sunset Acid Test",
     "city": "Los Angeles, CA",
-    "type": "sbd"
+    "type": "sbd",
+    "aka": "Ivar Theater"
   },
   "1966-03-09": {
     "id": "gd1966-03-09.136654.practise.sbd.mr.dat48k.sirmick.flac16",
@@ -140,15 +142,17 @@
   },
   "1966-10-07": {
     "id": "gd66-10-07.sbd.unknown.14102.sbeok.shnf",
-    "venue": "Winterland Arena",
+    "venue": "Fillmore Auditorium",
     "city": "San Francisco, CA",
-    "type": "sbd"
+    "type": "sbd",
+    "aka": "Winterland Arena"
   },
   "1966-10-31": {
     "id": "gd1966-10-31.sbd.bershaw.5416.shnf",
-    "venue": "Winterland Arena",
+    "venue": "Acid Test film soundtrack",
     "city": "San Francisco, CA",
-    "type": "sbd"
+    "type": "sbd",
+    "other": 1
   },
   "1966-11-18": {
     "id": "gd1966-11-18.169871.sbd.flegel.ciaffa.miller.flac2444",
@@ -545,9 +549,10 @@
   },
   "1969-01-17": {
     "id": "gd69-01-17.sbd.miller.89798.sbeok.flac16",
-    "venue": "Civic Auditorium",
+    "venue": "Robertson Gym, UC Santa Barbara",
     "city": "Santa Barbara, CA",
-    "type": "sbd"
+    "type": "sbd",
+    "aka": "Civic Auditorium"
   },
   "1969-01-18": {
     "id": "gd1969-01-18.tv.ukmutt.33931.flac16",
@@ -770,15 +775,17 @@
   },
   "1969-04-25": {
     "id": "gd69-04-25.sbd.2596.sbeok.shnf",
-    "venue": "Electric Theater",
+    "venue": "Kinetic Playground",
     "city": "Chicago, IL",
-    "type": "sbd"
+    "type": "sbd",
+    "aka": "Electric Theater Chicago, IL"
   },
   "1969-04-26": {
     "id": "gd1969-04-26.sbd.gmb.96449.flac16",
-    "venue": "Electric Theater",
+    "venue": "Kinetic Playground",
     "city": "Chicago, IL",
-    "type": "sbd"
+    "type": "sbd",
+    "aka": "Electric Theater Chicago, IL"
   },
   "1969-04-27": {
     "id": "gd69-04-27.sbd.cotsman.5070.sbeok.shnf",
@@ -831,9 +838,10 @@
   },
   "1969-05-29": {
     "id": "gd69-05-29.sbd.jim.14018.sbeok.shnf",
-    "venue": "Robertson Gym, U.C.S.B.",
+    "venue": "Robertson Gym, UC Santa Barbara",
     "city": "Santa Barbara, CA",
-    "type": "sbd"
+    "type": "sbd",
+    "aka": "Robertson Gym, U.C.S.B. Santa Barbara, CA"
   },
   "1969-05-30": {
     "id": "gd1969-05-30.sbd.miller.87516.sbeok.flac16",
@@ -885,9 +893,10 @@
   },
   "1969-06-13": {
     "id": "gd69-06-13.sbd.barbella.7775.sbeok.shnf",
-    "venue": "Fresno Convention Center",
+    "venue": "Selland Arena",
     "city": "Fresno, CA",
-    "type": "sbd"
+    "type": "sbd",
+    "aka": "Fresno Convention Center Fresno, CA"
   },
   "1969-06-14": {
     "id": "gd69-06-14.sbd.skinner.5182.sbeok.shnf",
@@ -934,15 +943,17 @@
   },
   "1969-07-04": {
     "id": "gd69-07-04.sbd.sirmick.remaster.29294.shnf",
-    "venue": "Electric Theater",
+    "venue": "Kinetic Playground",
     "city": "Chicago, IL",
-    "type": "sbd"
+    "type": "sbd",
+    "aka": "Electric Theater Chicago, IL"
   },
   "1969-07-05": {
     "id": "gd69-07-05.sbd.cotsman.4282.sbefail.shnf",
-    "venue": "Electric Theater",
+    "venue": "Kinetic Playground",
     "city": "Chicago, IL",
-    "type": "sbd"
+    "type": "sbd",
+    "aka": "Electric Theater Chicago, IL"
   },
   "1969-07-07": {
     "id": "gd69-07-07.sbd.clugston.3116.sbeok.shnf",
@@ -1547,9 +1558,10 @@
   },
   "1970-06-13": {
     "id": "gd70-06-13.sbd.hanno.9079.sbefail.shnf",
-    "venue": "Red Vest",
-    "city": "Oahu, HI",
-    "type": "sbd"
+    "venue": "Honolulu Civic Auditorium",
+    "city": "Honolulu, HI",
+    "type": "sbd",
+    "aka": "Red Vest, Oahu"
   },
   "1970-06-21": {
     "id": "gd70-06-21.aud.hanno.6160.sbeok.shnf",
@@ -1603,9 +1615,10 @@
   },
   "1970-07-30": {
     "id": "gd70-07-30.sbd.cotsman.17077.sbeok.shnf",
-    "venue": "The Matrix",
-    "city": "San Francisco, CA",
-    "type": "sbd"
+    "venue": "Lion's Share",
+    "city": "San Anselmo, CA",
+    "type": "sbd",
+    "aka": "The Matrix, San Francisco"
   },
   "1970-08-05": {
     "id": "gd70-08-05.sbd.jupile.17271.sbeok.shnf",
@@ -2196,9 +2209,10 @@
   },
   "1971-10-29": {
     "id": "gd71-10-29.sbd.miller.24999.sbeok.shnf",
-    "venue": "Allan Theater",
+    "venue": "Allen Theatre",
     "city": "Cleveland, OH",
-    "type": "sbd"
+    "type": "sbd",
+    "aka": "Allan Theater Cleveland, OH"
   },
   "1971-10-30": {
     "id": "gd1971-10-30.sbd.130823.MrBill.flac16",
@@ -2475,9 +2489,10 @@
   },
   "1972-05-11": {
     "id": "gd72-05-11.sbd.samaritano.9357.sbeok.shnf",
-    "venue": "Rotterdam Civic Hall",
+    "venue": "De Doelen",
     "city": "Rotterdam, Netherlands",
-    "type": "sbd"
+    "type": "sbd",
+    "aka": "Rotterdam Civic Hall Rotterdam, Netherlands"
   },
   "1972-05-13": {
     "id": "gd72-05-13.sbd.ladner.3457.sbeok.shnf",
@@ -2776,7 +2791,7 @@
   },
   "1972-11-14": {
     "id": "gd72-11-14.sbd.miller.22024.sbeok.shnf",
-    "venue": "Oklahoma City Music Hall",
+    "venue": "Civic Center Music Hall",
     "city": "Oklahoma City, OK",
     "type": "sbd"
   },
@@ -2986,7 +3001,7 @@
   },
   "1973-05-20": {
     "id": "gd73-05-20.sbd-patched.schlissel.24495.sbeok.shnf",
-    "venue": "Stadium, U.C Santa Barbara",
+    "venue": "Harder Stadium, UC Santa Barbara",
     "city": "Santa Barbara, CA",
     "type": "sbd"
   },
@@ -3365,9 +3380,10 @@
   },
   "1974-05-25": {
     "id": "gd74-05-25.sbd.moog.2635.sbeok.shnf",
-    "venue": "Campus Stadium, UC Santa Barbara",
-    "city": "Goleta, CA",
-    "type": "sbd"
+    "venue": "Harder Stadium, UC Santa Barbara",
+    "city": "Santa Barbara, CA",
+    "type": "sbd",
+    "aka": "Campus Stadium, UC Santa Barbara Goleta, CA"
   },
   "1974-06-08": {
     "id": "gd1974-06-08.sbd.miller.97268.sbeok.flac16",
@@ -3389,9 +3405,10 @@
   },
   "1974-06-20": {
     "id": "gd74-06-20.sbd.clugston.2179.sbeok.shnf",
-    "venue": "Atlanta Municipal Auditorium",
+    "venue": "The Omni",
     "city": "Atlanta, GA",
-    "type": "sbd"
+    "type": "sbd",
+    "aka": "Atlanta Municipal Auditorium"
   },
   "1974-06-22": {
     "id": "gd74-06-22.sbd.obv.30972.flacf",
@@ -3462,15 +3479,17 @@
   },
   "1974-08-04": {
     "id": "gd74-08-04.sbd.sacks.1574.sbeok.shnf",
-    "venue": "Philadelphia Civic Arena",
+    "venue": "Philadelphia Civic Center",
     "city": "Philadelphia, PA",
-    "type": "sbd"
+    "type": "sbd",
+    "aka": "Philadelphia Civic Arena Philadelphia, PA"
   },
   "1974-08-05": {
     "id": "gd1974-08-05.131660.mtx.dusborne.flac16",
-    "venue": "Philadelphia Civic Arena",
+    "venue": "Philadelphia Civic Center",
     "city": "Philadelphia, PA",
-    "type": "sbd"
+    "type": "sbd",
+    "aka": "Philadelphia Civic Arena Philadelphia, PA"
   },
   "1974-08-06": {
     "id": "gd74-08-06.sbd.deadlists.1463.sbeok.shnf",
@@ -3498,9 +3517,10 @@
   },
   "1974-09-14": {
     "id": "gd74-09-14.sbd.miller.30653.sbeok.flacf",
-    "venue": "Olympia Halle",
+    "venue": "Olympiahalle",
     "city": "Munich, Germany",
-    "type": "sbd"
+    "type": "sbd",
+    "aka": "Olympia Halle Munich, Germany"
   },
   "1974-09-18": {
     "id": "gd74-09-18.sbd.miller.20732.sbeok.shnf",
@@ -3992,9 +4012,10 @@
   },
   "1977-02-27": {
     "id": "gd77-02-27.bertrando.vernon.10378.sbeok.shnf",
-    "venue": "Robertson Gym, U.C.S.B.",
+    "venue": "Robertson Gym, UC Santa Barbara",
     "city": "Santa Barbara, CA",
-    "type": "aud"
+    "type": "aud",
+    "aka": "Robertson Gym, U.C.S.B. Santa Barbara, CA"
   },
   "1977-03-01": {
     "id": "gd1977-03-01.150848.sbd.flac16",
@@ -4610,9 +4631,10 @@
   },
   "1978-06-04": {
     "id": "gd1978-06-04.sbd.cantor.miller.94407.sbeok.flac16",
-    "venue": "Campus Stadium - University Of California",
+    "venue": "Harder Stadium, UC Santa Barbara",
     "city": "Santa Barbara, CA",
-    "type": "sbd"
+    "type": "sbd",
+    "aka": "Campus Stadium - University Of California Santa Barbara, CA"
   },
   "1978-06-25": {
     "id": "gd78-06-25.sbd.cotsman.7048.sbefail.shnf",
@@ -5978,9 +6000,10 @@
   },
   "1981-03-28": {
     "id": "gd81-03-28.fm.hanno.3306.sbefail.shnf",
-    "venue": "Gruga Halle",
+    "venue": "Grugahalle",
     "city": "Essen, Germany",
-    "type": "sbd"
+    "type": "sbd",
+    "aka": "Gruga Halle Essen, Germany"
   },
   "1981-04-25": {
     "id": "gd1981-04-25.sbd.gems.103640.flac16",
@@ -6274,9 +6297,10 @@
   },
   "1981-10-12": {
     "id": "gd81-10-12.sbd.macdonald.7916.sbeok.shnf",
-    "venue": "Olympia Halle",
+    "venue": "Olympiahalle",
     "city": "Munich, Germany",
-    "type": "sbd"
+    "type": "sbd",
+    "aka": "Olympia Halle Munich, Germany"
   },
   "1981-10-13": {
     "id": "gd81-10-13.sbd.jim.13143.sbefail.shnf",
@@ -6824,9 +6848,10 @@
   },
   "1983-04-10": {
     "id": "gd83-04-10.sbd.harrell.16579.sbeok.shnf",
-    "venue": "Morgantown Civic Center",
+    "venue": "West Virginia University Coliseum",
     "city": "Morgantown, WV",
-    "type": "sbd"
+    "type": "sbd",
+    "aka": "Morgantown Civic Center"
   },
   "1983-04-12": {
     "id": "gd83-04-12.sbd.dodd.10075.sbeok.shnf",
@@ -7756,9 +7781,10 @@
   },
   "1985-06-24": {
     "id": "gd85-06-24.sbd.miller.25315.sbeok.shnf",
-    "venue": "River Bend Music Center",
+    "venue": "Riverbend Music Center",
     "city": "Cincinnati, OH",
-    "type": "sbd"
+    "type": "sbd",
+    "aka": "River Bend Music Center Cincinnati, OH"
   },
   "1985-06-25": {
     "id": "gd85-06-25.sbd.miller.18663.sbeok.shnf",
@@ -8460,9 +8486,10 @@
   },
   "1987-05-10": {
     "id": "gd87-05-10.sbd.schneiderman.2256.sbeok.shnf",
-    "venue": "Laguna Seca Recreation Area",
+    "venue": "Laguna Seca Raceway",
     "city": "Monterey, CA",
-    "type": "sbd"
+    "type": "sbd",
+    "aka": "Laguna Seca Recreation Area Monterey, CA"
   },
   "1987-06-01": {
     "id": "gd1987-06-01.147314.sbd.flac1648",
@@ -9084,21 +9111,24 @@
   },
   "1988-07-29": {
     "id": "gd88-07-29.sbd.hayum.5395.sbeok.shnf",
-    "venue": "Laguna Seca Recreation Area",
+    "venue": "Laguna Seca Raceway",
     "city": "Monterey, CA",
-    "type": "sbd"
+    "type": "sbd",
+    "aka": "Laguna Seca Recreation Area Monterey, CA"
   },
   "1988-07-30": {
     "id": "gd88-07-30.nak700-reutelhuber.miller.21092.sbeok.shnf",
-    "venue": "Laguna Seca Recreation Area",
+    "venue": "Laguna Seca Raceway",
     "city": "Monterey, CA",
-    "type": "aud"
+    "type": "aud",
+    "aka": "Laguna Seca Recreation Area Monterey, CA"
   },
   "1988-07-31": {
     "id": "gd88-07-31.sbd.dauria.1669.sbeok.shnf",
-    "venue": "Laguna Seca Recreation Area",
+    "venue": "Laguna Seca Raceway",
     "city": "Monterey, CA",
-    "type": "sbd"
+    "type": "sbd",
+    "aka": "Laguna Seca Recreation Area Monterey, CA"
   },
   "1988-08-26": {
     "id": "gd1988-08-26.143125.sbd.ultramatrix.block.blackwood.miller.clugston.flac1648",
@@ -10101,9 +10131,10 @@
   },
   "1990-10-17": {
     "id": "gd90-10-17.dsbd.wiley.11613.sbeok.shnf",
-    "venue": "Gruga Halle",
+    "venue": "Grugahalle",
     "city": "Essen, Germany",
-    "type": "sbd"
+    "type": "sbd",
+    "aka": "Gruga Halle Essen, Germany"
   },
   "1990-10-19": {
     "id": "gd90-10-19.dsbd-matrix.dieter.12892.sbeok.shnf",
@@ -11639,9 +11670,10 @@
   },
   "1994-04-04": {
     "id": "gd94-04-04.sbd.ladner.11502.sbeok.shnf",
-    "venue": "Sports Arena",
+    "venue": "Orlando Arena",
     "city": "Orlando, FL",
-    "type": "sbd"
+    "type": "sbd",
+    "aka": "Sports Arena Orlando, FL"
   },
   "1994-04-06": {
     "id": "gd94-04-06.schoeps.ladner.10311.sbeok.shnf",

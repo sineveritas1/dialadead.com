@@ -18,16 +18,18 @@ The Grateful Dead played A Voice from on High on 3 nights that survive on tape, 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 3:55[July 30, 1970](https://dialadead.com/show/1970-07-30) — The Matrix, San Francisco, CA
 - 3:02[August 5, 1970](https://dialadead.com/show/1970-08-05) — Golden Hall, San Diego Community Concourse, San Diego, CA
-- 2:46[July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York, NY
+- 2:54[July 30, 1970](https://dialadead.com/show/1970-07-30) — Lion's Share, San Anselmo, CA
+- 2:37[July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (3)
 
 ### 1970 · 3 nights
 
 - [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York, NY
-- [July 30, 1970](https://dialadead.com/show/1970-07-30) — The Matrix, San Francisco, CA
+- [July 30, 1970](https://dialadead.com/show/1970-07-30) — Lion's Share, San Anselmo, CA
 - [August 5, 1970](https://dialadead.com/show/1970-08-05) — Golden Hall, San Diego Community Concourse, San Diego, CA
 
 ## ASK YOUR AI

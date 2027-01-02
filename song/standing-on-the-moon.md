@@ -36,11 +36,13 @@ Story from [“Standing on the Moon” on Wikipedia](https://en.wikipedia.org/wi
 
 ## LONGEST VERSIONS ON TAPE
 
-- 12:22[July 17, 1994](https://dialadead.com/show/1994-07-17) — RFK Stadium, Washington, DC
-- 11:57[June 30, 1995](https://dialadead.com/show/1995-06-30) — Three Rivers Stadium, Pittsburgh, PA
 - 11:51[July 29, 1994](https://dialadead.com/show/1994-07-29) — Buckeye Lake Music Center, Hebron, OH
-- 11:38[April 6, 1994](https://dialadead.com/show/1994-04-06) — Miami Arena, Miami, FL
-- 10:39[December 6, 1989](https://dialadead.com/show/1989-12-06) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 11:37[July 17, 1994](https://dialadead.com/show/1994-07-17) — RFK Stadium, Washington, DC
+- 10:40[April 6, 1994](https://dialadead.com/show/1994-04-06) — Miami Arena, Miami, FL
+- 10:38[December 6, 1989](https://dialadead.com/show/1989-12-06) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 10:33[June 20, 1991](https://dialadead.com/show/1991-06-20) — Pine Knob Music Theatre, Clarkston, MI
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

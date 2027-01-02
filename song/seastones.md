@@ -18,11 +18,13 @@ The Grateful Dead played Seastones on 16 nights that survive on tape, from June 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 35:03[October 20, 1974](https://dialadead.com/show/1974-10-20) — Winterland Arena, San Francisco, CA
+- 29:29[October 20, 1974](https://dialadead.com/show/1974-10-20) — Winterland Arena, San Francisco, CA
 - 27:01*[September 11, 1974](https://dialadead.com/show/1974-09-11) — Alexandra Palace, London, England
-- 26:23[October 18, 1974](https://dialadead.com/show/1974-10-18) — Winterland Arena, San Francisco, CA
-- 24:32[June 28, 1974](https://dialadead.com/show/1974-06-28) — Boston Garden, Boston, MA
-- 23:54[October 16, 1974](https://dialadead.com/show/1974-10-16) — Winterland Arena, San Francisco, CA
+- 25:49[October 18, 1974](https://dialadead.com/show/1974-10-18) — Winterland Arena, San Francisco, CA
+- 24:23[June 28, 1974](https://dialadead.com/show/1974-06-28) — Boston Garden, Boston, MA
+- 23:16[October 16, 1974](https://dialadead.com/show/1974-10-16) — Winterland Arena, San Francisco, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 * Probably includes the jam that followed: the tape keeps both on one track.
 
@@ -45,10 +47,10 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 30, 1974](https://dialadead.com/show/1974-06-30) — Springfield Civic Center Arena, Springfield, MA
 - [July 19, 1974](https://dialadead.com/show/1974-07-19) — Selland Arena, Fresno, CA
 - [July 31, 1974](https://dialadead.com/show/1974-07-31) — Dillon Stadium, Hartford, CT
-- [August 4, 1974](https://dialadead.com/show/1974-08-04) — Philadelphia Civic Arena, Philadelphia, PA
+- [August 4, 1974](https://dialadead.com/show/1974-08-04) — Philadelphia Civic Center, Philadelphia, PA
 - [August 6, 1974](https://dialadead.com/show/1974-08-06) — Roosevelt Stadium, Jersey City, NJ
 - [September 11, 1974](https://dialadead.com/show/1974-09-11) — Alexandra Palace, London, England
-- [September 14, 1974](https://dialadead.com/show/1974-09-14) — Olympia Halle, Munich, Germany
+- [September 14, 1974](https://dialadead.com/show/1974-09-14) — Olympiahalle, Munich, Germany
 - [September 18, 1974](https://dialadead.com/show/1974-09-18) — Parc des Expositions, Dijon, France
 - [September 21, 1974](https://dialadead.com/show/1974-09-21) — Palais Des Sports, Paris, France
 - [October 16, 1974](https://dialadead.com/show/1974-10-16) — Winterland Arena, San Francisco, CA

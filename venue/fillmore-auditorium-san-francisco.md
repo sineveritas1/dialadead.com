@@ -4,7 +4,7 @@
 
 San Francisco, CA
 
-**13** nights on tape
+**14** nights on tape
 
 **[1966](https://dialadead.com/show/1966-01-08)** first on tape
 
@@ -29,23 +29,24 @@ For an indeterminate period from 1969 to 1970, the Fillmore Auditorium was opera
 ## PLAYED HERE MOST
 
 - [Cold Rain and Snow](https://dialadead.com/song/cold-rain-and-snow) 6
+- [Cream Puff War](https://dialadead.com/song/cream-puff-war) 5
 - [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 4
 - [I'm a King Bee](https://dialadead.com/song/im-a-king-bee) 4
 - [Next Time You See Me](https://dialadead.com/song/next-time-you-see-me) 4
-- [Cream Puff War](https://dialadead.com/song/cream-puff-war) 4
+- [Stealin'](https://dialadead.com/song/stealin) 4
 - [Good Lovin'](https://dialadead.com/song/good-lovin) 4
 - [It's All Over Now, Baby Blue](https://dialadead.com/song/its-all-over-now-baby-blue) 4
-- [Dancing in the Street](https://dialadead.com/song/dancing-in-the-street) 4
 
-## EVERY NIGHT (13)
+## EVERY NIGHT (14)
 
-### 1966 · 7 nights
+### 1966 · 8 nights
 
 - [January 8, 1966](https://dialadead.com/show/1966-01-08)
 - [July 1, 1966](https://dialadead.com/show/1966-07-01)
 - [July 3, 1966](https://dialadead.com/show/1966-07-03)
 - [July 16, 1966](https://dialadead.com/show/1966-07-16)
 - [July 17, 1966](https://dialadead.com/show/1966-07-17)
+- [October 7, 1966](https://dialadead.com/show/1966-10-07)
 - [November 18, 1966](https://dialadead.com/show/1966-11-18)
 - [November 19, 1966](https://dialadead.com/show/1966-11-19)
 

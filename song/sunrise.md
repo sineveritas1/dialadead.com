@@ -18,11 +18,13 @@ The Grateful Dead played Sunrise on 29 nights that survive on tape, from May 10,
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:43[October 28, 1977](https://dialadead.com/show/1977-10-28) — Soldiers and Sailors Memorial Hall, Kansas City, KS
-- 5:26[October 2, 1977](https://dialadead.com/show/1977-10-02) — Paramount Theatre, Portland, OR
-- 4:31[November 4, 1977](https://dialadead.com/show/1977-11-04) — Cotterrell Gym, Colgate U, Hamilton, NY
-- 4:26[November 6, 1977](https://dialadead.com/show/1977-11-06) — Broome County Arena, Binghamton, NY
-- 4:25[November 2, 1977](https://dialadead.com/show/1977-11-02) — Field House, Seneca College, Toronto, Ontario, Canada
+- 4:06[May 1, 1977](https://dialadead.com/show/1977-05-01) — The Palladium, New York, NY
+- 3:48[October 15, 1977](https://dialadead.com/show/1977-10-15) — Moody Coliseum, S.M.U, Dallas, TX
+- 3:48[January 10, 1978](https://dialadead.com/show/1978-01-10) — Shrine Auditorium, Los Angeles, CA
+- 3:47[June 9, 1977](https://dialadead.com/show/1977-06-09) — Winterland Arena, San Francisco, CA
+- 3:41[June 8, 1977](https://dialadead.com/show/1977-06-08) — Winterland Arena, San Francisco, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

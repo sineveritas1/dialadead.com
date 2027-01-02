@@ -18,15 +18,17 @@ The Grateful Dead played You Don't Love Me on 3 nights that survive on tape, fro
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:42[February 25, 1966](https://dialadead.com/show/1966-02-25) — Ivar Theater, Los Angeles, CA
-- 4:42[December 1, 1966](https://dialadead.com/show/1966-12-01) — The Matrix, San Francisco, CA
+- 5:42[February 25, 1966](https://dialadead.com/show/1966-02-25) — Empire Studios, Sunset Acid Test, Los Angeles, CA
 - 4:41[November 13, 1970](https://dialadead.com/show/1970-11-13) — 46th Street Rock Palace, Brooklyn, NY
+- 4:16[December 1, 1966](https://dialadead.com/show/1966-12-01) — The Matrix, San Francisco, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (3)
 
 ### 1966 · 2 nights
 
-- [February 25, 1966](https://dialadead.com/show/1966-02-25) — Ivar Theater, Los Angeles, CA
+- [February 25, 1966](https://dialadead.com/show/1966-02-25) — Empire Studios, Sunset Acid Test, Los Angeles, CA
 - [December 1, 1966](https://dialadead.com/show/1966-12-01) — The Matrix, San Francisco, CA
 
 ### 1970 · 1 night

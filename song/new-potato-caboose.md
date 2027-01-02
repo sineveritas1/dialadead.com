@@ -18,11 +18,13 @@ The Grateful Dead played New Potato Caboose on 22 nights that survive on tape, f
 
 ## LONGEST VERSIONS ON TAPE
 
-- 14:39[December 7, 1968](https://dialadead.com/show/1968-12-07) — Bellarmine College, Louisville, KY
-- 13:44[January 24, 1969](https://dialadead.com/show/1969-01-24) — Avalon Ballroom, San Francisco, CA
-- 13:32[June 8, 1969](https://dialadead.com/show/1969-06-08) — Fillmore West, San Francisco, CA
-- 13:15[August 22, 1968](https://dialadead.com/show/1968-08-22) — Fillmore West, San Francisco, CA
-- 11:42[March 1, 1969](https://dialadead.com/show/1969-03-01) — Fillmore West, San Francisco, CA
+- 14:04[December 7, 1968](https://dialadead.com/show/1968-12-07) — Bellarmine College, Louisville, KY
+- 13:19[June 8, 1969](https://dialadead.com/show/1969-06-08) — Fillmore West, San Francisco, CA
+- 12:47[January 24, 1969](https://dialadead.com/show/1969-01-24) — Avalon Ballroom, San Francisco, CA
+- 12:25[August 22, 1968](https://dialadead.com/show/1968-08-22) — Fillmore West, San Francisco, CA
+- 11:29[November 22, 1968](https://dialadead.com/show/1968-11-22) — Columbus Veterans Hall, Columbus, OH
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

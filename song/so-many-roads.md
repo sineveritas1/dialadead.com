@@ -38,11 +38,13 @@ Story from [“So Many Roads (song)” on Wikipedia](https://en.wikipedia.org/wi
 
 ## LONGEST VERSIONS ON TAPE
 
-- 12:36[June 22, 1995](https://dialadead.com/show/1995-06-22) — Knickerbocker Arena, Albany, NY
-- 11:49[July 9, 1995](https://dialadead.com/show/1995-07-09) — Soldier Field, Chicago, IL
-- 10:28[December 8, 1994](https://dialadead.com/show/1994-12-08) — Oakland-Alameda County Coliseum Arena, Oakland, CA
-- 10:15[May 21, 1995](https://dialadead.com/show/1995-05-21) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
-- 10:07[August 4, 1994](https://dialadead.com/show/1994-08-04) — Giants Stadium, East Rutherford, NJ
+- 11:49[June 22, 1995](https://dialadead.com/show/1995-06-22) — Knickerbocker Arena, Albany, NY
+- 11:47[July 9, 1995](https://dialadead.com/show/1995-07-09) — Soldier Field, Chicago, IL
+- 9:21[September 18, 1994](https://dialadead.com/show/1994-09-18) — Shoreline Amphitheatre, Mountain View, CA
+- 9:08[August 4, 1994](https://dialadead.com/show/1994-08-04) — Giants Stadium, East Rutherford, NJ
+- 8:50[July 17, 1994](https://dialadead.com/show/1994-07-17) — RFK Stadium, Washington, DC
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

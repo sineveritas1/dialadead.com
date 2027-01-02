@@ -19,10 +19,12 @@ The Grateful Dead played Heaven Help the Fool on 17 nights that survive on tape,
 ## LONGEST VERSIONS ON TAPE
 
 - 8:14[October 31, 1980](https://dialadead.com/show/1980-10-31) — Radio City Music Hall, New York, NY
-- 7:51[October 18, 1980](https://dialadead.com/show/1980-10-18) — Saenger Performing Arts Center, New Orleans, LA
 - 7:40[October 27, 1980](https://dialadead.com/show/1980-10-27) — Radio City Music Hall, New York, NY
-- 7:27[October 7, 1980](https://dialadead.com/show/1980-10-07) — Warfield Theatre, San Francisco, CA
-- 7:11[October 14, 1980](https://dialadead.com/show/1980-10-14) — Warfield Theatre, San Francisco, CA
+- 6:39[October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
+- 6:30[October 30, 1980](https://dialadead.com/show/1980-10-30) — Radio City Music Hall, New York, NY
+- 6:28[October 3, 1980](https://dialadead.com/show/1980-10-03) — Warfield Theatre, San Francisco, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

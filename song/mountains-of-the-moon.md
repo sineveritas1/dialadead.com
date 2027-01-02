@@ -19,10 +19,12 @@ The Grateful Dead played Mountains of the Moon on 13 nights that survive on tape
 ## LONGEST VERSIONS ON TAPE
 
 - 6:55[April 22, 1969](https://dialadead.com/show/1969-04-22) — The Ark, Boston, MA
-- 6:48[April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
+- 6:48[April 26, 1969](https://dialadead.com/show/1969-04-26) — Kinetic Playground, Chicago, IL
 - 6:10[April 5, 1969](https://dialadead.com/show/1969-04-05) — Avalon Ballroom, San Francisco, CA
 - 6:04[December 20, 1968](https://dialadead.com/show/1968-12-20) — Shrine Exhibition Hall, Los Angeles, CA
-- 5:35[June 7, 1969](https://dialadead.com/show/1969-06-07) — Fillmore West, San Francisco, CA
+- 5:30[June 7, 1969](https://dialadead.com/show/1969-06-07) — Fillmore West, San Francisco, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -48,7 +50,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 5, 1969](https://dialadead.com/show/1969-04-05) — Avalon Ballroom, San Francisco, CA
 - [April 20, 1969](https://dialadead.com/show/1969-04-20) — Clark University, Worcester, MA
 - [April 22, 1969](https://dialadead.com/show/1969-04-22) — The Ark, Boston, MA
-- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
+- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Kinetic Playground, Chicago, IL
 - [June 7, 1969](https://dialadead.com/show/1969-06-07) — Fillmore West, San Francisco, CA
 - [June 20, 1969](https://dialadead.com/show/1969-06-20) — Pacific Recording Studios, San Mateo, CA
 - [July 12, 1969](https://dialadead.com/show/1969-07-12) — NY State Pavilion, Flushing Meadows Park, Queens, NY

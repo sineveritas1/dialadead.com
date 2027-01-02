@@ -36,11 +36,13 @@ Story from [“Bertha (song)” on Wikipedia](https://en.wikipedia.org/wiki/Bert
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:45[April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York, NY
-- 9:58[August 5, 1971](https://dialadead.com/show/1971-08-05) — Hollywood Palladium, Hollywood, CA
-- 9:32[May 5, 1977](https://dialadead.com/show/1977-05-05) — Veterans Memorial Coliseum, New Haven, CT
-- 9:28[April 6, 1971](https://dialadead.com/show/1971-04-06) — Manhattan Center, New York, NY
-- 9:22[October 19, 1994](https://dialadead.com/show/1994-10-19) — Madison Square Garden, New York, NY
+- 8:28[August 5, 1971](https://dialadead.com/show/1971-08-05) — Hollywood Palladium, Hollywood, CA
+- 8:27[October 19, 1994](https://dialadead.com/show/1994-10-19) — Madison Square Garden, New York, NY
+- 8:26[September 3, 1977](https://dialadead.com/show/1977-09-03) — Raceway Park, Englishtown, NJ
+- 8:13[September 13, 1983](https://dialadead.com/show/1983-09-13) — Manor Downs, Austin, TX
+- 8:06[September 28, 1994](https://dialadead.com/show/1994-09-28) — Boston Garden, Boston, MA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -148,7 +150,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 27, 1972](https://dialadead.com/show/1972-10-27) — Veterans' Memorial Hall, Columbus, OH
 - [October 30, 1972](https://dialadead.com/show/1972-10-30) — Ford Auditorium, Detroit, MI
 - [November 12, 1972](https://dialadead.com/show/1972-11-12) — Soldiers and Sailors Memorial Hall, Kansas City, KS
-- [November 14, 1972](https://dialadead.com/show/1972-11-14) — Oklahoma City Music Hall, Oklahoma City, OK
+- [November 14, 1972](https://dialadead.com/show/1972-11-14) — Civic Center Music Hall, Oklahoma City, OK
 - [November 15, 1972](https://dialadead.com/show/1972-11-15) — Civic Center Music Hall, Oklahoma City, OK
 - [November 18, 1972](https://dialadead.com/show/1972-11-18) — Hofheinz Pavilion, Houston, TX
 - [November 19, 1972](https://dialadead.com/show/1972-11-19) — Hofheinz Pavilion, Houston, TX
@@ -163,7 +165,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 24, 1973](https://dialadead.com/show/1973-03-24) — The Spectrum, Philadelphia, PA
 - [March 31, 1973](https://dialadead.com/show/1973-03-31) — Buffalo Memorial Auditorium, Buffalo, NY
 - [May 13, 1973](https://dialadead.com/show/1973-05-13) — Des Moines State Fairgrounds, Des Moines, IA
-- [May 20, 1973](https://dialadead.com/show/1973-05-20) — Stadium, U.C Santa Barbara, Santa Barbara, CA
+- [May 20, 1973](https://dialadead.com/show/1973-05-20) — Harder Stadium, UC Santa Barbara, Santa Barbara, CA
 - [May 26, 1973](https://dialadead.com/show/1973-05-26) — Kezar Stadium, San Francisco, CA
 - [June 22, 1973](https://dialadead.com/show/1973-06-22) — P.N.E. Coliseum, Vancouver, BC, Canada
 - [June 24, 1973](https://dialadead.com/show/1973-06-24) — Portland Memorial Coliseum, Portland, OR
@@ -197,10 +199,10 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 19, 1974](https://dialadead.com/show/1974-07-19) — Selland Arena, Fresno, CA
 - [July 27, 1974](https://dialadead.com/show/1974-07-27) — Roanoke Civic Center, Roanoke, VA
 - [July 31, 1974](https://dialadead.com/show/1974-07-31) — Dillon Stadium, Hartford, CT
-- [August 4, 1974](https://dialadead.com/show/1974-08-04) — Philadelphia Civic Arena, Philadelphia, PA
+- [August 4, 1974](https://dialadead.com/show/1974-08-04) — Philadelphia Civic Center, Philadelphia, PA
 - [August 6, 1974](https://dialadead.com/show/1974-08-06) — Roosevelt Stadium, Jersey City, NJ
 - [September 9, 1974](https://dialadead.com/show/1974-09-09) — Alexandra Palace, London, England
-- [September 14, 1974](https://dialadead.com/show/1974-09-14) — Olympia Halle, Munich, Germany
+- [September 14, 1974](https://dialadead.com/show/1974-09-14) — Olympiahalle, Munich, Germany
 - [September 21, 1974](https://dialadead.com/show/1974-09-21) — Palais Des Sports, Paris, France
 - [October 16, 1974](https://dialadead.com/show/1974-10-16) — Winterland Arena, San Francisco, CA
 - [October 18, 1974](https://dialadead.com/show/1974-10-18) — Winterland Arena, San Francisco, CA
@@ -261,7 +263,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 5, 1978](https://dialadead.com/show/1978-05-05) — Thompson Arena, Dartmouth College, Hanover, NH
 - [May 10, 1978](https://dialadead.com/show/1978-05-10) — Veterans Memorial Coliseum, New Haven, CT
 - [May 13, 1978](https://dialadead.com/show/1978-05-13) — The Spectrum, Philadelphia, PA
-- [June 4, 1978](https://dialadead.com/show/1978-06-04) — Campus Stadium - University Of California, Santa Barbara, CA
+- [June 4, 1978](https://dialadead.com/show/1978-06-04) — Harder Stadium, UC Santa Barbara, Santa Barbara, CA
 - [July 1, 1978](https://dialadead.com/show/1978-07-01) — Arrowhead Stadium, Kansas City, MO
 - [July 8, 1978](https://dialadead.com/show/1978-07-08) — Red Rocks Amphitheatre, Morrison, CO
 - [September 16, 1978](https://dialadead.com/show/1978-09-16) — Gizah Sound and Light Theater, Cairo, Egypt
@@ -327,7 +329,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 26, 1981](https://dialadead.com/show/1981-09-26) — Buffalo Memorial Auditorium, Buffalo, NY
 - [October 2, 1981](https://dialadead.com/show/1981-10-02) — Rainbow Theater, London, England
 - [October 10, 1981](https://dialadead.com/show/1981-10-10) — StadtHalle, Bremen, Germany
-- [October 12, 1981](https://dialadead.com/show/1981-10-12) — Olympia Halle, Munich, Germany
+- [October 12, 1981](https://dialadead.com/show/1981-10-12) — Olympiahalle, Munich, Germany
 - [December 2, 1981](https://dialadead.com/show/1981-12-02) — Assembly Hall, University of Illinois, Champaign, IL
 - [December 3, 1981](https://dialadead.com/show/1981-12-03) — Dane County Coliseum, Madison, WI
 - [December 7, 1981](https://dialadead.com/show/1981-12-07) — Des Moines Civic Center, Des Moines, IA

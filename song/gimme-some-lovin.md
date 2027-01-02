@@ -18,11 +18,13 @@ The Grateful Dead played Gimme Some Lovin' on 87 nights that survive on tape, fr
 
 ## LONGEST VERSIONS ON TAPE
 
-- 8:07[February 12, 1989](https://dialadead.com/show/1989-02-12) — Great Western LA Forum, Inglewood, CA
-- 7:16[September 22, 1987](https://dialadead.com/show/1987-09-22) — The Spectrum, Philadelphia, PA
-- 6:48[June 10, 1990](https://dialadead.com/show/1990-06-10) — Cal Expo Amphitheatre, Sacramento, CA
+- 8:03[February 12, 1989](https://dialadead.com/show/1989-02-12) — Great Western LA Forum, Inglewood, CA
+- 6:32[June 10, 1990](https://dialadead.com/show/1990-06-10) — Cal Expo Amphitheatre, Sacramento, CA
+- 6:10[September 22, 1987](https://dialadead.com/show/1987-09-22) — The Spectrum, Philadelphia, PA
 - 6:07[March 28, 1989](https://dialadead.com/show/1989-03-28) — The Omni, Atlanta, GA
 - 6:02[July 22, 1990](https://dialadead.com/show/1990-07-22) — World Music Theater, Tinley Park, IL
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -109,7 +111,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 23, 1988](https://dialadead.com/show/1988-06-23) — Alpine Valley Music Theatre, East Troy, WI
 - [July 2, 1988](https://dialadead.com/show/1988-07-02) — Oxford Plains Speedway, Oxford, ME
 - [July 15, 1988](https://dialadead.com/show/1988-07-15) — Greek Theatre, University of California, Berkeley, CA
-- [July 29, 1988](https://dialadead.com/show/1988-07-29) — Laguna Seca Recreation Area, Monterey, CA
+- [July 29, 1988](https://dialadead.com/show/1988-07-29) — Laguna Seca Raceway, Monterey, CA
 - [September 5, 1988](https://dialadead.com/show/1988-09-05) — Capital Centre, Landover, MD
 - [September 14, 1988](https://dialadead.com/show/1988-09-14) — Madison Square Garden, New York, NY
 - [October 2, 1988](https://dialadead.com/show/1988-10-02) — Shoreline Amphitheatre, Mountain View, CA

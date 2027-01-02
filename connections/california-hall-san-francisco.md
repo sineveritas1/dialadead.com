@@ -8,7 +8,7 @@ In the mid-1960s and 1970s, it was a popular concert hall; performers that playe
 
 ## NIGHTS IN THIS STORY
 
-- [October 31, 1966](https://dialadead.com/show/1966-10-31) — Winterland Arena, San Francisco, CA
+- [October 31, 1966](https://dialadead.com/show/1966-10-31) — Acid Test film soundtrack, San Francisco, CA
 
 ## WHERE THE DEAD COME IN
 

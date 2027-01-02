@@ -21,6 +21,8 @@ The Grateful Dead played La Bamba on 5 nights that survive on tape, from Novembe
 - 1:27[September 18, 1987](https://dialadead.com/show/1987-09-18) — Madison Square Garden, New York, NY
 - 1:11[November 11, 1970](https://dialadead.com/show/1970-11-11) — 46th Street Rock Palace, Brooklyn, NY
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (5)
 
 ### 1970 · 1 night

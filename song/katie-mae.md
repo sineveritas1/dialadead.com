@@ -18,11 +18,13 @@ The Grateful Dead played Katie Mae on 10 nights that survive on tape, from Janua
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:03[January 31, 1970](https://dialadead.com/show/1970-01-31) — The Warehouse, New Orleans, LA
 - 6:51[March 21, 1970](https://dialadead.com/show/1970-03-21) — Capitol Theatre, Port Chester, NY
-- 6:45[February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
-- 5:32[May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
-- 5:26[February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York, NY
+- 6:15[February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
+- 6:13[January 31, 1970](https://dialadead.com/show/1970-01-31) — The Warehouse, New Orleans, LA
+- 4:32[March 20, 1970](https://dialadead.com/show/1970-03-20) — Capitol Theatre, Port Chester, NY
+- 4:25[February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (10)
 

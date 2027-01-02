@@ -23,6 +23,8 @@ The Grateful Dead played Stronger Than Dirt on 7 nights that survive on tape, fr
 - 6:25[September 28, 1975](https://dialadead.com/show/1975-09-28) — Lindley Meadows, Golden Gate Park, San Francisco, CA
 - 6:05[June 17, 1975](https://dialadead.com/show/1975-06-17) — Winterland Arena, San Francisco, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (7)
 
 ### 1975 · 6 nights

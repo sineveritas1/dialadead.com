@@ -18,17 +18,19 @@ The Grateful Dead played Stealin' on 11 nights that survive on tape, from Februa
 
 ## LONGEST VERSIONS ON TAPE
 
-- 3:57[July 17, 1966](https://dialadead.com/show/1966-07-17) — Fillmore Auditorium, San Francisco, CA
-- 3:38[July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
-- 3:11[July 1, 1966](https://dialadead.com/show/1966-07-01) — Fillmore Auditorium, San Francisco, CA
-- 3:03[February 25, 1966](https://dialadead.com/show/1966-02-25) — Ivar Theater, Los Angeles, CA
-- 3:03[July 29, 1966](https://dialadead.com/show/1966-07-29) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
+- 3:09[July 1, 1966](https://dialadead.com/show/1966-07-01) — Fillmore Auditorium, San Francisco, CA
+- 3:08[July 17, 1966](https://dialadead.com/show/1966-07-17) — Fillmore Auditorium, San Francisco, CA
+- 3:05[July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
+- 3:03[February 25, 1966](https://dialadead.com/show/1966-02-25) — Empire Studios, Sunset Acid Test, Los Angeles, CA
+- 3:02[July 29, 1966](https://dialadead.com/show/1966-07-29) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (11)
 
 ### 1966 · 11 nights
 
-- [February 25, 1966](https://dialadead.com/show/1966-02-25) — Ivar Theater, Los Angeles, CA
+- [February 25, 1966](https://dialadead.com/show/1966-02-25) — Empire Studios, Sunset Acid Test, Los Angeles, CA
 - [March 25, 1966](https://dialadead.com/show/1966-03-25) — Trouper's Hall, Los Angeles, CA
 - [July 1, 1966](https://dialadead.com/show/1966-07-01) — Fillmore Auditorium, San Francisco, CA
 - [July 3, 1966](https://dialadead.com/show/1966-07-03) — Fillmore Auditorium, San Francisco, CA
@@ -36,7 +38,7 @@ The Grateful Dead played Stealin' on 11 nights that survive on tape, from Februa
 - [July 29, 1966](https://dialadead.com/show/1966-07-29) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
 - [July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
 - [September 16, 1966](https://dialadead.com/show/1966-09-16) — Avalon Ballroom, San Francisco, CA
-- [October 7, 1966](https://dialadead.com/show/1966-10-07) — Winterland Arena, San Francisco, CA
+- [October 7, 1966](https://dialadead.com/show/1966-10-07) — Fillmore Auditorium, San Francisco, CA
 - [November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
 - [December 5, 1966](https://dialadead.com/show/1966-12-05) — Studio session, San Francisco, CA
 

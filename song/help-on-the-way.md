@@ -19,10 +19,12 @@ The Grateful Dead played Help on the Way on 112 nights that survive on tape, fro
 ## LONGEST VERSIONS ON TAPE
 
 - 7:28[August 4, 1976](https://dialadead.com/show/1976-08-04) — Roosevelt Stadium, Jersey City, NJ
-- 7:12[April 4, 1994](https://dialadead.com/show/1994-04-04) — Sports Arena, Orlando, FL
-- 6:52[April 29, 1977](https://dialadead.com/show/1977-04-29) — The Palladium, New York, NY
-- 6:05[June 24, 1991](https://dialadead.com/show/1991-06-24) — Sandstone Amphitheatre, Bonner Springs, KS
-- 5:49[September 27, 1976](https://dialadead.com/show/1976-09-27) — Rochester Community War Memorial Auditorium, Rochester, NY
+- 6:51[April 29, 1977](https://dialadead.com/show/1977-04-29) — The Palladium, New York, NY
+- 5:57[April 4, 1994](https://dialadead.com/show/1994-04-04) — Orlando Arena, Orlando, FL
+- 5:43[September 27, 1976](https://dialadead.com/show/1976-09-27) — Rochester Community War Memorial Auditorium, Rochester, NY
+- 5:30[June 19, 1976](https://dialadead.com/show/1976-06-19) — Capitol Theatre, Passaic, NJ
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -170,7 +172,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [March 6, 1994](https://dialadead.com/show/1994-03-06) — Blockbuster Desert Sky Pavilion, Phoenix, AZ
 - [March 25, 1994](https://dialadead.com/show/1994-03-25) — Nassau Veterans Memorial Coliseum, Uniondale, NY
-- [April 4, 1994](https://dialadead.com/show/1994-04-04) — Sports Arena, Orlando, FL
+- [April 4, 1994](https://dialadead.com/show/1994-04-04) — Orlando Arena, Orlando, FL
 - [July 2, 1994](https://dialadead.com/show/1994-07-02) — Shoreline Amphitheatre, Mountain View, CA
 - [July 21, 1994](https://dialadead.com/show/1994-07-21) — Deer Creek Music Center, Noblesville, IN
 - [October 1, 1994](https://dialadead.com/show/1994-10-01) — Boston Garden, Boston, MA

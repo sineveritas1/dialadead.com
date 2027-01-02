@@ -18,11 +18,13 @@ The Grateful Dead played Ramble On Rose on 316 nights that survive on tape, from
 
 ## LONGEST VERSIONS ON TAPE
 
-- 11:04[September 12, 1991](https://dialadead.com/show/1991-09-12) — Madison Square Garden, New York, NY
-- 11:02[January 18, 1979](https://dialadead.com/show/1979-01-18) — Providence Civic Center, Providence, RI
-- 10:52[March 18, 1991](https://dialadead.com/show/1991-03-18) — Capital Centre, Landover, MD
-- 10:51[February 23, 1992](https://dialadead.com/show/1992-02-23) — Oakland-Alameda County Coliseum Arena, Oakland, CA
-- 10:41[December 27, 1987](https://dialadead.com/show/1987-12-27) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 10:10[December 9, 1994](https://dialadead.com/show/1994-12-09) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 9:49[April 27, 1977](https://dialadead.com/show/1977-04-27) — Capitol Theatre, Passaic, NJ
+- 9:17[June 21, 1989](https://dialadead.com/show/1989-06-21) — Shoreline Amphitheatre, Mountain View, CA
+- 8:53[October 6, 1994](https://dialadead.com/show/1994-10-06) — The Spectrum, Philadelphia, PA
+- 8:52[April 7, 1972](https://dialadead.com/show/1972-04-07) — Wembley Empire Pool, London, England
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -47,7 +49,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 24, 1971](https://dialadead.com/show/1971-10-24) — Eastown Theater, Detroit, MI
 - [October 26, 1971](https://dialadead.com/show/1971-10-26) — The Palestra, U. of Rochester, Rochester, NY
 - [October 27, 1971](https://dialadead.com/show/1971-10-27) — Onondaga County War Memorial, Syracuse, NY
-- [October 29, 1971](https://dialadead.com/show/1971-10-29) — Allan Theater, Cleveland, OH
+- [October 29, 1971](https://dialadead.com/show/1971-10-29) — Allen Theatre, Cleveland, OH
 - [October 30, 1971](https://dialadead.com/show/1971-10-30) — Taft Auditorium, Cincinnati, OH
 - [November 6, 1971](https://dialadead.com/show/1971-11-06) — Harding Theater, San Francisco, CA
 - [November 7, 1971](https://dialadead.com/show/1971-11-07) — Harding Theater, San Francisco, CA
@@ -143,7 +145,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 23, 1974](https://dialadead.com/show/1974-06-23) — Jai-Alai Fronton, Miami, FL
 - [July 27, 1974](https://dialadead.com/show/1974-07-27) — Roanoke Civic Center, Roanoke, VA
 - [July 31, 1974](https://dialadead.com/show/1974-07-31) — Dillon Stadium, Hartford, CT
-- [August 5, 1974](https://dialadead.com/show/1974-08-05) — Philadelphia Civic Arena, Philadelphia, PA
+- [August 5, 1974](https://dialadead.com/show/1974-08-05) — Philadelphia Civic Center, Philadelphia, PA
 - [September 10, 1974](https://dialadead.com/show/1974-09-10) — Alexandra Palace, London, England
 - [October 17, 1974](https://dialadead.com/show/1974-10-17) — Winterland Arena, San Francisco, CA
 
@@ -158,7 +160,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1977 · 16 nights
 
-- [February 27, 1977](https://dialadead.com/show/1977-02-27) — Robertson Gym, U.C.S.B., Santa Barbara, CA
+- [February 27, 1977](https://dialadead.com/show/1977-02-27) — Robertson Gym, UC Santa Barbara, Santa Barbara, CA
 - [March 20, 1977](https://dialadead.com/show/1977-03-20) — Winterland Arena, San Francisco, CA
 - [April 23, 1977](https://dialadead.com/show/1977-04-23) — Springfield Civic Center Arena, Springfield, MA
 - [April 27, 1977](https://dialadead.com/show/1977-04-27) — Capitol Theatre, Passaic, NJ
@@ -229,7 +231,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 10, 1981](https://dialadead.com/show/1981-07-10) — St. Paul Civic Center, St. Paul, MN
 - [September 13, 1981](https://dialadead.com/show/1981-09-13) — Greek Theater, UC Berkeley, Berkeley, CA
 - [September 26, 1981](https://dialadead.com/show/1981-09-26) — Buffalo Memorial Auditorium, Buffalo, NY
-- [October 12, 1981](https://dialadead.com/show/1981-10-12) — Olympia Halle, Munich, Germany
+- [October 12, 1981](https://dialadead.com/show/1981-10-12) — Olympiahalle, Munich, Germany
 - [December 5, 1981](https://dialadead.com/show/1981-12-05) — Market Square Arena, Indianapolis, IN
 - [December 30, 1981](https://dialadead.com/show/1981-12-30) — Oakland Auditorium Arena, Oakland, CA
 
@@ -317,7 +319,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 30, 1988](https://dialadead.com/show/1988-04-30) — Frost Amphitheatre, Stanford University, Palo Alto, CA
 - [June 19, 1988](https://dialadead.com/show/1988-06-19) — Alpine Valley Music Theatre, East Troy, WI
 - [June 30, 1988](https://dialadead.com/show/1988-06-30) — Silver Stadium, Rochester, NY
-- [July 31, 1988](https://dialadead.com/show/1988-07-31) — Laguna Seca Recreation Area, Monterey, CA
+- [July 31, 1988](https://dialadead.com/show/1988-07-31) — Laguna Seca Raceway, Monterey, CA
 - [September 5, 1988](https://dialadead.com/show/1988-09-05) — Capital Centre, Landover, MD
 - [September 14, 1988](https://dialadead.com/show/1988-09-14) — Madison Square Garden, New York, NY
 - [September 24, 1988](https://dialadead.com/show/1988-09-24) — Madison Square Garden, New York, NY
@@ -347,7 +349,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 7, 1990](https://dialadead.com/show/1990-09-07) — Richfield Coliseum, Richfield, OH
 - [September 14, 1990](https://dialadead.com/show/1990-09-14) — Madison Square Garden, New York, NY
 - [September 20, 1990](https://dialadead.com/show/1990-09-20) — Madison Square Garden, New York, NY
-- [October 17, 1990](https://dialadead.com/show/1990-10-17) — Gruga Halle, Essen, Germany
+- [October 17, 1990](https://dialadead.com/show/1990-10-17) — Grugahalle, Essen, Germany
 - [October 27, 1990](https://dialadead.com/show/1990-10-27) — The Zenith, Paris, France
 - [December 3, 1990](https://dialadead.com/show/1990-12-03) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [December 13, 1990](https://dialadead.com/show/1990-12-13) — McNichols Sports Arena, Denver, CO

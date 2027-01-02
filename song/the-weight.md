@@ -30,11 +30,13 @@ Story from [“The Weight” on Wikipedia](https://en.wikipedia.org/wiki/The_Wei
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:35[July 23, 1990](https://dialadead.com/show/1990-07-23) — World Music Theater, Tinley Park, IL
-- 7:54[July 18, 1990](https://dialadead.com/show/1990-07-18) — Deer Creek Music Center, Noblesville, IN
-- 7:36[May 6, 1990](https://dialadead.com/show/1990-05-06) — Cal State Dominguez Hills, Carson, CA
-- 7:36[April 27, 1991](https://dialadead.com/show/1991-04-27) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
-- 7:06[June 17, 1990](https://dialadead.com/show/1990-06-17) — Shoreline Amphitheatre, Mountain View, CA
+- 6:46[May 6, 1990](https://dialadead.com/show/1990-05-06) — Cal State Dominguez Hills, Carson, CA
+- 6:35[June 17, 1990](https://dialadead.com/show/1990-06-17) — Shoreline Amphitheatre, Mountain View, CA
+- 6:34[April 27, 1991](https://dialadead.com/show/1991-04-27) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
+- 6:32[July 12, 1990](https://dialadead.com/show/1990-07-12) — Robert F. Kennedy Stadium, Washington, DC
+- 6:31[July 23, 1990](https://dialadead.com/show/1990-07-23) — World Music Theater, Tinley Park, IL
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (39)
 

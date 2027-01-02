@@ -18,8 +18,10 @@ The Grateful Dead played Ballad of Casey Jones on 2 nights that survive on tape,
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:21[August 5, 1970](https://dialadead.com/show/1970-08-05) — Golden Hall, San Diego Community Concourse, San Diego, CA
+- 5:11[August 5, 1970](https://dialadead.com/show/1970-08-05) — Golden Hall, San Diego Community Concourse, San Diego, CA
 - 3:02[May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (2)
 

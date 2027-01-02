@@ -54,12 +54,14 @@ Longest gap between tapes: Jul 13, 1984 to Oct 9, 1989.
 
 ## Longest versions
 
-[Play them in a row](https://dialadead.com/?mix=1972-05-11:Dark+Star~1973-12-06:Dark+Star~1972-09-21:Dark+Star~1973-11-11:Dark+Star~1972-05-25:Dark+Star~1972-12-11:Dark+Star~1972-11-13:Dark+Star~1972-09-10:Dark+Star~1973-03-28:Dark+Star~1972-04-08:Dark+Star&name=Longest+Dark+Star)
+[Play them in a row](https://dialadead.com/?mix=1972-05-11:Dark+Star~1973-12-06:Dark+Star~1972-09-21:Dark+Star~1973-11-11:Dark+Star~1972-05-25:Dark+Star~1972-12-11:Dark+Star~1972-11-13:Dark+Star~1973-03-28:Dark+Star~1972-09-10:Dark+Star~1972-04-08:Dark+Star&name=Longest+Dark+Star)
+
+Minutes of music: quiet tuning before and after the song is left out, so the track itself can run longer.
 
 | Night | Length |
 | --- | --- |
 | [May 11, 1972](https://dialadead.com/?date=1972-05-11) | 47:11 |
-| [Dec 6, 1973](https://dialadead.com/?date=1973-12-06) | 43:27 |
+| [Dec 6, 1973](https://dialadead.com/?date=1973-12-06) | 41:23 |
 | [Sep 21, 1972](https://dialadead.com/?date=1972-09-21) | 37:21* |
 | [Nov 11, 1973](https://dialadead.com/?date=1973-11-11) | 35:46* |
 | [May 25, 1972](https://dialadead.com/?date=1972-05-25) | 34:30 |
@@ -140,7 +142,7 @@ Each number is ranked from 0 to 100 against the shows around it, so a night from
 | --- | --- |
 | [shows.csv](https://dialadead.com/datasets/shows.csv)2,025 concerts: date, venue, city, recording type, Archive.org ID and play link | 286 KB |
 | [songs.csv](https://dialadead.com/datasets/songs.csv)388 songs: shows on tape, first and last date, longest gap | 26 KB |
-| [longest_versions.csv](https://dialadead.com/datasets/longest_versions.csv)Up to 10 longest tracks for each of 378 songs | 209 KB |
+| [longest_versions.csv](https://dialadead.com/datasets/longest_versions.csv)Up to 10 longest versions for each of 378 songs, quiet tuning left out | 209 KB |
 | [performances.csv](https://dialadead.com/datasets/performances.csv)37,387 rows: every song on every indexed night | 974 KB |
 | [feel.csv](https://dialadead.com/datasets/feel.csv)2,084 nights: the five numbers behind each orb, and where each ranks against the shows around it. “part” in the column known means we only have a piece of that night | 267 KB |
 | [closest_nights.csv](https://dialadead.com/datasets/closest_nights.csv)1,299 pairs: each full night and the one that measured most like it, closest first | 143 KB |

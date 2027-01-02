@@ -18,11 +18,13 @@ The Grateful Dead played Gloria on 15 nights that survive on tape, from April 16
 
 ## LONGEST VERSIONS ON TAPE
 
-- 8:48[November 3, 1984](https://dialadead.com/show/1984-11-03) — Berkeley Community Theatre, Berkeley, CA
-- 8:12[June 25, 1992](https://dialadead.com/show/1992-06-25) — Soldier Field, Chicago, IL
-- 8:05[December 3, 1992](https://dialadead.com/show/1992-12-03) — McNichols Sports Arena, Denver, CO
-- 7:50[January 26, 1993](https://dialadead.com/show/1993-01-26) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 8:33[November 3, 1984](https://dialadead.com/show/1984-11-03) — Berkeley Community Theatre, Berkeley, CA
+- 7:49[January 26, 1993](https://dialadead.com/show/1993-01-26) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 7:47[December 3, 1992](https://dialadead.com/show/1992-12-03) — McNichols Sports Arena, Denver, CO
+- 7:42[June 25, 1992](https://dialadead.com/show/1992-06-25) — Soldier Field, Chicago, IL
 - 7:37[October 16, 1981](https://dialadead.com/show/1981-10-16) — Club Melk Weg, Amsterdam, Netherlands
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (15)
 

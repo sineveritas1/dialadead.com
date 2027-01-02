@@ -50,6 +50,8 @@ Story from [“The Golden Road (To Unlimited Devotion)” on Wikipedia](https://
 - 2:12[May 5, 1967](https://dialadead.com/show/1967-05-05) — Fillmore Auditorium, San Francisco, CA
 - 1:56[March 18, 1967](https://dialadead.com/show/1967-03-18) — Winterland Arena, San Francisco, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (2)
 
 ### 1967 · 2 nights

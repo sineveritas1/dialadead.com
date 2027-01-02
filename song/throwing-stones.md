@@ -34,11 +34,13 @@ Story from [“Throwing Stones” on Wikipedia](https://en.wikipedia.org/wiki/Th
 
 ## LONGEST VERSIONS ON TAPE
 
-- 11:40[June 25, 1983](https://dialadead.com/show/1983-06-25) — St. Paul Civic Center, St. Paul, MN
-- 10:54[May 13, 1983](https://dialadead.com/show/1983-05-13) — Greek Theatre, University of California, Berkeley, CA
 - 10:35[June 19, 1989](https://dialadead.com/show/1989-06-19) — Shoreline Amphitheatre, Mountain View, CA
+- 10:32[May 13, 1983](https://dialadead.com/show/1983-05-13) — Greek Theatre, University of California, Berkeley, CA
+- 10:31[June 25, 1983](https://dialadead.com/show/1983-06-25) — St. Paul Civic Center, St. Paul, MN
 - 10:27[May 25, 1993](https://dialadead.com/show/1993-05-25) — Cal Expo Amphitheatre, Sacramento, CA
 - 10:26[July 19, 1994](https://dialadead.com/show/1994-07-19) — Deer Creek Music Center, Noblesville, IN
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -185,7 +187,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 11, 1987](https://dialadead.com/show/1987-04-11) — UIC Pavilion, University of Illinois, Chicago, IL
 - [April 18, 1987](https://dialadead.com/show/1987-04-18) — Irvine Meadows Amphitheatre, Irvine, CA
 - [May 3, 1987](https://dialadead.com/show/1987-05-03) — Frost Amphitheatre, Stanford University, Palo Alto, CA
-- [May 10, 1987](https://dialadead.com/show/1987-05-10) — Laguna Seca Recreation Area, Monterey, CA
+- [May 10, 1987](https://dialadead.com/show/1987-05-10) — Laguna Seca Raceway, Monterey, CA
 - [June 14, 1987](https://dialadead.com/show/1987-06-14) — Ventura County Fairgrounds, Ventura, CA
 - [June 21, 1987](https://dialadead.com/show/1987-06-21) — Greek Theatre, University of California, Berkeley, CA
 - [June 28, 1987](https://dialadead.com/show/1987-06-28) — Alpine Valley Music Theatre, East Troy, WI
@@ -221,7 +223,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 25, 1988](https://dialadead.com/show/1988-06-25) — Buckeye Lake Music Center, Hebron, OH
 - [June 30, 1988](https://dialadead.com/show/1988-06-30) — Silver Stadium, Rochester, NY
 - [July 17, 1988](https://dialadead.com/show/1988-07-17) — Greek Theatre, University of California, Berkeley, CA
-- [July 30, 1988](https://dialadead.com/show/1988-07-30) — Laguna Seca Recreation Area, Monterey, CA
+- [July 30, 1988](https://dialadead.com/show/1988-07-30) — Laguna Seca Raceway, Monterey, CA
 - [August 28, 1988](https://dialadead.com/show/1988-08-28) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [September 6, 1988](https://dialadead.com/show/1988-09-06) — Capital Centre, Landover, MD
 - [September 11, 1988](https://dialadead.com/show/1988-09-11) — The Spectrum, Philadelphia, PA
@@ -339,7 +341,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 4, 1994](https://dialadead.com/show/1994-03-04) — Blockbuster Desert Sky Pavilion, Phoenix, AZ
 - [March 20, 1994](https://dialadead.com/show/1994-03-20) — Richfield Coliseum, Richfield, OH
 - [March 24, 1994](https://dialadead.com/show/1994-03-24) — Nassau Veterans Memorial Coliseum, Uniondale, NY
-- [April 4, 1994](https://dialadead.com/show/1994-04-04) — Sports Arena, Orlando, FL
+- [April 4, 1994](https://dialadead.com/show/1994-04-04) — Orlando Arena, Orlando, FL
 - [June 9, 1994](https://dialadead.com/show/1994-06-09) — Cal Expo Amphitheatre, Sacramento, CA
 - [June 17, 1994](https://dialadead.com/show/1994-06-17) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [July 2, 1994](https://dialadead.com/show/1994-07-02) — Shoreline Amphitheatre, Mountain View, CA

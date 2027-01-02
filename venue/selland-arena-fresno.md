@@ -4,14 +4,15 @@
 
 Fresno, CA
 
-**2** nights on tape
+**3** nights on tape
 
-**[1974](https://dialadead.com/show/1974-07-19)** first on tape
+**[1969](https://dialadead.com/show/1969-06-13)** first on tape
 
 **[1978](https://dialadead.com/show/1978-01-15)** last on tape
 
-## EVERY NIGHT (2)
+## EVERY NIGHT (3)
 
+- [June 13, 1969](https://dialadead.com/show/1969-06-13)
 - [July 19, 1974](https://dialadead.com/show/1974-07-19)
 - [January 15, 1978](https://dialadead.com/show/1978-01-15)
 

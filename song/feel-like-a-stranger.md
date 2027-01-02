@@ -18,11 +18,13 @@ The Grateful Dead played Feel Like a Stranger on 207 nights that survive on tape
 
 ## LONGEST VERSIONS ON TAPE
 
-- 13:14[June 24, 1994](https://dialadead.com/show/1994-06-24) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
-- 12:53[September 6, 1980](https://dialadead.com/show/1980-09-06) — State Fairgrounds, Lewiston, ME
-- 12:42[September 30, 1981](https://dialadead.com/show/1981-09-30) — Playhouse Theater, Edinburgh, Scotland
 - 12:39[April 22, 1983](https://dialadead.com/show/1983-04-22) — Veterans Memorial Coliseum, New Haven, CT
-- 12:20[May 6, 1980](https://dialadead.com/show/1980-05-06) — Rec Hall, Penn State U, State College, PA
+- 11:48[September 6, 1980](https://dialadead.com/show/1980-09-06) — State Fairgrounds, Lewiston, ME
+- 11:35[October 7, 1994](https://dialadead.com/show/1994-10-07) — The Spectrum, Philadelphia, PA
+- 11:11[October 5, 1984](https://dialadead.com/show/1984-10-05) — Charlotte Coliseum, Charlotte, NC
+- 11:05[September 3, 1980](https://dialadead.com/show/1980-09-03) — Springfield Civic Center Arena, Springfield, MA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -170,7 +172,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 23, 1987](https://dialadead.com/show/1987-03-23) — Hampton Coliseum, Hampton, VA
 - [April 6, 1987](https://dialadead.com/show/1987-04-06) — Meadowlands Arena, East Rutherford, NJ
 - [May 3, 1987](https://dialadead.com/show/1987-05-03) — Frost Amphitheatre, Stanford University, Palo Alto, CA
-- [May 10, 1987](https://dialadead.com/show/1987-05-10) — Laguna Seca Recreation Area, Monterey, CA
+- [May 10, 1987](https://dialadead.com/show/1987-05-10) — Laguna Seca Raceway, Monterey, CA
 - [June 14, 1987](https://dialadead.com/show/1987-06-14) — Ventura County Fairgrounds, Ventura, CA
 - [June 26, 1987](https://dialadead.com/show/1987-06-26) — Alpine Valley Music Theatre, East Troy, WI
 - [July 6, 1987](https://dialadead.com/show/1987-07-06) — Pittsburgh Civic Arena, Pittsburgh, PA
@@ -191,7 +193,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 30, 1988](https://dialadead.com/show/1988-04-30) — Frost Amphitheatre, Stanford University, Palo Alto, CA
 - [June 19, 1988](https://dialadead.com/show/1988-06-19) — Alpine Valley Music Theatre, East Troy, WI
 - [June 25, 1988](https://dialadead.com/show/1988-06-25) — Buckeye Lake Music Center, Hebron, OH
-- [July 30, 1988](https://dialadead.com/show/1988-07-30) — Laguna Seca Recreation Area, Monterey, CA
+- [July 30, 1988](https://dialadead.com/show/1988-07-30) — Laguna Seca Raceway, Monterey, CA
 - [September 3, 1988](https://dialadead.com/show/1988-09-03) — Capital Centre, Landover, MD
 - [September 11, 1988](https://dialadead.com/show/1988-09-11) — The Spectrum, Philadelphia, PA
 - [September 18, 1988](https://dialadead.com/show/1988-09-18) — Madison Square Garden, New York, NY

@@ -18,11 +18,13 @@ The Grateful Dead played The Main Ten on 7 nights that survive on tape, from Feb
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:51[November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theatre, Port Chester, NY
+- 5:36[November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theatre, Port Chester, NY
 - 4:52[February 19, 1969](https://dialadead.com/show/1969-02-19) — Fillmore West, San Francisco, CA
 - 4:52[June 7, 1970](https://dialadead.com/show/1970-06-07) — Fillmore West, San Francisco, CA
 - 4:21[November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theatre, Port Chester, NY
 - 2:39[December 5, 1969](https://dialadead.com/show/1969-12-05) — Fillmore West, San Francisco, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (7)
 

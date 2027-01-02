@@ -30,11 +30,13 @@ Story from [“I'm a King Bee” on Wikipedia](https://en.wikipedia.org/wiki/I'm
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:31[November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theatre, Port Chester, NY
-- 10:22[March 24, 1971](https://dialadead.com/show/1971-03-24) — Winterland Arena, San Francisco, CA
-- 9:17[February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theatre, Port Chester, NY
-- 9:13[April 18, 1969](https://dialadead.com/show/1969-04-18) — Purdue University, Lafayette, IN
-- 9:13[July 4, 1969](https://dialadead.com/show/1969-07-04) — Electric Theater, Chicago, IL
+- 9:15[November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theatre, Port Chester, NY
+- 8:47[July 1, 1966](https://dialadead.com/show/1966-07-01) — Fillmore Auditorium, San Francisco, CA
+- 8:47[November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theatre, Port Chester, NY
+- 8:46[July 17, 1966](https://dialadead.com/show/1966-07-17) — Fillmore Auditorium, San Francisco, CA
+- 8:37[March 24, 1971](https://dialadead.com/show/1971-03-24) — Winterland Arena, San Francisco, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -52,7 +54,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1966 · 5 nights
 
 - [January 8, 1966](https://dialadead.com/show/1966-01-08) — Fillmore Auditorium, San Francisco, CA
-- [February 25, 1966](https://dialadead.com/show/1966-02-25) — Ivar Theater, Los Angeles, CA
+- [February 25, 1966](https://dialadead.com/show/1966-02-25) — Empire Studios, Sunset Acid Test, Los Angeles, CA
 - [July 1, 1966](https://dialadead.com/show/1966-07-01) — Fillmore Auditorium, San Francisco, CA
 - [July 17, 1966](https://dialadead.com/show/1966-07-17) — Fillmore Auditorium, San Francisco, CA
 - [November 19, 1966](https://dialadead.com/show/1966-11-19) — Fillmore Auditorium, San Francisco, CA
@@ -69,7 +71,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 30, 1969](https://dialadead.com/show/1969-05-30) — Springer's Inn, Portland, OR
 - [June 21, 1969](https://dialadead.com/show/1969-06-21) — Fillmore East, New York, NY
 - [June 28, 1969](https://dialadead.com/show/1969-06-28) — Veterans Auditorium, Santa Rosa, CA
-- [July 4, 1969](https://dialadead.com/show/1969-07-04) — Electric Theater, Chicago, IL
+- [July 4, 1969](https://dialadead.com/show/1969-07-04) — Kinetic Playground, Chicago, IL
 - [August 29, 1969](https://dialadead.com/show/1969-08-29) — Family Dog at the Great Highway, San Francisco, CA
 - [September 26, 1969](https://dialadead.com/show/1969-09-26) — Fillmore East, New York, NY
 - [December 12, 1969](https://dialadead.com/show/1969-12-12) — Thelma Theater, Los Angeles, CA

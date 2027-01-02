@@ -46,11 +46,13 @@ Story from [“Turn On Your Love Light” on Wikipedia](https://en.wikipedia.org
 
 ## LONGEST VERSIONS ON TAPE
 
-- 46:59[June 6, 1969](https://dialadead.com/show/1969-06-06) — Fillmore West, San Francisco, CA
-- 42:23[November 15, 1969](https://dialadead.com/show/1969-11-15) — Lanai Theater, Crockett, CA
-- 39:03[February 1, 1970](https://dialadead.com/show/1970-02-01) — The Warehouse, New Orleans, LA
+- 46:17[June 6, 1969](https://dialadead.com/show/1969-06-06) — Fillmore West, San Francisco, CA
+- 42:07[November 15, 1969](https://dialadead.com/show/1969-11-15) — Lanai Theater, Crockett, CA
+- 39:00[February 1, 1970](https://dialadead.com/show/1970-02-01) — The Warehouse, New Orleans, LA
 - 38:42[August 16, 1969](https://dialadead.com/show/1969-08-16) — Max Yasgur's Farm, Bethel, NY
-- 37:08[July 7, 1969](https://dialadead.com/show/1969-07-07) — Piedmont Park, Atlanta, GA
+- 37:05[July 7, 1969](https://dialadead.com/show/1969-07-07) — Piedmont Park, Atlanta, GA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -93,7 +95,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1969 · 79 nights
 
-- [January 17, 1969](https://dialadead.com/show/1969-01-17) — Civic Auditorium, Santa Barbara, CA
+- [January 17, 1969](https://dialadead.com/show/1969-01-17) — Robertson Gym, UC Santa Barbara, Santa Barbara, CA
 - [January 24, 1969](https://dialadead.com/show/1969-01-24) — Avalon Ballroom, San Francisco, CA
 - [January 25, 1969](https://dialadead.com/show/1969-01-25) — Avalon Ballroom, San Francisco, CA
 - [January 26, 1969](https://dialadead.com/show/1969-01-26) — Avalon Ballroom, San Francisco, CA
@@ -126,8 +128,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 21, 1969](https://dialadead.com/show/1969-04-21) — The Ark, Boston, MA
 - [April 22, 1969](https://dialadead.com/show/1969-04-22) — The Ark, Boston, MA
 - [April 23, 1969](https://dialadead.com/show/1969-04-23) — The Ark, Boston, MA
-- [April 25, 1969](https://dialadead.com/show/1969-04-25) — Electric Theater, Chicago, IL
-- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
+- [April 25, 1969](https://dialadead.com/show/1969-04-25) — Kinetic Playground, Chicago, IL
+- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Kinetic Playground, Chicago, IL
 - [April 27, 1969](https://dialadead.com/show/1969-04-27) — Labor Temple, Minneapolis, MN
 - [May 7, 1969](https://dialadead.com/show/1969-05-07) — Polo Field, Golden Gate Park, San Francisco, CA
 - [May 10, 1969](https://dialadead.com/show/1969-05-10) — Rose Palace, Pasadena, CA
@@ -135,21 +137,21 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 16, 1969](https://dialadead.com/show/1969-05-16) — Campolindo High School, Moraga, CA
 - [May 23, 1969](https://dialadead.com/show/1969-05-23) — Seminole Indian Village, Hollywood, FL
 - [May 24, 1969](https://dialadead.com/show/1969-05-24) — Seminole Indian Village, Hollywood, FL
-- [May 29, 1969](https://dialadead.com/show/1969-05-29) — Robertson Gym, U.C.S.B., Santa Barbara, CA
+- [May 29, 1969](https://dialadead.com/show/1969-05-29) — Robertson Gym, UC Santa Barbara, Santa Barbara, CA
 - [May 30, 1969](https://dialadead.com/show/1969-05-30) — Springer's Inn, Portland, OR
 - [May 31, 1969](https://dialadead.com/show/1969-05-31) — McArthur Court, University of Oregon, Eugene, OR
 - [June 5, 1969](https://dialadead.com/show/1969-06-05) — Fillmore West, San Francisco, CA
 - [June 6, 1969](https://dialadead.com/show/1969-06-06) — Fillmore West, San Francisco, CA
 - [June 7, 1969](https://dialadead.com/show/1969-06-07) — Fillmore West, San Francisco, CA
 - [June 8, 1969](https://dialadead.com/show/1969-06-08) — Fillmore West, San Francisco, CA
-- [June 13, 1969](https://dialadead.com/show/1969-06-13) — Fresno Convention Center, Fresno, CA
+- [June 13, 1969](https://dialadead.com/show/1969-06-13) — Selland Arena, Fresno, CA
 - [June 14, 1969](https://dialadead.com/show/1969-06-14) — Monterey Performing Arts Center, Monterey, CA
 - [June 21, 1969](https://dialadead.com/show/1969-06-21) — Fillmore East, New York, NY
 - [June 22, 1969](https://dialadead.com/show/1969-06-22) — Central Park, New York, NY
 - [June 28, 1969](https://dialadead.com/show/1969-06-28) — Veterans Auditorium, Santa Rosa, CA
 - [July 3, 1969](https://dialadead.com/show/1969-07-03) — Reed's Ranch, Colorado Springs, CO
-- [July 4, 1969](https://dialadead.com/show/1969-07-04) — Electric Theater, Chicago, IL
-- [July 5, 1969](https://dialadead.com/show/1969-07-05) — Electric Theater, Chicago, IL
+- [July 4, 1969](https://dialadead.com/show/1969-07-04) — Kinetic Playground, Chicago, IL
+- [July 5, 1969](https://dialadead.com/show/1969-07-05) — Kinetic Playground, Chicago, IL
 - [July 7, 1969](https://dialadead.com/show/1969-07-07) — Piedmont Park, Atlanta, GA
 - [July 11, 1969](https://dialadead.com/show/1969-07-11) — NY State Pavilion, Flushing Meadows Park, Queens, NY
 - [July 12, 1969](https://dialadead.com/show/1969-07-12) — NY State Pavilion, Flushing Meadows Park, Queens, NY
@@ -203,7 +205,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
 - [May 24, 1970](https://dialadead.com/show/1970-05-24) — Newcastle-Under-Lyme, Newcastle-under-Lyme, England
 - [June 6, 1970](https://dialadead.com/show/1970-06-06) — Fillmore West, San Francisco, CA
-- [June 13, 1970](https://dialadead.com/show/1970-06-13) — Red Vest, Oahu, HI
+- [June 13, 1970](https://dialadead.com/show/1970-06-13) — Honolulu Civic Auditorium, Honolulu, HI
 - [July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York, NY
 - [July 16, 1970](https://dialadead.com/show/1970-07-16) — Euphoria Ballroom, San Rafael, CA
 - [August 19, 1970](https://dialadead.com/show/1970-08-19) — Fillmore West, San Francisco, CA
@@ -294,7 +296,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 10, 1987](https://dialadead.com/show/1987-04-10) — UIC Pavilion, University of Illinois, Chicago, IL
 - [April 18, 1987](https://dialadead.com/show/1987-04-18) — Irvine Meadows Amphitheatre, Irvine, CA
 - [May 2, 1987](https://dialadead.com/show/1987-05-02) — Frost Amphitheatre, Stanford University, Palo Alto, CA
-- [May 10, 1987](https://dialadead.com/show/1987-05-10) — Laguna Seca Recreation Area, Monterey, CA
+- [May 10, 1987](https://dialadead.com/show/1987-05-10) — Laguna Seca Raceway, Monterey, CA
 - [June 19, 1987](https://dialadead.com/show/1987-06-19) — Greek Theatre, University of California, Berkeley, CA
 - [June 27, 1987](https://dialadead.com/show/1987-06-27) — Alpine Valley Music Theatre, East Troy, WI
 - [July 7, 1987](https://dialadead.com/show/1987-07-07) — Roanoke Civic Center, Roanoke, VA
@@ -377,7 +379,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 7, 1990](https://dialadead.com/show/1990-09-07) — Richfield Coliseum, Richfield, OH
 - [September 12, 1990](https://dialadead.com/show/1990-09-12) — The Spectrum, Philadelphia, PA
 - [September 20, 1990](https://dialadead.com/show/1990-09-20) — Madison Square Garden, New York, NY
-- [October 17, 1990](https://dialadead.com/show/1990-10-17) — Gruga Halle, Essen, Germany
+- [October 17, 1990](https://dialadead.com/show/1990-10-17) — Grugahalle, Essen, Germany
 - [October 22, 1990](https://dialadead.com/show/1990-10-22) — Festhalle, Frankfurt, Germany
 - [October 30, 1990](https://dialadead.com/show/1990-10-30) — Wembley Arena, London, England
 - [December 4, 1990](https://dialadead.com/show/1990-12-04) — Oakland-Alameda County Coliseum Arena, Oakland, CA

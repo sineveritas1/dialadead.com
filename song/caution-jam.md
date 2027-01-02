@@ -18,11 +18,13 @@ The Grateful Dead played Caution Jam on 11 nights that survive on tape, from Aug
 
 ## LONGEST VERSIONS ON TAPE
 
-- 23:45[March 2, 1969](https://dialadead.com/show/1969-03-02) — Fillmore West, San Francisco, CA
+- 23:33[March 2, 1969](https://dialadead.com/show/1969-03-02) — Fillmore West, San Francisco, CA
 - 11:28[August 23, 1968](https://dialadead.com/show/1968-08-23) — Shrine Auditorium, Los Angeles, CA
-- 9:53[September 18, 1974](https://dialadead.com/show/1974-09-18) — Parc des Expositions, Dijon, France
+- 9:46[September 18, 1974](https://dialadead.com/show/1974-09-18) — Parc des Expositions, Dijon, France
 - 9:28[May 12, 1980](https://dialadead.com/show/1980-05-12) — Boston Garden, Boston, MA
-- 7:45[April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
+- 7:45[April 26, 1969](https://dialadead.com/show/1969-04-26) — Kinetic Playground, Chicago, IL
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (11)
 
@@ -34,7 +36,7 @@ The Grateful Dead played Caution Jam on 11 nights that survive on tape, from Aug
 
 - [March 2, 1969](https://dialadead.com/show/1969-03-02) — Fillmore West, San Francisco, CA
 - [April 22, 1969](https://dialadead.com/show/1969-04-22) — The Ark, Boston, MA
-- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
+- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Kinetic Playground, Chicago, IL
 - [December 30, 1969](https://dialadead.com/show/1969-12-30) — Boston Tea Party, Boston, MA
 
 ### 1970 · 1 night

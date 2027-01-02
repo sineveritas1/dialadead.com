@@ -36,11 +36,13 @@ Story from [“Morning Dew” on Wikipedia](https://en.wikipedia.org/wiki/Mornin
 
 ## LONGEST VERSIONS ON TAPE
 
-- 17:09[September 21, 1974](https://dialadead.com/show/1974-09-21) — Palais Des Sports, Paris, France
-- 17:03[December 31, 1976](https://dialadead.com/show/1976-12-31) — Cow Palace, Daly City, CA
+- 16:32[September 21, 1974](https://dialadead.com/show/1974-09-21) — Palais Des Sports, Paris, France
+- 16:28[December 31, 1976](https://dialadead.com/show/1976-12-31) — Cow Palace, Daly City, CA
 - 14:40[April 27, 1977](https://dialadead.com/show/1977-04-27) — Capitol Theatre, Passaic, NJ
-- 14:39[March 25, 1993](https://dialadead.com/show/1993-03-25) — Dean Smith Center, Chapel Hill, NC
-- 14:34[September 30, 1976](https://dialadead.com/show/1976-09-30) — Mershon Auditorium, OSU, Columbus, OH
+- 14:29[September 30, 1976](https://dialadead.com/show/1976-09-30) — Mershon Auditorium, OSU, Columbus, OH
+- 14:20[December 2, 1973](https://dialadead.com/show/1973-12-02) — Boston Music Hall, Boston, MA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -96,18 +98,18 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 21, 1969](https://dialadead.com/show/1969-04-21) — The Ark, Boston, MA
 - [April 22, 1969](https://dialadead.com/show/1969-04-22) — The Ark, Boston, MA
 - [April 23, 1969](https://dialadead.com/show/1969-04-23) — The Ark, Boston, MA
-- [April 25, 1969](https://dialadead.com/show/1969-04-25) — Electric Theater, Chicago, IL
-- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
+- [April 25, 1969](https://dialadead.com/show/1969-04-25) — Kinetic Playground, Chicago, IL
+- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Kinetic Playground, Chicago, IL
 - [April 27, 1969](https://dialadead.com/show/1969-04-27) — Labor Temple, Minneapolis, MN
 - [May 10, 1969](https://dialadead.com/show/1969-05-10) — Rose Palace, Pasadena, CA
 - [May 11, 1969](https://dialadead.com/show/1969-05-11) — Aztec Bowl, San Diego State U., San Diego, CA
 - [May 23, 1969](https://dialadead.com/show/1969-05-23) — Seminole Indian Village, Hollywood, FL
-- [May 29, 1969](https://dialadead.com/show/1969-05-29) — Robertson Gym, U.C.S.B., Santa Barbara, CA
+- [May 29, 1969](https://dialadead.com/show/1969-05-29) — Robertson Gym, UC Santa Barbara, Santa Barbara, CA
 - [May 30, 1969](https://dialadead.com/show/1969-05-30) — Springer's Inn, Portland, OR
 - [June 5, 1969](https://dialadead.com/show/1969-06-05) — Fillmore West, San Francisco, CA
-- [June 13, 1969](https://dialadead.com/show/1969-06-13) — Fresno Convention Center, Fresno, CA
+- [June 13, 1969](https://dialadead.com/show/1969-06-13) — Selland Arena, Fresno, CA
 - [July 3, 1969](https://dialadead.com/show/1969-07-03) — Reed's Ranch, Colorado Springs, CO
-- [July 5, 1969](https://dialadead.com/show/1969-07-05) — Electric Theater, Chicago, IL
+- [July 5, 1969](https://dialadead.com/show/1969-07-05) — Kinetic Playground, Chicago, IL
 - [July 7, 1969](https://dialadead.com/show/1969-07-07) — Piedmont Park, Atlanta, GA
 - [August 21, 1969](https://dialadead.com/show/1969-08-21) — Green Lake Aqua Theater, Seattle, WA
 - [August 30, 1969](https://dialadead.com/show/1969-08-30) — Family Dog at the Great Highway, San Francisco, CA
@@ -149,7 +151,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1972 · 16 nights
 
-- [May 11, 1972](https://dialadead.com/show/1972-05-11) — Rotterdam Civic Hall, Rotterdam, Netherlands
+- [May 11, 1972](https://dialadead.com/show/1972-05-11) — De Doelen, Rotterdam, Netherlands
 - [May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, Germany
 - [May 23, 1972](https://dialadead.com/show/1972-05-23) — The Strand Lyceum, London, England
 - [May 26, 1972](https://dialadead.com/show/1972-05-26) — The Strand Lyceum, London, England
@@ -200,7 +202,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1977 · 5 nights
 
-- [February 27, 1977](https://dialadead.com/show/1977-02-27) — Robertson Gym, U.C.S.B., Santa Barbara, CA
+- [February 27, 1977](https://dialadead.com/show/1977-02-27) — Robertson Gym, UC Santa Barbara, Santa Barbara, CA
 - [April 27, 1977](https://dialadead.com/show/1977-04-27) — Capitol Theatre, Passaic, NJ
 - [May 8, 1977](https://dialadead.com/show/1977-05-08) — Barton Hall, Cornell University, Ithaca, NY
 - [May 22, 1977](https://dialadead.com/show/1977-05-22) — The Sportatorium, Pembroke Pines, FL
@@ -306,7 +308,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 23, 1988](https://dialadead.com/show/1988-06-23) — Alpine Valley Music Theatre, East Troy, WI
 - [July 2, 1988](https://dialadead.com/show/1988-07-02) — Oxford Plains Speedway, Oxford, ME
 - [July 15, 1988](https://dialadead.com/show/1988-07-15) — Greek Theatre, University of California, Berkeley, CA
-- [July 31, 1988](https://dialadead.com/show/1988-07-31) — Laguna Seca Recreation Area, Monterey, CA
+- [July 31, 1988](https://dialadead.com/show/1988-07-31) — Laguna Seca Raceway, Monterey, CA
 - [September 3, 1988](https://dialadead.com/show/1988-09-03) — Capital Centre, Landover, MD
 - [September 14, 1988](https://dialadead.com/show/1988-09-14) — Madison Square Garden, New York, NY
 - [September 20, 1988](https://dialadead.com/show/1988-09-20) — Madison Square Garden, New York, NY

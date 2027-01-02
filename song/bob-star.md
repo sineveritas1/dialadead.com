@@ -18,8 +18,10 @@ The Grateful Dead played Bob Star on 2 nights that survive on tape, from April 1
 
 ## LONGEST VERSIONS ON TAPE
 
-- 6:01[April 15, 1983](https://dialadead.com/show/1983-04-15) — Rochester Community War Memorial Auditorium, Rochester, NY
+- 5:54[April 15, 1983](https://dialadead.com/show/1983-04-15) — Rochester Community War Memorial Auditorium, Rochester, NY
 - 1:39[April 16, 1983](https://dialadead.com/show/1983-04-16) — Brendan Byrne Arena, East Rutherford, NJ
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (2)
 

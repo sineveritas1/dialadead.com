@@ -23,6 +23,8 @@ The Grateful Dead played Darkness Jam on 4 nights that survive on tape, from May
 - 1:24[May 7, 1970](https://dialadead.com/show/1970-05-07) — Dupont Gymnasium M.I.T., Cambridge, MA
 - 1:02[September 19, 1970](https://dialadead.com/show/1970-09-19) — Fillmore East, New York, NY
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (4)
 
 ### 1970 · 3 nights

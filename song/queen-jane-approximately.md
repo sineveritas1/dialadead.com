@@ -44,11 +44,13 @@ Story from [“Queen Jane Approximately” on Wikipedia](https://en.wikipedia.or
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:41[August 4, 1989](https://dialadead.com/show/1989-08-04) — Cal Expo Amphitheatre, Sacramento, CA
-- 9:24[December 11, 1988](https://dialadead.com/show/1988-12-11) — Long Beach Arena, Long Beach, CA
-- 8:29[April 15, 1989](https://dialadead.com/show/1989-04-15) — The Mecca, Milwaukee, WI
-- 8:29[December 6, 1989](https://dialadead.com/show/1989-12-06) — Oakland-Alameda County Coliseum Arena, Oakland, CA
-- 8:28[February 6, 1989](https://dialadead.com/show/1989-02-06) — Henry J. Kaiser Convention Center, Oakland, CA
+- 7:37[July 15, 1989](https://dialadead.com/show/1989-07-15) — Deer Creek Music Center, Noblesville, IN
+- 7:27[June 11, 1991](https://dialadead.com/show/1991-06-11) — Charlotte Coliseum, Charlotte, NC
+- 7:02[December 11, 1988](https://dialadead.com/show/1988-12-11) — Long Beach Arena, Long Beach, CA
+- 6:59[February 6, 1989](https://dialadead.com/show/1989-02-06) — Henry J. Kaiser Convention Center, Oakland, CA
+- 6:49[May 31, 1992](https://dialadead.com/show/1992-05-31) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -86,7 +88,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 30, 1988](https://dialadead.com/show/1988-06-30) — Silver Stadium, Rochester, NY
 - [July 3, 1988](https://dialadead.com/show/1988-07-03) — Oxford Plains Speedway, Oxford, ME
 - [July 15, 1988](https://dialadead.com/show/1988-07-15) — Greek Theatre, University of California, Berkeley, CA
-- [July 29, 1988](https://dialadead.com/show/1988-07-29) — Laguna Seca Recreation Area, Monterey, CA
+- [July 29, 1988](https://dialadead.com/show/1988-07-29) — Laguna Seca Raceway, Monterey, CA
 - [September 2, 1988](https://dialadead.com/show/1988-09-02) — Capital Centre, Landover, MD
 - [September 9, 1988](https://dialadead.com/show/1988-09-09) — The Spectrum, Philadelphia, PA
 - [September 14, 1988](https://dialadead.com/show/1988-09-14) — Madison Square Garden, New York, NY

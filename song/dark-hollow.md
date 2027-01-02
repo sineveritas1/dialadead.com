@@ -32,11 +32,13 @@ Story from [“Dark Hollow (song)” on Wikipedia](https://en.wikipedia.org/wiki
 
 ## LONGEST VERSIONS ON TAPE
 
-- 6:03[October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
-- 5:47[April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York, NY
-- 5:39[September 25, 1980](https://dialadead.com/show/1980-09-25) — Warfield Theatre, San Francisco, CA
-- 5:17[October 7, 1980](https://dialadead.com/show/1980-10-07) — Warfield Theatre, San Francisco, CA
-- 5:12[October 14, 1980](https://dialadead.com/show/1980-10-14) — Warfield Theatre, San Francisco, CA
+- 4:55[September 25, 1980](https://dialadead.com/show/1980-09-25) — Warfield Theatre, San Francisco, CA
+- 4:51[October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
+- 4:37[November 17, 1978](https://dialadead.com/show/1978-11-17) — Rambler Room, Loyola College, Chicago, IL
+- 4:30[October 23, 1980](https://dialadead.com/show/1980-10-23) — Radio City Music Hall, New York, NY
+- 4:22[November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theatre, Port Chester, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

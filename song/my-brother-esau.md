@@ -40,11 +40,13 @@ Story from [“My Brother Esau” on Wikipedia](https://en.wikipedia.org/wiki/My
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:07[March 30, 1983](https://dialadead.com/show/1983-03-30) — Warfield Theatre, San Francisco, CA
-- 7:06[April 9, 1983](https://dialadead.com/show/1983-04-09) — Hampton Coliseum, Hampton, VA
 - 7:05[March 27, 1983](https://dialadead.com/show/1983-03-27) — Irvine Meadows Amphitheatre, Irvine, CA
-- 7:03[April 15, 1983](https://dialadead.com/show/1983-04-15) — Rochester Community War Memorial Auditorium, Rochester, NY
-- 7:03[April 16, 1983](https://dialadead.com/show/1983-04-16) — Brendan Byrne Arena, East Rutherford, NJ
+- 6:39[April 15, 1983](https://dialadead.com/show/1983-04-15) — Rochester Community War Memorial Auditorium, Rochester, NY
+- 6:33[September 13, 1983](https://dialadead.com/show/1983-09-13) — Manor Downs, Austin, TX
+- 6:32[April 13, 1983](https://dialadead.com/show/1983-04-13) — Patrick Gymnasium, University of Vermont, Burlington, VT
+- 6:20[October 28, 1985](https://dialadead.com/show/1985-10-28) — Fox Theatre, Atlanta, GA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -69,7 +71,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 30, 1983](https://dialadead.com/show/1983-03-30) — Warfield Theatre, San Francisco, CA
 - [March 31, 1983](https://dialadead.com/show/1983-03-31) — Warfield Theatre, San Francisco, CA
 - [April 9, 1983](https://dialadead.com/show/1983-04-09) — Hampton Coliseum, Hampton, VA
-- [April 10, 1983](https://dialadead.com/show/1983-04-10) — Morgantown Civic Center, Morgantown, WV
+- [April 10, 1983](https://dialadead.com/show/1983-04-10) — West Virginia University Coliseum, Morgantown, WV
 - [April 13, 1983](https://dialadead.com/show/1983-04-13) — Patrick Gymnasium, University of Vermont, Burlington, VT
 - [April 15, 1983](https://dialadead.com/show/1983-04-15) — Rochester Community War Memorial Auditorium, Rochester, NY
 - [April 16, 1983](https://dialadead.com/show/1983-04-16) — Brendan Byrne Arena, East Rutherford, NJ
@@ -134,7 +136,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 4, 1985](https://dialadead.com/show/1985-04-04) — Providence Civic Center, Providence, RI
 - [April 27, 1985](https://dialadead.com/show/1985-04-27) — Frost Amphitheatre, Stanford University, Palo Alto, CA
 - [June 16, 1985](https://dialadead.com/show/1985-06-16) — Greek Theatre, University of California, Berkeley, CA
-- [June 24, 1985](https://dialadead.com/show/1985-06-24) — River Bend Music Center, Cincinnati, OH
+- [June 24, 1985](https://dialadead.com/show/1985-06-24) — Riverbend Music Center, Cincinnati, OH
 - [July 1, 1985](https://dialadead.com/show/1985-07-01) — Merriweather Post Pavilion, Columbia, MD
 - [July 14, 1985](https://dialadead.com/show/1985-07-14) — Ventura County Fairgrounds, Ventura, CA
 - [August 31, 1985](https://dialadead.com/show/1985-08-31) — Manor Downs, Austin, TX

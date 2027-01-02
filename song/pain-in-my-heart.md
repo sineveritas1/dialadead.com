@@ -16,11 +16,6 @@ The Grateful Dead played Pain In My Heart on 2 nights that survive on tape, from
 
 1966: 2
 
-## LONGEST VERSIONS ON TAPE
-
-- 4:28[July 16, 1966](https://dialadead.com/show/1966-07-16) — Fillmore Auditorium, San Francisco, CA
-- 3:55[November 19, 1966](https://dialadead.com/show/1966-11-19) — Fillmore Auditorium, San Francisco, CA
-
 ## EVERY NIGHT (2)
 
 ### 1966 · 2 nights

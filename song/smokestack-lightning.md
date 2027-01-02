@@ -18,11 +18,13 @@ The Grateful Dead played Smokestack Lightning on 59 nights that survive on tape,
 
 ## LONGEST VERSIONS ON TAPE
 
-- 23:40[February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
-- 15:42[February 19, 1971](https://dialadead.com/show/1971-02-19) — Capitol Theatre, Port Chester, NY
-- 15:05[February 8, 1970](https://dialadead.com/show/1970-02-08) — Fillmore West, San Francisco, CA
-- 13:12[June 6, 1969](https://dialadead.com/show/1969-06-06) — Fillmore West, San Francisco, CA
-- 13:01[March 25, 1972](https://dialadead.com/show/1972-03-25) — Academy of Music, New York, NY
+- 17:27[February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
+- 14:31[February 19, 1971](https://dialadead.com/show/1971-02-19) — Capitol Theatre, Port Chester, NY
+- 14:23[February 8, 1970](https://dialadead.com/show/1970-02-08) — Fillmore West, San Francisco, CA
+- 12:46[March 25, 1972](https://dialadead.com/show/1972-03-25) — Academy of Music, New York, NY
+- 12:20[December 7, 1971](https://dialadead.com/show/1971-12-07) — Felt Forum, Madison Square Garden, New York, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -88,7 +90,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 28, 1985](https://dialadead.com/show/1985-03-28) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [April 7, 1985](https://dialadead.com/show/1985-04-07) — The Spectrum, Philadelphia, PA
 - [June 14, 1985](https://dialadead.com/show/1985-06-14) — Greek Theatre, University of California, Berkeley, CA
-- [June 24, 1985](https://dialadead.com/show/1985-06-24) — River Bend Music Center, Cincinnati, OH
+- [June 24, 1985](https://dialadead.com/show/1985-06-24) — Riverbend Music Center, Cincinnati, OH
 - [July 14, 1985](https://dialadead.com/show/1985-07-14) — Ventura County Fairgrounds, Ventura, CA
 - [September 3, 1985](https://dialadead.com/show/1985-09-03) — Starlight Theatre, Kansas City, MO
 - [September 15, 1985](https://dialadead.com/show/1985-09-15) — Devore Field, Chula Vista, CA
@@ -112,7 +114,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1988 · 3 nights
 
 - [April 5, 1988](https://dialadead.com/show/1988-04-05) — Hartford Civic Center, Hartford, CT
-- [July 30, 1988](https://dialadead.com/show/1988-07-30) — Laguna Seca Recreation Area, Monterey, CA
+- [July 30, 1988](https://dialadead.com/show/1988-07-30) — Laguna Seca Raceway, Monterey, CA
 - [October 15, 1988](https://dialadead.com/show/1988-10-15) — Bayfront Center Arena, St. Petersburg, FL
 
 ### 1989 · 3 nights

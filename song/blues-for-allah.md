@@ -23,6 +23,8 @@ The Grateful Dead played Blues for Allah on 7 nights that survive on tape, from 
 - 9:02[March 31, 1991](https://dialadead.com/show/1991-03-31) — Greensboro Coliseum, Greensboro, NC
 - 8:18[June 17, 1975](https://dialadead.com/show/1975-06-17) — Winterland Arena, San Francisco, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (7)
 
 ### 1975 · 6 nights

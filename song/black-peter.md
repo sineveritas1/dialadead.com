@@ -37,10 +37,12 @@ Story from [“Black Peter (song)” on Wikipedia](https://en.wikipedia.org/wiki
 ## LONGEST VERSIONS ON TAPE
 
 - 14:07[January 17, 1979](https://dialadead.com/show/1979-01-17) — Veterans Memorial Coliseum, New Haven, CT
-- 13:40[December 30, 1969](https://dialadead.com/show/1969-12-30) — Boston Tea Party, Boston, MA
-- 13:24[December 21, 1978](https://dialadead.com/show/1978-12-21) — The Summit, Houston, TX
-- 13:17[October 12, 1977](https://dialadead.com/show/1977-10-12) — Manor Downs, Austin, TX
-- 13:16[January 31, 1978](https://dialadead.com/show/1978-01-31) — Uptown Theatre, Chicago, IL
+- 13:17[December 21, 1978](https://dialadead.com/show/1978-12-21) — The Summit, Houston, TX
+- 12:53[January 31, 1978](https://dialadead.com/show/1978-01-31) — Uptown Theatre, Chicago, IL
+- 12:41[March 1, 1987](https://dialadead.com/show/1987-03-01) — Henry J. Kaiser Convention Center, Oakland, CA
+- 12:36[October 12, 1977](https://dialadead.com/show/1977-10-12) — Manor Downs, Austin, TX
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -416,7 +418,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 19, 1990](https://dialadead.com/show/1990-07-19) — Deer Creek Music Center, Noblesville, IN
 - [September 7, 1990](https://dialadead.com/show/1990-09-07) — Richfield Coliseum, Richfield, OH
 - [September 11, 1990](https://dialadead.com/show/1990-09-11) — The Spectrum, Philadelphia, PA
-- [October 17, 1990](https://dialadead.com/show/1990-10-17) — Gruga Halle, Essen, Germany
+- [October 17, 1990](https://dialadead.com/show/1990-10-17) — Grugahalle, Essen, Germany
 - [October 30, 1990](https://dialadead.com/show/1990-10-30) — Wembley Arena, London, England
 - [December 8, 1990](https://dialadead.com/show/1990-12-08) — Compton Terrace Amphitheatre, Tempe, AZ
 

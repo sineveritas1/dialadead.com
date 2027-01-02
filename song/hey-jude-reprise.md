@@ -18,11 +18,13 @@ The Grateful Dead played Hey Jude Reprise on 13 nights that survive on tape, fro
 
 ## LONGEST VERSIONS ON TAPE
 
-- 2:53[July 3, 1988](https://dialadead.com/show/1988-07-03) — Oxford Plains Speedway, Oxford, ME
 - 2:48[June 26, 1988](https://dialadead.com/show/1988-06-26) — Pittsburgh Civic Arena, Pittsburgh, PA
+- 2:39[July 3, 1988](https://dialadead.com/show/1988-07-03) — Oxford Plains Speedway, Oxford, ME
 - 2:30[July 18, 1989](https://dialadead.com/show/1989-07-18) — Alpine Valley Music Theatre, East Troy, WI
-- 2:23[September 22, 1988](https://dialadead.com/show/1988-09-22) — Madison Square Garden, New York, NY
 - 2:22[September 16, 1988](https://dialadead.com/show/1988-09-16) — Madison Square Garden, New York, NY
+- 2:22[September 22, 1988](https://dialadead.com/show/1988-09-22) — Madison Square Garden, New York, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

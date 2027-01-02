@@ -31,10 +31,12 @@ Story from [“In the Midnight Hour” on Wikipedia](https://en.wikipedia.org/wi
 ## LONGEST VERSIONS ON TAPE
 
 - 31:14[September 3, 1967](https://dialadead.com/show/1967-09-03) — Dance Hall, Rio Nido, CA
-- 19:22[November 19, 1966](https://dialadead.com/show/1966-11-19) — Fillmore Auditorium, San Francisco, CA
-- 18:26[September 16, 1966](https://dialadead.com/show/1966-09-16) — Avalon Ballroom, San Francisco, CA
-- 12:34[April 10, 1971](https://dialadead.com/show/1971-04-10) — East Hall, Franklin & Marshall College, Lancaster, PA
+- 19:18[November 19, 1966](https://dialadead.com/show/1966-11-19) — Fillmore Auditorium, San Francisco, CA
+- 17:51[September 16, 1966](https://dialadead.com/show/1966-09-16) — Avalon Ballroom, San Francisco, CA
+- 12:25[April 10, 1971](https://dialadead.com/show/1971-04-10) — East Hall, Franklin & Marshall College, Lancaster, PA
 - 11:50[February 14, 1968](https://dialadead.com/show/1968-02-14) — Carousel Ballroom, San Francisco, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -117,7 +119,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1988 · 1 night
 
-- [July 31, 1988](https://dialadead.com/show/1988-07-31) — Laguna Seca Recreation Area, Monterey, CA
+- [July 31, 1988](https://dialadead.com/show/1988-07-31) — Laguna Seca Raceway, Monterey, CA
 
 ### 1989 · 1 night
 

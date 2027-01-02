@@ -21,8 +21,10 @@ The Grateful Dead played Wave to the Wind on 22 nights that survive on tape, fro
 - 10:24[April 1, 1993](https://dialadead.com/show/1993-04-01) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - 9:38[March 8, 1992](https://dialadead.com/show/1992-03-08) — Capital Centre, Landover, MD
 - 9:23[March 13, 1992](https://dialadead.com/show/1992-03-13) — Nassau Veterans Memorial Coliseum, Uniondale, NY
-- 9:09[February 22, 1992](https://dialadead.com/show/1992-02-22) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 9:04[February 22, 1992](https://dialadead.com/show/1992-02-22) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - 8:42[March 23, 1992](https://dialadead.com/show/1992-03-23) — The Palace, Auburn Hills, MI
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

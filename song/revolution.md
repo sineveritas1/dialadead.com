@@ -18,11 +18,13 @@ The Grateful Dead played Revolution on 11 nights that survive on tape, from Octo
 
 ## LONGEST VERSIONS ON TAPE
 
-- 6:27[April 8, 1985](https://dialadead.com/show/1985-04-08) — The Spectrum, Philadelphia, PA
-- 6:02[October 20, 1984](https://dialadead.com/show/1984-10-20) — Carrier Dome, Syracuse U, Syracuse, NY
-- 6:02[November 8, 1985](https://dialadead.com/show/1985-11-08) — Rochester Community War Memorial Auditorium, Rochester, NY
-- 5:18[October 17, 1983](https://dialadead.com/show/1983-10-17) — Olympic Arena, Lake Placid, NY
-- 5:14[October 31, 1983](https://dialadead.com/show/1983-10-31) — Marin Veterans Memorial Auditorium, San Rafael, CA
+- 5:46[October 20, 1984](https://dialadead.com/show/1984-10-20) — Carrier Dome, Syracuse U, Syracuse, NY
+- 5:15[November 8, 1985](https://dialadead.com/show/1985-11-08) — Rochester Community War Memorial Auditorium, Rochester, NY
+- 5:12[October 17, 1983](https://dialadead.com/show/1983-10-17) — Olympic Arena, Lake Placid, NY
+- 5:10[October 31, 1983](https://dialadead.com/show/1983-10-31) — Marin Veterans Memorial Auditorium, San Rafael, CA
+- 5:08[October 12, 1983](https://dialadead.com/show/1983-10-12) — Madison Square Garden, New York, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (11)
 

@@ -18,11 +18,13 @@ The Grateful Dead played It's All Over Now on 162 nights that survive on tape, f
 
 ## LONGEST VERSIONS ON TAPE
 
-- 11:52[April 30, 1977](https://dialadead.com/show/1977-04-30) — The Palladium, New York, NY
-- 11:40[May 4, 1980](https://dialadead.com/show/1980-05-04) — Baltimore Civic Center, Baltimore, MD
-- 10:47[April 17, 1982](https://dialadead.com/show/1982-04-17) — Hartford Civic Center, Hartford, CT
-- 10:46[February 17, 1982](https://dialadead.com/show/1982-02-17) — Warfield Theatre, San Francisco, CA
-- 10:35[October 25, 1985](https://dialadead.com/show/1985-10-25) — The Sportatorium, Pembroke Pines, FL
+- 9:33[September 12, 1985](https://dialadead.com/show/1985-09-12) — Henry J. Kaiser Convention Center, Oakland, CA
+- 9:25[March 9, 1985](https://dialadead.com/show/1985-03-09) — Berkeley Community Theatre, Berkeley, CA
+- 9:20[September 6, 1985](https://dialadead.com/show/1985-09-06) — Red Rocks Amphitheatre, Morrison, CO
+- 9:18[June 21, 1983](https://dialadead.com/show/1983-06-21) — Merriweather Post Pavilion, Columbia, MD
+- 9:14[September 19, 1987](https://dialadead.com/show/1987-09-19) — Madison Square Garden, New York, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

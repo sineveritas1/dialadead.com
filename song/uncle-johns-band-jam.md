@@ -21,6 +21,8 @@ The Grateful Dead played Uncle John's Band Jam on 4 nights that survive on tape,
 - 1:55[November 1, 1969](https://dialadead.com/show/1969-11-01) — Family Dog at the Great Highway, San Francisco, CA
 - 1:46[November 7, 1969](https://dialadead.com/show/1969-11-07) — Fillmore Auditorium, San Francisco, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (4)
 
 ### 1969 · 3 nights

@@ -24,6 +24,8 @@ The Grateful Dead played Ollin Arageed on 11 nights that survive on tape, from A
 - 7:02[December 30, 1986](https://dialadead.com/show/1986-12-30) — Henry J. Kaiser Convention Center, Oakland, CA
 - 5:48[March 13, 1985](https://dialadead.com/show/1985-03-13) — Berkeley Community Theatre, Berkeley, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 * Probably includes the jam that followed: the tape keeps both on one track.
 
 ## EVERY NIGHT (11)

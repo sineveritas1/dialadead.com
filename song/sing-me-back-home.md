@@ -18,11 +18,13 @@ The Grateful Dead played Sing Me Back Home on 37 nights that survive on tape, fr
 
 ## LONGEST VERSIONS ON TAPE
 
-- 13:14[May 26, 1972](https://dialadead.com/show/1972-05-26) — The Strand Lyceum, London, England
-- 11:30[May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, Germany
-- 11:29[May 7, 1972](https://dialadead.com/show/1972-05-07) — Bickershaw Festival, Wigan, England
-- 11:28[May 4, 1972](https://dialadead.com/show/1972-05-04) — L'Olympia, Paris, France
-- 11:21[July 2, 1971](https://dialadead.com/show/1971-07-02) — Fillmore West, San Francisco, CA
+- 11:22[May 7, 1972](https://dialadead.com/show/1972-05-07) — Bickershaw Festival, Wigan, England
+- 11:13[May 4, 1972](https://dialadead.com/show/1972-05-04) — L'Olympia, Paris, France
+- 10:44[May 26, 1972](https://dialadead.com/show/1972-05-26) — The Strand Lyceum, London, England
+- 10:35[May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, Germany
+- 10:08[August 27, 1972](https://dialadead.com/show/1972-08-27) — Old Renaissance Faire Grounds, Veneta, OR
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -74,7 +76,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 17, 1972](https://dialadead.com/show/1972-09-17) — Baltimore Civic Center, Baltimore, MD
 - [September 30, 1972](https://dialadead.com/show/1972-09-30) — American University, Washington, DC
 - [October 26, 1972](https://dialadead.com/show/1972-10-26) — Music Hall, Cincinnati, OH
-- [November 14, 1972](https://dialadead.com/show/1972-11-14) — Oklahoma City Music Hall, Oklahoma City, OK
+- [November 14, 1972](https://dialadead.com/show/1972-11-14) — Civic Center Music Hall, Oklahoma City, OK
 - [December 12, 1972](https://dialadead.com/show/1972-12-12) — Winterland Arena, San Francisco, CA
 - [December 31, 1972](https://dialadead.com/show/1972-12-31) — Winterland Arena, San Francisco, CA
 

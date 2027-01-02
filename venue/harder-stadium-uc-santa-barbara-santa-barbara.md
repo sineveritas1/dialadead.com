@@ -1,6 +1,6 @@
-[Home](https://dialadead.com/) › [Connections](https://dialadead.com/connections) › [Venues](https://dialadead.com/venues) › UC Santa Barbara Stadium
+[Home](https://dialadead.com/) › [Connections](https://dialadead.com/connections) › [Venues](https://dialadead.com/venues) › Harder Stadium, UC Santa Barbara
 
-# UC Santa Barbara Stadium
+# Harder Stadium, UC Santa Barbara
 
 Santa Barbara, CA
 
@@ -39,4 +39,4 @@ Story from [“Harder Stadium” on Wikipedia](https://en.wikipedia.org/wiki/Har
 Counted from tapes on Archive.org. The band played here more often than survives on tape in some years.
 
 ---
-Source: https://dialadead.com/venue/uc-santa-barbara-stadium-santa-barbara · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt
+Source: https://dialadead.com/venue/harder-stadium-uc-santa-barbara-santa-barbara · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt

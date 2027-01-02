@@ -18,11 +18,13 @@ The Grateful Dead played The Same Thing on 48 nights that survive on tape, from 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 12:52[September 16, 1966](https://dialadead.com/show/1966-09-16) — Avalon Ballroom, San Francisco, CA
-- 12:09[November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
-- 12:09[March 18, 1967](https://dialadead.com/show/1967-03-18) — Winterland Arena, San Francisco, CA
-- 12:07*[December 28, 1991](https://dialadead.com/show/1991-12-28) — Oakland-Alameda County Coliseum Arena, Oakland, CA
-- 10:44[November 19, 1966](https://dialadead.com/show/1966-11-19) — Fillmore Auditorium, San Francisco, CA
+- 12:06[September 16, 1966](https://dialadead.com/show/1966-09-16) — Avalon Ballroom, San Francisco, CA
+- 12:06*[December 28, 1991](https://dialadead.com/show/1991-12-28) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 11:46[November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
+- 10:15[March 18, 1967](https://dialadead.com/show/1967-03-18) — Winterland Arena, San Francisco, CA
+- 9:50[November 19, 1966](https://dialadead.com/show/1966-11-19) — Fillmore Auditorium, San Francisco, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 * Probably includes the jam that followed: the tape keeps both on one track.
 

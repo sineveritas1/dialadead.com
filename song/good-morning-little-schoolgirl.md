@@ -30,11 +30,13 @@ Story from [“Good Morning, School Girl” on Wikipedia](https://en.wikipedia.o
 
 ## LONGEST VERSIONS ON TAPE
 
-- 17:47[April 12, 1970](https://dialadead.com/show/1970-04-12) — Fillmore West, San Francisco, CA
-- 15:29[February 3, 1968](https://dialadead.com/show/1968-02-03) — The Crystal Ballroom, Portland, OR
+- 17:44[April 12, 1970](https://dialadead.com/show/1970-04-12) — Fillmore West, San Francisco, CA
+- 15:26[February 3, 1968](https://dialadead.com/show/1968-02-03) — The Crystal Ballroom, Portland, OR
 - 15:22[February 2, 1968](https://dialadead.com/show/1968-02-02) — The Crystal Ballroom, Portland, OR
-- 14:55[August 21, 1968](https://dialadead.com/show/1968-08-21) — Fillmore West, San Francisco, CA
-- 13:49[January 17, 1968](https://dialadead.com/show/1968-01-17) — Carousel Ballroom, San Francisco, CA
+- 14:54[August 21, 1968](https://dialadead.com/show/1968-08-21) — Fillmore West, San Francisco, CA
+- 13:45[January 17, 1968](https://dialadead.com/show/1968-01-17) — Carousel Ballroom, San Francisco, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -52,11 +54,11 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1966 · 6 nights
 
-- [February 25, 1966](https://dialadead.com/show/1966-02-25) — Ivar Theater, Los Angeles, CA
+- [February 25, 1966](https://dialadead.com/show/1966-02-25) — Empire Studios, Sunset Acid Test, Los Angeles, CA
 - [July 16, 1966](https://dialadead.com/show/1966-07-16) — Fillmore Auditorium, San Francisco, CA
 - [July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
 - [September 16, 1966](https://dialadead.com/show/1966-09-16) — Avalon Ballroom, San Francisco, CA
-- [October 7, 1966](https://dialadead.com/show/1966-10-07) — Winterland Arena, San Francisco, CA
+- [October 7, 1966](https://dialadead.com/show/1966-10-07) — Fillmore Auditorium, San Francisco, CA
 - [November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
 
 ### 1967 · 6 nights
@@ -100,11 +102,11 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 17, 1969](https://dialadead.com/show/1969-04-17) — Washington University, St. Louis, MO
 - [April 20, 1969](https://dialadead.com/show/1969-04-20) — Clark University, Worcester, MA
 - [April 22, 1969](https://dialadead.com/show/1969-04-22) — The Ark, Boston, MA
-- [April 25, 1969](https://dialadead.com/show/1969-04-25) — Electric Theater, Chicago, IL
+- [April 25, 1969](https://dialadead.com/show/1969-04-25) — Kinetic Playground, Chicago, IL
 - [May 11, 1969](https://dialadead.com/show/1969-05-11) — Aztec Bowl, San Diego State U., San Diego, CA
 - [May 16, 1969](https://dialadead.com/show/1969-05-16) — Campolindo High School, Moraga, CA
-- [May 29, 1969](https://dialadead.com/show/1969-05-29) — Robertson Gym, U.C.S.B., Santa Barbara, CA
-- [June 13, 1969](https://dialadead.com/show/1969-06-13) — Fresno Convention Center, Fresno, CA
+- [May 29, 1969](https://dialadead.com/show/1969-05-29) — Robertson Gym, UC Santa Barbara, Santa Barbara, CA
+- [June 13, 1969](https://dialadead.com/show/1969-06-13) — Selland Arena, Fresno, CA
 - [September 6, 1969](https://dialadead.com/show/1969-09-06) — Family Dog at the Great Highway, San Francisco, CA
 - [November 21, 1969](https://dialadead.com/show/1969-11-21) — Cal Expo, Building A, Sacramento, CA
 - [December 4, 1969](https://dialadead.com/show/1969-12-04) — Fillmore West, San Francisco, CA

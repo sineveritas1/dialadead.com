@@ -18,11 +18,13 @@ The Grateful Dead played I Want to Tell You on 7 nights that survive on tape, fr
 
 ## LONGEST VERSIONS ON TAPE
 
-- 6:01[March 22, 1995](https://dialadead.com/show/1995-03-22) — Charlotte Coliseum, Charlotte, NC
-- 5:52[July 29, 1994](https://dialadead.com/show/1994-07-29) — Buckeye Lake Music Center, Hebron, OH
-- 5:06[October 15, 1994](https://dialadead.com/show/1994-10-15) — Madison Square Garden, New York, NY
+- 5:51[July 29, 1994](https://dialadead.com/show/1994-07-29) — Buckeye Lake Music Center, Hebron, OH
 - 5:02[May 24, 1995](https://dialadead.com/show/1995-05-24) — Memorial Stadium, Seattle, WA
-- 4:42[July 1, 1994](https://dialadead.com/show/1994-07-01) — Shoreline Amphitheatre, Mountain View, CA
+- 4:56[October 15, 1994](https://dialadead.com/show/1994-10-15) — Madison Square Garden, New York, NY
+- 4:39[March 22, 1995](https://dialadead.com/show/1995-03-22) — Charlotte Coliseum, Charlotte, NC
+- 4:30[July 1, 1994](https://dialadead.com/show/1994-07-01) — Shoreline Amphitheatre, Mountain View, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (7)
 

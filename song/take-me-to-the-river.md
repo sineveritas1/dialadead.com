@@ -18,10 +18,12 @@ The Grateful Dead played Take Me to the River on 4 nights that survive on tape, 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 6:18[June 21, 1995](https://dialadead.com/show/1995-06-21) — Knickerbocker Arena, Albany, NY
-- 4:54[June 30, 1995](https://dialadead.com/show/1995-06-30) — Three Rivers Stadium, Pittsburgh, PA
 - 4:50[July 6, 1995](https://dialadead.com/show/1995-07-06) — Riverport Amphitheatre, Maryland Heights, MO
-- 4:10[April 1, 1995](https://dialadead.com/show/1995-04-01) — Pyramid Arena, Memphis, TN
+- 4:13[June 21, 1995](https://dialadead.com/show/1995-06-21) — Knickerbocker Arena, Albany, NY
+- 4:13[June 30, 1995](https://dialadead.com/show/1995-06-30) — Three Rivers Stadium, Pittsburgh, PA
+- 4:03[April 1, 1995](https://dialadead.com/show/1995-04-01) — Pyramid Arena, Memphis, TN
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (4)
 

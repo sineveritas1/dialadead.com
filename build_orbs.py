@@ -47,8 +47,9 @@ def music(tracks):
     from build_songs import canon, clean_name
     names = lambda n: [canon(p) for p in re.split(r'\s*>\s*', clean_name(n)) if p.strip()]
     return [(names(n), s) for n, s in once(tracks) if s and s > 90 and not (TALK.search(n) and len(n.split()) < 6)]
-def longest(m, songs, best):
-    """The longest single song on the tape. A track that may hold two songs (the next one has no track of its own, or it runs longer than the record build_lengths.py checked) doesn't count."""
+def longest(m, songs, best, cut):
+    """The longest single song on the tape. A track that may hold two songs (the next one has no track of its own, or it runs longer than the record build_lengths.py checked) doesn't count. cut: the seconds of music in a track, where build_lengths.py measured it."""
+    m = [(t, cut.get(s, s)) for t, s in m]
     have = {_w(n) for t, _ in m for n in t}; nxt = {}
     for a, b in zip(songs, songs[1:] + ['']): nxt.setdefault(_w(a), []).append(b)
     for t, s in sorted(m, key=lambda x: -x[1]):
@@ -64,6 +65,7 @@ def main():
     try: old = json.load(open('orbs.json', encoding='utf-8'))['shows']
     except (OSError, ValueError): old = {}
     T = json.load(open('.tracks_cache.json')) if os.path.exists('.tracks_cache.json') else None
+    import build_lengths as Z; CUT = Z.measured(T, Z.load(Z.WAVES)) if T else {}
     full = lambda d: sum(S.bare(s) != S.UNKNOWN for t in days.get(d, []) for s in t['songs'])
     known = {S.bare(s) for x in days.values() for t in x for s in t['songs']}; shows = json.load(open('shows.json')); best = {a: v[0][1] + 2 for a, v in json.load(open('longest.json')).items() if v}
     tapes = {d: from_tape(T[d][1], d, known) for d in shows if full(d) < 5 and T.get(d)} if T else {}; todo = sorted(tapes)
@@ -79,7 +81,7 @@ def main():
             if T is None: r |= {a: old[d]['numbers'][a] for a in ('length', 'stretch', 'top') if a in old.get(d, {}).get('numbers', {})}
             elif d in T and T[d]:
                 m = music(T[d][1]); v = [s for _, s in m]; have = {_w(n) for t, _ in m for n in t}; sq = {_w(s) for s in b}
-                if len(v) >= 5: r['stretch'] = round(sum(v) / len(v) / 60, 2); r |= longest(m, b, best)
+                if len(v) >= 5: r['stretch'] = round(sum(v) / len(v) / 60, 2); r |= longest(m, b, best, CUT.get(d, {}))
                 if len(v) >= 5 and (len(sq & have) >= .8 * len(sq) or len(v) >= .9 * len(q)) and len(v) < 1.4 * len(q): r['length'] = round(sum(v) / 60)
         for s in q: last[S.bare(s)] = k
         if len(q) >= 5 and sum(a in r for a in READS) >= (3 if d in shows else 2): R[d] = r

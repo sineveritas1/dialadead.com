@@ -18,9 +18,11 @@ The Grateful Dead played The Seven on 3 nights that survive on tape, from Octobe
 
 ## LONGEST VERSIONS ON TAPE
 
-- 19:05[October 8, 1968](https://dialadead.com/show/1968-10-08) — The Matrix, San Francisco, CA
-- 10:01[October 10, 1968](https://dialadead.com/show/1968-10-10) — The Matrix, San Francisco, CA
+- 14:00[October 8, 1968](https://dialadead.com/show/1968-10-08) — The Matrix, San Francisco, CA
+- 9:55[October 10, 1968](https://dialadead.com/show/1968-10-10) — The Matrix, San Francisco, CA
 - 7:15[September 29, 1969](https://dialadead.com/show/1969-09-29) — Cafe au Go-Go, New York, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (3)
 

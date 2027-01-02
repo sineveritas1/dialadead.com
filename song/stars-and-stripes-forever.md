@@ -18,8 +18,10 @@ The Grateful Dead played Stars And Stripes Forever on 2 nights that survive on t
 
 ## LONGEST VERSIONS ON TAPE
 
-- 2:08[September 9, 1972](https://dialadead.com/show/1972-09-09) — Hollywood Palladium, Hollywood, CA
+- 2:07[September 9, 1972](https://dialadead.com/show/1972-09-09) — Hollywood Palladium, Hollywood, CA
 - 1:08[December 15, 1971](https://dialadead.com/show/1971-12-15) — Hill Auditorium, Ann Arbor, MI
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (2)
 

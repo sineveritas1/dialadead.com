@@ -18,11 +18,13 @@ The Grateful Dead played Seasons of My Heart on 8 nights that survive on tape, f
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:10[February 7, 1970](https://dialadead.com/show/1970-02-07) — Fillmore West, San Francisco, CA
-- 5:04[January 31, 1970](https://dialadead.com/show/1970-01-31) — The Warehouse, New Orleans, LA
-- 4:35[December 31, 1969](https://dialadead.com/show/1969-12-31) — Boston Tea Party, Boston, MA
-- 4:34[November 2, 1969](https://dialadead.com/show/1969-11-02) — Family Dog at the Great Highway, San Francisco, CA
+- 4:58[January 31, 1970](https://dialadead.com/show/1970-01-31) — The Warehouse, New Orleans, LA
 - 4:26[February 5, 1970](https://dialadead.com/show/1970-02-05) — Fillmore West, San Francisco, CA
+- 4:22[December 31, 1969](https://dialadead.com/show/1969-12-31) — Boston Tea Party, Boston, MA
+- 4:08[November 2, 1969](https://dialadead.com/show/1969-11-02) — Family Dog at the Great Highway, San Francisco, CA
+- 3:56[February 23, 1970](https://dialadead.com/show/1970-02-23) — Austin Municipal Auditorium, Austin, TX
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (8)
 

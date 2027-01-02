@@ -34,7 +34,7 @@
   {
    "table": "longest_versions",
    "title": "Longest versions",
-   "about": "Up to 10 longest tracks for each of 378 songs",
+   "about": "Up to 10 longest versions for each of 378 songs, quiet tuning left out",
    "columns": [
     "song",
     "rank",
@@ -44,7 +44,7 @@
     "city",
     "may_include_jam_after"
    ],
-   "rows": 2853,
+   "rows": 2858,
    "url": "https://dialadead.com/datasets/longest_versions.csv"
   },
   {

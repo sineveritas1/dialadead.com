@@ -24,6 +24,8 @@ The Grateful Dead played William Tell on 7 nights that survive on tape, from Nov
 - 1:08[February 28, 1969](https://dialadead.com/show/1969-02-28) — Fillmore West, San Francisco, CA
 - 1:07[January 25, 1969](https://dialadead.com/show/1969-01-25) — Avalon Ballroom, San Francisco, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (7)
 
 ### 1968 · 1 night

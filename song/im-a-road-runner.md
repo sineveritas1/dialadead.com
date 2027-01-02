@@ -18,8 +18,10 @@ The Grateful Dead played I'm a Road Runner on 2 nights that survive on tape, fro
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:07[March 21, 1986](https://dialadead.com/show/1986-03-21) — Hampton Coliseum, Hampton, VA
+- 4:40[March 21, 1986](https://dialadead.com/show/1986-03-21) — Hampton Coliseum, Hampton, VA
 - 4:05[March 31, 1986](https://dialadead.com/show/1986-03-31) — Providence Civic Center, Providence, RI
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (2)
 

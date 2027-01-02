@@ -18,11 +18,13 @@ The Grateful Dead played Weather Report Suite Prelude on 32 nights that survive 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 8:10*[March 26, 1973](https://dialadead.com/show/1973-03-26) — Baltimore Civic Center, Baltimore, MD
-- 6:42[December 1, 1973](https://dialadead.com/show/1973-12-01) — Boston Music Hall, Boston, MA
-- 6:27[July 25, 1974](https://dialadead.com/show/1974-07-25) — International Amphitheatre, Chicago, IL
+- 7:54*[March 26, 1973](https://dialadead.com/show/1973-03-26) — Baltimore Civic Center, Baltimore, MD
+- 6:32[December 1, 1973](https://dialadead.com/show/1973-12-01) — Boston Music Hall, Boston, MA
 - 6:00[November 19, 1972](https://dialadead.com/show/1972-11-19) — Hofheinz Pavilion, Houston, TX
-- 5:05[February 24, 1974](https://dialadead.com/show/1974-02-24) — Winterland Arena, San Francisco, CA
+- 5:59[July 25, 1974](https://dialadead.com/show/1974-07-25) — International Amphitheatre, Chicago, IL
+- 4:39[February 24, 1974](https://dialadead.com/show/1974-02-24) — Winterland Arena, San Francisco, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 * Probably includes the jam that followed: the tape keeps both on one track.
 
@@ -72,7 +74,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 23, 1974](https://dialadead.com/show/1974-06-23) — Jai-Alai Fronton, Miami, FL
 - [July 19, 1974](https://dialadead.com/show/1974-07-19) — Selland Arena, Fresno, CA
 - [July 25, 1974](https://dialadead.com/show/1974-07-25) — International Amphitheatre, Chicago, IL
-- [August 4, 1974](https://dialadead.com/show/1974-08-04) — Philadelphia Civic Arena, Philadelphia, PA
+- [August 4, 1974](https://dialadead.com/show/1974-08-04) — Philadelphia Civic Center, Philadelphia, PA
 - [September 10, 1974](https://dialadead.com/show/1974-09-10) — Alexandra Palace, London, England
 - [October 17, 1974](https://dialadead.com/show/1974-10-17) — Winterland Arena, San Francisco, CA
 - [October 18, 1974](https://dialadead.com/show/1974-10-18) — Winterland Arena, San Francisco, CA

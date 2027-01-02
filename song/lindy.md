@@ -22,6 +22,8 @@ The Grateful Dead played Lindy on 3 nights that survive on tape, from September 
 - 2:53[December 1, 1966](https://dialadead.com/show/1966-12-01) — The Matrix, San Francisco, CA
 - 2:50[September 16, 1966](https://dialadead.com/show/1966-09-16) — Avalon Ballroom, San Francisco, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (3)
 
 ### 1966 · 3 nights

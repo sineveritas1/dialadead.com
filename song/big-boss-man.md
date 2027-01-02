@@ -30,11 +30,13 @@ Story from [“Big Boss Man (song)” on Wikipedia](https://en.wikipedia.org/wik
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:42[March 23, 1972](https://dialadead.com/show/1972-03-23) — Academy of Music, New York, NY
-- 8:43[September 24, 1987](https://dialadead.com/show/1987-09-24) — The Spectrum, Philadelphia, PA
-- 7:58[March 22, 1972](https://dialadead.com/show/1972-03-22) — Academy of Music, New York, NY
-- 7:56[April 13, 1971](https://dialadead.com/show/1971-04-13) — Catholic Youth Center, Scranton, PA
-- 7:51[May 25, 1972](https://dialadead.com/show/1972-05-25) — The Strand Lyceum, London, England
+- 7:04[September 24, 1987](https://dialadead.com/show/1987-09-24) — The Spectrum, Philadelphia, PA
+- 6:52[June 16, 1990](https://dialadead.com/show/1990-06-16) — Shoreline Amphitheatre, Mountain View, CA
+- 6:44[August 5, 1971](https://dialadead.com/show/1971-08-05) — Hollywood Palladium, Hollywood, CA
+- 6:36[May 4, 1972](https://dialadead.com/show/1972-05-04) — L'Olympia, Paris, France
+- 6:04[April 14, 1972](https://dialadead.com/show/1972-04-14) — Tivoli Theater, Copenhagen, Denmark
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

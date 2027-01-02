@@ -18,9 +18,11 @@ The Grateful Dead played Down in the Bottom on 8 nights that survive on tape, fr
 
 ## LONGEST VERSIONS ON TAPE
 
-- 8:34[November 3, 1984](https://dialadead.com/show/1984-11-03) — Berkeley Community Theatre, Berkeley, CA
+- 7:31[November 3, 1984](https://dialadead.com/show/1984-11-03) — Berkeley Community Theatre, Berkeley, CA
 - 5:16[June 21, 1985](https://dialadead.com/show/1985-06-21) — Alpine Valley Music Theatre, East Troy, WI
 - 1:37[April 8, 1985](https://dialadead.com/show/1985-04-08) — The Spectrum, Philadelphia, PA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (8)
 

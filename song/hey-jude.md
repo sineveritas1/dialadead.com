@@ -18,11 +18,13 @@ The Grateful Dead played Hey Jude on 17 nights that survive on tape, from March 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:53[March 1, 1969](https://dialadead.com/show/1969-03-01) — Fillmore West, San Francisco, CA
+- 7:04[March 1, 1969](https://dialadead.com/show/1969-03-01) — Fillmore West, San Francisco, CA
 - 5:01[June 9, 1990](https://dialadead.com/show/1990-06-09) — Cal Expo Amphitheatre, Sacramento, CA
 - 3:49[July 2, 1989](https://dialadead.com/show/1989-07-02) — Sullivan Stadium, Foxboro, MA
-- 3:48[October 14, 1988](https://dialadead.com/show/1988-10-14) — Miami Arena, Miami, FL
+- 3:46[October 14, 1988](https://dialadead.com/show/1988-10-14) — Miami Arena, Miami, FL
 - 3:24[October 20, 1988](https://dialadead.com/show/1988-10-20) — The Summit, Houston, TX
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (17)
 

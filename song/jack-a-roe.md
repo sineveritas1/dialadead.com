@@ -30,11 +30,13 @@ Story from [“Jack Monroe (song)” on Wikipedia](https://en.wikipedia.org/wiki
 
 ## LONGEST VERSIONS ON TAPE
 
-- 8:03[May 18, 1977](https://dialadead.com/show/1977-05-18) — Fox Theatre, Atlanta, GA
-- 7:40[April 3, 1989](https://dialadead.com/show/1989-04-03) — Pittsburgh Civic Arena, Pittsburgh, PA
-- 7:24[May 15, 1977](https://dialadead.com/show/1977-05-15) — St. Louis Arena, St. Louis, MO
-- 7:22[January 15, 1979](https://dialadead.com/show/1979-01-15) — Springfield Civic Center Arena, Springfield, MA
-- 7:16[November 6, 1979](https://dialadead.com/show/1979-11-06) — The Spectrum, Philadelphia, PA
+- 6:53[November 6, 1979](https://dialadead.com/show/1979-11-06) — The Spectrum, Philadelphia, PA
+- 6:43[March 7, 1981](https://dialadead.com/show/1981-03-07) — Cole Field House, U of Maryland, College Park, MD
+- 6:25[June 8, 1977](https://dialadead.com/show/1977-06-08) — Winterland Arena, San Francisco, CA
+- 6:21[March 30, 1994](https://dialadead.com/show/1994-03-30) — The Omni, Atlanta, GA
+- 6:19[May 18, 1977](https://dialadead.com/show/1977-05-18) — Fox Theatre, Atlanta, GA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

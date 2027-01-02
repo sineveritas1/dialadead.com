@@ -168,7 +168,7 @@ const X=s=>s.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt()+';'), L1=k=>/[a-z]/i.test(
 // names that start with it, then any word that does, then first letters (GDTRFB), then anywhere
 function find(v){{
   const w=N(v), R=[[],[],[],[]]; if(!w) return ALL;
-  for(const x of ALL){{const n=N(x[0]), i=n.split(/\\s+/).map(a=>a[0]).join('');
+  for(const x of ALL){{const n=N(x[0])+(x[0]==='Satisfaction'?' i cant get no':''), i=n.split(/\\s+/).map(a=>a[0]).join('');
     const g=n.startsWith(w)?0:(' '+n).includes(' '+w)?1:w.length>1&&i.startsWith(w)?2:w.length>2&&n.includes(w)?3:-1; if(g>=0) R[g].push(x);}}
   return w.length===1&&R[0].length?R[0]:R.flat();
 }}

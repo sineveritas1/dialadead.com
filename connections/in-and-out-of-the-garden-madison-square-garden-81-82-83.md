@@ -93,7 +93,7 @@ Second set:
 
 Encore:
 
-- "[(I Can't Get No) Satisfaction](https://dialadead.com/song/i-cant-get-no-satisfaction)" > (Mick Jagger, Keith Richards)
+- "(I Can't Get No) Satisfaction" > (Mick Jagger, Keith Richards)
 - "[Brokedown Palace](https://dialadead.com/song/brokedown-palace)" (Garcia, Hunter)
 
 ### September 20, 1982

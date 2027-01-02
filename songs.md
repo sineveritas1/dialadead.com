@@ -157,7 +157,6 @@
 - [High Time](https://dialadead.com/song/high-time) 129
 - [How Long Blues](https://dialadead.com/song/how-long-blues) 5
 - [I Ain't Superstitious](https://dialadead.com/song/i-aint-superstitious) 7
-- [(I Can't Get No) Satisfaction](https://dialadead.com/song/i-cant-get-no-satisfaction) 30
 - [I Fought the Law](https://dialadead.com/song/i-fought-the-law) 36
 - [I Just Want to Make Love to You](https://dialadead.com/song/i-just-want-to-make-love-to-you) 4
 - [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 544
@@ -298,6 +297,7 @@
 - [Samba in the Rain](https://dialadead.com/song/samba-in-the-rain) 37
 - [The Same Thing](https://dialadead.com/song/the-same-thing) 48
 - [Samson and Delilah](https://dialadead.com/song/samson-and-delilah) 363
+- [Satisfaction](https://dialadead.com/song/satisfaction) 30
 - [Saw Mill](https://dialadead.com/song/saw-mill) 6
 - [Scarlet Begonias](https://dialadead.com/song/scarlet-begonias) 314
 - [Searchin'](https://dialadead.com/song/searchin) 3

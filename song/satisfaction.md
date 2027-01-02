@@ -1,8 +1,8 @@
-[Home](https://dialadead.com/) › [Connections](https://dialadead.com/connections) › [Songs](https://dialadead.com/songs) › (I Can't Get No) Satisfaction
+[Home](https://dialadead.com/) › [Connections](https://dialadead.com/connections) › [Songs](https://dialadead.com/songs) › Satisfaction
 
-# (I Can't Get No) Satisfaction
+# Satisfaction
 
-The Grateful Dead played (I Can't Get No) Satisfaction on 30 nights that survive on tape, from November 26, 1980 to August 1, 1994. The most on tape from one year is 9, in 1982. The longest gap between tapes is 5.9 years, from July 7, 1986 to June 18, 1992.
+The Grateful Dead played Satisfaction on 30 nights that survive on tape, from November 26, 1980 to August 1, 1994. The most on tape from one year is 9, in 1982. The longest gap between tapes is 5.9 years, from July 7, 1986 to June 18, 1992.
 
 **30** nights on tape
 
@@ -10,7 +10,7 @@ The Grateful Dead played (I Can't Get No) Satisfaction on 30 nights that survive
 
 **[Aug 1, 1994](https://dialadead.com/show/1994-08-01)** last on tape
 
-[▶ PLAY EVERY VERSION](https://dialadead.com/?song=%28I+Can%27t+Get+No%29+Satisfaction)
+[▶ PLAY EVERY VERSION](https://dialadead.com/?song=Satisfaction)
 
 ## NIGHTS ON TAPE, BY YEAR
 
@@ -26,7 +26,7 @@ The Grateful Dead played (I Can't Get No) Satisfaction on 30 nights that survive
 
 ## WHAT CAME NEXT
 
-The songs that most often followed (I Can't Get No) Satisfaction in the same set, out of 10 times in the setlists we have.
+The songs that most often followed Satisfaction in the same set, out of 10 times in the setlists we have.
 
 - [Brokedown Palace](https://dialadead.com/song/brokedown-palace) 6
 - [It's All Over Now, Baby Blue](https://dialadead.com/song/its-all-over-now-baby-blue) 4
@@ -94,11 +94,11 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ## ASK YOUR AI
 
-Use Dial-A-Dead to tell me the story of (I Can't Get No) Satisfaction by the Grateful Dead, then play one version from each era.
+Use Dial-A-Dead to tell me the story of Satisfaction by the Grateful Dead, then play one version from each era.
 
 Works once your AI is connected to `https://dialadead.com/mcp`. Free, no key. [How to connect](https://dialadead.com/agents)
 
-Counted from one recording of each night on Archive.org. The band played more shows than survive on tape, and tape labels can be wrong. [Report a mistake](mailto:hello@neondeadhead.com?subject=Fix%3A%20%28I%20Can%27t%20Get%20No%29%20Satisfaction) · [All the data](https://dialadead.com/data) · [← I Ain't Superstitious](https://dialadead.com/song/i-aint-superstitious) · [I Fought the Law →](https://dialadead.com/song/i-fought-the-law)
+Counted from one recording of each night on Archive.org. The band played more shows than survive on tape, and tape labels can be wrong. [Report a mistake](mailto:hello@neondeadhead.com?subject=Fix%3A%20Satisfaction) · [All the data](https://dialadead.com/data) · [← Samson and Delilah](https://dialadead.com/song/samson-and-delilah) · [Saw Mill →](https://dialadead.com/song/saw-mill)
 
 ---
-Source: https://dialadead.com/song/i-cant-get-no-satisfaction · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt
+Source: https://dialadead.com/song/satisfaction · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt

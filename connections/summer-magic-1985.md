@@ -315,7 +315,7 @@ Second set, continued:
 
 Encore:
 
-- "[(I Can't Get No) Satisfaction](https://dialadead.com/song/i-cant-get-no-satisfaction)" > (Mick Jagger, Keith Richards)
+- "(I Can't Get No) Satisfaction" > (Mick Jagger, Keith Richards)
 - "It's All Over Now, Baby Blue" (Dylan)
 
 ## CONNECTED

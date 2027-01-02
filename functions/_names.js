@@ -298,7 +298,7 @@ Saint of Circumstance=st of circumstance
 Salt Lake City
 Samba in the Rain
 Samson and Delilah=sampson and delilah|samson and deliah
-(I Can't Get No) Satisfaction=satisfaction
+Satisfaction=i can't get no satisfaction
 Saw Mill
 Scarlet Begonias=scarlet
 Searchin'

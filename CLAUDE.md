@@ -317,6 +317,12 @@ The cause of the second: a partial soundboard still outscored a complete audienc
   the weakest counts most. Each one says what it does, when to use it, which of our tools to use instead, and what happens with no match.
   Describe every input. Don't rename tools: saved setups would break.
   Scores move between scans by themselves (the same names got 5/5, then 3/5, on December 30, 2026): compare the scan time with the merge time before blaming a change.
+- **When a tool is added or changed, tell every platform (the owner's rule).** Connected apps read the live tool list themselves, but listings and our own words do not change by themselves. In the same pull request:
+  1. `functions/mcp.js`: the tool with its `outputSchema`, `INSTRUCTIONS`, a ready-made request in `PROMPTS` if it helps, and the same new version in `INFO` and `server.json` (merging that republishes the MCP Registry; PulseMCP and Glama read from there).
+  2. Our words: `agents.html`, `llms.txt`, `README.md`, `SKILL.md`, `build_resources.py`, `build_plugin.py`, the number of tools, and the one-line description in `server.json`.
+  3. The other doors, if the lookup suits them: `/api/…` with `openapi.json`, `_ask.js` (which feeds lean and `/a2a`) with its `SKILLS`, and WebMCP in `index.html`. Recount lean's tokens.
+  4. Run `build_pages.py`, then `audit_lists.py`: it fails if a tool is missing from a page that lists them, a tool count is wrong or the versions differ.
+  5. After the merge: check the registry shows the new version, then give the owner the list of places only they can update (Claude's and ChatGPT's directories once we are in them, where a new tool needs a new review, and any listing sent in by hand), with the text ready to paste.
 - **Lean MCP** (`/mcp/lean`, `functions/mcp/lean.js`): two plain-words tools over `_ask.js`, short text answers, no player or schemas. `/mcp` stays the main server and the only one in
   `server.json` and listings; lean is found through its card, the catalogs, `llms.txt` and `/agents#lean`. Those say "under 500 tokens to connect", so recount after changing its tools (414 in o200k at launch).
   Counted as `lean:<tool>`.

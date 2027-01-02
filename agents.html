@@ -82,7 +82,7 @@ addEventListener('DOMContentLoaded',()=>easyRead())</script>
 <p>Most people should use the main address above: it has every tool and the player. If your agent counts tokens, there is a lean one too:</p>
 <pre>https://dialadead.com/mcp/lean</pre>
 <ul>
-<li><b>Under 500 tokens to connect.</b> The main server takes about 8,500, because it describes 14 tools and all their results.</li>
+<li><b>Under 500 tokens to connect.</b> The main server takes about 9,400, because it describes 15 tools and all their results.</li>
 <li><b>Two tools, plain words.</b> <code>play_dead</code> gives a link that plays. <code>ask_dead</code> covers shows, setlists, songs, history, connections and how a night felt.</li>
 <li><b>Short answers.</b> Plain text with links and sources, and no audio file lists.</li>
 <li><b>Same shows and data,</b> free, with no key.</li>
@@ -111,6 +111,7 @@ addEventListener('DOMContentLoaded',()=>easyRead())</script>
 <dt>on_this_day, random_show</dt><dd>What they say.</dd>
 <dt>feel_show</dt><dd>How a night felt: its orb, drawn in the chat, and the five measured numbers behind it. You can push it.</dd>
 <dt>match_show</dt><dd>Nights by feel, like “a long Jerry night with a big bust-out”, or the nights most like one you love.</dd>
+<dt>dead_data</dt><dd>Every open table, searched and sorted in the chat: the two nights most alike, the longest shows, every song and performance. The same files are on <a href="/data">Dead Data</a>.</dd>
 <dt>dead_history</dt><dd>The stories behind the music: members, songs, venues, gear and culture. From Wikipedia (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), with links to fan essays.</dd>
 <dt>dead_connections</dt><dd><a href="/connections">Dead Connections</a>: what ties to a person, song, venue, record or night, or what two of them share.</dd>
 <dt>listening_chart</dt><dd>Most-played shows and songs, as anonymous totals.</dd>
@@ -121,7 +122,7 @@ addEventListener('DOMContentLoaded',()=>easyRead())</script>
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call",
        "params":{"name":"find_show","arguments":{"query":"Cornell 77"}}}'</pre>
 <p>Prefer a skill to MCP? <a href="/.well-known/agent-skills/grateful-dead/SKILL.md">SKILL.md</a> is one small file that shows a coding agent how to use the same lookups over plain web addresses.</p>
-<p>It is stateless Streamable HTTP and speaks MCP 2026-07-28 as well as the older handshake versions. The raw data is open too: <a href="/data">Dead Data</a>, <a href="/shows.json">shows.json</a>, <a href="/songs.json">songs.json</a>, <a href="/api/history?q=Wall%20of%20Sound">history search</a>, <a href="/api/connections?topic=Dark%20Star&amp;to=Winterland">connections</a>, <a href="/api/charts?days=7">the listening chart</a>, <a href="/api/feel?date=1977-05-08">how a night felt</a>, <a href="/api/match?like=1977-05-08">nights like it</a>, <a href="/openapi.json">openapi.json</a> and <a href="/llms.txt">llms.txt</a>.</p>
+<p>It is stateless Streamable HTTP and speaks MCP 2026-07-28 as well as the older handshake versions. The raw data is open too: <a href="/data">Dead Data</a>, <a href="/shows.json">shows.json</a>, <a href="/songs.json">songs.json</a>, <a href="/api/history?q=Wall%20of%20Sound">history search</a>, <a href="/api/connections?topic=Dark%20Star&amp;to=Winterland">connections</a>, <a href="/api/charts?days=7">the listening chart</a>, <a href="/api/data">the data tables</a>, <a href="/api/feel?date=1977-05-08">how a night felt</a>, <a href="/api/match?like=1977-05-08">nights like it</a>, <a href="/openapi.json">openapi.json</a> and <a href="/llms.txt">llms.txt</a>.</p>
 
 <h2>Free means free</h2>
 <p>Every tool, API and feed costs nothing, and your agent never needs a wallet. Agents that check prices first can read the <a href="/.well-known/x402">price list</a>: every entry is zero.</p>

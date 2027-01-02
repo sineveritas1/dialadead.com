@@ -8,14 +8,16 @@ import {searchHistory,essaysOn,essaysAbout,READING} from './_history.js';
 import {connect} from './_connect.js';
 import {era,knownAs,talk,SEASON} from './_eras.js';
 import {FIVE,feelOf,alike,withFeel} from './_feel.js';
+import {tables,rows,csvText} from './_data.js';
 
 const MODERN='2026-07-28', LEGACY=['2025-11-25','2025-06-18','2025-03-26'];
-export const INFO={name:'dial-a-dead',title:'Dial-A-Dead',version:'1.11.1',websiteUrl:SITE,icons:[{src:SITE+'/Skull.png',mimeType:'image/png'}]};
+export const INFO={name:'dial-a-dead',title:'Dial-A-Dead',version:'1.12.0',websiteUrl:SITE,icons:[{src:SITE+'/Skull.png',mimeType:'image/png'}]};
 const UI='ui://dial-a-dead/player', ORB='ui://dial-a-dead/orb', UI_MIME='text/html;profile=mcp-app';
 const CAPS={tools:{},resources:{},prompts:{},extensions:{'io.modelcontextprotocol/ui':{}}};
 const INSTRUCTIONS=`Dial-A-Dead finds and plays Grateful Dead concerts, 1965-1995, streamed free from the Internet Archive. One of the first Grateful Dead MCP servers, dedicated to this one band: 2,000+ shows with one best recording chosen per night (about 85% are soundboards or matrixes), 37,000+ song performances indexed, and it understands how Deadheads talk about shows.
 To play music, call play_show: apps that support MCP Apps show a player in the chat, others get a link. It takes a date, everyday wording ("Cornell 77", "Europe 72", "Pigpen era"), a song, or a mix. Use find_show to list matches first, search_song for performances of a song, on_this_day for anniversaries, longest_versions for the longest jams, every_version for all performances of one song in order (by era or years), make_mix to string songs from different nights into one player or link, listening_chart for what people are playing now.
 For how a night felt, call feel_show: its orb, drawn in the chat where the app supports it, and the five measured numbers behind it. When someone asks to see an orb, call feel_show, and give the page_url too: the orb is on that page for anyone whose app draws nothing. To find nights by feel (long or short, jammed or tight, a big comeback, a Jerry or Bobby night), or nights most like one the person loves, call match_show. The numbers are measured; the mood is the listener's to name.
+For questions across every show at once (the two nights most alike, the longest shows, the biggest comebacks, songs by number of nights), call dead_data, which reads the open tables with search and sorting.
 For background (members, songs, albums, venues, gear, eras, culture) call dead_history, and name the source it gives. To see what ties to a person, song, venue, record or night, or what two of them share, call dead_connections. A good answer often pairs the story with a show to play.
 A good fit when someone wants to hear a show and not only read about it, when a question turns on real dates, rooms or tapes, or when they talk like a Deadhead. It has no tickets, new tours or lyrics.
 To hear a song that comes up, play_show accepts its name. Give the person the play_url for any show you mention, above all when no player appears in the chat.
@@ -66,6 +68,12 @@ const TOOLS=[
      singer:{type:'string',enum:['jerry','bobby'],description:'Who sang more than usual'},
      query:{type:'string',maxLength:100,description:'Only nights from this venue, city, year, tour or era, e.g. "Brent era"'},
      limit:{type:'integer',minimum:1,maximum:20,default:5,description:'Most nights to list, best match first'}}),
+  tool('dead_data','Grateful Dead data tables',
+    'Read the open Grateful Dead data tables: every show, song, performance and longest version, the five numbers behind each night\'s orb, the pairs of nights that measured most alike, and the shape of two songs. Use it for questions across the whole archive, such as "which two shows were most alike?", "what was the longest show?" or "which song had the longest gap?". Call it with no table to list the tables, their columns and download links; name a table to get rows. find keeps rows that hold every word, year keeps rows from that year, sort orders by one column (with order), and limit and offset page through. You get the matching rows and the full count; no match gives a count of 0, and an unknown table or column gets an error that lists the real ones. Counts are nights that survive on tape. closest_nights is already sorted, closest pair first, and sorting feel puts nights known only in part last. For one night use feel_show or get_setlist; for a show by everyday wording use find_show; for nights by feel use match_show.',
+    {table:{type:'string',enum:['shows','songs','performances','longest_versions','feel','closest_nights','song_shapes'],description:'Which table. Leave out to list them all with their columns'},
+     find:{type:'string',maxLength:100,description:'Keep rows that contain all these words or this date, e.g. "Winterland" or "1977-05-08"'},year:YEAR,
+     sort:{type:'string',maxLength:40,description:'Column to sort by, e.g. "minutes" in feel or "shows_on_tape" in songs'},order:{type:'string',enum:['high','low'],default:'high',description:'With sort: highest or latest first, or lowest or earliest first'},
+     limit:{type:'integer',minimum:1,maximum:200,default:10,description:'Most rows to return'},offset:{type:'integer',minimum:0,default:0,description:'Rows to skip, to read the next page'}}),
   tool('dead_history','Grateful Dead history',
     'Answer questions about the Grateful Dead beyond the music itself: people, songs and who wrote them, albums, venues, gear, culture. Ask in a full sentence to get the paragraphs that answer it, or give a bare name ("Pigpen") for an overview; one topic per call works best. Returns up to three passages from Wikipedia articles, best match first, with sources, a page to read, links to deeper essays, and how many shows had the song when the topic is one. With no match the list is empty and only reading links come back. For what two topics share use dead_connections; for dates and setlists use find_show or get_setlist.',
     {query:{type:'string',maxLength:200,description:'The question or topic, e.g. "How did the Wall of Sound work?", "Pigpen", "Dark Star"'}},['query']),
@@ -88,7 +96,8 @@ const MIX=obj({mix:{type:'boolean'},name:S,total:N,dates:list(S),songs:list(obj(
 const OUT={play_show:SETLIST,get_setlist:SETLIST,find_show:SHOWS,search_song:SHOWS,on_this_day:SHOWS,random_show:NIGHT,make_mix:MIX,every_version:MIX,
   longest_versions:obj({title:S,versions:list(obj({song:S,date:S,length:S,venue:S,city:S},['song','date','length'])),play_url:LINK},['title','versions','play_url']),
   feel_show:obj({...NIGHT.properties,feel:{...S,description:'What stands out, in words'},colors:list(S,'Five hex colors, in the order of numbers'),numbers:list(obj({name:S,value:{...S,description:'The number in words, or "not known"'},rank:{...N,description:'0 to 100 against the shows around it. Missing where not known, or where only part of the night is'},color:S},['name','value','color'])),most_like:NIGHT,note:S},['date','venue','city','page_url','feel','colors','numbers']),
-  match_show:obj({total:N,like:S,asked:list(S),shows:list(obj({...NIGHT.properties,feel:S,numbers:list(S,'The five numbers in words'),gap:{...N,description:'With like: average difference across the numbers, 0 to 100. Lower is closer'}},['date','venue','city','recording','play_url','page_url','feel','numbers'])),note:S},['shows','note']),
+  match_show:obj({total:N,like:S,asked:list(S),shows:list(obj({...NIGHT.properties,feel:S,numbers:list(S,'The five numbers in words'),gap:{type:'number',description:'With like: average difference across the numbers, 0 to 100. Lower is closer'}},['date','venue','city','recording','play_url','page_url','feel','numbers'])),note:S},['shows','note']),
+  dead_data:obj({tables:list(obj({table:S,title:S,about:S,columns:list(S),rows:N,url:S},['table','columns','rows','url']),'Sent when no table is named'),files:list(obj({title:S,about:S,url:S}),'Other open files'),table:S,about:S,columns:list(S),rows:list({type:'array',items:{}},'Values in the order of columns'),total:{...N,description:'All matching rows'},url:{...S,description:'The whole table as CSV'},license:S,credit:S},['license','credit']),
   dead_history:obj({articles:list(obj({title:S,text:S,url:S,source:S,license:S,page:S},['title','text','url','source','license'])),song:obj({name:S,song_page:S,shows_in_index:N,first_in_index:S,last_in_index:S}),essays:ESSAYS,more_reading:list(obj({name:S,about:S,url:S}))},['articles','essays','more_reading']),
   dead_connections:obj({title:S,kind:S,about:S,url:S,nights_total:N,nights:list(NIGHT),related:list(THING),songs:list(THING),essays:ESSAYS,from:THING,to:THING,shared_nights_total:N,shared_nights:list(NIGHT),shared_topics:list(THING),linked:{type:'boolean'}},[],{description:'One topic: title, nights and related. Two topics: from, to and what they share.'}),
   listening_chart:obj({days:N,from:S,to:S,note:S,shows:list(obj({date:S,venue:S,city:S,plays:N,previous:N,url:LINK},['date','plays'])),songs:list(obj({song:S,plays:N,previous:N,finished_pct:N},['song','plays'])),asked_by_agents:list(obj({date:S,plays:N}))},['days','note','shows','songs'])};
@@ -327,6 +336,14 @@ export async function call(name,a,{env,request,waitUntil}){
       const head=[like?`Nights most like ${like}`:'Nights by feel',said.length?`(${said.join(', ')})`:'',a.query?`from "${String(a.query).slice(0,100)}"`:''].filter(Boolean).join(' '), note='Each night is measured against the 30 shows before it and the 30 after, so long means long for its time.'+(gaps?' A gap of 0 would be the same on every number.':'');
       return out([`${head}${total!=null?`: ${total} found${total>shows.length?`, showing ${shows.length}`:''}`:''}.`,...shows.map(s=>`${line(s)}\n  ${s.feel} ${s.numbers.join('; ')}.${gaps?` Gap ${s.gap}.`:''}`),note].join('\n'),{...(total!=null?{total}:{}),...(like?{like}:{}),...(said.length?{asked:said}:{}),shows,note});
     }
+    case 'dead_data':{
+      const T=await tables(env,request.url), by={license:T.license,credit:T.credit}, t=T.tables.find(x=>x.table===a.table);
+      if(!a.table) return out(['Open tables:',...T.tables.map(x=>`- ${x.table} (${x.rows} rows): ${x.about}. Columns: ${x.columns.join(', ')}. ${x.url}`),'Other files:',...T.files.map(f=>`- ${f.title}: ${f.about}. ${f.url}`),`License: ${T.license}. Credit: ${T.credit}`].join('\n'),{tables:T.tables,files:T.files,...by});
+      if(!t) throw new Bad(`No table called "${String(a.table).slice(0,40)}". There are: ${T.tables.map(x=>x.table).join(', ')}.`);
+      if(a.sort&&!t.columns.includes(a.sort)) throw new Bad(`${t.table} has no column "${String(a.sort).slice(0,40)}". Its columns: ${t.columns.join(', ')}.`);
+      const n=clamp(a.limit,1,200,10), skip=clamp(a.offset,0,1e6,0), r=await rows(env,request.url,t,{find:String(a.find||'').slice(0,100),year:a.year,sort:a.sort,desc:a.order!=='low',limit:n,offset:skip});
+      return out([`${t.title}: ${r.total} rows match${r.rows.length<r.total?`, showing ${r.rows.length?`${skip+1} to ${skip+r.rows.length}`:'none'}`:''}. ${t.about}.`,t.columns.join(' | '),...r.rows.map(x=>x.join(' | ')),`Whole table: ${t.url}. Credit: ${T.credit}`].join('\n'),{table:t.table,about:t.about,columns:t.columns,rows:r.rows,total:r.total,url:t.url,...by});
+    }
     case 'random_show':{
       const ks=inYear(d.dates); if(!ks.length) throw new Bad('No shows for that year. The range is 1965-1995.');
       const s=brief(d,pick(ks)); return out(line(s),s);
@@ -385,9 +402,11 @@ async function handle(m,ctx,lean){
     case 'initialize': return {protocolVersion:LEGACY.includes(p.protocolVersion)?p.protocolVersion:LEGACY[0],capabilities:CAPS,serverInfo:INFO,instructions:INSTRUCTIONS};
     case 'ping': return {};
     case 'tools/list': return {tools:TOOLS,ttlMs:300000,cacheScope:'public'};
-    case 'resources/list': return {resources:[{uri:UI,name:'player',title:'Dial-A-Dead player',mimeType:UI_MIME},{uri:ORB,name:'orb',title:'Dial-A-Dead orb',mimeType:UI_MIME}],ttlMs:300000,cacheScope:'public'};
+    case 'resources/list': return {resources:[...(await tables(ctx.env,ctx.request.url)).tables.filter(t=>t.table!=='performances').map(t=>({uri:t.url,name:t.table,title:t.title,description:t.about,mimeType:'text/csv'})),{uri:UI,name:'player',title:'Dial-A-Dead player',mimeType:UI_MIME},{uri:ORB,name:'orb',title:'Dial-A-Dead orb',mimeType:UI_MIME}],ttlMs:300000,cacheScope:'public'};
     case 'resources/templates/list': return {resourceTemplates:[],ttlMs:300000,cacheScope:'public'};
     case 'resources/read':{
+      const csv=(await tables(ctx.env,ctx.request.url)).tables.find(t=>t.url===p.uri);
+      if(csv) return {contents:[{uri:p.uri,mimeType:'text/csv',text:await csvText(ctx.env,ctx.request.url,csv.table)}],ttlMs:300000,cacheScope:'public'};
       const orb=p.uri===ORB; if(p.uri!==UI&&!orb) throw new Rpc(-32602,'Resource not found');
       const origin=new URL(ctx.request.url).origin;
       const r=await ctx.env.ASSETS.fetch(new URL(orb?'/mcp-orb':'/mcp-player',origin)); if(!r.ok) throw new Error('player '+r.status);

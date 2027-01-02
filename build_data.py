@@ -40,13 +40,50 @@ longest = json.load(open('longest.json'))   # build_lengths.py
 sizes['longest_versions.csv'] = out('longest_versions.csv', ['song', 'rank', 'date', 'seconds', 'venue', 'city'],
       [[k, i + 1, d, s, shows[d]['venue'], shows[d]['city']] for k, v in longest.items() for i, (d, s) in enumerate(v) if d in shows])
 clock = lambda s: f'{s // 60}:{s % 60:02d}'
+
+# The orb's numbers as a table, and the two nights that measured most alike (build_orbs.py; the same gap as functions/_feel.js).
+orbs = json.load(open('orbs.json'))['shows']; ranks = {k: v for k, v in json.load(open('orb/match.json')).items() if None not in v}
+import setlist_pages
+def where(k):
+    if k in shows: return shows[k]['venue'], shows[k]['city']
+    s = (setlist_pages.load().get(k) or [{}])[0]; return s.get('venue', ''), s.get('city', '')
+def feel(k):
+    o = orbs[k]; n = o['numbers']; g = lambda a: n.get(a, ''); top = n.get('top', ['', '']); sp = n.get('split', ['', '']); r = o['rank'] if not o.get('partial') else {}
+    return [k, *where(k), g('songs'), g('length'), g('stretch'), round(n['flow'] * 100) if 'flow' in n else '', g('back'), g('song'), *sp, *top, *(r.get(a, '') for a in ('length', 'stretch', 'flow', 'back', 'jerry')), 'part' if o.get('partial') else 'full', 'yes' if k in shows else 'no']
+def closest():
+    K = list(ranks); near = {}
+    for i, a in enumerate(K):
+        p, q, r, s, t = ranks[a]
+        for b in K[i + 1:]:
+            v = ranks[b]; d = abs(p - v[0]) + abs(q - v[1]) + abs(r - v[2]) + abs(s - v[3]) + abs(t - v[4])
+            if d < near.get(a, (999,))[0]: near[a] = (d, b)
+            if d < near.get(b, (999,))[0]: near[b] = (d, a)
+    both = lambda a, b: near[b][0] == near[a][0]      # as close as anything gets for either of them
+    rows = {(min(a, b), max(a, b)): (d / 5, 'yes' if both(a, b) else 'no') for a, (d, b) in near.items()}
+    return sorted(([d, a, *where(a), b, *where(b), abs(int(a[:4]) - int(b[:4])), m] for (a, b), (d, m) in rows.items()), key=lambda r: (r[0], r[1]))
+pairs = closest()
+sizes['feel.csv'] = out('feel.csv', ['date', 'venue', 'city', 'songs', 'minutes', 'minutes_a_song', 'percent_ran_together', 'comeback_shows', 'comeback_song', 'jerry_songs', 'bobby_songs', 'longest_song', 'longest_song_seconds',
+      'rank_show_length', 'rank_minutes_a_song', 'rank_ran_together', 'rank_comeback', 'rank_jerry', 'known', 'recording'], [feel(k) for k in sorted(orbs)])
+sizes['closest_nights.csv'] = out('closest_nights.csv', ['gap', 'night', 'venue', 'city', 'closest_night', 'closest_venue', 'closest_city', 'years_apart', 'closest_for_both'], pairs)
+sizes['song_shapes.csv'] = out('song_shapes.csv', ['song', 'date', 'venue', 'city', 'seconds', 'bpm', 'quietest_at_seconds', 'shape'],
+      [[j['song'], v['date'], v['venue'], v['city'], v['measured'].get('seconds', ''), v['measured'].get('bpm') or '', v['measured'].get('quietest_at', ''), v['measured'].get('shape', '')] for j in (json.load(open(f'shape/{s}.json')) for s in ('morning-dew', 'eyes-of-the-world')) for v in j['versions']])
 def mix(k):   # link format: parseMix() in index.html
     return '/?mix=' + '~'.join(f'{d}:{urllib.parse.quote_plus(k)}' for d, _ in longest[k]) + '&name=' + urllib.parse.quote_plus('Longest ' + k)
 
 SETS = [('shows.csv', 'Shows', f'{len(shows):,} concerts: date, venue, city, recording type, Archive.org ID and play link', 'text/csv'),
         ('songs.csv', 'Songs', f'{len(songs):,} songs: shows on tape, first and last date, longest gap', 'text/csv'),
         ('longest_versions.csv', 'Longest versions', f'Up to 10 longest tracks for each of {len(longest)} songs', 'text/csv'),
-        ('performances.csv', 'Performances', f'{perf:,} rows: every song on every indexed night', 'text/csv')]
+        ('performances.csv', 'Performances', f'{perf:,} rows: every song on every indexed night', 'text/csv'),
+        ('feel.csv', 'How each night felt', f'{len(orbs):,} nights: the five numbers behind each orb, and where each ranks against the shows around it. “part” in the column known means we only have a piece of that night', 'text/csv'),
+        ('closest_nights.csv', 'Closest nights', f'{len(pairs):,} pairs: each full night and the one that measured most like it, closest first', 'text/csv'),
+        ('song_shapes.csv', 'Song shapes', 'Every version of Morning Dew and Eyes of the World: length, tempo, quietest moment and a line that shows how loud it was from start to end', 'text/csv')]
+# What is not a table of ours: bigger files with lists inside, or data under someone else's license.
+MORE = [('setlists/1977.json', 'Setlists in the order played', 'One file a year, 1965 to 1995. Source: gdshowsdb, MIT license', f'{SITE}/setlists/1977.json'),
+        ('orbs.json', 'Orbs', 'Every orb’s numbers, ranks and five colors', f'{SITE}/orbs.json'),
+        ('shape/morning-dew.json', 'The Shape of Morning Dew', 'Every version in full: loudness, tempo, who was in the band, the songs either side', f'{SITE}/shape/morning-dew.json'),
+        ('shape/eyes-of-the-world.json', 'The Shape of Eyes of the World', 'The same for Eyes of the World', f'{SITE}/shape/eyes-of-the-world.json'),
+        ('remembers.json', 'The song remembers', 'Eyes of the World, one night at a time. The voice is imagined, the facts are real', f'{SITE}/remembers.json'),
+        ('connections/nights.json', 'Nights and topics', 'Each date with its venue page and the topics tied to it', f'{SITE}/connections/nights.json')]
 LICENSE = 'https://creativecommons.org/licenses/by/4.0/'   # ours to give: dates, counts, rankings. Not the music, the Wikipedia text or the essays.
 CITE = f'Dial-A-Dead (NeonDeadhead). “Dead Data: Grateful Dead shows and songs on tape, {min(shows)[:4]}–{max(shows)[:4]}.” dialadead.com/data.'
 ld = {'@context': 'https://schema.org', '@type': 'DataCatalog', 'name': 'Dead Data', 'url': f'{SITE}/data', 'license': LICENSE,
@@ -143,10 +180,22 @@ details table{{width:200px;margin:4px 16px 14px}}
 <div class="plot" id="p2"><div class="bars">{cols(yr, 'nights')}</div>{AX}<div class="tip"></div></div>
 {table(yr, 'Nights')}
 
-<h2>Take the data</h2>
+<h2 id="twins">Two nights that felt the same</h2>
+<p>Every full show has five numbers: how long it ran, minutes a song, how much ran together, its biggest comeback, and Jerry or Bobby. We compared all {len(ranks):,} nights that have all five. These pairs came out closest.</p>
+<table><tr><th>Nights</th><th>Gap</th></tr>
+{''.join(f'<tr><td><a href="/show/{r[1]}">{nice(r[1])}</a> and <a href="/show/{r[4]}">{nice(r[4])}</a><span>{E(r[2])} · {E(r[5])}</span></td><td>{r[0]:.1f}</td></tr>' for r in pairs[:8])}
+</table>
+<p class="dim">Each number is ranked from 0 to 100 against the shows around it, so a night from 1977 can match one from 1995. The gap is the average difference between the two nights. Zero would be a perfect match.</p>
+
+<h2 id="files">Take the data</h2>
 <table><tr><th>File</th><th>Size</th></tr>
 {''.join(f'<tr><td><a href="/datasets/{f}" download>{f}</a><span>{d}</span></td><td>{size(sizes[f])}</td></tr>' for f, n, d, m in SETS)}
 </table>
+<h3>More, as JSON</h3>
+<table><tr><th>File</th><th>Size</th></tr>
+{''.join(f'<tr><td><a href="/{f}">{E(n)}</a><span>{E(d)}</span></td><td>{size(os.path.getsize(f))}</td></tr>' for f, n, d, u in MORE)}
+</table>
+<p>AI assistants can read every one of the CSV tables in a chat, with sorting and search, through the <a href="/agents">Dial-A-Dead connector</a>. Ask: “What two Dead shows were most alike?”</p>
 <h2>Use it, cite it</h2>
 <p>These files are free for anything, from a school paper to a book or an app, under <a href="{LICENSE}">CC BY 4.0</a>. All we ask is credit with a link. This works:</p>
 <div class="ask"><p>{CITE}</p><button onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent+' Accessed '+new Date().toLocaleDateString('en-US',{{year:'numeric',month:'long',day:'numeric'}})+'.').then(()=>this.textContent='COPIED')">COPY</button></div>
@@ -228,6 +277,12 @@ async function pick(k){{
 </html>
 '''
 open('data.html', 'w').write(page)
+# The list behind the MCP tool dead_data (functions/_data.js).
+def table_of(f, n, d):
+    with open(f'datasets/{f}', newline='') as h: r = csv.reader(h); head = next(r); rows = sum(1 for _ in r)
+    return {'table': f[:-4], 'title': n, 'about': d, 'columns': head, 'rows': rows, 'url': f'{SITE}/datasets/{f}'}
+json.dump({'tables': [table_of(f, n, d) for f, n, d, m in SETS], 'files': [{'title': n, 'about': d, 'url': u} for _, n, d, u in MORE], 'license': LICENSE, 'credit': 'Dial-A-Dead, https://dialadead.com/data'},
+          open('datasets/index.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 open('datasets/LICENSE.txt', 'w').write(f'''The CSV files in this folder are by Dial-A-Dead (NeonDeadhead), under Creative Commons Attribution 4.0 International.
 {LICENSE}
 

@@ -44,6 +44,7 @@ repo root.
 | `grateful-dead-ai.html`, `build_ai.py` | **Generated** roundup at `/grateful-dead-ai`, for "ai grateful dead tools": voices, generated jams, stems, art and data, mostly other people's. Same rule: open each link before adding it, keep `CHECKED` true, no voice clones made without the estate. |
 | `venues.txt` | Hand-written: one name per room for the many spellings in `shows.json`, with its Wikipedia article. |
 | `datasets/LICENSE.txt` | The CSV files are CC BY 4.0 (the owner's choice): our dates, counts and rankings only, never the music, the Wikipedia text or the essays. `build_data.py` writes it and the "Use it, cite it" box. |
+| `functions/_data.js`, `datasets/index.json` | `dead_data` and `/api/data`: the CSV tables, read a few rows at a time. AI apps often can't fetch our files, so every table we make goes in `SETS` in `build_data.py` **and** in the tool's `table` list (`audit_lists.py` checks). The CSVs are also MCP resources, all but `performances` (too big for a chat). |
 | `data.html`, `datasets/`, `build_data.py` | **Generated** "Dead Data" page at `/data` (song-by-year explorer; its song picker is our own, because a browser `datalist` only offers what matches the text already in the box, longest gaps, CSV downloads). Re-run after changing `shows.json`, `songs.json` or `history/`. |
 | `*.md` beside each page, `index.md`, `build_markdown.py` | **Generated** Markdown copy of every page in the sitemap, made from the finished HTML (`index.md` is `llms.txt`). See "Markdown for agents". |
 | `auth.md` | Hand-written: tells agents there is no login, key or sign-up. Keep it true. |
@@ -52,7 +53,7 @@ repo root.
 | `longest.json`, `build_lengths.py` | **Generated** top 10 longest versions per song. Lengths that stand out are checked against other tapes of the night (two songs on one track is common); `REAL` lists true ones that check would drop. ~30 min, polite pacing; `--offline` rewrites from `.tracks_cache.json`. Run `build_data.py` after. |
 | `fonts/` | Outfit and Unbounded, served by us (SIL Open Font License: keep the `OFL-*.txt` files). Cached for a year, so a new version needs a new file name. The homepage uses the smaller `outfit-600`; every other page gets `FONTS` from `build_pages.py`. |
 | `build_icons.py` | **Regenerates** the small `DadIcons` font embedded in `index.html`, which draws every symbol (▶ ★ ♥ ⤴ …). Not part of the served site. |
-| `functions/`     | Cloudflare Pages Functions: `/mcp`, `/a2a`, `/api/play`, `/api/charts`, `/api/history`, `/api/connections`, `/api/shows`, `/api/setlist`, `/api/song`, `/api/feel`, `/api/match` (the MCP lookups over HTTP, `_rest.js`), `/api/embed`, `/api/oembed`, `/api/usage`, `/api/tip`, `/.well-known/x402`, `/feed.xml`, `/feed.json`. See "AI agents and the play counter". |
+| `functions/`     | Cloudflare Pages Functions: `/mcp`, `/a2a`, `/api/play`, `/api/charts`, `/api/history`, `/api/connections`, `/api/shows`, `/api/setlist`, `/api/song`, `/api/feel`, `/api/match`, `/api/data` (the MCP lookups over HTTP, `_rest.js`), `/api/embed`, `/api/oembed`, `/api/usage`, `/api/tip`, `/.well-known/x402`, `/feed.xml`, `/feed.json`. See "AI agents and the play counter". |
 | `_routes.json`   | Limits Functions to those paths, so every other request stays plain static (and free). |
 | `today/`, `build_today.py` | **Generated** nights by month and day for the daily feed. Run by `build_pages.py`. |
 | `functions/_feel.js`, `mcp-orb.html`, `orb/match.json` | `feel_show` (a night's orb in the chat) and `match_show` (nights by feel, or like another). The last two files are **generated** by `build_orbs.write()`. Only full nights with a recording match; a trait fits at rank 60 and up (or 40 and down). |
@@ -252,7 +253,7 @@ with `--dry-run` before writing; the comparison block reports added/removed/
 changed dates against the current file.
 
 **After `shows.json` changes, rebuild in this order:** `build_lengths.py` (fetches only the tapes that changed, and other tapes to check long songs), `build_songs.py --offline`,
-`build_setlists.py`, `build_lengths.py --offline`, `build_shape.py --fetch`, `build_tempo.py --fetch`, `build_shape.py`, `build_orbs.py`, `build_remembers.py`, `build_data.py`, `build_pages.py`,
+`build_setlists.py`, `build_lengths.py --offline`, `build_shape.py --fetch`, `build_tempo.py --fetch`, `build_shape.py`, `build_orbs.py`, `build_remembers.py`, `build_pages.py`, `build_data.py`, `build_pages.py`,
 `audit_lists.py`. Then correct the counts in `llms.txt`, `README.md`, `agents.html`, `openapi.json`, `build_ai.py`, `build_resources.py` and `build_remembers.py`.
 
 **The audit of January 2027** found 12 concerts listed under two dates (12/29/79 was 12/29/77), 113 nights playing less than about 60% of the show when a fuller tape existed, and two nights we lacked.

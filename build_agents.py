@@ -21,6 +21,8 @@ SKILLS = [('play', 'Play a show, a song or a mix', 'Finds a Grateful Dead concer
            ['Find every Dark Star from 1972', 'Every Dark Star at Winterland', 'Longest Playing in the Band']),
           ('feel', 'How a night felt, and nights like it', 'Five measured numbers for a concert (length, minutes a song, how much ran together, the biggest comeback, Jerry or Bobby), and the nights that match a feel or another night.', ['music', 'recommendation', 'statistics'],
            ['How did 5/8/77 feel?', 'Nights like 5/8/77', 'A long Jerry night with a big comeback']),
+          ('data', 'Questions across every show', 'Reads the open data tables: the two nights most alike, the longest shows, and every show, song and performance, with download links.', ['data', 'statistics', 'research'],
+           ['Which two shows were most alike?', 'What were the longest shows?', 'What datasets do you have?']),
           ('history', 'Grateful Dead history', 'Answers questions about the band, crew, songs, records, gear and culture with passages from sourced articles, and links to essays.', ['history', 'music history', 'reference', 'grateful dead'],
            ['Who was Pigpen?', 'How did the Wall of Sound work?', 'What was the Grateful Dead hotline?']),
           ('connections', 'Connect people, songs, rooms and nights', 'Shows what ties to a person, song, venue, record or night, and what two of them share.', ['history', 'relationships', 'research'],

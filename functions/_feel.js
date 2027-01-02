@@ -22,7 +22,7 @@ export async function alike(env,url,date,ok=()=>true){
   const have=a.filter(x=>x!=null).length;
   return Object.keys(R).filter(k=>k!==date&&ok(k)).flatMap(k=>{
     let n=0, sum=0; a.forEach((x,i)=>{if(x!=null&&R[k][i]!=null){n++;sum+=Math.abs(x-R[k][i]);}});
-    return n===have?[[k,Math.round(sum/n)]]:[];
+    return n===have?[[k,Math.round(sum/n*10)/10]]:[];
   }).sort((x,y)=>x[1]-y[1]||(x[0]<y[0]?-1:1));
 }
 // Nights on the asked side of every trait, best first. 60 and up is high, 40 and down is low; the order goes by the weakest trait.

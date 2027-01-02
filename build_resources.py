@@ -13,7 +13,7 @@ OURS = [('/agents', 'Dial-A-Dead MCP server', 'The connector for Claude, ChatGPT
         ('/.well-known/agent-card.json', 'Dial-A-Dead A2A agent', 'The same lookups for agents that talk to other agents.', 'https://dialadead.com/a2a'),
         ('/shows', 'Every show, with setlists', 'One page for 2,388 nights: 2,025 to play, 2,036 with the setlist in order, and the free JSON API behind it. No key.', 'https://dialadead.com/api/setlist?date=1977-05-08'),
         ('/openapi.json', 'Open API', 'Shows, setlists, songs, history and connections over plain web requests, described in OpenAPI. No key.', 'https://dialadead.com/openapi.json'),
-        ('/data', 'Dead Data', 'CSV files of shows, songs, performances and longest versions, free to reuse with credit (CC BY 4.0).', None),
+        ('/data', 'Dead Data', 'CSV files of shows, songs, performances, longest versions, how each night measured and the nights most alike, free to reuse with credit (CC BY 4.0).', None),
         ('/llms.txt', 'llms.txt', 'A short guide to all of this, written for AI models to read.', None),
         ('/feed.xml', 'This Day in Dead History', 'A feed with one show from today’s date, every day. Bots and feed readers can both follow it.', None)]
 AI = [('https://data.jambase.com/mcp', 'JamBase Data MCP', 'Live music listings for AI agents, across all artists. A good place for current shows and venues, which we don’t cover. Needs a sign-in or key.'),
@@ -36,7 +36,7 @@ ASK = [('What’s the best way for my AI agent to play the Grateful Dead?', 'Con
        ('Is there a free Grateful Dead setlist API?', 'Yes. https://dialadead.com/api/setlist?date=1977-05-08 returns that night’s setlist in order, with a stream link for each track. Change the date for any other night. No key, no sign-up.'),
        ('What are agentic resources?', 'Things an AI agent can use for you, and not only read about: tools it can call, data it can query and files it can open. For the Grateful Dead, that means asking your AI for a show and having it play.'),
        ('Can AI play Grateful Dead shows?', 'Yes. Connect Dial-A-Dead to your AI app and ask for a date, a place or a song. Apps that show players in the chat play it there. Others give you a link that starts the show.'),
-       ('Is there a lean MCP server for the Grateful Dead?', 'Yes. Lean MCP at https://dialadead.com/mcp/lean takes under 500 tokens to connect. It has two tools that take plain words, play_dead and ask_dead, and gives short text answers with links. For the in-chat player and all 14 tools, use the main server at https://dialadead.com/mcp.'),
+       ('Is there a lean MCP server for the Grateful Dead?', 'Yes. Lean MCP at https://dialadead.com/mcp/lean takes under 500 tokens to connect. It has two tools that take plain words, play_dead and ask_dead, and gives short text answers with links. For the in-chat player and all 15 tools, use the main server at https://dialadead.com/mcp.'),
        ('Is there a Grateful Dead MCP server?', 'Yes. Dial-A-Dead runs one at https://dialadead.com/mcp. MCP, the Model Context Protocol, is the common way AI apps connect to outside tools. Your app may call it a connector, a plugin, an integration or a custom app.'),
        ('Does it cost anything?', 'Dial-A-Dead’s tools, API and data are free, with no account. Some AI apps only allow custom connectors on their paid plans.')]
 

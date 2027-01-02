@@ -38,6 +38,11 @@ export function route(text,d){
   const wants=/\b(?:play(?! (?:at|in|on|there|with)\b)|put on|listen|hear|stream|queue)\b/.test(l)&&!/\b(?:did|does|do) (?:they|the (?:grateful )?dead|the band|he|she|\w+) (?:\w+ )?play\b/.test(l);
   const topical=/^(?:who|why|how (?:did|does|do|was|were|is)|what (?:is|was|were|are|does)|tell me|explain|describe|history)\b/.test(l);
 
+  // Questions across every show, from the open tables
+  if(/\b(?:most alike|most similar|closest (?:pair|nights|shows|match)|twins?)\b/.test(l)&&!date&&!song&&!/\d/.test(l)) return ['dead_data',{table:'closest_nights'}];
+  if(/\b(?:longest|shortest) (?:shows?|nights?|concerts?)\b/.test(l)&&!song) return ['dead_data',{table:'feel',sort:'minutes',order:/shortest/.test(l)?'low':'high',...(yr?{year:yr}:{})}];
+  if(/\b(?:data ?sets?|data tables?|csv|open data|downloads?)\b/.test(l)&&!song&&!date) return ['dead_data',{}];
+
   // How a night felt, and nights by feel
   let f=/\b(?:feels?|felt|vibe|mood|orb)\b/.test(l)&&!song&&strip(k.replace(/\b(?:how|feels?|feeling|felt|vibe|mood|orb|like|look)\b/g,' '));
   if(f!==false&&(date||f)&&!/\b(?:songs?|music|band)\b/.test(l)) return ['feel_show',date?{date}:{query:f}];

@@ -22,7 +22,7 @@ Paste this address into your AI app’s connector settings, then ask it to “pl
 `https://dialadead.com/api/setlist?date=1977-05-08`
 - [**Open API**](https://dialadead.com/openapi.json): Shows, setlists, songs, history and connections over plain web requests, described in OpenAPI. No key.
 `https://dialadead.com/openapi.json`
-- [**Dead Data**](https://dialadead.com/data): CSV files of shows, songs, performances and longest versions, free to reuse with credit (CC BY 4.0).
+- [**Dead Data**](https://dialadead.com/data): CSV files of shows, songs, performances, longest versions, how each night measured and the nights most alike, free to reuse with credit (CC BY 4.0).
 - [**llms.txt**](https://dialadead.com/llms.txt): A short guide to all of this, written for AI models to read.
 - [**This Day in Dead History**](https://dialadead.com/feed.xml): A feed with one show from today’s date, every day. Bots and feed readers can both follow it.
 
@@ -77,7 +77,7 @@ Yes. Connect Dial-A-Dead to your AI app and ask for a date, a place or a song. A
 
 ### Is there a lean MCP server for the Grateful Dead?
 
-Yes. Lean MCP at https://dialadead.com/mcp/lean takes under 500 tokens to connect. It has two tools that take plain words, play_dead and ask_dead, and gives short text answers with links. For the in-chat player and all 14 tools, use the main server at https://dialadead.com/mcp.
+Yes. Lean MCP at https://dialadead.com/mcp/lean takes under 500 tokens to connect. It has two tools that take plain words, play_dead and ask_dead, and gives short text answers with links. For the in-chat player and all 15 tools, use the main server at https://dialadead.com/mcp.
 
 ### Is there a Grateful Dead MCP server?
 

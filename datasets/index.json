@@ -1,0 +1,159 @@
+{
+ "tables": [
+  {
+   "table": "shows",
+   "title": "Shows",
+   "about": "2,025 concerts: date, venue, city, recording type, Archive.org ID and play link",
+   "columns": [
+    "date",
+    "venue",
+    "city",
+    "recording_type",
+    "archive_org_id",
+    "play_url"
+   ],
+   "rows": 2025,
+   "url": "https://dialadead.com/datasets/shows.csv"
+  },
+  {
+   "table": "songs",
+   "title": "Songs",
+   "about": "386 songs: shows on tape, first and last date, longest gap",
+   "columns": [
+    "song",
+    "shows_on_tape",
+    "first_on_tape",
+    "last_on_tape",
+    "longest_gap_days",
+    "gap_from",
+    "gap_to"
+   ],
+   "rows": 386,
+   "url": "https://dialadead.com/datasets/songs.csv"
+  },
+  {
+   "table": "longest_versions",
+   "title": "Longest versions",
+   "about": "Up to 10 longest tracks for each of 376 songs",
+   "columns": [
+    "song",
+    "rank",
+    "date",
+    "seconds",
+    "venue",
+    "city"
+   ],
+   "rows": 2837,
+   "url": "https://dialadead.com/datasets/longest_versions.csv"
+  },
+  {
+   "table": "performances",
+   "title": "Performances",
+   "about": "37,050 rows: every song on every indexed night",
+   "columns": [
+    "date",
+    "song"
+   ],
+   "rows": 37050,
+   "url": "https://dialadead.com/datasets/performances.csv"
+  },
+  {
+   "table": "feel",
+   "title": "How each night felt",
+   "about": "2,084 nights: the five numbers behind each orb, and where each ranks against the shows around it. “part” in the column known means we only have a piece of that night",
+   "columns": [
+    "date",
+    "venue",
+    "city",
+    "songs",
+    "minutes",
+    "minutes_a_song",
+    "percent_ran_together",
+    "comeback_shows",
+    "comeback_song",
+    "jerry_songs",
+    "bobby_songs",
+    "longest_song",
+    "longest_song_seconds",
+    "rank_show_length",
+    "rank_minutes_a_song",
+    "rank_ran_together",
+    "rank_comeback",
+    "rank_jerry",
+    "known",
+    "recording"
+   ],
+   "rows": 2084,
+   "url": "https://dialadead.com/datasets/feel.csv"
+  },
+  {
+   "table": "closest_nights",
+   "title": "Closest nights",
+   "about": "1,288 pairs: each full night and the one that measured most like it, closest first",
+   "columns": [
+    "gap",
+    "night",
+    "venue",
+    "city",
+    "closest_night",
+    "closest_venue",
+    "closest_city",
+    "years_apart",
+    "closest_for_both"
+   ],
+   "rows": 1288,
+   "url": "https://dialadead.com/datasets/closest_nights.csv"
+  },
+  {
+   "table": "song_shapes",
+   "title": "Song shapes",
+   "about": "Every version of Morning Dew and Eyes of the World: length, tempo, quietest moment and a line that shows how loud it was from start to end",
+   "columns": [
+    "song",
+    "date",
+    "venue",
+    "city",
+    "seconds",
+    "bpm",
+    "quietest_at_seconds",
+    "shape"
+   ],
+   "rows": 615,
+   "url": "https://dialadead.com/datasets/song_shapes.csv"
+  }
+ ],
+ "files": [
+  {
+   "title": "Setlists in the order played",
+   "about": "One file a year, 1965 to 1995. Source: gdshowsdb, MIT license",
+   "url": "https://dialadead.com/setlists/1977.json"
+  },
+  {
+   "title": "Orbs",
+   "about": "Every orb’s numbers, ranks and five colors",
+   "url": "https://dialadead.com/orbs.json"
+  },
+  {
+   "title": "The Shape of Morning Dew",
+   "about": "Every version in full: loudness, tempo, who was in the band, the songs either side",
+   "url": "https://dialadead.com/shape/morning-dew.json"
+  },
+  {
+   "title": "The Shape of Eyes of the World",
+   "about": "The same for Eyes of the World",
+   "url": "https://dialadead.com/shape/eyes-of-the-world.json"
+  },
+  {
+   "title": "The song remembers",
+   "about": "Eyes of the World, one night at a time. The voice is imagined, the facts are real",
+   "url": "https://dialadead.com/remembers.json"
+  },
+  {
+   "title": "Nights and topics",
+   "about": "Each date with its venue page and the topics tied to it",
+   "url": "https://dialadead.com/connections/nights.json"
+  }
+ ],
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "credit": "Dial-A-Dead, https://dialadead.com/data"
+}

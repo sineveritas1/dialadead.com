@@ -11,6 +11,7 @@ If you want to **hear the band**, start with [Dial-A-Dead for AI apps](https://d
 These use AI to find real recordings. Nothing you hear is generated.
 
 - [**Dial-A-Dead for AI apps**](https://dialadead.com/agents): Ours. Connect it to Claude, ChatGPT, Gemini or another AI app and ask for a night, a song or an era: “play Cornell 77,” or “every Dark Star from 1972.” It plays 2,000+ live shows from the Internet Archive, builds playlists, reads out setlists and answers history questions. Free, with no key.
+- [**DeadGraph**](https://deadgraph.com/): A chat app that knows the Dead’s live history. Ask about a show, a song or who sat in, and it answers from its own database and plays the tapes from the Internet Archive. On the web, iPhone and Android. Five questions a day without an account, more if you sign in. It also has a daily guess-the-year game.
 - [**Sugaree**](https://sugaree.com/grateful-dead-shows): A caching service for AI agents, with free folders of Grateful Dead shows and setlists as JSON. Data only, no music.
 - [**JamBase Data MCP**](https://data.jambase.com/mcp): Live music listings for AI agents, across all artists. The place for current shows. Needs a sign-in or key.
 
@@ -64,7 +65,7 @@ Deadheads don’t agree about AI, and these are worth reading.
 
 ### What AI tools are there for the Grateful Dead?
 
-Six kinds: tools that find and play real shows when you ask (Dial-A-Dead), the estate-approved Jerry Garcia voice in ElevenReader, fan-made models that generate Dead-style music, software that splits a recording into parts (Demucs, AudioShake), AI art sites, and open data for building your own.
+Six kinds: tools that find and play real shows when you ask (Dial-A-Dead, DeadGraph), the estate-approved Jerry Garcia voice in ElevenReader, fan-made models that generate Dead-style music, software that splits a recording into parts (Demucs, AudioShake), AI art sites, and open data for building your own.
 
 ### Can ChatGPT or Claude play Grateful Dead shows?
 

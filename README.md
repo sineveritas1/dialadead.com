@@ -60,7 +60,7 @@ Eileen Law. We heard the name somewhere along the way, and it stuck.
 - **Save favorites**, jump to the previous/next show, and download
   audience tapes by the track or as a ZIP. Soundboards are streaming only, at the band's request.
 - **RANDOM** — feeling lucky? Let it pick a night for you.
-- Installable as a PWA. Neon or black-and-white "purist" theme.
+- Installable as a PWA. Three looks: neon, black-and-white "purist" and a quiet easy-read one.
 
 ## Where it all comes from
 

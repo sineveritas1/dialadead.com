@@ -367,7 +367,7 @@ npx wrangler pages dev . --d1 DB=test --persist-to /tmp/dad-state   # run from t
 - **The front page must not scroll.** Test at the *visible* height, not the screen size: browser bars take 100-180px,
   so an iPhone is about 390×664, 430×739 or (SE) 375×548. The `ONE SCREEN` block at the end of the CSS shares spare height
   between the gaps (`--t`) and packs tighter on short screens; check with 0 and 6 saved faves.
-- Two themes: neon (default) and `html.purist`. If you add UI, style **both**.
+- Three looks: neon (default), `html.purist` and `html.read` (Easy read). If you add UI, style **all three**. The homepage's theme button goes round them (`nextLook()`) and names the next one; keep its size.
 - **Our colours win over a browser's forced dark mode.** `color-scheme` is `only dark` (neon) or `only light` (Purist), in the
   meta tag and the CSS of every page; plain `dark` still gets dulled. `darkreader-lock` does the same for that extension.
 - **The look lives in the `MIX B` block at the end of the CSS** (glass panels, light
@@ -375,7 +375,7 @@ npx wrangler pages dev . --d1 DB=test --persist-to /tmp/dad-state   # run from t
   them (`--panel`, `--key`, `--card`, `--well`) and add its class to the matching
   `:is(…)` list. Rules above that block set layout and box sizes. Don't use ⚡: phones
   force it to a colour emoji, so the bolt is `ϟ`, drawn by `DadIcons` (and 📅 is `▦`).
-- **Easy read** (`html.read`, localStorage `readMode`) is the switch at the top of every page but the homepage: quiet colours, bigger text, dark or paper to match the theme. It is one set of variables at the end of `CSS` in `build_pages.py`, so new page UI must use the variables. The button is `EASY`; the three hand-written pages hold a copy of it and its script.
+- **Easy read** (`html.read`, localStorage `readMode`) is the switch at the top of every page, and the third stop of the homepage's theme button: quiet colours, bigger text, dark or paper to match the theme. It is one set of variables at the end of `CSS` in `build_pages.py`, so new page UI must use the variables. The homepage has its own block (`EASY READ`, before `ONE SCREEN`) because its colours are written out above; there color stays where it does a job (`--hot`: ENGAGE, play, the song that's on, progress, a saved heart), and the orbs keep theirs. The button is `EASY`; the three hand-written pages hold a copy of it and its script.
 - **Every other page shares that look through `pages.css`** (show, year, `/data`, `/agents`,
   `/privacy`, `/terms`). `build_pages.py` copies the colour variables and icon font out of
   `index.html`, so change them there and re-run it, then `build_data.py`. When `pages.css`

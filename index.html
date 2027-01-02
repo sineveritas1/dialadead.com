@@ -1113,6 +1113,7 @@ html:root:root :is(.btn-share,.btn-fave){font-size:11.5px;letter-spacing:.2px;li
 html:root:root .share-row .btn-share{min-width:152px;}
 html:root:root .btn-fave{min-width:79px;}
 html:root:root .purist-btn{padding-left:0;padding-right:0;min-width:72px;line-height:14px;letter-spacing:.6px;}
+html:root:root.purist:not(.read) .purist-btn{font-size:10.5px;letter-spacing:.2px;} /* EASY READ: the longest label, same button */
 html:root:root .show-dl-btn{padding-left:0;padding-right:0;min-width:72px;font-size:9.5px;line-height:11px;letter-spacing:0;}
 html:root:root .source-label{font-size:11.5px;line-height:14px;letter-spacing:0;min-width:67px;}
 html:root:root .time-display{min-width:77px;letter-spacing:0;font-variant-numeric:tabular-nums;}
@@ -1147,6 +1148,49 @@ html:root:root .progress-wrap.wave .progress-thumb{width:3px;height:100%;border-
 .orb-twin{display:flex;align-items:center;gap:12px;max-width:100%;margin:12px auto 0;padding:4px 8px;border:0;border-radius:16px;background:none;color:var(--dim);font:500 13px/1.35 var(--fb);letter-spacing:0;text-align:left;cursor:pointer;}
 .orb-twin[hidden]{display:none;}.orb-twin i{width:44px;height:44px;flex:none;border-radius:50%;background:radial-gradient(circle at 32% 26%,#fffc,#fff0 34%),radial-gradient(circle,#0000 52%,#0005),conic-gradient(var(--g));}.orb-twin b{display:block;color:var(--b);font-size:15px;}.orb-twin em{font-style:normal;}
 .orb-btns{display:flex;gap:10px;justify-content:center;margin-top:14px;}.orb-btns .btn-share{text-decoration:none;}
+
+/* ── EASY READ ── the third look (EASY READ on the theme button; html.read, shared with every other page). The same colours as html.read in
+   build_pages.py: dark after Neon, paper after Purist. No glow, no gloss, plain letters, bigger lists.
+   Colour stays where it does a job (--hot: ENGAGE, play, the song that's on, progress, a saved heart, errors; --c: links and soundboard tags), and the orbs keep theirs. */
+html.read{
+  --fd:var(--fb);--hot:#ff6db5;--onhot:#1a1a1c;--bg:#1a1a1c;--a:#d8d5ce;--b:#d8d5ce;--c:#a9c6e0;--on:#1a1a1c;--ink:#efece5;--dim:#a8a59e;--fill2:#a9c6e0;--line:#3a3a3d;--pop:#2b2b2f;
+  --gloss:linear-gradient(transparent,transparent);--case:var(--bg);--case-sh:none;--panel:#232326;--panel-sh:none;--well:#2f2f33;--well-sh:none;--key:#323237;--key-sh:none;--pri-sh:none;--play-sh:none;--thumb-sh:none;
+  --row:#37373c;--row-sh:none;--card:#2b2b2f;--card-sh:none;--led-sh:none;--title:linear-gradient(#efece5,#efece5);--title-sh:none;--digit:var(--title);
+}
+html.read.purist{
+  --hot:#b81414;--onhot:#fff;--bg:#faf7f0;--a:#3a3732;--b:#3a3732;--c:#22527d;--on:#faf7f0;--ink:#1b1a17;--dim:#66625a;--fill2:#22527d;--line:#ddd7c9;--pop:#fff;
+  --panel:#f2eee3;--well:#fffdf8;--key:#e4decd;--row:#e4decd;--card:#fffdf8;--title:linear-gradient(#1b1a17,#1b1a17);
+}
+html.read,html.read body{background:var(--bg);}
+html:root:root.read :is(.title,.show-date-big,.show-venue-big,.dest-lbl,.sep,.purist-btn,.btn-rnd,.btn-share,.btn-fave:not(.saved),.show-nav-btn,.nav-label,.show-dl-btn,.time-display,.tracklist-label,.archive-toggle-label,.toggle-arrow,.track-name,.show-date,.fave-date,.faves-header,.source-select,.source-select option,.show-search,.legends-h,.setup-box h3,.mix-slot,.dl-warn-msg,.dl-warn-btn.cancel,.status,.cursor,.digit){color:var(--ink) !important;-webkit-text-stroke-color:var(--ink);text-shadow:none !important;}
+html:root:root.read :is(.subtitle,.dest-hint,.show-meta,.source-label,.track-count,.archive-badge,.track-num,.track-dur,.track-add,.track-dl,.track-sh,.track-from,.mix-slot span,.show-venue,.show-city,.show-src,.show-partial,.show-song,.fave-venue,.fave-city,.fave-remove,.faves-empty,.no-shows,.arch-about,.fan-made,.setup-box p,.setup-box code,.show-search::placeholder){color:var(--dim) !important;text-shadow:none !important;}
+html:root:root.read :is(.footer a,.arch-about a,.status a,.track-icon){color:var(--c) !important;text-shadow:none !important;}
+html:root:root.read .track-item.active .track-name{color:var(--hot) !important;font-weight:700;}
+html:root:root.read .track-item.active :is(.track-num,.track-dur,.track-add,.track-dl,.track-sh){color:var(--ink) !important;}
+html:root:root.read :is(.status.err,.track-item.active .track-icon){color:var(--hot) !important;}
+html:root:root.read .show-src:is(.sbd,.mtx){color:var(--c) !important;}
+html:root:root.read :is(.ytab.active,.ytab.all.active,.share-toast){background:var(--a);border-color:transparent;color:var(--on);}
+html:root:root.read :is(.btn-engage,.btn-fave.saved,.fave-toast){background:var(--hot);color:var(--onhot);}
+html:root:root.read .dl-warn-btn.cancel{background:var(--key);}
+html:root:root.read :is(.led,.dl-dot){background:var(--line);box-shadow:none;}
+html:root:root.read :is(.progress-thumb,.progress-fill,.show-dl-progress-fill){background:var(--hot);}
+html:root:root.read .progress-wrap.wave .progress-fill{background:var(--hot);}
+html:root:root.read .progress-wrap.wave .progress-thumb{background:var(--ink);}
+html:root:root.read .t-btn.play-pause:is(*,:hover,:active,:focus){background:var(--hot);border-color:var(--hot);}
+html:root:root.read .play-pause.paused::before{border-color:transparent transparent transparent var(--onhot);}
+html:root:root.read .play-pause:not(.paused)::before{background:linear-gradient(to right,var(--onhot) 3px,transparent 3px,transparent 10px,var(--onhot) 10px);}
+html:root:root.read :is(.tracklist,.show-grid,.mix-slots){scrollbar-color:var(--dim) transparent;}
+html:root:root.read :is(.tracklist,.show-grid)::-webkit-scrollbar-track{background:transparent;}
+html:root:root.read :is(.tracklist,.show-grid)::-webkit-scrollbar-thumb{background:var(--dim);}
+html:root:root.read :is(.title,.show-date-big){font-weight:700;}
+html:root:root.read input.digit::placeholder{color:var(--dim);}
+@media (hover:hover){html:root:root.read .track-item:not(.active):hover{background:var(--card);border-color:transparent;}}
+html:root:root.read .track-name{font-size:17px;line-height:1.35;}
+html:root:root.read :is(.track-num,.track-dur){font-size:14px;}
+html:root:root.read .show-item :is(.show-venue,.show-city,.show-src){font-size:14px;line-height:1.35;}
+html:root:root.read .show-item .show-date{font-size:16px;}
+html:root:root.read :is(.show-venue-big,.show-meta){line-height:1.35;}
+html:root:root.read :is(.orb-facts,.orb-twin){font-size:15px;}
 
 /* ── ONE SCREEN ── The front page must not scroll. --t is the spare height of the
    *visible* screen (svh: with the browser bars showing) shared over nine gaps, so
@@ -1212,7 +1256,7 @@ body{padding:6px 10px;}
 </head>
 <body>
 <main class="machine">
-<button class="purist-btn" id="purist-btn" onclick="togglePurist()">PURIST</button>
+<button class="purist-btn" id="purist-btn" onclick="nextLook()">PURIST</button>
 
   <div class="leds">
     <div class="led p"></div><div class="led g"></div><div class="led b"></div>
@@ -3255,24 +3299,23 @@ function nextShow(){
   if(idx!==-1&&idx<ALL_SHOWS.length-1) dialShow(ALL_SHOWS[idx+1].date);
 }
 
-// ── Purist mode ───────────────────────────────────────────────────────────────
+// ── Looks: Neon, Purist, Easy read ───────────────────────────────────────────────────────────────
 const LOGO_NEON='https://res.cloudinary.com/dmbeoutyi/image/upload/v1774666557/Untitled_design_16_v575qu.png';
 const LOGO_PURIST='https://res.cloudinary.com/dmbeoutyi/image/upload/v1774725492/Untitled_design_21_aakkji.png';
 function setLogo(purist){
   document.querySelector('.logo').src=purist?LOGO_PURIST:LOGO_NEON;
   document.querySelector('meta[name="color-scheme"]').content=purist?'only light':'only dark';
 }
-function togglePurist(){
-  const on=document.documentElement.classList.toggle('purist');
-  localStorage.setItem('puristMode',on?'1':'');
-  document.getElementById('purist-btn').textContent=on?'NEON':'PURIST';
-  setLogo(on);
+// Neon, Purist, Easy read, and round again. The button names the next one. Every other page reads the same two settings.
+function setLook(purist,read){
+  const c=document.documentElement.classList; c.toggle('purist',purist); c.toggle('read',read);
+  document.getElementById('purist-btn').textContent=read?'NEON':purist?'EASY READ':'PURIST'; setLogo(purist);
 }
-if(localStorage.getItem('puristMode')){
-  document.documentElement.classList.add('purist');
-  document.getElementById('purist-btn').textContent='NEON';
-  setLogo(true);
+function nextLook(){
+  const c=document.documentElement.classList, read=!c.contains('read')&&c.contains('purist'), purist=read||!c.contains('read');
+  localStorage.setItem('puristMode',purist?'1':''); localStorage.setItem('readMode',read?'1':''); setLook(purist,read);
 }
+if(localStorage.getItem('puristMode')||localStorage.getItem('readMode')) setLook(!!localStorage.getItem('puristMode'),!!localStorage.getItem('readMode'));
 
 renderFaves();
 renderMix();

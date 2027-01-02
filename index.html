@@ -1132,6 +1132,7 @@ html:root:root .progress-wrap.wave .progress-thumb{width:3px;height:100%;border-
 .show-orb{position:absolute;right:0;top:50%;transform:translateY(-50%);width:calc((100% - 150px) / 2);max-width:96px;padding:0;border:0;background:none;color:var(--b);font:600 10px/1.15 var(--fb);letter-spacing:0;text-align:center;cursor:pointer;-webkit-tap-highlight-color:transparent;}
 .show-orb[hidden]{display:none;}
 .show-orb i{display:block;width:34px;height:34px;margin:0 auto 3px;border-radius:50%;background:radial-gradient(circle at 32% 26%,#fffc,#fff0 34%),radial-gradient(circle,#0000 52%,#0005),conic-gradient(var(--g));box-shadow:0 0 12px -1px var(--g1);transition:transform .15s;}
+@media (max-width:385px){.show-orb i{width:26px;height:26px;margin-bottom:2px;}}
 .show-orb:hover i{transform:scale(1.1);}.show-orb:active i{transform:scale(.94);}
 .orb-box{position:fixed;inset:0;margin:auto;width:min(400px,calc(100vw - 24px));max-height:calc(100% - 20px);overflow-y:auto;overscroll-behavior:contain;padding:10px 18px 18px;border:0;border-radius:26px;background:var(--pop);color:var(--ink);box-shadow:var(--panel-sh);font:500 14px/1.45 var(--fb);text-align:center;}
 .orb-box::backdrop{background:#000b;}

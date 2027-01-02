@@ -108,6 +108,6 @@ html.read h1{background:none;-webkit-text-fill-color:currentcolor;color:var(--in
 html.read h2{font-size:21px;color:var(--h2);margin-top:34px}html.read h3{font-size:18px}
 html.read .tiles a{line-height:1.4}html.read .brand{color:var(--ink)}html.read .bars b{background:var(--dim)}
 html.read :is(.crumbs,.src,.foot,.ax,.facts span,.tiles span,.v){font-size:15px}html.read p{margin-top:16px}
-html.read .feature{background:var(--card);color:var(--ink)}
+html.read .feature{background:var(--card);color:var(--ink)}html.read .play{background:#ff6db5;color:#1a1a1c}
 html.read .easy[aria-pressed=true]{background:var(--a);color:var(--on)}
 @media(max-width:420px){.songs,.cols{columns:1}}

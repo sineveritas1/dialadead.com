@@ -26,8 +26,7 @@ a:focus-visible{outline:2px solid #00BFFF;outline-offset:1px}
 ul{list-style:none;max-width:26em;margin:0 auto}
 li{display:flex;gap:10px;align-items:center;padding:5px 0}
 li i{width:14px;height:14px;border-radius:50%;flex:none}
-p{color:#bbb;font-size:12px;text-align:center;margin-top:10px}
-#twin{display:block;width:fit-content;margin:12px auto 0}[hidden]{display:none!important}
+#twin{display:flex;align-items:center;gap:12px;width:fit-content;max-width:100%;margin:12px auto 0;padding:8px 16px 8px 8px;border-radius:30px;text-align:left}#twin i{width:42px;height:42px;border-radius:50%;flex:none}#twin b{display:block;font-size:14px}[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -37,7 +36,6 @@ p{color:#bbb;font-size:12px;text-align:center;margin-top:10px}
 <div id="line" role="status"></div>
 <ul id="facts"></ul>
 <a id="twin" target="_blank" rel="noopener" hidden></a>
-<p id="note" hidden>Violet is low for its time, pink is high. Measured from the tape and the setlist. The mood is yours. Push it around.</p>
 <script>
 // Host messages (MCP Apps: JSON-RPC over postMessage), as in mcp-player.html.
 const by=i=>document.getElementById(i), waiting={}; let id=0;
@@ -61,8 +59,9 @@ function render(s){
   by('date').textContent=day(s.date); by('venue').textContent=[s.venue,s.city].filter(Boolean).join(' · '); by('line').textContent=s.feel;
   by('facts').replaceChildren(...s.numbers.map((n,i)=>{const li=document.createElement('li'),b=document.createElement('i');b.style.background=c[i];li.append(b,n.value);return li;}));
   const go=s.play_url||s.page_url, t=s.most_like; if(ours(go)) by('open').href=go; if(!s.play_url) by('open').textContent='See this show';
-  by('twin').hidden=!t; if(t&&ours(t.play_url)){by('twin').href=t.play_url;by('twin').textContent='Most like it: '+day(t.date)+', '+t.venue;}
-  by('note').hidden=false;
+  by('twin').hidden=!t; if(t&&ours(t.play_url)){by('twin').href=t.play_url;const i=document.createElement('i'), x=document.createElement('span'), b=document.createElement('b'), g=(t.colors||[]).filter(x=>/^#[0-9a-f]{6}$/i.test(x));
+    if(g.length===5) i.style.background=`radial-gradient(circle at 32% 26%,#fffc,#fff0 34%),radial-gradient(circle,#0000 52%,#0005),conic-gradient(${[...g,g[0]].join()})`;
+    b.textContent=day(t.date)+' · '+t.venue; x.append('Most like it',b,t.city||''); by('twin').replaceChildren(i,x);}
 }
 document.onclick=e=>{const a=e.target.closest('a');if(!a) return;e.preventDefault();ask('ui/open-link',{url:a.href}).catch(()=>window.open(a.href,'_blank','noopener'));};
 </script>

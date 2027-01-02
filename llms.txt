@@ -25,6 +25,7 @@ Dial-A-Dead runs a free public Grateful Dead MCP server. No key, no sign-up, no 
 - `longest_versions`: the longest takes of a song, or of any song, with a link that plays them in a row
 - `feel_show`: how a night felt, as five measured numbers and the orb they color, drawn in the chat where the app supports it
 - `match_show`: nights by feel (long or short, jammed or tight, a big comeback, a Jerry or Bobby night), or the nights most like one you name
+- `dead_data`: the open tables, searched and sorted: every show, song, performance and longest version, the five numbers behind each orb, and the pairs of nights most alike
 - `dead_history`: members, songs, albums, venues, gear and culture, from 594 Wikipedia articles with sources, plus links to 2,980 essays by fans and researchers
 - `dead_connections`: Dead Connections, how the people, songs, venues, records and nights tie together. One topic gives everything linked to it; two give what they share
 - `listening_chart`: what people are playing now, as anonymous totals
@@ -81,6 +82,8 @@ What people ask, and the call that answers it:
 - "What did Cornell '77 feel like?": `feel_show {"query":"Cornell 77"}`
 - "Find me nights like 5/8/77": `match_show {"like":"1977-05-08"}`
 - "A long Jerry night with a big bust-out": `match_show {"show":"long","singer":"jerry","comeback":"big"}`
+- "Which two shows were most alike?": `dead_data {"table":"closest_nights"}`
+- "What was their longest show?": `dead_data {"table":"feel","sort":"minutes"}`
 - "What are Deadheads listening to?": `listening_chart {"days":7}`
 
 Working inside someone's browser? The [player](https://dialadead.com/) registers WebMCP tools in browsers that support it (a Chrome trial): `play_show`, `play_every_version`, `play_random_show`, `find_shows`, `player`, `now_playing`, `feel_show`.
@@ -121,7 +124,7 @@ Every version of one song, oldest first: `https://dialadead.com/?song=Sugar+Magn
 ## Open data
 
 - [Dead Data](https://dialadead.com/data): when each song was played, year by year, with downloads
-- [shows.csv](https://dialadead.com/datasets/shows.csv), [songs.csv](https://dialadead.com/datasets/songs.csv), [performances.csv](https://dialadead.com/datasets/performances.csv), [longest_versions.csv](https://dialadead.com/datasets/longest_versions.csv) Free to reuse under CC BY 4.0: credit "Dial-A-Dead, https://dialadead.com/data".
+- [shows.csv](https://dialadead.com/datasets/shows.csv), [songs.csv](https://dialadead.com/datasets/songs.csv), [performances.csv](https://dialadead.com/datasets/performances.csv), [longest_versions.csv](https://dialadead.com/datasets/longest_versions.csv), [feel.csv](https://dialadead.com/datasets/feel.csv) (the five numbers and ranks of each night), [closest_nights.csv](https://dialadead.com/datasets/closest_nights.csv) (pairs of nights most alike), [song_shapes.csv](https://dialadead.com/datasets/song_shapes.csv). The same tables with search and sorting, no key: https://dialadead.com/api/data?table=closest_nights. The list with every column: https://dialadead.com/datasets/index.json. Free to reuse under CC BY 4.0: credit "Dial-A-Dead, https://dialadead.com/data".
 - [Cornell '77](https://dialadead.com/connections/cornell-77): our own article on May 8, 1977, from named sources: the night, the two famous tapes, the setlist with play links, and the 50th anniversary on May 8, 2027.
 - [Every Grateful Dead show](https://dialadead.com/shows): 2,388 nights, 2,025 with music to play and 2,036 with a setlist in the order played. Setlists come as one JSON file per year, no key: https://dialadead.com/setlists/1977.json (1965 to 1995; source: gdshowsdb, MIT license)
 - [Show search](https://dialadead.com/api/shows?q=Wall%20of%20Sound%20Boston), [setlist](https://dialadead.com/api/setlist?date=1977-05-08), [song versions](https://dialadead.com/api/song?name=Dark%20Star&year=1972): JSON, the same answers as `find_show`, `get_setlist` and `search_song`

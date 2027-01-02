@@ -1135,15 +1135,17 @@ html:root:root .progress-wrap.wave .progress-thumb{width:3px;height:100%;border-
 @media (max-width:385px){.show-orb i{width:26px;height:26px;margin-bottom:2px;}}
 .show-orb:hover i{transform:scale(1.1);}.show-orb:active i{transform:scale(.94);}
 .orb-box{position:fixed;inset:0;margin:auto;width:min(400px,calc(100vw - 24px));max-height:calc(100% - 20px);overflow-y:auto;overscroll-behavior:contain;padding:10px 18px 18px;border:0;border-radius:26px;background:var(--pop);color:var(--ink);box-shadow:var(--panel-sh);font:500 14px/1.45 var(--fb);text-align:center;}
+.orb-box:focus{outline:none;}
 .orb-box::backdrop{background:#000b;}
 .ring{position:relative;width:min(290px,70vw,44vh);margin:0 auto;aspect-ratio:1;user-select:none;-webkit-user-select:none;}
 .ring canvas{position:absolute;inset:0;width:100%;height:100%;border-radius:50%;touch-action:none;cursor:grab;-webkit-tap-highlight-color:transparent;}
 .ring.still::before{content:"";position:absolute;inset:12%;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff8,transparent 22%),conic-gradient(var(--g));}
 .ring b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;color:#fff;font:800 clamp(22px,7vw,30px)/1.2 var(--fd);text-shadow:0 1px 2px #000c,0 2px 14px #000b,0 0 30px #0008;}
-.orb-line{font-weight:600;font-size:15px;text-wrap:balance;}
+.orb-line{font-weight:700;font-size:18px;text-wrap:balance;}
 .orb-facts{list-style:none;display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:center;margin:10px 0;padding:0;}
 .orb-facts i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px;}
-.orb-note{color:var(--dim);font-size:13px;}
+.orb-twin{display:flex;align-items:center;gap:12px;max-width:100%;margin:12px auto 0;padding:4px 8px;border:0;border-radius:16px;background:none;color:var(--dim);font:500 13px/1.35 var(--fb);letter-spacing:0;text-align:left;cursor:pointer;}
+.orb-twin[hidden]{display:none;}.orb-twin i{width:44px;height:44px;flex:none;border-radius:50%;background:radial-gradient(circle at 32% 26%,#fffc,#fff0 34%),radial-gradient(circle,#0000 52%,#0005),conic-gradient(var(--g));}.orb-twin b{display:block;color:var(--b);font-size:15px;}.orb-twin em{font-style:normal;}
 .orb-btns{display:flex;gap:10px;justify-content:center;margin-top:14px;}.orb-btns .btn-share{text-decoration:none;}
 
 /* ── ONE SCREEN ── The front page must not scroll. --t is the spare height of the
@@ -1335,11 +1337,11 @@ body{padding:6px 10px;}
   <audio id="audio"></audio>
 
   <!-- THE SHOW'S ORB: opens over the player, so the music keeps going -->
-  <dialog class="orb-box" id="orb-box" aria-label="The orb of this show" onclick="if(event.target===this) this.close()">
+  <dialog class="orb-box" id="orb-box" tabindex="-1" aria-label="The orb of this show" onclick="if(event.target===this) this.close()">
     <div class="ring" id="ring"><canvas id="cv" aria-hidden="true"></canvas><b id="orb-date"></b></div>
     <p class="orb-line" id="orb-line"></p>
     <ul class="orb-facts" id="orb-facts"></ul>
-    <p class="orb-note">Push it around. Violet and blue are low next to other nights, orange and pink are high. The last color runs from Bobby to Jerry. The mood is yours.</p>
+    <button class="orb-twin" id="orb-twin" hidden><i></i><span>Most like it<b></b><em></em></span></button>
     <div class="orb-btns"><a class="btn-share" id="orb-page" target="_blank" rel="noopener">ABOUT THIS NIGHT</a><button class="btn-share" onclick="this.closest('dialog').close()">CLOSE</button></div>
   </dialog>
 
@@ -3037,14 +3039,16 @@ async function showOrb(){
   if(document.getElementById('orb-box').open) paintOrb();
 }
 function paintOrb(){
-  const $=i=>document.getElementById(i), b=$('show-orb'), [c,line,facts]=b.o, k=b.dataset.k, [y,m,d]=k.split('-'), r=$('ring');
+  const $=i=>document.getElementById(i), b=$('show-orb'), [c,line,facts,w]=b.o, k=b.dataset.k, [y,m,d]=k.split('-'), r=$('ring');
   r.dataset.c=c.join(); r.style.setProperty('--g',[...c,c[0]].join());
   $('orb-date').textContent=`${+m}/${+d}/${y.slice(2)}`; $('orb-line').textContent=line; $('orb-page').href='/show/'+k;
   $('orb-facts').innerHTML=facts.map((f,i)=>`<li><i style="background:${escHtml(c[i])}"></i>${escHtml(f)}</li>`).join('');
+  const t=$('orb-twin'); t.hidden=!w;
+  if(w){ const [y,m,d]=w[0].split('-'); t.style.setProperty('--g',[...w[3],w[3][0]].join()); t.querySelector('b').textContent=`${+m}/${+d}/${y.slice(2)} · ${w[1]}`; t.querySelector('em').textContent=w[2]; t.onclick=()=>{$('orb-box').close();dialShow(w[0]);}; }
   if(window.setOrb) setOrb(c);
 }
 function openOrb(){
-  const box=document.getElementById('orb-box'); paintOrb(); box.showModal(); box.scrollTop=0;
+  const box=document.getElementById('orb-box'); paintOrb(); box.showModal(); box.focus(); box.scrollTop=0;
   if(window.setOrb||openOrb.asked) return;
   const s=document.createElement('script'); openOrb.asked=true; s.src='/orb.js?v=1eec8011';
   s.onload=()=>window.setOrb&&setOrb(document.getElementById('ring').dataset.c.split(','));
@@ -3333,7 +3337,7 @@ renderMix();
     const b=document.getElementById('show-orb'); await until(()=>!b.hidden&&b.dataset.k===currentShow.date,s,6000);
     if(b.hidden||b.dataset.k!==currentShow.date) return 'This show has no orb.';
     if(!document.getElementById('orb-box').open) openOrb();
-    return `${currentShow.date}. ${b.o[1]} ${b.o[2].join('; ')}.`;
+    return `${currentShow.date}. ${b.o[1]?b.o[1]+'. ':''}${b.o[2].join('; ')}.${b.o[3]?` Most like it: ${b.o[3].slice(0,3).join(', ')}.`:''}`;
   });
 })();
 

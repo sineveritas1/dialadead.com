@@ -18,6 +18,7 @@ What you can do:
 - Hear every version of a song in order, or its longest versions on tape.
 - Build a mix of songs from different nights and share it as one link.
 - See how a night felt as a colored orb you can push, and find nights like it.
+- Ask across the whole archive: the longest shows, or the two nights most alike.
 - See setlists, shows on this day, and nights at a venue.
 - Read band history, and see what ties a person, song, room or night to another.
 
@@ -56,7 +57,8 @@ description: Find, play and explain Grateful Dead concerts from 1965 to 1995. Us
 3. For one song across the years, use `every_version`, or `longest_versions` for the longest.
 4. For songs from different nights in one player, use `make_mix`.
 5. For how a night felt, use `feel_show`. For nights by feel, or nights like a favorite, use `match_show`.
-6. For background, use `dead_history` and name the source it gives. For links between two things, use `dead_connections`.
+6. For questions across every show, such as the longest or the two most alike, use `dead_data`.
+7. For background, use `dead_history` and name the source it gives. For links between two things, use `dead_connections`.
 
 Counts are nights that survive on tape, not every time a song was played. There are no lyrics, tickets or new tours.
 If a player does not appear or audio is slow, give the play link from the result.

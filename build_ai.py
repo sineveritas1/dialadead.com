@@ -13,6 +13,7 @@ DESC = 'AI tools for the Grateful Dead: play real shows from ChatGPT or Claude, 
 SEC = [
     ('Ask AI for a show and hear it', 'These use AI to find real recordings. Nothing you hear is generated.', [
         ('/agents', 'Dial-A-Dead for AI apps', 'Ours. Connect it to Claude, ChatGPT, Gemini or another AI app and ask for a night, a song or an era: “play Cornell 77,” or “every Dark Star from 1972.” It plays 2,000+ live shows from the Internet Archive, builds playlists, reads out setlists and answers history questions. Free, with no key.'),
+        ('https://deadgraph.com/', 'DeadGraph', 'A chat app that knows the Dead’s live history. Ask about a show, a song or who sat in, and it answers from its own database and plays the tapes from the Internet Archive. On the web, iPhone and Android. Five questions a day without an account, more if you sign in. It also has a daily guess-the-year game.'),
         ('https://sugaree.com/grateful-dead-shows', 'Sugaree', 'A caching service for AI agents, with free folders of Grateful Dead shows and setlists as JSON. Data only, no music.'),
         ('https://data.jambase.com/mcp', 'JamBase Data MCP', 'Live music listings for AI agents, across all artists. The place for current shows. Needs a sign-in or key.')]),
     ('Jerry Garcia’s AI voice', 'The official one. It reads to you; it doesn’t sing.', [
@@ -37,7 +38,7 @@ SEC = [
     ('What people think of it', 'Deadheads don’t agree about AI, and these are worth reading.', [
         ('https://americansongwriter.com/i-have-weird-feelings-about-new-tech-that-lets-jerry-garcia-read-to-you/', '“I Have Weird Feelings”', 'A musician at American Songwriter on hearing about the Garcia voice.'),
         ('https://creativitysquared.com/podcast/ep72-jason-schneider-a-i-the-grateful-dead/', 'A.I. & the Grateful Dead', 'A podcast that compares one writer’s reading of “Ripple” with ChatGPT’s.')])]
-ASK = [('What AI tools are there for the Grateful Dead?', 'Six kinds: tools that find and play real shows when you ask (Dial-A-Dead), the estate-approved Jerry Garcia voice in ElevenReader, fan-made models that generate Dead-style music, software that splits a recording into parts (Demucs, AudioShake), AI art sites, and open data for building your own.'),
+ASK = [('What AI tools are there for the Grateful Dead?', 'Six kinds: tools that find and play real shows when you ask (Dial-A-Dead, DeadGraph), the estate-approved Jerry Garcia voice in ElevenReader, fan-made models that generate Dead-style music, software that splits a recording into parts (Demucs, AudioShake), AI art sites, and open data for building your own.'),
        ('Can ChatGPT or Claude play Grateful Dead shows?', 'Yes, once you connect Dial-A-Dead at https://dialadead.com/mcp. Ask for a date, a place or a song. Apps that show players in the chat play it there, and others give you a link. It’s free, though some AI apps only allow custom connectors on paid plans.'),
        ('Is there an official Grateful Dead AI?', 'The one we know of is Jerry Garcia’s voice in ElevenReader, made with his estate. Dial-A-Dead and the fan projects on this page are unofficial.'),
        ('Does Dial-A-Dead use AI to make music?', 'No. Every note is a real concert recording from the Internet Archive. AI only helps you find it: you ask in plain words, and it plays the night.'),

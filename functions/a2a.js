@@ -15,6 +15,7 @@ const HELP=`I find and play Grateful Dead concerts, 1965-1995, and answer questi
 - What connects Pigpen and the Fillmore East?
 - Nights like 5/8/77
 - A long Jerry night with a big comeback
+- Which two shows were most alike?
 - How did the Wall of Sound work?
 Or send a data part to choose the lookup yourself: {"tool":"find_show","arguments":{"query":"Red Rocks 1978"}}. Tools and their arguments: ${SITE}/mcp (MCP tools/list).`;
 class Rpc extends Error{constructor(code,msg,reason){super(msg);this.code=code;this.reason=reason;}}

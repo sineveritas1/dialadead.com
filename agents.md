@@ -61,7 +61,7 @@ Most people should use the main address above: it has every tool and the player.
 https://dialadead.com/mcp/lean
 ```
 
-- **Under 500 tokens to connect.** The main server takes about 8,500, because it describes 14 tools and all their results.
+- **Under 500 tokens to connect.** The main server takes about 9,400, because it describes 15 tools and all their results.
 - **Two tools, plain words.** `play_dead` gives a link that plays. `ask_dead` covers shows, setlists, songs, history, connections and how a night felt.
 - **Short answers.** Plain text with links and sources, and no audio file lists.
 - **Same shows and data,** free, with no key.
@@ -116,6 +116,9 @@ How a night felt: its orb, drawn in the chat, and the five measured numbers behi
 **match_show**
 Nights by feel, like “a long Jerry night with a big bust-out”, or the nights most like one you love.
 
+**dead_data**
+Every open table, searched and sorted in the chat: the two nights most alike, the longest shows, every song and performance. The same files are on [Dead Data](https://dialadead.com/data).
+
 **dead_history**
 The stories behind the music: members, songs, venues, gear and culture. From Wikipedia ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), with links to fan essays.
 
@@ -135,7 +138,7 @@ curl -s https://dialadead.com/mcp \
 
 Prefer a skill to MCP? [SKILL.md](https://dialadead.com/.well-known/agent-skills/grateful-dead/SKILL.md) is one small file that shows a coding agent how to use the same lookups over plain web addresses.
 
-It is stateless Streamable HTTP and speaks MCP 2026-07-28 as well as the older handshake versions. The raw data is open too: [Dead Data](https://dialadead.com/data), [shows.json](https://dialadead.com/shows.json), [songs.json](https://dialadead.com/songs.json), [history search](https://dialadead.com/api/history?q=Wall%20of%20Sound), [connections](https://dialadead.com/api/connections?topic=Dark%20Star&to=Winterland), [the listening chart](https://dialadead.com/api/charts?days=7), [how a night felt](https://dialadead.com/api/feel?date=1977-05-08), [nights like it](https://dialadead.com/api/match?like=1977-05-08), [openapi.json](https://dialadead.com/openapi.json) and [llms.txt](https://dialadead.com/llms.txt).
+It is stateless Streamable HTTP and speaks MCP 2026-07-28 as well as the older handshake versions. The raw data is open too: [Dead Data](https://dialadead.com/data), [shows.json](https://dialadead.com/shows.json), [songs.json](https://dialadead.com/songs.json), [history search](https://dialadead.com/api/history?q=Wall%20of%20Sound), [connections](https://dialadead.com/api/connections?topic=Dark%20Star&to=Winterland), [the listening chart](https://dialadead.com/api/charts?days=7), [the data tables](https://dialadead.com/api/data), [how a night felt](https://dialadead.com/api/feel?date=1977-05-08), [nights like it](https://dialadead.com/api/match?like=1977-05-08), [openapi.json](https://dialadead.com/openapi.json) and [llms.txt](https://dialadead.com/llms.txt).
 
 ## Free means free
 

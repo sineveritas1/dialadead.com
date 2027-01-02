@@ -1,6 +1,6 @@
 {
   "name": "Dial-A-Dead",
-  "version": "1.11.1",
+  "version": "1.12.0",
   "description": "Grateful Dead music and history specialist. Finds and plays live concerts from 1965-1995, follows songs through the years, and answers questions about the band with sources. Free, no key. Matches requests by pattern, not with a language model: send one clear request at a time. No tickets, new tours or lyrics.",
   "supportedInterfaces": [
     {
@@ -96,6 +96,21 @@
         "How did 5/8/77 feel?",
         "Nights like 5/8/77",
         "A long Jerry night with a big comeback"
+      ]
+    },
+    {
+      "id": "data",
+      "name": "Questions across every show",
+      "description": "Reads the open data tables: the two nights most alike, the longest shows, and every show, song and performance, with download links.",
+      "tags": [
+        "data",
+        "statistics",
+        "research"
+      ],
+      "examples": [
+        "Which two shows were most alike?",
+        "What were the longest shows?",
+        "What datasets do you have?"
       ]
     },
     {

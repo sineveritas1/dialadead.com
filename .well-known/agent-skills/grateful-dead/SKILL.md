@@ -16,6 +16,7 @@ Connect the MCP server at `https://dialadead.com/mcp` (Streamable HTTP, no login
 | What two things share | `dead_connections` with `to` | `https://dialadead.com/api/connections?topic=Dark+Star&to=Winterland` |
 | How a night felt | `feel_show` | `https://dialadead.com/api/feel?date=1977-05-08` |
 | Nights by feel, or like one they love | `match_show` | `https://dialadead.com/api/match?like=1977-05-08` or `?show=long&singer=jerry&comeback=big` |
+| Questions across every show | `dead_data` | `https://dialadead.com/api/data?table=closest_nights` (leave out `table` for the list) |
 | History | `dead_history` | `https://dialadead.com/api/history?q=Wall+of+Sound` |
 
 - Counts are nights that survive on tape, not every time a song was played.

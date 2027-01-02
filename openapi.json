@@ -300,6 +300,116 @@
         }
       }
     },
+    "/api/data": {
+      "get": {
+        "summary": "The open data tables, searched and sorted. Leave out table for the list",
+        "operationId": "deadData",
+        "parameters": [
+          {
+            "name": "table",
+            "in": "query",
+            "required": false,
+            "description": "Which table",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "shows",
+                "songs",
+                "performances",
+                "longest_versions",
+                "feel",
+                "closest_nights",
+                "song_shapes"
+              ]
+            },
+            "example": "closest_nights"
+          },
+          {
+            "name": "find",
+            "in": "query",
+            "required": false,
+            "description": "Rows with all these words",
+            "schema": {
+              "type": "string",
+              "maxLength": 100
+            },
+            "example": "Winterland"
+          },
+          {
+            "name": "year",
+            "in": "query",
+            "required": false,
+            "description": "Rows from this year",
+            "schema": {
+              "type": "integer",
+              "minimum": 1965,
+              "maximum": 1995
+            },
+            "example": 1977
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "description": "Column to sort by",
+            "schema": {
+              "type": "string"
+            },
+            "example": "gap"
+          },
+          {
+            "name": "order",
+            "in": "query",
+            "required": false,
+            "description": "Highest or lowest first",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "high",
+                "low"
+              ]
+            },
+            "example": "low"
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "description": "Most rows",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 200,
+              "default": 10
+            },
+            "example": 10
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "description": "Rows to skip",
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "default": 0
+            },
+            "example": 0
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "400": {
+            "description": "Something is missing from the request"
+          },
+          "404": {
+            "description": "No match"
+          }
+        }
+      }
+    },
     "/api/connections": {
       "get": {
         "summary": "Dead Connections: the nights, people, songs, venues, records and essays tied to a topic, or what two topics share",
@@ -625,6 +735,62 @@
             "description": "OK",
             "content": {
               "text/csv": {}
+            }
+          }
+        }
+      }
+    },
+    "/datasets/feel.csv": {
+      "get": {
+        "summary": "The five numbers and ranks of every night, as CSV",
+        "operationId": "feelCsv",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/csv": {}
+            }
+          }
+        }
+      }
+    },
+    "/datasets/closest_nights.csv": {
+      "get": {
+        "summary": "Pairs of nights that measured most alike, closest first, as CSV",
+        "operationId": "closestNightsCsv",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/csv": {}
+            }
+          }
+        }
+      }
+    },
+    "/datasets/song_shapes.csv": {
+      "get": {
+        "summary": "Every version of two songs: length, tempo and loudness, as CSV",
+        "operationId": "songShapesCsv",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/csv": {}
+            }
+          }
+        }
+      }
+    },
+    "/datasets/index.json": {
+      "get": {
+        "summary": "The list of tables, their columns and row counts",
+        "operationId": "dataIndex",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {}
             }
           }
         }

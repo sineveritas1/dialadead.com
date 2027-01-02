@@ -1,0 +1,19 @@
+[Unit]
+Description=Dial-A-Dead music player
+After=asterisk.service dialadead-service.service
+Wants=asterisk.service dialadead-service.service
+
+[Service]
+User=dialadead
+EnvironmentFile=/etc/dialadead.env
+ExecStart=/usr/bin/node @PHONE@/service/player.mjs
+Restart=always
+RestartSec=2
+UMask=0022
+ProtectSystem=strict
+ReadWritePaths=/var/lib/dialadead
+PrivateTmp=yes
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target

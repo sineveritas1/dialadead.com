@@ -45,3 +45,5 @@
 /venue/community-war-memorial-auditorium-buffalo /venue/buffalo-memorial-auditorium-buffalo 301
 /venue/community-war-memorial-auditorium-buffalo.md /venue/buffalo-memorial-auditorium-buffalo.md 301
 /venue/community-war-memorial-auditorium-buffalo.json /venue/buffalo-memorial-auditorium-buffalo.json 301
+# The phone line's code lives in this repo but is not part of the site.
+/phone/* / 302

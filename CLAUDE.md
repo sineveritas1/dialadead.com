@@ -254,7 +254,7 @@ changed dates against the current file.
 `build_setlists.py`, `build_lengths.py --offline`, `build_shape.py --fetch`, `build_tempo.py --fetch`, `build_shape.py`, `build_orbs.py`, `build_remembers.py`, `build_data.py`, `build_pages.py`,
 `audit_lists.py`. Then correct the counts in `llms.txt`, `README.md`, `agents.html`, `openapi.json`, `build_ai.py`, `build_resources.py` and `build_remembers.py`.
 
-**The audit of January 2027** found 12 concerts listed under two dates (12/29/79 was 12/29/77), 115 nights playing less than about 60% of the show when a fuller tape existed, and two nights we lacked.
+**The audit of January 2027** found 12 concerts listed under two dates (12/29/79 was 12/29/77), 113 nights playing less than about 60% of the show when a fuller tape existed, and two nights we lacked.
 The cause of the second: a partial soundboard still outscored a complete audience tape. Where nothing fuller exists, the partial tape stays.
 
 ## AI agents and the play counter — `functions/`

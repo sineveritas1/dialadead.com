@@ -89,7 +89,13 @@ page = f'''<!DOCTYPE html>
 <style>
 .dim,.ax,label,summary,th,td span,.facts span{{color:var(--dim)}} .dim,label,summary{{font-size:14px}} [hidden]{{display:none}}
 label{{display:block;margin:20px 0 6px 4px}} td span{{font-size:14px;display:block}}
-input{{font:700 20px/1.3 var(--fb);color:var(--a);background:var(--well);border:0;border-radius:18px;box-shadow:var(--well-sh);padding:13px 18px;width:100%}}
+.pick{{position:relative}}.pick input{{font:700 17px/1.3 var(--fb);color:var(--a);background:var(--well);border:0;border-radius:16px;box-shadow:var(--well-sh);padding:12px 52px 12px 16px;width:100%}}.pick input::placeholder{{color:var(--dim);font-weight:500}}
+#dd{{position:absolute;right:0;top:0;width:50px;height:46px;padding:0;background:none;box-shadow:none}}#dd::after{{content:'';position:absolute;left:18px;top:20px;border:7px solid transparent;border-top:9px solid var(--a);border-bottom:0}}.open #dd::after{{transform:rotate(180deg)}}
+.menu{{position:absolute;z-index:5;left:0;right:0;top:calc(100% + 6px);background:var(--pop);color:var(--ink);border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 40px rgba(0,0,0,.35);overflow:hidden}}
+.menu #o{{list-style:none;margin:0;padding:0 0 6px;max-height:min(330px,44vh);overflow-y:auto;overscroll-behavior:contain;position:relative}}
+#o li{{display:flex;justify-content:space-between;gap:12px;margin:0;padding:9px 16px;cursor:pointer}}#o li span{{color:var(--dim);font-size:14px;white-space:nowrap}}#o li b{{color:var(--a)}}#o li.on,#o li:hover{{background:var(--well)}}#o li.on{{box-shadow:inset 3px 0 var(--a)}}
+#o .h{{position:sticky;top:-1px;background:var(--pop);color:var(--b);font-weight:700;font-size:14px;padding:6px 16px;cursor:default}}#o .h:hover{{background:var(--pop)}}.menu #no{{margin:0;padding:14px 16px}}
+.az{{display:grid;grid-template-columns:repeat(auto-fit,minmax(25px,1fr));padding:6px 10px;border-bottom:1px solid var(--line)}}.az button{{background:none;box-shadow:none;color:var(--b);font:700 14px/32px var(--fb);padding:0;border-radius:8px}}.az[hidden]{{display:none}}
 .facts{{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0 6px}}
 .facts b{{display:block;color:var(--ink);font-size:clamp(17px,4.6vw,24px);line-height:1.25}} .facts span{{font-size:13px}}
 .plot{{position:relative;margin-top:40px}}
@@ -102,7 +108,7 @@ input{{font:700 20px/1.3 var(--fb);color:var(--a);background:var(--well);border:
 summary{{cursor:pointer;width:max-content}}
 table{{border-collapse:collapse;width:100%;margin:10px 0 12px}} th{{text-align:left;font-size:13px;font-weight:500}}
 td,th{{padding:9px 10px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}} td:last-child,th:last-child{{text-align:right;padding-right:0;white-space:nowrap}}
-details table{{width:200px}}
+details table{{width:200px;margin:4px 16px 14px}}
 </style>
 </head>
 <body>
@@ -113,8 +119,8 @@ details table{{width:200px}}
 <p>Pick a song to see the years it was played, when it vanished and when it came back. Counted from {len(shows):,} nights on tape.</p>
 
 <label for="q">Song</label>
-<input id="q" list="all" value="Dark Star" autocomplete="off" spellcheck="false">
-<datalist id="all">{''.join(f'<option value="{E(k)}">' for k in sorted(songs))}</datalist>
+<div class="pick" id="pk"><input id="q" value="Dark Star" role="combobox" aria-expanded="false" aria-controls="o" aria-autocomplete="list" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go"><button id="dd" tabindex="-1" aria-label="Show all songs"></button>
+<div class="menu" id="mn" hidden><div class="az" id="az"></div><p class="dim" id="no" hidden></p><ul id="o" role="listbox" aria-label="Songs"></ul></div></div>
 <div class="facts" id="f"><div><b>{len(star)}</b><span>nights on tape</span></div><div><b>{nice(star[0])}</b><span>first on tape</span></div><div><b>{nice(star[-1])}</b><span>last on tape</span></div></div>
 <div class="plot" id="p1"><div class="bars">{cols(Counter(d[:4] for d in star), 'nights')}</div>{AX}<div class="tip"></div></div>
 <p id="n" class="dim">Longest gap between tapes: {nice(gap(star)[1])} to {nice(gap(star)[2])}.</p>
@@ -156,11 +162,50 @@ const tip=p=>{{const t=p.querySelector('.tip'),show=e=>{{const i=e.target.closes
   const w=t.offsetWidth/2,x=i.offsetLeft+i.offsetWidth/2;t.style.left=Math.min(p.offsetWidth-w,Math.max(w,x))+'px';}},hide=()=>t.style.display='none';
   p.addEventListener('pointerover',show);p.addEventListener('focusin',show);p.addEventListener('pointerleave',hide);p.addEventListener('focusout',hide);}};
 tip($('#p1'));tip($('#p2'));
-async function pick(){{
-  const v=$('#q').value.trim().toLowerCase(); if(!v) return;
+const ALL={json.dumps([[k, len(songs[k])] for k in sorted(songs, key=lambda k: k.lower())], ensure_ascii=False, separators=(',', ':'))}, N=s=>s.toLowerCase().replace(/&/g,'and').replace(/['’.,!?()-]/g,'').trim();
+const q=$('#q'), o=$('#o'), pk=$('#pk'); let cur='Dark Star', at=-1, hits=[];
+const X=s=>s.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt()+';'), L1=k=>/[a-z]/i.test(k[0])?k[0].toUpperCase():'#';
+// names that start with it, then any word that does, then first letters (GDTRFB), then anywhere
+function find(v){{
+  const w=N(v), R=[[],[],[],[]]; if(!w) return ALL;
+  for(const x of ALL){{const n=N(x[0]), i=n.split(/\\s+/).map(a=>a[0]).join('');
+    const g=n.startsWith(w)?0:(' '+n).includes(' '+w)?1:w.length>1&&i.startsWith(w)?2:w.length>2&&n.includes(w)?3:-1; if(g>=0) R[g].push(x);}}
+  return w.length===1&&R[0].length?R[0]:R.flat();
+}}
+function bold(k,v){{const i=v?(' '+k.toLowerCase()).indexOf(' '+v.toLowerCase()):-1;return i<0?X(k):X(k.slice(0,i))+'<b>'+X(k.slice(i,i+v.length))+'</b>'+X(k.slice(i+v.length));}}
+function on(i,jump){{
+  o.querySelector('.on')?.classList.remove('on');at=i;const l=o.querySelector(`[data-i="${{i}}"]`);
+  q.setAttribute('aria-activedescendant',l?l.id:'');if(!l) return;l.classList.add('on');
+  const y=l.offsetTop,h=l.offsetHeight;if(jump) o.scrollTop=y-34;else if(y<o.scrollTop+34) o.scrollTop=y-34;else if(y+h>o.scrollTop+o.clientHeight) o.scrollTop=y+h-o.clientHeight;
+}}
+function menu(v){{
+  v=v.trim();hits=find(v);let c='';
+  o.innerHTML=hits.map(([k,n],i)=>(!v&&L1(k)!==c?`<li class="h" role="presentation" data-l="${{c=L1(k)}}">${{c}}</li>`:'')+`<li role="option" id="o${{i}}" data-i="${{i}}" aria-selected="${{k===cur}}"><span style="color:inherit;font-size:inherit;white-space:normal">${{bold(k,v)}}</span><span>${{n}} night${{n===1?'':'s'}}</span></li>`).join('');
+  $('#az').hidden=!!v;$('#no').hidden=!!hits.length;$('#no').textContent=hits.length?'':'No song like that on tape. Try fewer letters.';
+  $('#mn').hidden=false;pk.classList.add('open');q.setAttribute('aria-expanded',true);o.scrollTop=0;
+  on(v?(hits.length?0:-1):hits.findIndex(x=>x[0]===cur),!v);
+}}
+function shut(){{$('#mn').hidden=true;pk.classList.remove('open');q.setAttribute('aria-expanded',false);q.removeAttribute('aria-activedescendant');q.value=cur;q.placeholder='';}}
+function take(i){{if(!hits[i]) return;cur=hits[i][0];shut();q.blur();pick(cur);}}
+$('#az').innerHTML=[...new Set(ALL.map(x=>L1(x[0])))].map(c=>`<button tabindex="-1">${{c}}</button>`).join('');
+q.addEventListener('focus',()=>{{q.value='';q.placeholder='Type a song, or pick one';menu('');}});
+q.addEventListener('click',()=>{{if($('#mn').hidden){{q.value='';menu('');}}}});
+q.addEventListener('input',()=>menu(q.value));q.addEventListener('blur',()=>setTimeout(()=>{{if(!pk.contains(document.activeElement)) shut();}},0));
+q.addEventListener('keydown',e=>{{
+  const d={{ArrowDown:1,ArrowUp:-1}}[e.key];
+  if(d){{e.preventDefault();if($('#mn').hidden) menu('');else if(hits.length) on((at+d+hits.length)%hits.length);}}
+  else if(e.key==='Enter'){{e.preventDefault();take(at);}}else if(e.key==='Escape'){{shut();q.blur();}}
+}});
+// pressing inside the list must not take the focus (and the keyboard) away from the box
+$('#mn').addEventListener('mousedown',e=>e.preventDefault());$('#dd').addEventListener('mousedown',e=>e.preventDefault());
+$('#dd').addEventListener('click',()=>$('#mn').hidden?menu(''):(shut(),q.blur()));
+$('#az').addEventListener('click',e=>{{const b=e.target.closest('button'),h=b&&o.querySelector(`[data-l="${{b.textContent}}"]`);if(h){{o.scrollTop=0;o.scrollTop=h.nextElementSibling.offsetTop-h.offsetHeight;}}}});
+o.addEventListener('click',e=>{{const l=e.target.closest('[data-i]');if(l) take(+l.dataset.i);}});
+document.addEventListener('pointerdown',e=>{{if(!pk.contains(e.target)&&!$('#mn').hidden) shut();}});
+async function pick(k){{
   db||=fetch('/songs.json').then(r=>r.json()).catch(e=>{{db=null;throw e;}});
   let j;try{{j=await db;}}catch(e){{$('#n').textContent='The song list did not load. Try again.';return;}}
-  const k=Object.keys(j.s).find(s=>s.toLowerCase()===v); if(!k) return;
+  if(k!==cur||!j.s[k]) return;
   const ds=j.s[k].split(',').map(x=>j.d[parseInt(x,36)]).sort(), c={{}};ds.forEach(d=>c[d.slice(0,4)]=(c[d.slice(0,4)]||0)+1);
   const m=Math.max(...Object.values(c));
   $('#p1').querySelectorAll('i').forEach(i=>{{const n=c[i.dataset.y]||0;i.dataset.n=n;i.setAttribute('aria-label',`${{i.dataset.y}}: ${{n}} nights`);i.firstChild.style.height=n/m*100+'%';}});
@@ -172,13 +217,12 @@ async function pick(){{
   $('#sp').href='/song/'+k.toLowerCase().replace(/['.]/g,'').replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
   $('#t').querySelectorAll('tr').forEach(r=>{{const y=r.cells[0].textContent;if(+y) r.cells[1].textContent=c[y]||0;}});
   lens||=fetch('/longest.json').then(r=>r.json()).catch(()=>{{lens=null;return {{}};}});
-  const L=(await lens)[k]; if($('#q').value.trim().toLowerCase()!==v) return;
+  const L=(await lens)[k]; if(k!==cur) return;
   $('#lg').hidden=!L; if(!L) return;
   $('#lm').href='/?mix='+L.map(([d])=>d+':'+encodeURIComponent(k)).join('~')+'&name='+encodeURIComponent('Longest '+k);
   const T=$('#lt');while(T.rows.length>1) T.deleteRow(1);
   for(const [d,s] of L.slice(0,5)){{const r=T.insertRow(),a=document.createElement('a');a.href='/?date='+d;a.textContent=fmt(d);r.insertCell().append(a);r.insertCell().textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0');}}
 }}
-$('#q').addEventListener('input',pick);$('#q').addEventListener('focus',e=>e.target.select());
 </script>
 </body>
 </html>

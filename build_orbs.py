@@ -144,9 +144,17 @@ DOT_CSS = '<style>.shows .orb{display:inline-block;width:22px;height:22px;border
 
 from build_remembers import ORB, ORB_CSS
 SCRIPT = ("// Written by build_orbs.py from ORB in build_remembers.py. The orb on every show page: push it.\n{const $=i=>document.getElementById(i), calm=matchMedia('(prefers-reduced-motion: reduce)').matches, hex=h=>[1,3,5].map(k=>parseInt(h.slice(k,k+2),16)/255);\n"
-          "let E=.55, level=.55, want=$('ring').dataset.c.split(','), flow=.15, draw=()=>{};\n" + ORB + '}\n')
+          "let E=.55, level=.55, want=$('ring').dataset.c.split(','), flow=.15, draw=()=>{};\n" + ORB + 'window.setOrb=c=>{want=c;draw();};\n}\n')
 VER = hashlib.sha1(SCRIPT.encode()).hexdigest()[:8]
 STYLE = '<style>' + ORB_CSS + '.ring{max-width:min(300px,74vw);margin-top:2px}.ring canvas{touch-action:pan-y}.ring b{font-size:clamp(24px,7.4vw,32px)}.orbl{text-align:center;font-weight:600;color:var(--ink);margin:0 auto 8px;max-width:30em}.keyc{display:flex;flex-wrap:wrap;gap:5px 14px;justify-content:center;font-size:14px;margin:8px 0}.keyc i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}.orbd{text-align:center;font-size:14px;margin:4px 0 14px}.orbd summary{cursor:pointer;color:var(--c)}.orbd p{text-align:left}</style>'
 def write():
     with open('orb.js', 'w', encoding='utf-8') as f: f.write(SCRIPT)
+    # orb.js is cached for a year, so the homepage has to ask for this version of it.
+    h = open('index.html', encoding='utf-8').read(); n = re.sub(r'/orb\.js\?v=\w+', '/orb.js?v=' + VER, h)
+    if n != h: open('index.html', 'w', encoding='utf-8').write(n)
+    # For the player on the homepage: one small file a year, [colors, line, facts] by date, in the same words as the show pages.
+    os.makedirs('orb', exist_ok=True); by = {}
+    for k, o in orbs().items(): by.setdefault(k[:4], {})[k] = [o['colors'], line(o), facts(o)]
+    for y, v in by.items():
+        with open(f'orb/{y}.json', 'w', encoding='utf-8') as f: json.dump(v, f, ensure_ascii=False, separators=(',', ':'))
 if __name__ == '__main__': main()

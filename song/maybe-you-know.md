@@ -21,7 +21,7 @@ The Grateful Dead played Maybe You Know on 6 nights that survive on tape, from A
 - 5:05[April 26, 1983](https://dialadead.com/show/1983-04-26) — The Spectrum, Philadelphia, PA
 - 5:04[April 20, 1983](https://dialadead.com/show/1983-04-20) — Providence Civic Center, Providence, RI
 - 4:56[April 15, 1983](https://dialadead.com/show/1983-04-15) — War Memorial Auditorium, Rochester, NY
-- 4:42[April 16, 1983](https://dialadead.com/show/1983-04-16) — Brendan Byrne Arena, East Rutherford , NJ
+- 4:42[April 16, 1983](https://dialadead.com/show/1983-04-16) — Brendan Byrne Arena, East Rutherford, NJ
 - 3:54[April 21, 1986](https://dialadead.com/show/1986-04-21) — Berkeley Community Theater, Berkeley, CA
 
 ## EVERY NIGHT (6)
@@ -30,7 +30,7 @@ The Grateful Dead played Maybe You Know on 6 nights that survive on tape, from A
 
 - [April 13, 1983](https://dialadead.com/show/1983-04-13) — Patrick Gymnasium, U of Vermont, Burlington, VT
 - [April 15, 1983](https://dialadead.com/show/1983-04-15) — War Memorial Auditorium, Rochester, NY
-- [April 16, 1983](https://dialadead.com/show/1983-04-16) — Brendan Byrne Arena, East Rutherford , NJ
+- [April 16, 1983](https://dialadead.com/show/1983-04-16) — Brendan Byrne Arena, East Rutherford, NJ
 - [April 20, 1983](https://dialadead.com/show/1983-04-20) — Providence Civic Center, Providence, RI
 - [April 26, 1983](https://dialadead.com/show/1983-04-26) — The Spectrum, Philadelphia, PA
 

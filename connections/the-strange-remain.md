@@ -8,14 +8,14 @@ The Other Ones was a rock group composed of former members of the [Grateful Dead
 
 ## HEAR ITS SONGS LIVE
 
-- [The Other One](https://dialadead.com/song/the-other-one) 532
-- [Mountains of the Moon](https://dialadead.com/song/mountains-of-the-moon) 12
-- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 285
-- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 576
-- [Sugaree](https://dialadead.com/song/sugaree) 343
-- [Jack Straw](https://dialadead.com/song/jack-straw) 455
-- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 371
-- [Corrina](https://dialadead.com/song/corrina) 76
+- [The Other One](https://dialadead.com/song/the-other-one) 544
+- [Mountains of the Moon](https://dialadead.com/song/mountains-of-the-moon) 13
+- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 298
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 589
+- [Sugaree](https://dialadead.com/song/sugaree) 358
+- [Jack Straw](https://dialadead.com/song/jack-straw) 471
+- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 385
+- [Corrina](https://dialadead.com/song/corrina) 77
 
 ## THE FULL STORY
 

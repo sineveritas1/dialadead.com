@@ -4,7 +4,7 @@
 
 New Haven, CT
 
-**12** nights on tape
+**11** nights on tape
 
 **[1977](https://dialadead.com/show/1977-05-05)** first on tape
 
@@ -13,19 +13,18 @@ New Haven, CT
 ## PLAYED HERE MOST
 
 - [Good Lovin'](https://dialadead.com/song/good-lovin) 7
+- [Peggy-O](https://dialadead.com/song/peggy-o) 7
 - [The Other One](https://dialadead.com/song/the-other-one) 5
 - [Around and Around](https://dialadead.com/song/around-and-around) 5
-- [Peggy-O](https://dialadead.com/song/peggy-o) 5
 - [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 5
+- [Don't Ease Me In](https://dialadead.com/song/dont-ease-me-in) 4
 - [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 4
-- [Wharf Rat](https://dialadead.com/song/wharf-rat) 4
-- [Scarlet Begonias](https://dialadead.com/song/scarlet-begonias) 4
+- [Greatest Story Ever Told](https://dialadead.com/song/greatest-story-ever-told) 4
 
-## EVERY NIGHT (12)
+## EVERY NIGHT (11)
 
 - [May 5, 1977](https://dialadead.com/show/1977-05-05)
 - [May 10, 1978](https://dialadead.com/show/1978-05-10)
-- [November 25, 1978](https://dialadead.com/show/1978-11-25)
 - [January 17, 1979](https://dialadead.com/show/1979-01-17)
 - [October 25, 1979](https://dialadead.com/show/1979-10-25)
 - [May 11, 1981](https://dialadead.com/show/1981-05-11)

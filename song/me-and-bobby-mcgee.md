@@ -2,9 +2,9 @@
 
 # Me and Bobby McGee
 
-The Grateful Dead played Me and Bobby McGee on 115 nights that survive on tape, from November 6, 1970 to October 16, 1974. The most on tape from one year is 56, in 1971.
+The Grateful Dead played Me and Bobby McGee on 120 nights that survive on tape, from November 6, 1970 to October 16, 1974. The most on tape from one year is 58, in 1971.
 
-**115** nights on tape
+**120** nights on tape
 
 **[Nov 6, 1970](https://dialadead.com/show/1970-11-06)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Me and Bobby McGee on 115 nights that survive on tape, 
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1970: 5, 1971: 56, 1972: 25, 1973: 19, 1974: 10
+1970: 7, 1971: 58, 1972: 26, 1973: 19, 1974: 10
 
 ## THE STORY
 
@@ -48,17 +48,19 @@ The songs that most often followed Me and Bobby McGee in the same set, out of 12
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (115)
+## EVERY NIGHT (120)
 
-### 1970 · 5 nights
+### 1970 · 7 nights
 
 - [November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theater, Port Chester, NY
+- [November 13, 1970](https://dialadead.com/show/1970-11-13) — 46th Street Rock Palace, Brooklyn, NY
+- [November 14, 1970](https://dialadead.com/show/1970-11-14) — 46th Street Rock Palace, Brooklyn, NY
 - [November 29, 1970](https://dialadead.com/show/1970-11-29) — Club Agora, Columbus, OH
 - [December 23, 1970](https://dialadead.com/show/1970-12-23) — Winterland Arena, San Francisco, CA
 - [December 27, 1970](https://dialadead.com/show/1970-12-27) — Legion Stadium, El Monte, CA
 - [December 28, 1970](https://dialadead.com/show/1970-12-28) — Legion Stadium, El Monte, CA
 
-### 1971 · 56 nights
+### 1971 · 58 nights
 
 - [February 18, 1971](https://dialadead.com/show/1971-02-18) — Capitol Theater, Port Chester, NY
 - [February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theater, Port Chester, NY
@@ -85,7 +87,9 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 25, 1971](https://dialadead.com/show/1971-04-25) — Fillmore East, New York, NY
 - [April 27, 1971](https://dialadead.com/show/1971-04-27) — Fillmore East, New York, NY
 - [April 28, 1971](https://dialadead.com/show/1971-04-28) — Fillmore East, New York, NY
-- [April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York City, NY
+- [April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York, NY
+- [May 29, 1971](https://dialadead.com/show/1971-05-29) — Winterland Arena, San Francisco, CA
+- [May 30, 1971](https://dialadead.com/show/1971-05-30) — Winterland Arena, San Francisco, CA
 - [June 21, 1971](https://dialadead.com/show/1971-06-21) — Chateau d'Herouville, Herouville, France
 - [July 2, 1971](https://dialadead.com/show/1971-07-02) — Fillmore West, San Francisco, CA
 - [July 31, 1971](https://dialadead.com/show/1971-07-31) — Yale Bowl, Yale University, New Haven, CT
@@ -96,8 +100,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [August 15, 1971](https://dialadead.com/show/1971-08-15) — Berkeley Community Theater, Berkeley, CA
 - [August 23, 1971](https://dialadead.com/show/1971-08-23) — Auditorium Theatre, Chicago, IL
 - [August 26, 1971](https://dialadead.com/show/1971-08-26) — Gaelic Park, Bronx, NY
-- [September 28, 1971](https://dialadead.com/show/1971-09-28) — Studio, Santa Venetia, CA
-- [September 30, 1971](https://dialadead.com/show/1971-09-30) — Studio, Santa Venetia, California
+- [September 28, 1971](https://dialadead.com/show/1971-09-28) — Rehearsal
+- [September 30, 1971](https://dialadead.com/show/1971-09-30) — Rehearsal
 - [October 19, 1971](https://dialadead.com/show/1971-10-19) — Northrop Auditorium, U. of Minn., Minneapolis, MN
 - [October 21, 1971](https://dialadead.com/show/1971-10-21) — Auditorium Theatre, Chicago, IL
 - [October 22, 1971](https://dialadead.com/show/1971-10-22) — Auditorium Theatre, Chicago, IL
@@ -112,19 +116,19 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [November 15, 1971](https://dialadead.com/show/1971-11-15) — Austin Municipal Auditorium, Austin, TX
 - [November 17, 1971](https://dialadead.com/show/1971-11-17) — Albuquerque Civic Auditorium, Albuquerque, NM
 - [December 1, 1971](https://dialadead.com/show/1971-12-01) — Boston Music Hall, Boston, MA
-- [December 4, 1971](https://dialadead.com/show/1971-12-04) — Felt Forum, Madison Square Garden, New York City, NY
+- [December 4, 1971](https://dialadead.com/show/1971-12-04) — Felt Forum, Madison Square Garden, New York, NY
 - [December 5, 1971](https://dialadead.com/show/1971-12-05) — Felt Forum, Madison Square Garden, New York, NY
-- [December 6, 1971](https://dialadead.com/show/1971-12-06) — Felt Forum, Madison Square Garden, New York City, NY
+- [December 6, 1971](https://dialadead.com/show/1971-12-06) — Felt Forum, Madison Square Garden, New York, NY
 - [December 15, 1971](https://dialadead.com/show/1971-12-15) — Hill Auditorium, Ann Arbor, MI
 
-### 1972 · 25 nights
+### 1972 · 26 nights
 
 - [March 22, 1972](https://dialadead.com/show/1972-03-22) — Academy of Music, New York, NY
 - [March 23, 1972](https://dialadead.com/show/1972-03-23) — Academy of Music, New York, NY
 - [March 27, 1972](https://dialadead.com/show/1972-03-27) — Academy of Music, New York, NY
 - [April 14, 1972](https://dialadead.com/show/1972-04-14) — Tivoli Theater, Copenhagen, Denmark
-- [April 17, 1972](https://dialadead.com/show/1972-04-17) — Tivolis Koncertsal, København (Copenhagen), Dänemark (Denmark)
-- [April 24, 1972](https://dialadead.com/show/1972-04-24) — Rheinhalle, Duesseldorf, Germany
+- [April 17, 1972](https://dialadead.com/show/1972-04-17) — Tivolis Koncertsal, Copenhagen, Denmark
+- [April 24, 1972](https://dialadead.com/show/1972-04-24) — Rheinhalle, Düsseldorf, Germany
 - [May 3, 1972](https://dialadead.com/show/1972-05-03) — Olympia Theater, Paris, France
 - [May 10, 1972](https://dialadead.com/show/1972-05-10) — Concertgebouw, Amsterdam, Netherlands
 - [May 25, 1972](https://dialadead.com/show/1972-05-25) — Strand Lyceum, London, England
@@ -139,6 +143,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 27, 1972](https://dialadead.com/show/1972-10-27) — Veterans' Memorial Hall, Columbus, OH
 - [October 28, 1972](https://dialadead.com/show/1972-10-28) — Cleveland Public Hall, Cleveland, OH
 - [November 12, 1972](https://dialadead.com/show/1972-11-12) — Soldiers' and Sailors' Memorial Hall, Kansas City, KS
+- [November 13, 1972](https://dialadead.com/show/1972-11-13) — Soldiers and Sailors Memorial Hall, Kansas City, KS
 - [November 14, 1972](https://dialadead.com/show/1972-11-14) — Oklahoma City Music Hall, Oklahoma City, OK
 - [November 15, 1972](https://dialadead.com/show/1972-11-15) — Civic Center Music Hall, Oklahoma City, OK
 - [November 26, 1972](https://dialadead.com/show/1972-11-26) — San Antonio Civic Auditorium, San Antonio, TX

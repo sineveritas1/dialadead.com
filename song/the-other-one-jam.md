@@ -2,9 +2,9 @@
 
 # The Other One Jam
 
-The Grateful Dead played The Other One Jam on 11 nights that survive on tape, from October 30, 1968 to October 20, 1989. The most on tape from one year is 2, in 1972. The longest gap between tapes is 6.1 years, from May 29, 1980 to June 21, 1986.
+The Grateful Dead played The Other One Jam on 10 nights that survive on tape, from October 30, 1968 to October 20, 1989. The most on tape from one year is 2, in 1972. The longest gap between tapes is 10.9 years, from August 13, 1975 to June 21, 1986.
 
-**11** nights on tape
+**10** nights on tape
 
 **[Oct 30, 1968](https://dialadead.com/show/1968-10-30)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played The Other One Jam on 11 nights that survive on tape, fr
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1968: 1, 1969: 1, 1972: 2, 1973: 2, 1974: 1, 1975: 1, 1980: 1, 1986: 1, 1989: 1
+1968: 1, 1969: 1, 1972: 2, 1973: 2, 1974: 1, 1975: 1, 1986: 1, 1989: 1
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -24,7 +24,7 @@ The Grateful Dead played The Other One Jam on 11 nights that survive on tape, fr
 - 12:38[February 19, 1969](https://dialadead.com/show/1969-02-19) — Fillmore West, San Francisco, CA
 - 7:48[November 14, 1973](https://dialadead.com/show/1973-11-14) — San Diego Sports Arena, San Diego, CA
 
-## EVERY NIGHT (11)
+## EVERY NIGHT (10)
 
 ### 1968 · 1 night
 
@@ -51,10 +51,6 @@ The Grateful Dead played The Other One Jam on 11 nights that survive on tape, fr
 ### 1975 · 1 night
 
 - [August 13, 1975](https://dialadead.com/show/1975-08-13) — Great American Music Hall, San Francisco, CA
-
-### 1980 · 1 night
-
-- [May 29, 1980](https://dialadead.com/show/1980-05-29) — Des Moines Civic Center, Des Moines, IA
 
 ### 1986 · 1 night
 

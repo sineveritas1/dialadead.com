@@ -2,9 +2,9 @@
 
 # Loose Lucy
 
-The Grateful Dead played Loose Lucy on 94 nights that survive on tape, from February 9, 1973 to July 5, 1995. The most on tape from one year is 19, in 1973. The longest gap between tapes is 15.4 years, from October 19, 1974 to March 14, 1990.
+The Grateful Dead played Loose Lucy on 95 nights that survive on tape, from February 9, 1973 to July 5, 1995. The most on tape from one year is 19, in 1973. The longest gap between tapes is 15.4 years, from October 19, 1974 to March 14, 1990.
 
-**94** nights on tape
+**95** nights on tape
 
 **[Feb 9, 1973](https://dialadead.com/show/1973-02-09)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Loose Lucy on 94 nights that survive on tape, from Febr
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1973: 19, 1974: 12, 1990: 10, 1991: 8, 1992: 7, 1993: 14, 1994: 15, 1995: 9
+1973: 19, 1974: 12, 1990: 11, 1991: 8, 1992: 7, 1993: 14, 1994: 15, 1995: 9
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -36,7 +36,7 @@ The songs that most often followed Loose Lucy in the same set, out of 96 times i
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (94)
+## EVERY NIGHT (95)
 
 ### 1973 · 19 nights
 
@@ -75,16 +75,17 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 21, 1974](https://dialadead.com/show/1974-09-21) — Palais Des Sports, Paris, France
 - [October 19, 1974](https://dialadead.com/show/1974-10-19) — Winterland Arena, San Francisco, CA
 
-### 1990 · 10 nights
+### 1990 · 11 nights
 
 - [March 14, 1990](https://dialadead.com/show/1990-03-14) — Capital Centre, Landover, MD
-- [March 21, 1990](https://dialadead.com/show/1990-03-21) — Copps Coliseum, Hamilton, Ontario
+- [March 21, 1990](https://dialadead.com/show/1990-03-21) — Copps Coliseum, Hamilton, Ontario, Canada
 - [March 28, 1990](https://dialadead.com/show/1990-03-28) — Nassau Coliseum, Uniondale, NY
 - [May 5, 1990](https://dialadead.com/show/1990-05-05) — Cal State Dominguez Hills, Carson, CA
 - [June 9, 1990](https://dialadead.com/show/1990-06-09) — Cal Expo, Sacramento, CA
 - [June 24, 1990](https://dialadead.com/show/1990-06-24) — Autzen Stadium, U. of Oregon, Eugene, OR
+- [July 4, 1990](https://dialadead.com/show/1990-07-04) — Sandstone Ampitheatre, Bonner Springs, KS
 - [July 16, 1990](https://dialadead.com/show/1990-07-16) — Rich Stadium, Orchard Park, NY
-- [October 31, 1990](https://dialadead.com/show/1990-10-31) — Wembley Arena, London, EN
+- [October 31, 1990](https://dialadead.com/show/1990-10-31) — Wembley Arena, London, England
 - [December 12, 1990](https://dialadead.com/show/1990-12-12) — McNichols Sports Arena, Denver, CO
 - [December 27, 1990](https://dialadead.com/show/1990-12-27) — Oakland-Alameda County Coliseum, Oakland, CA
 
@@ -113,14 +114,14 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [January 25, 1993](https://dialadead.com/show/1993-01-25) — Oakland-Alameda County Coliseum, Oakland, CA
 - [March 9, 1993](https://dialadead.com/show/1993-03-09) — Rosemont Horizon, Rosemont, IL
-- [March 18, 1993](https://dialadead.com/show/1993-03-18) — Capital Centre, Landover , MD
+- [March 18, 1993](https://dialadead.com/show/1993-03-18) — Capital Centre, Landover, MD
 - [March 27, 1993](https://dialadead.com/show/1993-03-27) — Knickerbocker Arena, Albany, NY
 - [May 25, 1993](https://dialadead.com/show/1993-05-25) — Cal Expo, Sacramento, CA
 - [June 9, 1993](https://dialadead.com/show/1993-06-09) — The Palace, Auburn Hills, MI
 - [June 21, 1993](https://dialadead.com/show/1993-06-21) — Deer Creek Music Center, Noblesville, IN
 - [August 27, 1993](https://dialadead.com/show/1993-08-27) — Shoreline Amphitheatre, Mountain View, CA
 - [September 12, 1993](https://dialadead.com/show/1993-09-12) — The Spectrum, Philadelphia, PA
-- [September 18, 1993](https://dialadead.com/show/1993-09-18) — Madison Square Garden, New York , NY
+- [September 18, 1993](https://dialadead.com/show/1993-09-18) — Madison Square Garden, New York, NY
 - [September 24, 1993](https://dialadead.com/show/1993-09-24) — Boston Garden, Boston, MA
 - [September 29, 1993](https://dialadead.com/show/1993-09-29) — Boston Garden, Boston, MA
 - [December 9, 1993](https://dialadead.com/show/1993-12-09) — Los Angeles Sports Arena, Los Angeles, CA
@@ -139,7 +140,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 31, 1994](https://dialadead.com/show/1994-07-31) — The Palace, Auburn Hills, MI
 - [October 3, 1994](https://dialadead.com/show/1994-10-03) — Boston Garden, Boston, MA
 - [October 10, 1994](https://dialadead.com/show/1994-10-10) — USAir Arena, Landover, MD
-- [October 13, 1994](https://dialadead.com/show/1994-10-13) — Madison Square Garden, NYC, NY
+- [October 13, 1994](https://dialadead.com/show/1994-10-13) — Madison Square Garden, New York, NY
 - [November 30, 1994](https://dialadead.com/show/1994-11-30) — McNichols Sports Arena, Denver, CO
 - [December 9, 1994](https://dialadead.com/show/1994-12-09) — Oakland-Alameda County Coliseum, Oakland, CA
 - [December 18, 1994](https://dialadead.com/show/1994-12-18) — Sports Arena, Los Angeles, CA

@@ -8,15 +8,15 @@ All 22 concerts from Europe '72: The Complete Recordings were also produced as i
 
 ## HEAR THE NIGHTS IT NAMES
 
-- [April 7, 1972](https://dialadead.com/show/1972-04-07) — Wembley Empire Pool, London, EN
+- [April 7, 1972](https://dialadead.com/show/1972-04-07) — Wembley Empire Pool, London, England
 - [April 8, 1972](https://dialadead.com/show/1972-04-08) — Wembley Empire Pool, London, England
 - [April 11, 1972](https://dialadead.com/show/1972-04-11) — Newcastle City Hall, Newcastle, England
 - [April 14, 1972](https://dialadead.com/show/1972-04-14) — Tivoli Theater, Copenhagen, Denmark
 - [April 16, 1972](https://dialadead.com/show/1972-04-16) — Stakladen, Aarhus University, Aarhus, Denmark
-- [April 17, 1972](https://dialadead.com/show/1972-04-17) — Tivolis Koncertsal, København (Copenhagen), Dänemark (Denmark)
-- [April 21, 1972](https://dialadead.com/show/1972-04-21) — Beat Club, Bremen, GE
-- [April 24, 1972](https://dialadead.com/show/1972-04-24) — Rheinhalle, Duesseldorf, Germany
-- [April 26, 1972](https://dialadead.com/show/1972-04-26) — Jahrhunderthalle, Frankfurt, West Germany
+- [April 17, 1972](https://dialadead.com/show/1972-04-17) — Tivolis Koncertsal, Copenhagen, Denmark
+- [April 21, 1972](https://dialadead.com/show/1972-04-21) — Beat Club, Bremen, Germany
+- [April 24, 1972](https://dialadead.com/show/1972-04-24) — Rheinhalle, Düsseldorf, Germany
+- [April 26, 1972](https://dialadead.com/show/1972-04-26) — Jahrhunderthalle, Frankfurt, Germany
 - [April 29, 1972](https://dialadead.com/show/1972-04-29) — Musikhalle, Hamburg, Germany
 - [May 3, 1972](https://dialadead.com/show/1972-05-03) — Olympia Theater, Paris, France
 - [May 4, 1972](https://dialadead.com/show/1972-05-04) — L'Olympia, Paris, France

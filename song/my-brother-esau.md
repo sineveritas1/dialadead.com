@@ -44,11 +44,11 @@ Story from [“My Brother Esau” on Wikipedia](https://en.wikipedia.org/wiki/My
 - 7:06[April 9, 1983](https://dialadead.com/show/1983-04-09) — Hampton Coliseum, Hampton, VA
 - 7:05[March 27, 1983](https://dialadead.com/show/1983-03-27) — Irvine Meadows, Irvine, CA
 - 7:03[April 15, 1983](https://dialadead.com/show/1983-04-15) — War Memorial Auditorium, Rochester, NY
-- 7:03[April 16, 1983](https://dialadead.com/show/1983-04-16) — Brendan Byrne Arena, East Rutherford , NJ
+- 7:03[April 16, 1983](https://dialadead.com/show/1983-04-16) — Brendan Byrne Arena, East Rutherford, NJ
 
 ## WHAT CAME NEXT
 
-The songs that most often followed My Brother Esau in the same set, out of 102 times in the setlists we have.
+The songs that most often followed My Brother Esau in the same set, out of 103 times in the setlists we have.
 
 - [Big Railroad Blues](https://dialadead.com/song/big-railroad-blues) 13
 - [Bird Song](https://dialadead.com/song/bird-song) 10
@@ -72,7 +72,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 10, 1983](https://dialadead.com/show/1983-04-10) — Morgantown Civic Center, Morgantown, WV
 - [April 13, 1983](https://dialadead.com/show/1983-04-13) — Patrick Gymnasium, U of Vermont, Burlington, VT
 - [April 15, 1983](https://dialadead.com/show/1983-04-15) — War Memorial Auditorium, Rochester, NY
-- [April 16, 1983](https://dialadead.com/show/1983-04-16) — Brendan Byrne Arena, East Rutherford , NJ
+- [April 16, 1983](https://dialadead.com/show/1983-04-16) — Brendan Byrne Arena, East Rutherford, NJ
 - [April 20, 1983](https://dialadead.com/show/1983-04-20) — Providence Civic Center, Providence, RI
 - [April 22, 1983](https://dialadead.com/show/1983-04-22) — Veterans' Memorial Coliseum, New Haven, CT
 - [April 25, 1983](https://dialadead.com/show/1983-04-25) — The Spectrum, Philadelphia, PA
@@ -90,7 +90,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 10, 1983](https://dialadead.com/show/1983-09-10) — Santa Fe Downs, Santa Fe, NM
 - [September 13, 1983](https://dialadead.com/show/1983-09-13) — Manor Downs, Austin, TX
 - [October 9, 1983](https://dialadead.com/show/1983-10-09) — Greensboro Coliseum, Greensboro, NC
-- [October 12, 1983](https://dialadead.com/show/1983-10-12) — Madison Square Garden, NYC, NY
+- [October 12, 1983](https://dialadead.com/show/1983-10-12) — Madison Square Garden, New York, NY
 - [October 17, 1983](https://dialadead.com/show/1983-10-17) — Olympic Arena, Lake Placid, NY
 - [October 21, 1983](https://dialadead.com/show/1983-10-21) — The Centrum, Worcester, MA
 - [October 31, 1983](https://dialadead.com/show/1983-10-31) — Marin County Veterans Auditorium, San Rafael, CA
@@ -98,7 +98,6 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1984 · 25 nights
 
-- [January 20, 1984](https://dialadead.com/show/1984-01-20) — Carrier Dome, Syracuse U, Syracuse, NY
 - [March 29, 1984](https://dialadead.com/show/1984-03-29) — Marin County Veterans Auditorium, San Rafael, CA
 - [April 1, 1984](https://dialadead.com/show/1984-04-01) — Marin County Veterans Auditorium, San Rafael, CA
 - [April 7, 1984](https://dialadead.com/show/1984-04-07) — Irvine Meadows, Irvine, CA
@@ -120,7 +119,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 22, 1984](https://dialadead.com/show/1984-07-22) — Ventura County Fairgrounds, Ventura, CA
 - [October 5, 1984](https://dialadead.com/show/1984-10-05) — Charlotte Coliseum, Charlotte, NC
 - [October 9, 1984](https://dialadead.com/show/1984-10-09) — The Centrum, Worcester, MA
-- [October 17, 1984](https://dialadead.com/show/1984-10-17) — Brendan Byrne Arena, East Rutherford , NJ
+- [October 14, 1984](https://dialadead.com/show/1984-10-14) — Hartford Civic Center, Hartford, CT
+- [October 17, 1984](https://dialadead.com/show/1984-10-17) — Brendan Byrne Arena, East Rutherford, NJ
 - [October 28, 1984](https://dialadead.com/show/1984-10-28) — Berkeley Community Theater, Berkeley, CA
 - [December 29, 1984](https://dialadead.com/show/1984-12-29) — San Francisco Civic Auditorium, San Francisco, CA
 
@@ -159,7 +159,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [January 28, 1987](https://dialadead.com/show/1987-01-28) — San Francisco Civic Center, San Francisco, CA
 - [March 26, 1987](https://dialadead.com/show/1987-03-26) — Hartford Civic Center, Hartford, CT
 - [April 9, 1987](https://dialadead.com/show/1987-04-09) — UIC Pavilion, Chicago, IL
-- [May 9, 1987](https://dialadead.com/show/1987-05-09) — Laguna Seca Raceway, Monterey , CA
+- [May 9, 1987](https://dialadead.com/show/1987-05-09) — Laguna Seca Raceway, Monterey, CA
 - [June 12, 1987](https://dialadead.com/show/1987-06-12) — Ventura County Fairgrounds, Ventura, CA
 - [June 20, 1987](https://dialadead.com/show/1987-06-20) — Greek Theatre - University of California, Berkeley, CA
 - [June 27, 1987](https://dialadead.com/show/1987-06-27) — Alpine Valley Music Theatre, East Troy, WI
@@ -170,7 +170,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [August 18, 1987](https://dialadead.com/show/1987-08-18) — Compton Terrace Amphitheatre, Tempe, AZ
 - [August 22, 1987](https://dialadead.com/show/1987-08-22) — Calaveras Co. Fairgrounds, Angel's Camp, CA
 - [September 7, 1987](https://dialadead.com/show/1987-09-07) — Providence Civic Center, Providence, RI
-- [September 16, 1987](https://dialadead.com/show/1987-09-16) — Madison Square Garden, NYC, NY
+- [September 16, 1987](https://dialadead.com/show/1987-09-16) — Madison Square Garden, New York, NY
 - [September 20, 1987](https://dialadead.com/show/1987-09-20) — Madison Square Garden, New York, NY
 - [September 24, 1987](https://dialadead.com/show/1987-09-24) — The Spectrum, Philadelphia, PA
 - [October 3, 1987](https://dialadead.com/show/1987-10-03) — Shoreline Amphitheatre, Mountain View, CA

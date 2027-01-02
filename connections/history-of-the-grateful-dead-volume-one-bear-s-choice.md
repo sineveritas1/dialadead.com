@@ -8,7 +8,7 @@ The album peaked at number 60 on the Billboard 200.
 
 ## HEAR THE NIGHTS IT NAMES
 
-- [February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York , NY
+- [February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
 
 ## THE FULL STORY
 

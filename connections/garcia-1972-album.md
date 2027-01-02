@@ -12,12 +12,12 @@ Some reprints of the album are self-released. "[Loser](https://dialadead.com/son
 
 ## HEAR ITS SONGS LIVE
 
-- [To Lay Me Down](https://dialadead.com/song/to-lay-me-down) 63
-- [Loser](https://dialadead.com/song/loser) 328
-- [Bird Song](https://dialadead.com/song/bird-song) 290
-- [Deal](https://dialadead.com/song/deal) 390
-- [Sugaree](https://dialadead.com/song/sugaree) 343
-- [The Wheel](https://dialadead.com/song/the-wheel) 249
+- [To Lay Me Down](https://dialadead.com/song/to-lay-me-down) 65
+- [Loser](https://dialadead.com/song/loser) 349
+- [Bird Song](https://dialadead.com/song/bird-song) 299
+- [Deal](https://dialadead.com/song/deal) 417
+- [Sugaree](https://dialadead.com/song/sugaree) 358
+- [The Wheel](https://dialadead.com/song/the-wheel) 256
 
 ## THE FULL STORY
 

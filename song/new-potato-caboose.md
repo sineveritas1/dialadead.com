@@ -39,8 +39,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [January 27, 1967](https://dialadead.com/show/1967-01-27) — Avalon Ballroom, San Francisco, CA
 - [May 5, 1967](https://dialadead.com/show/1967-05-05) — Fillmore Auditorium, San Francisco, CA
-- [August 4, 1967](https://dialadead.com/show/1967-08-04) — O'Keefe Center, Toronto, ON
-- [November 11, 1967](https://dialadead.com/show/1967-11-11) — Shrine Auditorium, Los Angeles, CA
+- [August 4, 1967](https://dialadead.com/show/1967-08-04) — O'Keefe Center, Toronto, Ontario, Canada
+- [October 22, 1967](https://dialadead.com/show/1967-10-22) — Winterland Arena, San Francisco, CA
 
 ### 1968 · 14 nights
 

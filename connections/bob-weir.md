@@ -6,7 +6,7 @@ Robert Hall Weir (;; October16, 1947 – January10, 2026) was an American musici
 
 During his career with the Grateful Dead, Weir played mostly rhythm guitar and sang many of the band's rock and country styled songs. In 1994, he was inducted into the Rock and Roll Hall of Fame as a member of the Grateful Dead. In 2024, he was awarded Kennedy Center Honors as a member of the Grateful Dead.
 
-**2,035** nights on tape while in the band
+**2,025** nights on tape while in the band
 
 **[Nov 1, 1965](https://dialadead.com/show/1965-11-01)** first of them
 

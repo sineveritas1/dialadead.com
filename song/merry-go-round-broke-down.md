@@ -21,7 +21,7 @@ The Grateful Dead played Merry Go Round Broke Down on 2 nights that survive on t
 ### 1969 · 2 nights
 
 - [September 17, 1969](https://dialadead.com/show/1969-09-17) — Alembic Studios, San Francisco, CA
-- [September 30, 1969](https://dialadead.com/show/1969-09-30) — Cafe au Go-Go, New York City, NY
+- [September 30, 1969](https://dialadead.com/show/1969-09-30) — Cafe au Go-Go, New York, NY
 
 ## ASK YOUR AI
 

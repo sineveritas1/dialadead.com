@@ -2,9 +2,9 @@
 
 # Easy to Love You
 
-The Grateful Dead played Easy to Love You on 43 nights that survive on tape, from July 11, 1979 to July 18, 1990. The most on tape from one year is 20, in 1979. The longest gap between tapes is 9.5 years, from September 3, 1980 to March 15, 1990.
+The Grateful Dead played Easy to Love You on 46 nights that survive on tape, from July 11, 1979 to July 18, 1990. The most on tape from one year is 22, in 1979. The longest gap between tapes is 9.5 years, from September 3, 1980 to March 15, 1990.
 
-**43** nights on tape
+**46** nights on tape
 
 **[Jul 11, 1979](https://dialadead.com/show/1979-07-11)** first on tape
 
@@ -14,15 +14,15 @@ The Grateful Dead played Easy to Love You on 43 nights that survive on tape, fro
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1979: 20, 1980: 14, 1990: 9
+1979: 22, 1980: 15, 1990: 9
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:09[June 27, 1980](https://dialadead.com/show/1980-06-27) — West High Auditorium, Anchorage, AK
-- 7:02[March 22, 1990](https://dialadead.com/show/1990-03-22) — Copps Coliseum, Hamilton, Ontario
+- 7:02[March 22, 1990](https://dialadead.com/show/1990-03-22) — Copps Coliseum, Hamilton, Ontario, Canada
 - 6:35[May 6, 1990](https://dialadead.com/show/1990-05-06) — Cal State Dominguez Hills, Carson, CA
 - 6:32[March 15, 1990](https://dialadead.com/show/1990-03-15) — Capital Centre, Landover, MD
 - 6:25[June 17, 1990](https://dialadead.com/show/1990-06-17) — Shoreline Amphitheatre, Mountain View, CA
+- 6:12[April 2, 1990](https://dialadead.com/show/1990-04-02) — The Omni, Atlanta, GA
 
 ## WHAT CAME NEXT
 
@@ -34,13 +34,15 @@ The songs that most often followed Easy to Love You in the same set, out of 45 t
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (43)
+## EVERY NIGHT (46)
 
-### 1979 · 20 nights
+### 1979 · 22 nights
 
 - [July 11, 1979](https://dialadead.com/show/1979-07-11) — Club Front, San Rafael, CA
+- [August 14, 1979](https://dialadead.com/show/1979-08-14) — McNichols Arena, Denver, CO
 - [August 31, 1979](https://dialadead.com/show/1979-08-31) — Glens Falls Civic Center, Glens Falls, NY
-- [September 6, 1979](https://dialadead.com/show/1979-09-06) — Madison Square Garden, New York City, NY
+- [September 6, 1979](https://dialadead.com/show/1979-09-06) — Madison Square Garden, New York, NY
+- [October 24, 1979](https://dialadead.com/show/1979-10-24) — Springfield Civic Center Arena, Springfield, MA
 - [October 27, 1979](https://dialadead.com/show/1979-10-27) — Cape Cod Coliseum, South Yarmouth, MA
 - [November 1, 1979](https://dialadead.com/show/1979-11-01) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [November 4, 1979](https://dialadead.com/show/1979-11-04) — Providence Civic Center, Providence, RI
@@ -59,7 +61,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [December 10, 1979](https://dialadead.com/show/1979-12-10) — Soldiers' and Sailors' Memorial Hall, Kansas City, KS
 - [December 11, 1979](https://dialadead.com/show/1979-12-11) — Soldiers' and Sailors' Memorial Hall, Kansas City, KS
 
-### 1980 · 14 nights
+### 1980 · 15 nights
 
 - [May 1, 1980](https://dialadead.com/show/1980-05-01) — Greensboro Coliseum, Greensboro, NC
 - [May 4, 1980](https://dialadead.com/show/1980-05-04) — Baltimore Civic Center, Baltimore, MD
@@ -67,9 +69,10 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 11, 1980](https://dialadead.com/show/1980-05-11) — Cumberland County Civic Center, Portland, ME
 - [May 14, 1980](https://dialadead.com/show/1980-05-14) — Nassau Coliseum, Uniondale, NY
 - [May 30, 1980](https://dialadead.com/show/1980-05-30) — Milwaukee Auditorium, Milwaukee, WI
+- [June 5, 1980](https://dialadead.com/show/1980-06-05) — Compton Terrace Amphitheatre, Tempe, AZ
 - [June 8, 1980](https://dialadead.com/show/1980-06-08) — Folsom Field, U. of Colorado, Boulder, CO
 - [June 20, 1980](https://dialadead.com/show/1980-06-20) — West High Auditorium, Anchorage, AK
-- [June 27, 1980](https://dialadead.com/show/1980-06-27) — West High Auditorium, Anchorage, AK
+- [June 29, 1980](https://dialadead.com/show/1980-06-29) — Pauley Pavilion, UCLA, Los Angeles, CA
 - [August 16, 1980](https://dialadead.com/show/1980-08-16) — Mississippi River Festival, Edwardsville, IL
 - [August 19, 1980](https://dialadead.com/show/1980-08-19) — Upltown Theater, Chicago, IL
 - [August 21, 1980](https://dialadead.com/show/1980-08-21) — Uptown Theatre, Chicago, IL
@@ -79,7 +82,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1990 · 9 nights
 
 - [March 15, 1990](https://dialadead.com/show/1990-03-15) — Capital Centre, Landover, MD
-- [March 22, 1990](https://dialadead.com/show/1990-03-22) — Copps Coliseum, Hamilton, Ontario
+- [March 22, 1990](https://dialadead.com/show/1990-03-22) — Copps Coliseum, Hamilton, Ontario, Canada
 - [March 28, 1990](https://dialadead.com/show/1990-03-28) — Nassau Coliseum, Uniondale, NY
 - [April 2, 1990](https://dialadead.com/show/1990-04-02) — The Omni, Atlanta, GA
 - [May 6, 1990](https://dialadead.com/show/1990-05-06) — Cal State Dominguez Hills, Carson, CA

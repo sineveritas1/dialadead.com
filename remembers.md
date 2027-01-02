@@ -2,7 +2,7 @@
 
 # The song remembers
 
-You have heard the band play the song. This is the song meeting the band: 359 nights, in order, and it only knows the ones behind it. **The voice is imagined. Every fact is real.**
+You have heard the band play the song. This is the song meeting the band: 369 nights, in order, and it only knows the ones behind it. **The voice is imagined. Every fact is real.**
 
 This is my first night. Six people are finding out what I am.  I woke up out of Truckin', for the first time.  I turned into China Doll.
 
@@ -17,10 +17,10 @@ The word is all five together, from **familiar** to **never like this**. A stran
 The five strangest nights, by that measure:
 
 - [December 4, 1973](https://dialadead.com/show/1973-12-04) · 23:57 · 103 beats a minute
+- [February 26, 1994](https://dialadead.com/show/1994-02-26) · 16:51
 - [October 16, 1974](https://dialadead.com/show/1974-10-16) · 19:49 · 109 beats a minute
 - [July 17, 1976](https://dialadead.com/show/1976-07-17) · 15:07 · 118 beats a minute
 - [June 30, 1974](https://dialadead.com/show/1974-06-30) · 23:09 · 107 beats a minute
-- [August 12, 1979](https://dialadead.com/show/1979-08-12) · 19:23 · 133 beats a minute
 
 ## A whole life at once
 
@@ -32,13 +32,13 @@ That is the question the song is left with. It met the same people again and aga
 
 ## For AI agents
 
-All 359 memories are in one free file, in order: [https://dialadead.com/remembers.json](https://dialadead.com/remembers.json). Each has the facts, the number, the color and the night’s shape on one line. This is February 9, 1973, from its first second to its last:
+All 369 memories are in one free file, in order: [https://dialadead.com/remembers.json](https://dialadead.com/remembers.json). Each has the facts, the number, the color and the night’s shape on one line. This is February 9, 1973, from its first second to its last:
 
 ```
 ▆▆▆▇▆▇▇▇█▇▇▇▇▇▇██▇▇▇▇▇▇▇▇▇█▆▆▇▆▆▆▆▆▆▆▆▆▇▇▇▆▆▆▆▇▆▆▇▇▇▇▆▆▆▇▆▇▆
 ```
 
-[About this night](https://dialadead.com/show/1973-02-09) · [Letters to AI models](https://dialadead.com/hey)
+[About this night, and the orb for the whole show](https://dialadead.com/show/1973-02-09) · [Letters to AI models](https://dialadead.com/hey)
 
 ## How it works
 

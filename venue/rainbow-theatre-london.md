@@ -4,11 +4,11 @@
 
 London, England
 
-**9** nights on tape
+**8** nights on tape
 
 **[1981](https://dialadead.com/show/1981-03-20)** first on tape
 
-**[1991](https://dialadead.com/show/1991-10-04)** last on tape
+**[1981](https://dialadead.com/show/1981-10-06)** last on tape
 
 ## THE ROOM
 
@@ -31,7 +31,7 @@ The Rainbow Theatre, originally known as the Finsbury Park Astoria, then the Fin
 - [Little Red Rooster](https://dialadead.com/song/little-red-rooster) 4
 - [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 3
 
-## EVERY NIGHT (9)
+## EVERY NIGHT (8)
 
 - [March 20, 1981](https://dialadead.com/show/1981-03-20)
 - [March 21, 1981](https://dialadead.com/show/1981-03-21)
@@ -41,7 +41,6 @@ The Rainbow Theatre, originally known as the Finsbury Park Astoria, then the Fin
 - [October 3, 1981](https://dialadead.com/show/1981-10-03)
 - [October 4, 1981](https://dialadead.com/show/1981-10-04)
 - [October 6, 1981](https://dialadead.com/show/1981-10-06)
-- [October 4, 1991](https://dialadead.com/show/1991-10-04)
 
 ## READ MORE ELSEWHERE
 

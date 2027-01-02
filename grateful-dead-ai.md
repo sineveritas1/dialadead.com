@@ -48,7 +48,7 @@ General AI art sites with a Grateful Dead corner.
 
 For making your own AI tool.
 
-- [**Dial-A-Dead’s open API**](https://dialadead.com/shows): Ours. 2,035 shows to play and 2,028 setlists in order, as JSON. No key.
+- [**Dial-A-Dead’s open API**](https://dialadead.com/shows): Ours. 2,025 shows to play and 2,036 setlists in order, as JSON. No key.
 - [**Dead Data**](https://dialadead.com/data): Ours. Shows, songs and performances as CSV files, free to reuse with credit.
 - [**gdshowsdb**](https://github.com/jefmsmit/gdshowsdb): The open setlist database our setlists come from. MIT license.
 - [**Fifteen Songs Dataset**](https://github.com/grateful-dead-live/fifteen-songs-dataset): A script that collects 2,617 soundboard versions of 15 songs, for studying how the band’s playing changed.

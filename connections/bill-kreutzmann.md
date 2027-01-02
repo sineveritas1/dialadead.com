@@ -4,7 +4,7 @@
 
 William Kreutzmann Jr. (; born May 7, 1946) is an American drummer and founding member of the rock band [Grateful Dead](https://dialadead.com/connections/grateful-dead). He played with the band for its entire thirty-year career, usually alongside fellow drummer [Mickey Hart](https://dialadead.com/connections/mickey-hart), and has continued to perform with former members of the Grateful Dead in [various lineups](https://dialadead.com/connections/reunions-of-the-grateful-dead), and with his own bands BK3, [7 Walkers](https://dialadead.com/connections/7-walkers) and [Billy & the Kids](https://dialadead.com/connections/billy-the-kids).
 
-**2,035** nights on tape while in the band
+**2,025** nights on tape while in the band
 
 **[Nov 1, 1965](https://dialadead.com/show/1965-11-01)** first of them
 

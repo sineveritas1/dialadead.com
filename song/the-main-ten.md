@@ -2,9 +2,9 @@
 
 # The Main Ten
 
-The Grateful Dead played The Main Ten on 6 nights that survive on tape, from February 19, 1969 to November 8, 1970.
+The Grateful Dead played The Main Ten on 7 nights that survive on tape, from February 19, 1969 to November 8, 1970.
 
-**6** nights on tape
+**7** nights on tape
 
 **[Feb 19, 1969](https://dialadead.com/show/1969-02-19)** first on tape
 
@@ -14,24 +14,26 @@ The Grateful Dead played The Main Ten on 6 nights that survive on tape, from Feb
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1969: 2, 1970: 4
+1969: 2, 1970: 5
 
 ## LONGEST VERSIONS ON TAPE
 
 - 5:51[November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theater, Port Chester, NY
 - 4:52[February 19, 1969](https://dialadead.com/show/1969-02-19) — Fillmore West, San Francisco, CA
+- 4:52[June 7, 1970](https://dialadead.com/show/1970-06-07) — Fillmore West, San Francisco, CA
 - 4:21[November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theater, Port Chester, NY
 - 2:39[December 5, 1969](https://dialadead.com/show/1969-12-05) — Fillmore West, San Francisco, CA
 
-## EVERY NIGHT (6)
+## EVERY NIGHT (7)
 
 ### 1969 · 2 nights
 
 - [February 19, 1969](https://dialadead.com/show/1969-02-19) — Fillmore West, San Francisco, CA
 - [December 5, 1969](https://dialadead.com/show/1969-12-05) — Fillmore West, San Francisco, CA
 
-### 1970 · 4 nights
+### 1970 · 5 nights
 
+- [February 5, 1970](https://dialadead.com/show/1970-02-05) — Fillmore West, San Francisco, CA
 - [May 3, 1970](https://dialadead.com/show/1970-05-03) — Field House, Wesleyan University, Middletown, CT
 - [June 7, 1970](https://dialadead.com/show/1970-06-07) — Fillmore West, San Francisco, CA
 - [November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theater, Port Chester, NY

@@ -2,19 +2,19 @@
 
 # Mountains of the Moon
 
-The Grateful Dead played Mountains of the Moon on 12 nights that survive on tape, from December 20, 1968 to June 20, 1969. The most on tape from one year is 11, in 1969.
+The Grateful Dead played Mountains of the Moon on 13 nights that survive on tape, from December 20, 1968 to July 12, 1969. The most on tape from one year is 12, in 1969.
 
-**12** nights on tape
+**13** nights on tape
 
 **[Dec 20, 1968](https://dialadead.com/show/1968-12-20)** first on tape
 
-**[Jun 20, 1969](https://dialadead.com/show/1969-06-20)** last on tape
+**[Jul 12, 1969](https://dialadead.com/show/1969-07-12)** last on tape
 
 [▶ PLAY EVERY VERSION](https://dialadead.com/?song=Mountains+of+the+Moon)
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1968: 1, 1969: 11
+1968: 1, 1969: 12
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -32,13 +32,13 @@ The songs that most often followed Mountains of the Moon in the same set, out of
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (12)
+## EVERY NIGHT (13)
 
 ### 1968 · 1 night
 
 - [December 20, 1968](https://dialadead.com/show/1968-12-20) — Shrine Exhibition Hall, Los Angeles, CA
 
-### 1969 · 11 nights
+### 1969 · 12 nights
 
 - [January 18, 1969](https://dialadead.com/show/1969-01-18) — CBS Studios in West Hollywood, West Hollywood, CA
 - [February 15, 1969](https://dialadead.com/show/1969-02-15) — Electric Factory, Philadelphia, PA
@@ -51,6 +51,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
 - [June 7, 1969](https://dialadead.com/show/1969-06-07) — Fillmore West, San Francisco, CA
 - [June 20, 1969](https://dialadead.com/show/1969-06-20) — Pacific Recording Studios, San Mateo, CA
+- [July 12, 1969](https://dialadead.com/show/1969-07-12) — NY State Pavilion, Flushing Meadows Park, Queens, NY
 
 ## READ MORE ELSEWHERE
 

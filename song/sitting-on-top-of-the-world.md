@@ -2,9 +2,9 @@
 
 # Sitting on Top of the World
 
-The Grateful Dead played Sitting on Top of the World on 39 nights that survive on tape, from May 19, 1966 to May 23, 1972. The most on tape from one year is 21, in 1969.
+The Grateful Dead played Sitting on Top of the World on 41 nights that survive on tape, from May 19, 1966 to May 23, 1972. The most on tape from one year is 23, in 1969.
 
-**39** nights on tape
+**41** nights on tape
 
 **[May 19, 1966](https://dialadead.com/show/1966-05-19)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Sitting on Top of the World on 39 nights that survive o
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1966: 5, 1968: 1, 1969: 21, 1970: 6, 1971: 3, 1972: 3
+1966: 5, 1968: 1, 1969: 23, 1970: 6, 1971: 3, 1972: 3
 
 ## THE STORY
 
@@ -47,23 +47,24 @@ The songs that most often followed Sitting on Top of the World in the same set, 
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (39)
+## EVERY NIGHT (41)
 
 ### 1966 · 5 nights
 
 - [May 19, 1966](https://dialadead.com/show/1966-05-19) — Avalon Ballroom, San Francisco, CA
 - [July 16, 1966](https://dialadead.com/show/1966-07-16) — Fillmore Auditorium, San Francisco, CA
-- [July 29, 1966](https://dialadead.com/show/1966-07-29) — P.N.E. Garden Auditorium, Vancouver B.C., Canada
-- [July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, British Columbia
-- [December 5, 1966](https://dialadead.com/show/1966-12-05) — Studio, San Francisco, CA
+- [July 29, 1966](https://dialadead.com/show/1966-07-29) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
+- [July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
+- [December 5, 1966](https://dialadead.com/show/1966-12-05) — Studio session, San Francisco, CA
 
 ### 1968 · 1 night
 
 - [March 29, 1968](https://dialadead.com/show/1968-03-29) — Carousel Ballroom, San Francisco, CA
 
-### 1969 · 21 nights
+### 1969 · 23 nights
 
-- [April 18, 1969](https://dialadead.com/show/1969-04-18) — Purdue University, Layfayette, IN
+- [April 15, 1969](https://dialadead.com/show/1969-04-15) — The Music Box, Omaha, NE
+- [April 18, 1969](https://dialadead.com/show/1969-04-18) — Purdue University, Lafayette, IN
 - [April 21, 1969](https://dialadead.com/show/1969-04-21) — The Ark, Boston, MA
 - [April 22, 1969](https://dialadead.com/show/1969-04-22) — The Ark, Boston, MA
 - [April 23, 1969](https://dialadead.com/show/1969-04-23) — The Ark, Boston, MA
@@ -74,7 +75,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 5, 1969](https://dialadead.com/show/1969-06-05) — Fillmore West, San Francisco, CA
 - [June 7, 1969](https://dialadead.com/show/1969-06-07) — Fillmore West, San Francisco, CA
 - [June 13, 1969](https://dialadead.com/show/1969-06-13) — Fresno Convention Center, Fresno, CA
-- [June 21, 1969](https://dialadead.com/show/1969-06-21) — Fillmore East, New York City, NY
+- [June 21, 1969](https://dialadead.com/show/1969-06-21) — Fillmore East, New York, NY
+- [June 22, 1969](https://dialadead.com/show/1969-06-22) — Central Park, New York, NY
 - [June 27, 1969](https://dialadead.com/show/1969-06-27) — Veterans Auditorium, Santa Rosa, CA
 - [June 28, 1969](https://dialadead.com/show/1969-06-28) — Veterans Auditorium, Santa Rosa, CA
 - [July 3, 1969](https://dialadead.com/show/1969-07-03) — Reed's Ranch, Colorado Springs, CO
@@ -89,7 +91,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [February 8, 1970](https://dialadead.com/show/1970-02-08) — Fillmore West, San Francisco, CA
 - [June 7, 1970](https://dialadead.com/show/1970-06-07) — Fillmore West, San Francisco, CA
-- [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York City, NY
+- [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York, NY
 - [September 20, 1970](https://dialadead.com/show/1970-09-20) — Fillmore East, New York, NY
 - [October 11, 1970](https://dialadead.com/show/1970-10-11) — Marion Shea Auditorium, Paterson State College, Wayne, NJ
 - [November 5, 1970](https://dialadead.com/show/1970-11-05) — Capitol Theater, Port Chester, NY
@@ -103,7 +105,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1972 · 3 nights
 
 - [March 25, 1972](https://dialadead.com/show/1972-03-25) — Academy of Music, New York, NY
-- [May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, West Germany
+- [May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, Germany
 - [May 23, 1972](https://dialadead.com/show/1972-05-23) — The Strand Lyceum, London, England
 
 ## CONNECTED

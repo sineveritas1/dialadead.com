@@ -2,9 +2,9 @@
 
 # Sunshine Daydream
 
-The Grateful Dead played Sunshine Daydream on 38 nights that survive on tape, from April 10, 1971 to June 10, 1994. The most on tape from one year is 5, in 1988. The longest gap between tapes is 3.0 years, from April 6, 1984 to March 22, 1987.
+The Grateful Dead played Sunshine Daydream on 41 nights that survive on tape, from April 10, 1971 to June 10, 1994. The most on tape from one year is 5, in 1981. The longest gap between tapes is 3.0 years, from April 6, 1984 to March 22, 1987.
 
-**38** nights on tape
+**41** nights on tape
 
 **[Apr 10, 1971](https://dialadead.com/show/1971-04-10)** first on tape
 
@@ -14,17 +14,17 @@ The Grateful Dead played Sunshine Daydream on 38 nights that survive on tape, fr
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1971: 2, 1974: 2, 1976: 4, 1978: 1, 1979: 2, 1980: 2, 1981: 4, 1982: 2, 1984: 1, 1987: 3, 1988: 5, 1989: 3, 1990: 2, 1991: 3, 1993: 1, 1994: 1
+1971: 2, 1974: 2, 1976: 4, 1978: 1, 1979: 2, 1980: 4, 1981: 5, 1982: 2, 1984: 1, 1987: 3, 1988: 5, 1989: 3, 1990: 2, 1991: 3, 1993: 1, 1994: 1
 
 ## LONGEST VERSIONS ON TAPE
 
 - 7:23[April 28, 1991](https://dialadead.com/show/1991-04-28) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
-- 6:38[April 13, 1988](https://dialadead.com/show/1988-04-13) — Rosemont Horizon, Chicago , IL
+- 6:38[April 13, 1988](https://dialadead.com/show/1988-04-13) — Rosemont Horizon, Chicago, IL
 - 6:20[December 6, 1989](https://dialadead.com/show/1989-12-06) — Oakland-Alameda County Coliseum, Oakland, CA
 - 6:11[December 31, 1988](https://dialadead.com/show/1988-12-31) — Oakland Coliseum Arena, Oakland, CA
 - 5:55[April 6, 1984](https://dialadead.com/show/1984-04-06) — Aladdin Theater, Las Vegas, NV
 
-## EVERY NIGHT (38)
+## EVERY NIGHT (41)
 
 ### 1971 · 2 nights
 
@@ -52,17 +52,20 @@ The Grateful Dead played Sunshine Daydream on 38 nights that survive on tape, fr
 - [August 4, 1979](https://dialadead.com/show/1979-08-04) — Oakland Auditorium Arena, Oakland, CA
 - [December 31, 1979](https://dialadead.com/show/1979-12-31) — Oakland Auditorium Arena, Oakland, CA
 
-### 1980 · 2 nights
+### 1980 · 4 nights
 
+- [May 31, 1980](https://dialadead.com/show/1980-05-31) — Metropolitan Sports Center, Bloomington, MN
+- [June 29, 1980](https://dialadead.com/show/1980-06-29) — Pauley Pavilion, UCLA, Los Angeles, CA
 - [August 30, 1980](https://dialadead.com/show/1980-08-30) — The Spectrum, Philadelphia, PA
 - [December 31, 1980](https://dialadead.com/show/1980-12-31) — Oakland Auditorium Arena, Oakland, CA
 
-### 1981 · 4 nights
+### 1981 · 5 nights
 
+- [May 17, 1981](https://dialadead.com/show/1981-05-17) — Onondaga County War Memorial, Syracuse, NY
 - [August 28, 1981](https://dialadead.com/show/1981-08-28) — Long Beach Arena, Long Beach, CA
 - [September 25, 1981](https://dialadead.com/show/1981-09-25) — Stabler Arena, Lehigh U, Bethlehem, PA
 - [October 6, 1981](https://dialadead.com/show/1981-10-06) — Rainbow Theater, London, England
-- [October 13, 1981](https://dialadead.com/show/1981-10-13) — Walter Koebel Halle, Russelsheim, Germany
+- [October 13, 1981](https://dialadead.com/show/1981-10-13) — Walter Koebel Halle, Rüsselsheim, Germany
 
 ### 1982 · 2 nights
 
@@ -76,14 +79,14 @@ The Grateful Dead played Sunshine Daydream on 38 nights that survive on tape, fr
 ### 1987 · 3 nights
 
 - [March 22, 1987](https://dialadead.com/show/1987-03-22) — Hampton Coliseum, Hampton, VA
-- [May 9, 1987](https://dialadead.com/show/1987-05-09) — Laguna Seca Raceway, Monterey , CA
+- [May 9, 1987](https://dialadead.com/show/1987-05-09) — Laguna Seca Raceway, Monterey, CA
 - [September 11, 1987](https://dialadead.com/show/1987-09-11) — Capital Centre, Landover, MD
 
 ### 1988 · 5 nights
 
 - [March 27, 1988](https://dialadead.com/show/1988-03-27) — Hampton Coliseum, Hampton, VA
 - [April 7, 1988](https://dialadead.com/show/1988-04-07) — The Centrum, Worcester, MA
-- [April 13, 1988](https://dialadead.com/show/1988-04-13) — Rosemont Horizon, Chicago , IL
+- [April 13, 1988](https://dialadead.com/show/1988-04-13) — Rosemont Horizon, Chicago, IL
 - [September 9, 1988](https://dialadead.com/show/1988-09-09) — The Spectrum, Philadelphia, PA
 - [December 31, 1988](https://dialadead.com/show/1988-12-31) — Oakland Coliseum Arena, Oakland, CA
 
@@ -96,7 +99,7 @@ The Grateful Dead played Sunshine Daydream on 38 nights that survive on tape, fr
 ### 1990 · 2 nights
 
 - [July 16, 1990](https://dialadead.com/show/1990-07-16) — Rich Stadium, Orchard Park, NY
-- [October 28, 1990](https://dialadead.com/show/1990-10-28) — The Zenith, Paris, FR
+- [October 28, 1990](https://dialadead.com/show/1990-10-28) — The Zenith, Paris, France
 
 ### 1991 · 3 nights
 

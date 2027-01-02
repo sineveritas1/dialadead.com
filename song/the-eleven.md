@@ -2,9 +2,9 @@
 
 # The Eleven
 
-The Grateful Dead played The Eleven on 80 nights that survive on tape, from January 17, 1968 to April 24, 1970. The most on tape from one year is 55, in 1969.
+The Grateful Dead played The Eleven on 82 nights that survive on tape, from January 17, 1968 to April 24, 1970. The most on tape from one year is 57, in 1969.
 
-**80** nights on tape
+**82** nights on tape
 
 **[Jan 17, 1968](https://dialadead.com/show/1968-01-17)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played The Eleven on 80 nights that survive on tape, from Janu
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1968: 20, 1969: 55, 1970: 5
+1968: 20, 1969: 57, 1970: 5
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -26,9 +26,9 @@ The Grateful Dead played The Eleven on 80 nights that survive on tape, from Janu
 
 ## WHAT CAME NEXT
 
-The songs that most often followed The Eleven in the same set, out of 99 times in the setlists we have.
+The songs that most often followed The Eleven in the same set, out of 100 times in the setlists we have.
 
-- [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 42
+- [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 43
 - [Death Don't Have No Mercy](https://dialadead.com/song/death-dont-have-no-mercy) 22
 - [Caution (Do Not Stop on Tracks)](https://dialadead.com/song/caution-do-not-stop-on-tracks) 7
 - [Drums](https://dialadead.com/song/drums) 7
@@ -36,7 +36,7 @@ The songs that most often followed The Eleven in the same set, out of 99 times i
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (80)
+## EVERY NIGHT (82)
 
 ### 1968 · 20 nights
 
@@ -61,7 +61,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [December 20, 1968](https://dialadead.com/show/1968-12-20) — Shrine Exhibition Hall, Los Angeles, CA
 - [December 29, 1968](https://dialadead.com/show/1968-12-29) — Gulfstream Park Race Track, Hallandale, FL
 
-### 1969 · 55 nights
+### 1969 · 57 nights
 
 - [January 17, 1969](https://dialadead.com/show/1969-01-17) — Civic Auditorium, Santa Barbara, CA
 - [January 25, 1969](https://dialadead.com/show/1969-01-25) — Avalon Ballroom, San Francisco, CA
@@ -70,7 +70,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [February 4, 1969](https://dialadead.com/show/1969-02-04) — The Music Box, Omaha, NE
 - [February 5, 1969](https://dialadead.com/show/1969-02-05) — Soldiers & Sailors Memorial Auditorium, Kansas City, KS
 - [February 6, 1969](https://dialadead.com/show/1969-02-06) — Kiel Auditorium, St. Louis, MO
-- [February 12, 1969](https://dialadead.com/show/1969-02-12) — Fillmore East, New York City, NY
+- [February 7, 1969](https://dialadead.com/show/1969-02-07) — Stanley Theater, Pittsburgh, PA
+- [February 12, 1969](https://dialadead.com/show/1969-02-12) — Fillmore East, New York, NY
 - [February 14, 1969](https://dialadead.com/show/1969-02-14) — Electric Factory, Philadelphia, PA
 - [February 15, 1969](https://dialadead.com/show/1969-02-15) — Electric Factory, Philadelphia, PA
 - [February 21, 1969](https://dialadead.com/show/1969-02-21) — Dream Bowl, Vallejo, CA
@@ -88,6 +89,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 11, 1969](https://dialadead.com/show/1969-04-11) — University Auditorium, U. Arizona, Tucson, AZ
 - [April 12, 1969](https://dialadead.com/show/1969-04-12) — Student Union Ballroom, U. Utah, Salt Lake City, UT
 - [April 13, 1969](https://dialadead.com/show/1969-04-13) — Ballroom, Boulder, CO
+- [April 15, 1969](https://dialadead.com/show/1969-04-15) — The Music Box, Omaha, NE
 - [April 20, 1969](https://dialadead.com/show/1969-04-20) — Clark University, Worcester, MA
 - [April 21, 1969](https://dialadead.com/show/1969-04-21) — The Ark, Boston, MA
 - [April 22, 1969](https://dialadead.com/show/1969-04-22) — The Ark, Boston, MA
@@ -101,7 +103,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 7, 1969](https://dialadead.com/show/1969-06-07) — Fillmore West, San Francisco, CA
 - [June 13, 1969](https://dialadead.com/show/1969-06-13) — Fresno Convention Center, Fresno, CA
 - [June 14, 1969](https://dialadead.com/show/1969-06-14) — Monterey Performing Arts Center, Monterey, CA
-- [June 21, 1969](https://dialadead.com/show/1969-06-21) — Fillmore East, New York City, NY
+- [June 21, 1969](https://dialadead.com/show/1969-06-21) — Fillmore East, New York, NY
 - [July 5, 1969](https://dialadead.com/show/1969-07-05) — Electric Theater, Chicago, IL
 - [July 7, 1969](https://dialadead.com/show/1969-07-07) — Piedmont Park, Atlanta, GA
 - [July 12, 1969](https://dialadead.com/show/1969-07-12) — NY State Pavilion, Flushing Meadows Park, Queens, NY
@@ -109,7 +111,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [August 30, 1969](https://dialadead.com/show/1969-08-30) — Family Dog at the Great Highway, San Francisco, CA
 - [September 1, 1969](https://dialadead.com/show/1969-09-01) — Baton Rouge Int. Speedway, Prairieville, LA
 - [September 26, 1969](https://dialadead.com/show/1969-09-26) — Fillmore East, New York, NY
-- [September 29, 1969](https://dialadead.com/show/1969-09-29) — Cafe au Go-Go, New York City, NY
+- [September 29, 1969](https://dialadead.com/show/1969-09-29) — Cafe au Go-Go, New York, NY
 - [October 25, 1969](https://dialadead.com/show/1969-10-25) — Winterland Arena, San Francisco, CA
 - [November 2, 1969](https://dialadead.com/show/1969-11-02) — Family Dog at the Great Highway, San Francisco, CA
 - [November 8, 1969](https://dialadead.com/show/1969-11-08) — Fillmore Auditorium, San Francisco, CA
@@ -121,10 +123,10 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1970 · 5 nights
 
-- [January 2, 1970](https://dialadead.com/show/1970-01-02) — Fillmore East (Early and Late Shows), New York City, NY
+- [January 2, 1970](https://dialadead.com/show/1970-01-02) — Fillmore East (Early and Late Shows), New York, NY
 - [January 17, 1970](https://dialadead.com/show/1970-01-17) — Oregon State University, Corvallis, OR
 - [February 5, 1970](https://dialadead.com/show/1970-02-05) — Fillmore West, San Francisco, CA
-- [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York , NY
+- [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York, NY
 - [April 24, 1970](https://dialadead.com/show/1970-04-24) — Mammoth Gardens, Denver, CO
 
 ## ASK YOUR AI

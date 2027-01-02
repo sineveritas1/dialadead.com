@@ -2,27 +2,27 @@
 
 # On the Road Again
 
-The Grateful Dead played On the Road Again on 41 nights that survive on tape, from December 1, 1966 to September 27, 1989. The most on tape from one year is 20, in 1980. The longest gap between tapes is 13.8 years, from December 1, 1966 to September 26, 1980.
+The Grateful Dead played On the Road Again on 41 nights that survive on tape, from December 1, 1966 to October 12, 1984. The most on tape from one year is 21, in 1980. The longest gap between tapes is 13.8 years, from December 1, 1966 to September 26, 1980.
 
 **41** nights on tape
 
 **[Dec 1, 1966](https://dialadead.com/show/1966-12-01)** first on tape
 
-**[Sep 27, 1989](https://dialadead.com/show/1989-09-27)** last on tape
+**[Oct 12, 1984](https://dialadead.com/show/1984-10-12)** last on tape
 
 [▶ PLAY EVERY VERSION](https://dialadead.com/?song=On+the+Road+Again)
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1966: 1, 1980: 20, 1981: 10, 1982: 7, 1983: 1, 1984: 1, 1989: 1
+1966: 1, 1980: 21, 1981: 10, 1982: 7, 1983: 1, 1984: 1
 
 ## LONGEST VERSIONS ON TAPE
 
 - 4:58[February 17, 1982](https://dialadead.com/show/1982-02-17) — Warfield Theater, San Francisco, CA
 - 4:56[September 29, 1980](https://dialadead.com/show/1980-09-29) — Warfield Theater, San Francisco, CA
-- 4:29[October 3, 1980](https://dialadead.com/show/1980-10-03) — Warfield Theatre, San Francisco, CA
 - 4:28[April 19, 1982](https://dialadead.com/show/1982-04-19) — Baltimore Civic Center, Baltimore, MD
 - 4:27[October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
+- 4:24[October 29, 1980](https://dialadead.com/show/1980-10-29) — Radio City Music Hall, New York, NY
 
 ## WHAT CAME NEXT
 
@@ -42,7 +42,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [December 1, 1966](https://dialadead.com/show/1966-12-01) — The Matrix, San Francisco, CA
 
-### 1980 · 20 nights
+### 1980 · 21 nights
 
 - [September 26, 1980](https://dialadead.com/show/1980-09-26) — Warfield Theater, San Francisco, CA
 - [September 27, 1980](https://dialadead.com/show/1980-09-27) — Warfield Theatre, San Francisco, CA
@@ -57,10 +57,11 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 13, 1980](https://dialadead.com/show/1980-10-13) — Warfield Theater, San Francisco, CA
 - [October 18, 1980](https://dialadead.com/show/1980-10-18) — Saenger Performing Arts Center, New Orleans, LA
 - [October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
-- [October 22, 1980](https://dialadead.com/show/1980-10-22) — Radio City Music Hall, New York City, NY
+- [October 22, 1980](https://dialadead.com/show/1980-10-22) — Radio City Music Hall, New York, NY
 - [October 23, 1980](https://dialadead.com/show/1980-10-23) — Radio City Music Hall, New York, NY
 - [October 26, 1980](https://dialadead.com/show/1980-10-26) — Radio City Music Hall, New York, NY
-- [October 27, 1980](https://dialadead.com/show/1980-10-27) — Radio City Music Hall, NYC, NY
+- [October 27, 1980](https://dialadead.com/show/1980-10-27) — Radio City Music Hall, New York, NY
+- [October 29, 1980](https://dialadead.com/show/1980-10-29) — Radio City Music Hall, New York, NY
 - [October 30, 1980](https://dialadead.com/show/1980-10-30) — Radio City Music Hall, New York, NY
 - [November 26, 1980](https://dialadead.com/show/1980-11-26) — The Sportatorium, Pembroke Pines, FL
 - [December 6, 1980](https://dialadead.com/show/1980-12-06) — Mill Valley Recreation Center, Mill Valley, CA
@@ -70,7 +71,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [February 17, 1981](https://dialadead.com/show/1981-02-17) — Club Front, San Rafael, CA
 - [March 4, 1981](https://dialadead.com/show/1981-03-04) — Club Front, San Rafael, CA
 - [April 25, 1981](https://dialadead.com/show/1981-04-25) — The Stone, San Francisco, CA
-- [May 7, 1981](https://dialadead.com/show/1981-05-07) — Tommorow With Tom Snyder, NBC Studios, New York, NY
+- [May 7, 1981](https://dialadead.com/show/1981-05-07) — The Tomorrow Show with Tom Snyder, NBC Studios, New York, NY
 - [May 22, 1981](https://dialadead.com/show/1981-05-22) — Warfield Theater, San Francisco, CA
 - [August 14, 1981](https://dialadead.com/show/1981-08-14) — Seattle Center Coliseum, Seattle, WA
 - [September 26, 1981](https://dialadead.com/show/1981-09-26) — Community War Memorial Auditorium, Buffalo, NY
@@ -95,10 +96,6 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1984 · 1 night
 
 - [October 12, 1984](https://dialadead.com/show/1984-10-12) — Augusta Civic Center, Augusta, ME
-
-### 1989 · 1 night
-
-- [September 27, 1989](https://dialadead.com/show/1989-09-27) — Warfield Theater, San Francisco, CA
 
 ## ASK YOUR AI
 

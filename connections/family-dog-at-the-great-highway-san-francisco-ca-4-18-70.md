@@ -8,18 +8,18 @@ The concert was a "stealth" performance by the Grateful Dead, who were billed as
 
 ## HEAR ITS SONGS LIVE
 
-- [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 522
-- [Silver Threads and Golden Needles](https://dialadead.com/song/silver-threads-and-golden-needles) 10
-- [Don't Ease Me In](https://dialadead.com/song/dont-ease-me-in) 293
-- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 585
-- [Deep Elem Blues](https://dialadead.com/song/deep-elem-blues) 37
-- [Mama Tried](https://dialadead.com/song/mama-tried) 276
-- [Cumberland Blues](https://dialadead.com/song/cumberland-blues) 208
-- [New Speedway Boogie](https://dialadead.com/song/new-speedway-boogie) 47
-- [Katie Mae](https://dialadead.com/song/katie-mae) 9
-- [Wake Up Little Susie](https://dialadead.com/song/wake-up-little-susie) 7
-- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 285
-- [Candyman](https://dialadead.com/song/candyman) 251
+- [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 544
+- [Silver Threads and Golden Needles](https://dialadead.com/song/silver-threads-and-golden-needles) 12
+- [Don't Ease Me In](https://dialadead.com/song/dont-ease-me-in) 306
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 612
+- [Deep Elem Blues](https://dialadead.com/song/deep-elem-blues) 45
+- [Mama Tried](https://dialadead.com/song/mama-tried) 295
+- [Cumberland Blues](https://dialadead.com/song/cumberland-blues) 215
+- [New Speedway Boogie](https://dialadead.com/song/new-speedway-boogie) 48
+- [Katie Mae](https://dialadead.com/song/katie-mae) 10
+- [Wake Up Little Susie](https://dialadead.com/song/wake-up-little-susie) 8
+- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 298
+- [Candyman](https://dialadead.com/song/candyman) 267
 
 ## THE FULL STORY
 

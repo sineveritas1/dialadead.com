@@ -2,9 +2,9 @@
 
 # Rosalie McFall
 
-The Grateful Dead played Rosalie McFall on 17 nights that survive on tape, from July 11, 1970 to March 4, 1981. The most on tape from one year is 8, in 1970. The longest gap between tapes is 9.9 years, from November 8, 1970 to September 25, 1980.
+The Grateful Dead played Rosalie McFall on 18 nights that survive on tape, from July 11, 1970 to March 4, 1981. The most on tape from one year is 8, in 1970. The longest gap between tapes is 9.9 years, from November 8, 1970 to September 25, 1980.
 
-**17** nights on tape
+**18** nights on tape
 
 **[Jul 11, 1970](https://dialadead.com/show/1970-07-11)** first on tape
 
@@ -14,22 +14,22 @@ The Grateful Dead played Rosalie McFall on 17 nights that survive on tape, from 
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1970: 8, 1980: 7, 1981: 2
+1970: 8, 1980: 8, 1981: 2
 
 ## LONGEST VERSIONS ON TAPE
 
 - 5:36[July 30, 1970](https://dialadead.com/show/1970-07-30) — The Matrix, San Francisco, CA
 - 5:30[October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
+- 4:42[October 11, 1980](https://dialadead.com/show/1980-10-11) — Warfield Theater, San Francisco, CA
+- 4:15[October 7, 1980](https://dialadead.com/show/1980-10-07) — Warfield Theater, San Francisco, CA
 - 4:02[November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theater, Port Chester, NY
-- 3:48[July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York City, NY
-- 3:41[September 25, 1980](https://dialadead.com/show/1980-09-25) — Warfield Theater, San Francisco, CA
 
-## EVERY NIGHT (17)
+## EVERY NIGHT (18)
 
 ### 1970 · 8 nights
 
-- [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York City, NY
-- [July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York City, NY
+- [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York, NY
+- [July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York, NY
 - [July 30, 1970](https://dialadead.com/show/1970-07-30) — The Matrix, San Francisco, CA
 - [August 5, 1970](https://dialadead.com/show/1970-08-05) — Golden Hall Community Concourse, San Diego, CA
 - [August 18, 1970](https://dialadead.com/show/1970-08-18) — Fillmore West, San Francisco, CA
@@ -37,15 +37,16 @@ The Grateful Dead played Rosalie McFall on 17 nights that survive on tape, from 
 - [September 20, 1970](https://dialadead.com/show/1970-09-20) — Fillmore East, New York, NY
 - [November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theater, Port Chester, NY
 
-### 1980 · 7 nights
+### 1980 · 8 nights
 
 - [September 25, 1980](https://dialadead.com/show/1980-09-25) — Warfield Theater, San Francisco, CA
 - [September 26, 1980](https://dialadead.com/show/1980-09-26) — Warfield Theater, San Francisco, CA
 - [September 30, 1980](https://dialadead.com/show/1980-09-30) — Warfield Theater, San Francisco, CA
 - [October 4, 1980](https://dialadead.com/show/1980-10-04) — Warfield Theater, San Francisco, CA
+- [October 7, 1980](https://dialadead.com/show/1980-10-07) — Warfield Theater, San Francisco, CA
 - [October 11, 1980](https://dialadead.com/show/1980-10-11) — Warfield Theater, San Francisco, CA
 - [October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
-- [October 27, 1980](https://dialadead.com/show/1980-10-27) — Radio City Music Hall, NYC, NY
+- [October 27, 1980](https://dialadead.com/show/1980-10-27) — Radio City Music Hall, New York, NY
 
 ### 1981 · 2 nights
 

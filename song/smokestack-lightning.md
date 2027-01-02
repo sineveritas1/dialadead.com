@@ -2,7 +2,7 @@
 
 # Smokestack Lightning
 
-The Grateful Dead played Smokestack Lightning on 59 nights that survive on tape, from November 19, 1966 to October 18, 1994. The most on tape from one year is 10, in 1985. The longest gap between tapes is 11.8 years, from March 25, 1972 to January 20, 1984.
+The Grateful Dead played Smokestack Lightning on 59 nights that survive on tape, from November 19, 1966 to October 18, 1994. The most on tape from one year is 10, in 1985. The longest gap between tapes is 12.5 years, from March 25, 1972 to October 9, 1984.
 
 **59** nights on tape
 
@@ -14,11 +14,11 @@ The Grateful Dead played Smokestack Lightning on 59 nights that survive on tape,
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1966: 1, 1967: 2, 1968: 1, 1969: 2, 1970: 4, 1971: 4, 1972: 1, 1984: 4, 1985: 10, 1986: 7, 1987: 2, 1988: 3, 1989: 3, 1990: 2, 1991: 4, 1992: 3, 1993: 4, 1994: 2
+1966: 1, 1967: 2, 1968: 1, 1969: 2, 1970: 4, 1971: 5, 1972: 1, 1984: 3, 1985: 10, 1986: 7, 1987: 2, 1988: 3, 1989: 3, 1990: 2, 1991: 4, 1992: 3, 1993: 4, 1994: 2
 
 ## LONGEST VERSIONS ON TAPE
 
-- 23:40[February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York , NY
+- 23:40[February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
 - 15:42[February 19, 1971](https://dialadead.com/show/1971-02-19) — Capitol Theatre, Port Chester, NY
 - 15:05[February 8, 1970](https://dialadead.com/show/1970-02-08) — Fillmore West, San Francisco, CA
 - 13:12[June 6, 1969](https://dialadead.com/show/1969-06-06) — Fillmore West, San Francisco, CA
@@ -44,7 +44,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1967 · 2 nights
 
-- [February 12, 1967](https://dialadead.com/show/1967-02-12) — San Francisco, CA
+- [February 12, 1967](https://dialadead.com/show/1967-02-12) — Studio session, date uncertain, San Francisco, CA
 - [March 18, 1967](https://dialadead.com/show/1967-03-18) — Winterland Arena, San Francisco, CA
 
 ### 1968 · 1 night
@@ -59,24 +59,24 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1970 · 4 nights
 
 - [February 8, 1970](https://dialadead.com/show/1970-02-08) — Fillmore West, San Francisco, CA
-- [February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York , NY
+- [February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
 - [October 30, 1970](https://dialadead.com/show/1970-10-30) — Gym, SUNY (Early and Late Shows), Stony Brook, NY
 - [December 28, 1970](https://dialadead.com/show/1970-12-28) — Legion Stadium, El Monte, CA
 
-### 1971 · 4 nights
+### 1971 · 5 nights
 
+- [January 21, 1971](https://dialadead.com/show/1971-01-21) — Freeborn Hall, University of California, Davis, CA
 - [February 19, 1971](https://dialadead.com/show/1971-02-19) — Capitol Theatre, Port Chester, NY
 - [December 2, 1971](https://dialadead.com/show/1971-12-02) — Boston Music Hall, Boston, MA
-- [December 4, 1971](https://dialadead.com/show/1971-12-04) — Felt Forum, Madison Square Garden, New York City, NY
+- [December 4, 1971](https://dialadead.com/show/1971-12-04) — Felt Forum, Madison Square Garden, New York, NY
 - [December 7, 1971](https://dialadead.com/show/1971-12-07) — Felt Forum, Madison Square Garden, New York, NY
 
 ### 1972 · 1 night
 
 - [March 25, 1972](https://dialadead.com/show/1972-03-25) — Academy of Music, New York, NY
 
-### 1984 · 4 nights
+### 1984 · 3 nights
 
-- [January 20, 1984](https://dialadead.com/show/1984-01-20) — Carrier Dome, Syracuse U, Syracuse, NY
 - [October 9, 1984](https://dialadead.com/show/1984-10-09) — The Centrum, Worcester, MA
 - [October 20, 1984](https://dialadead.com/show/1984-10-20) — Carrier Dome, Syracuse U, Syracuse, NY
 - [November 2, 1984](https://dialadead.com/show/1984-11-02) — Berkeley Community Theater, Berkeley, CA
@@ -111,7 +111,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1988 · 3 nights
 
-- [April 5, 1988](https://dialadead.com/show/1988-04-05) — Civic Center, Hartford , CT
+- [April 5, 1988](https://dialadead.com/show/1988-04-05) — Civic Center, Hartford, CT
 - [July 30, 1988](https://dialadead.com/show/1988-07-30) — Laguna Seca Recreation Area, Monterey, CA
 - [October 15, 1988](https://dialadead.com/show/1988-10-15) — Bayfront Center Arena, St. Petersburg, FL
 
@@ -142,7 +142,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1993 · 4 nights
 
 - [March 20, 1993](https://dialadead.com/show/1993-03-20) — The Omni, Atlanta, GA
-- [June 19, 1993](https://dialadead.com/show/1993-06-19) — Soldier Field, Chicago, Il
+- [June 19, 1993](https://dialadead.com/show/1993-06-19) — Soldier Field, Chicago, IL
 - [August 21, 1993](https://dialadead.com/show/1993-08-21) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [December 19, 1993](https://dialadead.com/show/1993-12-19) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 

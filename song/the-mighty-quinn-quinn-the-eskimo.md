@@ -2,9 +2,9 @@
 
 # The Mighty Quinn (Quinn the Eskimo)
 
-The Grateful Dead played The Mighty Quinn (Quinn the Eskimo) on 56 nights that survive on tape, from December 30, 1985 to July 2, 1995. The most on tape from one year is 13, in 1987. The longest gap between tapes is 2.1 years, from June 11, 1992 to July 29, 1994.
+The Grateful Dead played The Mighty Quinn (Quinn the Eskimo) on 55 nights that survive on tape, from December 30, 1985 to July 2, 1995. The most on tape from one year is 12, in 1987. The longest gap between tapes is 2.1 years, from June 11, 1992 to July 29, 1994.
 
-**56** nights on tape
+**55** nights on tape
 
 **[Dec 30, 1985](https://dialadead.com/show/1985-12-30)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played The Mighty Quinn (Quinn the Eskimo) on 56 nights that s
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1985: 1, 1986: 9, 1987: 13, 1988: 9, 1989: 5, 1990: 3, 1991: 7, 1992: 3, 1994: 2, 1995: 4
+1985: 1, 1986: 9, 1987: 12, 1988: 9, 1989: 5, 1990: 3, 1991: 7, 1992: 3, 1994: 2, 1995: 4
 
 ## THE STORY
 
@@ -36,7 +36,7 @@ Story from [“Quinn the Eskimo (Mighty Quinn)” on Wikipedia](https://en.wikip
 - 5:42[March 8, 1992](https://dialadead.com/show/1992-03-08) — Capital Centre, Landover, MD
 - 5:37[July 18, 1989](https://dialadead.com/show/1989-07-18) — Alpine Valley Music Theatre, East Troy, WI
 
-## EVERY NIGHT (56)
+## EVERY NIGHT (55)
 
 ### 1985 · 1 night
 
@@ -54,11 +54,10 @@ Story from [“Quinn the Eskimo (Mighty Quinn)” on Wikipedia](https://en.wikip
 - [June 30, 1986](https://dialadead.com/show/1986-06-30) — Riverbend Music Center, Cincinnati, OH
 - [December 27, 1986](https://dialadead.com/show/1986-12-27) — Henry J. Kaiser Convention Center, Oakland, CA
 
-### 1987 · 13 nights
+### 1987 · 12 nights
 
 - [March 3, 1987](https://dialadead.com/show/1987-03-03) — Henry J. Kaiser Convention Center, Oakland, CA
 - [March 26, 1987](https://dialadead.com/show/1987-03-26) — Hartford Civic Center, Hartford, CT
-- [March 28, 1987](https://dialadead.com/show/1987-03-28) — Hampton Coliseum, Hampton, VA
 - [March 29, 1987](https://dialadead.com/show/1987-03-29) — The Spectrum, Philadelphia, PA
 - [April 7, 1987](https://dialadead.com/show/1987-04-07) — Meadowlands Arena, East Rutherford, NJ
 - [April 17, 1987](https://dialadead.com/show/1987-04-17) — Irvine Meadows Amphitheatre, Laguna Hills, CA
@@ -73,12 +72,12 @@ Story from [“Quinn the Eskimo (Mighty Quinn)” on Wikipedia](https://en.wikip
 ### 1988 · 9 nights
 
 - [February 14, 1988](https://dialadead.com/show/1988-02-14) — Henry J Kaiser Convention Center, Oakland, CA
-- [March 28, 1988](https://dialadead.com/show/1988-03-28) — Coliseum, Hampton , VA
+- [March 28, 1988](https://dialadead.com/show/1988-03-28) — Coliseum, Hampton, VA
 - [June 22, 1988](https://dialadead.com/show/1988-06-22) — Alpine Valley Music Theatre, East Troy, WI
-- [July 2, 1988](https://dialadead.com/show/1988-07-02) — Oxford Plains Speedway, Oxford , ME
+- [July 2, 1988](https://dialadead.com/show/1988-07-02) — Oxford Plains Speedway, Oxford, ME
 - [September 9, 1988](https://dialadead.com/show/1988-09-09) — The Spectrum, Philadelphia, PA
-- [September 19, 1988](https://dialadead.com/show/1988-09-19) — Madison Square Garden, NYC, NY
-- [October 16, 1988](https://dialadead.com/show/1988-10-16) — Bayfront Center, St. Petersburg , FL
+- [September 19, 1988](https://dialadead.com/show/1988-09-19) — Madison Square Garden, New York, NY
+- [October 16, 1988](https://dialadead.com/show/1988-10-16) — Bayfront Center, St. Petersburg, FL
 - [December 11, 1988](https://dialadead.com/show/1988-12-11) — Long Beach Arena, Long Beach, CA
 - [December 29, 1988](https://dialadead.com/show/1988-12-29) — Oakland-Alameda County Coliseum, Oakland, CA
 

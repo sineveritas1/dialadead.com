@@ -4,11 +4,11 @@
 
 San Francisco, CA
 
-**53** nights on tape
+**52** nights on tape
 
 **[1966](https://dialadead.com/show/1966-10-07)** first on tape
 
-**[1979](https://dialadead.com/show/1979-12-29)** last on tape
+**[1978](https://dialadead.com/show/1978-12-31)** last on tape
 
 ## THE ROOM
 
@@ -37,15 +37,15 @@ Grateful Dead – [Steal Your Face](https://dialadead.com/connections/steal-your
 ## PLAYED HERE MOST
 
 - [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 25
-- [Jack Straw](https://dialadead.com/song/jack-straw) 21
-- [Beat It On Down the Line](https://dialadead.com/song/beat-it-on-down-the-line) 19
-- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 19
-- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 19
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 21
+- [Beat It On Down the Line](https://dialadead.com/song/beat-it-on-down-the-line) 20
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 20
+- [Jack Straw](https://dialadead.com/song/jack-straw) 20
+- [Promised Land](https://dialadead.com/song/promised-land) 19
 - [Big River](https://dialadead.com/song/big-river) 19
-- [Not Fade Away](https://dialadead.com/song/not-fade-away) 18
 - [Truckin'](https://dialadead.com/song/truckin) 18
 
-## EVERY NIGHT (53)
+## EVERY NIGHT (52)
 
 ### 1966 · 2 nights
 
@@ -131,10 +131,6 @@ Grateful Dead – [Steal Your Face](https://dialadead.com/connections/steal-your
 - [October 21, 1978](https://dialadead.com/show/1978-10-21)
 - [October 22, 1978](https://dialadead.com/show/1978-10-22)
 - [December 31, 1978](https://dialadead.com/show/1978-12-31)
-
-### 1979 · 1 night
-
-- [December 29, 1979](https://dialadead.com/show/1979-12-29)
 
 ## READ MORE ELSEWHERE
 

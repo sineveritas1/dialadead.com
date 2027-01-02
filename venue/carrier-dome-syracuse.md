@@ -4,7 +4,7 @@
 
 Syracuse, NY
 
-**4** nights on tape
+**3** nights on tape
 
 **[1982](https://dialadead.com/show/1982-09-24)** first on tape
 
@@ -20,11 +20,10 @@ The JMA Wireless Dome, originally the Carrier Dome (1980–2022), is a domed sta
 
 Artists and entertainers who have performed at this venue include The Red Hot Chili Peppers, The Chainsmokers, Paul McCartney, Prince, Bon Jovi, David Bowie, Van Halen, Journey, Elton John, Billy Joel, Bruce Springsteen, Garth Brooks, Waylon Jennings, Linda Ronstadt, Rod Stewart, U2, Genesis, The Rolling Stones, The Police, Frank Sinatra, The Who, Neil Diamond, Bob Hope, Vanessa Williams, Kid Cudi, Kanye West, [The Grateful Dead](https://dialadead.com/connections/grateful-dead), Metallica, Santana, Duran Duran, Kenny Chesney, Ludacris, Chris Brown, Usher, Rick Ross, Meek Mill, Taylor Swift, Pink Floyd, Zac Brown Band, Macklemore, Macklemore & Ryan Lewis, Kesha, Kaskade, 50 Cent, Trey Songz, Drake, P!nk and Travis Scott among others.
 
-## EVERY NIGHT (4)
+## EVERY NIGHT (3)
 
 - [September 24, 1982](https://dialadead.com/show/1982-09-24)
 - [October 22, 1983](https://dialadead.com/show/1983-10-22)
-- [January 20, 1984](https://dialadead.com/show/1984-01-20)
 - [October 20, 1984](https://dialadead.com/show/1984-10-20)
 
 ## CONNECTED

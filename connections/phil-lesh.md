@@ -6,7 +6,7 @@ Philip Chapman Lesh (March 15, 1940 – October 25, 2024) was an American musici
 
 After the group disbanded in 1995, Lesh continued the tradition of Grateful Dead family music with a side project, [Phil Lesh and Friends](https://dialadead.com/connections/phil-lesh-and-friends), which paid homage to the Dead's music by playing their repertoire, as well as songs by members of his own group. Lesh operated a music venue called [Terrapin Crossroads](https://dialadead.com/connections/terrapin-crossroads). From 2009 to 2014, he performed in [Furthur](https://dialadead.com/connections/furthur-band) alongside former Grateful Dead bandmate [Bob Weir](https://dialadead.com/connections/bob-weir). He scaled back touring in 2014 but continued to perform concerts.
 
-**2,035** nights on tape while in the band
+**2,025** nights on tape while in the band
 
 **[Nov 1, 1965](https://dialadead.com/show/1965-11-01)** first of them
 

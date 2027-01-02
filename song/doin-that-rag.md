@@ -2,9 +2,9 @@
 
 # Doin' That Rag
 
-The Grateful Dead played Doin' That Rag on 39 nights that survive on tape, from January 24, 1969 to September 29, 1969. The most on tape from one year is 39, in 1969.
+The Grateful Dead played Doin' That Rag on 40 nights that survive on tape, from January 24, 1969 to September 29, 1969. The most on tape from one year is 40, in 1969.
 
-**39** nights on tape
+**40** nights on tape
 
 **[Jan 24, 1969](https://dialadead.com/show/1969-01-24)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Doin' That Rag on 39 nights that survive on tape, from 
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1969: 39
+1969: 40
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -22,23 +22,23 @@ The Grateful Dead played Doin' That Rag on 39 nights that survive on tape, from 
 - 8:39[April 22, 1969](https://dialadead.com/show/1969-04-22) — The Ark, Boston, MA
 - 8:24[August 30, 1969](https://dialadead.com/show/1969-08-30) — Family Dog at the Great Highway, San Francisco, CA
 - 8:14[May 30, 1969](https://dialadead.com/show/1969-05-30) — Springer's Inn, Portland, OR
-- 8:02[April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
+- 8:14[July 12, 1969](https://dialadead.com/show/1969-07-12) — NY State Pavilion, Flushing Meadows Park, Queens, NY
 
 ## WHAT CAME NEXT
 
-The songs that most often followed Doin' That Rag in the same set, out of 41 times in the setlists we have.
+The songs that most often followed Doin' That Rag in the same set, out of 42 times in the setlists we have.
 
 - [Cryptical Envelopment](https://dialadead.com/song/cryptical-envelopment) 6
 - [He Was a Friend of Mine](https://dialadead.com/song/he-was-a-friend-of-mine) 5
+- [Dark Star](https://dialadead.com/song/dark-star) 4
 - [Cosmic Charlie](https://dialadead.com/song/cosmic-charlie) 3
 - [I'm a King Bee](https://dialadead.com/song/im-a-king-bee) 3
-- [Dark Star](https://dialadead.com/song/dark-star) 3
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (39)
+## EVERY NIGHT (40)
 
-### 1969 · 39 nights
+### 1969 · 40 nights
 
 - [January 24, 1969](https://dialadead.com/show/1969-01-24) — Avalon Ballroom, San Francisco, CA
 - [January 25, 1969](https://dialadead.com/show/1969-01-25) — Avalon Ballroom, San Francisco, CA
@@ -54,8 +54,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 5, 1969](https://dialadead.com/show/1969-04-05) — Avalon Ballroom, San Francisco, CA
 - [April 12, 1969](https://dialadead.com/show/1969-04-12) — Student Union Ballroom, U. Utah, Salt Lake City, UT
 - [April 13, 1969](https://dialadead.com/show/1969-04-13) — Ballroom, Boulder, CO
-- [April 15, 1969](https://dialadead.com/show/1969-04-15) — The Music Box, Omaha, NB
-- [April 18, 1969](https://dialadead.com/show/1969-04-18) — Purdue University, Layfayette, IN
+- [April 15, 1969](https://dialadead.com/show/1969-04-15) — The Music Box, Omaha, NE
+- [April 18, 1969](https://dialadead.com/show/1969-04-18) — Purdue University, Lafayette, IN
 - [April 20, 1969](https://dialadead.com/show/1969-04-20) — Clark University, Worcester, MA
 - [April 21, 1969](https://dialadead.com/show/1969-04-21) — The Ark, Boston, MA
 - [April 22, 1969](https://dialadead.com/show/1969-04-22) — The Ark, Boston, MA
@@ -68,17 +68,18 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 24, 1969](https://dialadead.com/show/1969-05-24) — Seminole Indian Village, Hollywood, FL
 - [May 30, 1969](https://dialadead.com/show/1969-05-30) — Springer's Inn, Portland, OR
 - [May 31, 1969](https://dialadead.com/show/1969-05-31) — McArthur Court, University of Oregon, Eugene, OR
-- [June 1, 1969](https://dialadead.com/show/1969-06-01) — Avalon Ballroom, San Framcisco, CA
+- [June 1, 1969](https://dialadead.com/show/1969-06-01) — Avalon Ballroom, San Francisco, CA
 - [June 5, 1969](https://dialadead.com/show/1969-06-05) — Fillmore West, San Francisco, CA
 - [June 7, 1969](https://dialadead.com/show/1969-06-07) — Fillmore West, San Francisco, CA
 - [June 14, 1969](https://dialadead.com/show/1969-06-14) — Monterey Performing Arts Center, Monterey, CA
 - [June 20, 1969](https://dialadead.com/show/1969-06-20) — Pacific Recording Studios, San Mateo, CA
 - [June 28, 1969](https://dialadead.com/show/1969-06-28) — Veterans Auditorium, Santa Rosa, CA
 - [July 4, 1969](https://dialadead.com/show/1969-07-04) — Electric Theater, Chicago, IL
+- [July 12, 1969](https://dialadead.com/show/1969-07-12) — NY State Pavilion, Flushing Meadows Park, Queens, NY
 - [August 21, 1969](https://dialadead.com/show/1969-08-21) — Green Lake Aqua Theater, Seattle, WA
 - [August 30, 1969](https://dialadead.com/show/1969-08-30) — Family Dog at the Great Highway, San Francisco, CA
 - [September 6, 1969](https://dialadead.com/show/1969-09-06) — Family Dog at the Great Highway, San Francisco, CA
-- [September 29, 1969](https://dialadead.com/show/1969-09-29) — Cafe au Go-Go, New York City, NY
+- [September 29, 1969](https://dialadead.com/show/1969-09-29) — Cafe au Go-Go, New York, NY
 
 ## ASK YOUR AI
 

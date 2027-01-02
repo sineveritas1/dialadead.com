@@ -4,11 +4,11 @@
 
 San Francisco, CA
 
-**22** nights on tape
+**21** nights on tape
 
 **[1980](https://dialadead.com/show/1980-09-25)** first on tape
 
-**[1989](https://dialadead.com/show/1989-09-27)** last on tape
+**[1983](https://dialadead.com/show/1983-03-31)** last on tape
 
 ## THE ROOM
 
@@ -28,16 +28,16 @@ The final show with [Bill Graham Presents](https://dialadead.com/connections/bil
 
 ## PLAYED HERE MOST
 
-- [Ripple](https://dialadead.com/song/ripple) 15
+- [Ripple](https://dialadead.com/song/ripple) 16
 - [Bird Song](https://dialadead.com/song/bird-song) 15
-- [On the Road Again](https://dialadead.com/song/on-the-road-again) 14
-- [Dark Hollow](https://dialadead.com/song/dark-hollow) 11
-- [Monkey and the Engineer](https://dialadead.com/song/monkey-and-the-engineer) 9
+- [On the Road Again](https://dialadead.com/song/on-the-road-again) 13
+- [Dark Hollow](https://dialadead.com/song/dark-hollow) 13
+- [Monkey and the Engineer](https://dialadead.com/song/monkey-and-the-engineer) 11
+- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 9
 - [To Lay Me Down](https://dialadead.com/song/to-lay-me-down) 9
-- [Jack-A-Roe](https://dialadead.com/song/jack-a-roe) 9
-- [Oh Babe It Ain't No Lie](https://dialadead.com/song/oh-babe-it-aint-no-lie) 9
+- [Cassidy](https://dialadead.com/song/cassidy) 9
 
-## EVERY NIGHT (22)
+## EVERY NIGHT (21)
 
 ### 1980 · 15 nights
 
@@ -71,10 +71,6 @@ The final show with [Bill Graham Presents](https://dialadead.com/connections/bil
 - [March 29, 1983](https://dialadead.com/show/1983-03-29)
 - [March 30, 1983](https://dialadead.com/show/1983-03-30)
 - [March 31, 1983](https://dialadead.com/show/1983-03-31)
-
-### 1989 · 1 night
-
-- [September 27, 1989](https://dialadead.com/show/1989-09-27)
 
 ## READ MORE ELSEWHERE
 

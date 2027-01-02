@@ -27,9 +27,9 @@ The Palace of Auburn Hills, commonly known as the Palace, was a multi-purpose ar
 - [New Speedway Boogie](https://dialadead.com/song/new-speedway-boogie) 3
 - [Greatest Story Ever Told](https://dialadead.com/song/greatest-story-ever-told) 3
 - [Loose Lucy](https://dialadead.com/song/loose-lucy) 3
+- [The Music Never Stopped](https://dialadead.com/song/the-music-never-stopped) 3
 - [Victim or the Crime](https://dialadead.com/song/victim-or-the-crime) 3
 - [Way to Go Home](https://dialadead.com/song/way-to-go-home) 3
-- [Liberty](https://dialadead.com/song/liberty) 3
 
 ## EVERY NIGHT (8)
 

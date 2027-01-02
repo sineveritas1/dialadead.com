@@ -2,9 +2,9 @@
 
 # Black Throated Wind
 
-The Grateful Dead played Black Throated Wind on 151 nights that survive on tape, from March 5, 1972 to June 28, 1995. The most on tape from one year is 68, in 1972. The longest gap between tapes is 15.4 years, from October 19, 1974 to March 16, 1990.
+The Grateful Dead played Black Throated Wind on 156 nights that survive on tape, from March 5, 1972 to June 28, 1995. The most on tape from one year is 72, in 1972. The longest gap between tapes is 15.4 years, from October 19, 1974 to March 16, 1990.
 
-**151** nights on tape
+**156** nights on tape
 
 **[Mar 5, 1972](https://dialadead.com/show/1972-03-05)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Black Throated Wind on 151 nights that survive on tape,
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1972: 68, 1973: 16, 1974: 17, 1990: 6, 1991: 12, 1992: 7, 1993: 9, 1994: 10, 1995: 6
+1972: 72, 1973: 16, 1974: 17, 1990: 6, 1991: 12, 1992: 7, 1993: 9, 1994: 11, 1995: 6
 
 ## THE STORY
 
@@ -48,9 +48,9 @@ The songs that most often followed Black Throated Wind in the same set, out of 1
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (151)
+## EVERY NIGHT (156)
 
-### 1972 · 68 nights
+### 1972 · 72 nights
 
 - [March 5, 1972](https://dialadead.com/show/1972-03-05) — Winterland Arena, San Francisco, CA
 - [March 21, 1972](https://dialadead.com/show/1972-03-21) — Academy of Music, New York, NY
@@ -60,23 +60,24 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 26, 1972](https://dialadead.com/show/1972-03-26) — Academy of Music, New York, NY
 - [March 27, 1972](https://dialadead.com/show/1972-03-27) — Academy of Music, New York, NY
 - [March 28, 1972](https://dialadead.com/show/1972-03-28) — Academy of Music, New York, NY
-- [April 7, 1972](https://dialadead.com/show/1972-04-07) — Wembley Empire Pool, London, EN
+- [April 7, 1972](https://dialadead.com/show/1972-04-07) — Wembley Empire Pool, London, England
 - [April 8, 1972](https://dialadead.com/show/1972-04-08) — Wembley Empire Pool, London, England
 - [April 11, 1972](https://dialadead.com/show/1972-04-11) — Newcastle City Hall, Newcastle, England
 - [April 14, 1972](https://dialadead.com/show/1972-04-14) — Tivoli Theater, Copenhagen, Denmark
 - [April 16, 1972](https://dialadead.com/show/1972-04-16) — Stakladen, Aarhus University, Aarhus, Denmark
-- [April 17, 1972](https://dialadead.com/show/1972-04-17) — Tivolis Koncertsal, København (Copenhagen), Dänemark (Denmark)
-- [April 21, 1972](https://dialadead.com/show/1972-04-21) — Beat Club, Bremen, GE
-- [April 24, 1972](https://dialadead.com/show/1972-04-24) — Rheinhalle, Duesseldorf, Germany
-- [April 26, 1972](https://dialadead.com/show/1972-04-26) — Jahrhunderthalle, Frankfurt, West Germany
+- [April 17, 1972](https://dialadead.com/show/1972-04-17) — Tivolis Koncertsal, Copenhagen, Denmark
+- [April 21, 1972](https://dialadead.com/show/1972-04-21) — Beat Club, Bremen, Germany
+- [April 24, 1972](https://dialadead.com/show/1972-04-24) — Rheinhalle, Düsseldorf, Germany
+- [April 26, 1972](https://dialadead.com/show/1972-04-26) — Jahrhunderthalle, Frankfurt, Germany
 - [April 29, 1972](https://dialadead.com/show/1972-04-29) — Musikhalle, Hamburg, Germany
 - [May 3, 1972](https://dialadead.com/show/1972-05-03) — Olympia Theater, Paris, France
 - [May 7, 1972](https://dialadead.com/show/1972-05-07) — Bickershaw Festival, Wigan, England
 - [May 10, 1972](https://dialadead.com/show/1972-05-10) — Concertgebouw, Amsterdam, Netherlands
 - [May 13, 1972](https://dialadead.com/show/1972-05-13) — Lille Fairgrounds, Lille, France
 - [May 16, 1972](https://dialadead.com/show/1972-05-16) — Radio Luxembourg, Luxembourg, Luxembourg
-- [May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, West Germany
+- [May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, Germany
 - [May 23, 1972](https://dialadead.com/show/1972-05-23) — The Strand Lyceum, London, England
+- [May 24, 1972](https://dialadead.com/show/1972-05-24) — Strand Lyceum, London, England
 - [May 25, 1972](https://dialadead.com/show/1972-05-25) — Strand Lyceum, London, England
 - [May 26, 1972](https://dialadead.com/show/1972-05-26) — The Strand Lyceum, London, England
 - [June 17, 1972](https://dialadead.com/show/1972-06-17) — Hollywood Bowl, Hollywood, CA
@@ -85,7 +86,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 21, 1972](https://dialadead.com/show/1972-07-21) — Paramount Northwest Theater, Seattle, WA
 - [July 22, 1972](https://dialadead.com/show/1972-07-22) — Paramount Northwest Theater, Seattle, WA
 - [July 25, 1972](https://dialadead.com/show/1972-07-25) — Paramount Theater, Portland, OR
-- [July 26, 1972](https://dialadead.com/show/1972-07-26) — Paramount Theatre, Portland, Oregon
+- [July 26, 1972](https://dialadead.com/show/1972-07-26) — Paramount Theatre, Portland, OR
 - [August 12, 1972](https://dialadead.com/show/1972-08-12) — Sacramento Memorial Auditorium, Sacramento, CA
 - [August 20, 1972](https://dialadead.com/show/1972-08-20) — San Jose Civic Auditorium, San Jose, CA
 - [August 21, 1972](https://dialadead.com/show/1972-08-21) — Berkeley Community Theater, Berkeley, CA
@@ -96,6 +97,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 9, 1972](https://dialadead.com/show/1972-09-09) — Hollywood Palladium, Hollywood, CA
 - [September 10, 1972](https://dialadead.com/show/1972-09-10) — Hollywood Palladium, Hollywood, CA
 - [September 15, 1972](https://dialadead.com/show/1972-09-15) — Music Hall, Boston, MA
+- [September 16, 1972](https://dialadead.com/show/1972-09-16) — Boston Music Hall, Boston, MA
 - [September 17, 1972](https://dialadead.com/show/1972-09-17) — Baltimore Civic Center, Baltimore, MD
 - [September 19, 1972](https://dialadead.com/show/1972-09-19) — Roosevelt Stadium, Jersey City, NJ
 - [September 21, 1972](https://dialadead.com/show/1972-09-21) — The Spectrum, Philadelphia, PA
@@ -110,9 +112,11 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 17, 1972](https://dialadead.com/show/1972-10-17) — Fox Theatre, St. Louis, MO
 - [October 19, 1972](https://dialadead.com/show/1972-10-19) — Fox Theatre, St. Louis, MO
 - [October 23, 1972](https://dialadead.com/show/1972-10-23) — Performing Arts Center, Milwaukee, WI
+- [October 24, 1972](https://dialadead.com/show/1972-10-24) — Milwaukee Performing Arts Center, Milwaukee, WI
 - [October 27, 1972](https://dialadead.com/show/1972-10-27) — Veterans' Memorial Hall, Columbus, OH
 - [October 30, 1972](https://dialadead.com/show/1972-10-30) — Ford Auditorium, Detroit, MI
 - [November 12, 1972](https://dialadead.com/show/1972-11-12) — Soldiers' and Sailors' Memorial Hall, Kansas City, KS
+- [November 13, 1972](https://dialadead.com/show/1972-11-13) — Soldiers and Sailors Memorial Hall, Kansas City, KS
 - [November 14, 1972](https://dialadead.com/show/1972-11-14) — Oklahoma City Music Hall, Oklahoma City, OK
 - [November 17, 1972](https://dialadead.com/show/1972-11-17) — Century II Convention Hall, Wichita, KS
 - [November 19, 1972](https://dialadead.com/show/1972-11-19) — Hofheinz Pavilion, Houston, TX
@@ -124,7 +128,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1973 · 16 nights
 
 - [February 9, 1973](https://dialadead.com/show/1973-02-09) — Roscoe Maples Pavilion, Stanford U., Palo Alto, CA
-- [October 21, 1973](https://dialadead.com/show/1973-10-21) — Omaha Civic Auditorium, Omaha, Nb
+- [October 21, 1973](https://dialadead.com/show/1973-10-21) — Omaha Civic Auditorium, Omaha, NE
 - [October 23, 1973](https://dialadead.com/show/1973-10-23) — Metropolitan Sports Center, Bloomington, MN
 - [October 25, 1973](https://dialadead.com/show/1973-10-25) — Dane County Coliseum, Madison, WI
 - [October 27, 1973](https://dialadead.com/show/1973-10-27) — Indianapolis State Fair Coliseum, Indianapolis, IN
@@ -154,7 +158,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 25, 1974](https://dialadead.com/show/1974-07-25) — International Amphitheater, Chicago, IL
 - [July 29, 1974](https://dialadead.com/show/1974-07-29) — Capital Centre, Landover, MD
 - [August 4, 1974](https://dialadead.com/show/1974-08-04) — Philadelphia Civic Arena, Philadelphia, PA
-- [September 10, 1974](https://dialadead.com/show/1974-09-10) — Alexandra Palace, London, EN
+- [September 10, 1974](https://dialadead.com/show/1974-09-10) — Alexandra Palace, London, England
 - [September 18, 1974](https://dialadead.com/show/1974-09-18) — Parc des Expositions, Dijon, France
 - [September 20, 1974](https://dialadead.com/show/1974-09-20) — Palais Des Sports, Paris, France
 - [October 17, 1974](https://dialadead.com/show/1974-10-17) — Winterland Arena, San Francisco, CA
@@ -164,7 +168,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [March 16, 1990](https://dialadead.com/show/1990-03-16) — Capital Centre, Landover, MD
 - [March 26, 1990](https://dialadead.com/show/1990-03-26) — Knickerbocker Arena, Albany, NY
-- [September 14, 1990](https://dialadead.com/show/1990-09-14) — Madison Square Garden, New York , NY
+- [September 14, 1990](https://dialadead.com/show/1990-09-14) — Madison Square Garden, New York, NY
 - [October 20, 1990](https://dialadead.com/show/1990-10-20) — Internationales Congress Centrum, Berlin, Germany
 - [October 27, 1990](https://dialadead.com/show/1990-10-27) — The Zenith, Paris, France
 - [December 9, 1990](https://dialadead.com/show/1990-12-09) — Compton Terrace Amphitheatre, Tempe, AZ
@@ -206,7 +210,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 29, 1993](https://dialadead.com/show/1993-09-29) — Boston Garden, Boston, MA
 - [December 12, 1993](https://dialadead.com/show/1993-12-12) — San Diego International Sports Arena, San Diego, CA
 
-### 1994 · 10 nights
+### 1994 · 11 nights
 
 - [February 26, 1994](https://dialadead.com/show/1994-02-26) — Oakland-Alameda County Coliseum, Oakland, CA
 - [March 25, 1994](https://dialadead.com/show/1994-03-25) — Nassau Coliseum, Uniondale, NY
@@ -215,8 +219,9 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 1, 1994](https://dialadead.com/show/1994-07-01) — Shoreline Amphitheatre, Mountain View, CA
 - [July 17, 1994](https://dialadead.com/show/1994-07-17) — RFK Stadium, Washington, DC
 - [July 27, 1994](https://dialadead.com/show/1994-07-27) — Riverport Amphitheatre, Maryland Heights, MO
+- [September 16, 1994](https://dialadead.com/show/1994-09-16) — Shoreline Amphitheatre, Mountain View, CA
 - [October 3, 1994](https://dialadead.com/show/1994-10-03) — Boston Garden, Boston, MA
-- [October 15, 1994](https://dialadead.com/show/1994-10-15) — Madison Square Garden, New York City, NY
+- [October 15, 1994](https://dialadead.com/show/1994-10-15) — Madison Square Garden, New York, NY
 - [December 11, 1994](https://dialadead.com/show/1994-12-11) — Oakland-Alameda County Coliseum, Oakland, CA
 
 ### 1995 · 6 nights

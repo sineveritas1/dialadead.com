@@ -2,9 +2,9 @@
 
 # I'm a King Bee
 
-The Grateful Dead played I'm a King Bee on 34 nights that survive on tape, from January 8, 1966 to March 31, 1994. The most on tape from one year is 10, in 1969. The longest gap between tapes is 22.6 years, from April 28, 1971 to December 8, 1993.
+The Grateful Dead played I'm a King Bee on 35 nights that survive on tape, from January 8, 1966 to March 31, 1994. The most on tape from one year is 10, in 1969. The longest gap between tapes is 22.6 years, from April 28, 1971 to December 8, 1993.
 
-**34** nights on tape
+**35** nights on tape
 
 **[Jan 8, 1966](https://dialadead.com/show/1966-01-08)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played I'm a King Bee on 34 nights that survive on tape, from 
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1966: 5, 1967: 1, 1969: 10, 1970: 9, 1971: 7, 1993: 1, 1994: 1
+1966: 5, 1967: 1, 1969: 10, 1970: 10, 1971: 7, 1993: 1, 1994: 1
 
 ## THE STORY
 
@@ -32,7 +32,7 @@ Story from [“I'm a King Bee” on Wikipedia](https://en.wikipedia.org/wiki/I'm
 
 - 10:31[November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theater, Port Chester, NY
 - 10:22[March 24, 1971](https://dialadead.com/show/1971-03-24) — Winterland Arena, San Francisco, CA
-- 9:13[April 18, 1969](https://dialadead.com/show/1969-04-18) — Purdue University, Layfayette, IN
+- 9:13[April 18, 1969](https://dialadead.com/show/1969-04-18) — Purdue University, Lafayette, IN
 - 9:13[July 4, 1969](https://dialadead.com/show/1969-07-04) — Electric Theater, Chicago, IL
 - 9:12[February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theater, Port Chester, NY
 
@@ -47,44 +47,45 @@ The songs that most often followed I'm a King Bee in the same set, out of 35 tim
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (34)
+## EVERY NIGHT (35)
 
 ### 1966 · 5 nights
 
 - [January 8, 1966](https://dialadead.com/show/1966-01-08) — Fillmore Auditorium, San Francisco, CA
 - [February 25, 1966](https://dialadead.com/show/1966-02-25) — Ivar Theater, Los Angeles, CA
-- [July 1, 1966](https://dialadead.com/show/1966-07-01) — Unknown (perhaps Fillmore Auditorium), San Francisco, CA
+- [July 1, 1966](https://dialadead.com/show/1966-07-01) — Fillmore Auditorium, San Francisco, CA
 - [July 17, 1966](https://dialadead.com/show/1966-07-17) — Fillmore Auditorium, San Francisco, CA
 - [November 19, 1966](https://dialadead.com/show/1966-11-19) — Fillmore Auditorium, San Francisco, CA
 
 ### 1967 · 1 night
 
-- [February 12, 1967](https://dialadead.com/show/1967-02-12) — San Francisco, CA
+- [February 12, 1967](https://dialadead.com/show/1967-02-12) — Studio session, date uncertain, San Francisco, CA
 
 ### 1969 · 10 nights
 
 - [February 28, 1969](https://dialadead.com/show/1969-02-28) — Fillmore West, San Francisco, CA
 - [April 6, 1969](https://dialadead.com/show/1969-04-06) — Avalon Ballroom, San Francisco, CA
-- [April 18, 1969](https://dialadead.com/show/1969-04-18) — Purdue University, Layfayette, IN
+- [April 18, 1969](https://dialadead.com/show/1969-04-18) — Purdue University, Lafayette, IN
 - [May 30, 1969](https://dialadead.com/show/1969-05-30) — Springer's Inn, Portland, OR
-- [June 21, 1969](https://dialadead.com/show/1969-06-21) — Fillmore East, New York City, NY
+- [June 21, 1969](https://dialadead.com/show/1969-06-21) — Fillmore East, New York, NY
 - [June 28, 1969](https://dialadead.com/show/1969-06-28) — Veterans Auditorium, Santa Rosa, CA
 - [July 4, 1969](https://dialadead.com/show/1969-07-04) — Electric Theater, Chicago, IL
 - [August 29, 1969](https://dialadead.com/show/1969-08-29) — Family Dog at the Great Highway, San Francisco, CA
 - [September 26, 1969](https://dialadead.com/show/1969-09-26) — Fillmore East, New York, NY
 - [December 12, 1969](https://dialadead.com/show/1969-12-12) — Thelma Theater, Los Angeles, CA
 
-### 1970 · 9 nights
+### 1970 · 10 nights
 
 - [January 24, 1970](https://dialadead.com/show/1970-01-24) — Honolulu Civic Auditorium, Honolulu, HI
 - [March 1, 1970](https://dialadead.com/show/1970-03-01) — Family Dog at the Great Highway, San Francisco, CA
 - [May 7, 1970](https://dialadead.com/show/1970-05-07) — Dupont Gymnasium M.I.T., Cambridge, MA
 - [November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theater, Port Chester, NY
 - [November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theater, Port Chester, NY
-- [November 16, 1970](https://dialadead.com/show/1970-11-16) — Fillmore East, NYC, NY
+- [November 16, 1970](https://dialadead.com/show/1970-11-16) — Fillmore East, New York, NY
 - [November 20, 1970](https://dialadead.com/show/1970-11-20) — The Palestra, U. of Rochester, Rochester, NY
 - [November 23, 1970](https://dialadead.com/show/1970-11-23) — Anderson Theatre, New York, NY
 - [December 12, 1970](https://dialadead.com/show/1970-12-12) — Santa Rosa Fairgrounds, Santa Rosa, CA
+- [December 23, 1970](https://dialadead.com/show/1970-12-23) — Winterland Arena, San Francisco, CA
 
 ### 1971 · 7 nights
 

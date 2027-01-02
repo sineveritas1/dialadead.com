@@ -2,27 +2,27 @@
 
 # Oh Babe It Ain't No Lie
 
-The Grateful Dead played Oh Babe It Ain't No Lie on 17 nights that survive on tape, from September 25, 1980 to September 27, 1989. The most on tape from one year is 9, in 1980. The longest gap between tapes is 5.5 years, from March 28, 1984 to September 27, 1989.
+The Grateful Dead played Oh Babe It Ain't No Lie on 17 nights that survive on tape, from September 25, 1980 to March 28, 1984. The most on tape from one year is 10, in 1980. The longest gap between tapes is 2.4 years, from October 16, 1981 to March 28, 1984.
 
 **17** nights on tape
 
 **[Sep 25, 1980](https://dialadead.com/show/1980-09-25)** first on tape
 
-**[Sep 27, 1989](https://dialadead.com/show/1989-09-27)** last on tape
+**[Mar 28, 1984](https://dialadead.com/show/1984-03-28)** last on tape
 
 [▶ PLAY EVERY VERSION](https://dialadead.com/?song=Oh+Babe+It+Ain%27t+No+Lie)
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1980: 9, 1981: 6, 1984: 1, 1989: 1
+1980: 10, 1981: 6, 1984: 1
 
 ## LONGEST VERSIONS ON TAPE
 
+- 8:16[October 29, 1980](https://dialadead.com/show/1980-10-29) — Radio City Music Hall, New York, NY
 - 7:03[October 23, 1980](https://dialadead.com/show/1980-10-23) — Radio City Music Hall, New York, NY
+- 6:39[October 11, 1980](https://dialadead.com/show/1980-10-11) — Warfield Theater, San Francisco, CA
 - 6:34[October 9, 1980](https://dialadead.com/show/1980-10-09) — Warfield Theater, San Francisco, CA
-- 6:28[March 4, 1981](https://dialadead.com/show/1981-03-04) — Club Front, San Rafael, CA
 - 6:25[September 30, 1980](https://dialadead.com/show/1980-09-30) — Warfield Theater, San Francisco, CA
-- 6:23[February 17, 1981](https://dialadead.com/show/1981-02-17) — Club Front, San Rafael, CA
 
 ## WHAT CAME NEXT
 
@@ -34,7 +34,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ## EVERY NIGHT (17)
 
-### 1980 · 9 nights
+### 1980 · 10 nights
 
 - [September 25, 1980](https://dialadead.com/show/1980-09-25) — Warfield Theater, San Francisco, CA
 - [September 27, 1980](https://dialadead.com/show/1980-09-27) — Warfield Theatre, San Francisco, CA
@@ -44,6 +44,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 9, 1980](https://dialadead.com/show/1980-10-09) — Warfield Theater, San Francisco, CA
 - [October 11, 1980](https://dialadead.com/show/1980-10-11) — Warfield Theater, San Francisco, CA
 - [October 23, 1980](https://dialadead.com/show/1980-10-23) — Radio City Music Hall, New York, NY
+- [October 29, 1980](https://dialadead.com/show/1980-10-29) — Radio City Music Hall, New York, NY
 - [December 6, 1980](https://dialadead.com/show/1980-12-06) — Mill Valley Recreation Center, Mill Valley, CA
 
 ### 1981 · 6 nights
@@ -58,10 +59,6 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1984 · 1 night
 
 - [March 28, 1984](https://dialadead.com/show/1984-03-28) — Marin County Veterans Auditorium, San Rafael, CA
-
-### 1989 · 1 night
-
-- [September 27, 1989](https://dialadead.com/show/1989-09-27) — Warfield Theater, San Francisco, CA
 
 ## ASK YOUR AI
 

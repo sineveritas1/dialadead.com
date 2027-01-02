@@ -22,13 +22,13 @@ The [Grateful Dead](https://dialadead.com/connections/grateful-dead) played the 
 
 ## PLAYED HERE MOST
 
-- [Deal](https://dialadead.com/song/deal) 8
+- [Deal](https://dialadead.com/song/deal) 9
+- [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 8
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 7
 - [Truckin'](https://dialadead.com/song/truckin) 7
-- [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 7
 - [Eyes of the World](https://dialadead.com/song/eyes-of-the-world) 7
 - [Ship of Fools](https://dialadead.com/song/ship-of-fools) 7
 - [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 7
-- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 6
 - [Around and Around](https://dialadead.com/song/around-and-around) 6
 
 ## EVERY NIGHT (19)

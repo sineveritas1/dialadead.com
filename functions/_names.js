@@ -99,7 +99,7 @@ C.C. Rider=see see rider
 California Earthquake
 Candyman
 Cardboard Cowboy
-Casey Jones
+Casey Jones=casy jones
 Cassidy
 Caution (Do Not Stop on Tracks)=caution|caution do not step on tracks|do not stop on tracks
 Caution Jam=caution do not step on tracks jam
@@ -128,7 +128,7 @@ Days Between=the days between
 Deal
 Dear Mr. Fantasy=mr fantasy
 Death Don't Have No Mercy
-Deep Elem Blues=deep elementary blues|deep ellum blues
+Deep Elem Blues=deep elementary blues|deep ellum blues|deep elum blues
 Desolation Row
 Dire Wolf
 Doin' That Rag=doing that rag
@@ -297,7 +297,7 @@ Run Rudolph Run
 Saint of Circumstance=st of circumstance
 Salt Lake City
 Samba in the Rain
-Samson and Delilah=sampson and delilah
+Samson and Delilah=sampson and delilah|samson and deliah
 (I Can't Get No) Satisfaction=satisfaction
 Saw Mill
 Scarlet Begonias=scarlet
@@ -349,7 +349,7 @@ The Frozen Logger=frozen logger
 The Last Time
 The Main Ten=the main ten jam|main ten
 The Mighty Quinn (Quinn the Eskimo)=the mighty quinn|quinn the eskimo|mighty quinn
-The Music Never Stopped=music never stopped
+The Music Never Stopped=music never stopped|the music never stops
 The Other One=other one
 The Other One Jam=other one jam
 The Race Is On
@@ -361,7 +361,7 @@ The Times They Are A-Changin'
 The Valley Road=valley road
 The Weight
 The Wheel=wheel
-They Love Each Other=they love eachother
+They Love Each Other=they love eachother|the love each other
 Thirty Days
 Throwing Stones=throwin stones
 Till the Morning Comes

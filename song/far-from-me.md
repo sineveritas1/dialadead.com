@@ -2,9 +2,9 @@
 
 # Far from Me
 
-The Grateful Dead played Far from Me on 68 nights that survive on tape, from March 30, 1980 to July 22, 1990. The most on tape from one year is 20, in 1980. The longest gap between tapes is 2.4 years, from October 30, 1984 to March 29, 1987.
+The Grateful Dead played Far from Me on 72 nights that survive on tape, from March 30, 1980 to July 22, 1990. The most on tape from one year is 24, in 1980. The longest gap between tapes is 2.4 years, from October 30, 1984 to March 29, 1987.
 
-**68** nights on tape
+**72** nights on tape
 
 **[Mar 30, 1980](https://dialadead.com/show/1980-03-30)** first on tape
 
@@ -14,15 +14,15 @@ The Grateful Dead played Far from Me on 68 nights that survive on tape, from Mar
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1980: 20, 1981: 1, 1982: 7, 1983: 3, 1984: 5, 1987: 16, 1988: 8, 1989: 5, 1990: 3
+1980: 24, 1981: 1, 1982: 7, 1983: 4, 1984: 5, 1987: 16, 1988: 8, 1989: 4, 1990: 3
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:10[March 21, 1990](https://dialadead.com/show/1990-03-21) — Copps Coliseum, Hamilton, Ontario
+- 7:46[May 10, 1980](https://dialadead.com/show/1980-05-10) — Hartford Civic Center, Hartford, CT
+- 7:10[March 21, 1990](https://dialadead.com/show/1990-03-21) — Copps Coliseum, Hamilton, Ontario, Canada
 - 6:47[March 24, 1988](https://dialadead.com/show/1988-03-24) — The Omni, Atlanta, GA
-- 6:11[September 19, 1988](https://dialadead.com/show/1988-09-19) — Madison Square Garden, NYC, NY
+- 6:11[September 19, 1988](https://dialadead.com/show/1988-09-19) — Madison Square Garden, New York, NY
 - 6:08[July 6, 1987](https://dialadead.com/show/1987-07-06) — Civic Arena, Pittsburgh, PA
-- 6:03[June 23, 1990](https://dialadead.com/show/1990-06-23) — Autzen Stadium, U. of Oregon, Eugene, OR
 
 ## WHAT CAME NEXT
 
@@ -36,9 +36,9 @@ The songs that most often followed Far from Me in the same set, out of 72 times 
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (68)
+## EVERY NIGHT (72)
 
-### 1980 · 20 nights
+### 1980 · 24 nights
 
 - [March 30, 1980](https://dialadead.com/show/1980-03-30) — Capitol Theatre, Passaic, NJ
 - [March 31, 1980](https://dialadead.com/show/1980-03-31) — Capitol Theater, Passaic, NJ
@@ -46,9 +46,12 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 29, 1980](https://dialadead.com/show/1980-04-29) — Fox Theater, Atlanta, GA
 - [May 2, 1980](https://dialadead.com/show/1980-05-02) — Hampton Coliseum, Hampton, VA
 - [May 6, 1980](https://dialadead.com/show/1980-05-06) — Rec Hall, Penn State U, State College, PA
+- [May 10, 1980](https://dialadead.com/show/1980-05-10) — Hartford Civic Center, Hartford, CT
 - [May 12, 1980](https://dialadead.com/show/1980-05-12) — Boston Garden, Boston, MA
 - [May 15, 1980](https://dialadead.com/show/1980-05-15) — Nassau Coliseum, Uniondale, NY
-- [June 7, 1980](https://dialadead.com/show/1980-06-07) — Folsom Field, Boulder, Co.
+- [May 29, 1980](https://dialadead.com/show/1980-05-29) — Des Moines Civic Center, Des Moines, IA
+- [May 31, 1980](https://dialadead.com/show/1980-05-31) — Metropolitan Sports Center, Bloomington, MN
+- [June 7, 1980](https://dialadead.com/show/1980-06-07) — Folsom Field, Boulder, CO
 - [June 12, 1980](https://dialadead.com/show/1980-06-12) — Portland Memorial Coliseum, Portland, OR
 - [June 14, 1980](https://dialadead.com/show/1980-06-14) — Spokane Coliseum, Spokane, WA
 - [June 19, 1980](https://dialadead.com/show/1980-06-19) — West High Auditorium, Anchorage, AK
@@ -58,6 +61,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [August 20, 1980](https://dialadead.com/show/1980-08-20) — Uptown Theater, Chicago, IL
 - [August 26, 1980](https://dialadead.com/show/1980-08-26) — Cleveland Public Auditorium, Cleveland, OH
 - [August 29, 1980](https://dialadead.com/show/1980-08-29) — The Spectrum, Philadelphia, PA
+- [August 31, 1980](https://dialadead.com/show/1980-08-31) — Capital Centre, Landover, MD
 - [September 4, 1980](https://dialadead.com/show/1980-09-04) — Providence Civic Center, Providence, RI
 - [September 6, 1980](https://dialadead.com/show/1980-09-06) — State Fairgrounds, Lewiston, ME
 
@@ -75,10 +79,11 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [December 26, 1982](https://dialadead.com/show/1982-12-26) — Oakland Auditorium Arena, Oakland, CA
 - [December 31, 1982](https://dialadead.com/show/1982-12-31) — Oakland Auditorium Arena, Oakland, CA
 
-### 1983 · 3 nights
+### 1983 · 4 nights
 
 - [March 31, 1983](https://dialadead.com/show/1983-03-31) — Warfield Theatre, San Francisco, CA
 - [April 13, 1983](https://dialadead.com/show/1983-04-13) — Patrick Gymnasium, U of Vermont, Burlington, VT
+- [April 23, 1983](https://dialadead.com/show/1983-04-23) — Veterans' Memorial Coliseum, New Haven, CT
 - [June 24, 1983](https://dialadead.com/show/1983-06-24) — Dane County Coliseum, Madison, WI
 
 ### 1984 · 5 nights
@@ -98,7 +103,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 2, 1987](https://dialadead.com/show/1987-05-02) — Frost Amphitheatre - Stanford University, Palo Alto, CA
 - [June 12, 1987](https://dialadead.com/show/1987-06-12) — Ventura County Fairgrounds, Ventura, CA
 - [June 21, 1987](https://dialadead.com/show/1987-06-21) — Greek Theatre - University of California, Berkeley, CA
-- [June 30, 1987](https://dialadead.com/show/1987-06-30) — Kingswood Music Theater, Maple, ON
+- [June 30, 1987](https://dialadead.com/show/1987-06-30) — Kingswood Music Theater, Maple, Ontario, Canada
 - [July 6, 1987](https://dialadead.com/show/1987-07-06) — Civic Arena, Pittsburgh, PA
 - [August 13, 1987](https://dialadead.com/show/1987-08-13) — Red Rocks Amphitheatre, Morrison, CO
 - [August 16, 1987](https://dialadead.com/show/1987-08-16) — Town Park, Telluride, CO
@@ -115,21 +120,20 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 24, 1988](https://dialadead.com/show/1988-04-24) — Irvine Meadows, Irvine, CA
 - [May 1, 1988](https://dialadead.com/show/1988-05-01) — Frost Amphitheatre, Palo Alto, CA
 - [June 17, 1988](https://dialadead.com/show/1988-06-17) — Metropolitan Sports Center, Bloomington, MN
-- [June 30, 1988](https://dialadead.com/show/1988-06-30) — Rochester Silver Stadium, Rochester , NY
+- [June 30, 1988](https://dialadead.com/show/1988-06-30) — Rochester Silver Stadium, Rochester, NY
 - [July 16, 1988](https://dialadead.com/show/1988-07-16) — Greek Theatre, U. Of California, Berkeley, CA
-- [September 19, 1988](https://dialadead.com/show/1988-09-19) — Madison Square Garden, NYC, NY
+- [September 19, 1988](https://dialadead.com/show/1988-09-19) — Madison Square Garden, New York, NY
 
-### 1989 · 5 nights
+### 1989 · 4 nights
 
 - [April 5, 1989](https://dialadead.com/show/1989-04-05) — Crisler Arena - University of Michigan, Ann Arbor, MI
 - [April 17, 1989](https://dialadead.com/show/1989-04-17) — Metropolitan Sports Center, Minneapolis, MN
 - [July 12, 1989](https://dialadead.com/show/1989-07-12) — Robert F. Kennedy Stadium, Washington, DC
-- [August 20, 1989](https://dialadead.com/show/1989-08-20) — Uptown Theater, Chicago, IL
-- [October 15, 1989](https://dialadead.com/show/1989-10-15) — Brendan Byrne Arena, East Rutherford , NJ
+- [October 15, 1989](https://dialadead.com/show/1989-10-15) — Brendan Byrne Arena, East Rutherford, NJ
 
 ### 1990 · 3 nights
 
-- [March 21, 1990](https://dialadead.com/show/1990-03-21) — Copps Coliseum, Hamilton, Ontario
+- [March 21, 1990](https://dialadead.com/show/1990-03-21) — Copps Coliseum, Hamilton, Ontario, Canada
 - [June 23, 1990](https://dialadead.com/show/1990-06-23) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [July 22, 1990](https://dialadead.com/show/1990-07-22) — World Music Theater, Tinley Park, IL
 

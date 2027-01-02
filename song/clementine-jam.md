@@ -16,11 +16,6 @@ The Grateful Dead played Clementine Jam on 2 nights that survive on tape, from S
 
 1968: 2
 
-## LONGEST VERSIONS ON TAPE
-
-- 15:33[October 8, 1968](https://dialadead.com/show/1968-10-08) — The Matrix, San Francisco, CA
-- 5:24[September 21, 1968](https://dialadead.com/show/1968-09-21) — Pacific High Recording, San Mateo, CA
-
 ## EVERY NIGHT (2)
 
 ### 1968 · 2 nights

@@ -34,11 +34,11 @@ Story from [“Built to Last (Grateful Dead song)” on Wikipedia](https://en.wi
 
 ## LONGEST VERSIONS ON TAPE
 
-- 8:46[April 6, 1989](https://dialadead.com/show/1989-04-06) — Crisler Arena, Ann Arbor, MI
 - 7:16[October 19, 1989](https://dialadead.com/show/1989-10-19) — The Spectrum, Philadelphia, PA
 - 6:35[August 18, 1989](https://dialadead.com/show/1989-08-18) — Greek Theatre, U. Of California, Berkeley, CA
 - 6:32[March 27, 1989](https://dialadead.com/show/1989-03-27) — The Omni, Atlanta, GA
 - 6:26[October 1, 1989](https://dialadead.com/show/1989-10-01) — Shoreline Amphitheatre, Mountain View, CA
+- 6:20[October 20, 1988](https://dialadead.com/show/1988-10-20) — The Summit, Houston, TX
 
 ## WHAT CAME NEXT
 
@@ -52,7 +52,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1988 · 2 nights
 
-- [June 1, 1988](https://dialadead.com/show/1988-06-01)
+- [June 1, 1988](https://dialadead.com/show/1988-06-01) — Demo tape, spring 1988
 - [October 20, 1988](https://dialadead.com/show/1988-10-20) — The Summit, Houston, TX
 
 ### 1989 · 16 nights

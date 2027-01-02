@@ -2,9 +2,9 @@
 
 # Tomorrow Is Forever
 
-The Grateful Dead played Tomorrow Is Forever on 7 nights that survive on tape, from September 26, 1972 to October 19, 1974.
+The Grateful Dead played Tomorrow Is Forever on 9 nights that survive on tape, from September 26, 1972 to October 19, 1974.
 
-**7** nights on tape
+**9** nights on tape
 
 **[Sep 26, 1972](https://dialadead.com/show/1972-09-26)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Tomorrow Is Forever on 7 nights that survive on tape, f
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1972: 6, 1974: 1
+1972: 8, 1974: 1
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -22,16 +22,18 @@ The Grateful Dead played Tomorrow Is Forever on 7 nights that survive on tape, f
 - 6:04[December 11, 1972](https://dialadead.com/show/1972-12-11) — Winterland Ballroom, San Francisco, CA
 - 6:00[October 19, 1974](https://dialadead.com/show/1974-10-19) — Winterland Arena, San Francisco, CA
 - 5:54[October 23, 1972](https://dialadead.com/show/1972-10-23) — Performing Arts Center, Milwaukee, WI
-- 5:35[October 30, 1972](https://dialadead.com/show/1972-10-30) — Ford Auditorium, Detroit, MI
+- 5:43[November 13, 1972](https://dialadead.com/show/1972-11-13) — Soldiers and Sailors Memorial Hall, Kansas City, KS
 
-## EVERY NIGHT (7)
+## EVERY NIGHT (9)
 
-### 1972 · 6 nights
+### 1972 · 8 nights
 
 - [September 26, 1972](https://dialadead.com/show/1972-09-26) — Stanley Theatre, Jersey City, NJ
 - [October 2, 1972](https://dialadead.com/show/1972-10-02) — Springfield Civic Center, Springfield, MA
 - [October 23, 1972](https://dialadead.com/show/1972-10-23) — Performing Arts Center, Milwaukee, WI
+- [October 27, 1972](https://dialadead.com/show/1972-10-27) — Veterans' Memorial Hall, Columbus, OH
 - [October 30, 1972](https://dialadead.com/show/1972-10-30) — Ford Auditorium, Detroit, MI
+- [November 13, 1972](https://dialadead.com/show/1972-11-13) — Soldiers and Sailors Memorial Hall, Kansas City, KS
 - [November 19, 1972](https://dialadead.com/show/1972-11-19) — Hofheinz Pavilion, Houston, TX
 - [December 11, 1972](https://dialadead.com/show/1972-12-11) — Winterland Ballroom, San Francisco, CA
 

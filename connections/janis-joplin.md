@@ -6,7 +6,7 @@ Janis Lyn Joplin (January 19, 1943 – October 4, 1970) was an American singer, 
 
 ## NIGHTS IN THIS STORY
 
-- [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York City, NY
+- [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York, NY
 
 ## WHERE THE DEAD COME IN
 

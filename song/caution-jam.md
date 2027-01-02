@@ -2,9 +2,9 @@
 
 # Caution Jam
 
-The Grateful Dead played Caution Jam on 12 nights that survive on tape, from August 23, 1968 to May 6, 1981. The most on tape from one year is 4, in 1969. The longest gap between tapes is 4.6 years, from February 28, 1970 to September 18, 1974.
+The Grateful Dead played Caution Jam on 11 nights that survive on tape, from August 23, 1968 to May 6, 1981. The most on tape from one year is 4, in 1969. The longest gap between tapes is 4.6 years, from February 28, 1970 to September 18, 1974.
 
-**12** nights on tape
+**11** nights on tape
 
 **[Aug 23, 1968](https://dialadead.com/show/1968-08-23)** first on tape
 
@@ -14,17 +14,17 @@ The Grateful Dead played Caution Jam on 12 nights that survive on tape, from Aug
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1968: 1, 1969: 4, 1970: 2, 1974: 2, 1978: 1, 1980: 1, 1981: 1
+1968: 1, 1969: 4, 1970: 1, 1974: 2, 1978: 1, 1980: 1, 1981: 1
 
 ## LONGEST VERSIONS ON TAPE
 
+- 23:45[March 2, 1969](https://dialadead.com/show/1969-03-02) — Fillmore West, San Francisco, CA
 - 11:28[August 23, 1968](https://dialadead.com/show/1968-08-23) — Shrine Auditorium, Los Angeles, CA
 - 9:53[September 18, 1974](https://dialadead.com/show/1974-09-18) — Parc des Expositions, Dijon, France
 - 9:28[May 12, 1980](https://dialadead.com/show/1980-05-12) — Boston Garden, Boston, MA
 - 7:45[April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
-- 7:01[May 6, 1981](https://dialadead.com/show/1981-05-06) — Nassau Coliseum, Uniondale, NY
 
-## EVERY NIGHT (12)
+## EVERY NIGHT (11)
 
 ### 1968 · 1 night
 
@@ -37,9 +37,8 @@ The Grateful Dead played Caution Jam on 12 nights that survive on tape, from Aug
 - [April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
 - [December 30, 1969](https://dialadead.com/show/1969-12-30) — Boston Tea Party, Boston, MA
 
-### 1970 · 2 nights
+### 1970 · 1 night
 
-- [February 5, 1970](https://dialadead.com/show/1970-02-05) — Fillmore West, San Francisco, CA
 - [February 28, 1970](https://dialadead.com/show/1970-02-28) — Family Dog at the Great Highway, San Francisco, CA
 
 ### 1974 · 2 nights

@@ -79,6 +79,11 @@ https://:branch.gratefuldead.pages.dev/*
   Cache-Control: public, max-age=300, s-maxage=3600
 /hey
   Cache-Control: public, max-age=300, s-maxage=3600
+/orb.js
+  Cache-Control: public, max-age=31536000, immutable
+/orbs.json
+  Cache-Control: public, max-age=300, s-maxage=3600
+  Access-Control-Allow-Origin: *
 /remembers
   Cache-Control: public, max-age=300, s-maxage=3600
 /remembers.json

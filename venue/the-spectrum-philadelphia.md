@@ -4,7 +4,7 @@
 
 Philadelphia, PA
 
-**53** nights on tape
+**52** nights on tape
 
 **[1972](https://dialadead.com/show/1972-09-21)** first on tape
 
@@ -32,14 +32,14 @@ A scheduled concert with Leonard Cohen on October 22 was moved to the [Tower The
 
 - [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 20
 - [Truckin'](https://dialadead.com/song/truckin) 17
-- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 17
-- [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 14
-- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 14
-- [Jack Straw](https://dialadead.com/song/jack-straw) 13
-- [The Other One](https://dialadead.com/song/the-other-one) 12
-- [Candyman](https://dialadead.com/song/candyman) 12
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 16
+- [El Paso](https://dialadead.com/song/el-paso) 14
+- [Jack Straw](https://dialadead.com/song/jack-straw) 14
+- [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 13
+- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 13
+- [Promised Land](https://dialadead.com/song/promised-land) 13
 
-## EVERY NIGHT (53)
+## EVERY NIGHT (52)
 
 ### 1972 · 1 night
 
@@ -114,9 +114,8 @@ A scheduled concert with Leonard Cohen on October 22 was moved to the [Tower The
 - [September 11, 1988](https://dialadead.com/show/1988-09-11)
 - [September 12, 1988](https://dialadead.com/show/1988-09-12)
 
-### 1989 · 4 nights
+### 1989 · 3 nights
 
-- [September 9, 1989](https://dialadead.com/show/1989-09-09)
 - [October 18, 1989](https://dialadead.com/show/1989-10-18)
 - [October 19, 1989](https://dialadead.com/show/1989-10-19)
 - [October 20, 1989](https://dialadead.com/show/1989-10-20)

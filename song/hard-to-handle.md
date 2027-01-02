@@ -2,9 +2,9 @@
 
 # Hard to Handle
 
-The Grateful Dead played Hard to Handle on 104 nights that survive on tape, from March 15, 1969 to December 31, 1982. The most on tape from one year is 36, in 1970. The longest gap between tapes is 11.3 years, from August 26, 1971 to December 30, 1982.
+The Grateful Dead played Hard to Handle on 110 nights that survive on tape, from March 15, 1969 to December 31, 1982. The most on tape from one year is 38, in 1970. The longest gap between tapes is 11.3 years, from August 26, 1971 to December 30, 1982.
 
-**104** nights on tape
+**110** nights on tape
 
 **[Mar 15, 1969](https://dialadead.com/show/1969-03-15)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Hard to Handle on 104 nights that survive on tape, from
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1969: 33, 1970: 36, 1971: 33, 1982: 2
+1969: 35, 1970: 38, 1971: 35, 1982: 2
 
 ## THE STORY
 
@@ -30,33 +30,34 @@ Story from [“Hard to Handle (song)” on Wikipedia](https://en.wikipedia.org/w
 
 ## LONGEST VERSIONS ON TAPE
 
-- 13:30[February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York , NY
 - 13:08[April 26, 1971](https://dialadead.com/show/1971-04-26) — Fillmore East, New York, NY
 - 12:35[April 25, 1971](https://dialadead.com/show/1971-04-25) — Fillmore East, New York, NY
 - 11:30[April 28, 1971](https://dialadead.com/show/1971-04-28) — Fillmore East, New York, NY
 - 11:23[November 5, 1970](https://dialadead.com/show/1970-11-05) — Capitol Theater, Port Chester, NY
+- 11:09[June 21, 1971](https://dialadead.com/show/1971-06-21) — Chateau d'Herouville, Herouville, France
 
 ## WHAT CAME NEXT
 
-The songs that most often followed Hard to Handle in the same set, out of 119 times in the setlists we have.
+The songs that most often followed Hard to Handle in the same set, out of 120 times in the setlists we have.
 
 - [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 10
 - [Cumberland Blues](https://dialadead.com/song/cumberland-blues) 10
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 7
 - [Mama Tried](https://dialadead.com/song/mama-tried) 7
 - [Casey Jones](https://dialadead.com/song/casey-jones) 7
-- [Cold Rain and Snow](https://dialadead.com/song/cold-rain-and-snow) 6
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (104)
+## EVERY NIGHT (110)
 
-### 1969 · 33 nights
+### 1969 · 35 nights
 
 - [March 15, 1969](https://dialadead.com/show/1969-03-15) — Hilton Hotel, San Francisco, CA
 - [April 5, 1969](https://dialadead.com/show/1969-04-05) — Avalon Ballroom, San Francisco, CA
 - [April 11, 1969](https://dialadead.com/show/1969-04-11) — University Auditorium, U. Arizona, Tucson, AZ
+- [April 15, 1969](https://dialadead.com/show/1969-04-15) — The Music Box, Omaha, NE
 - [April 17, 1969](https://dialadead.com/show/1969-04-17) — Washington University, St. Louis, MO
-- [April 18, 1969](https://dialadead.com/show/1969-04-18) — Purdue University, Layfayette, IN
+- [April 18, 1969](https://dialadead.com/show/1969-04-18) — Purdue University, Lafayette, IN
 - [April 21, 1969](https://dialadead.com/show/1969-04-21) — The Ark, Boston, MA
 - [April 23, 1969](https://dialadead.com/show/1969-04-23) — The Ark, Boston, MA
 - [April 25, 1969](https://dialadead.com/show/1969-04-25) — Electric Theater, Chicago, IL
@@ -67,6 +68,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 31, 1969](https://dialadead.com/show/1969-05-31) — McArthur Court, University of Oregon, Eugene, OR
 - [June 5, 1969](https://dialadead.com/show/1969-06-05) — Fillmore West, San Francisco, CA
 - [June 13, 1969](https://dialadead.com/show/1969-06-13) — Fresno Convention Center, Fresno, CA
+- [June 22, 1969](https://dialadead.com/show/1969-06-22) — Central Park, New York, NY
 - [July 4, 1969](https://dialadead.com/show/1969-07-04) — Electric Theater, Chicago, IL
 - [July 5, 1969](https://dialadead.com/show/1969-07-05) — Electric Theater, Chicago, IL
 - [July 11, 1969](https://dialadead.com/show/1969-07-11) — NY State Pavilion, Flushing Meadow Park, Queens, NY
@@ -86,10 +88,10 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [December 29, 1969](https://dialadead.com/show/1969-12-29) — Boston Tea Party, Boston, MA
 - [December 31, 1969](https://dialadead.com/show/1969-12-31) — Boston Tea Party, Boston, MA
 
-### 1970 · 36 nights
+### 1970 · 38 nights
 
-- [January 2, 1970](https://dialadead.com/show/1970-01-02) — Fillmore East (Early and Late Shows), New York City, NY
-- [January 3, 1970](https://dialadead.com/show/1970-01-03) — Fillmore East, New York City, NY
+- [January 2, 1970](https://dialadead.com/show/1970-01-02) — Fillmore East (Early and Late Shows), New York, NY
+- [January 3, 1970](https://dialadead.com/show/1970-01-03) — Fillmore East, New York, NY
 - [January 10, 1970](https://dialadead.com/show/1970-01-10) — Golden Hall, San Diego, CA
 - [January 16, 1970](https://dialadead.com/show/1970-01-16) — Springer's Inn Portland, Portland, OR
 - [January 17, 1970](https://dialadead.com/show/1970-01-17) — Oregon State University, Corvallis, OR
@@ -98,9 +100,9 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [January 31, 1970](https://dialadead.com/show/1970-01-31) — The Warehouse, New Orleans, LA
 - [February 4, 1970](https://dialadead.com/show/1970-02-04) — Family Dog at the Great Highway, San Francisco, CA
 - [February 6, 1970](https://dialadead.com/show/1970-02-06) — Fillmore West, San Francisco, CA
-- [February 12, 1970](https://dialadead.com/show/1970-02-12) — Ungano's Night Club, New York City, NY
-- [February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York , NY
-- [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York , NY
+- [February 12, 1970](https://dialadead.com/show/1970-02-12) — Ungano's Night Club, New York, NY
+- [February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
+- [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York, NY
 - [February 27, 1970](https://dialadead.com/show/1970-02-27) — Family Dog at the Great Highway, San Francisco, CA
 - [March 1, 1970](https://dialadead.com/show/1970-03-01) — Family Dog at the Great Highway, San Francisco, CA
 - [March 8, 1970](https://dialadead.com/show/1970-03-08) — Star Theatre, Phoenix, AZ
@@ -110,23 +112,26 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 1, 1970](https://dialadead.com/show/1970-05-01) — Alfred College, Alfred, NY
 - [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East (Late Show), New York, NY
 - [May 16, 1970](https://dialadead.com/show/1970-05-16) — Temple University, Philadelphia, PA
-- [May 24, 1970](https://dialadead.com/show/1970-05-24) — Newcastle-Under-Lyme, Newcastle, EN
+- [May 24, 1970](https://dialadead.com/show/1970-05-24) — Newcastle-Under-Lyme, Newcastle-under-Lyme, England
+- [June 4, 1970](https://dialadead.com/show/1970-06-04) — Fillmore West, San Francisco, CA
 - [June 5, 1970](https://dialadead.com/show/1970-06-05) — Fillmore West, San Francisco, CA
 - [July 1, 1970](https://dialadead.com/show/1970-07-01) — Winnipeg Fairgrounds, Winnipeg, Manitoba, Canada
 - [October 10, 1970](https://dialadead.com/show/1970-10-10) — Colden Auditorium, Queens College, Queens, NY
 - [October 17, 1970](https://dialadead.com/show/1970-10-17) — Cleveland Music Hall, Cleveland, OH
-- [October 23, 1970](https://dialadead.com/show/1970-10-23) — McDonough Arena - Georgetown University, Washington, D.C.
+- [October 23, 1970](https://dialadead.com/show/1970-10-23) — McDonough Arena - Georgetown University, Washington, DC
 - [October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, S.U.N.Y., Stony Brook, NY
 - [November 5, 1970](https://dialadead.com/show/1970-11-05) — Capitol Theater, Port Chester, NY
 - [November 11, 1970](https://dialadead.com/show/1970-11-11) — 46th Street Rock Palace, Brooklyn, NY
-- [November 16, 1970](https://dialadead.com/show/1970-11-16) — Fillmore East, NYC, NY
+- [November 14, 1970](https://dialadead.com/show/1970-11-14) — 46th Street Rock Palace, Brooklyn, NY
+- [November 16, 1970](https://dialadead.com/show/1970-11-16) — Fillmore East, New York, NY
 - [November 23, 1970](https://dialadead.com/show/1970-11-23) — Anderson Theatre, New York, NY
 - [December 12, 1970](https://dialadead.com/show/1970-12-12) — Santa Rosa Fairgrounds, Santa Rosa, CA
 - [December 17, 1970](https://dialadead.com/show/1970-12-17) — The Matrix, San Francisco, CA
 - [December 27, 1970](https://dialadead.com/show/1970-12-27) — Legion Stadium, El Monte, CA
 
-### 1971 · 33 nights
+### 1971 · 35 nights
 
+- [January 21, 1971](https://dialadead.com/show/1971-01-21) — Freeborn Hall, University of California, Davis, CA
 - [January 22, 1971](https://dialadead.com/show/1971-01-22) — Lane Community College, Eugene, OR
 - [January 24, 1971](https://dialadead.com/show/1971-01-24) — Seattle Center Arena, Seattle, WA
 - [February 18, 1971](https://dialadead.com/show/1971-02-18) — Capitol Theater, Port Chester, NY
@@ -152,7 +157,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 26, 1971](https://dialadead.com/show/1971-04-26) — Fillmore East, New York, NY
 - [April 27, 1971](https://dialadead.com/show/1971-04-27) — Fillmore East, New York, NY
 - [April 28, 1971](https://dialadead.com/show/1971-04-28) — Fillmore East, New York, NY
-- [April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York City, NY
+- [April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York, NY
+- [May 29, 1971](https://dialadead.com/show/1971-05-29) — Winterland Arena, San Francisco, CA
 - [June 21, 1971](https://dialadead.com/show/1971-06-21) — Chateau d'Herouville, Herouville, France
 - [July 2, 1971](https://dialadead.com/show/1971-07-02) — Fillmore West, San Francisco, CA
 - [July 31, 1971](https://dialadead.com/show/1971-07-31) — Yale Bowl, Yale University, New Haven, CT

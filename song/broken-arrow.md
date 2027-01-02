@@ -2,9 +2,9 @@
 
 # Broken Arrow
 
-The Grateful Dead played Broken Arrow on 33 nights that survive on tape, from February 23, 1993 to July 2, 1995. The most on tape from one year is 21, in 1993.
+The Grateful Dead played Broken Arrow on 35 nights that survive on tape, from February 23, 1993 to July 2, 1995. The most on tape from one year is 21, in 1993.
 
-**33** nights on tape
+**35** nights on tape
 
 **[Feb 23, 1993](https://dialadead.com/show/1993-02-23)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Broken Arrow on 33 nights that survive on tape, from Fe
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1993: 21, 1994: 8, 1995: 4
+1993: 21, 1994: 9, 1995: 5
 
 ## THE STORY
 
@@ -26,11 +26,11 @@ Story from [“Broken Arrow (Robbie Robertson song)” on Wikipedia](https://en.
 
 ## LONGEST VERSIONS ON TAPE
 
+- 7:21[April 6, 1994](https://dialadead.com/show/1994-04-06) — Miami Arena, Miami, FL
 - 7:13[October 2, 1994](https://dialadead.com/show/1994-10-02) — Boston Garden, Boston, MA
 - 7:01[March 9, 1993](https://dialadead.com/show/1993-03-09) — Rosemont Horizon, Rosemont, IL
 - 6:46[February 21, 1995](https://dialadead.com/show/1995-02-21) — Delta Center, Salt Lake City, UT
 - 6:40[May 26, 1993](https://dialadead.com/show/1993-05-26) — Cal Expo, Sacramento, CA
-- 6:40[December 19, 1994](https://dialadead.com/show/1994-12-19) — Sports Arena, Los Angeles, CA
 
 ## WHAT CAME NEXT
 
@@ -42,13 +42,13 @@ The songs that most often followed Broken Arrow in the same set, out of 35 times
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (33)
+## EVERY NIGHT (35)
 
 ### 1993 · 21 nights
 
 - [February 23, 1993](https://dialadead.com/show/1993-02-23) — Oakland-Alameda County Coliseum, Oakland, CA
 - [March 9, 1993](https://dialadead.com/show/1993-03-09) — Rosemont Horizon, Rosemont, IL
-- [March 18, 1993](https://dialadead.com/show/1993-03-18) — Capital Centre, Landover , MD
+- [March 18, 1993](https://dialadead.com/show/1993-03-18) — Capital Centre, Landover, MD
 - [March 21, 1993](https://dialadead.com/show/1993-03-21) — The Omni, Atlanta, GA
 - [March 27, 1993](https://dialadead.com/show/1993-03-27) — Knickerbocker Arena, Albany, NY
 - [April 4, 1993](https://dialadead.com/show/1993-04-04) — Nassau Coliseum, Uniondale, NY
@@ -57,7 +57,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 26, 1993](https://dialadead.com/show/1993-05-26) — Cal Expo, Sacramento, CA
 - [June 6, 1993](https://dialadead.com/show/1993-06-06) — Giants Stadium, East Rutherford, NJ
 - [June 13, 1993](https://dialadead.com/show/1993-06-13) — Rich Stadium, Orchard Park, NY
-- [June 19, 1993](https://dialadead.com/show/1993-06-19) — Soldier Field, Chicago, Il
+- [June 19, 1993](https://dialadead.com/show/1993-06-19) — Soldier Field, Chicago, IL
 - [June 23, 1993](https://dialadead.com/show/1993-06-23) — Deer Creek Music Center, Noblesville, IN
 - [August 22, 1993](https://dialadead.com/show/1993-08-22) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [August 27, 1993](https://dialadead.com/show/1993-08-27) — Shoreline Amphitheatre, Mountain View, CA
@@ -68,10 +68,11 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [December 13, 1993](https://dialadead.com/show/1993-12-13) — San Diego International Sports Arena, San Diego, CA
 - [December 17, 1993](https://dialadead.com/show/1993-12-17) — Oakland Coliseum Arena, Oakland, CA
 
-### 1994 · 8 nights
+### 1994 · 9 nights
 
 - [February 26, 1994](https://dialadead.com/show/1994-02-26) — Oakland-Alameda County Coliseum, Oakland, CA
 - [March 5, 1994](https://dialadead.com/show/1994-03-05) — Desert Sky Pavilion, Phoenix, AZ
+- [April 6, 1994](https://dialadead.com/show/1994-04-06) — Miami Arena, Miami, FL
 - [June 24, 1994](https://dialadead.com/show/1994-06-24) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - [July 19, 1994](https://dialadead.com/show/1994-07-19) — Deer Creek Music Center, Noblesville, IN
 - [October 2, 1994](https://dialadead.com/show/1994-10-02) — Boston Garden, Boston, MA
@@ -79,11 +80,12 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [December 9, 1994](https://dialadead.com/show/1994-12-09) — Oakland-Alameda County Coliseum, Oakland, CA
 - [December 19, 1994](https://dialadead.com/show/1994-12-19) — Sports Arena, Los Angeles, CA
 
-### 1995 · 4 nights
+### 1995 · 5 nights
 
 - [February 21, 1995](https://dialadead.com/show/1995-02-21) — Delta Center, Salt Lake City, UT
 - [March 30, 1995](https://dialadead.com/show/1995-03-30) — The Omni, Atlanta, GA
 - [June 3, 1995](https://dialadead.com/show/1995-06-03) — Shoreline Amphitheatre, Mountain View, CA
+- [June 21, 1995](https://dialadead.com/show/1995-06-21) — Knickerbocker Arena, Albany, NY
 - [July 2, 1995](https://dialadead.com/show/1995-07-02) — Deer Creek Music Center, Noblesville, IN
 
 ## CONNECTED

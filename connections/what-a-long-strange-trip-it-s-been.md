@@ -7,9 +7,9 @@ What a Long Strange Trip It's Been is the second compilation album by American r
 ## HEAR THE NIGHTS IT NAMES
 
 - [February 27, 1969](https://dialadead.com/show/1969-02-27) — Fillmore West, San Francisco, CA
-- [February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York , NY
+- [February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
 - [April 6, 1971](https://dialadead.com/show/1971-04-06) — Manhattan Center, New York, NY
-- [April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York City, NY
+- [April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York, NY
 - [April 8, 1972](https://dialadead.com/show/1972-04-08) — Wembley Empire Pool, London, England
 - [April 14, 1972](https://dialadead.com/show/1972-04-14) — Tivoli Theater, Copenhagen, Denmark
 - [May 3, 1972](https://dialadead.com/show/1972-05-03) — Olympia Theater, Paris, France

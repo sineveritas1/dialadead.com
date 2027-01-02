@@ -17,9 +17,9 @@ San Francisco, CA
 - [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 3
 - [Dark Star Jam](https://dialadead.com/song/dark-star-jam) 3
 - [The Eleven Jam](https://dialadead.com/song/the-eleven-jam) 3
+- [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 2
+- [It's a Sin](https://dialadead.com/song/its-a-sin) 2
 - [Viola Lee Blues](https://dialadead.com/song/viola-lee-blues) 2
-- [Dancing in the Street](https://dialadead.com/song/dancing-in-the-street) 2
-- [Lindy](https://dialadead.com/song/lindy) 2
 
 ## EVERY NIGHT (8)
 

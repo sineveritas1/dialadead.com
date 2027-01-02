@@ -2,19 +2,19 @@
 
 # It's a Man's Man's Man's World
 
-The Grateful Dead played It's a Man's Man's Man's World on 9 nights that survive on tape, from April 9, 1970 to August 18, 1970.
+The Grateful Dead played It's a Man's Man's Man's World on 11 nights that survive on tape, from April 9, 1970 to September 18, 1970. The most on tape from one year is 11, in 1970.
 
-**9** nights on tape
+**11** nights on tape
 
 **[Apr 9, 1970](https://dialadead.com/show/1970-04-09)** first on tape
 
-**[Aug 18, 1970](https://dialadead.com/show/1970-08-18)** last on tape
+**[Sep 18, 1970](https://dialadead.com/show/1970-09-18)** last on tape
 
 [▶ PLAY EVERY VERSION](https://dialadead.com/?song=It%27s+a+Man%27s+Man%27s+Man%27s+World)
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1970: 9
+1970: 11
 
 ## THE STORY
 
@@ -32,23 +32,25 @@ Story from [“It's a Man's Man's Man's World” on Wikipedia](https://en.wikipe
 
 - 12:52[June 5, 1970](https://dialadead.com/show/1970-06-05) — Fillmore West, San Francisco, CA
 - 12:34[August 18, 1970](https://dialadead.com/show/1970-08-18) — Fillmore West, San Francisco, CA
+- 10:00[September 18, 1970](https://dialadead.com/show/1970-09-18) — Fillmore East, New York, NY
+- 9:53[June 4, 1970](https://dialadead.com/show/1970-06-04) — Fillmore West, San Francisco, CA
 - 9:26[May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
-- 8:13[June 7, 1970](https://dialadead.com/show/1970-06-07) — Fillmore West, San Francisco, CA
-- 8:10[April 9, 1970](https://dialadead.com/show/1970-04-09) — Fillmore West, San Francisco, CA
 
-## EVERY NIGHT (9)
+## EVERY NIGHT (11)
 
-### 1970 · 9 nights
+### 1970 · 11 nights
 
 - [April 9, 1970](https://dialadead.com/show/1970-04-09) — Fillmore West, San Francisco, CA
 - [April 12, 1970](https://dialadead.com/show/1970-04-12) — Fillmore West, San Francisco, CA
 - [April 15, 1970](https://dialadead.com/show/1970-04-15) — Winterland Arena, San Francisco, CA
 - [April 24, 1970](https://dialadead.com/show/1970-04-24) — Mammoth Gardens, Denver, CO
 - [May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
+- [June 4, 1970](https://dialadead.com/show/1970-06-04) — Fillmore West, San Francisco, CA
 - [June 5, 1970](https://dialadead.com/show/1970-06-05) — Fillmore West, San Francisco, CA
 - [June 7, 1970](https://dialadead.com/show/1970-06-07) — Fillmore West, San Francisco, CA
-- [July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York City, NY
+- [July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York, NY
 - [August 18, 1970](https://dialadead.com/show/1970-08-18) — Fillmore West, San Francisco, CA
+- [September 18, 1970](https://dialadead.com/show/1970-09-18) — Fillmore East, New York, NY
 
 ## CONNECTED
 

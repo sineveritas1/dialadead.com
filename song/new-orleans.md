@@ -2,35 +2,37 @@
 
 # New Orleans
 
-The Grateful Dead played New Orleans on 3 nights that survive on tape, from August 29, 1969 to November 8, 1970.
+The Grateful Dead played New Orleans on 4 nights that survive on tape, from August 29, 1969 to November 14, 1970.
 
-**3** nights on tape
+**4** nights on tape
 
 **[Aug 29, 1969](https://dialadead.com/show/1969-08-29)** first on tape
 
-**[Nov 8, 1970](https://dialadead.com/show/1970-11-08)** last on tape
+**[Nov 14, 1970](https://dialadead.com/show/1970-11-14)** last on tape
 
 [▶ PLAY EVERY VERSION](https://dialadead.com/?song=New+Orleans)
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1969: 1, 1970: 2
+1969: 1, 1970: 3
 
 ## LONGEST VERSIONS ON TAPE
 
 - 4:36[November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theater, Port Chester, NY
+- 4:28[November 14, 1970](https://dialadead.com/show/1970-11-14) — 46th Street Rock Palace, Brooklyn, NY
 - 3:31[August 29, 1969](https://dialadead.com/show/1969-08-29) — Family Dog at the Great Highway, San Francisco, CA
 
-## EVERY NIGHT (3)
+## EVERY NIGHT (4)
 
 ### 1969 · 1 night
 
 - [August 29, 1969](https://dialadead.com/show/1969-08-29) — Family Dog at the Great Highway, San Francisco, CA
 
-### 1970 · 2 nights
+### 1970 · 3 nights
 
 - [June 6, 1970](https://dialadead.com/show/1970-06-06) — Fillmore West, San Francisco, CA
 - [November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theater, Port Chester, NY
+- [November 14, 1970](https://dialadead.com/show/1970-11-14) — 46th Street Rock Palace, Brooklyn, NY
 
 ## READ MORE ELSEWHERE
 

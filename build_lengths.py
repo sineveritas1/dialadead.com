@@ -12,9 +12,10 @@ stands out is compared with other recordings of the same night, and dropped if t
 Output: {"Dark Star": [["1972-08-27", 1889], ...]}, up to 10 per song, longest first.
 """
 import json, os, statistics, sys, threading
-from collections import defaultdict
+from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 import build_songs as B
+from show_fixes import concert
 
 CACHE, OTHERS, OUT, KEEP, MAX = '.tracks_cache.json', '.tracks_cache.json.others', 'longest.json', 10, 60 * 60
 B.UA = 'song-length-index/1.0 (4 workers, rate-limited)'
@@ -58,7 +59,7 @@ NOT_SONGS = {'Drums', 'Space', 'Drumz', 'Drums/Space', 'Announcements', 'Stage B
 
 # Real, though the other tapes split them around the drums, are cut, or leave them out.
 REAL = {('Dark Star', '1972-05-11'), ('The Other One', '1972-09-17'), ('The Other One', '1972-09-03'),
-        ('Turn On Your Love Light', '1970-01-23'), ('In the Midnight Hour', '1967-09-03')}
+        ('Caution Jam', '1969-03-02'), ('Turn On Your Love Light', '1970-01-23'), ('In the Midnight Hour', '1967-09-03')}
 
 def lengths(c):
     """song -> {key: longest single-song track, in seconds}"""
@@ -72,6 +73,15 @@ def lengths(c):
             if '>' in n or not k or B.not_theirs(k, d[:10]) or not 60 < s < MAX or k in NOT_SONGS: continue
             best[k][d] = max(s, best[k].get(d, 0))
     return best
+
+def totals(c):
+    """song -> {key: seconds of every track of it added up}: some tapes split one version into parts."""
+    known = {B._norm(k): k for k in json.load(open('songs.json'))['s']}; out = defaultdict(Counter)
+    for d, (_, rows) in c.items():
+        for p in {(t, s) for t, s in rows}:
+            k = known.get(B._norm(B.clean_name(p[0].rstrip(' >-*'))))
+            if k: out[k][d] += p[1] or 0
+    return out
 
 def suspects(best):
     """(song, date) that could reach the list and stands out from the song's usual length."""
@@ -94,12 +104,12 @@ def other_tapes(dates, shows, n=3):
     return {f"{d}/{i['identifier']}": {'id': i['identifier']} for d, v in by.items() for i in pick(v)}
 
 def write(c, others):
-    best = lengths(c); sus = suspects(best); oth = lengths(others); dropped = []
+    best = lengths(c); sus = suspects(best); oth = totals(others); dropped = []
     for k, d in sorted(sus - REAL):
         s = best[k][d]; seen = [x for q, x in oth.get(k, {}).items() if q.startswith(d)]
-        # Another tape has it much shorter. With none to ask, drop only a wild outlier.
+        # Most other tapes have it much shorter (one may be a copy with the same mistake). With none to ask, drop only a wild outlier.
         rest = sorted((x for q, x in best[k].items() if q != d), reverse=True)
-        if (seen and max(seen) < .85 * s) or (not seen and rest and s > 1.3 * rest[0]):
+        if (seen and statistics.median(seen) < .85 * s) or (not seen and rest and s > 1.3 * rest[0]):
             dropped.append((k, d, s, max(seen, default=0)))
     for k, d, _, _ in dropped: del best[k][d]
     out = {k: [list(x) for x in sorted(v.items(), key=lambda x: (-x[1], x[0]))[:KEEP]] for k, v in sorted(best.items()) if v}
@@ -110,7 +120,7 @@ def write(c, others):
 
 if __name__ == '__main__':
     S = json.load(open('shows.json')); off = '--offline' in sys.argv
-    C = {d: v for d, v in (load(CACHE) if off else fetch(S)).items() if d in S}
+    C = {d: v for d, v in (load(CACHE) if off else fetch(S)).items() if d in S and concert(d, S[d])}
     if off: O = load(OTHERS)
     else: O = fetch(other_tapes({d for _, d in suspects(lengths(C))}, S), OTHERS)
     write(C, O)

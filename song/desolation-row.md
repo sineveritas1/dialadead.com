@@ -2,9 +2,9 @@
 
 # Desolation Row
 
-The Grateful Dead played Desolation Row on 55 nights that survive on tape, from March 25, 1986 to July 2, 1995. The most on tape from one year is 12, in 1987.
+The Grateful Dead played Desolation Row on 57 nights that survive on tape, from March 25, 1986 to July 2, 1995. The most on tape from one year is 13, in 1987.
 
-**55** nights on tape
+**57** nights on tape
 
 **[Mar 25, 1986](https://dialadead.com/show/1986-03-25)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Desolation Row on 55 nights that survive on tape, from 
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1986: 10, 1987: 12, 1988: 3, 1989: 2, 1990: 7, 1991: 6, 1992: 5, 1993: 6, 1994: 3, 1995: 1
+1986: 10, 1987: 13, 1988: 3, 1989: 3, 1990: 7, 1991: 6, 1992: 5, 1993: 6, 1994: 3, 1995: 1
 
 ## THE STORY
 
@@ -35,7 +35,7 @@ Story from [“Desolation Row” on Wikipedia](https://en.wikipedia.org/wiki/Des
 ## LONGEST VERSIONS ON TAPE
 
 - 13:54[June 15, 1990](https://dialadead.com/show/1990-06-15) — Shoreline Amphitheatre, Mountain View, CA
-- 13:36[July 19, 1990](https://dialadead.com/show/1990-07-19) — Deer Creek Music Center, Noblesville, Indiana
+- 13:36[July 19, 1990](https://dialadead.com/show/1990-07-19) — Deer Creek Music Center, Noblesville, IN
 - 13:23[September 18, 1990](https://dialadead.com/show/1990-09-18) — Madison Square Garden, New York, NY
 - 13:23[May 20, 1992](https://dialadead.com/show/1992-05-20) — Cal Expo Amphitheatre, Sacramento, CA
 - 13:18[September 24, 1991](https://dialadead.com/show/1991-09-24) — Boston Garden, Boston, MA
@@ -52,7 +52,7 @@ The songs that most often followed Desolation Row in the same set, out of 57 tim
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (55)
+## EVERY NIGHT (57)
 
 ### 1986 · 10 nights
 
@@ -67,7 +67,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [December 17, 1986](https://dialadead.com/show/1986-12-17) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
 - [December 31, 1986](https://dialadead.com/show/1986-12-31) — Henry J. Kaiser Convention Center, Oakland, CA
 
-### 1987 · 12 nights
+### 1987 · 13 nights
 
 - [March 26, 1987](https://dialadead.com/show/1987-03-26) — Hartford Civic Center, Hartford, CT
 - [March 31, 1987](https://dialadead.com/show/1987-03-31) — The Spectrum, Philadelphia, PA
@@ -78,6 +78,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 19, 1987](https://dialadead.com/show/1987-06-19) — Greek Theatre - University of California, Berkeley, CA
 - [July 6, 1987](https://dialadead.com/show/1987-07-06) — Civic Arena, Pittsburgh, PA
 - [August 15, 1987](https://dialadead.com/show/1987-08-15) — Town Park, Telluride, CO
+- [September 11, 1987](https://dialadead.com/show/1987-09-11) — Capital Centre, Landover, MD
 - [September 23, 1987](https://dialadead.com/show/1987-09-23) — The Spectrum, Philadelphia, PA
 - [October 4, 1987](https://dialadead.com/show/1987-10-04) — Shoreline Amphitheatre, Mountain View, CA
 - [December 27, 1987](https://dialadead.com/show/1987-12-27) — Oakland-Alameda County Coliseum, Oakland, CA
@@ -86,19 +87,20 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [February 17, 1988](https://dialadead.com/show/1988-02-17) — Henry J. Kaiser Auditorium, Oakland, CA
 - [September 6, 1988](https://dialadead.com/show/1988-09-06) — Capital Centre, Landover, MD
-- [September 15, 1988](https://dialadead.com/show/1988-09-15) — Madison Square Garden, NYC, NY
+- [September 15, 1988](https://dialadead.com/show/1988-09-15) — Madison Square Garden, New York, NY
 
-### 1989 · 2 nights
+### 1989 · 3 nights
 
 - [February 5, 1989](https://dialadead.com/show/1989-02-05) — Henry J Kaiser Convention Center, Oakland, CA
 - [April 9, 1989](https://dialadead.com/show/1989-04-09) — Freedom Hall, Louisville, KY
+- [July 19, 1989](https://dialadead.com/show/1989-07-19) — Alpine Valley Music Theatre, East Troy, WI
 
 ### 1990 · 7 nights
 
 - [March 24, 1990](https://dialadead.com/show/1990-03-24) — Knickerbocker Arena, Albany, NY
 - [June 15, 1990](https://dialadead.com/show/1990-06-15) — Shoreline Amphitheatre, Mountain View, CA
 - [July 6, 1990](https://dialadead.com/show/1990-07-06) — Cardinal Stadium, Louisville, KY
-- [July 19, 1990](https://dialadead.com/show/1990-07-19) — Deer Creek Music Center, Noblesville, Indiana
+- [July 19, 1990](https://dialadead.com/show/1990-07-19) — Deer Creek Music Center, Noblesville, IN
 - [September 18, 1990](https://dialadead.com/show/1990-09-18) — Madison Square Garden, New York, NY
 - [October 22, 1990](https://dialadead.com/show/1990-10-22) — Festhalle, Frankfurt, Germany
 - [December 8, 1990](https://dialadead.com/show/1990-12-08) — Compton Terrace Amphitheatre, Tempe, AZ
@@ -109,7 +111,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 10, 1991](https://dialadead.com/show/1991-05-10) — Shoreline Amphitheatre, Mountain View, CA
 - [June 12, 1991](https://dialadead.com/show/1991-06-12) — Charlotte Coliseum, Charlotte, NC
 - [August 16, 1991](https://dialadead.com/show/1991-08-16) — Shoreline Amphitheatre, Mountain View, CA
-- [September 14, 1991](https://dialadead.com/show/1991-09-14) — Madison Square Garden, NYC, NY
+- [September 14, 1991](https://dialadead.com/show/1991-09-14) — Madison Square Garden, New York, NY
 - [September 24, 1991](https://dialadead.com/show/1991-09-24) — Boston Garden, Boston, MA
 
 ### 1992 · 5 nights
@@ -123,7 +125,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1993 · 6 nights
 
 - [January 26, 1993](https://dialadead.com/show/1993-01-26) — Oakland-Alameda County Coliseum, Oakland, CA
-- [March 17, 1993](https://dialadead.com/show/1993-03-17) — Capital Centre, Landover , MD
+- [March 17, 1993](https://dialadead.com/show/1993-03-17) — Capital Centre, Landover, MD
 - [April 1, 1993](https://dialadead.com/show/1993-04-01) — Nassau Coliseum, Uniondale, NY
 - [June 15, 1993](https://dialadead.com/show/1993-06-15) — Freedom Hall, Louisville, KY
 - [September 12, 1993](https://dialadead.com/show/1993-09-12) — The Spectrum, Philadelphia, PA

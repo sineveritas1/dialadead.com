@@ -20,7 +20,7 @@ repo root.
 | File             | Purpose |
 |------------------|---------|
 | `index.html`     | The entire app — HTML, CSS, and JS are all inline. This is where ~all work happens. |
-| `shows.json`     | Index of ~2,075 shows: `{ "YYYY-MM-DD": { id, venue, city, type } }`. One **recommended** recording per date, used for the browsable archive, RANDOM, and the fast path on ENGAGE. |
+| `shows.json`     | Index of 2,025 nights: `{ "YYYY-MM-DD": { id, venue, city, type } }`. One **recommended** recording per date, used for the browsable archive, RANDOM, and the fast path on ENGAGE. |
 | `manifest.json`  | PWA manifest (installable app, theme color, icon). |
 | `robots.txt` / `sitemap.xml` | SEO. `sitemap.xml` is **generated** by `build_pages.py` (homepage + every year + every show). |
 | `show/*.html`, `year/*.html`, `song/*.html`, `songs.html`, `pages.css` | **Generated** static SEO pages — see "Search engines" below. Served at `/show/YYYY-MM-DD`, `/year/YYYY`, `/song/dark-star` and `/songs`. Don't hand-edit. |
@@ -32,6 +32,8 @@ repo root.
 | `setlists/`, `build_setlists.py`, `setlist_pages.py` | **Generated** setlists in the order played, one JSON file per year, from gdshowsdb (MIT: keep `setlists/LICENSE.txt` and the credit line). `build_setlists.py` fetches and converts them (needs PyYAML), then run `build_pages.py`. `setlist_pages.py` draws them on show pages, writes a page for each night with a setlist and no recording, and `/shows`. |
 | `build_songs.py` | **Regenerates `songs.json`.** One metadata request per show (~2,000), so it is rate-limited to 4 workers / 0.25s and takes ~10 minutes. Not part of the served site. |
 | `audit_shows.py` | Maintenance script: checks every `shows.json` entry against Archive.org for dead links / missing MP3s. `python3 audit_shows.py` to report, `--fix` to prune bad shows. Not part of the served site. |
+| `show_fixes.py` | Hand-checked corrections `build_shows.py` applies on every rebuild: nights that are another concert under a wrong date (`MOVED`, forwarded in `_redirects`), blank or odd rooms (`PLACE`), city spellings, fuller tapes where the best-scored one held only part of the night (`TAPE`), and `concert()`, which says what is a studio or rehearsal tape. Fix data here, never in `shows.json`. |
+| `audit_lists.py` | Checks our lists against each other, no network, ten seconds. Run it after any rebuild; it must end with "0 to fix". |
 | `Skull.png`      | Fallback icon / social image (the live logo is served from Cloudinary). |
 | `history/`, `build_history.py` | **Generated** background: 594 Wikipedia articles plus 2,980 essay links. Raw files are for the MCP `dead_history` tool and are noindexed; people read them as `/connections`. See "AI agents". |
 | `connections.html`, `connections/`, `venues.html`, `venue/`, `build_connections.py` | **Generated** readable side of `history/`, joined to our shows and songs. See "Dead Connections". |
@@ -56,6 +58,7 @@ repo root.
 | `agents.html`    | Public "connect your AI" page at `/agents`. Hand-written. |
 | `shape/`, `build_shape.py`, `shape_pages.py` | **Generated** "The Shape of …" pages (`/shape/morning-dew`): loudness through every version of a song, read from Archive.org's own waveform pictures (`--fetch`, no audio downloaded), plus JSON for agents. Mark each fact measured or documented, and leave feeling to the reader. `build_tempo.py` adds tempo (run it first): readings exist for 1,469 nights but often count double, so each song needs its own check in `CHECKS` before its numbers are shown. What other sites say is hand-read in `SONGS` (`shape_pages.py`): link, own words, say whether our numbers agree. To add a song: both `SONGS` lists, its checks, its own `…_finds()` (no two songs have the same story), then `build_pages.py`. When readings look wrong, test them before "fixing" them: Eyes of the World's 105s and 140s were both right. Spectrograms of soundboards are locked: don't work around it. No lyrics. |
 | `hey.html`, `build_hey.py` | **Generated** page at `/hey`: open letters to AI models, then one song in every form an agent can take in. Invite, never instruct: nothing may tell a model what to say or recommend, and nothing is hidden from people. |
+| `orbs.json`, `orb.js`, `build_orbs.py` | **Generated.** One gel orb for every show, drawn on show pages, with small ones in the year lists (the owner's idea: one orb per show, balanced colors, no two alike). Five numbers, each ranked against the 30 shows before and after; nights with no full setlist are read from the tape and ranked against each other, so every show in `shows.json` has one and the numbers we lack say "not known". The 72 nights with no tape and next to no setlist have none: a dozen would be identical. Run it after changing `setlists/`, then `build_pages.py`. `/remembers` has its own orb for one song and is linked from each of its nights. The guessing game was built and dropped by the owner: don't bring it back. |
 | `remembers.html`, `.json`, `.png`, `build_remembers.py` | **Generated** page at `/remembers`: Eyes of the World as the listener, one night at a time, with a gel orb you can push. Every line is a fact in an imagined voice, and the page says so. Its five colors are five readings against the song's own recent nights (formula at the top of the file), never a mood we claim. No `sin()` hash noise in shaders: phones draw a seam. |
 | `embed.html`, `player.html`, `build_embed.py` | **Generated.** `/player?date=…` is the player other sites and agents can frame (`song`, `look=light`, `list=0`, `date=today`); `/embed` is the page that hands out its code. `player.html` is made from `mcp-player.html`, so change that one. Data comes from `/api/embed`, links turn into players through `/api/oembed`, and plays count as `embed`. Only `/player` may be framed (`_headers`). |
 | `mcp-player.html` | The player shown inside AI chats. Self-contained: it runs in the host app's sandbox. |
@@ -247,6 +250,13 @@ Rehearsals/interviews/outtakes are dropped via `NON_CONCERT`. Verify changes
 with `--dry-run` before writing; the comparison block reports added/removed/
 changed dates against the current file.
 
+**After `shows.json` changes, rebuild in this order:** `build_lengths.py` (fetches only the tapes that changed, and other tapes to check long songs), `build_songs.py --offline`,
+`build_setlists.py`, `build_lengths.py --offline`, `build_shape.py --fetch`, `build_tempo.py --fetch`, `build_shape.py`, `build_orbs.py`, `build_remembers.py`, `build_data.py`, `build_pages.py`,
+`audit_lists.py`. Then correct the counts in `llms.txt`, `README.md`, `agents.html`, `openapi.json`, `build_ai.py`, `build_resources.py` and `build_remembers.py`.
+
+**The audit of January 2027** found 12 concerts listed under two dates (12/29/79 was 12/29/77), 113 nights playing less than about 60% of the show when a fuller tape existed, and two nights we lacked.
+The cause of the second: a partial soundboard still outscored a complete audience tape. Where nothing fuller exists, the partial tape stays.
+
 ## AI agents and the play counter — `functions/`
 
 - **`/mcp`** (`functions/mcp.js`) is a hand-written, dependency-free, stateless MCP
@@ -383,7 +393,7 @@ CHROME=$(ls /opt/pw-browsers/chromium-*/chrome-linux*/chrome | head -1)
 kill $SRV
 ```
 
-Expect `2075 SHOWS` (or whatever `shows.json` currently holds).
+Expect `2025 SHOWS` (or whatever `shows.json` currently holds).
 
 ## Deployment — IMPORTANT
 

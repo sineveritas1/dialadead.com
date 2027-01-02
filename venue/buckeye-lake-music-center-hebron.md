@@ -4,9 +4,9 @@
 
 Hebron, OH
 
-**4** nights on tape
+**5** nights on tape
 
-**[1991](https://dialadead.com/show/1991-06-09)** first on tape
+**[1988](https://dialadead.com/show/1988-06-25)** first on tape
 
 **[1994](https://dialadead.com/show/1994-07-29)** last on tape
 
@@ -20,8 +20,20 @@ Legend Valley (formerly Buckeye Lake Music Center) is an outdoor concert venue a
 
 The [Grateful Dead](https://dialadead.com/connections/grateful-dead) – [June 25, 1988](https://dialadead.com/show/1988-06-25), with [Bruce Hornsby](https://dialadead.com/connections/bruce-hornsby) & The Range; [June 9, 1991](https://dialadead.com/show/1991-06-09), with The Violent Femmes; [July 1, 1992](https://dialadead.com/show/1992-07-01), with The Steve Miller Band; [June 11, 1993](https://dialadead.com/show/1993-06-11), with Sting; and [July 29, 1994](https://dialadead.com/show/1994-07-29), with Traffic
 
-## EVERY NIGHT (4)
+## PLAYED HERE MOST
 
+- [Wharf Rat](https://dialadead.com/song/wharf-rat) 3
+- [Foolish Heart](https://dialadead.com/song/foolish-heart) 3
+- [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 2
+- [The Other One](https://dialadead.com/song/the-other-one) 2
+- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 2
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 2
+- [Deal](https://dialadead.com/song/deal) 2
+- [Promised Land](https://dialadead.com/song/promised-land) 2
+
+## EVERY NIGHT (5)
+
+- [June 25, 1988](https://dialadead.com/show/1988-06-25)
 - [June 9, 1991](https://dialadead.com/show/1991-06-09)
 - [July 1, 1992](https://dialadead.com/show/1992-07-01)
 - [June 11, 1993](https://dialadead.com/show/1993-06-11)

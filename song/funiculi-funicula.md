@@ -52,7 +52,7 @@ The Grateful Dead played Funiculi Funicula on 16 nights that survive on tape, fr
 ### 1987 · 4 nights
 
 - [March 2, 1987](https://dialadead.com/show/1987-03-02) — Henry J. Kaiser Convention Center, Oakland, CA
-- [May 9, 1987](https://dialadead.com/show/1987-05-09) — Laguna Seca Raceway, Monterey , CA
+- [May 9, 1987](https://dialadead.com/show/1987-05-09) — Laguna Seca Raceway, Monterey, CA
 - [July 7, 1987](https://dialadead.com/show/1987-07-07) — Roanoke Civic Center, Roanoke, VA
 - [September 20, 1987](https://dialadead.com/show/1987-09-20) — Madison Square Garden, New York, NY
 

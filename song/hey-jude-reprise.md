@@ -21,7 +21,7 @@ The Grateful Dead played Hey Jude Reprise on 11 nights that survive on tape, fro
 - 2:53[July 3, 1988](https://dialadead.com/show/1988-07-03) — Oxford Plains Speedway, Oxford, ME
 - 2:48[June 26, 1988](https://dialadead.com/show/1988-06-26) — Civic Arena, Pittsburgh, PA
 - 2:30[July 18, 1989](https://dialadead.com/show/1989-07-18) — Alpine Valley Music Theatre, East Troy, WI
-- 2:23[September 22, 1988](https://dialadead.com/show/1988-09-22) — Madison Square Garden, NYC, NY
+- 2:23[September 22, 1988](https://dialadead.com/show/1988-09-22) — Madison Square Garden, New York, NY
 - 2:22[September 16, 1988](https://dialadead.com/show/1988-09-16) — Madison Square Garden, New York, NY
 
 ## WHAT CAME NEXT
@@ -43,7 +43,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 26, 1988](https://dialadead.com/show/1988-06-26) — Civic Arena, Pittsburgh, PA
 - [July 3, 1988](https://dialadead.com/show/1988-07-03) — Oxford Plains Speedway, Oxford, ME
 - [September 16, 1988](https://dialadead.com/show/1988-09-16) — Madison Square Garden, New York, NY
-- [September 22, 1988](https://dialadead.com/show/1988-09-22) — Madison Square Garden, NYC, NY
+- [September 22, 1988](https://dialadead.com/show/1988-09-22) — Madison Square Garden, New York, NY
 
 ### 1989 · 5 nights
 

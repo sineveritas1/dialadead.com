@@ -52,11 +52,11 @@ Story from [“Weather Report Suite” on Wikipedia](https://en.wikipedia.org/wi
 
 ### 1973 · 13 nights
 
-- [August 4, 1973](https://dialadead.com/show/1973-08-04) — Record Plant, Sausalito CA
+- [August 4, 1973](https://dialadead.com/show/1973-08-04) — Record Plant, Sausalito, CA
 - [September 8, 1973](https://dialadead.com/show/1973-09-08) — Nassau Coliseum, Uniondale, NY
 - [September 21, 1973](https://dialadead.com/show/1973-09-21) — The Spectrum, Philadelphia, PA
 - [September 26, 1973](https://dialadead.com/show/1973-09-26) — War Memorial, Buffalo, NY
-- [October 21, 1973](https://dialadead.com/show/1973-10-21) — Omaha Civic Auditorium, Omaha, Nb
+- [October 21, 1973](https://dialadead.com/show/1973-10-21) — Omaha Civic Auditorium, Omaha, NE
 - [October 23, 1973](https://dialadead.com/show/1973-10-23) — Metropolitan Sports Center, Bloomington, MN
 - [October 30, 1973](https://dialadead.com/show/1973-10-30) — Kiel Auditorium, St. Louis, MO
 - [November 21, 1973](https://dialadead.com/show/1973-11-21) — Denver Coliseum, Denver, CO

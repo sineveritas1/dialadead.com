@@ -6,8 +6,8 @@ Run for the Roses is the fourth and final solo album by the American musician [J
 
 ## HEAR ITS SONGS LIVE
 
-- [Knockin' on Heaven's Door](https://dialadead.com/song/knockin-on-heavens-door) 69
-- [Alabama Getaway](https://dialadead.com/song/alabama-getaway) 125
+- [Knockin' on Heaven's Door](https://dialadead.com/song/knockin-on-heavens-door) 71
+- [Alabama Getaway](https://dialadead.com/song/alabama-getaway) 139
 - [Simple Twist of Fate](https://dialadead.com/song/simple-twist-of-fate) 2
 
 ## THE FULL STORY

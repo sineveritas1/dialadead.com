@@ -33,7 +33,7 @@ The Grateful Dead played William Tell on 7 nights that survive on tape, from Nov
 ### 1969 · 6 nights
 
 - [January 25, 1969](https://dialadead.com/show/1969-01-25) — Avalon Ballroom, San Francisco, CA
-- [February 12, 1969](https://dialadead.com/show/1969-02-12) — Fillmore East, New York City, NY
+- [February 12, 1969](https://dialadead.com/show/1969-02-12) — Fillmore East, New York, NY
 - [February 27, 1969](https://dialadead.com/show/1969-02-27) — Fillmore West, San Francisco, CA
 - [February 28, 1969](https://dialadead.com/show/1969-02-28) — Fillmore West, San Francisco, CA
 - [March 1, 1969](https://dialadead.com/show/1969-03-01) — Fillmore West, San Francisco, CA

@@ -30,7 +30,7 @@ SEC = [
         ('https://creator.nightcafe.studio/gallery/grateful-dead-wallpaper', 'NightCafe', 'A gallery of AI-made Dead wallpapers, and a generator to make your own.'),
         ('https://deepdreamgenerator.com/tags/gratefuldead', 'Deep Dream Generator', 'Images its users tagged with the band’s name.')]),
     ('Open data to build with', 'For making your own AI tool.', [
-        ('/shows', 'Dial-A-Dead’s open API', 'Ours. 2,035 shows to play and 2,028 setlists in order, as JSON. No key.'),
+        ('/shows', 'Dial-A-Dead’s open API', 'Ours. 2,025 shows to play and 2,036 setlists in order, as JSON. No key.'),
         ('/data', 'Dead Data', 'Ours. Shows, songs and performances as CSV files, free to reuse with credit.'),
         ('https://github.com/jefmsmit/gdshowsdb', 'gdshowsdb', 'The open setlist database our setlists come from. MIT license.'),
         ('https://github.com/grateful-dead-live/fifteen-songs-dataset', 'Fifteen Songs Dataset', 'A script that collects 2,617 soundboard versions of 15 songs, for studying how the band’s playing changed.')]),

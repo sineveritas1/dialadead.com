@@ -11,8 +11,8 @@ Dick's Picks Volume 4 was the second album of live material from the [2/13/70](h
 ## HEAR THE NIGHTS IT NAMES
 
 - [February 27, 1969](https://dialadead.com/show/1969-02-27) — Fillmore West, San Francisco, CA
-- [February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York , NY
-- [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York , NY
+- [February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
+- [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York, NY
 - [August 27, 1972](https://dialadead.com/show/1972-08-27) — Old Renaissance Faire Grounds, Veneta, OR
 - [May 8, 1977](https://dialadead.com/show/1977-05-08) — Barton Hall, Cornell University, Ithaca, NY
 

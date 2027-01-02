@@ -2,9 +2,9 @@
 
 # Cosmic Charlie
 
-The Grateful Dead played Cosmic Charlie on 38 nights that survive on tape, from October 8, 1968 to September 25, 1976. The most on tape from one year is 18, in 1969. The longest gap between tapes is 5.5 years, from November 21, 1970 to June 4, 1976.
+The Grateful Dead played Cosmic Charlie on 40 nights that survive on tape, from October 8, 1968 to September 25, 1976. The most on tape from one year is 18, in 1969. The longest gap between tapes is 5.4 years, from January 21, 1971 to June 4, 1976.
 
-**38** nights on tape
+**40** nights on tape
 
 **[Oct 8, 1968](https://dialadead.com/show/1968-10-08)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Cosmic Charlie on 38 nights that survive on tape, from 
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1968: 1, 1969: 18, 1970: 13, 1976: 6
+1968: 1, 1969: 18, 1970: 14, 1971: 1, 1976: 6
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -33,7 +33,7 @@ The songs that most often followed Cosmic Charlie in the same set, out of 26 tim
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (38)
+## EVERY NIGHT (40)
 
 ### 1968 · 1 night
 
@@ -47,10 +47,10 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [February 27, 1969](https://dialadead.com/show/1969-02-27) — Fillmore West, San Francisco, CA
 - [March 1, 1969](https://dialadead.com/show/1969-03-01) — Fillmore West, San Francisco, CA
 - [April 5, 1969](https://dialadead.com/show/1969-04-05) — Avalon Ballroom, San Francisco, CA
-- [April 18, 1969](https://dialadead.com/show/1969-04-18) — Purdue University, Layfayette, IN
+- [April 18, 1969](https://dialadead.com/show/1969-04-18) — Purdue University, Lafayette, IN
 - [May 30, 1969](https://dialadead.com/show/1969-05-30) — Springer's Inn, Portland, OR
 - [May 31, 1969](https://dialadead.com/show/1969-05-31) — McArthur Court, University of Oregon, Eugene, OR
-- [June 1, 1969](https://dialadead.com/show/1969-06-01) — Avalon Ballroom, San Framcisco, CA
+- [June 1, 1969](https://dialadead.com/show/1969-06-01) — Avalon Ballroom, San Francisco, CA
 - [June 5, 1969](https://dialadead.com/show/1969-06-05) — Fillmore West, San Francisco, CA
 - [June 8, 1969](https://dialadead.com/show/1969-06-08) — Fillmore West, San Francisco, CA
 - [June 20, 1969](https://dialadead.com/show/1969-06-20) — Pacific Recording Studios, San Mateo, CA
@@ -60,21 +60,26 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [December 11, 1969](https://dialadead.com/show/1969-12-11) — Thelma Theater, Los Angeles, CA
 - [December 30, 1969](https://dialadead.com/show/1969-12-30) — Boston Tea Party, Boston, MA
 
-### 1970 · 13 nights
+### 1970 · 14 nights
 
-- [January 2, 1970](https://dialadead.com/show/1970-01-02) — Fillmore East (Early and Late Shows), New York City, NY
-- [January 3, 1970](https://dialadead.com/show/1970-01-03) — Fillmore East, New York City, NY
+- [January 2, 1970](https://dialadead.com/show/1970-01-02) — Fillmore East (Early and Late Shows), New York, NY
+- [January 3, 1970](https://dialadead.com/show/1970-01-03) — Fillmore East, New York, NY
 - [January 16, 1970](https://dialadead.com/show/1970-01-16) — Springer's Inn Portland, Portland, OR
 - [January 30, 1970](https://dialadead.com/show/1970-01-30) — The Warehouse, New Orleans, LA
+- [March 21, 1970](https://dialadead.com/show/1970-03-21) — Capitol Theater, Port Chester, NY
 - [April 3, 1970](https://dialadead.com/show/1970-04-03) — Field House, U. of Cincinnati, Cincinnati, OH
 - [May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
 - [May 7, 1970](https://dialadead.com/show/1970-05-07) — Dupont Gymnasium M.I.T., Cambridge, MA
 - [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East (Late Show), New York, NY
 - [June 7, 1970](https://dialadead.com/show/1970-06-07) — Fillmore West, San Francisco, CA
-- [July 10, 1970](https://dialadead.com/show/1970-07-10) — Fillmore East, NYC, NY
+- [July 10, 1970](https://dialadead.com/show/1970-07-10) — Fillmore East, New York, NY
 - [July 14, 1970](https://dialadead.com/show/1970-07-14) — Euphoria Ballroom, San Rafael, CA
 - [October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, S.U.N.Y., Stony Brook, NY
 - [November 21, 1970](https://dialadead.com/show/1970-11-21) — Sargent Gym, Boston University, Boston, MA
+
+### 1971 · 1 night
+
+- [January 21, 1971](https://dialadead.com/show/1971-01-21) — Freeborn Hall, University of California, Davis, CA
 
 ### 1976 · 6 nights
 

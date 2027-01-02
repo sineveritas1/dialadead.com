@@ -8,8 +8,8 @@ From 2011 to 2018, the Grateful Dead Meet-Up at the Movies was shown at movie th
 
 ## NIGHTS IN THIS STORY
 
-- [April 17, 1972](https://dialadead.com/show/1972-04-17) — Tivolis Koncertsal, København (Copenhagen), Dänemark (Denmark)
-- [April 21, 1972](https://dialadead.com/show/1972-04-21) — Beat Club, Bremen, GE
+- [April 17, 1972](https://dialadead.com/show/1972-04-17) — Tivolis Koncertsal, Copenhagen, Denmark
+- [April 21, 1972](https://dialadead.com/show/1972-04-21) — Beat Club, Bremen, Germany
 - [August 27, 1972](https://dialadead.com/show/1972-08-27) — Old Renaissance Faire Grounds, Veneta, OR
 - [May 8, 1977](https://dialadead.com/show/1977-05-08) — Barton Hall, Cornell University, Ithaca, NY
 - [July 2, 1989](https://dialadead.com/show/1989-07-02) — Sullivan Stadium, Foxboro, MA

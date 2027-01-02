@@ -348,6 +348,7 @@
   <url><loc>https://dialadead.com/connections/workingman-s-dead</loc></url>
   <url><loc>https://dialadead.com/connections/zakir-hussain-musician</loc></url>
   <url><loc>https://dialadead.com/venue/fillmore-auditorium-san-francisco</loc></url>
+  <url><loc>https://dialadead.com/venue/practice-session-los-angeles</loc></url>
   <url><loc>https://dialadead.com/venue/avalon-ballroom-san-francisco</loc></url>
   <url><loc>https://dialadead.com/venue/vancouver-pne-garden-auditorium-vancouver</loc></url>
   <url><loc>https://dialadead.com/venue/winterland-san-francisco</loc></url>
@@ -405,6 +406,7 @@
   <url><loc>https://dialadead.com/venue/civic-arena-pittsburgh</loc></url>
   <url><loc>https://dialadead.com/venue/hollywood-palladium-hollywood</loc></url>
   <url><loc>https://dialadead.com/venue/auditorium-theatre-chicago</loc></url>
+  <url><loc>https://dialadead.com/venue/rehearsal</loc></url>
   <url><loc>https://dialadead.com/venue/eastown-theatre-detroit</loc></url>
   <url><loc>https://dialadead.com/venue/onondaga-county-war-memorial-syracuse</loc></url>
   <url><loc>https://dialadead.com/venue/harding-theatre-san-francisco</loc></url>
@@ -522,7 +524,6 @@
   <url><loc>https://dialadead.com/venue/zoo-amphitheater-oklahoma-city</loc></url>
   <url><loc>https://dialadead.com/venue/aladdin-theatre-las-vegas</loc></url>
   <url><loc>https://dialadead.com/venue/melkweg-amsterdam</loc></url>
-  <url><loc>https://dialadead.com/venue/meadowlands-arena-east-rutherford</loc></url>
   <url><loc>https://dialadead.com/venue/rosemont-horizon-rosemont</loc></url>
   <url><loc>https://dialadead.com/venue/ventura-county-fairgrounds-ventura</loc></url>
   <url><loc>https://dialadead.com/venue/starlight-theatre-kansas-city</loc></url>
@@ -531,10 +532,11 @@
   <url><loc>https://dialadead.com/venue/santa-fe-downs-santa-fe</loc></url>
   <url><loc>https://dialadead.com/venue/bob-marley-performing-arts-center-montego-bay</loc></url>
   <url><loc>https://dialadead.com/venue/irvine-meadows-irvine</loc></url>
+  <url><loc>https://dialadead.com/venue/meadowlands-arena-east-rutherford</loc></url>
   <url><loc>https://dialadead.com/venue/saratoga-performing-arts-center-saratoga-springs</loc></url>
   <url><loc>https://dialadead.com/venue/merriweather-post-pavilion-columbia</loc></url>
   <url><loc>https://dialadead.com/venue/city-island-harrisburg</loc></url>
-  <url><loc>https://dialadead.com/venue/poplar-creek-music-theatre-hofman-estates</loc></url>
+  <url><loc>https://dialadead.com/venue/poplar-creek-music-theatre-hoffman-estates</loc></url>
   <url><loc>https://dialadead.com/venue/hult-center-eugene</loc></url>
   <url><loc>https://dialadead.com/venue/park-west-ski-resort-park-city</loc></url>
   <url><loc>https://dialadead.com/venue/richmond-coliseum-richmond</loc></url>
@@ -553,6 +555,7 @@
   <url><loc>https://dialadead.com/venue/town-park-telluride</loc></url>
   <url><loc>https://dialadead.com/venue/calaveras-co-fairgrounds-angels-camp</loc></url>
   <url><loc>https://dialadead.com/venue/shoreline-amphitheatre-mountain-view</loc></url>
+  <url><loc>https://dialadead.com/venue/buckeye-lake-music-center-hebron</loc></url>
   <url><loc>https://dialadead.com/venue/oxford-plains-speedway-oxford</loc></url>
   <url><loc>https://dialadead.com/venue/miami-arena-miami</loc></url>
   <url><loc>https://dialadead.com/venue/bayfront-center-st-petersburg</loc></url>
@@ -568,7 +571,6 @@
   <url><loc>https://dialadead.com/venue/le-z-nith-paris</loc></url>
   <url><loc>https://dialadead.com/venue/orlando-arena-orlando</loc></url>
   <url><loc>https://dialadead.com/venue/sam-boyd-silver-bowl-las-vegas</loc></url>
-  <url><loc>https://dialadead.com/venue/buckeye-lake-music-center-hebron</loc></url>
   <url><loc>https://dialadead.com/venue/soldier-field-chicago</loc></url>
   <url><loc>https://dialadead.com/venue/the-palace-of-auburn-hills-auburn-hills</loc></url>
   <url><loc>https://dialadead.com/venue/star-lake-ampitheater-burgettstown</loc></url>
@@ -699,6 +701,7 @@
   <url><loc>https://dialadead.com/song/dont-ease-me-in</loc></url>
   <url><loc>https://dialadead.com/song/dont-need-love</loc></url>
   <url><loc>https://dialadead.com/song/down-in-the-bottom</loc></url>
+  <url><loc>https://dialadead.com/song/down-so-long</loc></url>
   <url><loc>https://dialadead.com/song/drums</loc></url>
   <url><loc>https://dialadead.com/song/duprees-diamond-blues</loc></url>
   <url><loc>https://dialadead.com/song/early-morning-rain</loc></url>
@@ -902,6 +905,7 @@
   <url><loc>https://dialadead.com/song/she-belongs-to-me</loc></url>
   <url><loc>https://dialadead.com/song/shes-mine</loc></url>
   <url><loc>https://dialadead.com/song/ship-of-fools</loc></url>
+  <url><loc>https://dialadead.com/song/sick-and-tired</loc></url>
   <url><loc>https://dialadead.com/song/silver-threads-and-golden-needles</loc></url>
   <url><loc>https://dialadead.com/song/simple-twist-of-fate</loc></url>
   <url><loc>https://dialadead.com/song/sing-me-back-home</loc></url>
@@ -1850,7 +1854,6 @@
   <url><loc>https://dialadead.com/show/1978-02-03</loc></url>
   <url><loc>https://dialadead.com/show/1978-02-04</loc></url>
   <url><loc>https://dialadead.com/show/1978-02-05</loc></url>
-  <url><loc>https://dialadead.com/show/1978-04-04</loc></url>
   <url><loc>https://dialadead.com/show/1978-04-06</loc></url>
   <url><loc>https://dialadead.com/show/1978-04-07</loc></url>
   <url><loc>https://dialadead.com/show/1978-04-08</loc></url>
@@ -1895,7 +1898,6 @@
   <url><loc>https://dialadead.com/show/1978-10-20</loc></url>
   <url><loc>https://dialadead.com/show/1978-10-21</loc></url>
   <url><loc>https://dialadead.com/show/1978-10-22</loc></url>
-  <url><loc>https://dialadead.com/show/1978-11-08</loc></url>
   <url><loc>https://dialadead.com/show/1978-11-11</loc></url>
   <url><loc>https://dialadead.com/show/1978-11-13</loc></url>
   <url><loc>https://dialadead.com/show/1978-11-14</loc></url>
@@ -1994,7 +1996,6 @@
   <url><loc>https://dialadead.com/show/1979-12-26</loc></url>
   <url><loc>https://dialadead.com/show/1979-12-27</loc></url>
   <url><loc>https://dialadead.com/show/1979-12-28</loc></url>
-  <url><loc>https://dialadead.com/show/1979-12-29</loc></url>
   <url><loc>https://dialadead.com/show/1979-12-30</loc></url>
   <url><loc>https://dialadead.com/show/1979-12-31</loc></url>
   <url><loc>https://dialadead.com/show/1980-01-13</loc></url>
@@ -2028,7 +2029,6 @@
   <url><loc>https://dialadead.com/show/1980-06-19</loc></url>
   <url><loc>https://dialadead.com/show/1980-06-20</loc></url>
   <url><loc>https://dialadead.com/show/1980-06-21</loc></url>
-  <url><loc>https://dialadead.com/show/1980-06-27</loc></url>
   <url><loc>https://dialadead.com/show/1980-06-29</loc></url>
   <url><loc>https://dialadead.com/show/1980-07-01</loc></url>
   <url><loc>https://dialadead.com/show/1980-08-16</loc></url>
@@ -2160,7 +2160,6 @@
   <url><loc>https://dialadead.com/show/1981-10-16</loc></url>
   <url><loc>https://dialadead.com/show/1981-10-17</loc></url>
   <url><loc>https://dialadead.com/show/1981-10-19</loc></url>
-  <url><loc>https://dialadead.com/show/1981-11-11</loc></url>
   <url><loc>https://dialadead.com/show/1981-11-29</loc></url>
   <url><loc>https://dialadead.com/show/1981-11-30</loc></url>
   <url><loc>https://dialadead.com/show/1981-12-02</loc></url>
@@ -2305,14 +2304,12 @@
   <url><loc>https://dialadead.com/show/1983-12-28</loc></url>
   <url><loc>https://dialadead.com/show/1983-12-30</loc></url>
   <url><loc>https://dialadead.com/show/1983-12-31</loc></url>
-  <url><loc>https://dialadead.com/show/1984-01-20</loc></url>
   <url><loc>https://dialadead.com/show/1984-03-28</loc></url>
   <url><loc>https://dialadead.com/show/1984-03-29</loc></url>
   <url><loc>https://dialadead.com/show/1984-03-31</loc></url>
   <url><loc>https://dialadead.com/show/1984-04-01</loc></url>
   <url><loc>https://dialadead.com/show/1984-04-06</loc></url>
   <url><loc>https://dialadead.com/show/1984-04-07</loc></url>
-  <url><loc>https://dialadead.com/show/1984-04-08</loc></url>
   <url><loc>https://dialadead.com/show/1984-04-13</loc></url>
   <url><loc>https://dialadead.com/show/1984-04-14</loc></url>
   <url><loc>https://dialadead.com/show/1984-04-16</loc></url>
@@ -2501,7 +2498,6 @@
   <url><loc>https://dialadead.com/show/1987-03-24</loc></url>
   <url><loc>https://dialadead.com/show/1987-03-26</loc></url>
   <url><loc>https://dialadead.com/show/1987-03-27</loc></url>
-  <url><loc>https://dialadead.com/show/1987-03-28</loc></url>
   <url><loc>https://dialadead.com/show/1987-03-29</loc></url>
   <url><loc>https://dialadead.com/show/1987-03-30</loc></url>
   <url><loc>https://dialadead.com/show/1987-03-31</loc></url>
@@ -2708,9 +2704,6 @@
   <url><loc>https://dialadead.com/show/1989-08-17</loc></url>
   <url><loc>https://dialadead.com/show/1989-08-18</loc></url>
   <url><loc>https://dialadead.com/show/1989-08-19</loc></url>
-  <url><loc>https://dialadead.com/show/1989-08-20</loc></url>
-  <url><loc>https://dialadead.com/show/1989-09-09</loc></url>
-  <url><loc>https://dialadead.com/show/1989-09-27</loc></url>
   <url><loc>https://dialadead.com/show/1989-09-29</loc></url>
   <url><loc>https://dialadead.com/show/1989-09-30</loc></url>
   <url><loc>https://dialadead.com/show/1989-10-01</loc></url>
@@ -2882,7 +2875,6 @@
   <url><loc>https://dialadead.com/show/1991-09-24</loc></url>
   <url><loc>https://dialadead.com/show/1991-09-25</loc></url>
   <url><loc>https://dialadead.com/show/1991-09-26</loc></url>
-  <url><loc>https://dialadead.com/show/1991-10-04</loc></url>
   <url><loc>https://dialadead.com/show/1991-10-27</loc></url>
   <url><loc>https://dialadead.com/show/1991-10-28</loc></url>
   <url><loc>https://dialadead.com/show/1991-10-30</loc></url>

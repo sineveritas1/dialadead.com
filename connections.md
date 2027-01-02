@@ -4,7 +4,7 @@
 
 Band history, AI connectors and data products. See how the people, songs, rooms and records tie together. Any date we have a tape for is a link you can play.
 
-[THE STORY BEHIND THE NAME **Before the web, you dialed the Dead** From the 1970s, Deadheads picked up a phone to hear where the band was playing next. Meet the hotline, the numbers and the voice. 415-457-6388](https://dialadead.com/connections/grateful-dead-hotline) · [**Band History** Thirty years, seven eras](https://dialadead.com/connections#history) · [**AI Connectors** Connect your AI, free](https://dialadead.com/agents) · [**Data Products** Counts, gaps, downloads](https://dialadead.com/data) · [**Shows** Every night, with setlists](https://dialadead.com/shows) · [**Songs** 384 songs, 124 with their story](https://dialadead.com/songs) · [**Venues** 482 rooms, every night](https://dialadead.com/venues) · [**Essays** 2,980 articles to read](https://dialadead.com/connections/essays) · [**Add the Player** To your site or your agent](https://dialadead.com/embed)
+[THE STORY BEHIND THE NAME **Before the web, you dialed the Dead** From the 1970s, Deadheads picked up a phone to hear where the band was playing next. Meet the hotline, the numbers and the voice. 415-457-6388](https://dialadead.com/connections/grateful-dead-hotline) · [**Band History** Thirty years, seven eras](https://dialadead.com/connections#history) · [**AI Connectors** Connect your AI, free](https://dialadead.com/agents) · [**Data Products** Counts, gaps, downloads](https://dialadead.com/data) · [**Shows** Every night, with setlists](https://dialadead.com/shows) · [**Songs** 386 songs, 124 with their story](https://dialadead.com/songs) · [**Venues** 490 rooms, every night](https://dialadead.com/venues) · [**Essays** 2,980 articles to read](https://dialadead.com/connections/essays) · [**Add the Player** To your site or your agent](https://dialadead.com/embed)
 
 ## START HERE
 
@@ -20,7 +20,7 @@ Five players out of Palo Alto, the Acid Tests, free shows in the park and a firs
 
 Every show: [1965](https://dialadead.com/year/1965) · [1966](https://dialadead.com/year/1966) · [1967](https://dialadead.com/year/1967)
 
-### 1968–1970 · **Primal Dead** · 247 nights
+### 1968–1970 · **Primal Dead** · 249 nights
 
 Two drummers and long suites that ran together. Live/Dead captures it. Then the turn to acoustic songs, with two studio records in one year.
 
@@ -36,7 +36,7 @@ Keith and Donna join, Pigpen’s last tour is Europe ’72, and the sound system
 
 Every show: [1971](https://dialadead.com/year/1971) · [1972](https://dialadead.com/year/1972) · [1973](https://dialadead.com/year/1973) · [1974](https://dialadead.com/year/1974)
 
-### 1975–1979 · **The return** · 235 nights
+### 1975–1979 · **The return** · 233 nights
 
 Four shows in 1975, then back on the road. Spring 1977 is many people’s favorite tour, and in 1978 they play beside the pyramids.
 
@@ -44,7 +44,7 @@ Four shows in 1975, then back on the road. Spring 1977 is many people’s favori
 
 Every show: [1975](https://dialadead.com/year/1975) · [1976](https://dialadead.com/year/1976) · [1977](https://dialadead.com/year/1977) · [1978](https://dialadead.com/year/1978) · [1979](https://dialadead.com/year/1979)
 
-### 1979–1986 · **Brent’s first years** · 551 nights
+### 1979–1986 · **Brent’s first years** · 546 nights
 
 Brent Mydland brings a new voice and organ. Acoustic sets return in 1980, and no studio album arrives for seven years.
 
@@ -52,7 +52,7 @@ Brent Mydland brings a new voice and organ. Acoustic sets return in 1980, and no
 
 Every show: [1979](https://dialadead.com/year/1979) · [1980](https://dialadead.com/year/1980) · [1981](https://dialadead.com/year/1981) · [1982](https://dialadead.com/year/1982) · [1983](https://dialadead.com/year/1983) · [1984](https://dialadead.com/year/1984) · [1985](https://dialadead.com/year/1985) · [1986](https://dialadead.com/year/1986)
 
-### 1987–1990 · **Touch of Grey** · 287 nights
+### 1987–1990 · **Touch of Grey** · 283 nights
 
 A hit single fills stadiums. The band plays some of its strongest late shows, up to Brent’s death in July 1990.
 
@@ -60,7 +60,7 @@ A hit single fills stadiums. The band plays some of its strongest late shows, up
 
 Every show: [1987](https://dialadead.com/year/1987) · [1988](https://dialadead.com/year/1988) · [1989](https://dialadead.com/year/1989) · [1990](https://dialadead.com/year/1990)
 
-### 1990–1995 · **The last years** · 386 nights
+### 1990–1995 · **The last years** · 385 nights
 
 Vince Welnick joins, with Bruce Hornsby beside him at first. The last show is Soldier Field, July 9, 1995. Jerry Garcia dies a month later.
 

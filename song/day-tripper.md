@@ -19,7 +19,7 @@ The Grateful Dead played Day Tripper on 5 nights that survive on tape, from Dece
 ## LONGEST VERSIONS ON TAPE
 
 - 4:17[March 31, 1985](https://dialadead.com/show/1985-03-31) — Cumberland County Civic Center, Portland, ME
-- 3:42[August 24, 1985](https://dialadead.com/show/1985-08-24) — Boreal Ridge Ski Resort, Donner's Summit, CA
+- 3:42[August 24, 1985](https://dialadead.com/show/1985-08-24) — Boreal Ridge Ski Resort, Donner Summit, CA
 - 3:33[December 28, 1984](https://dialadead.com/show/1984-12-28) — San Francisco Civic Auditorium, San Francisco, CA
 - 3:29[June 25, 1985](https://dialadead.com/show/1985-06-25) — Blossom Music Center, Cuyahoga Falls, OH
 
@@ -34,7 +34,7 @@ The Grateful Dead played Day Tripper on 5 nights that survive on tape, from Dece
 - [February 20, 1985](https://dialadead.com/show/1985-02-20) — Henry J. Kaiser Convention Center, Oakland, CA
 - [March 31, 1985](https://dialadead.com/show/1985-03-31) — Cumberland County Civic Center, Portland, ME
 - [June 25, 1985](https://dialadead.com/show/1985-06-25) — Blossom Music Center, Cuyahoga Falls, OH
-- [August 24, 1985](https://dialadead.com/show/1985-08-24) — Boreal Ridge Ski Resort, Donner's Summit, CA
+- [August 24, 1985](https://dialadead.com/show/1985-08-24) — Boreal Ridge Ski Resort, Donner Summit, CA
 
 ## ASK YOUR AI
 

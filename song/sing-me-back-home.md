@@ -2,9 +2,9 @@
 
 # Sing Me Back Home
 
-The Grateful Dead played Sing Me Back Home on 35 nights that survive on tape, from April 5, 1971 to September 26, 1973. The most on tape from one year is 19, in 1972.
+The Grateful Dead played Sing Me Back Home on 36 nights that survive on tape, from April 5, 1971 to September 26, 1973. The most on tape from one year is 19, in 1972.
 
-**35** nights on tape
+**36** nights on tape
 
 **[Apr 5, 1971](https://dialadead.com/show/1971-04-05)** first on tape
 
@@ -14,13 +14,13 @@ The Grateful Dead played Sing Me Back Home on 35 nights that survive on tape, fr
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1971: 14, 1972: 19, 1973: 2
+1971: 15, 1972: 19, 1973: 2
 
 ## LONGEST VERSIONS ON TAPE
 
 - 13:14[May 26, 1972](https://dialadead.com/show/1972-05-26) — The Strand Lyceum, London, England
-- 12:25[May 24, 1972](https://dialadead.com/show/1972-05-24) — Strand Lyceum, London, England
-- 11:30[May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, West Germany
+- 11:30[May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, Germany
+- 11:29[May 7, 1972](https://dialadead.com/show/1972-05-07) — Bickershaw Festival, Wigan, England
 - 11:28[May 4, 1972](https://dialadead.com/show/1972-05-04) — L'Olympia, Paris, France
 - 11:21[July 2, 1971](https://dialadead.com/show/1971-07-02) — Fillmore West, San Francisco, CA
 
@@ -35,9 +35,9 @@ The songs that most often followed Sing Me Back Home in the same set, out of 39 
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (35)
+## EVERY NIGHT (36)
 
-### 1971 · 14 nights
+### 1971 · 15 nights
 
 - [April 5, 1971](https://dialadead.com/show/1971-04-05) — Manhattan Center, New York, NY
 - [April 8, 1971](https://dialadead.com/show/1971-04-08) — Boston Music Hall, Boston, MA
@@ -49,6 +49,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 25, 1971](https://dialadead.com/show/1971-04-25) — Fillmore East, New York, NY
 - [April 26, 1971](https://dialadead.com/show/1971-04-26) — Fillmore East, New York, NY
 - [April 27, 1971](https://dialadead.com/show/1971-04-27) — Fillmore East, New York, NY
+- [May 29, 1971](https://dialadead.com/show/1971-05-29) — Winterland Arena, San Francisco, CA
 - [June 21, 1971](https://dialadead.com/show/1971-06-21) — Chateau d'Herouville, Herouville, France
 - [July 2, 1971](https://dialadead.com/show/1971-07-02) — Fillmore West, San Francisco, CA
 - [July 31, 1971](https://dialadead.com/show/1971-07-31) — Yale Bowl, Yale University, New Haven, CT
@@ -58,10 +59,10 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [May 3, 1972](https://dialadead.com/show/1972-05-03) — Olympia Theater, Paris, France
 - [May 4, 1972](https://dialadead.com/show/1972-05-04) — L'Olympia, Paris, France
+- [May 7, 1972](https://dialadead.com/show/1972-05-07) — Bickershaw Festival, Wigan, England
 - [May 10, 1972](https://dialadead.com/show/1972-05-10) — Concertgebouw, Amsterdam, Netherlands
 - [May 16, 1972](https://dialadead.com/show/1972-05-16) — Radio Luxembourg, Luxembourg, Luxembourg
-- [May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, West Germany
-- [May 24, 1972](https://dialadead.com/show/1972-05-24) — Strand Lyceum, London, England
+- [May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, Germany
 - [May 26, 1972](https://dialadead.com/show/1972-05-26) — The Strand Lyceum, London, England
 - [July 16, 1972](https://dialadead.com/show/1972-07-16) — Dillon Stadium, Hartford, CT
 - [July 18, 1972](https://dialadead.com/show/1972-07-18) — Roosevelt Stadium, Jersey City, NJ

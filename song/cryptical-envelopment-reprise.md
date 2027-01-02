@@ -2,11 +2,11 @@
 
 # Cryptical Envelopment Reprise
 
-The Grateful Dead played Cryptical Envelopment Reprise on 5 nights that survive on tape, from October 31, 1967 to July 2, 1971.
+The Grateful Dead played Cryptical Envelopment Reprise on 6 nights that survive on tape, from October 22, 1967 to July 2, 1971.
 
-**5** nights on tape
+**6** nights on tape
 
-**[Oct 31, 1967](https://dialadead.com/show/1967-10-31)** first on tape
+**[Oct 22, 1967](https://dialadead.com/show/1967-10-22)** first on tape
 
 **[Jul 2, 1971](https://dialadead.com/show/1971-07-02)** last on tape
 
@@ -14,12 +14,21 @@ The Grateful Dead played Cryptical Envelopment Reprise on 5 nights that survive 
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1967: 1, 1969: 2, 1970: 1, 1971: 1
+1967: 2, 1969: 2, 1970: 1, 1971: 1
 
-## EVERY NIGHT (5)
+## LONGEST VERSIONS ON TAPE
 
-### 1967 · 1 night
+- 11:12[June 7, 1970](https://dialadead.com/show/1970-06-07) — Fillmore West, San Francisco, CA
+- 10:41[October 31, 1967](https://dialadead.com/show/1967-10-31) — Winterland Arena, San Francisco, CA
+- 8:34[October 22, 1967](https://dialadead.com/show/1967-10-22) — Winterland Arena, San Francisco, CA
+- 8:31[February 28, 1969](https://dialadead.com/show/1969-02-28) — Fillmore West, San Francisco, CA
+- 7:20[May 3, 1969](https://dialadead.com/show/1969-05-03) — Winterland Arena, San Francisco, CA
 
+## EVERY NIGHT (6)
+
+### 1967 · 2 nights
+
+- [October 22, 1967](https://dialadead.com/show/1967-10-22) — Winterland Arena, San Francisco, CA
 - [October 31, 1967](https://dialadead.com/show/1967-10-31) — Winterland Arena, San Francisco, CA
 
 ### 1969 · 2 nights

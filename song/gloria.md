@@ -2,9 +2,9 @@
 
 # Gloria
 
-The Grateful Dead played Gloria on 13 nights that survive on tape, from April 16, 1979 to June 30, 1995. The most on tape from one year is 5, in 1993. The longest gap between tapes is 6.4 years, from November 1, 1985 to March 23, 1992.
+The Grateful Dead played Gloria on 15 nights that survive on tape, from April 16, 1979 to June 30, 1995. The most on tape from one year is 5, in 1993. The longest gap between tapes is 6.4 years, from November 1, 1985 to March 23, 1992.
 
-**13** nights on tape
+**15** nights on tape
 
 **[Apr 16, 1979](https://dialadead.com/show/1979-04-16)** first on tape
 
@@ -14,21 +14,21 @@ The Grateful Dead played Gloria on 13 nights that survive on tape, from April 16
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1979: 1, 1981: 1, 1984: 1, 1985: 2, 1992: 2, 1993: 5, 1995: 1
+1979: 1, 1981: 1, 1984: 1, 1985: 2, 1992: 4, 1993: 5, 1995: 1
 
 ## LONGEST VERSIONS ON TAPE
 
 - 8:48[November 3, 1984](https://dialadead.com/show/1984-11-03) — Berkeley Community Theater, Berkeley, CA
 - 8:12[June 25, 1992](https://dialadead.com/show/1992-06-25) — Soldier Field, Chicago, IL
+- 8:05[December 3, 1992](https://dialadead.com/show/1992-12-03) — McNichols Sports Arena, Denver, CO
 - 7:50[January 26, 1993](https://dialadead.com/show/1993-01-26) — Oakland-Alameda County Coliseum, Oakland, CA
 - 7:37[October 16, 1981](https://dialadead.com/show/1981-10-16) — Club Melk Weg, Amsterdam, Netherlands
-- 7:33[March 23, 1992](https://dialadead.com/show/1992-03-23) — The Palace, Auburn Hills, MI
 
-## EVERY NIGHT (13)
+## EVERY NIGHT (15)
 
 ### 1979 · 1 night
 
-- [April 16, 1979](https://dialadead.com/show/1979-04-16) — Studio Rehersal, Club Front, San Rafael, CA
+- [April 16, 1979](https://dialadead.com/show/1979-04-16) — Club Front, San Rafael, CA
 
 ### 1981 · 1 night
 
@@ -43,10 +43,12 @@ The Grateful Dead played Gloria on 13 nights that survive on tape, from April 16
 - [April 14, 1985](https://dialadead.com/show/1985-04-14) — Irvine Meadows, Irvine, CA
 - [November 1, 1985](https://dialadead.com/show/1985-11-01) — Richmond Coliseum, Richmond, VA
 
-### 1992 · 2 nights
+### 1992 · 4 nights
 
 - [March 23, 1992](https://dialadead.com/show/1992-03-23) — The Palace, Auburn Hills, MI
+- [May 21, 1992](https://dialadead.com/show/1992-05-21) — Cal Expo, Sacramento, CA
 - [June 25, 1992](https://dialadead.com/show/1992-06-25) — Soldier Field, Chicago, IL
+- [December 3, 1992](https://dialadead.com/show/1992-12-03) — McNichols Sports Arena, Denver, CO
 
 ### 1993 · 5 nights
 
@@ -54,7 +56,7 @@ The Grateful Dead played Gloria on 13 nights that survive on tape, from April 16
 - [April 5, 1993](https://dialadead.com/show/1993-04-05) — Nassau Coliseum, Uniondale, NY
 - [May 27, 1993](https://dialadead.com/show/1993-05-27) — Cal Expo, Sacramento, CA
 - [June 15, 1993](https://dialadead.com/show/1993-06-15) — Freedom Hall, Louisville, KY
-- [September 18, 1993](https://dialadead.com/show/1993-09-18) — Madison Square Garden, New York , NY
+- [September 18, 1993](https://dialadead.com/show/1993-09-18) — Madison Square Garden, New York, NY
 
 ### 1995 · 1 night
 

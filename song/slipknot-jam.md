@@ -21,7 +21,7 @@ The Grateful Dead played Slipknot! Jam on 3 nights that survive on tape, from Fe
 ### 1975 · 2 nights
 
 - [February 28, 1975](https://dialadead.com/show/1975-02-28) — Bob Weir's Studio, Mill Valley, CA
-- [April 2, 1975](https://dialadead.com/show/1975-04-02) — Ace's Studio, Mill Valley, California
+- [April 2, 1975](https://dialadead.com/show/1975-04-02) — Ace's Studio, Mill Valley, CA
 
 ### 1983 · 1 night
 

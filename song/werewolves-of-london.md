@@ -19,10 +19,10 @@ The Grateful Dead played Werewolves of London on 11 nights that survive on tape,
 ## LONGEST VERSIONS ON TAPE
 
 - 8:26[May 5, 1978](https://dialadead.com/show/1978-05-05) — Thompson Arena, Dartmouth College, Hanover, NH
+- 7:48[April 24, 1978](https://dialadead.com/show/1978-04-24) — Horton Field House, Illinois State U., Normal, IL
 - 7:34[May 17, 1978](https://dialadead.com/show/1978-05-17) — Uptown Theater, Chicago, IL
 - 7:33[May 11, 1978](https://dialadead.com/show/1978-05-11) — Springfield Civic Center, Springfield, MA
 - 7:20[July 3, 1978](https://dialadead.com/show/1978-07-03) — St. Paul Civic Center, St. Paul, MN
-- 7:07[July 8, 1978](https://dialadead.com/show/1978-07-08) — Red Rocks Amphitheatre, Morrison, CO
 
 ## EVERY NIGHT (11)
 
@@ -43,7 +43,7 @@ The Grateful Dead played Werewolves of London on 11 nights that survive on tape,
 
 ### 1990 · 1 night
 
-- [October 31, 1990](https://dialadead.com/show/1990-10-31) — Wembley Arena, London, EN
+- [October 31, 1990](https://dialadead.com/show/1990-10-31) — Wembley Arena, London, England
 
 ### 1991 · 1 night
 

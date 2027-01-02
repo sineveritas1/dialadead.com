@@ -18,16 +18,15 @@ The Grateful Dead played If I Had the World to Give on 4 nights that survive on 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:41[August 30, 1978](https://dialadead.com/show/1978-08-30) — Red Rocks Amphitheatre, Morrison, CO
+- 10:19[August 30, 1978](https://dialadead.com/show/1978-08-30) — Red Rocks Amphitheatre, Morrison, CO
 - 7:27[November 20, 1978](https://dialadead.com/show/1978-11-20) — Cleveland Music Hall, Cleveland, OH
 - 7:07[October 17, 1978](https://dialadead.com/show/1978-10-17) — Winterland Arena, San Francisco, CA
-- 5:31[August 18, 1978](https://dialadead.com/show/1978-08-18) — Studio
 
 ## EVERY NIGHT (4)
 
 ### 1978 · 4 nights
 
-- [August 18, 1978](https://dialadead.com/show/1978-08-18) — Studio
+- [August 18, 1978](https://dialadead.com/show/1978-08-18) — Studio session
 - [August 30, 1978](https://dialadead.com/show/1978-08-30) — Red Rocks Amphitheatre, Morrison, CO
 - [October 17, 1978](https://dialadead.com/show/1978-10-17) — Winterland Arena, San Francisco, CA
 - [November 20, 1978](https://dialadead.com/show/1978-11-20) — Cleveland Music Hall, Cleveland, OH

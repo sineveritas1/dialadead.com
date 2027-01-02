@@ -2,9 +2,9 @@
 
 # The Valley Road
 
-The Grateful Dead played The Valley Road on 6 nights that survive on tape, from September 28, 1990 to December 30, 1990.
+The Grateful Dead played The Valley Road on 7 nights that survive on tape, from September 28, 1990 to December 30, 1990.
 
-**6** nights on tape
+**7** nights on tape
 
 **[Sep 28, 1990](https://dialadead.com/show/1990-09-28)** first on tape
 
@@ -14,26 +14,27 @@ The Grateful Dead played The Valley Road on 6 nights that survive on tape, from 
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1990: 6
+1990: 7
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:38[December 30, 1990](https://dialadead.com/show/1990-12-30) — Coliseum Arena, Oakland, Ca
+- 5:38[December 30, 1990](https://dialadead.com/show/1990-12-30) — Coliseum Arena, Oakland, CA
 - 5:10[December 13, 1990](https://dialadead.com/show/1990-12-13) — McNichols Sports Arena, Denver, CO
+- 5:08[October 30, 1990](https://dialadead.com/show/1990-10-30) — Wembley Arena, London, England
 - 5:05[December 9, 1990](https://dialadead.com/show/1990-12-09) — Compton Terrace Amphitheatre, Tempe, AZ
 - 5:02[December 4, 1990](https://dialadead.com/show/1990-12-04) — Oakland-Alameda County Coliseum, Oakland, CA
-- 4:38[October 22, 1990](https://dialadead.com/show/1990-10-22) — Festhalle, Frankfurt, Germany
 
-## EVERY NIGHT (6)
+## EVERY NIGHT (7)
 
-### 1990 · 6 nights
+### 1990 · 7 nights
 
-- [September 28, 1990](https://dialadead.com/show/1990-09-28) — Front Street, San Francisco, California
+- [September 28, 1990](https://dialadead.com/show/1990-09-28) — Front Street, San Francisco, CA
 - [October 22, 1990](https://dialadead.com/show/1990-10-22) — Festhalle, Frankfurt, Germany
+- [October 30, 1990](https://dialadead.com/show/1990-10-30) — Wembley Arena, London, England
 - [December 4, 1990](https://dialadead.com/show/1990-12-04) — Oakland-Alameda County Coliseum, Oakland, CA
 - [December 9, 1990](https://dialadead.com/show/1990-12-09) — Compton Terrace Amphitheatre, Tempe, AZ
 - [December 13, 1990](https://dialadead.com/show/1990-12-13) — McNichols Sports Arena, Denver, CO
-- [December 30, 1990](https://dialadead.com/show/1990-12-30) — Coliseum Arena, Oakland, Ca
+- [December 30, 1990](https://dialadead.com/show/1990-12-30) — Coliseum Arena, Oakland, CA
 
 ## ASK YOUR AI
 

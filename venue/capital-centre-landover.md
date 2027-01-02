@@ -4,7 +4,7 @@
 
 Landover, MD
 
-**30** nights on tape
+**29** nights on tape
 
 **[1974](https://dialadead.com/show/1974-07-29)** first on tape
 
@@ -27,11 +27,11 @@ The [Grateful Dead](https://dialadead.com/connections/grateful-dead) recorded an
 - [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 8
 - [Scarlet Begonias](https://dialadead.com/song/scarlet-begonias) 8
 - [I Need a Miracle](https://dialadead.com/song/i-need-a-miracle) 8
-- [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 7
 - [The Other One](https://dialadead.com/song/the-other-one) 7
-- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 7
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 7
+- [Wharf Rat](https://dialadead.com/song/wharf-rat) 7
 
-## EVERY NIGHT (30)
+## EVERY NIGHT (29)
 
 ### 1974 · 1 night
 
@@ -41,9 +41,8 @@ The [Grateful Dead](https://dialadead.com/connections/grateful-dead) recorded an
 
 - [September 25, 1976](https://dialadead.com/show/1976-09-25)
 
-### 1978 · 2 nights
+### 1978 · 1 night
 
-- [November 8, 1978](https://dialadead.com/show/1978-11-08)
 - [November 23, 1978](https://dialadead.com/show/1978-11-23)
 
 ### 1979 · 1 night

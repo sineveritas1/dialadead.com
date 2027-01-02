@@ -18,14 +18,14 @@ The Grateful Dead played Heads Up on 2 nights that survive on tape, from March 1
 
 ## LONGEST VERSIONS ON TAPE
 
-- 6:17[March 12, 1966](https://dialadead.com/show/1966-03-12) — Danish Center, ???, CA
+- 6:17[March 12, 1966](https://dialadead.com/show/1966-03-12) — Danish Center, Los Angeles, CA
 - 4:24[March 19, 1966](https://dialadead.com/show/1966-03-19) — Carthay Studios, Los Angeles, CA
 
 ## EVERY NIGHT (2)
 
 ### 1966 · 2 nights
 
-- [March 12, 1966](https://dialadead.com/show/1966-03-12) — Danish Center, ???, CA
+- [March 12, 1966](https://dialadead.com/show/1966-03-12) — Danish Center, Los Angeles, CA
 - [March 19, 1966](https://dialadead.com/show/1966-03-19) — Carthay Studios, Los Angeles, CA
 
 ## ASK YOUR AI

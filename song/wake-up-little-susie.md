@@ -2,9 +2,9 @@
 
 # Wake Up Little Susie
 
-The Grateful Dead played Wake Up Little Susie on 7 nights that survive on tape, from February 13, 1970 to November 8, 1970.
+The Grateful Dead played Wake Up Little Susie on 8 nights that survive on tape, from February 13, 1970 to November 8, 1970.
 
-**7** nights on tape
+**8** nights on tape
 
 **[Feb 13, 1970](https://dialadead.com/show/1970-02-13)** first on tape
 
@@ -14,15 +14,15 @@ The Grateful Dead played Wake Up Little Susie on 7 nights that survive on tape, 
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1970: 7
+1970: 8
 
 ## LONGEST VERSIONS ON TAPE
 
-- 4:26[November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theater, Port Chester, NY
+- 2:49[March 21, 1970](https://dialadead.com/show/1970-03-21) — Capitol Theater, Port Chester, NY
 - 2:47[May 1, 1970](https://dialadead.com/show/1970-05-01) — Alfred College, Alfred, NY
-- 2:35[July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York City, NY
-- 2:33[February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York , NY
-- 2:26[February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York , NY
+- 2:35[July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York, NY
+- 2:33[February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
+- 2:26[February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York, NY
 
 ## WHAT CAME NEXT
 
@@ -33,15 +33,16 @@ The songs that most often followed Wake Up Little Susie in the same set, out of 
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (7)
+## EVERY NIGHT (8)
 
-### 1970 · 7 nights
+### 1970 · 8 nights
 
-- [February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York , NY
-- [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York , NY
+- [February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
+- [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York, NY
+- [March 21, 1970](https://dialadead.com/show/1970-03-21) — Capitol Theater, Port Chester, NY
 - [April 3, 1970](https://dialadead.com/show/1970-04-03) — Field House, U. of Cincinnati, Cincinnati, OH
 - [May 1, 1970](https://dialadead.com/show/1970-05-01) — Alfred College, Alfred, NY
-- [July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York City, NY
+- [July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York, NY
 - [August 19, 1970](https://dialadead.com/show/1970-08-19) — Fillmore West, San Francisco, CA
 - [November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theater, Port Chester, NY
 

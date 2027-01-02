@@ -10,7 +10,7 @@ Garcia was renowned for his musical and technical ability, particularly his abil
 
 Later in life, Garcia struggled with diabetes. On July 10, 1986, he went into a diabetic coma and nearly died. Although his overall health improved somewhat after the incident, he continued to struggle with obesity, smoking, and long-standing heroin and cocaine addictions. He was staying in a California drug rehabilitation facility when he died of a heart attack in August 1995.
 
-**2,035** nights on tape while in the band
+**2,025** nights on tape while in the band
 
 **[Nov 1, 1965](https://dialadead.com/show/1965-11-01)** first of them
 

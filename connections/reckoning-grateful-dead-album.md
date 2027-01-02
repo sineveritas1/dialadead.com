@@ -10,24 +10,24 @@ Initial CD releases omitted one track, "Oh Babe, It Ain't No Lie", for space rea
 
 ## HEAR ITS SONGS LIVE
 
-- [Deep Elem Blues](https://dialadead.com/song/deep-elem-blues) 37
+- [Deep Elem Blues](https://dialadead.com/song/deep-elem-blues) 45
 - [On the Road Again](https://dialadead.com/song/on-the-road-again) 41
-- [It Must Have Been the Roses](https://dialadead.com/song/it-must-have-been-the-roses) 149
-- [Dire Wolf](https://dialadead.com/song/dire-wolf) 213
+- [It Must Have Been the Roses](https://dialadead.com/song/it-must-have-been-the-roses) 159
+- [Dire Wolf](https://dialadead.com/song/dire-wolf) 225
 - [Little Sadie](https://dialadead.com/song/little-sadie) 7
-- [Monkey and the Engineer](https://dialadead.com/song/monkey-and-the-engineer) 35
-- [The Race Is On](https://dialadead.com/song/the-race-is-on) 58
-- [Dark Hollow](https://dialadead.com/song/dark-hollow) 31
-- [El Paso](https://dialadead.com/song/el-paso) 366
-- [To Lay Me Down](https://dialadead.com/song/to-lay-me-down) 63
-- [Ripple](https://dialadead.com/song/ripple) 39
-- [Bird Song](https://dialadead.com/song/bird-song) 290
-- [China Doll](https://dialadead.com/song/china-doll) 115
-- [Cassidy](https://dialadead.com/song/cassidy) 319
-- [Jack-A-Roe](https://dialadead.com/song/jack-a-roe) 118
-- [Iko Iko](https://dialadead.com/song/iko-iko) 181
+- [Monkey and the Engineer](https://dialadead.com/song/monkey-and-the-engineer) 40
+- [The Race Is On](https://dialadead.com/song/the-race-is-on) 61
+- [Dark Hollow](https://dialadead.com/song/dark-hollow) 34
+- [El Paso](https://dialadead.com/song/el-paso) 387
+- [To Lay Me Down](https://dialadead.com/song/to-lay-me-down) 65
+- [Ripple](https://dialadead.com/song/ripple) 42
+- [Bird Song](https://dialadead.com/song/bird-song) 299
+- [China Doll](https://dialadead.com/song/china-doll) 116
+- [Cassidy](https://dialadead.com/song/cassidy) 333
+- [Jack-A-Roe](https://dialadead.com/song/jack-a-roe) 121
+- [Iko Iko](https://dialadead.com/song/iko-iko) 184
 - [Oh Babe It Ain't No Lie](https://dialadead.com/song/oh-babe-it-aint-no-lie) 17
-- [Heaven Help the Fool](https://dialadead.com/song/heaven-help-the-fool) 14
+- [Heaven Help the Fool](https://dialadead.com/song/heaven-help-the-fool) 17
 
 ## THE FULL STORY
 

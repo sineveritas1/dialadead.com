@@ -19,10 +19,10 @@ The Grateful Dead played Liberty on 54 nights that survive on tape, from Februar
 ## LONGEST VERSIONS ON TAPE
 
 - 9:17[March 21, 1994](https://dialadead.com/show/1994-03-21) — Richfield Coliseum, Richfield, OH
-- 8:45[August 1, 1994](https://dialadead.com/show/1994-08-01) — The Palace, Auburn Hills, MI
 - 7:54[October 1, 1994](https://dialadead.com/show/1994-10-01) — Boston Garden, Boston, MA
 - 7:39[March 6, 1994](https://dialadead.com/show/1994-03-06) — Desert Sky Pavilion, Phoenix, AZ
 - 7:24[May 26, 1995](https://dialadead.com/show/1995-05-26) — Memorial Stadium, Seattle, WA
+- 7:23[February 26, 1994](https://dialadead.com/show/1994-02-26) — Oakland-Alameda County Coliseum, Oakland, CA
 
 ## EVERY NIGHT (54)
 
@@ -31,7 +31,7 @@ The Grateful Dead played Liberty on 54 nights that survive on tape, from Februar
 - [February 21, 1993](https://dialadead.com/show/1993-02-21) — Oakland-Alameda County Coliseum, Oakland, CA
 - [March 9, 1993](https://dialadead.com/show/1993-03-09) — Rosemont Horizon, Rosemont, IL
 - [March 11, 1993](https://dialadead.com/show/1993-03-11) — Rosemont Horizon, Rosemont, IL
-- [March 17, 1993](https://dialadead.com/show/1993-03-17) — Capital Centre, Landover , MD
+- [March 17, 1993](https://dialadead.com/show/1993-03-17) — Capital Centre, Landover, MD
 - [March 20, 1993](https://dialadead.com/show/1993-03-20) — The Omni, Atlanta, GA
 - [March 21, 1993](https://dialadead.com/show/1993-03-21) — The Omni, Atlanta, GA
 - [March 25, 1993](https://dialadead.com/show/1993-03-25) — Dean Smith Center, Chapel Hill, NC
@@ -48,7 +48,7 @@ The Grateful Dead played Liberty on 54 nights that survive on tape, from Februar
 - [June 26, 1993](https://dialadead.com/show/1993-06-26) — Robert F. Kennedy Stadium, Washington, DC
 - [August 22, 1993](https://dialadead.com/show/1993-08-22) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [September 8, 1993](https://dialadead.com/show/1993-09-08) — Richfield Coliseum, Richfield, OH
-- [September 16, 1993](https://dialadead.com/show/1993-09-16) — Madison Square Garden, New York City, NY
+- [September 16, 1993](https://dialadead.com/show/1993-09-16) — Madison Square Garden, New York, NY
 - [September 24, 1993](https://dialadead.com/show/1993-09-24) — Boston Garden, Boston, MA
 - [September 29, 1993](https://dialadead.com/show/1993-09-29) — Boston Garden, Boston, MA
 - [December 9, 1993](https://dialadead.com/show/1993-12-09) — Los Angeles Sports Arena, Los Angeles, CA
@@ -73,7 +73,7 @@ The Grateful Dead played Liberty on 54 nights that survive on tape, from Februar
 - [September 16, 1994](https://dialadead.com/show/1994-09-16) — Shoreline Amphitheatre, Mountain View, CA
 - [October 1, 1994](https://dialadead.com/show/1994-10-01) — Boston Garden, Boston, MA
 - [October 6, 1994](https://dialadead.com/show/1994-10-06) — The Spectrum, Philadelphia, PA
-- [October 14, 1994](https://dialadead.com/show/1994-10-14) — Madison Square Garden, NYC, NY
+- [October 14, 1994](https://dialadead.com/show/1994-10-14) — Madison Square Garden, New York, NY
 - [November 30, 1994](https://dialadead.com/show/1994-11-30) — McNichols Sports Arena, Denver, CO
 - [December 11, 1994](https://dialadead.com/show/1994-12-11) — Oakland-Alameda County Coliseum, Oakland, CA
 - [December 15, 1994](https://dialadead.com/show/1994-12-15) — Sports Arena, Los Angeles, CA

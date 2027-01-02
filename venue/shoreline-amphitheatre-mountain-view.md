@@ -35,7 +35,7 @@ The premiere season was during the summer of 1986. It was planned to open with a
 - [I Need a Miracle](https://dialadead.com/song/i-need-a-miracle) 10
 - [One More Saturday Night](https://dialadead.com/song/one-more-saturday-night) 9
 - [Terrapin Station](https://dialadead.com/song/terrapin-station) 9
-- [Hell in a Bucket](https://dialadead.com/song/hell-in-a-bucket) 9
+- [Stagger Lee](https://dialadead.com/song/stagger-lee) 9
 
 ## EVERY NIGHT (39)
 

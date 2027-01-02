@@ -2,9 +2,9 @@
 
 # Playing in the Band Reprise
 
-The Grateful Dead played Playing in the Band Reprise on 51 nights that survive on tape, from November 10, 1973 to September 29, 1993. The most on tape from one year is 5, in 1976. The longest gap between tapes is 3.4 years, from June 4, 1977 to October 14, 1980.
+The Grateful Dead played Playing in the Band Reprise on 52 nights that survive on tape, from November 10, 1973 to September 29, 1993. The most on tape from one year is 5, in 1976. The longest gap between tapes is 2.4 years, from June 4, 1977 to October 24, 1979.
 
-**51** nights on tape
+**52** nights on tape
 
 **[Nov 10, 1973](https://dialadead.com/show/1973-11-10)** first on tape
 
@@ -14,15 +14,15 @@ The Grateful Dead played Playing in the Band Reprise on 51 nights that survive o
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1973: 1, 1974: 1, 1976: 5, 1977: 1, 1980: 1, 1981: 1, 1982: 4, 1983: 5, 1984: 3, 1986: 4, 1987: 1, 1988: 3, 1989: 5, 1990: 4, 1991: 5, 1992: 4, 1993: 3
+1973: 1, 1974: 1, 1976: 5, 1977: 1, 1979: 1, 1981: 1, 1982: 5, 1983: 5, 1984: 3, 1986: 4, 1987: 1, 1988: 3, 1989: 5, 1990: 4, 1991: 5, 1992: 4, 1993: 3
 
 ## LONGEST VERSIONS ON TAPE
 
 - 10:55[August 2, 1976](https://dialadead.com/show/1976-08-02) — Colt Park, Hartford, CT
 - 10:22[September 9, 1991](https://dialadead.com/show/1991-09-09) — Madison Square Garden, New York, NY
 - 9:02[January 25, 1993](https://dialadead.com/show/1993-01-25) — Oakland-Alameda County Coliseum, Oakland, CA
-- 8:52[December 6, 1992](https://dialadead.com/show/1992-12-06) — Compton Terrace Amphitheatre, Tempe, AZ
 - 8:36[March 21, 1986](https://dialadead.com/show/1986-03-21) — Hampton Coliseum, Hampton, VA
+- 8:28[March 12, 1992](https://dialadead.com/show/1992-03-12) — Nassau Coliseum, Uniondale, NY
 
 ## WHAT CAME NEXT
 
@@ -33,7 +33,7 @@ The songs that most often followed Playing in the Band Reprise in the same set, 
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (51)
+## EVERY NIGHT (52)
 
 ### 1973 · 1 night
 
@@ -55,16 +55,17 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [June 4, 1977](https://dialadead.com/show/1977-06-04) — The Forum, Inglewood, CA
 
-### 1980 · 1 night
+### 1979 · 1 night
 
-- [October 14, 1980](https://dialadead.com/show/1980-10-14) — Warfield Theater, San Francisco, CA
+- [October 24, 1979](https://dialadead.com/show/1979-10-24) — Springfield Civic Center Arena, Springfield, MA
 
 ### 1981 · 1 night
 
 - [August 31, 1981](https://dialadead.com/show/1981-08-31) — Aladdin Theater, Las Vegas, NV
 
-### 1982 · 4 nights
+### 1982 · 5 nights
 
+- [April 8, 1982](https://dialadead.com/show/1982-04-08) — Onongada County War Memorial, Syracuse, NY
 - [April 14, 1982](https://dialadead.com/show/1982-04-14) — Glens Falls Civic Center, Glens Falls, NY
 - [July 27, 1982](https://dialadead.com/show/1982-07-27) — Red Rocks Amphitheatre, Morrison, CO
 - [August 1, 1982](https://dialadead.com/show/1982-08-01) — Zoo Amphitheater, Oklahoma City, OK
@@ -97,9 +98,9 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1988 · 3 nights
 
-- [April 13, 1988](https://dialadead.com/show/1988-04-13) — Rosemont Horizon, Chicago , IL
+- [April 13, 1988](https://dialadead.com/show/1988-04-13) — Rosemont Horizon, Chicago, IL
 - [June 26, 1988](https://dialadead.com/show/1988-06-26) — Civic Arena, Pittsburgh, PA
-- [September 15, 1988](https://dialadead.com/show/1988-09-15) — Madison Square Garden, NYC, NY
+- [September 15, 1988](https://dialadead.com/show/1988-09-15) — Madison Square Garden, New York, NY
 
 ### 1989 · 5 nights
 
@@ -114,7 +115,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 14, 1990](https://dialadead.com/show/1990-03-14) — Capital Centre, Landover, MD
 - [June 23, 1990](https://dialadead.com/show/1990-06-23) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [September 20, 1990](https://dialadead.com/show/1990-09-20) — Madison Square Garden, New York, NY
-- [November 1, 1990](https://dialadead.com/show/1990-11-01) — Wembley Arena, London, EN
+- [November 1, 1990](https://dialadead.com/show/1990-11-01) — Wembley Arena, London, England
 
 ### 1991 · 5 nights
 

@@ -21,14 +21,14 @@ The Grateful Dead played Darkness Jam on 4 nights that survive on tape, from May
 - 2:04[July 31, 1971](https://dialadead.com/show/1971-07-31) — Yale Bowl, Yale University, New Haven, CT
 - 1:47[December 12, 1970](https://dialadead.com/show/1970-12-12) — Santa Rosa Fairgrounds, Santa Rosa, CA
 - 1:24[May 7, 1970](https://dialadead.com/show/1970-05-07) — Dupont Gymnasium M.I.T., Cambridge, MA
-- 1:02[September 19, 1970](https://dialadead.com/show/1970-09-19) — Fillmore East, New York City, NY
+- 1:02[September 19, 1970](https://dialadead.com/show/1970-09-19) — Fillmore East, New York, NY
 
 ## EVERY NIGHT (4)
 
 ### 1970 · 3 nights
 
 - [May 7, 1970](https://dialadead.com/show/1970-05-07) — Dupont Gymnasium M.I.T., Cambridge, MA
-- [September 19, 1970](https://dialadead.com/show/1970-09-19) — Fillmore East, New York City, NY
+- [September 19, 1970](https://dialadead.com/show/1970-09-19) — Fillmore East, New York, NY
 - [December 12, 1970](https://dialadead.com/show/1970-12-12) — Santa Rosa Fairgrounds, Santa Rosa, CA
 
 ### 1971 · 1 night

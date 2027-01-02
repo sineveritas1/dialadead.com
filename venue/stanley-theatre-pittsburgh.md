@@ -22,14 +22,14 @@ The [Grateful Dead](https://dialadead.com/connections/grateful-dead) performed f
 
 ## PLAYED HERE MOST
 
+- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 2
+- [Don't Ease Me In](https://dialadead.com/song/dont-ease-me-in) 2
 - [The Other One](https://dialadead.com/song/the-other-one) 2
 - [Not Fade Away](https://dialadead.com/song/not-fade-away) 2
+- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 2
 - [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 2
-- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 2
-- [Wharf Rat](https://dialadead.com/song/wharf-rat) 2
-- [Scarlet Begonias](https://dialadead.com/song/scarlet-begonias) 2
-- [Fire on the Mountain](https://dialadead.com/song/fire-on-the-mountain) 2
-- [Passenger](https://dialadead.com/song/passenger) 2
+- [El Paso](https://dialadead.com/song/el-paso) 2
+- [Greatest Story Ever Told](https://dialadead.com/song/greatest-story-ever-told) 2
 
 ## EVERY NIGHT (5)
 

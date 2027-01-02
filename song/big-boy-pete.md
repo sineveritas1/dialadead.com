@@ -2,11 +2,11 @@
 
 # Big Boy Pete
 
-The Grateful Dead played Big Boy Pete on 8 nights that survive on tape, from December 1, 1966 to March 28, 1995. The longest gap between tapes is 9.3 years, from November 21, 1985 to March 28, 1995.
+The Grateful Dead played Big Boy Pete on 9 nights that survive on tape, from November 29, 1966 to March 28, 1995. The longest gap between tapes is 9.3 years, from November 21, 1985 to March 28, 1995.
 
-**8** nights on tape
+**9** nights on tape
 
-**[Dec 1, 1966](https://dialadead.com/show/1966-12-01)** first on tape
+**[Nov 29, 1966](https://dialadead.com/show/1966-11-29)** first on tape
 
 **[Mar 28, 1995](https://dialadead.com/show/1995-03-28)** last on tape
 
@@ -14,20 +14,21 @@ The Grateful Dead played Big Boy Pete on 8 nights that survive on tape, from Dec
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1966: 1, 1969: 2, 1970: 2, 1978: 1, 1985: 1, 1995: 1
+1966: 2, 1969: 2, 1970: 2, 1978: 1, 1985: 1, 1995: 1
 
 ## LONGEST VERSIONS ON TAPE
 
 - 4:11[March 1, 1970](https://dialadead.com/show/1970-03-01) — Family Dog at the Great Highway, San Francisco, CA
 - 3:28[December 31, 1969](https://dialadead.com/show/1969-12-31) — Boston Tea Party, Boston, MA
-- 3:26[March 28, 1995](https://dialadead.com/show/1995-03-28) — The Omni, Atlanta, GA
+- 3:24[November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
 - 3:18[September 6, 1969](https://dialadead.com/show/1969-09-06) — Family Dog at the Great Highway, San Francisco, CA
 - 3:10[November 17, 1978](https://dialadead.com/show/1978-11-17) — Rambler Room, Loyola College, Chicago, IL
 
-## EVERY NIGHT (8)
+## EVERY NIGHT (9)
 
-### 1966 · 1 night
+### 1966 · 2 nights
 
+- [November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
 - [December 1, 1966](https://dialadead.com/show/1966-12-01) — The Matrix, San Francisco, CA
 
 ### 1969 · 2 nights

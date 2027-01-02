@@ -53,7 +53,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1966 · 5 nights
 
 - [July 16, 1966](https://dialadead.com/show/1966-07-16) — Fillmore Auditorium, San Francisco, CA
-- [July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, British Columbia
+- [July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
 - [September 16, 1966](https://dialadead.com/show/1966-09-16) — Avalon Ballroom, San Francisco, CA
 - [October 7, 1966](https://dialadead.com/show/1966-10-07) — Winterland Arena, San Francisco, CA
 - [November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA

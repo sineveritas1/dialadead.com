@@ -31,6 +31,12 @@ def get(path):
         with open(f, 'wb') as o: o.write(data)
     return open(f, encoding='utf-8').read()
 
+# Letters and spellings broken in the source.
+FIX = {'Caf\ufffd': 'Café', 'Daniel\ufffdMeyer': 'Daniel-Meyer', 'K\ufffdbel': 'Köbel', 'R\ufffdsselsheim': 'Rüsselsheim', 'Z\ufffdnith': 'Zénith', 'Oakand': 'Oakland', 'Niagra': 'Niagara', 'Glen Falls': 'Glens Falls'}
+def fixed(s):
+    for a, b in FIX.items(): s = s.replace(a, b)
+    return s
+
 def show(v):
     sets = []
     for t in v[':sets'] or []:
@@ -41,7 +47,7 @@ def show(v):
     if len(sets) == 2 and sets[1]['name'] == 'Encore': sets[0]['name'] = 'Setlist'
     if sets: sets[-1]['songs'][-1] = sets[-1]['songs'][-1].removesuffix(' >')
     place = [v[':city'], v[':state'] or v[':country']]
-    return {'venue': (v[':venue'] or '').strip(), 'city': ', '.join(x for x in place if x), 'sets': sets}
+    return {'venue': fixed((v[':venue'] or '').strip()), 'city': fixed(', '.join(x for x in place if x)), 'sets': sets}
 
 def main():
     from build_pages import songs_by_date
@@ -49,10 +55,12 @@ def main():
     for y in range(1965, 1996):
         data = yaml.load(get(f'data/gdshowsdb/{y}.yaml'), getattr(yaml, 'CSafeLoader', yaml.SafeLoader))
         for k, v in sorted(data.items()): out.setdefault(k[:10].replace('/', '-'), []).append(show(v))
+    for d, real in {'1970-03-24': '1970-03-23', '1982-11-26': '1982-11-25'}.items():     # one concert, dated a day apart by the tapes and the list
+        if not any(x['sets'] for x in out.get(d, [])): out[d] = json.loads(json.dumps(out[real]))
     for d, shows in out.items():
         on_tape = set(tape.get(d, [])) - {'Drums', 'Space'}
         listed = {s.removesuffix(' >') for x in shows for t in x['sets'] for s in t['songs']}
-        if listed and len(on_tape) > 3 and len(on_tape & listed) / len(on_tape) < AGREE:
+        if listed and len(on_tape) > 3 and len(on_tape & listed) / len(on_tape) < AGREE and len(on_tape & listed) / len(listed - {'Drums', 'Space'} or listed) < AGREE:     # a tape with more on it (Dylan's sets, 1987) doesn't make the list wrong
             left.append(d)
             for x in shows: x['sets'] = []; x['disputed'] = True
     shutil.rmtree('setlists', ignore_errors=True); os.makedirs('setlists')

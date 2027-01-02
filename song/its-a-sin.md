@@ -2,9 +2,9 @@
 
 # It's a Sin
 
-The Grateful Dead played It's a Sin on 12 nights that survive on tape, from March 12, 1966 to June 18, 1974. The most on tape from one year is 7, in 1969. The longest gap between tapes is 4.8 years, from August 28, 1969 to June 18, 1974.
+The Grateful Dead played It's a Sin on 15 nights that survive on tape, from March 12, 1966 to June 18, 1974. The most on tape from one year is 8, in 1969. The longest gap between tapes is 4.0 years, from June 4, 1970 to June 18, 1974.
 
-**12** nights on tape
+**15** nights on tape
 
 **[Mar 12, 1966](https://dialadead.com/show/1966-03-12)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played It's a Sin on 12 nights that survive on tape, from Marc
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1966: 3, 1968: 1, 1969: 7, 1974: 1
+1966: 4, 1968: 1, 1969: 8, 1970: 1, 1974: 1
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -24,27 +24,33 @@ The Grateful Dead played It's a Sin on 12 nights that survive on tape, from Marc
 - 5:25[April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
 - 5:23[April 5, 1969](https://dialadead.com/show/1969-04-05) — Avalon Ballroom, San Francisco, CA
 
-## EVERY NIGHT (12)
+## EVERY NIGHT (15)
 
-### 1966 · 3 nights
+### 1966 · 4 nights
 
-- [March 12, 1966](https://dialadead.com/show/1966-03-12) — Danish Center, ???, CA
+- [March 12, 1966](https://dialadead.com/show/1966-03-12) — Danish Center, Los Angeles, CA
 - [March 19, 1966](https://dialadead.com/show/1966-03-19) — Carthay Studios, Los Angeles, CA
 - [May 19, 1966](https://dialadead.com/show/1966-05-19) — Avalon Ballroom, San Francisco, CA
+- [November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
 
 ### 1968 · 1 night
 
 - [October 10, 1968](https://dialadead.com/show/1968-10-10) — The Matrix, San Francisco, CA
 
-### 1969 · 7 nights
+### 1969 · 8 nights
 
 - [April 5, 1969](https://dialadead.com/show/1969-04-05) — Avalon Ballroom, San Francisco, CA
 - [April 11, 1969](https://dialadead.com/show/1969-04-11) — University Auditorium, U. Arizona, Tucson, AZ
-- [April 15, 1969](https://dialadead.com/show/1969-04-15) — The Music Box, Omaha, NB
+- [April 15, 1969](https://dialadead.com/show/1969-04-15) — The Music Box, Omaha, NE
 - [April 17, 1969](https://dialadead.com/show/1969-04-17) — Washington University, St. Louis, MO
 - [April 23, 1969](https://dialadead.com/show/1969-04-23) — The Ark, Boston, MA
 - [April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
+- [June 22, 1969](https://dialadead.com/show/1969-06-22) — Central Park, New York, NY
 - [August 28, 1969](https://dialadead.com/show/1969-08-28) — Family Dog at the Great Highway, San Francisco, CA
+
+### 1970 · 1 night
+
+- [June 4, 1970](https://dialadead.com/show/1970-06-04) — Fillmore West, San Francisco, CA
 
 ### 1974 · 1 night
 

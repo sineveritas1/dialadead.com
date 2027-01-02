@@ -2,7 +2,7 @@
 
 # Omaha Civic Auditorium
 
-Omaha, Nb
+Omaha, NE
 
 **2** nights on tape
 

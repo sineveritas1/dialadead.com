@@ -2,9 +2,9 @@
 
 # The Same Thing
 
-The Grateful Dead played The Same Thing on 47 nights that survive on tape, from September 16, 1966 to July 5, 1995. The most on tape from one year is 13, in 1993. The longest gap between tapes is 20.0 years, from December 31, 1971 to December 28, 1991.
+The Grateful Dead played The Same Thing on 48 nights that survive on tape, from September 16, 1966 to July 5, 1995. The most on tape from one year is 13, in 1993. The longest gap between tapes is 20.0 years, from December 31, 1971 to December 28, 1991.
 
-**47** nights on tape
+**48** nights on tape
 
 **[Sep 16, 1966](https://dialadead.com/show/1966-09-16)** first on tape
 
@@ -14,15 +14,15 @@ The Grateful Dead played The Same Thing on 47 nights that survive on tape, from 
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1966: 5, 1967: 1, 1971: 1, 1991: 1, 1992: 10, 1993: 13, 1994: 10, 1995: 6
+1966: 5, 1967: 1, 1971: 1, 1991: 1, 1992: 10, 1993: 13, 1994: 11, 1995: 6
 
 ## LONGEST VERSIONS ON TAPE
 
-- 13:12[November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
+- 12:52[September 16, 1966](https://dialadead.com/show/1966-09-16) — Avalon Ballroom, San Francisco, CA
+- 12:09[November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
 - 12:09[March 18, 1967](https://dialadead.com/show/1967-03-18) — Winterland Arena, San Francisco, CA
 - 12:07[December 28, 1991](https://dialadead.com/show/1991-12-28) — Oakland-Alameda County Coliseum, Oakland, CA
 - 10:19[March 5, 1992](https://dialadead.com/show/1992-03-05) — Hampton Coliseum, Hampton, VA
-- 9:50[November 19, 1966](https://dialadead.com/show/1966-11-19) — Fillmore Auditorium, San Francisco, CA
 
 ## WHAT CAME NEXT
 
@@ -36,7 +36,7 @@ The songs that most often followed The Same Thing in the same set, out of 46 tim
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (47)
+## EVERY NIGHT (48)
 
 ### 1966 · 5 nights
 
@@ -44,7 +44,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [November 18, 1966](https://dialadead.com/show/1966-11-18) — Fillmore Auditorium, San Francisco, CA
 - [November 19, 1966](https://dialadead.com/show/1966-11-19) — Fillmore Auditorium, San Francisco, CA
 - [November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
-- [December 5, 1966](https://dialadead.com/show/1966-12-05) — Studio, San Francisco, CA
+- [December 5, 1966](https://dialadead.com/show/1966-12-05) — Studio session, San Francisco, CA
 
 ### 1967 · 1 night
 
@@ -63,7 +63,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [February 24, 1992](https://dialadead.com/show/1992-02-24) — Oakland Coliseum Arena, Oakland, CA
 - [March 5, 1992](https://dialadead.com/show/1992-03-05) — Hampton Coliseum, Hampton, VA
 - [March 13, 1992](https://dialadead.com/show/1992-03-13) — Nassau Coliseum, Uniondale, NY
-- [March 20, 1992](https://dialadead.com/show/1992-03-20) — Copps Coliseum, Hamilton Ontario, CA
+- [March 20, 1992](https://dialadead.com/show/1992-03-20) — Copps Coliseum, Hamilton, Ontario, Canada
 - [May 24, 1992](https://dialadead.com/show/1992-05-24) — Shoreline Amphitheatre, Mountain View, CA
 - [June 6, 1992](https://dialadead.com/show/1992-06-06) — Rich Stadium, Orchard Park, NY
 - [June 15, 1992](https://dialadead.com/show/1992-06-15) — Giants Stadium, East Rutherford, NJ
@@ -87,13 +87,14 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 29, 1993](https://dialadead.com/show/1993-09-29) — Boston Garden, Boston, MA
 - [December 13, 1993](https://dialadead.com/show/1993-12-13) — San Diego International Sports Arena, San Diego, CA
 
-### 1994 · 10 nights
+### 1994 · 11 nights
 
 - [March 21, 1994](https://dialadead.com/show/1994-03-21) — Richfield Coliseum, Richfield, OH
 - [March 30, 1994](https://dialadead.com/show/1994-03-30) — The Omni, Atlanta, GA
 - [June 10, 1994](https://dialadead.com/show/1994-06-10) — Cal Expo, Sacramento, CA
 - [June 24, 1994](https://dialadead.com/show/1994-06-24) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - [July 21, 1994](https://dialadead.com/show/1994-07-21) — Deer Creek Music Center, Noblesville, IN
+- [August 1, 1994](https://dialadead.com/show/1994-08-01) — The Palace, Auburn Hills, MI
 - [September 17, 1994](https://dialadead.com/show/1994-09-17) — Shoreline Amphitheatre, Mountain View, CA
 - [October 7, 1994](https://dialadead.com/show/1994-10-07) — The Spectrum, Philadelphia, PA
 - [October 18, 1994](https://dialadead.com/show/1994-10-18) — Madison Square Garden, New York, NY

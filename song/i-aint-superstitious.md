@@ -2,11 +2,11 @@
 
 # I Ain't Superstitious
 
-The Grateful Dead played I Ain't Superstitious on 6 nights that survive on tape, from March 21, 1985 to June 28, 1985.
+The Grateful Dead played I Ain't Superstitious on 7 nights that survive on tape, from October 31, 1984 to June 28, 1985.
 
-**6** nights on tape
+**7** nights on tape
 
-**[Mar 21, 1985](https://dialadead.com/show/1985-03-21)** first on tape
+**[Oct 31, 1984](https://dialadead.com/show/1984-10-31)** first on tape
 
 **[Jun 28, 1985](https://dialadead.com/show/1985-06-28)** last on tape
 
@@ -14,14 +14,18 @@ The Grateful Dead played I Ain't Superstitious on 6 nights that survive on tape,
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1985: 6
+1984: 1, 1985: 6
 
 ## LONGEST VERSIONS ON TAPE
 
-- 8:10[June 28, 1985](https://dialadead.com/show/1985-06-28) — Hershey Park Stadium, Hershey, PA
+- 5:27[October 31, 1984](https://dialadead.com/show/1984-10-31) — Berkeley Community Theater, Berkeley, CA
 - 2:38[June 21, 1985](https://dialadead.com/show/1985-06-21) — Alpine Valley Music Theatre, East Troy, WI
 
-## EVERY NIGHT (6)
+## EVERY NIGHT (7)
+
+### 1984 · 1 night
+
+- [October 31, 1984](https://dialadead.com/show/1984-10-31) — Berkeley Community Theater, Berkeley, CA
 
 ### 1985 · 6 nights
 

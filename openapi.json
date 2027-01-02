@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Dial-A-Dead open data",
-    "version": "1.8.0",
+    "version": "1.9.0",
     "description": "Grateful Dead shows, songs and history. Free: no key, no wallet. Read-only.",
     "contact": {
       "name": "NeonDeadhead (publisher, https://neondeadhead.com)",
@@ -333,7 +333,7 @@
     },
     "/shape/morning-dew.json": {
       "get": {
-        "summary": "How loud each of 237 versions of Morning Dew is from start to end, with the quietest and loudest moments, who was in the band and the songs either side",
+        "summary": "How loud each of 246 versions of Morning Dew is from start to end, with the quietest and loudest moments, who was in the band and the songs either side",
         "operationId": "shapeMorningDew",
         "responses": {
           "200": {
@@ -347,7 +347,7 @@
     },
     "/shape/eyes-of-the-world.json": {
       "get": {
-        "summary": "How loud each of 359 versions of Eyes of the World is from start to end, with the quietest and loudest moments, tempo, who was in the band and the songs either side",
+        "summary": "How loud each of 369 versions of Eyes of the World is from start to end, with the quietest and loudest moments, tempo, who was in the band and the songs either side",
         "operationId": "shapeEyesOfTheWorld",
         "responses": {
           "200": {
@@ -361,8 +361,22 @@
     },
     "/remembers.json": {
       "get": {
-        "summary": "359 nights of Eyes of the World in order, told by the song: facts, how unusual each night was (0 to 100), five measured colors and the shape",
+        "summary": "369 nights of Eyes of the World in order, told by the song: facts, how unusual each night was (0 to 100), five measured colors and the shape",
         "operationId": "songRemembers",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/orbs.json": {
+      "get": {
+        "summary": "Up to five measured numbers and five colors for every recorded show, each ranked against the shows around it",
+        "operationId": "showOrbs",
         "responses": {
           "200": {
             "description": "OK",

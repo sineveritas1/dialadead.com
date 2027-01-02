@@ -2,11 +2,11 @@
 
 # Black Muddy River
 
-The Grateful Dead played Black Muddy River on 65 nights that survive on tape, from April 8, 1984 to July 9, 1995. The most on tape from one year is 26, in 1987. The longest gap between tapes is 3.9 years, from August 13, 1991 to June 24, 1995.
+The Grateful Dead played Black Muddy River on 65 nights that survive on tape, from December 1, 1986 to July 9, 1995. The most on tape from one year is 26, in 1987. The longest gap between tapes is 3.9 years, from August 13, 1991 to June 24, 1995.
 
 **65** nights on tape
 
-**[Apr 8, 1984](https://dialadead.com/show/1984-04-08)** first on tape
+**[Dec 1, 1986](https://dialadead.com/show/1986-12-01)** first on tape
 
 **[Jul 9, 1995](https://dialadead.com/show/1995-07-09)** last on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Black Muddy River on 65 nights that survive on tape, fr
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1984: 1, 1986: 4, 1987: 26, 1988: 18, 1989: 9, 1990: 4, 1991: 1, 1995: 2
+1986: 4, 1987: 26, 1988: 18, 1989: 10, 1990: 4, 1991: 1, 1995: 2
 
 ## THE STORY
 
@@ -59,10 +59,6 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ## EVERY NIGHT (65)
 
-### 1984 · 1 night
-
-- [April 8, 1984](https://dialadead.com/show/1984-04-08) — The Centrum, Worcester, MA
-
 ### 1986 · 4 nights
 
 - [December 1, 1986](https://dialadead.com/show/1986-12-01) — Club Front, San Rafael, CA
@@ -92,7 +88,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [August 18, 1987](https://dialadead.com/show/1987-08-18) — Compton Terrace Amphitheatre, Tempe, AZ
 - [September 8, 1987](https://dialadead.com/show/1987-09-08) — Providence Civic Center, Providence, RI
 - [September 12, 1987](https://dialadead.com/show/1987-09-12) — Capital Centre, Landover, MD
-- [September 16, 1987](https://dialadead.com/show/1987-09-16) — Madison Square Garden, NYC, NY
+- [September 16, 1987](https://dialadead.com/show/1987-09-16) — Madison Square Garden, New York, NY
 - [September 19, 1987](https://dialadead.com/show/1987-09-19) — Madison Square Garden, New York, NY
 - [October 2, 1987](https://dialadead.com/show/1987-10-02) — Shoreline Amphitheatre, Mountain View, CA
 - [November 6, 1987](https://dialadead.com/show/1987-11-06) — Henry J Kaiser Convention Center, Oakland, CA
@@ -113,15 +109,16 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 29, 1988](https://dialadead.com/show/1988-07-29) — Laguna Seca Recreation Area, Monterey, CA
 - [August 26, 1988](https://dialadead.com/show/1988-08-26) — Tacoma Dome, Tacoma, WA
 - [September 8, 1988](https://dialadead.com/show/1988-09-08) — The Spectrum, Philadelphia, PA
-- [September 14, 1988](https://dialadead.com/show/1988-09-14) — Madison Square Garden, NYC, NY
-- [September 18, 1988](https://dialadead.com/show/1988-09-18) — Madison Square Garden, NYC, NY
+- [September 14, 1988](https://dialadead.com/show/1988-09-14) — Madison Square Garden, New York, NY
+- [September 18, 1988](https://dialadead.com/show/1988-09-18) — Madison Square Garden, New York, NY
 - [October 2, 1988](https://dialadead.com/show/1988-10-02) — Shoreline Amphitheatre, Mountain View, CA
 - [October 14, 1988](https://dialadead.com/show/1988-10-14) — Miami Arena, Miami, FL
 - [October 20, 1988](https://dialadead.com/show/1988-10-20) — The Summit, Houston, TX
 - [December 11, 1988](https://dialadead.com/show/1988-12-11) — Long Beach Arena, Long Beach, CA
 
-### 1989 · 9 nights
+### 1989 · 10 nights
 
+- [February 6, 1989](https://dialadead.com/show/1989-02-06) — Henry J Kaiser Convention Center, Oakland, CA
 - [April 3, 1989](https://dialadead.com/show/1989-04-03) — Civic Arena, Pittsburgh, PA
 - [April 12, 1989](https://dialadead.com/show/1989-04-12) — Rosemont Horizon, Rosemont, IL
 - [May 6, 1989](https://dialadead.com/show/1989-05-06) — Frost Amphitheatre, Palo Alto, CA

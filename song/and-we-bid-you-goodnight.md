@@ -2,9 +2,9 @@
 
 # And We Bid You Goodnight
 
-The Grateful Dead played And We Bid You Goodnight on 49 nights that survive on tape, from January 22, 1968 to September 26, 1991. The most on tape from one year is 18, in 1969. The longest gap between tapes is 14.7 years, from October 20, 1974 to July 17, 1989.
+The Grateful Dead played And We Bid You Goodnight on 51 nights that survive on tape, from January 22, 1968 to September 26, 1991. The most on tape from one year is 18, in 1969. The longest gap between tapes is 14.7 years, from October 20, 1974 to July 17, 1989.
 
-**49** nights on tape
+**51** nights on tape
 
 **[Jan 22, 1968](https://dialadead.com/show/1968-01-22)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played And We Bid You Goodnight on 49 nights that survive on t
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1968: 9, 1969: 18, 1970: 5, 1971: 2, 1973: 3, 1974: 2, 1989: 6, 1990: 3, 1991: 1
+1968: 9, 1969: 18, 1970: 7, 1971: 2, 1973: 3, 1974: 2, 1989: 6, 1990: 3, 1991: 1
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -22,9 +22,9 @@ The Grateful Dead played And We Bid You Goodnight on 49 nights that survive on t
 - 5:04[May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
 - 4:49[July 17, 1989](https://dialadead.com/show/1989-07-17) — Alpine Valley Music Theatre, East Troy, WI
 - 4:40[December 21, 1968](https://dialadead.com/show/1968-12-21) — Shrine Exhibition Hall, Los Angeles, CA
-- 4:39[February 12, 1969](https://dialadead.com/show/1969-02-12) — Fillmore East, New York City, NY
+- 4:39[February 12, 1969](https://dialadead.com/show/1969-02-12) — Fillmore East, New York, NY
 
-## EVERY NIGHT (49)
+## EVERY NIGHT (51)
 
 ### 1968 · 9 nights
 
@@ -44,7 +44,7 @@ The Grateful Dead played And We Bid You Goodnight on 49 nights that survive on t
 - [February 5, 1969](https://dialadead.com/show/1969-02-05) — Soldiers & Sailors Memorial Auditorium, Kansas City, KS
 - [February 6, 1969](https://dialadead.com/show/1969-02-06) — Kiel Auditorium, St. Louis, MO
 - [February 7, 1969](https://dialadead.com/show/1969-02-07) — Stanley Theater, Pittsburgh, PA
-- [February 12, 1969](https://dialadead.com/show/1969-02-12) — Fillmore East, New York City, NY
+- [February 12, 1969](https://dialadead.com/show/1969-02-12) — Fillmore East, New York, NY
 - [February 15, 1969](https://dialadead.com/show/1969-02-15) — Electric Factory, Philadelphia, PA
 - [February 28, 1969](https://dialadead.com/show/1969-02-28) — Fillmore West, San Francisco, CA
 - [March 2, 1969](https://dialadead.com/show/1969-03-02) — Fillmore West, San Francisco, CA
@@ -59,17 +59,19 @@ The Grateful Dead played And We Bid You Goodnight on 49 nights that survive on t
 - [December 12, 1969](https://dialadead.com/show/1969-12-12) — Thelma Theater, Los Angeles, CA
 - [December 30, 1969](https://dialadead.com/show/1969-12-30) — Boston Tea Party, Boston, MA
 
-### 1970 · 5 nights
+### 1970 · 7 nights
 
-- [February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York , NY
-- [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York , NY
+- [February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
+- [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York, NY
 - [March 20, 1970](https://dialadead.com/show/1970-03-20) — Capitol Theater, Port Chester, NY
+- [March 21, 1970](https://dialadead.com/show/1970-03-21) — Capitol Theater, Port Chester, NY
 - [May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
+- [September 18, 1970](https://dialadead.com/show/1970-09-18) — Fillmore East, New York, NY
 - [September 20, 1970](https://dialadead.com/show/1970-09-20) — Fillmore East, New York, NY
 
 ### 1971 · 2 nights
 
-- [April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York City, NY
+- [April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York, NY
 - [August 15, 1971](https://dialadead.com/show/1971-08-15) — Berkeley Community Theater, Berkeley, CA
 
 ### 1973 · 3 nights

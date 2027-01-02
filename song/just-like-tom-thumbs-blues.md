@@ -2,9 +2,9 @@
 
 # Just Like Tom Thumb's Blues
 
-The Grateful Dead played Just Like Tom Thumb's Blues on 54 nights that survive on tape, from March 27, 1985 to June 28, 1995. The most on tape from one year is 12, in 1993.
+The Grateful Dead played Just Like Tom Thumb's Blues on 56 nights that survive on tape, from March 27, 1985 to June 28, 1995. The most on tape from one year is 12, in 1993.
 
-**54** nights on tape
+**56** nights on tape
 
 **[Mar 27, 1985](https://dialadead.com/show/1985-03-27)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Just Like Tom Thumb's Blues on 54 nights that survive o
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1985: 5, 1986: 3, 1987: 2, 1988: 1, 1989: 3, 1990: 4, 1991: 6, 1992: 6, 1993: 12, 1994: 8, 1995: 4
+1985: 5, 1986: 3, 1987: 2, 1988: 1, 1989: 3, 1990: 4, 1991: 6, 1992: 7, 1993: 12, 1994: 8, 1995: 5
 
 ## THE STORY
 
@@ -76,7 +76,7 @@ The songs that most often followed Just Like Tom Thumb's Blues in the same set, 
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (54)
+## EVERY NIGHT (56)
 
 ### 1985 · 5 nights
 
@@ -99,7 +99,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1988 · 1 night
 
-- [September 22, 1988](https://dialadead.com/show/1988-09-22) — Madison Square Garden, NYC, NY
+- [September 22, 1988](https://dialadead.com/show/1988-09-22) — Madison Square Garden, New York, NY
 
 ### 1989 · 3 nights
 
@@ -123,7 +123,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 31, 1991](https://dialadead.com/show/1991-10-31) — Oakland-Alameda County Coliseum, Oakland, CA
 - [December 30, 1991](https://dialadead.com/show/1991-12-30) — Oakland Coliseum Arena, Oakland, CA
 
-### 1992 · 6 nights
+### 1992 · 7 nights
 
 - [March 5, 1992](https://dialadead.com/show/1992-03-05) — Hampton Coliseum, Hampton, VA
 - [March 12, 1992](https://dialadead.com/show/1992-03-12) — Nassau Coliseum, Uniondale, NY
@@ -131,6 +131,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 8, 1992](https://dialadead.com/show/1992-06-08) — Richfield Coliseum, Richfield, OH
 - [June 18, 1992](https://dialadead.com/show/1992-06-18) — Charlotte Coliseum, Charlotte, NC
 - [June 28, 1992](https://dialadead.com/show/1992-06-28) — Deer Creek Music Center, Noblesville, IN
+- [December 5, 1992](https://dialadead.com/show/1992-12-05) — Compton Terrace Amphitheatre, Tempe, AZ
 
 ### 1993 · 12 nights
 
@@ -143,7 +144,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 25, 1993](https://dialadead.com/show/1993-06-25) — Robert F. Kennedy Stadium, Washington, DC
 - [August 26, 1993](https://dialadead.com/show/1993-08-26) — Shoreline Amphitheatre, Mountain View, CA
 - [September 10, 1993](https://dialadead.com/show/1993-09-10) — Richfield Coliseum, Richfield, OH
-- [September 17, 1993](https://dialadead.com/show/1993-09-17) — Madison Square Garden, New York , NY
+- [September 17, 1993](https://dialadead.com/show/1993-09-17) — Madison Square Garden, New York, NY
 - [September 25, 1993](https://dialadead.com/show/1993-09-25) — Boston Garden, Boston, MA
 - [December 10, 1993](https://dialadead.com/show/1993-12-10) — Los Angeles Sports Arena, Los Angeles, CA
 
@@ -155,11 +156,12 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 17, 1994](https://dialadead.com/show/1994-07-17) — RFK Stadium, Washington, DC
 - [July 27, 1994](https://dialadead.com/show/1994-07-27) — Riverport Amphitheatre, Maryland Heights, MO
 - [October 1, 1994](https://dialadead.com/show/1994-10-01) — Boston Garden, Boston, MA
-- [October 15, 1994](https://dialadead.com/show/1994-10-15) — Madison Square Garden, New York City, NY
+- [October 15, 1994](https://dialadead.com/show/1994-10-15) — Madison Square Garden, New York, NY
 - [December 18, 1994](https://dialadead.com/show/1994-12-18) — Sports Arena, Los Angeles, CA
 
-### 1995 · 4 nights
+### 1995 · 5 nights
 
+- [February 25, 1995](https://dialadead.com/show/1995-02-25) — Oakland-Alameda County Coliseum, Oakland, CA
 - [March 18, 1995](https://dialadead.com/show/1995-03-18) — The Spectrum, Philadelphia, PA
 - [May 21, 1995](https://dialadead.com/show/1995-05-21) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - [May 29, 1995](https://dialadead.com/show/1995-05-29) — Portland Meadows, Portland, OR

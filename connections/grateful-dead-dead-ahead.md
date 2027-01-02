@@ -7,7 +7,7 @@ Dead Ahead is a concert video by the [Grateful Dead](https://dialadead.com/conne
 ## HEAR THE NIGHTS IT NAMES
 
 - [October 30, 1980](https://dialadead.com/show/1980-10-30) — Radio City Music Hall, New York, NY
-- [October 31, 1980](https://dialadead.com/show/1980-10-31) — Radio City Music Hall, New York City, NY
+- [October 31, 1980](https://dialadead.com/show/1980-10-31) — Radio City Music Hall, New York, NY
 
 ## THE FULL STORY
 

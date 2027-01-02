@@ -20,7 +20,7 @@ The Grateful Dead played Mason's Children on 17 nights that survive on tape, fro
 
 - 11:30[December 28, 1969](https://dialadead.com/show/1969-12-28) — International Speedway, Hollywood, FL
 - 10:01[December 29, 1969](https://dialadead.com/show/1969-12-29) — Boston Tea Party, Boston, MA
-- 8:57[February 5, 1970](https://dialadead.com/show/1970-02-05) — Fillmore West, San Francisco, CA
+- 8:55[February 5, 1970](https://dialadead.com/show/1970-02-05) — Fillmore West, San Francisco, CA
 - 8:18[December 31, 1969](https://dialadead.com/show/1969-12-31) — Boston Tea Party, Boston, MA
 - 7:29[December 20, 1969](https://dialadead.com/show/1969-12-20) — Fillmore Auditorium, San Francisco, CA
 
@@ -46,15 +46,15 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1970 · 11 nights
 
-- [January 2, 1970](https://dialadead.com/show/1970-01-02) — Fillmore East (Early and Late Shows), New York City, NY
-- [January 3, 1970](https://dialadead.com/show/1970-01-03) — Fillmore East, New York City, NY
+- [January 2, 1970](https://dialadead.com/show/1970-01-02) — Fillmore East (Early and Late Shows), New York, NY
+- [January 3, 1970](https://dialadead.com/show/1970-01-03) — Fillmore East, New York, NY
 - [January 10, 1970](https://dialadead.com/show/1970-01-10) — Golden Hall, San Diego, CA
 - [January 17, 1970](https://dialadead.com/show/1970-01-17) — Oregon State University, Corvallis, OR
 - [January 24, 1970](https://dialadead.com/show/1970-01-24) — Honolulu Civic Auditorium, Honolulu, HI
 - [January 31, 1970](https://dialadead.com/show/1970-01-31) — The Warehouse, New Orleans, LA
 - [February 2, 1970](https://dialadead.com/show/1970-02-02) — The Fabulous Fox Theatre, St. Louis, MO
 - [February 5, 1970](https://dialadead.com/show/1970-02-05) — Fillmore West, San Francisco, CA
-- [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York , NY
+- [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York, NY
 - [February 23, 1970](https://dialadead.com/show/1970-02-23) — The Auditorium, Austin, TX
 - [February 28, 1970](https://dialadead.com/show/1970-02-28) — Family Dog at the Great Highway, San Francisco, CA
 

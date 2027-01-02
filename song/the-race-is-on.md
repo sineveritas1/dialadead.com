@@ -2,9 +2,9 @@
 
 # The Race Is On
 
-The Grateful Dead played The Race Is On on 58 nights that survive on tape, from December 31, 1969 to May 20, 1995. The most on tape from one year is 25, in 1973. The longest gap between tapes is 6.0 years, from October 19, 1974 to October 2, 1980.
+The Grateful Dead played The Race Is On on 61 nights that survive on tape, from December 31, 1969 to May 20, 1995. The most on tape from one year is 25, in 1973. The longest gap between tapes is 5.9 years, from October 19, 1974 to September 27, 1980.
 
-**58** nights on tape
+**61** nights on tape
 
 **[Dec 31, 1969](https://dialadead.com/show/1969-12-31)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played The Race Is On on 58 nights that survive on tape, from 
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1969: 1, 1970: 5, 1973: 25, 1974: 9, 1980: 7, 1981: 4, 1986: 1, 1989: 2, 1990: 1, 1991: 1, 1993: 1, 1995: 1
+1969: 1, 1970: 6, 1973: 25, 1974: 9, 1980: 10, 1981: 4, 1986: 1, 1989: 1, 1990: 1, 1991: 1, 1993: 1, 1995: 1
 
 ## THE STORY
 
@@ -31,10 +31,10 @@ Story from [“The Race Is On” on Wikipedia](https://en.wikipedia.org/wiki/The
 ## LONGEST VERSIONS ON TAPE
 
 - 4:54[November 26, 1980](https://dialadead.com/show/1980-11-26) — The Sportatorium, Pembroke Pines, FL
+- 4:43[October 29, 1980](https://dialadead.com/show/1980-10-29) — Radio City Music Hall, New York, NY
 - 4:16[July 1, 1973](https://dialadead.com/show/1973-07-01) — Universal Amphitheatre, Universal City, CA
 - 4:08[November 9, 1973](https://dialadead.com/show/1973-11-09) — Winterland Arena, San Francisco, CA
 - 4:02[June 16, 1974](https://dialadead.com/show/1974-06-16) — Des Moines State Fair Grandstand, Des Moines, IA
-- 4:00[May 5, 1990](https://dialadead.com/show/1990-05-05) — Cal State Dominguez Hills, Carson, CA
 
 ## WHAT CAME NEXT
 
@@ -48,19 +48,20 @@ The songs that most often followed The Race Is On in the same set, out of 57 tim
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (58)
+## EVERY NIGHT (61)
 
 ### 1969 · 1 night
 
 - [December 31, 1969](https://dialadead.com/show/1969-12-31) — Boston Tea Party, Boston, MA
 
-### 1970 · 5 nights
+### 1970 · 6 nights
 
 - [January 31, 1970](https://dialadead.com/show/1970-01-31) — The Warehouse, New Orleans, LA
 - [February 5, 1970](https://dialadead.com/show/1970-02-05) — Fillmore West, San Francisco, CA
 - [May 1, 1970](https://dialadead.com/show/1970-05-01) — Alfred College, Alfred, NY
 - [May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
 - [May 7, 1970](https://dialadead.com/show/1970-05-07) — Dupont Gymnasium M.I.T., Cambridge, MA
+- [September 18, 1970](https://dialadead.com/show/1970-09-18) — Fillmore East, New York, NY
 
 ### 1973 · 25 nights
 
@@ -102,13 +103,16 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 21, 1974](https://dialadead.com/show/1974-09-21) — Palais Des Sports, Paris, France
 - [October 19, 1974](https://dialadead.com/show/1974-10-19) — Winterland Arena, San Francisco, CA
 
-### 1980 · 7 nights
+### 1980 · 10 nights
 
+- [September 27, 1980](https://dialadead.com/show/1980-09-27) — Warfield Theatre, San Francisco, CA
 - [October 2, 1980](https://dialadead.com/show/1980-10-02) — Warfield Theater, San Francisco, CA
 - [October 4, 1980](https://dialadead.com/show/1980-10-04) — Warfield Theater, San Francisco, CA
 - [October 9, 1980](https://dialadead.com/show/1980-10-09) — Warfield Theater, San Francisco, CA
 - [October 13, 1980](https://dialadead.com/show/1980-10-13) — Warfield Theater, San Francisco, CA
-- [October 27, 1980](https://dialadead.com/show/1980-10-27) — Radio City Music Hall, NYC, NY
+- [October 25, 1980](https://dialadead.com/show/1980-10-25) — Radio City Music Hall, New York, NY
+- [October 27, 1980](https://dialadead.com/show/1980-10-27) — Radio City Music Hall, New York, NY
+- [October 29, 1980](https://dialadead.com/show/1980-10-29) — Radio City Music Hall, New York, NY
 - [November 26, 1980](https://dialadead.com/show/1980-11-26) — The Sportatorium, Pembroke Pines, FL
 - [December 31, 1980](https://dialadead.com/show/1980-12-31) — Oakland Auditorium Arena, Oakland, CA
 
@@ -123,10 +127,9 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [May 3, 1986](https://dialadead.com/show/1986-05-03) — Cal Expo, Sacramento, CA
 
-### 1989 · 2 nights
+### 1989 · 1 night
 
 - [May 6, 1989](https://dialadead.com/show/1989-05-06) — Frost Amphitheatre, Palo Alto, CA
-- [September 27, 1989](https://dialadead.com/show/1989-09-27) — Warfield Theater, San Francisco, CA
 
 ### 1990 · 1 night
 
@@ -138,7 +141,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1993 · 1 night
 
-- [September 20, 1993](https://dialadead.com/show/1993-09-20) — Madison Square Garden, New York City, NY
+- [September 20, 1993](https://dialadead.com/show/1993-09-20) — Madison Square Garden, New York, NY
 
 ### 1995 · 1 night
 

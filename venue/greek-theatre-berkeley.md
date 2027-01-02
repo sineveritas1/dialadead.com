@@ -27,9 +27,9 @@ In 1967 [The Grateful Dead](https://dialadead.com/connections/the-grateful-dead-
 - [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 8
 - [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 8
 - [Loser](https://dialadead.com/song/loser) 8
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 8
 - [Wharf Rat](https://dialadead.com/song/wharf-rat) 8
 - [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 8
-- [I Need a Miracle](https://dialadead.com/song/i-need-a-miracle) 8
 
 ## EVERY NIGHT (28)
 

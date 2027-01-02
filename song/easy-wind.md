@@ -2,9 +2,9 @@
 
 # Easy Wind
 
-The Grateful Dead played Easy Wind on 40 nights that survive on tape, from August 21, 1969 to April 4, 1971. The most on tape from one year is 20, in 1970.
+The Grateful Dead played Easy Wind on 41 nights that survive on tape, from August 21, 1969 to April 4, 1971. The most on tape from one year is 21, in 1970.
 
-**40** nights on tape
+**41** nights on tape
 
 **[Aug 21, 1969](https://dialadead.com/show/1969-08-21)** first on tape
 
@@ -14,15 +14,15 @@ The Grateful Dead played Easy Wind on 40 nights that survive on tape, from Augus
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1969: 17, 1970: 20, 1971: 3
+1969: 17, 1970: 21, 1971: 3
 
 ## LONGEST VERSIONS ON TAPE
 
+- 12:09[March 21, 1970](https://dialadead.com/show/1970-03-21) — Capitol Theater, Port Chester, NY
 - 11:15[April 4, 1971](https://dialadead.com/show/1971-04-04) — Manhattan Center, New York, NY
 - 10:58[October 26, 1969](https://dialadead.com/show/1969-10-26) — Winterland Arena, San Francisco, CA
 - 10:50[August 23, 1969](https://dialadead.com/show/1969-08-23) — Pelletier Farm, St. Helens, OR
 - 10:33[January 30, 1970](https://dialadead.com/show/1970-01-30) — The Warehouse, New Orleans, LA
-- 10:17[February 19, 1971](https://dialadead.com/show/1971-02-19) — Capitol Theatre, Port Chester, NY
 
 ## WHAT CAME NEXT
 
@@ -36,7 +36,7 @@ The songs that most often followed Easy Wind in the same set, out of 46 times in
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (40)
+## EVERY NIGHT (41)
 
 ### 1969 · 17 nights
 
@@ -58,12 +58,13 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [December 12, 1969](https://dialadead.com/show/1969-12-12) — Thelma Theater, Los Angeles, CA
 - [December 29, 1969](https://dialadead.com/show/1969-12-29) — Boston Tea Party, Boston, MA
 
-### 1970 · 20 nights
+### 1970 · 21 nights
 
-- [January 2, 1970](https://dialadead.com/show/1970-01-02) — Fillmore East (Early and Late Shows), New York City, NY
+- [January 2, 1970](https://dialadead.com/show/1970-01-02) — Fillmore East (Early and Late Shows), New York, NY
 - [January 16, 1970](https://dialadead.com/show/1970-01-16) — Springer's Inn Portland, Portland, OR
 - [January 30, 1970](https://dialadead.com/show/1970-01-30) — The Warehouse, New Orleans, LA
 - [February 27, 1970](https://dialadead.com/show/1970-02-27) — Family Dog at the Great Highway, San Francisco, CA
+- [March 21, 1970](https://dialadead.com/show/1970-03-21) — Capitol Theater, Port Chester, NY
 - [April 24, 1970](https://dialadead.com/show/1970-04-24) — Mammoth Gardens, Denver, CO
 - [May 7, 1970](https://dialadead.com/show/1970-05-07) — Dupont Gymnasium M.I.T., Cambridge, MA
 - [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East (Late Show), New York, NY
@@ -72,8 +73,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 21, 1970](https://dialadead.com/show/1970-06-21) — Pauley Ballroom, U. of California, Berkeley, CA
 - [June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theater, Port Chester, NY
 - [July 1, 1970](https://dialadead.com/show/1970-07-01) — Winnipeg Fairgrounds, Winnipeg, Manitoba, Canada
-- [July 10, 1970](https://dialadead.com/show/1970-07-10) — Fillmore East, NYC, NY
-- [July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York City, NY
+- [July 10, 1970](https://dialadead.com/show/1970-07-10) — Fillmore East, New York, NY
+- [July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York, NY
 - [July 14, 1970](https://dialadead.com/show/1970-07-14) — Euphoria Ballroom, San Rafael, CA
 - [August 19, 1970](https://dialadead.com/show/1970-08-19) — Fillmore West, San Francisco, CA
 - [August 30, 1970](https://dialadead.com/show/1970-08-30) — KQED Studios, San Francisco, CA

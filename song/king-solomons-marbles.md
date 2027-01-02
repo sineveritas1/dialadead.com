@@ -21,7 +21,7 @@ The Grateful Dead played King Solomon's Marbles on 2 nights that survive on tape
 ### 1975 · 2 nights
 
 - [January 1, 1975](https://dialadead.com/show/1975-01-01) — Ace's Studio, Mill Valley, CA
-- [April 2, 1975](https://dialadead.com/show/1975-04-02) — Ace's Studio, Mill Valley, California
+- [April 2, 1975](https://dialadead.com/show/1975-04-02) — Ace's Studio, Mill Valley, CA
 
 ## ASK YOUR AI
 

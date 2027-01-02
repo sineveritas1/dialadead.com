@@ -6,7 +6,7 @@ Europe '72: Wembley Empire Pool, London, England ([4/7/1972](https://dialadead.c
 
 ## HEAR THE NIGHTS IT NAMES
 
-- [April 7, 1972](https://dialadead.com/show/1972-04-07) — Wembley Empire Pool, London, EN
+- [April 7, 1972](https://dialadead.com/show/1972-04-07) — Wembley Empire Pool, London, England
 
 ## THE FULL STORY
 

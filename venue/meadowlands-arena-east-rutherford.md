@@ -4,9 +4,9 @@
 
 East Rutherford, NJ
 
-**17** nights on tape
+**16** nights on tape
 
-**[1981](https://dialadead.com/show/1981-11-11)** first on tape
+**[1983](https://dialadead.com/show/1983-04-16)** first on tape
 
 **[1989](https://dialadead.com/show/1989-10-16)** last on tape
 
@@ -31,11 +31,7 @@ The [Grateful Dead](https://dialadead.com/connections/grateful-dead) played 16 t
 - [Brokedown Palace](https://dialadead.com/song/brokedown-palace) 5
 - [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 5
 
-## EVERY NIGHT (17)
-
-### 1981 · 1 night
-
-- [November 11, 1981](https://dialadead.com/show/1981-11-11)
+## EVERY NIGHT (16)
 
 ### 1983 · 2 nights
 

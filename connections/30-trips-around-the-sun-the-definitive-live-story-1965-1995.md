@@ -6,36 +6,36 @@
 
 ## HEAR ITS SONGS LIVE
 
-- [Caution (Do Not Stop on Tracks)](https://dialadead.com/song/caution-do-not-stop-on-tracks) 49
+- [Caution (Do Not Stop on Tracks)](https://dialadead.com/song/caution-do-not-stop-on-tracks) 50
 - [Viola Lee Blues](https://dialadead.com/song/viola-lee-blues) 27
-- [Cream Puff War](https://dialadead.com/song/cream-puff-war) 12
-- [Dancing in the Street](https://dialadead.com/song/dancing-in-the-street) 115
-- [Deep Elem Blues](https://dialadead.com/song/deep-elem-blues) 37
-- [Morning Dew](https://dialadead.com/song/morning-dew) 237
-- [Dark Star](https://dialadead.com/song/dark-star) 205
-- [Doin' That Rag](https://dialadead.com/song/doin-that-rag) 39
-- [Not Fade Away](https://dialadead.com/song/not-fade-away) 527
-- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 305
-- [High Time](https://dialadead.com/song/high-time) 124
-- [Bird Song](https://dialadead.com/song/bird-song) 290
-- [Ramble On Rose](https://dialadead.com/song/ramble-on-rose) 298
-- [Comes a Time](https://dialadead.com/song/comes-a-time) 67
-- [Tomorrow Is Forever](https://dialadead.com/song/tomorrow-is-forever) 7
-- [Here Comes Sunshine](https://dialadead.com/song/here-comes-sunshine) 62
-- [Let It Grow](https://dialadead.com/song/let-it-grow) 258
-- [Scarlet Begonias](https://dialadead.com/song/scarlet-begonias) 303
-- [Franklin's Tower](https://dialadead.com/song/franklins-tower) 218
-- [Samson and Delilah](https://dialadead.com/song/samson-and-delilah) 345
-- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 371
-- [Shakedown Street](https://dialadead.com/song/shakedown-street) 162
-- [Althea](https://dialadead.com/song/althea) 253
-- [Lost Sailor](https://dialadead.com/song/lost-sailor) 135
-- [Feel Like a Stranger](https://dialadead.com/song/feel-like-a-stranger) 194
+- [Cream Puff War](https://dialadead.com/song/cream-puff-war) 13
+- [Dancing in the Street](https://dialadead.com/song/dancing-in-the-street) 118
+- [Deep Elem Blues](https://dialadead.com/song/deep-elem-blues) 45
+- [Morning Dew](https://dialadead.com/song/morning-dew) 246
+- [Dark Star](https://dialadead.com/song/dark-star) 212
+- [Doin' That Rag](https://dialadead.com/song/doin-that-rag) 40
+- [Not Fade Away](https://dialadead.com/song/not-fade-away) 538
+- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 316
+- [High Time](https://dialadead.com/song/high-time) 129
+- [Bird Song](https://dialadead.com/song/bird-song) 299
+- [Ramble On Rose](https://dialadead.com/song/ramble-on-rose) 314
+- [Comes a Time](https://dialadead.com/song/comes-a-time) 68
+- [Tomorrow Is Forever](https://dialadead.com/song/tomorrow-is-forever) 9
+- [Here Comes Sunshine](https://dialadead.com/song/here-comes-sunshine) 63
+- [Let It Grow](https://dialadead.com/song/let-it-grow) 265
+- [Scarlet Begonias](https://dialadead.com/song/scarlet-begonias) 314
+- [Franklin's Tower](https://dialadead.com/song/franklins-tower) 222
+- [Samson and Delilah](https://dialadead.com/song/samson-and-delilah) 363
+- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 385
+- [Shakedown Street](https://dialadead.com/song/shakedown-street) 163
+- [Althea](https://dialadead.com/song/althea) 271
+- [Lost Sailor](https://dialadead.com/song/lost-sailor) 146
+- [Feel Like a Stranger](https://dialadead.com/song/feel-like-a-stranger) 203
 - [My Brother Esau](https://dialadead.com/song/my-brother-esau) 100
 - [Visions of Johanna](https://dialadead.com/song/visions-of-johanna) 8
-- [Blow Away](https://dialadead.com/song/blow-away) 21
+- [Blow Away](https://dialadead.com/song/blow-away) 23
 - [So Many Roads](https://dialadead.com/song/so-many-roads) 54
-- [Broken Arrow](https://dialadead.com/song/broken-arrow) 33
+- [Broken Arrow](https://dialadead.com/song/broken-arrow) 35
 
 ## THE FULL STORY
 

@@ -2,11 +2,11 @@
 
 # Every song had a life. Look one up.
 
-Pick a song to see the years it was played, when it vanished and when it came back. Counted from 2,035 nights on tape.
+Pick a song to see the years it was played, when it vanished and when it came back. Counted from 2,025 nights on tape.
 
 Shown here: Dark Star
 
-**205** nights on tape
+**212** nights on tape
 
 **Nov 14, 1967** first on tape
 
@@ -14,7 +14,7 @@ Shown here: Dark Star
 
 Longest gap between tapes: Jul 13, 1984 to Oct 9, 1989.
 
-[Play its last night, Mar 30, 1994](https://dialadead.com/?date=1994-03-30) · [Play all 205 in order](https://dialadead.com/?song=Dark+Star) · [See every date](https://dialadead.com/song/dark-star)
+[Play its last night, Mar 30, 1994](https://dialadead.com/?date=1994-03-30) · [Play all 212 in order](https://dialadead.com/?song=Dark+Star) · [See every date](https://dialadead.com/song/dark-star)
 
 ### See the numbers
 
@@ -24,10 +24,10 @@ Longest gap between tapes: Jul 13, 1984 to Oct 9, 1989.
 | 1966 | 0 |
 | 1967 | 1 |
 | 1968 | 22 |
-| 1969 | 60 |
-| 1970 | 20 |
+| 1969 | 64 |
+| 1970 | 22 |
 | 1971 | 10 |
-| 1972 | 30 |
+| 1972 | 31 |
 | 1973 | 18 |
 | 1974 | 6 |
 | 1975 | 0 |
@@ -54,7 +54,7 @@ Longest gap between tapes: Jul 13, 1984 to Oct 9, 1989.
 
 ## Longest versions
 
-[Play them in a row](https://dialadead.com/?mix=1972-05-11:Dark+Star~1973-12-06:Dark+Star~1972-09-21:Dark+Star~1973-11-11:Dark+Star~1972-05-25:Dark+Star~1972-12-11:Dark+Star~1972-09-10:Dark+Star~1973-03-28:Dark+Star~1972-04-08:Dark+Star~1974-09-10:Dark+Star&name=Longest+Dark+Star)
+[Play them in a row](https://dialadead.com/?mix=1972-05-11:Dark+Star~1973-12-06:Dark+Star~1972-09-21:Dark+Star~1973-11-11:Dark+Star~1972-05-25:Dark+Star~1972-12-11:Dark+Star~1972-11-13:Dark+Star~1972-09-10:Dark+Star~1973-03-28:Dark+Star~1972-04-08:Dark+Star&name=Longest+Dark+Star)
 
 | Night | Length |
 | --- | --- |
@@ -72,7 +72,7 @@ The longest gaps between two nights on tape, for songs found on 40 or more.
 | --- | --- |
 | [New Speedway Boogie](https://dialadead.com/song/new-speedway-boogie) · [Sep 20, 1970](https://dialadead.com/?date=1970-09-20) to [Feb 19, 1991](https://dialadead.com/?date=1991-02-19) | 20.4 years |
 | [The Same Thing](https://dialadead.com/song/the-same-thing) · [Dec 31, 1971](https://dialadead.com/?date=1971-12-31) to [Dec 28, 1991](https://dialadead.com/?date=1991-12-28) | 20.0 years |
-| [Death Don't Have No Mercy](https://dialadead.com/song/death-dont-have-no-mercy) · [Mar 21, 1970](https://dialadead.com/?date=1970-03-21) to [Sep 29, 1989](https://dialadead.com/?date=1989-09-29) | 19.5 years |
+| [Death Don't Have No Mercy](https://dialadead.com/song/death-dont-have-no-mercy) · [Jan 16, 1970](https://dialadead.com/?date=1970-01-16) to [Sep 29, 1989](https://dialadead.com/?date=1989-09-29) | 19.7 years |
 | [Here Comes Sunshine](https://dialadead.com/song/here-comes-sunshine) · [Feb 23, 1974](https://dialadead.com/?date=1974-02-23) to [Dec 6, 1992](https://dialadead.com/?date=1992-12-06) | 18.8 years |
 | [Good Morning Little Schoolgirl](https://dialadead.com/song/good-morning-little-schoolgirl) · [May 14, 1970](https://dialadead.com/?date=1970-05-14) to [Aug 22, 1987](https://dialadead.com/?date=1987-08-22) | 17.3 years |
 | [Attics of My Life](https://dialadead.com/song/attics-of-my-life) · [Oct 28, 1972](https://dialadead.com/?date=1972-10-28) to [Oct 9, 1989](https://dialadead.com/?date=1989-10-09) | 16.9 years |
@@ -88,7 +88,7 @@ The longest gaps between two nights on tape, for songs found on 40 or more.
 | 1967 | 20 |
 | 1968 | 38 |
 | 1969 | 111 |
-| 1970 | 98 |
+| 1970 | 100 |
 | 1971 | 79 |
 | 1972 | 87 |
 | 1973 | 74 |
@@ -96,20 +96,20 @@ The longest gaps between two nights on tape, for songs found on 40 or more.
 | 1975 | 23 |
 | 1976 | 44 |
 | 1977 | 62 |
-| 1978 | 86 |
-| 1979 | 78 |
-| 1980 | 89 |
-| 1981 | 90 |
+| 1978 | 84 |
+| 1979 | 77 |
+| 1980 | 88 |
+| 1981 | 89 |
 | 1982 | 63 |
 | 1983 | 66 |
-| 1984 | 66 |
+| 1984 | 64 |
 | 1985 | 72 |
 | 1986 | 47 |
-| 1987 | 87 |
+| 1987 | 86 |
 | 1988 | 82 |
-| 1989 | 77 |
+| 1989 | 74 |
 | 1990 | 78 |
-| 1991 | 78 |
+| 1991 | 77 |
 | 1992 | 56 |
 | 1993 | 82 |
 | 1994 | 84 |
@@ -119,10 +119,10 @@ The longest gaps between two nights on tape, for songs found on 40 or more.
 
 | File | Size |
 | --- | --- |
-| [shows.csv](https://dialadead.com/datasets/shows.csv)2,035 concerts: date, venue, city, recording type, Archive.org ID and play link | 285 KB |
-| [songs.csv](https://dialadead.com/datasets/songs.csv)384 songs: shows on tape, first and last date, longest gap | 26 KB |
-| [longest_versions.csv](https://dialadead.com/datasets/longest_versions.csv)Up to 10 longest tracks for each of 362 songs | 198 KB |
-| [performances.csv](https://dialadead.com/datasets/performances.csv)35,694 rows: every song on every indexed night | 930 KB |
+| [shows.csv](https://dialadead.com/datasets/shows.csv)2,025 concerts: date, venue, city, recording type, Archive.org ID and play link | 283 KB |
+| [songs.csv](https://dialadead.com/datasets/songs.csv)386 songs: shows on tape, first and last date, longest gap | 26 KB |
+| [longest_versions.csv](https://dialadead.com/datasets/longest_versions.csv)Up to 10 longest tracks for each of 376 songs | 202 KB |
+| [performances.csv](https://dialadead.com/datasets/performances.csv)37,050 rows: every song on every indexed night | 965 KB |
 
 ## Use it, cite it
 

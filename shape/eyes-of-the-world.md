@@ -2,7 +2,7 @@
 
 # The Shape of Eyes of the World
 
-This is what 359 versions of one song look like. Each picture runs from the start of the song to the end, and taller means louder. Tap any version to see it up close.
+This is what 369 versions of one song look like. Each picture runs from the start of the song to the end, and taller means louder. Tap any version to see it up close.
 
 ### August 6, 1974
 
@@ -18,10 +18,10 @@ Roosevelt Stadium, Jersey City, NJ
 
 ## What the shape shows
 
-- **It stays up.** 278 of 359 versions never drop below half their peak level in the middle. It climbs for the first minute or two, then rolls along. [Morning Dew](https://dialadead.com/shape/morning-dew) does the opposite: nearly every version has a deep valley.
-- **It shrank by half, then grew back.** The usual version ran 16:20 in 1974, 8:29 in 1987 and 16:34 in 1994.
+- **It stays up.** 284 of 369 versions never drop below half their peak level in the middle. It climbs for the first minute or two, then rolls along. [Morning Dew](https://dialadead.com/shape/morning-dew) does the opposite: nearly every version has a deep valley.
+- **It shrank by half, then grew back.** The usual version ran 16:20 in 1974, 8:30 in 1987 and 16:51 in 1994.
 - **Shortest and longest:** 5:47 on [June 29, 1986](https://dialadead.com/show/1986-06-29), and 25:11 on [October 17, 1994](https://dialadead.com/show/1994-10-17).
-- **It had a partner.** On 166 of these nights it came right after Estimated Prophet, mostly from 1977 to 1989. Jerry said the two songs share the same notes, starting from different places.
+- **It had a partner.** On 172 of these nights it came right after Estimated Prophet, mostly from 1977 to 1989. Jerry said the two songs share the same notes, starting from different places.
 - **The lost ending.** In 1973 and 1974 many versions finished with a tricky section in seven beats. It was dropped after October 20, 1974. [Hear it start on August 1, 1973](https://dialadead.com/?mix=1973-08-01:Eyes+of+the+World&t=980), at 16:24.
 
 ## How it changed
@@ -32,16 +32,16 @@ Every version from each era, averaged into one shape.
 69 versions, usually about 15:48
 
 **1975–1979** The return
-59 versions, usually about 12:33
+62 versions, usually about 12:27
 
 **1979–1986** Brent’s first years
-111 versions, usually about 10:32
+115 versions, usually about 10:34
 
 **1987–1990** Touch of Grey
-55 versions, usually about 9:21
+56 versions, usually about 9:26
 
 **1990–1995** The last years
-65 versions, usually about 14:15
+67 versions, usually about 14:15
 
 ## How fast
 
@@ -51,7 +51,7 @@ It settled near 108 in 1973 and 1974, and came back from the 1975 break faster. 
 
 ### See the numbers, and how we checked them
 
-277 nights have a reading. Archive.org made most of them with a program called Essentia. Some years bunch near 105 and 140, which can be a sign of miscounting, so we checked. We took the chords of one night, March 25, 1990, and sped them up or slowed them down until they lined up with 15 other fan-made tapes. The speeds matched to within a few beats every time. We left out the few readings below 97 or above 150, because no tape we checked goes there.
+283 nights have a reading. Archive.org made most of them with a program called Essentia. Some years bunch near 105 and 140, which can be a sign of miscounting, so we checked. We took the chords of one night, March 25, 1990, and sped them up or slowed them down until they lined up with 15 other fan-made tapes. The speeds matched to within a few beats every time. We left out the few readings below 97 or above 150, because no tape we checked goes there.
 
 June 10, 1973: 109 beats a minute
 August 6, 1974: 110 beats a minute
@@ -70,7 +70,7 @@ March 19, 1990: 127 beats a minute
 March 25, 1990: 100 beats a minute
 September 17, 1991: 110 beats a minute
 
-Middle of each year: 1973: 108, 1974: 108, 1976: 123, 1977: 119, 1978: 123, 1979: 132, 1980: 130, 1981: 129, 1982: 124, 1983: 127, 1984: 139, 1985: 120, 1986: 138, 1987: 112, 1988: 112, 1989: 118, 1990: 108, 1991: 108, 1992: 105, 1993: 110, 1994: 118, 1995: 112.
+Middle of each year: 1973: 108, 1974: 108, 1976: 123, 1977: 118, 1978: 123, 1979: 132, 1980: 131, 1981: 129, 1982: 124, 1983: 127, 1984: 139, 1985: 120, 1986: 138, 1987: 112, 1988: 112, 1989: 118, 1990: 108, 1991: 108, 1992: 106, 1993: 110, 1994: 118, 1995: 112.
 
 ## How long
 
@@ -131,9 +131,9 @@ Robert Hunter said it is a song about compassion: being able to see things from 
 - [9/7/73 18:57](https://dialadead.com/show/1973-09-07)
 - [9/8/73 15:23](https://dialadead.com/show/1973-09-08)
 - [9/12/73 14:46](https://dialadead.com/show/1973-09-12)
-- [9/15/73 16:35](https://dialadead.com/show/1973-09-15)
+- [9/15/73 16:46](https://dialadead.com/show/1973-09-15)
 - [9/17/73 14:37](https://dialadead.com/show/1973-09-17)
-- [9/20/73 16:40](https://dialadead.com/show/1973-09-20)
+- [9/20/73 18:06](https://dialadead.com/show/1973-09-20)
 - [9/24/73 13:22](https://dialadead.com/show/1973-09-24)
 - [9/26/73 15:55](https://dialadead.com/show/1973-09-26)
 - [10/19/73 14:49](https://dialadead.com/show/1973-10-19)
@@ -187,6 +187,7 @@ Robert Hunter said it is a song about compassion: being able to see things from 
 - [2/26/77 11:45](https://dialadead.com/show/1977-02-26)
 - [3/19/77 15:09](https://dialadead.com/show/1977-03-19)
 - [4/26/77 12:27](https://dialadead.com/show/1977-04-26)
+- [5/3/77 11:50](https://dialadead.com/show/1977-05-03)
 - [5/7/77 11:25](https://dialadead.com/show/1977-05-07)
 - [5/15/77 12:50](https://dialadead.com/show/1977-05-15)
 - [5/18/77 12:53](https://dialadead.com/show/1977-05-18)
@@ -197,6 +198,7 @@ Robert Hunter said it is a song about compassion: being able to see things from 
 - [9/3/77 12:51](https://dialadead.com/show/1977-09-03)
 - [9/28/77 12:21](https://dialadead.com/show/1977-09-28)
 - [10/1/77 11:47](https://dialadead.com/show/1977-10-01)
+- [10/6/77 12:17](https://dialadead.com/show/1977-10-06)
 - [10/11/77 14:26](https://dialadead.com/show/1977-10-11)
 - [10/29/77 13:47](https://dialadead.com/show/1977-10-29)
 - [11/4/77 12:50](https://dialadead.com/show/1977-11-04)
@@ -216,7 +218,7 @@ Robert Hunter said it is a song about compassion: being able to see things from 
 - [6/25/78 11:34](https://dialadead.com/show/1978-06-25)
 - [7/5/78 9:26](https://dialadead.com/show/1978-07-05)
 - [7/8/78 10:41](https://dialadead.com/show/1978-07-08)
-- [8/30/78 14:55](https://dialadead.com/show/1978-08-30)
+- [8/30/78 16:43](https://dialadead.com/show/1978-08-30)
 - [9/2/78 15:56](https://dialadead.com/show/1978-09-02)
 - [9/15/78 13:14](https://dialadead.com/show/1978-09-15)
 - [10/17/78 15:35](https://dialadead.com/show/1978-10-17)
@@ -230,38 +232,43 @@ Robert Hunter said it is a song about compassion: being able to see things from 
 - [1/7/79 9:36](https://dialadead.com/show/1979-01-07)
 - [1/14/79 11:16](https://dialadead.com/show/1979-01-14)
 - [1/17/79 11:38](https://dialadead.com/show/1979-01-17)
+- [2/3/79 10:35](https://dialadead.com/show/1979-02-03)
 - [2/6/79 11:33](https://dialadead.com/show/1979-02-06)
-- [2/10/79 12:57](https://dialadead.com/show/1979-02-10)
+- [2/10/79 12:58](https://dialadead.com/show/1979-02-10)
 - [5/4/79 14:39](https://dialadead.com/show/1979-05-04)
 - [5/7/79 12:30](https://dialadead.com/show/1979-05-07)
 - [5/11/79 12:37](https://dialadead.com/show/1979-05-11)
-- [6/28/79 10:32](https://dialadead.com/show/1979-06-28)
+- [6/28/79 12:24](https://dialadead.com/show/1979-06-28)
 - [8/5/79 11:33](https://dialadead.com/show/1979-08-05)
 - [8/12/79 19:23](https://dialadead.com/show/1979-08-12)
 - [8/31/79 13:40](https://dialadead.com/show/1979-08-31)
 - [9/5/79 11:57](https://dialadead.com/show/1979-09-05)
-- [10/25/79 18:15](https://dialadead.com/show/1979-10-25)
+- [10/25/79 12:50](https://dialadead.com/show/1979-10-25)
 - [10/31/79 19:19](https://dialadead.com/show/1979-10-31)
 - [11/5/79 23:11](https://dialadead.com/show/1979-11-05)
 - [11/23/79 12:43](https://dialadead.com/show/1979-11-23)
 - [11/29/79 21:31](https://dialadead.com/show/1979-11-29)
 - [12/7/79 12:26](https://dialadead.com/show/1979-12-07)
+- [12/27/79 11:59](https://dialadead.com/show/1979-12-27)
 - [3/30/80 15:11](https://dialadead.com/show/1980-03-30)
 - [5/2/80 7:16](https://dialadead.com/show/1980-05-02)
 - [5/8/80 11:04](https://dialadead.com/show/1980-05-08)
 - [5/16/80 10:13](https://dialadead.com/show/1980-05-16)
-- [5/29/80 10:23](https://dialadead.com/show/1980-05-29)
+- [5/29/80 14:48](https://dialadead.com/show/1980-05-29)
 - [6/14/80 11:38](https://dialadead.com/show/1980-06-14)
 - [8/19/80 13:23](https://dialadead.com/show/1980-08-19)
 - [8/27/80 8:39](https://dialadead.com/show/1980-08-27)
 - [8/30/80 12:10](https://dialadead.com/show/1980-08-30)
 - [9/4/80 7:55](https://dialadead.com/show/1980-09-04)
 - [9/26/80 8:03](https://dialadead.com/show/1980-09-26)
+- [10/4/80 7:23](https://dialadead.com/show/1980-10-04)
+- [10/10/80 9:57](https://dialadead.com/show/1980-10-10)
 - [10/18/80 8:24](https://dialadead.com/show/1980-10-18)
 - [11/26/80 8:15](https://dialadead.com/show/1980-11-26)
 - [12/12/80 10:03](https://dialadead.com/show/1980-12-12)
 - [12/27/80 15:47](https://dialadead.com/show/1980-12-27)
 - [2/27/81 9:50](https://dialadead.com/show/1981-02-27)
+- [3/13/81 12:19](https://dialadead.com/show/1981-03-13)
 - [3/21/81 12:22](https://dialadead.com/show/1981-03-21)
 - [4/30/81 7:47](https://dialadead.com/show/1981-04-30)
 - [5/5/81 10:11](https://dialadead.com/show/1981-05-05)
@@ -282,9 +289,9 @@ Robert Hunter said it is a song about compassion: being able to see things from 
 - [12/28/81 9:27](https://dialadead.com/show/1981-12-28)
 - [2/17/82 9:23](https://dialadead.com/show/1982-02-17)
 - [2/21/82 6:40](https://dialadead.com/show/1982-02-21)
-- [3/13/82 8:44](https://dialadead.com/show/1982-03-13)
+- [3/13/82 8:39](https://dialadead.com/show/1982-03-13)
 - [4/3/82 9:24](https://dialadead.com/show/1982-04-03)
-- [4/8/82 7:33](https://dialadead.com/show/1982-04-08)
+- [4/8/82 7:18](https://dialadead.com/show/1982-04-08)
 - [4/18/82 10:38](https://dialadead.com/show/1982-04-18)
 - [7/31/82 11:58](https://dialadead.com/show/1982-07-31)
 - [8/10/82 12:18](https://dialadead.com/show/1982-08-10)
@@ -315,7 +322,7 @@ Robert Hunter said it is a song about compassion: being able to see things from 
 - [7/14/84 11:21](https://dialadead.com/show/1984-07-14)
 - [7/21/84 12:17](https://dialadead.com/show/1984-07-21)
 - [10/5/84 12:44](https://dialadead.com/show/1984-10-05)
-- [10/14/84 19:00](https://dialadead.com/show/1984-10-14)
+- [10/14/84 9:21](https://dialadead.com/show/1984-10-14)
 - [10/30/84 7:41](https://dialadead.com/show/1984-10-30)
 - [2/18/85 11:25](https://dialadead.com/show/1985-02-18)
 - [3/9/85 11:30](https://dialadead.com/show/1985-03-09)
@@ -353,6 +360,7 @@ Robert Hunter said it is a song about compassion: being able to see things from 
 - [6/30/87 6:34](https://dialadead.com/show/1987-06-30)
 - [8/15/87 8:29](https://dialadead.com/show/1987-08-15)
 - [8/22/87 9:15](https://dialadead.com/show/1987-08-22)
+- [9/11/87 12:09](https://dialadead.com/show/1987-09-11)
 - [9/15/87 9:21](https://dialadead.com/show/1987-09-15)
 - [10/4/87 6:09](https://dialadead.com/show/1987-10-04)
 - [12/27/87 8:26](https://dialadead.com/show/1987-12-27)
@@ -364,7 +372,7 @@ Robert Hunter said it is a song about compassion: being able to see things from 
 - [5/1/88 8:34](https://dialadead.com/show/1988-05-01)
 - [6/17/88 10:40](https://dialadead.com/show/1988-06-17)
 - [7/3/88 8:13](https://dialadead.com/show/1988-07-03)
-- [7/30/88 9:09](https://dialadead.com/show/1988-07-30)
+- [7/30/88 9:29](https://dialadead.com/show/1988-07-30)
 - [9/3/88 6:38](https://dialadead.com/show/1988-09-03)
 - [9/12/88 9:55](https://dialadead.com/show/1988-09-12)
 - [9/22/88 7:51](https://dialadead.com/show/1988-09-22)
@@ -426,6 +434,7 @@ Robert Hunter said it is a song about compassion: being able to see things from 
 - [5/30/92 11:37](https://dialadead.com/show/1992-05-30)
 - [6/9/92 13:53](https://dialadead.com/show/1992-06-09)
 - [6/18/92 12:33](https://dialadead.com/show/1992-06-18)
+- [12/3/92 9:45](https://dialadead.com/show/1992-12-03)
 - [12/11/92 10:41](https://dialadead.com/show/1992-12-11)
 - [1/26/93 12:29](https://dialadead.com/show/1993-01-26)
 - [3/10/93 10:50](https://dialadead.com/show/1993-03-10)
@@ -438,6 +447,7 @@ Robert Hunter said it is a song about compassion: being able to see things from 
 - [9/16/93 10:12](https://dialadead.com/show/1993-09-16)
 - [9/29/93 17:46](https://dialadead.com/show/1993-09-29)
 - [12/13/93 16:51](https://dialadead.com/show/1993-12-13)
+- [2/26/94 16:51](https://dialadead.com/show/1994-02-26)
 - [3/6/94 10:52](https://dialadead.com/show/1994-03-06)
 - [3/24/94 16:55](https://dialadead.com/show/1994-03-24)
 - [3/31/94 19:03](https://dialadead.com/show/1994-03-31)
@@ -447,7 +457,7 @@ Robert Hunter said it is a song about compassion: being able to see things from 
 - [7/3/94 12:15](https://dialadead.com/show/1994-07-03)
 - [7/17/94 11:13](https://dialadead.com/show/1994-07-17)
 - [7/24/94 17:39](https://dialadead.com/show/1994-07-24)
-- [9/16/94 11:42](https://dialadead.com/show/1994-09-16)
+- [9/16/94 11:45](https://dialadead.com/show/1994-09-16)
 - [9/29/94 16:12](https://dialadead.com/show/1994-09-29)
 - [10/11/94 21:37](https://dialadead.com/show/1994-10-11)
 - [10/17/94 25:11](https://dialadead.com/show/1994-10-17)
@@ -472,7 +482,7 @@ An AI that only reads text can follow this too. Here is the version at the top o
 ▁▃▄▄▄▅▅▅▅▆▆▆▅▅▅▆▆▆▆▆▆▅▅▅▅▅▅▅▆▆▆▆▆▅▅▅▇▆▆▇▇▆▅▇▇▇▆▇▆▆█▇▇▇▇▇▅▆▆▅
 ```
 
-All 359 versions are in one free file, with the quietest and loudest moments in seconds, the tempo, who was in the band, what came before and after, and what other sites say: [https://dialadead.com/shape/eyes-of-the-world.json](https://dialadead.com/shape/eyes-of-the-world.json). Each fact is marked **measured** or **documented**. What it feels like is left to whoever is listening.
+All 369 versions are in one free file, with the quietest and loudest moments in seconds, the tempo, who was in the band, what came before and after, and what other sites say: [https://dialadead.com/shape/eyes-of-the-world.json](https://dialadead.com/shape/eyes-of-the-world.json). Each fact is marked **measured** or **documented**. What it feels like is left to whoever is listening.
 
 ## How we measured, and what it can’t tell you
 

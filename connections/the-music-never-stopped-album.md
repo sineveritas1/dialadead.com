@@ -6,27 +6,27 @@
 
 ## HEAR ITS SONGS LIVE
 
-- [Big Boy Pete](https://dialadead.com/song/big-boy-pete) 8
-- [Doin' That Rag](https://dialadead.com/song/doin-that-rag) 39
-- [Not Fade Away](https://dialadead.com/song/not-fade-away) 527
-- [Hard to Handle](https://dialadead.com/song/hard-to-handle) 104
-- [Truckin'](https://dialadead.com/song/truckin) 508
-- [Attics of My Life](https://dialadead.com/song/attics-of-my-life) 49
-- [Goin' Down the Road Feeling Bad](https://dialadead.com/song/goin-down-the-road-feeling-bad) 288
-- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 576
-- [Wharf Rat](https://dialadead.com/song/wharf-rat) 386
-- [Bird Song](https://dialadead.com/song/bird-song) 290
-- [Deal](https://dialadead.com/song/deal) 390
-- [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) 325
-- [Eyes of the World](https://dialadead.com/song/eyes-of-the-world) 366
-- [Let It Grow](https://dialadead.com/song/let-it-grow) 258
-- [Scarlet Begonias](https://dialadead.com/song/scarlet-begonias) 303
-- [The Music Never Stopped](https://dialadead.com/song/the-music-never-stopped) 213
-- [Supplication](https://dialadead.com/song/supplication) 107
-- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 371
-- [Fire on the Mountain](https://dialadead.com/song/fire-on-the-mountain) 248
-- [Althea](https://dialadead.com/song/althea) 253
-- [Touch of Grey](https://dialadead.com/song/touch-of-grey) 206
+- [Big Boy Pete](https://dialadead.com/song/big-boy-pete) 9
+- [Doin' That Rag](https://dialadead.com/song/doin-that-rag) 40
+- [Not Fade Away](https://dialadead.com/song/not-fade-away) 538
+- [Hard to Handle](https://dialadead.com/song/hard-to-handle) 110
+- [Truckin'](https://dialadead.com/song/truckin) 518
+- [Attics of My Life](https://dialadead.com/song/attics-of-my-life) 51
+- [Goin' Down the Road Feeling Bad](https://dialadead.com/song/goin-down-the-road-feeling-bad) 293
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 589
+- [Wharf Rat](https://dialadead.com/song/wharf-rat) 398
+- [Bird Song](https://dialadead.com/song/bird-song) 299
+- [Deal](https://dialadead.com/song/deal) 417
+- [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) 337
+- [Eyes of the World](https://dialadead.com/song/eyes-of-the-world) 375
+- [Let It Grow](https://dialadead.com/song/let-it-grow) 265
+- [Scarlet Begonias](https://dialadead.com/song/scarlet-begonias) 314
+- [The Music Never Stopped](https://dialadead.com/song/the-music-never-stopped) 233
+- [Supplication](https://dialadead.com/song/supplication) 115
+- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 385
+- [Fire on the Mountain](https://dialadead.com/song/fire-on-the-mountain) 257
+- [Althea](https://dialadead.com/song/althea) 271
+- [Touch of Grey](https://dialadead.com/song/touch-of-grey) 208
 - [My Brother Esau](https://dialadead.com/song/my-brother-esau) 100
 - [Black Muddy River](https://dialadead.com/song/black-muddy-river) 65
 - [Days Between](https://dialadead.com/song/days-between) 41

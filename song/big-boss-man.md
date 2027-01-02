@@ -2,9 +2,9 @@
 
 # Big Boss Man
 
-The Grateful Dead played Big Boss Man on 71 nights that survive on tape, from July 16, 1966 to July 6, 1995. The most on tape from one year is 25, in 1971. The longest gap between tapes is 9.6 years, from May 25, 1972 to December 26, 1981.
+The Grateful Dead played Big Boss Man on 72 nights that survive on tape, from July 16, 1966 to July 6, 1995. The most on tape from one year is 24, in 1971. The longest gap between tapes is 9.6 years, from May 25, 1972 to December 26, 1981.
 
-**71** nights on tape
+**72** nights on tape
 
 **[Jul 16, 1966](https://dialadead.com/show/1966-07-16)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Big Boss Man on 71 nights that survive on tape, from Ju
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1966: 5, 1967: 1, 1969: 7, 1970: 8, 1971: 25, 1972: 11, 1981: 2, 1983: 1, 1985: 1, 1987: 5, 1988: 2, 1989: 1, 1990: 1, 1995: 1
+1966: 5, 1967: 2, 1969: 8, 1970: 7, 1971: 24, 1972: 12, 1981: 2, 1983: 1, 1985: 1, 1987: 5, 1988: 2, 1989: 1, 1990: 1, 1995: 1
 
 ## THE STORY
 
@@ -34,7 +34,7 @@ Story from [“Big Boss Man (song)” on Wikipedia](https://en.wikipedia.org/wik
 - 8:43[September 24, 1987](https://dialadead.com/show/1987-09-24) — The Spectrum, Philadelphia, PA
 - 7:58[March 22, 1972](https://dialadead.com/show/1972-03-22) — Academy of Music, New York, NY
 - 7:56[April 13, 1971](https://dialadead.com/show/1971-04-13) — Catholic Youth Center, Scranton, PA
-- 7:56[May 30, 1971](https://dialadead.com/show/1971-05-30) — Winterland Arena, San Francisco, CA
+- 7:51[May 25, 1972](https://dialadead.com/show/1972-05-25) — Strand Lyceum, London, England
 
 ## WHAT CAME NEXT
 
@@ -48,42 +48,43 @@ The songs that most often followed Big Boss Man in the same set, out of 80 times
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (71)
+## EVERY NIGHT (72)
 
 ### 1966 · 5 nights
 
 - [July 16, 1966](https://dialadead.com/show/1966-07-16) — Fillmore Auditorium, San Francisco, CA
 - [July 17, 1966](https://dialadead.com/show/1966-07-17) — Fillmore Auditorium, San Francisco, CA
-- [July 29, 1966](https://dialadead.com/show/1966-07-29) — P.N.E. Garden Auditorium, Vancouver B.C., Canada
-- [July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, British Columbia
+- [July 29, 1966](https://dialadead.com/show/1966-07-29) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
+- [July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
 - [December 1, 1966](https://dialadead.com/show/1966-12-01) — The Matrix, San Francisco, CA
 
-### 1967 · 1 night
+### 1967 · 2 nights
 
+- [August 5, 1967](https://dialadead.com/show/1967-08-05) — O'Keefe Center, Toronto, Ontario, Canada
 - [September 3, 1967](https://dialadead.com/show/1967-09-03) — Dance Hall, Rio Nido, CA
 
-### 1969 · 7 nights
+### 1969 · 8 nights
 
 - [June 27, 1969](https://dialadead.com/show/1969-06-27) — Veterans Auditorium, Santa Rosa, CA
 - [July 11, 1969](https://dialadead.com/show/1969-07-11) — NY State Pavilion, Flushing Meadow Park, Queens, NY
 - [August 2, 1969](https://dialadead.com/show/1969-08-02) — Family Dog at the Great Highway, San Francisco, CA
 - [August 21, 1969](https://dialadead.com/show/1969-08-21) — Green Lake Aqua Theater, Seattle, WA
+- [November 2, 1969](https://dialadead.com/show/1969-11-02) — Family Dog at the Great Highway, San Francisco, CA
 - [November 15, 1969](https://dialadead.com/show/1969-11-15) — Lanai Theater, Crockett, CA
 - [December 4, 1969](https://dialadead.com/show/1969-12-04) — Fillmore West, San Francisco, CA
 - [December 11, 1969](https://dialadead.com/show/1969-12-11) — Thelma Theater, Los Angeles, CA
 
-### 1970 · 8 nights
+### 1970 · 7 nights
 
-- [January 3, 1970](https://dialadead.com/show/1970-01-03) — Fillmore East, New York City, NY
+- [January 3, 1970](https://dialadead.com/show/1970-01-03) — Fillmore East, New York, NY
 - [January 31, 1970](https://dialadead.com/show/1970-01-31) — The Warehouse, New Orleans, LA
 - [February 5, 1970](https://dialadead.com/show/1970-02-05) — Fillmore West, San Francisco, CA
 - [February 7, 1970](https://dialadead.com/show/1970-02-07) — Fillmore West, San Francisco, CA
 - [February 28, 1970](https://dialadead.com/show/1970-02-28) — Family Dog at the Great Highway, San Francisco, CA
-- [March 21, 1970](https://dialadead.com/show/1970-03-21) — Capitol Theater, Port Chester, NY
 - [October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, S.U.N.Y., Stony Brook, NY
 - [November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theater, Port Chester, NY
 
-### 1971 · 25 nights
+### 1971 · 24 nights
 
 - [February 18, 1971](https://dialadead.com/show/1971-02-18) — Capitol Theater, Port Chester, NY
 - [February 20, 1971](https://dialadead.com/show/1971-02-20) — Capitol Theater, Port Chester, NY
@@ -96,7 +97,6 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 17, 1971](https://dialadead.com/show/1971-04-17) — Dillon Gym, Princeton University, Princeton, NJ
 - [April 21, 1971](https://dialadead.com/show/1971-04-21) — Rhode Island Auditorium, Providence, RI
 - [April 26, 1971](https://dialadead.com/show/1971-04-26) — Fillmore East, New York, NY
-- [May 30, 1971](https://dialadead.com/show/1971-05-30) — Winterland Arena, San Francisco, CA
 - [June 21, 1971](https://dialadead.com/show/1971-06-21) — Chateau d'Herouville, Herouville, France
 - [July 2, 1971](https://dialadead.com/show/1971-07-02) — Fillmore West, San Francisco, CA
 - [July 31, 1971](https://dialadead.com/show/1971-07-31) — Yale Bowl, Yale University, New Haven, CT
@@ -111,17 +111,18 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [December 9, 1971](https://dialadead.com/show/1971-12-09) — Fox Theatre, St. Louis, MO
 - [December 14, 1971](https://dialadead.com/show/1971-12-14) — Hill Auditorium, Ann Arbor, MI
 
-### 1972 · 11 nights
+### 1972 · 12 nights
 
 - [March 22, 1972](https://dialadead.com/show/1972-03-22) — Academy of Music, New York, NY
 - [March 23, 1972](https://dialadead.com/show/1972-03-23) — Academy of Music, New York, NY
 - [March 26, 1972](https://dialadead.com/show/1972-03-26) — Academy of Music, New York, NY
 - [March 27, 1972](https://dialadead.com/show/1972-03-27) — Academy of Music, New York, NY
-- [April 7, 1972](https://dialadead.com/show/1972-04-07) — Wembley Empire Pool, London, EN
+- [April 7, 1972](https://dialadead.com/show/1972-04-07) — Wembley Empire Pool, London, England
 - [April 11, 1972](https://dialadead.com/show/1972-04-11) — Newcastle City Hall, Newcastle, England
 - [April 14, 1972](https://dialadead.com/show/1972-04-14) — Tivoli Theater, Copenhagen, Denmark
 - [April 29, 1972](https://dialadead.com/show/1972-04-29) — Musikhalle, Hamburg, Germany
 - [May 4, 1972](https://dialadead.com/show/1972-05-04) — L'Olympia, Paris, France
+- [May 7, 1972](https://dialadead.com/show/1972-05-07) — Bickershaw Festival, Wigan, England
 - [May 10, 1972](https://dialadead.com/show/1972-05-10) — Concertgebouw, Amsterdam, Netherlands
 - [May 25, 1972](https://dialadead.com/show/1972-05-25) — Strand Lyceum, London, England
 

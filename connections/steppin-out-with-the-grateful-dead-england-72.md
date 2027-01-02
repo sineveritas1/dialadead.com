@@ -8,34 +8,34 @@ The band visited England three times on the tour. They had booked four concerts 
 
 ## HEAR ITS SONGS LIVE
 
-- [Caution (Do Not Stop on Tracks)](https://dialadead.com/song/caution-do-not-stop-on-tracks) 49
-- [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 522
-- [It Hurts Me Too](https://dialadead.com/song/it-hurts-me-too) 51
-- [Sitting on Top of the World](https://dialadead.com/song/sitting-on-top-of-the-world) 39
-- [Big Boss Man](https://dialadead.com/song/big-boss-man) 71
-- [Drums](https://dialadead.com/song/drums) 1498
-- [The Other One](https://dialadead.com/song/the-other-one) 532
-- [Dark Star](https://dialadead.com/song/dark-star) 205
-- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 518
-- [Not Fade Away](https://dialadead.com/song/not-fade-away) 527
-- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 305
-- [Big Railroad Blues](https://dialadead.com/song/big-railroad-blues) 165
-- [Black Peter](https://dialadead.com/song/black-peter) 331
-- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 569
-- [El Paso](https://dialadead.com/song/el-paso) 366
-- [Brokedown Palace](https://dialadead.com/song/brokedown-palace) 197
-- [Goin' Down the Road Feeling Bad](https://dialadead.com/song/goin-down-the-road-feeling-bad) 288
-- [Greatest Story Ever Told](https://dialadead.com/song/greatest-story-ever-told) 265
-- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 576
-- [Wharf Rat](https://dialadead.com/song/wharf-rat) 386
-- [Deal](https://dialadead.com/song/deal) 390
-- [Mr. Charlie](https://dialadead.com/song/mr-charlie) 45
-- [Sugaree](https://dialadead.com/song/sugaree) 343
-- [Jack Straw](https://dialadead.com/song/jack-straw) 455
-- [Mexicali Blues](https://dialadead.com/song/mexicali-blues) 411
-- [One More Saturday Night](https://dialadead.com/song/one-more-saturday-night) 314
-- [Comes a Time](https://dialadead.com/song/comes-a-time) 67
-- [Chinatown Shuffle](https://dialadead.com/song/chinatown-shuffle) 27
+- [Caution (Do Not Stop on Tracks)](https://dialadead.com/song/caution-do-not-stop-on-tracks) 50
+- [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 544
+- [It Hurts Me Too](https://dialadead.com/song/it-hurts-me-too) 55
+- [Sitting on Top of the World](https://dialadead.com/song/sitting-on-top-of-the-world) 41
+- [Big Boss Man](https://dialadead.com/song/big-boss-man) 72
+- [Drums](https://dialadead.com/song/drums) 1534
+- [The Other One](https://dialadead.com/song/the-other-one) 544
+- [Dark Star](https://dialadead.com/song/dark-star) 212
+- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 540
+- [Not Fade Away](https://dialadead.com/song/not-fade-away) 538
+- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 316
+- [Big Railroad Blues](https://dialadead.com/song/big-railroad-blues) 172
+- [Black Peter](https://dialadead.com/song/black-peter) 338
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 583
+- [El Paso](https://dialadead.com/song/el-paso) 387
+- [Brokedown Palace](https://dialadead.com/song/brokedown-palace) 209
+- [Goin' Down the Road Feeling Bad](https://dialadead.com/song/goin-down-the-road-feeling-bad) 293
+- [Greatest Story Ever Told](https://dialadead.com/song/greatest-story-ever-told) 275
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 589
+- [Wharf Rat](https://dialadead.com/song/wharf-rat) 398
+- [Deal](https://dialadead.com/song/deal) 417
+- [Mr. Charlie](https://dialadead.com/song/mr-charlie) 47
+- [Sugaree](https://dialadead.com/song/sugaree) 358
+- [Jack Straw](https://dialadead.com/song/jack-straw) 471
+- [Mexicali Blues](https://dialadead.com/song/mexicali-blues) 432
+- [One More Saturday Night](https://dialadead.com/song/one-more-saturday-night) 330
+- [Comes a Time](https://dialadead.com/song/comes-a-time) 68
+- [Chinatown Shuffle](https://dialadead.com/song/chinatown-shuffle) 28
 - [The Stranger (Two Souls in Communion)](https://dialadead.com/song/the-stranger-two-souls-in-communion) 12
 
 ## THE FULL STORY

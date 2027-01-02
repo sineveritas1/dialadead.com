@@ -17,9 +17,9 @@ Portland, ME
 - [It's All Over Now](https://dialadead.com/song/its-all-over-now) 4
 - [U.S. Blues](https://dialadead.com/song/us-blues) 4
 - [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 3
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 3
 - [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 3
 - [Dupree's Diamond Blues](https://dialadead.com/song/duprees-diamond-blues) 3
-- [Candyman](https://dialadead.com/song/candyman) 3
 
 ## EVERY NIGHT (8)
 

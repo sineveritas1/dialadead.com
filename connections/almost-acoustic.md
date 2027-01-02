@@ -10,11 +10,11 @@ A second album by the Jerry Garcia Acoustic Band, also recorded live in 1987, is
 
 ## HEAR ITS SONGS LIVE
 
-- [Deep Elem Blues](https://dialadead.com/song/deep-elem-blues) 37
-- [Casey Jones](https://dialadead.com/song/casey-jones) 285
-- [I've Been All Around This World](https://dialadead.com/song/ive-been-all-around-this-world) 21
-- [Swing Low, Sweet Chariot](https://dialadead.com/song/swing-low-sweet-chariot) 7
-- [Ripple](https://dialadead.com/song/ripple) 39
+- [Deep Elem Blues](https://dialadead.com/song/deep-elem-blues) 45
+- [Casey Jones](https://dialadead.com/song/casey-jones) 300
+- [I've Been All Around This World](https://dialadead.com/song/ive-been-all-around-this-world) 23
+- [Swing Low, Sweet Chariot](https://dialadead.com/song/swing-low-sweet-chariot) 8
+- [Ripple](https://dialadead.com/song/ripple) 42
 
 ## THE FULL STORY
 

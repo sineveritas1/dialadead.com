@@ -12,11 +12,11 @@ In 1992, a bootleg of the first concert of the tour was released under the title
 
 ## HEAR ITS SONGS LIVE
 
-- [Knockin' on Heaven's Door](https://dialadead.com/song/knockin-on-heavens-door) 69
-- [Queen Jane Approximately](https://dialadead.com/song/queen-jane-approximately) 122
-- [All Along the Watchtower](https://dialadead.com/song/all-along-the-watchtower) 121
+- [Knockin' on Heaven's Door](https://dialadead.com/song/knockin-on-heavens-door) 71
+- [All Along the Watchtower](https://dialadead.com/song/all-along-the-watchtower) 122
 - [I Want You](https://dialadead.com/song/i-want-you) 2
 - [Joey](https://dialadead.com/song/joey) 3
+- [Queen Jane Approximately](https://dialadead.com/song/queen-jane-approximately) 127
 - [Slow Train](https://dialadead.com/song/slow-train) 2
 - [Gotta Serve Somebody](https://dialadead.com/song/gotta-serve-somebody) 2
 

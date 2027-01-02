@@ -4,16 +4,18 @@
 
 Brooklyn, NY
 
-**2** nights on tape
+**4** nights on tape
 
 **[1970](https://dialadead.com/show/1970-11-11)** first on tape
 
-**[1970](https://dialadead.com/show/1970-11-12)** last on tape
+**[1970](https://dialadead.com/show/1970-11-14)** last on tape
 
-## EVERY NIGHT (2)
+## EVERY NIGHT (4)
 
 - [November 11, 1970](https://dialadead.com/show/1970-11-11)
 - [November 12, 1970](https://dialadead.com/show/1970-11-12)
+- [November 13, 1970](https://dialadead.com/show/1970-11-13)
+- [November 14, 1970](https://dialadead.com/show/1970-11-14)
 
 ## READ MORE ELSEWHERE
 

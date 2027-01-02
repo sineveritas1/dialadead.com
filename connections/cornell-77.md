@@ -47,7 +47,7 @@ The first set ran just under 90 minutes. Bob Weir sang “Mama Tried” for the 
 
 - [▶ One More Saturday Night](https://dialadead.com/?date=1977-05-08&track=20)
 
-Two of the songs people love most here were still new. On the tapes we have, this was only the 10th “[Fire on the Mountain](https://dialadead.com/song/fire-on-the-mountain)” and the 16th “[Estimated Prophet](https://dialadead.com/song/estimated-prophet).”
+Two of the songs people love most here were still new. On the tapes we have, this was only the 10th “[Fire on the Mountain](https://dialadead.com/song/fire-on-the-mountain)” and the 19th “[Estimated Prophet](https://dialadead.com/song/estimated-prophet).”
 
 ## TWO FAMOUS TAPES
 

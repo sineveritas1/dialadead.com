@@ -21,8 +21,8 @@ The Grateful Dead played Weather Report Suite Part 1 on 20 nights that survive o
 - 5:02[May 21, 1974](https://dialadead.com/show/1974-05-21) — Edmundson Pavilion, U of Washington, Seattle, WA
 - 4:49[September 24, 1973](https://dialadead.com/show/1973-09-24) — Pittsburgh Civic Arena, Pittsburgh, PA
 - 4:49[July 19, 1974](https://dialadead.com/show/1974-07-19) — Selland Arena, Fresno, CA
-- 4:45[September 10, 1974](https://dialadead.com/show/1974-09-10) — Alexandra Palace, London, EN
-- 4:34[September 12, 1973](https://dialadead.com/show/1973-09-12) — William and Mary College Hall, Williamsburg, VA
+- 4:47[September 15, 1973](https://dialadead.com/show/1973-09-15) — Providence Civic Center, Providence, RI
+- 4:45[September 10, 1974](https://dialadead.com/show/1974-09-10) — Alexandra Palace, London, England
 
 ## WHAT CAME NEXT
 
@@ -58,7 +58,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 21, 1974](https://dialadead.com/show/1974-05-21) — Edmundson Pavilion, U of Washington, Seattle, WA
 - [June 23, 1974](https://dialadead.com/show/1974-06-23) — Jai-Alai Fronton, Miami, FL
 - [July 19, 1974](https://dialadead.com/show/1974-07-19) — Selland Arena, Fresno, CA
-- [September 10, 1974](https://dialadead.com/show/1974-09-10) — Alexandra Palace, London, EN
+- [September 10, 1974](https://dialadead.com/show/1974-09-10) — Alexandra Palace, London, England
 
 ## ASK YOUR AI
 

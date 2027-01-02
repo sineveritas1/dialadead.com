@@ -2,9 +2,9 @@
 
 # Dancing in the Street
 
-The Grateful Dead played Dancing in the Street on 115 nights that survive on tape, from July 1, 1966 to April 6, 1987. The most on tape from one year is 26, in 1976. The longest gap between tapes is 4.4 years, from December 31, 1971 to June 3, 1976.
+The Grateful Dead played Dancing in the Street on 118 nights that survive on tape, from July 1, 1966 to April 6, 1987. The most on tape from one year is 26, in 1976. The longest gap between tapes is 4.4 years, from December 31, 1971 to June 3, 1976.
 
-**115** nights on tape
+**118** nights on tape
 
 **[Jul 1, 1966](https://dialadead.com/show/1966-07-01)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Dancing in the Street on 115 nights that survive on tap
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1966: 5, 1967: 2, 1968: 1, 1969: 7, 1970: 21, 1971: 1, 1976: 26, 1977: 14, 1978: 14, 1979: 7, 1981: 1, 1984: 6, 1985: 6, 1986: 3, 1987: 1
+1966: 5, 1967: 3, 1968: 1, 1969: 8, 1970: 22, 1971: 1, 1976: 26, 1977: 14, 1978: 14, 1979: 7, 1981: 1, 1984: 6, 1985: 6, 1986: 3, 1987: 1
 
 ## THE STORY
 
@@ -63,44 +63,47 @@ The songs that most often followed Dancing in the Street in the same set, out of
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (115)
+## EVERY NIGHT (118)
 
 ### 1966 · 5 nights
 
-- [July 1, 1966](https://dialadead.com/show/1966-07-01) — Unknown (perhaps Fillmore Auditorium), San Francisco, CA
+- [July 1, 1966](https://dialadead.com/show/1966-07-01) — Fillmore Auditorium, San Francisco, CA
 - [July 16, 1966](https://dialadead.com/show/1966-07-16) — Fillmore Auditorium, San Francisco, CA
 - [July 17, 1966](https://dialadead.com/show/1966-07-17) — Fillmore Auditorium, San Francisco, CA
 - [September 16, 1966](https://dialadead.com/show/1966-09-16) — Avalon Ballroom, San Francisco, CA
 - [December 1, 1966](https://dialadead.com/show/1966-12-01) — The Matrix, San Francisco, CA
 
-### 1967 · 2 nights
+### 1967 · 3 nights
 
 - [March 18, 1967](https://dialadead.com/show/1967-03-18) — Winterland Arena, San Francisco, CA
+- [August 5, 1967](https://dialadead.com/show/1967-08-05) — O'Keefe Center, Toronto, Ontario, Canada
 - [September 3, 1967](https://dialadead.com/show/1967-09-03) — Dance Hall, Rio Nido, CA
 
 ### 1968 · 1 night
 
 - [March 31, 1968](https://dialadead.com/show/1968-03-31) — Carousel Ballroom, San Francisco, CA
 
-### 1969 · 7 nights
+### 1969 · 8 nights
 
 - [June 8, 1969](https://dialadead.com/show/1969-06-08) — Fillmore West, San Francisco, CA
-- [June 22, 1969](https://dialadead.com/show/1969-06-22) — Central Park, New York City, NY
+- [June 22, 1969](https://dialadead.com/show/1969-06-22) — Central Park, New York, NY
+- [November 2, 1969](https://dialadead.com/show/1969-11-02) — Family Dog at the Great Highway, San Francisco, CA
 - [December 5, 1969](https://dialadead.com/show/1969-12-05) — Fillmore West, San Francisco, CA
 - [December 7, 1969](https://dialadead.com/show/1969-12-07) — Fillmore West, San Francisco, CA
 - [December 11, 1969](https://dialadead.com/show/1969-12-11) — Thelma Theater, Los Angeles, CA
 - [December 29, 1969](https://dialadead.com/show/1969-12-29) — Boston Tea Party, Boston, MA
 - [December 31, 1969](https://dialadead.com/show/1969-12-31) — Boston Tea Party, Boston, MA
 
-### 1970 · 21 nights
+### 1970 · 22 nights
 
-- [January 3, 1970](https://dialadead.com/show/1970-01-03) — Fillmore East, New York City, NY
+- [January 3, 1970](https://dialadead.com/show/1970-01-03) — Fillmore East, New York, NY
 - [January 16, 1970](https://dialadead.com/show/1970-01-16) — Springer's Inn Portland, Portland, OR
 - [January 24, 1970](https://dialadead.com/show/1970-01-24) — Honolulu Civic Auditorium, Honolulu, HI
 - [February 6, 1970](https://dialadead.com/show/1970-02-06) — Fillmore West, San Francisco, CA
-- [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York , NY
+- [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York, NY
 - [February 27, 1970](https://dialadead.com/show/1970-02-27) — Family Dog at the Great Highway, San Francisco, CA
 - [March 1, 1970](https://dialadead.com/show/1970-03-01) — Family Dog at the Great Highway, San Francisco, CA
+- [March 21, 1970](https://dialadead.com/show/1970-03-21) — Capitol Theater, Port Chester, NY
 - [April 3, 1970](https://dialadead.com/show/1970-04-03) — Field House, U. of Cincinnati, Cincinnati, OH
 - [April 12, 1970](https://dialadead.com/show/1970-04-12) — Fillmore West, San Francisco, CA
 - [April 15, 1970](https://dialadead.com/show/1970-04-15) — Winterland Arena, San Francisco, CA
@@ -180,7 +183,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 3, 1978](https://dialadead.com/show/1978-07-03) — St. Paul Civic Center, St. Paul, MN
 - [July 7, 1978](https://dialadead.com/show/1978-07-07) — Red Rocks Amphitheatre, Morrison, CO
 - [October 20, 1978](https://dialadead.com/show/1978-10-20) — Winterland Arena, San Francisco, CA
-- [November 16, 1978](https://dialadead.com/show/1978-11-16) — Uptown Theater, Chicago, Il
+- [November 16, 1978](https://dialadead.com/show/1978-11-16) — Uptown Theater, Chicago, IL
 - [November 23, 1978](https://dialadead.com/show/1978-11-23) — Capital Centre, Landover, MD
 
 ### 1979 · 7 nights

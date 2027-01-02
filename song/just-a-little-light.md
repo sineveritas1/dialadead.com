@@ -2,9 +2,9 @@
 
 # Just a Little Light
 
-The Grateful Dead played Just a Little Light on 19 nights that survive on tape, from February 10, 1989 to July 21, 1990. The most on tape from one year is 11, in 1989.
+The Grateful Dead played Just a Little Light on 20 nights that survive on tape, from February 10, 1989 to July 21, 1990. The most on tape from one year is 11, in 1989.
 
-**19** nights on tape
+**20** nights on tape
 
 **[Feb 10, 1989](https://dialadead.com/show/1989-02-10)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Just a Little Light on 19 nights that survive on tape, 
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1989: 11, 1990: 8
+1989: 11, 1990: 9
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -32,7 +32,7 @@ The songs that most often followed Just a Little Light in the same set, out of 2
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (19)
+## EVERY NIGHT (20)
 
 ### 1989 · 11 nights
 
@@ -42,13 +42,13 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 10, 1989](https://dialadead.com/show/1989-07-10) — Giants Stadium, East Rutherford, NJ
 - [October 1, 1989](https://dialadead.com/show/1989-10-01) — Shoreline Amphitheatre, Mountain View, CA
 - [October 11, 1989](https://dialadead.com/show/1989-10-11) — Meadowlands Arena, East Rutherford, NJ
-- [October 15, 1989](https://dialadead.com/show/1989-10-15) — Brendan Byrne Arena, East Rutherford , NJ
+- [October 15, 1989](https://dialadead.com/show/1989-10-15) — Brendan Byrne Arena, East Rutherford, NJ
 - [October 20, 1989](https://dialadead.com/show/1989-10-20) — The Spectrum, Philadelphia, PA
 - [October 25, 1989](https://dialadead.com/show/1989-10-25) — Miami Arena, Miami, FL
 - [December 6, 1989](https://dialadead.com/show/1989-12-06) — Oakland-Alameda County Coliseum, Oakland, CA
 - [December 28, 1989](https://dialadead.com/show/1989-12-28) — Coliseum Arean, Oakland, CA
 
-### 1990 · 8 nights
+### 1990 · 9 nights
 
 - [February 25, 1990](https://dialadead.com/show/1990-02-25) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [March 18, 1990](https://dialadead.com/show/1990-03-18) — Hartford Civic Center, Hartford, CT
@@ -56,6 +56,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 1, 1990](https://dialadead.com/show/1990-04-01) — The Omni, Atlanta, GA
 - [June 15, 1990](https://dialadead.com/show/1990-06-15) — Shoreline Amphitheatre, Mountain View, CA
 - [June 24, 1990](https://dialadead.com/show/1990-06-24) — Autzen Stadium, U. of Oregon, Eugene, OR
+- [July 4, 1990](https://dialadead.com/show/1990-07-04) — Sandstone Ampitheatre, Bonner Springs, KS
 - [July 12, 1990](https://dialadead.com/show/1990-07-12) — Robert F. Kennedy Stadium, Washington, DC
 - [July 21, 1990](https://dialadead.com/show/1990-07-21) — World Music Theater, Tinley Park, IL
 

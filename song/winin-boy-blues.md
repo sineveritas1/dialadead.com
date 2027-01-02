@@ -16,11 +16,6 @@ The Grateful Dead played Winin' Boy Blues on 2 nights that survive on tape, from
 
 1971: 1, 1978: 1
 
-## LONGEST VERSIONS ON TAPE
-
-- 4:10[November 17, 1978](https://dialadead.com/show/1978-11-17) — Rambler Room, Loyola College, Chicago, IL
-- 3:40[August 21, 1971](https://dialadead.com/show/1971-08-21) — Mickey's Barn, Novato, CA
-
 ## EVERY NIGHT (2)
 
 ### 1971 · 1 night

@@ -2,31 +2,36 @@
 
 # You Don't Love Me
 
-The Grateful Dead played You Don't Love Me on 2 nights that survive on tape, from February 25, 1966 to December 1, 1966.
+The Grateful Dead played You Don't Love Me on 3 nights that survive on tape, from February 25, 1966 to November 13, 1970. The longest gap between tapes is 4.0 years, from December 1, 1966 to November 13, 1970.
 
-**2** nights on tape
+**3** nights on tape
 
 **[Feb 25, 1966](https://dialadead.com/show/1966-02-25)** first on tape
 
-**[Dec 1, 1966](https://dialadead.com/show/1966-12-01)** last on tape
+**[Nov 13, 1970](https://dialadead.com/show/1970-11-13)** last on tape
 
 [▶ PLAY EVERY VERSION](https://dialadead.com/?song=You+Don%27t+Love+Me)
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1966: 2
+1966: 2, 1970: 1
 
 ## LONGEST VERSIONS ON TAPE
 
 - 5:42[February 25, 1966](https://dialadead.com/show/1966-02-25) — Ivar Theater, Los Angeles, CA
 - 4:42[December 1, 1966](https://dialadead.com/show/1966-12-01) — The Matrix, San Francisco, CA
+- 4:41[November 13, 1970](https://dialadead.com/show/1970-11-13) — 46th Street Rock Palace, Brooklyn, NY
 
-## EVERY NIGHT (2)
+## EVERY NIGHT (3)
 
 ### 1966 · 2 nights
 
 - [February 25, 1966](https://dialadead.com/show/1966-02-25) — Ivar Theater, Los Angeles, CA
 - [December 1, 1966](https://dialadead.com/show/1966-12-01) — The Matrix, San Francisco, CA
+
+### 1970 · 1 night
+
+- [November 13, 1970](https://dialadead.com/show/1970-11-13) — 46th Street Rock Palace, Brooklyn, NY
 
 ## ASK YOUR AI
 

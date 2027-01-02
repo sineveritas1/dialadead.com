@@ -2,11 +2,11 @@
 
 # Willie and the Hand Jive
 
-The Grateful Dead played Willie and the Hand Jive on 6 nights that survive on tape, from February 12, 1986 to April 4, 1987.
+The Grateful Dead played Willie and the Hand Jive on 7 nights that survive on tape, from May 7, 1972 to April 4, 1987. The longest gap between tapes is 13.8 years, from May 7, 1972 to February 12, 1986.
 
-**6** nights on tape
+**7** nights on tape
 
-**[Feb 12, 1986](https://dialadead.com/show/1986-02-12)** first on tape
+**[May 7, 1972](https://dialadead.com/show/1972-05-07)** first on tape
 
 **[Apr 4, 1987](https://dialadead.com/show/1987-04-04)** last on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Willie and the Hand Jive on 6 nights that survive on ta
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1986: 5, 1987: 1
+1972: 1, 1986: 5, 1987: 1
 
 ## THE STORY
 
@@ -48,13 +48,17 @@ Story from [“Willie and the Hand Jive” on Wikipedia](https://en.wikipedia.or
 
 ## LONGEST VERSIONS ON TAPE
 
+- 8:11[May 7, 1972](https://dialadead.com/show/1972-05-07) — Bickershaw Festival, Wigan, England
 - 6:40[March 23, 1986](https://dialadead.com/show/1986-03-23) — The Spectrum, Philadelphia, PA
 - 6:37[February 12, 1986](https://dialadead.com/show/1986-02-12) — Henry J. Kaiser Convention Center, Oakland, CA
 - 6:37[March 31, 1986](https://dialadead.com/show/1986-03-31) — Providence Civic Center, Providence, RI
 - 6:20[April 12, 1986](https://dialadead.com/show/1986-04-12) — Irvine Meadows, Irvine, CA
-- 6:08[April 4, 1987](https://dialadead.com/show/1987-04-04) — The Centrum, Worcester, MA
 
-## EVERY NIGHT (6)
+## EVERY NIGHT (7)
+
+### 1972 · 1 night
+
+- [May 7, 1972](https://dialadead.com/show/1972-05-07) — Bickershaw Festival, Wigan, England
 
 ### 1986 · 5 nights
 

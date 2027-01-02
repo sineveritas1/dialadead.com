@@ -22,14 +22,14 @@ It is also a prominent concert venue in the region, which includes various Queen
 
 ## PLAYED HERE MOST
 
+- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 3
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 3
 - [Not Fade Away](https://dialadead.com/song/not-fade-away) 3
+- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 3
+- [Candyman](https://dialadead.com/song/candyman) 3
 - [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 3
 - [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 3
-- [Tennessee Jed](https://dialadead.com/song/tennessee-jed) 3
-- [Eyes of the World](https://dialadead.com/song/eyes-of-the-world) 3
-- [Samson and Delilah](https://dialadead.com/song/samson-and-delilah) 3
-- [Cold Rain and Snow](https://dialadead.com/song/cold-rain-and-snow) 2
-- [Beat It On Down the Line](https://dialadead.com/song/beat-it-on-down-the-line) 2
+- [Mexicali Blues](https://dialadead.com/song/mexicali-blues) 3
 
 ## EVERY NIGHT (6)
 

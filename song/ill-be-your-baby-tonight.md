@@ -21,7 +21,6 @@ The Grateful Dead played I'll Be Your Baby Tonight on 4 nights that survive on t
 - 5:09[July 10, 1987](https://dialadead.com/show/1987-07-10) — John F Kennedy Stadium, Philadelphia, PA
 - 5:09[July 24, 1987](https://dialadead.com/show/1987-07-24) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
 - 5:05[July 4, 1987](https://dialadead.com/show/1987-07-04) — Sullivan Stadium, Foxboro, MA
-- 4:00[June 1, 1987](https://dialadead.com/show/1987-06-01) — Club Front, San Rafael, CA
 
 ## EVERY NIGHT (4)
 

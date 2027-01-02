@@ -10,10 +10,10 @@ Jerry Garcia plays a Travis Bean guitar on this recording.
 
 ## HEAR ITS SONGS LIVE
 
-- [Sugaree](https://dialadead.com/song/sugaree) 343
-- [They Love Each Other](https://dialadead.com/song/they-love-each-other) 208
+- [Sugaree](https://dialadead.com/song/sugaree) 358
+- [They Love Each Other](https://dialadead.com/song/they-love-each-other) 224
 - [Mission in the Rain](https://dialadead.com/song/mission-in-the-rain) 5
-- [Knockin' on Heaven's Door](https://dialadead.com/song/knockin-on-heavens-door) 69
+- [Knockin' on Heaven's Door](https://dialadead.com/song/knockin-on-heavens-door) 71
 
 ## THE FULL STORY
 

@@ -2,9 +2,9 @@
 
 # The Weight
 
-The Grateful Dead played The Weight on 38 nights that survive on tape, from March 28, 1990 to March 23, 1995. The most on tape from one year is 12, in 1990.
+The Grateful Dead played The Weight on 39 nights that survive on tape, from March 28, 1990 to March 23, 1995. The most on tape from one year is 13, in 1990.
 
-**38** nights on tape
+**39** nights on tape
 
 **[Mar 28, 1990](https://dialadead.com/show/1990-03-28)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played The Weight on 38 nights that survive on tape, from Marc
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1990: 12, 1991: 12, 1992: 7, 1993: 4, 1994: 2, 1995: 1
+1990: 13, 1991: 12, 1992: 7, 1993: 4, 1994: 2, 1995: 1
 
 ## THE STORY
 
@@ -36,9 +36,9 @@ Story from [“The Weight” on Wikipedia](https://en.wikipedia.org/wiki/The_Wei
 - 7:36[April 27, 1991](https://dialadead.com/show/1991-04-27) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - 7:06[June 17, 1990](https://dialadead.com/show/1990-06-17) — Shoreline Amphitheatre, Mountain View, CA
 
-## EVERY NIGHT (38)
+## EVERY NIGHT (39)
 
-### 1990 · 12 nights
+### 1990 · 13 nights
 
 - [March 28, 1990](https://dialadead.com/show/1990-03-28) — Nassau Coliseum, Uniondale, NY
 - [April 2, 1990](https://dialadead.com/show/1990-04-02) — The Omni, Atlanta, GA
@@ -49,6 +49,7 @@ Story from [“The Weight” on Wikipedia](https://en.wikipedia.org/wiki/The_Wei
 - [July 23, 1990](https://dialadead.com/show/1990-07-23) — World Music Theater, Tinley Park, IL
 - [September 15, 1990](https://dialadead.com/show/1990-09-15) — Madison Square Garden, New York, NY
 - [October 22, 1990](https://dialadead.com/show/1990-10-22) — Festhalle, Frankfurt, Germany
+- [October 30, 1990](https://dialadead.com/show/1990-10-30) — Wembley Arena, London, England
 - [December 3, 1990](https://dialadead.com/show/1990-12-03) — Oakland Coliseum, Oakland, CA
 - [December 12, 1990](https://dialadead.com/show/1990-12-12) — McNichols Sports Arena, Denver, CO
 - [December 31, 1990](https://dialadead.com/show/1990-12-31) — Oakland-Alameda County Coliseum, Oakland, CA
@@ -63,7 +64,7 @@ Story from [“The Weight” on Wikipedia](https://en.wikipedia.org/wiki/The_Wei
 - [June 22, 1991](https://dialadead.com/show/1991-06-22) — Soldier Field, Chicago, IL
 - [August 12, 1991](https://dialadead.com/show/1991-08-12) — Cal Expo, Sacramento, CA
 - [September 4, 1991](https://dialadead.com/show/1991-09-04) — Richfield Coliseum, Richfield, OH
-- [September 14, 1991](https://dialadead.com/show/1991-09-14) — Madison Square Garden, NYC, NY
+- [September 14, 1991](https://dialadead.com/show/1991-09-14) — Madison Square Garden, New York, NY
 - [September 24, 1991](https://dialadead.com/show/1991-09-24) — Boston Garden, Boston, MA
 - [October 28, 1991](https://dialadead.com/show/1991-10-28) — Oakland-Alameda County Coliseum, Oakland, CA
 - [December 30, 1991](https://dialadead.com/show/1991-12-30) — Oakland Coliseum Arena, Oakland, CA

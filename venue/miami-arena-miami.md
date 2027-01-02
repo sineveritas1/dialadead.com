@@ -15,11 +15,11 @@ Miami, FL
 - [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 2
 - [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 2
 - [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 2
+- [Promised Land](https://dialadead.com/song/promised-land) 2
 - [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) 2
 - [Stella Blue](https://dialadead.com/song/stella-blue) 2
-- [I Need a Miracle](https://dialadead.com/song/i-need-a-miracle) 2
-- [Saint of Circumstance](https://dialadead.com/song/saint-of-circumstance) 2
-- [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 1
+- [Row Jimmy](https://dialadead.com/song/row-jimmy) 2
+- [The Wheel](https://dialadead.com/song/the-wheel) 2
 
 ## EVERY NIGHT (6)
 

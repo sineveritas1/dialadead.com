@@ -19,14 +19,14 @@ The Grateful Dead played One Kind Favor on 3 nights that survive on tape, from M
 ## LONGEST VERSIONS ON TAPE
 
 - 5:25[December 1, 1966](https://dialadead.com/show/1966-12-01) — The Matrix, San Francisco, CA
-- 4:19[March 12, 1966](https://dialadead.com/show/1966-03-12) — Danish Center, ???, CA
+- 4:19[March 12, 1966](https://dialadead.com/show/1966-03-12) — Danish Center, Los Angeles, CA
 - 3:37[March 19, 1966](https://dialadead.com/show/1966-03-19) — Carthay Studios, Los Angeles, CA
 
 ## EVERY NIGHT (3)
 
 ### 1966 · 3 nights
 
-- [March 12, 1966](https://dialadead.com/show/1966-03-12) — Danish Center, ???, CA
+- [March 12, 1966](https://dialadead.com/show/1966-03-12) — Danish Center, Los Angeles, CA
 - [March 19, 1966](https://dialadead.com/show/1966-03-19) — Carthay Studios, Los Angeles, CA
 - [December 1, 1966](https://dialadead.com/show/1966-12-01) — The Matrix, San Francisco, CA
 

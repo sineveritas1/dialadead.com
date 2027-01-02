@@ -1,7 +1,7 @@
 {
   "1965-11-01": {
     "id": "gd1965-11-01.sbd.bershaw.5417.sbeok.shnf",
-    "venue": "",
+    "venue": "Studio recording",
     "city": "San Francisco, CA",
     "type": "sbd"
   },
@@ -43,20 +43,20 @@
   },
   "1966-03-09": {
     "id": "gd1966-03-09.136654.practise.sbd.mr.dat48k.sirmick.flac16",
-    "venue": "",
-    "city": "",
+    "venue": "Practice session",
+    "city": "Los Angeles, CA",
     "type": "sbd"
   },
   "1966-03-10": {
     "id": "gd1966-03-10.136655.sbd.sirmick.flac16",
-    "venue": "",
+    "venue": "Practice session",
     "city": "Los Angeles, CA",
     "type": "sbd"
   },
   "1966-03-12": {
     "id": "gd66-acid-test-supplement.sbd.unknown.9514.shnf",
     "venue": "Danish Center",
-    "city": "???, CA",
+    "city": "Los Angeles, CA",
     "type": "sbd"
   },
   "1966-03-19": {
@@ -79,13 +79,13 @@
   },
   "1966-06-01": {
     "id": "gd1966-06-01.136657.sbd.sirmick.flac1648",
-    "venue": "Unknown Location (possibly Owsley’s house in Watts)",
+    "venue": "Practice session",
     "city": "",
     "type": "sbd"
   },
   "1966-07-01": {
     "id": "gd66-07-01.sbd.vernon.19924.sbeok.shnf",
-    "venue": "Unknown (perhaps Fillmore Auditorium)",
+    "venue": "Fillmore Auditorium",
     "city": "San Francisco, CA",
     "type": "sbd"
   },
@@ -110,13 +110,13 @@
   "1966-07-29": {
     "id": "gd66-07-29.sbd.vernon.9051.sbeok.shnf",
     "venue": "P.N.E. Garden Auditorium",
-    "city": "Vancouver B.C., Canada",
+    "city": "Vancouver, BC, Canada",
     "type": "sbd"
   },
   "1966-07-30": {
     "id": "gd1966-07-30.sbd.GEMS.94631.flac16",
     "venue": "P.N.E. Garden Auditorium",
-    "city": "Vancouver, British Columbia",
+    "city": "Vancouver, BC, Canada",
     "type": "sbd"
   },
   "1966-09-16": {
@@ -156,7 +156,7 @@
     "type": "sbd"
   },
   "1966-11-29": {
-    "id": "gd1966-11-29.sbd.graham-perlstein.106497.flac16",
+    "id": "gd66-11-29.sbd.ret.20448.sbeok.shnf",
     "venue": "The Matrix",
     "city": "San Francisco, CA",
     "type": "sbd"
@@ -169,7 +169,7 @@
   },
   "1966-12-05": {
     "id": "gd1966-12-05.sbd.kimbro.23064.sbeok.shnf",
-    "venue": "Studio",
+    "venue": "Studio session",
     "city": "San Francisco, CA",
     "type": "sbd"
   },
@@ -187,7 +187,7 @@
   },
   "1967-02-12": {
     "id": "gd67-02-12.sbd.theotherwayne.18124.sbeok.shnf",
-    "venue": "",
+    "venue": "Studio session, date uncertain",
     "city": "San Francisco, CA",
     "type": "sbd"
   },
@@ -224,13 +224,13 @@
   "1967-08-04": {
     "id": "gd67-08-04.sbd.hanno.16752.sbeok.shnf",
     "venue": "O'Keefe Center",
-    "city": "Toronto, ON",
+    "city": "Toronto, Ontario, Canada",
     "type": "sbd"
   },
   "1967-08-05": {
-    "id": "gd67-08-05.sbd.hanno.16753.sbeok.shnf",
+    "id": "gd1967-08-05.169430.sbd.flegel.flac1648",
     "venue": "O'Keefe Center",
-    "city": "Toronto, ON",
+    "city": "Toronto, Ontario, Canada",
     "type": "sbd"
   },
   "1967-09-03": {
@@ -259,7 +259,7 @@
     "type": "aud"
   },
   "1967-10-22": {
-    "id": "gd67-10-22.sbd.miller.18101.sbeok.shnf",
+    "id": "gd1967-10-22.116228.sbd.kaplan.flac16",
     "venue": "Winterland Arena",
     "city": "San Francisco, CA",
     "type": "sbd"
@@ -272,7 +272,7 @@
   },
   "1967-11-03": {
     "id": "gd1967-11-03.168173.studio.fixed.flegel.flac1644",
-    "venue": "Studio",
+    "venue": "Studio session",
     "city": "",
     "type": "sbd"
   },
@@ -283,7 +283,7 @@
     "type": "sbd"
   },
   "1967-11-11": {
-    "id": "gd67-11-11.sbd.sacks.1613.sbeok.shnf",
+    "id": "gd1967-11-11.141133.sbd.dalton.miller.sirmick.flac1644",
     "venue": "Shrine Auditorium",
     "city": "Los Angeles, CA",
     "type": "sbd"
@@ -422,8 +422,8 @@
   },
   "1968-09-12": {
     "id": "gd1968-09-12.136643.sbd.mr.dat48k.sirmick.flac16",
-    "venue": "Unknown (possibly Pacific High Recording)",
-    "city": "",
+    "venue": "Practice session",
+    "city": "San Francisco, CA",
     "type": "sbd"
   },
   "1968-09-20": {
@@ -577,7 +577,7 @@
     "type": "sbd"
   },
   "1969-02-07": {
-    "id": "gd69-02-07.late.sbd.wiley.14471.sbeok.shnf",
+    "id": "gd1969-02-07.137392.sbd.wise.sirmick.sbeok.flac16",
     "venue": "Stanley Theater",
     "city": "Pittsburgh, PA",
     "type": "sbd"
@@ -585,7 +585,7 @@
   "1969-02-12": {
     "id": "gd69-02-12.late.sbd.kaplan.9072.sbeok.shnf",
     "venue": "Fillmore East",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1969-02-14": {
@@ -703,10 +703,10 @@
     "type": "sbd"
   },
   "1969-04-15": {
-    "id": "gd1969-04-15.sbd.oswley.9073.sbeok.shnf",
+    "id": "gd69-04-15.aud.miller.31435.sbeok.flacf",
     "venue": "The Music Box",
-    "city": "Omaha, NB",
-    "type": "sbd"
+    "city": "Omaha, NE",
+    "type": "aud"
   },
   "1969-04-17": {
     "id": "gd1969-04-17.156586.sbd.bear.latvala.eaton.miller.flac16",
@@ -717,7 +717,7 @@
   "1969-04-18": {
     "id": "gd69-04-18.sbd.miller.88867.sbeok.flac16",
     "venue": "Purdue University",
-    "city": "Layfayette, IN",
+    "city": "Lafayette, IN",
     "type": "sbd"
   },
   "1969-04-20": {
@@ -825,7 +825,7 @@
   "1969-06-01": {
     "id": "gd1969-06-01.136665.sbd.sirmick.flac16",
     "venue": "Avalon Ballroom",
-    "city": "San Framcisco, CA",
+    "city": "San Francisco, CA",
     "type": "sbd"
   },
   "1969-06-05": {
@@ -879,14 +879,14 @@
   "1969-06-21": {
     "id": "gd1969-06-21.sbd-late.bove.2195.sbeok.shnf",
     "venue": "Fillmore East",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1969-06-22": {
-    "id": "gd1969-06-22.164056.sbd.remaster.daniel.flac16",
+    "id": "gd69-06-22.aud.hanno.8836.sbefail.shnf",
     "venue": "Central Park",
-    "city": "New York City, NY",
-    "type": "sbd"
+    "city": "New York, NY",
+    "type": "aud"
   },
   "1969-06-27": {
     "id": "gd69-06-27.sbd.samaritano.20547.sbeok.shnf",
@@ -931,11 +931,10 @@
     "type": "sbd"
   },
   "1969-07-12": {
-    "id": "gd1969-07-12.123433.sbd.latvala-lee-smith.flac24",
+    "id": "gd69-07-12.sbd-aud.hanno.4645.sbeok.shnf",
     "venue": "NY State Pavilion, Flushing Meadows Park",
     "city": "Queens, NY",
-    "type": "sbd",
-    "partial": "partial"
+    "type": "aud"
   },
   "1969-08-02": {
     "id": "gd69-08-02.sbd.miller.30651.sbeok.flacf",
@@ -1005,7 +1004,7 @@
   },
   "1969-09-11": {
     "id": "gd69-09-11.aud.cotsman.12063.sbeok.shnf",
-    "venue": "The Family Dog at the Great Highway (?)",
+    "venue": "Family Dog at the Great Highway",
     "city": "San Francisco, CA",
     "type": "aud"
   },
@@ -1024,19 +1023,19 @@
   "1969-09-27": {
     "id": "gd69-09-27.aud.hanno.14857.sbeok.shnf",
     "venue": "Fillmore East (Early show)",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "aud"
   },
   "1969-09-29": {
     "id": "gd69-09-29.aud.early.hollister.79.sbeok.shnf",
     "venue": "Cafe au Go-Go",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "aud"
   },
   "1969-09-30": {
     "id": "gd69-09-30.aud.early.hollister.80.sbeok.shnf",
     "venue": "Cafe au Go-Go",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "aud"
   },
   "1969-10-24": {
@@ -1070,13 +1069,13 @@
     "type": "sbd"
   },
   "1969-11-02": {
-    "id": "gd69-11-02.sbd.goodbear.1125.sbefail.shnf",
+    "id": "gd1969-11-02.sbd.miller.32350.sbeok.flac16",
     "venue": "Family Dog at the Great Highway",
     "city": "San Francisco, CA",
     "type": "sbd"
   },
   "1969-11-07": {
-    "id": "gd69-11-07.sbd.kaplan.19783.sbefail.shnf",
+    "id": "gd1969-11-07.sbd.miller.119628.flac16",
     "venue": "Fillmore Auditorium",
     "city": "San Francisco, CA",
     "type": "sbd"
@@ -1191,20 +1190,20 @@
   },
   "1970-01-01": {
     "id": "gd1970-01-01.studio.smith.91324.sbeok.flac16",
-    "venue": "Studio",
+    "venue": "Studio session, date uncertain",
     "city": "",
     "type": "sbd"
   },
   "1970-01-02": {
     "id": "gd70-01-02.early-late.sbd.cotsman.18120.sbeok.shnf",
     "venue": "Fillmore East (Early and Late Shows)",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1970-01-03": {
     "id": "gd1970-01-03.sbd.lai.6642.sbefail.shnf",
     "venue": "Fillmore East",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1970-01-10": {
@@ -1268,10 +1267,10 @@
     "type": "sbd"
   },
   "1970-02-05": {
-    "id": "gd70-02-05.sbd.hanno.9184.sbefail.shnf",
+    "id": "gd1970-02-05.168280.aud.sbd.flegel.flac1644",
     "venue": "Fillmore West",
     "city": "San Francisco, CA",
-    "type": "sbd"
+    "type": "aud"
   },
   "1970-02-06": {
     "id": "gd70-02-06.sbd.bean.3913.sbeok.shnf",
@@ -1294,25 +1293,25 @@
   "1970-02-11": {
     "id": "gd70-02-11.early-late.sbd.sacks.90.sbefail.shnf",
     "venue": "Fillmore East",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1970-02-12": {
     "id": "gd1970-02-12.sbd.sssb.murphy.5932.sbeok.shnf",
     "venue": "Ungano's Night Club",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1970-02-13": {
     "id": "gd1970-02-13.sbd.miller.fix-97613.97639.sbeok.flac16",
     "venue": "Fillmore East",
-    "city": "New York , NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1970-02-14": {
     "id": "gd1970-02-14.sbd.miller.97644.flac16",
     "venue": "Fillmore East",
-    "city": "New York , NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1970-02-23": {
@@ -1358,7 +1357,7 @@
     "type": "sbd"
   },
   "1970-03-21": {
-    "id": "gd70-03-21.early.lee.pcrp.20184.sbeok.shnf",
+    "id": "gd1970-03-21.late.aud.lee.pcrp.21779.shnf",
     "venue": "Capitol Theater",
     "city": "Port Chester, NY",
     "type": "aud"
@@ -1407,7 +1406,7 @@
     "type": "aud"
   },
   "1970-05-01": {
-    "id": "gd70-05-01.sbd.clugston.5465.sbeok.shnf",
+    "id": "gd1970-05-01.sbd.miller.95683.sbeok.flac16",
     "venue": "Alfred College",
     "city": "Alfred, NY",
     "type": "sbd"
@@ -1469,11 +1468,11 @@
   "1970-05-24": {
     "id": "gd70-05-24.sbd.hanno.6481.sbeok.shnf",
     "venue": "Newcastle-Under-Lyme",
-    "city": "Newcastle, EN",
+    "city": "Newcastle-under-Lyme, England",
     "type": "sbd"
   },
   "1970-06-04": {
-    "id": "gd70-06-04.sbd.miller.12135.sbeok.shnf",
+    "id": "gd1970-06-04.123799.mtx.olsen.droncit.dusborne.flac16",
     "venue": "Fillmore West",
     "city": "San Francisco, CA",
     "type": "sbd"
@@ -1523,19 +1522,19 @@
   "1970-07-10": {
     "id": "gd70-07-10.aud.cotsman.17351.sbeok.shnf",
     "venue": "Fillmore East",
-    "city": "NYC, NY",
+    "city": "New York, NY",
     "type": "aud"
   },
   "1970-07-11": {
     "id": "gd70-07-11.aud.cotsman.9379.sbefail.shnf",
     "venue": "Fillmore East",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "aud"
   },
   "1970-07-12": {
     "id": "gd1970-07-12.aud.unknown.sirmick.24663.sbefail.shnf",
     "venue": "Fillmore East",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "aud"
   },
   "1970-07-14": {
@@ -1593,15 +1592,15 @@
     "type": "sbd"
   },
   "1970-09-18": {
-    "id": "gd1970-09-18.sbd.reynolds.97525.flac16",
+    "id": "gd70-09-18.sbd-aud.cotsman.17893.sbeok.shnf",
     "venue": "Fillmore East",
     "city": "New York, NY",
-    "type": "sbd"
+    "type": "aud"
   },
   "1970-09-19": {
     "id": "gd70-09-19.sbd.kaplan.5217.sbeok.shnf",
     "venue": "Fillmore East",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1970-09-20": {
@@ -1637,7 +1636,7 @@
   "1970-10-23": {
     "id": "gd1970-10-23.aud-wolfson.sketchy-bontempo.12227.shnf",
     "venue": "McDonough Arena - Georgetown University",
-    "city": "Washington, D.C.",
+    "city": "Washington, DC",
     "type": "aud"
   },
   "1970-10-24": {
@@ -1653,7 +1652,7 @@
     "type": "sbd"
   },
   "1970-10-31": {
-    "id": "gd70-10-31.late.sbd.cousinit.16902.sbeok.shnf",
+    "id": "gd1970-10-31.122042.sbd.deluca.Digitalrbb.miller.flac1648",
     "venue": "Gym, S.U.N.Y.",
     "city": "Stony Brook, NY",
     "type": "sbd"
@@ -1707,10 +1706,22 @@
     "city": "Brooklyn, NY",
     "type": "aud"
   },
+  "1970-11-13": {
+    "id": "gd1970-11-13.179403.sbd.cassidy.minches.miller.t.flac1648",
+    "venue": "46th Street Rock Palace",
+    "city": "Brooklyn, NY",
+    "type": "sbd"
+  },
+  "1970-11-14": {
+    "id": "gd1970-11-14.179273.sbd.cassidy.minches.miller.t.flac1648",
+    "venue": "46th Street Rock Palace",
+    "city": "Brooklyn, NY",
+    "type": "sbd"
+  },
   "1970-11-16": {
     "id": "gd70-11-16.sbd.winters.17361.sbeok.shnf",
     "venue": "Fillmore East",
-    "city": "NYC, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1970-11-20": {
@@ -1751,7 +1762,7 @@
     "type": "sbd"
   },
   "1970-12-23": {
-    "id": "gd70-12-23.sbd.unknown.31608.sbeok.flacf",
+    "id": "gd1970-12-23.132343.sbd.miller.flac16",
     "venue": "Winterland Arena",
     "city": "San Francisco, CA",
     "type": "sbd"
@@ -1781,10 +1792,10 @@
     "type": "sbd"
   },
   "1971-01-21": {
-    "id": "gd1971-01-21.153472.5-1.tobin.flac1648",
+    "id": "gd1971-01-21.131516.aud.miller.flac24",
     "venue": "Freeborn Hall, University of California",
     "city": "Davis, CA",
-    "type": "sbd"
+    "type": "aud"
   },
   "1971-01-22": {
     "id": "gd71-01-22.sbd.cotsman.12592.sbeok.shnf",
@@ -1988,20 +1999,20 @@
   "1971-04-29": {
     "id": "gd71-04-29.sbd.frisco.16782.sbeok.shnf",
     "venue": "Fillmore East",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1971-05-29": {
-    "id": "gd1971-05-29.sbd.miller.110324.flac16",
+    "id": "gd71-05-29.aud.cotsman.19153.sbeok.shnf",
     "venue": "Winterland Arena",
     "city": "San Francisco, CA",
-    "type": "sbd"
+    "type": "aud"
   },
   "1971-05-30": {
-    "id": "gd1971-05-30.sbd.miller.94119.flac16",
+    "id": "gd71-05-30.aud.miller.31968.sbeok.flacf",
     "venue": "Winterland Arena",
     "city": "San Francisco, CA",
-    "type": "sbd"
+    "type": "aud"
   },
   "1971-06-21": {
     "id": "gd1971-06-21.sbd.miller.94356.flac16",
@@ -2071,14 +2082,14 @@
   },
   "1971-09-28": {
     "id": "gd1971-09-28.150976.KeithGodcheauxRehearsals.GEMS.flac2496",
-    "venue": "Studio",
-    "city": "Santa Venetia, CA",
+    "venue": "Rehearsal",
+    "city": "",
     "type": "sbd"
   },
   "1971-09-30": {
     "id": "gd71-09-30.sbd.cousinit.18109.sbeok.shnf",
-    "venue": "Studio",
-    "city": "Santa Venetia, California",
+    "venue": "Rehearsal",
+    "city": "",
     "type": "sbd"
   },
   "1971-10-19": {
@@ -2190,11 +2201,10 @@
     "type": "sbd"
   },
   "1971-12-01": {
-    "id": "gd1971-12-01.sbd-set2.miller.32304.sbeok.flac16",
+    "id": "gd71-12-01.aud.minches-vernon.24765.sbeok.shnf",
     "venue": "Boston Music Hall",
     "city": "Boston, MA",
-    "type": "sbd",
-    "partial": "set2"
+    "type": "aud"
   },
   "1971-12-02": {
     "id": "gd71-12-02.sbd.lai.6255.sbeok.shnf",
@@ -2205,7 +2215,7 @@
   "1971-12-04": {
     "id": "gd71-12-04.sbd.lai.6256.sbefail.shnf",
     "venue": "Felt Forum, Madison Square Garden",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1971-12-05": {
@@ -2217,7 +2227,7 @@
   "1971-12-06": {
     "id": "gd71-12-06.sbd.kaplan.2418.sbeok.shnf",
     "venue": "Felt Forum, Madison Square Garden",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1971-12-07": {
@@ -2319,7 +2329,7 @@
   "1972-04-07": {
     "id": "gd72-04-07.aud.hanno.6161.sbeok.shnf",
     "venue": "Wembley Empire Pool",
-    "city": "London, EN",
+    "city": "London, England",
     "type": "aud"
   },
   "1972-04-08": {
@@ -2349,25 +2359,25 @@
   "1972-04-17": {
     "id": "gd1972-04-17.sbd.ashley-field.34032.sbeok.flac16",
     "venue": "Tivolis Koncertsal",
-    "city": "København (Copenhagen), Dänemark (Denmark)",
+    "city": "Copenhagen, Denmark",
     "type": "sbd"
   },
   "1972-04-21": {
     "id": "gd72-04-21.fm.vernon.9380.sbeok.shnf",
     "venue": "Beat Club",
-    "city": "Bremen, GE",
+    "city": "Bremen, Germany",
     "type": "sbd"
   },
   "1972-04-24": {
     "id": "gd72-04-24.sbd-aud.cotsman.16332.sbeok.shnf",
     "venue": "Rheinhalle",
-    "city": "Duesseldorf, Germany",
+    "city": "Düsseldorf, Germany",
     "type": "aud"
   },
   "1972-04-26": {
     "id": "gd1972-04-26.sbd.backus.12884.sbeok.shnf",
     "venue": "Jahrhunderthalle",
-    "city": "Frankfurt, West Germany",
+    "city": "Frankfurt, Germany",
     "type": "sbd"
   },
   "1972-04-29": {
@@ -2389,11 +2399,10 @@
     "type": "sbd"
   },
   "1972-05-07": {
-    "id": "gd1972-05-07.133598.sbd.set1.miller.flac16",
+    "id": "gd72-05-07.sbd-aud.clugston.9193.sbeok.shnf",
     "venue": "Bickershaw Festival",
     "city": "Wigan, England",
-    "type": "sbd",
-    "partial": "set1"
+    "type": "aud"
   },
   "1972-05-10": {
     "id": "gd72-05-10.sbd.kaplan.1582.sbeok.shnf",
@@ -2422,7 +2431,7 @@
   "1972-05-18": {
     "id": "gd1972-05-18.sbd.miller.79057.sbeok.flac16",
     "venue": "Kongressaal - Deutsches Museum",
-    "city": "Munich, West Germany",
+    "city": "Munich, Germany",
     "type": "sbd"
   },
   "1972-05-23": {
@@ -2432,10 +2441,10 @@
     "type": "sbd"
   },
   "1972-05-24": {
-    "id": "gd1972-05-24.sbd-pset2.unknown.91509.flac16",
+    "id": "gd1972-05-24.aud.jones.macdonald.sirmick.24068.sbeok.shnf",
     "venue": "Strand Lyceum",
     "city": "London, England",
-    "type": "sbd"
+    "type": "aud"
   },
   "1972-05-25": {
     "id": "gd1972-05-25.sbd.miller.87682.sbeok.flac16",
@@ -2488,7 +2497,7 @@
   "1972-07-26": {
     "id": "gd72-07-26.sbd.popi.8957.sbeok.shnf",
     "venue": "Paramount Theatre",
-    "city": "Portland, Oregon",
+    "city": "Portland, OR",
     "type": "sbd"
   },
   "1972-08-12": {
@@ -2558,7 +2567,7 @@
     "type": "sbd"
   },
   "1972-09-16": {
-    "id": "gd72-09-16.psbd.unknown.6683.sbeok.shnf",
+    "id": "gd72-09-16.sbd.cotsman.9247.sbeok.shnf",
     "venue": "Boston Music Hall",
     "city": "Boston, MA",
     "type": "sbd"
@@ -2660,10 +2669,10 @@
     "type": "aud"
   },
   "1972-10-24": {
-    "id": "gd1972-10-24.sbd.miller.106018.flac16",
+    "id": "gd1972-10-24.sonyecm250.unknown.miller.97614.sbeok.flac16",
     "venue": "Milwaukee Performing Arts Center",
     "city": "Milwaukee, WI",
-    "type": "sbd"
+    "type": "aud"
   },
   "1972-10-26": {
     "id": "gd1972-10-26.sbd.miller.32717.sbeok.flac16",
@@ -2672,11 +2681,10 @@
     "type": "sbd"
   },
   "1972-10-27": {
-    "id": "gd72-10-27.set1-sbd.hanno.18849.sbeok.shnf",
+    "id": "gd72-10-27.sbd-aud.cousinit.19630.sbeok.shnf",
     "venue": "Veterans' Memorial Hall",
     "city": "Columbus, OH",
-    "type": "sbd",
-    "partial": "set1"
+    "type": "aud"
   },
   "1972-10-28": {
     "id": "gd72-10-28.sbd.cotsman.20301.sbeok.shnf",
@@ -2697,7 +2705,7 @@
     "type": "sbd"
   },
   "1972-11-13": {
-    "id": "gd1972-11-13.aud.owsley.gems.105812.flac16",
+    "id": "gd72-11-13.aud.hanno.10089.sbeok.shnf",
     "venue": "Soldiers and Sailors Memorial Hall",
     "city": "Kansas City, KS",
     "type": "aud"
@@ -2993,7 +3001,7 @@
   "1973-08-04": {
     "id": "gd1973-08-04.165907.sbd.miller.flac1648",
     "venue": "Record Plant",
-    "city": "Sausalito CA",
+    "city": "Sausalito, CA",
     "type": "sbd"
   },
   "1973-09-07": {
@@ -3021,11 +3029,10 @@
     "type": "sbd"
   },
   "1973-09-15": {
-    "id": "gd1973-09-15.sbd-set2.levy.01077.sbeok.shnf",
+    "id": "gd73-09-15.aud-sbd.cotsman.16174.sbeok.shnf",
     "venue": "Providence Civic Center",
     "city": "Providence, RI",
-    "type": "sbd",
-    "partial": "set2"
+    "type": "aud"
   },
   "1973-09-17": {
     "id": "gd1973-09-17.sbd.sirmick.107542.flac16",
@@ -3034,10 +3041,10 @@
     "type": "sbd"
   },
   "1973-09-20": {
-    "id": "gd1973-09-20.sbd.clugston.9845.sbeok.shnf",
+    "id": "gd73-09-20.aud-sbd.cotsman.11618.sbeok.shnf",
     "venue": "The Spectrum",
     "city": "Philadelphia, PA",
-    "type": "sbd"
+    "type": "aud"
   },
   "1973-09-21": {
     "id": "gd73-09-21.sbd.miller.17410.sbeok.shnf",
@@ -3066,7 +3073,7 @@
   "1973-10-21": {
     "id": "gd73-10-21.sbd.miller.17413.sbeok.shnf",
     "venue": "Omaha Civic Auditorium",
-    "city": "Omaha, Nb",
+    "city": "Omaha, NE",
     "type": "sbd"
   },
   "1973-10-23": {
@@ -3394,7 +3401,7 @@
     "type": "sbd"
   },
   "1974-09-09": {
-    "id": "gd74-09-09.sbd.sly.12846.sbeok.shnf",
+    "id": "gd1974-09-09.135655.sbd.new.patched.miller.flac16",
     "venue": "Alexandra Palace",
     "city": "London, England",
     "type": "sbd"
@@ -3402,13 +3409,13 @@
   "1974-09-10": {
     "id": "gd74-09-10.sbd.samaritano.18806.sbeok.shnf",
     "venue": "Alexandra Palace",
-    "city": "London, EN",
+    "city": "London, England",
     "type": "sbd"
   },
   "1974-09-11": {
     "id": "gd74-09-11.sbd.powell.12183.sbeok.shnf",
     "venue": "Alexandra Palace",
-    "city": "London, EN",
+    "city": "London, England",
     "type": "sbd"
   },
   "1974-09-14": {
@@ -3498,7 +3505,7 @@
   "1975-03-21": {
     "id": "gd75-03-21.sbd.backus.14288.sbeok.shnf",
     "venue": "Ace's studio",
-    "city": "Mill Valley, California",
+    "city": "Mill Valley, CA",
     "type": "sbd"
   },
   "1975-03-23": {
@@ -3510,7 +3517,7 @@
   "1975-03-26": {
     "id": "gd75-03-26.sbd.backus.14289.sbeok.shnf",
     "venue": "Ace's Studio",
-    "city": "Mill Valley, California",
+    "city": "Mill Valley, CA",
     "type": "sbd"
   },
   "1975-04-01": {
@@ -3522,13 +3529,13 @@
   "1975-04-02": {
     "id": "gd75-04-02.sbd.backus.14290.sbeok.shnf",
     "venue": "Ace's Studio",
-    "city": "Mill Valley, California",
+    "city": "Mill Valley, CA",
     "type": "sbd"
   },
   "1975-04-17": {
     "id": "gd75-04-17.sbd.backus.14291.sbeok.shnf",
     "venue": "Ace's Studio",
-    "city": "Mill Valley, Ca",
+    "city": "Mill Valley, CA",
     "type": "sbd"
   },
   "1975-06-03": {
@@ -3546,13 +3553,13 @@
   "1975-06-05": {
     "id": "gd75-06-05.sbd.backus.14292.sbeok.shnf",
     "venue": "Club Front",
-    "city": "San Rafael, California",
+    "city": "San Rafael, CA",
     "type": "sbd"
   },
   "1975-06-07": {
     "id": "gd1975-06-07.bluesruffs.sbd.smith.94427.sbeok.flac16",
     "venue": "Bob Weir's Studio",
-    "city": "Mill Valley, Ca",
+    "city": "Mill Valley, CA",
     "type": "sbd"
   },
   "1975-06-17": {
@@ -3564,7 +3571,7 @@
   "1975-07-07": {
     "id": "gd75-07-07.sbd.backus.14293.sbeok.shnf",
     "venue": "Ace's Studio",
-    "city": "Mill Valley, California",
+    "city": "Mill Valley, CA",
     "type": "sbd"
   },
   "1975-07-23": {
@@ -3605,14 +3612,14 @@
   },
   "1976-05-18": {
     "id": "gd1976-05-18.172892.studio.lennox.miksis.flac2496",
-    "venue": "Studio",
+    "venue": "Studio session",
     "city": "",
     "type": "aud"
   },
   "1976-05-28": {
     "id": "gd76-05-2x.sbd.vernon.9769.sbeok.shnf",
     "venue": "Le Club Front Studios",
-    "city": "San Rafael, Ca",
+    "city": "San Rafael, CA",
     "type": "sbd"
   },
   "1976-06-03": {
@@ -3748,10 +3755,10 @@
     "type": "sbd"
   },
   "1976-07-16": {
-    "id": "gd1976-07-16.mtx.dan.28042.sbeok.flac16",
+    "id": "gd76-07-16.menke.cribbs.16943.sbeok.shnf",
     "venue": "Orpheum Theatre",
     "city": "San Francisco, CA",
-    "type": "sbd"
+    "type": "aud"
   },
   "1976-07-17": {
     "id": "gd76-07-17.sbd.unknown.243.sbeok.shnf",
@@ -3814,7 +3821,7 @@
     "type": "sbd"
   },
   "1976-09-30": {
-    "id": "gd1976-09-30.sbd.18107.shnf",
+    "id": "gd1976-09-30.137537.mtx.dusborne.flac16",
     "venue": "Mershon Auditorium, OSU",
     "city": "Columbus, OH",
     "type": "sbd"
@@ -3832,10 +3839,10 @@
     "type": "aud"
   },
   "1976-10-03": {
-    "id": "gd1976-10-03.fmsbd.jerugim.248.shnf",
+    "id": "gd76-10-03.aud.weiner.19415.sbeok.shnf",
     "venue": "Cobo Arena",
     "city": "Detroit, MI",
-    "type": "sbd"
+    "type": "aud"
   },
   "1976-10-09": {
     "id": "gd1976-10-09.sbd.unknown.249.sbeok.shnf",
@@ -3880,15 +3887,15 @@
     "type": "sbd"
   },
   "1977-02-27": {
-    "id": "gd1977-02-27.144912.sbd.pc.miller.flac1644",
+    "id": "gd77-02-27.bertrando.vernon.10378.sbeok.shnf",
     "venue": "Robertson Gym, U.C.S.B.",
     "city": "Santa Barbara, CA",
-    "type": "sbd"
+    "type": "aud"
   },
   "1977-03-01": {
     "id": "gd1977-03-01.150848.sbd.flac16",
-    "venue": "Multiple",
-    "city": "Multiple",
+    "venue": "Fan mix, spring 1977 tour",
+    "city": "",
     "type": "sbd"
   },
   "1977-03-18": {
@@ -3952,17 +3959,16 @@
     "type": "aud"
   },
   "1977-05-01": {
-    "id": "gd1977-05-01set-2.mtx.sirmick.87285.sbeok.flac16",
+    "id": "gd77-05-01.aud.goodbear.11941.sbeok.shnf",
     "venue": "The Palladium",
     "city": "New York, NY",
-    "type": "sbd"
+    "type": "aud"
   },
   "1977-05-03": {
-    "id": "gd77-05-03.set1-sbd.miller.21646.sbeok.shnf",
+    "id": "gd1977-05-03.aud.glassberg.motb.0042.86241.flac16",
     "venue": "The Palladium",
-    "city": "NYC, NY",
-    "type": "sbd",
-    "partial": "set1"
+    "city": "New York, NY",
+    "type": "aud"
   },
   "1977-05-04": {
     "id": "gd1977-05-04.sbd.miller.91970.sbeok.flac16",
@@ -4121,7 +4127,7 @@
     "type": "sbd"
   },
   "1977-10-06": {
-    "id": "gd1977-10-06.113808.kbfh.fm.tamarkin.flac16",
+    "id": "gd77-10-06.sbd.gorinsky.5804.sbeok.shnf",
     "venue": "Activity Center. Arizona State U",
     "city": "Tempe, AZ",
     "type": "sbd"
@@ -4195,7 +4201,7 @@
   "1977-11-02": {
     "id": "gd77-11-02.sbd.samaritano.14743.sbeok.shnf",
     "venue": "Field House, Seneca College",
-    "city": "Toronto, CA",
+    "city": "Toronto, Ontario, Canada",
     "type": "sbd"
   },
   "1977-11-04": {
@@ -4242,7 +4248,7 @@
   },
   "1978-01-02": {
     "id": "gd1978-01-02.151653.shakedown-demo.bershaw.flac16",
-    "venue": "",
+    "venue": "Studio demo",
     "city": "",
     "type": "sbd"
   },
@@ -4289,10 +4295,10 @@
     "type": "sbd"
   },
   "1978-01-15": {
-    "id": "gd1978-01-15.167749.sbd.lamarre.vernon.sirmick.flac2496",
+    "id": "gd78-01-15.sbd-aud.citsman.13252.sbeok.shnf",
     "venue": "Selland Arena",
     "city": "Fresno, CA",
-    "type": "sbd"
+    "type": "aud"
   },
   "1978-01-17": {
     "id": "gd78-01-17.sbd.cotsman.14555.sbeok.shnf",
@@ -4337,10 +4343,10 @@
     "type": "sbd"
   },
   "1978-02-04": {
-    "id": "gd1978-02-04.132719.sbd.betty-latvala-bertrando.reel.wise.flac16",
+    "id": "gd78-02-04.aud.vernon.12199.sbeok.shnf",
     "venue": "Milwaukee Auditorium",
     "city": "Milwaukee, WI",
-    "type": "sbd"
+    "type": "aud"
   },
   "1978-02-05": {
     "id": "gd1978-02-05.138311.sbd.GEMS.flac16",
@@ -4348,14 +4354,8 @@
     "city": "Cedar Falls, IA",
     "type": "sbd"
   },
-  "1978-04-04": {
-    "id": "gd1978-04-04.176218.shure.sm57s.kenninger.mattes.carbonetta.sirmick.flac2496",
-    "venue": "Cassell Coliseum, Virginia Polytechnic",
-    "city": "Blacksburg, VA",
-    "type": "aud"
-  },
   "1978-04-06": {
-    "id": "gd1978-04-06.147759.sbd.betty.dalton.miller.sirmick.flac16",
+    "id": "gd1978-04-06.sbd.miller.81307.sbeok.flac16",
     "venue": "Curtis Hixon Convention Hall",
     "city": "Tampa, FL",
     "type": "sbd"
@@ -4445,11 +4445,10 @@
     "type": "sbd"
   },
   "1978-05-06": {
-    "id": "gd1978-05-06.fm-partial.97070.flac16",
+    "id": "gd78-05-06.sbd-aud.cotsman.13726.sbeok.shnf",
     "venue": "Patrick Gymnasium - University of Vermont",
     "city": "Burlington, VT",
-    "type": "sbd",
-    "partial": "partial"
+    "type": "aud"
   },
   "1978-05-07": {
     "id": "gd78-05-07.sbd.vernon.8327.sbeok.shnf",
@@ -4476,11 +4475,10 @@
     "type": "sbd"
   },
   "1978-05-13": {
-    "id": "gd1978-05-13.sbd.set2.miller.116978.flac16",
+    "id": "gd78-05-13.rolfe.weiner.17406.sbeok.shnf",
     "venue": "The Spectrum",
     "city": "Philadelphia, PA",
-    "type": "sbd",
-    "partial": "set2"
+    "type": "aud"
   },
   "1978-05-14": {
     "id": "gd1978-05-14.sbd.miller.108996.flac16",
@@ -4489,11 +4487,10 @@
     "type": "sbd"
   },
   "1978-05-16": {
-    "id": "gd1978-05-16.part.s2.sbd.miller.117206.flac16",
+    "id": "gd78-05-16.akg.weiner.8333.sbeok.shnf",
     "venue": "Uptown Theater",
     "city": "Chicago, IL",
-    "type": "sbd",
-    "partial": "s2"
+    "type": "aud"
   },
   "1978-05-17": {
     "id": "gd1978-05-17.sbd.scotton.miller.109000.flac16",
@@ -4528,7 +4525,7 @@
   "1978-07-05": {
     "id": "gd78-07-05.sony.wiley.11481.sbeok.shnf",
     "venue": "Omaha Civic Auditorium",
-    "city": "Omaha, NB",
+    "city": "Omaha, NE",
     "type": "aud"
   },
   "1978-07-07": {
@@ -4545,16 +4542,15 @@
   },
   "1978-08-18": {
     "id": "gd78-08-18.sbd.tzuriel.11504.sbeok.shnf",
-    "venue": "Studio",
+    "venue": "Studio session",
     "city": "",
     "type": "sbd"
   },
   "1978-08-30": {
-    "id": "gd78-08-30.set2-sbd.barbella.8038.sbeok.shnf",
+    "id": "gd78-08-30.aud.wiley.11479.sbeok.shnf",
     "venue": "Red Rocks Amphitheatre",
     "city": "Morrison, CO",
-    "type": "sbd",
-    "partial": "set2"
+    "type": "aud"
   },
   "1978-08-31": {
     "id": "gd1978-08-31.sbd.miller.125882.flac16",
@@ -4570,7 +4566,7 @@
   },
   "1978-09-13": {
     "id": "gd78-09-13.sndchk-sbd.wiley.11482.sbeok.shnf",
-    "venue": "Gizah Sound and Light Theater",
+    "venue": "Gizah Sound and Light Theater, soundcheck",
     "city": "Giza, Egypt",
     "type": "sbd"
   },
@@ -4622,13 +4618,6 @@
     "city": "San Francisco, CA",
     "type": "sbd"
   },
-  "1978-11-08": {
-    "id": "gd1979-11-08.set1.sbd.kolber-lai.8409.shnf",
-    "venue": "Capitol Center",
-    "city": "Landover, MD",
-    "type": "sbd",
-    "partial": "set1"
-  },
   "1978-11-13": {
     "id": "gd78-11-13.aud.wiley.11483.sbeok.shnf",
     "venue": "Boston Music Hall",
@@ -4642,10 +4631,10 @@
     "type": "aud"
   },
   "1978-11-16": {
-    "id": "gd78-11-16.psbd.wiley.11486.sbeok.shnf",
+    "id": "gd78-11-16.nak300.wiley.11487.sbeok.shnf",
     "venue": "Uptown Theater",
-    "city": "Chicago, Il",
-    "type": "sbd"
+    "city": "Chicago, IL",
+    "type": "aud"
   },
   "1978-11-17": {
     "id": "gd78-11-17.acoustic.sbd.dodd.7687.sbeok.shnf",
@@ -4685,7 +4674,7 @@
   },
   "1978-11-25": {
     "id": "gd1978-11-25.aud.anderson.85058.flac16",
-    "venue": "Veterans Coliseum",
+    "venue": "Veterans Coliseum, canceled show",
     "city": "New Haven, CT",
     "type": "aud"
   },
@@ -4720,11 +4709,10 @@
     "type": "sbd"
   },
   "1978-12-19": {
-    "id": "gd1978-12-19.set1.sbd.miller.102429.flac16",
+    "id": "gd78-12-19.aud-sony.wagner.19507.sbeok.flacf",
     "venue": "Memorial Coliseum, Mississippi State Fairgrounds",
     "city": "Jackson, MS",
-    "type": "sbd",
-    "partial": "set1"
+    "type": "aud"
   },
   "1978-12-21": {
     "id": "gd1978-12-21.170803.sbd.miller.flac1648",
@@ -4835,14 +4823,13 @@
     "type": "aud"
   },
   "1979-02-03": {
-    "id": "gd1979-02-03.set1.sbd.fixed-102851.miller.102876.flac16",
+    "id": "gd1979-02-03.154522.aud.clugston.flac16",
     "venue": "Market Square Arena",
     "city": "Indianapolis, IN",
-    "type": "sbd",
-    "partial": "set1"
+    "type": "aud"
   },
   "1979-02-04": {
-    "id": "gd79-02-04.nak700.glyde.18888.sbeok.shnf",
+    "id": "gd1979-02-04.154716.aud.clugston.flac1648",
     "venue": "Dane County Coliseum",
     "city": "Madison, WI",
     "type": "aud"
@@ -4866,11 +4853,10 @@
     "type": "aud"
   },
   "1979-02-10": {
-    "id": "gd1979-02-10.set2.sbd.miller.97352.sbeok.flac16",
+    "id": "gd1979-02-10.sonyecm250.walker-scotton.miller.fix.97354.sbeok.flac16",
     "venue": "Soldier's And Sailors Memorial Hall",
     "city": "Kansas City, KS",
-    "type": "sbd",
-    "partial": "set2"
+    "type": "aud"
   },
   "1979-02-11": {
     "id": "gd1979-02-11.155704.aud.remaster.acetboy.flac16",
@@ -4886,7 +4872,7 @@
   },
   "1979-04-16": {
     "id": "gd79-04-16.studio.clugston.3121.sbeok.shnf",
-    "venue": "Studio Rehersal, Club Front",
+    "venue": "Club Front",
     "city": "San Rafael, CA",
     "type": "sbd"
   },
@@ -4951,11 +4937,10 @@
     "type": "aud"
   },
   "1979-06-28": {
-    "id": "gd79-06-28.sbd.set2.jools.19514.sbeok.shnf",
+    "id": "gd1979-06-28.179020.sbd.miller.flac1648",
     "venue": "Sacramento Memorial Auditorium",
     "city": "Sacramento, CA",
-    "type": "sbd",
-    "partial": "set2"
+    "type": "sbd"
   },
   "1979-06-30": {
     "id": "gd1979-06-30.sonyecm.severson.minches.90694.sbeok.flac16",
@@ -5000,10 +4985,10 @@
     "type": "sbd"
   },
   "1979-08-14": {
-    "id": "gd1979-08-14.sbd.walker-scotton-miller.32500.flac16",
+    "id": "gd79-08-14.aud.munder.9563.sbeok.shnf",
     "venue": "McNichols Arena",
     "city": "Denver, CO",
-    "type": "sbd"
+    "type": "aud"
   },
   "1979-08-31": {
     "id": "gd1979-08-31.sbd.miller.92924.sbeok.flac16",
@@ -5026,33 +5011,32 @@
   "1979-09-04": {
     "id": "gd1979-09-04.sbd.miller.79747.flac16",
     "venue": "Madison Square Garden",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1979-09-05": {
     "id": "gd1979-09-05.sbd.miller.79748.flac16",
     "venue": "Madison Square Garden",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1979-09-06": {
     "id": "gd1979-09-06.sbd.miller.79749.flac16",
     "venue": "Madison Square Garden",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1979-10-24": {
-    "id": "gd1979-10-24.sbd.miller.97440.sbeok.flac16",
+    "id": "gd1979-10-24.151424.sbd.gems.flac16",
     "venue": "Springfield Civic Center Arena",
     "city": "Springfield, MA",
     "type": "sbd"
   },
   "1979-10-25": {
-    "id": "gd79-10-25.sbd.set2.fishman.21271.sbefail.shnf",
+    "id": "gd79-10-25.set1aud-set2sbd.miller.22792.sbeok.shnf",
     "venue": "Veterans' Memorial Coliseum",
     "city": "New Haven, CT",
-    "type": "sbd",
-    "partial": "set2"
+    "type": "aud"
   },
   "1979-10-27": {
     "id": "gd79-10-27.sbd.clugston.13980.sbeok.shnf",
@@ -5205,23 +5189,16 @@
     "type": "sbd"
   },
   "1979-12-27": {
-    "id": "gd1979-12-27.set1.sbd.miller.81601.sbeok.flac16",
+    "id": "gd1979-12-27.senn421.walker-scotton.miller.89199.flac16",
     "venue": "Oakland Auditorium Arena",
     "city": "Oakland, CA",
-    "type": "sbd",
-    "partial": "set1"
+    "type": "aud"
   },
   "1979-12-28": {
     "id": "gd79-12-28.sbd.lai.4145.sbefail.shnf",
     "venue": "Oakland Auditorium Arena",
     "city": "Oakland, CA",
     "type": "sbd"
-  },
-  "1979-12-29": {
-    "id": "gd1979-12-29.137650.sen421.miller.sirmick.sbeok.flac16",
-    "venue": "Winterland Arena",
-    "city": "San Francisco, CA",
-    "type": "aud"
   },
   "1979-12-30": {
     "id": "gd79-12-30.sbd.ladner.4797.sbeok.shnf",
@@ -5314,10 +5291,10 @@
     "type": "sbd"
   },
   "1980-05-10": {
-    "id": "gd1980-05-10.169891.mtx.chapin.flac2496",
+    "id": "gd1980-05-10.110830.fob.nak700.glassberg.motb0161.flac16",
     "venue": "Hartford Civic Center",
     "city": "Hartford, CT",
-    "type": "sbd"
+    "type": "aud"
   },
   "1980-05-11": {
     "id": "gd1980-05-11.sbd.miller.89577.sbeok.flac16",
@@ -5350,11 +5327,10 @@
     "type": "sbd"
   },
   "1980-05-29": {
-    "id": "gd1980-05-29.152540.sbd.s2.patched.gems.flac1644",
+    "id": "gd80-05-29.aud.vernon.14836.sbeok.shnf",
     "venue": "Des Moines Civic Center",
     "city": "Des Moines, IA",
-    "type": "sbd",
-    "partial": "s2"
+    "type": "aud"
   },
   "1980-05-30": {
     "id": "gd1980-05-30.sbd.miller.92217.sbeok.flac16",
@@ -5363,23 +5339,21 @@
     "type": "sbd"
   },
   "1980-05-31": {
-    "id": "gd1980-05-31.set2.sbd.miller.91763.sbeok.flac16",
+    "id": "gd80-05-31.aud.munder.11927.sbeok.shnf",
     "venue": "Metropolitan Sports Center",
     "city": "Bloomington, MN",
-    "type": "sbd",
-    "partial": "set2"
+    "type": "aud"
   },
   "1980-06-05": {
-    "id": "gd1980-06-05.141902.s2.sbd.cm.miller.flac1644",
+    "id": "gd80-06-05.senn421.jeffm.4663.sbeok.shnf",
     "venue": "Compton Terrace Amphitheatre",
     "city": "Tempe, AZ",
-    "type": "sbd",
-    "partial": "s2"
+    "type": "aud"
   },
   "1980-06-07": {
     "id": "gd1980-06-07.SonyECM250.walker-scotton-miller.88451.sbeok.flac16",
     "venue": "Folsom Field",
-    "city": "Boulder, Co.",
+    "city": "Boulder, CO",
     "type": "aud"
   },
   "1980-06-08": {
@@ -5424,18 +5398,11 @@
     "city": "Anchorage, AK",
     "type": "sbd"
   },
-  "1980-06-27": {
-    "id": "gd1980-06-20.141724.aud.flac24",
-    "venue": "West High Auditorium",
-    "city": "Anchorage, AK",
-    "type": "aud"
-  },
   "1980-06-29": {
-    "id": "gd80-06-29.set2-sbd.munder.10057.sbeok.shnf",
+    "id": "gd1980-06-29.128523.naks.mason.flac16",
     "venue": "Pauley Pavilion, UCLA",
     "city": "Los Angeles, CA",
-    "type": "sbd",
-    "partial": "set2"
+    "type": "aud"
   },
   "1980-07-01": {
     "id": "gd80-07-01.sbd.cole.9361.sbeok.shnf",
@@ -5462,11 +5429,10 @@
     "type": "sbd"
   },
   "1980-08-20": {
-    "id": "gd1980-08-20.147370.s1.sbd.cm.miller.flac16",
+    "id": "gd80-08-20.naks.munder.8740.sbeok.shnf",
     "venue": "Uptown Theater",
     "city": "Chicago, IL",
-    "type": "sbd",
-    "partial": "s1"
+    "type": "aud"
   },
   "1980-08-21": {
     "id": "gd1980-08-21.sbd.miller.99034.sbeok.flac16",
@@ -5511,10 +5477,10 @@
     "type": "sbd"
   },
   "1980-08-31": {
-    "id": "gd1980-08-31.174993.sbd.miller.phase-repair.flac1644",
+    "id": "gd80-08-31.senn421-wise.popi.7456.sbeok.shnf",
     "venue": "Capital Centre",
     "city": "Landover, MD",
-    "type": "sbd"
+    "type": "aud"
   },
   "1980-09-02": {
     "id": "gd80-09-02.sbd.miller.28299.sbeok.flacf",
@@ -5535,16 +5501,16 @@
     "type": "sbd"
   },
   "1980-09-06": {
-    "id": "gd1980-09-06.175072.tape1.sbd.remaster.browning.samaritano.miller.flac1644",
+    "id": "gd80-09-06.sbd_aud.miller.25560.sbeok.shnf",
     "venue": "State Fairgrounds",
     "city": "Lewiston, ME",
-    "type": "sbd"
+    "type": "aud"
   },
   "1980-09-25": {
-    "id": "gd80-09-25.acoustic-sbd.hinko.18740.sbeok.shnf",
+    "id": "gd80-09-25.menke.vernon.7303.sbeok.shnf",
     "venue": "Warfield Theater",
     "city": "San Francisco, CA",
-    "type": "sbd"
+    "type": "aud"
   },
   "1980-09-26": {
     "id": "gd1980-09-26.sbd.miller.118444.flac16",
@@ -5553,7 +5519,7 @@
     "type": "sbd"
   },
   "1980-09-27": {
-    "id": "gd1980-09-27.sbd.cantor.gmb.96271.flac16",
+    "id": "gd80-09-27.sbd.clugston.11590.sbeok.shnf",
     "venue": "Warfield Theatre",
     "city": "San Francisco, CA",
     "type": "sbd"
@@ -5572,36 +5538,36 @@
   },
   "1980-10-01": {
     "id": "gd1980-10-01.144287.dead-set.healy-mix.flac2448",
-    "venue": "Warfiled Theater & Radio City Music Hall",
-    "city": "San Francisco, CA and New York City, NY",
+    "venue": "Dead Set album mixes",
+    "city": "",
     "type": "sbd"
   },
   "1980-10-02": {
-    "id": "gd80-10-02.acoustic-sbd.wiley.8039.sbeok.shnf",
+    "id": "gd1980-10-02.sbd.aud.miller.114364.flac16",
     "venue": "Warfield Theater",
     "city": "San Francisco, CA",
-    "type": "sbd"
+    "type": "aud"
   },
   "1980-10-03": {
-    "id": "gd1980-10-03.acoustic.mtx.seamons.94131.flac16",
+    "id": "gd1980-10-03.nak700.ellner.koucky.89128.sbeok.flac16",
     "venue": "Warfield Theatre",
     "city": "San Francisco, CA",
-    "type": "sbd"
+    "type": "aud"
   },
   "1980-10-04": {
-    "id": "gd80-10-04.sbd.bertha-ashley.19147.sbeok.shnf",
+    "id": "gd80-10-04.sbd.blanchard.14989.sbeok.shnf",
     "venue": "Warfield Theater",
     "city": "San Francisco, CA",
     "type": "sbd"
   },
   "1980-10-06": {
-    "id": "gd80-10-06.acoustic-sbd.8779.sbeok.shnf",
+    "id": "gd1980-10-06.nak700.ellner.koucky.89169.sbeok.flac16",
     "venue": "Warfield Theater",
     "city": "San Francisco, CA",
-    "type": "sbd"
+    "type": "aud"
   },
   "1980-10-07": {
-    "id": "gd1980-10-07.108882.sbd-stanley.blackwood-waddell.flac16",
+    "id": "gd1980-10-07.151440.sbd.1st-gen.miller.fix.t.flac16",
     "venue": "Warfield Theater",
     "city": "San Francisco, CA",
     "type": "sbd"
@@ -5613,25 +5579,25 @@
     "type": "sbd"
   },
   "1980-10-10": {
-    "id": "gd80-10-10.acoustic-sbd.hinko.14386.sbeok.shnf",
+    "id": "gd1980-10-10.mtx.chappell.sb03.28740.flac16",
     "venue": "Warfield Theater",
     "city": "San Francisco, CA",
     "type": "sbd"
   },
   "1980-10-11": {
-    "id": "gd80-10-11.acoustic-sbd.windsor.323.sbefail.shnf",
+    "id": "gd1980-10-11.142012.sbd.smith.miller.clugston.flac2496",
     "venue": "Warfield Theater",
     "city": "San Francisco, CA",
     "type": "sbd"
   },
   "1980-10-13": {
-    "id": "gd80-10-13.acoustic-sbd.munder.13064.sbeok.shnf",
+    "id": "gd1980-10-13.137297.sbd.bershaw-composite.flac16",
     "venue": "Warfield Theater",
     "city": "San Francisco, CA",
     "type": "sbd"
   },
   "1980-10-14": {
-    "id": "gd1980-10-14.sbd.gardner.3576.shnf",
+    "id": "gd1980-10-14.155412.sbd.miller.flac24",
     "venue": "Warfield Theater",
     "city": "San Francisco, CA",
     "type": "sbd"
@@ -5651,7 +5617,7 @@
   "1980-10-22": {
     "id": "gd80-10-22.sony.wiley.8479.sbefail.shnf",
     "venue": "Radio City Music Hall",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "aud"
   },
   "1980-10-23": {
@@ -5661,10 +5627,10 @@
     "type": "aud"
   },
   "1980-10-25": {
-    "id": "gd1980-10-25.150759.sbd.miller.flac2496",
+    "id": "gd80-10-25.aud.wiley.8726.sbefail.shnf",
     "venue": "Radio City Music Hall",
     "city": "New York, NY",
-    "type": "sbd"
+    "type": "aud"
   },
   "1980-10-26": {
     "id": "gd80-10-26.sbd.hinko.18862.sbeok.shnf",
@@ -5675,15 +5641,14 @@
   "1980-10-27": {
     "id": "gd80-10-27.senn441.lai.324.sbefail.shnf",
     "venue": "Radio City Music Hall",
-    "city": "NYC, NY",
+    "city": "New York, NY",
     "type": "aud"
   },
   "1980-10-29": {
-    "id": "gd1980-10-29.sbd-partial.miller.32538.flac16",
+    "id": "gd80-10-29.wise.larson.1953.sbeok.shnf",
     "venue": "Radio City Music Hall",
     "city": "New York, NY",
-    "type": "sbd",
-    "partial": "partial"
+    "type": "aud"
   },
   "1980-10-30": {
     "id": "gd1980-10-30.139599.sbd.bershaw.flac16",
@@ -5694,7 +5659,7 @@
   "1980-10-31": {
     "id": "gd80-10-31.sbd-preFM.cousinit.20377.sbeok.shnf",
     "venue": "Radio City Music Hall",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1980-11-26": {
@@ -5710,11 +5675,10 @@
     "type": "sbd"
   },
   "1980-11-29": {
-    "id": "gd1980-11-29.175074.set2.sbd.miller.vocal-phase-repair.flac2496",
+    "id": "gd80-11-29.wise.sacks.2409.sbeok.shnf",
     "venue": "Alligator Alley Gymnasium, University Of Florida",
     "city": "Gainesville, FL",
-    "type": "sbd",
-    "partial": "set2"
+    "type": "aud"
   },
   "1980-11-30": {
     "id": "gd1980-11-30.110936.mtx.chappell.sb31.flac16",
@@ -5819,18 +5783,16 @@
     "type": "sbd"
   },
   "1981-03-05": {
-    "id": "gd81-03-05.set2-sbd.fink.14024.sbeok.shnf",
+    "id": "gd81-03-05.wise.lutch.3920.sbeok.shnf",
     "venue": "Stanley Theater",
     "city": "Pittsburgh, PA",
-    "type": "sbd",
-    "partial": "set2"
+    "type": "aud"
   },
   "1981-03-06": {
-    "id": "gd81-03-06.set2-sbd.fink.14019.sbeok.shnf",
+    "id": "gd81-03-06.wise.lutch.3921.sbeok.shnf",
     "venue": "Stanley Theater",
     "city": "Pittsburgh, PA",
-    "type": "sbd",
-    "partial": "set2"
+    "type": "aud"
   },
   "1981-03-07": {
     "id": "gd81-03-07complete.aud-wise.senn421.22933.sbeok.shnf",
@@ -5857,17 +5819,16 @@
     "type": "aud"
   },
   "1981-03-13": {
-    "id": "gd1981-03-13.pset1.sbd.digitalrbb.miller.113101.flac16",
+    "id": "gd1981-03-13.175256.sbd.miller.remaster.flac1644",
     "venue": "Utica Memorial Auditorium",
     "city": "Utica, NY",
     "type": "sbd"
   },
   "1981-03-14": {
-    "id": "gd1981-03-14.s2.sbd.digitalrbb.miller.112720.flac16",
+    "id": "gd1981-03-14.nak700.glassberg.motb.84826.sbeok.flac16",
     "venue": "Hartford Civic Center",
     "city": "Hartford, CT",
-    "type": "sbd",
-    "partial": "s2"
+    "type": "aud"
   },
   "1981-03-20": {
     "id": "gd1981-03-20.sbd.gems.104928.flac16",
@@ -5943,7 +5904,7 @@
   },
   "1981-05-07": {
     "id": "gd1981-05-07.147903.tv.vhs.flac",
-    "venue": "Tommorow With Tom Snyder, NBC Studios",
+    "venue": "The Tomorrow Show with Tom Snyder, NBC Studios",
     "city": "New York, NY",
     "type": "aud"
   },
@@ -5986,15 +5947,14 @@
   "1981-05-16": {
     "id": "gd1981-05-16.sbd.miller.30647.sbeok.flac16",
     "venue": "Barton Hall, Cornell University",
-    "city": "Ithica, NY",
+    "city": "Ithaca, NY",
     "type": "sbd"
   },
   "1981-05-17": {
-    "id": "gd1981-05-17.s2.sbd.digitalrbb.miller.112865.flac16",
+    "id": "gd1981-05-17.aud.munder.9000.sbeok.shnf",
     "venue": "Onondaga County War Memorial",
     "city": "Syracuse, NY",
-    "type": "sbd",
-    "partial": "s2"
+    "type": "aud"
   },
   "1981-05-22": {
     "id": "gd81-05-22.aud.munder.9829.sbeok.shnf",
@@ -6039,10 +5999,10 @@
     "type": "aud"
   },
   "1981-07-11": {
-    "id": "gd1981-07-11.175192.sbd.tape2.miller.remaster.flac1644",
+    "id": "gd81-07-11.senn441.munder.7370.sbeok.shnf",
     "venue": "Alpine Valley Music Theatre",
     "city": "East Troy, WI",
-    "type": "sbd"
+    "type": "aud"
   },
   "1981-07-13": {
     "id": "gd81-07-13.sbd.lai.3903.sbefail.shnf",
@@ -6155,7 +6115,7 @@
   "1981-10-03": {
     "id": "gd81-10-03.sbd.jeffm.2369.sbeok.shnf",
     "venue": "Rainbow Theater",
-    "city": "London, EN",
+    "city": "London, England",
     "type": "sbd"
   },
   "1981-10-04": {
@@ -6173,13 +6133,13 @@
   "1981-10-08": {
     "id": "gd81-10-08.sbd.macdonald.7918.sbeok.shnf",
     "venue": "Forum Theater",
-    "city": "Copenhagen, DE",
+    "city": "Copenhagen, Denmark",
     "type": "sbd"
   },
   "1981-10-10": {
     "id": "gd81-10-10.sbd.jim.12998.sbefail.shnf",
     "venue": "StadtHalle",
-    "city": "Bremen, GE",
+    "city": "Bremen, Germany",
     "type": "sbd"
   },
   "1981-10-11": {
@@ -6191,13 +6151,13 @@
   "1981-10-12": {
     "id": "gd81-10-12.sbd.macdonald.7916.sbeok.shnf",
     "venue": "Olympia Halle",
-    "city": "Munich, GE",
+    "city": "Munich, Germany",
     "type": "sbd"
   },
   "1981-10-13": {
     "id": "gd81-10-13.sbd.jim.13143.sbefail.shnf",
     "venue": "Walter Koebel Halle",
-    "city": "Russelsheim, Germany",
+    "city": "Rüsselsheim, Germany",
     "type": "sbd"
   },
   "1981-10-15": {
@@ -6221,14 +6181,8 @@
   "1981-10-19": {
     "id": "gd81-10-19.sbd.macdonald.7914.sbeok.shnf",
     "venue": "Sports Palace",
-    "city": "Barcelona, SP",
+    "city": "Barcelona, Spain",
     "type": "sbd"
-  },
-  "1981-11-11": {
-    "id": "gd1981-11-11.149798.akg224.dyche.flac1644",
-    "venue": "Meadowlands Arena",
-    "city": "East Rutherford, NJ",
-    "type": "aud"
   },
   "1981-11-29": {
     "id": "gd1981-11-29.sbd.miller.108844.flac16",
@@ -6358,11 +6312,10 @@
     "type": "sbd"
   },
   "1982-03-13": {
-    "id": "gd1982-03-13.s2.sbd.digitalrbb.miller.112858.flac16",
+    "id": "gd82-03-13.martin.warner.21918.sbeok.flacf",
     "venue": "Reno Centennial Coliseum",
     "city": "Reno, NV",
-    "type": "sbd",
-    "partial": "s2"
+    "type": "aud"
   },
   "1982-03-14": {
     "id": "gd82-03-14.sbd.clugston.7220.sbeok.shnf",
@@ -6395,11 +6348,10 @@
     "type": "sbd"
   },
   "1982-04-08": {
-    "id": "gd1982-04-08.set2.sbd.miller.109567.flac16",
+    "id": "gd82-04-08.fob-senn421.miller.14543.sbeok.shnf",
     "venue": "Onongada County War Memorial",
     "city": "Syracuse, NY",
-    "type": "sbd",
-    "partial": "set2"
+    "type": "aud"
   },
   "1982-04-09": {
     "id": "gd1982-04-09.sbd.miller.32716.sbeok.flac16",
@@ -6504,11 +6456,10 @@
     "type": "sbd"
   },
   "1982-07-29": {
-    "id": "gd1982-07-29.167264.2nd.set.partial.sbd.clugston.flac16",
+    "id": "gd82-07-29.fob-senn421.wise.4981.sbeok.shnf",
     "venue": "Red Rocks Amphitheatre",
     "city": "Morrison, CO",
-    "type": "sbd",
-    "partial": "partial"
+    "type": "aud"
   },
   "1982-07-31": {
     "id": "gd82-07-31.sbd.martinson.3419.sbeok.shnf",
@@ -6621,13 +6572,13 @@
   "1982-09-20": {
     "id": "gd1982-09-20.sbd.miller.88857.sbeok.flac16",
     "venue": "Madison Square Garden",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1982-09-21": {
     "id": "gd1982-09-21.mtx.seamons.97705.sbeok.flac16",
     "venue": "Madison Square Garden",
-    "city": "New York , NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1982-09-23": {
@@ -6771,7 +6722,7 @@
   "1983-04-16": {
     "id": "gd83-04-16.sbd.miller.28294.sbeok.flacf",
     "venue": "Brendan Byrne Arena",
-    "city": "East Rutherford , NJ",
+    "city": "East Rutherford, NJ",
     "type": "sbd"
   },
   "1983-04-17": {
@@ -6781,11 +6732,10 @@
     "type": "sbd"
   },
   "1983-04-19": {
-    "id": "gd1983-04-19.123052.set1.sbd.miller.moore.berger.flac16",
+    "id": "gd1983-04-19.fob.nak700.rolfe.vernon-minor.83761.sbeok.flac16",
     "venue": "Alfond Arena, U of Maine",
     "city": "Orono, ME",
-    "type": "sbd",
-    "partial": "set1"
+    "type": "aud"
   },
   "1983-04-20": {
     "id": "gd83-04-20.sbd.miller.27860.sbeok.flacf",
@@ -6800,11 +6750,10 @@
     "type": "aud"
   },
   "1983-04-23": {
-    "id": "gd83-04-23.set2-sbd.miller.29469.sbeok.flac16",
+    "id": "gd1983-04-23.fob.senn421.coyotte.muletaper.88482.sbeok.flac16",
     "venue": "Veterans' Memorial Coliseum",
     "city": "New Haven, CT",
-    "type": "sbd",
-    "partial": "set2"
+    "type": "aud"
   },
   "1983-04-25": {
     "id": "gd83-04-25.sennheiser.dodd.9763.sbeok.shnf",
@@ -6825,11 +6774,10 @@
     "type": "sbd"
   },
   "1983-05-14": {
-    "id": "gd1983-05-14.sbd-set1.samaritano.tetzeli.patch-25407.91136.sbeok.flac16",
+    "id": "gd1983-05-14.fob.sonyecm220t.keshavan.miller.fix.94515.sbeok.flac16",
     "venue": "Greek Theatre - University of California",
     "city": "Berkeley, CA",
-    "type": "sbd",
-    "partial": "set1"
+    "type": "aud"
   },
   "1983-05-15": {
     "id": "gd1983-05-15.fob.sonyecm220t.keshavan.miller.fix.94516.sbeok.flac16",
@@ -6876,13 +6824,13 @@
   "1983-06-27": {
     "id": "gd1983-06-27.fob.senn441.miller.89790.sbeok.flac16",
     "venue": "Poplar Creek Music Theater",
-    "city": "Hofman Estates, IL",
+    "city": "Hoffman Estates, IL",
     "type": "aud"
   },
   "1983-06-28": {
     "id": "gd83-06-28.sennheiser.hogan.3593.sbeok.shnf",
     "venue": "Poplar Creek Music Theater",
-    "city": "Hofman Estates, IL",
+    "city": "Hoffman Estates, IL",
     "type": "aud"
   },
   "1983-07-30": {
@@ -6994,11 +6942,10 @@
     "type": "sbd"
   },
   "1983-09-24": {
-    "id": "gd83-09-24.set1-sbd.wiley.9201.sbeok.shnf",
+    "id": "gd83-09-24.neumann.wiley.9200.sbeok.shnf",
     "venue": "Santa Cruz County Fairgrounds",
     "city": "Watsonville, CA",
-    "type": "sbd",
-    "partial": "set1"
+    "type": "aud"
   },
   "1983-10-08": {
     "id": "gd83-10-08.fob-aud.willy.11734.sbeok.shnf",
@@ -7015,13 +6962,13 @@
   "1983-10-11": {
     "id": "gd83-10-11.sbd.harrell.7339.sbeok.shnf",
     "venue": "Madison Square Garden",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1983-10-12": {
     "id": "gd83-10-12.sbd.harrell.8112.sbeok.shnf",
     "venue": "Madison Square Garden",
-    "city": "NYC, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1983-10-14": {
@@ -7102,12 +7049,6 @@
     "city": "San Francisco, CA",
     "type": "sbd"
   },
-  "1984-01-20": {
-    "id": "gd1984-01-20.154034.mtx.photoleon.flac166",
-    "venue": "Carrier Dome, Syracuse U",
-    "city": "Syracuse, NY",
-    "type": "sbd"
-  },
   "1984-03-28": {
     "id": "gd84-03-28.fob-faintych.miller.27303.sbeok.shnf",
     "venue": "Marin County Veterans Auditorium",
@@ -7142,12 +7083,6 @@
     "id": "gd84-04-07.sbd.dodd.13816.sbeok.shnf",
     "venue": "Irvine Meadows",
     "city": "Irvine, CA",
-    "type": "sbd"
-  },
-  "1984-04-08": {
-    "id": "gd1988-04-08.140413.prefm.lamarre.berger.flac2496",
-    "venue": "The Centrum",
-    "city": "Worcester, MA",
     "type": "sbd"
   },
   "1984-04-13": {
@@ -7279,7 +7214,7 @@
   "1984-06-21": {
     "id": "gd1984-06-21.sbd.liberated-Boot.devos.352.shnf",
     "venue": "Kingswood Music Theatre",
-    "city": "Maple, Ontario",
+    "city": "Maple, Ontario, Canada",
     "type": "sbd"
   },
   "1984-06-23": {
@@ -7307,11 +7242,10 @@
     "type": "sbd"
   },
   "1984-06-29": {
-    "id": "gd1984-06-29.sbd-set2.miller.32781.sbeok.flac16",
+    "id": "gd84-06-29.senn.willy.14682.sbeok.shnf",
     "venue": "Blossom Music Center",
     "city": "Cuyahoga Falls, OH",
-    "type": "sbd",
-    "partial": "set2"
+    "type": "aud"
   },
   "1984-06-30": {
     "id": "gd1984-06-30.sbd.123778.miller.flac16",
@@ -7416,11 +7350,10 @@
     "type": "sbd"
   },
   "1984-10-14": {
-    "id": "gd1984-10-14.151292.set2.sbd.miller.flac1648",
+    "id": "gd84-10-14.nak300.jeffm.3592.sbeok.shnf",
     "venue": "Hartford Civic Center",
     "city": "Hartford, CT",
-    "type": "sbd",
-    "partial": "set2"
+    "type": "aud"
   },
   "1984-10-15": {
     "id": "gd1984-10-15.151235.mtx.seamons.ht126.flac16",
@@ -7431,7 +7364,7 @@
   "1984-10-17": {
     "id": "gd1984-10-17.sbd.miller.32057.sbeok.flac16",
     "venue": "Brendan Byrne Arena",
-    "city": "East Rutherford , NJ",
+    "city": "East Rutherford, NJ",
     "type": "sbd"
   },
   "1984-10-18": {
@@ -7447,10 +7380,10 @@
     "type": "sbd"
   },
   "1984-10-27": {
-    "id": "gd1984-10-27.sbd.walker-scotton.miller.106797.flac16",
+    "id": "gd84-10-27.senn.vernon.17414.sbeok.shnf",
     "venue": "Berkeley Community Theater",
     "city": "Berkeley, CA",
-    "type": "sbd"
+    "type": "aud"
   },
   "1984-10-28": {
     "id": "gd84-10-28.sbd.ladner.21935.sbeok.shnf",
@@ -7465,7 +7398,7 @@
     "type": "aud"
   },
   "1984-10-31": {
-    "id": "gd1984-10-31.sbd.walker-scotton.miller.106798.flac16",
+    "id": "gd1984-10-31.142422.sbd.miller.flac1648",
     "venue": "Berkeley Community Theater",
     "city": "Berkeley, CA",
     "type": "sbd"
@@ -7743,7 +7676,7 @@
   "1985-08-24": {
     "id": "gd1985-08-24.sbd.walker-scotton.miller.106196.flac24",
     "venue": "Boreal Ridge Ski Resort",
-    "city": "Donner's Summit, CA",
+    "city": "Donner Summit, CA",
     "type": "sbd"
   },
   "1985-08-30": {
@@ -7821,7 +7754,7 @@
   "1985-10-26": {
     "id": "gd1985-10-26.sbd.miller.33929.sbeok.flac16",
     "venue": "Sun Dome",
-    "city": "Tampa, Fl",
+    "city": "Tampa, FL",
     "type": "sbd"
   },
   "1985-10-28": {
@@ -8005,10 +7938,10 @@
     "type": "sbd"
   },
   "1986-03-28": {
-    "id": "gd1986-03-28.mtx.chappell.sb28.95598.flac16",
+    "id": "gd86-03-28.neumann-hogan.hogan.5004.sbeok.shnf",
     "venue": "Cumberland County Civic Center",
     "city": "Portland, ME",
-    "type": "sbd"
+    "type": "aud"
   },
   "1986-03-30": {
     "id": "gd1986-03-30.sbd.walker-scotton.miller.106110.flac16",
@@ -8137,11 +8070,10 @@
     "type": "sbd"
   },
   "1986-06-30": {
-    "id": "gd1986-06-30.139282.set2.sbd.cm.miller.flac16",
+    "id": "gd86-06-30.aud.eD.12935.sbeok.shnf",
     "venue": "Riverbend Music Center",
     "city": "Cincinnati, OH",
-    "type": "sbd",
-    "partial": "set2"
+    "type": "aud"
   },
   "1986-07-02": {
     "id": "gd1986-07-02.139284.sbd.cm.miller.flac16",
@@ -8158,7 +8090,7 @@
   "1986-07-06": {
     "id": "gd1986-07-06.173973.matrix.miksis.thomas.clugston.flac1648",
     "venue": "Robert F. Kennedy Stadium",
-    "city": "Washington, D.C.",
+    "city": "Washington, DC",
     "type": "sbd"
   },
   "1986-07-07": {
@@ -8282,12 +8214,6 @@
     "city": "Hartford, CT",
     "type": "sbd"
   },
-  "1987-03-28": {
-    "id": "gd1988-03-28.141232.UltraMatrix.sbd.miller.flac1644",
-    "venue": "Hampton Coliseum",
-    "city": "Hampton, VA",
-    "type": "sbd"
-  },
   "1987-03-29": {
     "id": "gd1987-03-29.139803.UltraMatrix.cm.miller.flac1644",
     "venue": "The Spectrum",
@@ -8387,7 +8313,7 @@
   "1987-05-09": {
     "id": "gd1987-05-09.sbd.walker-scotton.miller.83749.sbeok.flac16",
     "venue": "Laguna Seca Raceway",
-    "city": "Monterey , CA",
+    "city": "Monterey, CA",
     "type": "sbd"
   },
   "1987-05-10": {
@@ -8459,7 +8385,7 @@
   "1987-06-30": {
     "id": "gd87-06-30.matrix.hinko.13442.sbeok.shnf",
     "venue": "Kingswood Music Theater",
-    "city": "Maple, ON",
+    "city": "Maple, Ontario, Canada",
     "type": "sbd"
   },
   "1987-07-02": {
@@ -8596,11 +8522,10 @@
     "type": "sbd"
   },
   "1987-09-11": {
-    "id": "gd1987-09-11.140925.set2.sbd.dalton.miller.clugston.flac1644",
+    "id": "gd87-09-11.schoeps.dipietro.8906.sbeok.shnf",
     "venue": "Capital Centre",
     "city": "Landover, MD",
-    "type": "sbd",
-    "partial": "set2"
+    "type": "aud"
   },
   "1987-09-12": {
     "id": "gd87-09-12.sbd.ladner.31018.sbeok.flacf",
@@ -8617,19 +8542,19 @@
   "1987-09-15": {
     "id": "gd87-09-15.sbd.miller.21981.sbeok.shnf",
     "venue": "Madison Square Garden",
-    "city": "NYC, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1987-09-16": {
     "id": "gd87-09-16.sbd.hinko.22797.sbeok.shnf",
     "venue": "Madison Square Garden",
-    "city": "NYC, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1987-09-18": {
     "id": "gd87-09-18.sbd.samaritano.20025.sbeok.shnf",
     "venue": "Madison Square Garden",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1987-09-19": {
@@ -8809,7 +8734,7 @@
   "1988-03-28": {
     "id": "gd1988-03-28.sbd.miller.91233.sbeok.flac16",
     "venue": "Coliseum",
-    "city": "Hampton , VA",
+    "city": "Hampton, VA",
     "type": "sbd"
   },
   "1988-03-30": {
@@ -8833,19 +8758,19 @@
   "1988-04-03": {
     "id": "gd1988-04-03.sbd.miller.91161.sbeok.flac16",
     "venue": "Civic Center",
-    "city": "Hartford , CT",
+    "city": "Hartford, CT",
     "type": "sbd"
   },
   "1988-04-04": {
     "id": "gd1988-04-04.sbd.miller.91162.sbeok.flac16",
     "venue": "Civic Center",
-    "city": "Hartford , CT",
+    "city": "Hartford, CT",
     "type": "sbd"
   },
   "1988-04-05": {
     "id": "gd1988-04-05.sbd.miller.91234.sbeok.flac16",
     "venue": "Civic Center",
-    "city": "Hartford , CT",
+    "city": "Hartford, CT",
     "type": "sbd"
   },
   "1988-04-07": {
@@ -8875,7 +8800,7 @@
   "1988-04-13": {
     "id": "gd1988-04-13.sbd.miller.91164.sbeok.flac16",
     "venue": "Rosemont Horizon",
-    "city": "Chicago , IL",
+    "city": "Chicago, IL",
     "type": "sbd"
   },
   "1988-04-14": {
@@ -8922,7 +8847,7 @@
   },
   "1988-06-01": {
     "id": "gd88-06-01.sbd.munder.20606.sbeok.shnf",
-    "venue": "",
+    "venue": "Demo tape, spring 1988",
     "city": "",
     "type": "sbd"
   },
@@ -8945,11 +8870,10 @@
     "type": "sbd"
   },
   "1988-06-22": {
-    "id": "gd1988-06-22.s2.sbd.miller.119780.flac16",
+    "id": "gd88-06-22.sennheiser.ladner.17349.sbeok.shnf",
     "venue": "Alpine Valley Music Theatre",
     "city": "East Troy, WI",
-    "type": "sbd",
-    "partial": "s2"
+    "type": "aud"
   },
   "1988-06-23": {
     "id": "gd88-06-23.dsbd.terrapin-flyer.13051.sbeok.shnf",
@@ -8958,10 +8882,10 @@
     "type": "sbd"
   },
   "1988-06-25": {
-    "id": "gd1988-06-25.135963.sbd.miller.flac16",
-    "venue": "GD Summer 1988 Treats",
-    "city": "Compilation, Compilation",
-    "type": "sbd"
+    "id": "gd88-06-25.schoeps-fob.unknown.8478.sbeok.shnf",
+    "venue": "Buckeye Lake Music Center",
+    "city": "Hebron, OH",
+    "type": "aud"
   },
   "1988-06-26": {
     "id": "gd88-06-26.sbd-matrix.nawrocki.5608.sbeok.shnf",
@@ -8978,13 +8902,13 @@
   "1988-06-30": {
     "id": "gd1988-06-30.sbd.miller.96071.sbeok.flac16",
     "venue": "Rochester Silver Stadium",
-    "city": "Rochester , NY",
+    "city": "Rochester, NY",
     "type": "sbd"
   },
   "1988-07-02": {
     "id": "gd1988-07-02.sbd.miller.86817.sbeok.flac",
     "venue": "Oxford Plains Speedway",
-    "city": "Oxford , ME",
+    "city": "Oxford, ME",
     "type": "sbd"
   },
   "1988-07-03": {
@@ -9018,11 +8942,10 @@
     "type": "sbd"
   },
   "1988-07-30": {
-    "id": "gd1988-07-30.set2.sbd.cansler.131102.flac16",
+    "id": "gd88-07-30.nak700-reutelhuber.miller.21092.sbeok.shnf",
     "venue": "Laguna Seca Recreation Area",
     "city": "Monterey, CA",
-    "type": "sbd",
-    "partial": "set2"
+    "type": "aud"
   },
   "1988-07-31": {
     "id": "gd88-07-31.sbd.dauria.1669.sbeok.shnf",
@@ -9045,7 +8968,7 @@
   "1988-09-02": {
     "id": "gd1988-09-02.sbd.miller.28799.sbeok.flac16",
     "venue": "Capital Centre",
-    "city": "Landover , MD",
+    "city": "Landover, MD",
     "type": "sbd"
   },
   "1988-09-03": {
@@ -9093,13 +9016,13 @@
   "1988-09-14": {
     "id": "gd88-09-14.sbd.munder-des.5573.sbeok.shnf",
     "venue": "Madison Square Garden",
-    "city": "NYC, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1988-09-15": {
     "id": "gd88-09-15.sbd.barbella.5068.sbeok.shnf",
     "venue": "Madison Square Garden",
-    "city": "NYC, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1988-09-16": {
@@ -9111,13 +9034,13 @@
   "1988-09-18": {
     "id": "gd88-09-18.sbd.eD.12746.sbeok.shnf",
     "venue": "Madison Square Garden",
-    "city": "NYC, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1988-09-19": {
     "id": "gd88-09-19.sbd.wiley.15076.sbeok.shnf",
     "venue": "Madison Square Garden",
-    "city": "NYC, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1988-09-20": {
@@ -9129,19 +9052,19 @@
   "1988-09-22": {
     "id": "gd88-09-22.sbd.miller.5290.sbeok.shnf",
     "venue": "Madison Square Garden",
-    "city": "NYC, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1988-09-23": {
     "id": "gd88-09-23.sbd.miller.5291.sbeok.shnf",
     "venue": "Madison Square Garden",
-    "city": "NYC, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1988-09-24": {
     "id": "gd1988-09-24.fm.minches.82486.sbeok.flac16",
     "venue": "Madison Square Garden",
-    "city": "New York , NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1988-09-30": {
@@ -9177,7 +9100,7 @@
   "1988-10-16": {
     "id": "gd1988-10-16.senn.mccue.ford.28478.sbeok.flac16",
     "venue": "Bayfront Center",
-    "city": "St. Petersburg , FL",
+    "city": "St. Petersburg, FL",
     "type": "sbd"
   },
   "1988-10-18": {
@@ -9241,7 +9164,7 @@
     "type": "sbd"
   },
   "1989-02-06": {
-    "id": "gd89-02-06.sbd.miller-walker-scotton.26330.sbeok.shnf",
+    "id": "gd1989-02-06.sbd.walker.scotton-miller.107030.flac16",
     "venue": "Henry J Kaiser Convention Center",
     "city": "Oakland, CA",
     "type": "sbd"
@@ -9403,7 +9326,7 @@
     "type": "sbd"
   },
   "1989-05-27": {
-    "id": "gd1989-05-27.sbd.walker-scotton.miller.87604.sbeok.flac16",
+    "id": "gd1989-05-27.155440.UltraMatrix.sbd.cm.miller.t.flac16",
     "venue": "Oakland-Alameda County Coliseum Stadium",
     "city": "Oakland, CA",
     "type": "sbd"
@@ -9463,7 +9386,7 @@
     "type": "sbd"
   },
   "1989-07-13": {
-    "id": "gd1989-07-13.sbd.miller.95939.sbeok.flac16",
+    "id": "gd1989-07-13.140397.UltraMatrix.sbd.mc.miller.flac1644",
     "venue": "RFK Stadium",
     "city": "Washington, DC",
     "type": "sbd"
@@ -9487,7 +9410,7 @@
     "type": "sbd"
   },
   "1989-07-19": {
-    "id": "gd89-07-19.sbd.437.sbeok.shnf",
+    "id": "gd1989-07-19.138808.sbd.miller.fixed.flac24",
     "venue": "Alpine Valley Music Theatre",
     "city": "East Troy, WI",
     "type": "sbd"
@@ -9527,25 +9450,6 @@
     "venue": "Greek Theatre, U. Of California",
     "city": "Berkeley, CA",
     "type": "sbd"
-  },
-  "1989-08-20": {
-    "id": "gd1989-08-20.149293.aud.flac2448",
-    "venue": "Uptown Theater",
-    "city": "Chicago, IL",
-    "type": "aud"
-  },
-  "1989-09-09": {
-    "id": "gd1988-09-09.138813.mtx.tobin.flac16",
-    "venue": "The Spectrum",
-    "city": "Philadelphia, PA",
-    "type": "sbd"
-  },
-  "1989-09-27": {
-    "id": "gd1989-09-27.145209.s1.aud.flac1644",
-    "venue": "Warfield Theater",
-    "city": "San Francisco, CA",
-    "type": "aud",
-    "partial": "s1"
   },
   "1989-09-29": {
     "id": "gd89-09-29.sbd.17703.sbeok.shnf",
@@ -9598,7 +9502,7 @@
   "1989-10-15": {
     "id": "gd1989-10-15.sbd.walker-scotton.miller.83298.sbeok.flac16",
     "venue": "Brendan Byrne Arena",
-    "city": "East Rutherford , NJ",
+    "city": "East Rutherford, NJ",
     "type": "sbd"
   },
   "1989-10-16": {
@@ -9748,13 +9652,13 @@
   "1990-03-21": {
     "id": "gd90-03-21.sbd.heath.5307.sbeok.shnf",
     "venue": "Copps Coliseum",
-    "city": "Hamilton, Ontario",
+    "city": "Hamilton, Ontario, Canada",
     "type": "sbd"
   },
   "1990-03-22": {
     "id": "gd90-03-22.sbd.bertha-ashley.21433.sbeok.shnf",
     "venue": "Copps Coliseum",
-    "city": "Hamilton, Ontario",
+    "city": "Hamilton, Ontario, Canada",
     "type": "sbd"
   },
   "1990-03-24": {
@@ -9872,7 +9776,7 @@
     "type": "sbd"
   },
   "1990-07-04": {
-    "id": "gd90-07-04.sbd.miller.26351.sbeok.shnf",
+    "id": "gd1990-07-04.sbd.miller.tetzeli.fix-26351.81523.sbeok.flac16",
     "venue": "Sandstone Ampitheatre",
     "city": "Bonner Springs, KS",
     "type": "sbd"
@@ -9922,7 +9826,7 @@
   "1990-07-19": {
     "id": "gd90-07-19.dsbd.garcia420.2177.sbeok.shnf",
     "venue": "Deer Creek Music Center",
-    "city": "Noblesville, Indiana",
+    "city": "Noblesville, IN",
     "type": "sbd"
   },
   "1990-07-21": {
@@ -9982,7 +9886,7 @@
   "1990-09-14": {
     "id": "gd1990-09-14.sbd.miller.74405.sbeok.flac16",
     "venue": "Madison Square Garden",
-    "city": "New York , NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1990-09-15": {
@@ -10030,19 +9934,19 @@
   "1990-09-28": {
     "id": "gd90-09-28.sbd.jeffm.13531.sbeok.shnf",
     "venue": "Front Street",
-    "city": "San Francisco, California",
+    "city": "San Francisco, CA",
     "type": "sbd"
   },
   "1990-10-13": {
     "id": "gd90-10-13.dsbd.hinko.21971.sbeok.shnf",
     "venue": "Ice Stadium",
-    "city": "Stockholm, SW",
+    "city": "Stockholm, Sweden",
     "type": "sbd"
   },
   "1990-10-17": {
     "id": "gd90-10-17.dsbd.wiley.11613.sbeok.shnf",
     "venue": "Gruga Halle",
-    "city": "Essen, GE",
+    "city": "Essen, Germany",
     "type": "sbd"
   },
   "1990-10-19": {
@@ -10078,25 +9982,25 @@
   "1990-10-28": {
     "id": "gd90-10-28.sbd.jamphan.3264.sbeok.shnf",
     "venue": "The Zenith",
-    "city": "Paris, FR",
+    "city": "Paris, France",
     "type": "sbd"
   },
   "1990-10-30": {
-    "id": "gd90-10-30.dsbd.barbella.6678.sbeok.shnf",
+    "id": "gd1990-10-30.mtx.dusborne.126879.flac16",
     "venue": "Wembley Arena",
-    "city": "London, EN",
+    "city": "London, England",
     "type": "sbd"
   },
   "1990-10-31": {
     "id": "gd90-10-31.sbd.ladner.8070.sbeok.shnf",
     "venue": "Wembley Arena",
-    "city": "London, EN",
+    "city": "London, England",
     "type": "sbd"
   },
   "1990-11-01": {
     "id": "gd90-11-01.sbd.ladner.8068.sbeok.shnf",
     "venue": "Wembley Arena",
-    "city": "London, EN",
+    "city": "London, England",
     "type": "sbd"
   },
   "1990-12-03": {
@@ -10156,7 +10060,7 @@
   "1990-12-30": {
     "id": "gd90-12-30.sbd.miller.22025.sbeok.shnf",
     "venue": "Coliseum Arena",
-    "city": "Oakland, Ca",
+    "city": "Oakland, CA",
     "type": "sbd"
   },
   "1990-12-31": {
@@ -10510,25 +10414,25 @@
   "1991-09-13": {
     "id": "gd91-09-13.sbd.kowalski.520.sbeok.shnf",
     "venue": "Madison Square Garden",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1991-09-14": {
     "id": "gd91-09-14.sbd.kowalski.522.sbeok.shnf",
     "venue": "Madison Square Garden",
-    "city": "NYC, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1991-09-16": {
     "id": "gd91-09-16.sbd.kowalski.525.sbeok.shnf",
     "venue": "Madison Square Garden",
-    "city": "NYC, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1991-09-17": {
     "id": "gd91-09-17.sbd.unknown.12847.sbeok.shnf",
     "venue": "Madison Square Garden",
-    "city": "NYC, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1991-09-18": {
@@ -10571,12 +10475,6 @@
     "id": "gd91-09-26.sbd.fishman.21242.sbeok.shnf",
     "venue": "Boston Garden",
     "city": "Boston, MA",
-    "type": "sbd"
-  },
-  "1991-10-04": {
-    "id": "gd1991-10-04.151511.sbd.hance.sirmick.fixed-retracked.flac16",
-    "venue": "Rainbow Theatre",
-    "city": "London, England",
     "type": "sbd"
   },
   "1991-10-27": {
@@ -10738,13 +10636,13 @@
   "1992-03-20": {
     "id": "gd92-03-20.sbd.gardner.9757.sbeok.shnf",
     "venue": "Copps Coliseum",
-    "city": "Hamilton Ontario, CA",
+    "city": "Hamilton, Ontario, Canada",
     "type": "sbd"
   },
   "1992-03-21": {
     "id": "gd92-03-21.sbd.braverman.17696.sbeok.shnf",
     "venue": "Copps Coliseum",
-    "city": "Hamilton Ontario, CA",
+    "city": "Hamilton, Ontario, Canada",
     "type": "sbd"
   },
   "1992-03-23": {
@@ -10772,7 +10670,7 @@
     "type": "sbd"
   },
   "1992-05-21": {
-    "id": "gd92-05-21.sbd.fishman.8703.sbefail.shnf",
+    "id": "gd1992-05-21.sbd.miller.92355.sbeok.flac16",
     "venue": "Cal Expo",
     "city": "Sacramento, CA",
     "type": "sbd"
@@ -10874,7 +10772,7 @@
     "type": "sbd"
   },
   "1992-06-22": {
-    "id": "gd92-06-22.set2sbd.herman.14043.sbefail.shnf",
+    "id": "gd1992-06-22.dsbd.miller.32490.sbeok.flac16",
     "venue": "Star Lake Ampitheater",
     "city": "Burgettstown, PA",
     "type": "sbd"
@@ -10922,18 +10820,16 @@
     "type": "sbd"
   },
   "1992-12-03": {
-    "id": "gd1992-12-03.140249.set1.sbd.cm.miller.flac1644",
+    "id": "gd92-12-03.neumann.vernon.9474.sbeok.shnf",
     "venue": "McNichols Sports Arena",
     "city": "Denver, CO",
-    "type": "sbd",
-    "partial": "set1"
+    "type": "aud"
   },
   "1992-12-05": {
-    "id": "gd1992-12-05.140150.s2.sbd.miller.flac2496",
+    "id": "gd92-12-05.akg460.wiley.8757.sbeok.shnf",
     "venue": "Compton Terrace Amphitheatre",
     "city": "Tempe, AZ",
-    "type": "sbd",
-    "partial": "s2"
+    "type": "aud"
   },
   "1992-12-06": {
     "id": "gd92-12-06.sbd.wiley.8706.sbeok.shnf",
@@ -10973,7 +10869,7 @@
   },
   "1993-01-01": {
     "id": "gd1993-01-01.175779.vol01.OntheCrestofaWave.eichorn.flac16",
-    "venue": "",
+    "venue": "Fan compilation, 1993-1995",
     "city": "",
     "type": "sbd"
   },
@@ -11046,13 +10942,13 @@
   "1993-03-17": {
     "id": "gd1993-03-17.dsbd.miller.79050.sbeok.flac16",
     "venue": "Capital Centre",
-    "city": "Landover , MD",
+    "city": "Landover, MD",
     "type": "sbd"
   },
   "1993-03-18": {
     "id": "gd1993-03-18.dsbd.miller.79070.sbeok.flac16",
     "venue": "Capital Centre",
-    "city": "Landover , MD",
+    "city": "Landover, MD",
     "type": "sbd"
   },
   "1993-03-20": {
@@ -11244,7 +11140,7 @@
   "1993-06-19": {
     "id": "gd93-06-19.sbd.miller.28298.sbeok.flacf",
     "venue": "Soldier Field",
-    "city": "Chicago, Il",
+    "city": "Chicago, IL",
     "type": "sbd"
   },
   "1993-06-21": {
@@ -11346,25 +11242,25 @@
   "1993-09-16": {
     "id": "gd93-09-16.sbd.herman.12370.sbeok.shnf",
     "venue": "Madison Square Garden",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1993-09-17": {
     "id": "gd1993-09-17.sbd.miller.94228.sbeok.flac16",
     "venue": "Madison Square Garden",
-    "city": "New York , NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1993-09-18": {
     "id": "gd1993-09-18.sbd.miller.94229.sbeok.flac16",
     "venue": "Madison Square Garden",
-    "city": "New York , NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1993-09-20": {
     "id": "gd93-09-20.sbd.wiley.8766.sbeok.shnf",
     "venue": "Madison Square Garden",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1993-09-21": {
@@ -11376,7 +11272,7 @@
   "1993-09-22": {
     "id": "gd93-09-22.sbd.yubah.565.sbeok.shnf",
     "venue": "Madison Square Garden",
-    "city": "NYC, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1993-09-24": {
@@ -11470,11 +11366,10 @@
     "type": "sbd"
   },
   "1994-02-26": {
-    "id": "gd1994-02-26.156421.s1.sbd.miller.flac2448",
+    "id": "gd94-02-26.neumann.miller.18095.sbeok.shnf",
     "venue": "Oakland-Alameda County Coliseum",
     "city": "Oakland, CA",
-    "type": "sbd",
-    "partial": "s1"
+    "type": "aud"
   },
   "1994-02-27": {
     "id": "gd94-02-27.sbd.stephens.5972.sbeok.shnf",
@@ -11555,11 +11450,10 @@
     "type": "sbd"
   },
   "1994-03-28": {
-    "id": "gd1994-03-28.137898.set2.sbd.larson.shnf",
+    "id": "gd1994-03-28.senn441.lynch.34561.flac16",
     "venue": "Nassau Coliseum",
     "city": "Uniondale, NY",
-    "type": "sbd",
-    "partial": "set2"
+    "type": "aud"
   },
   "1994-03-30": {
     "id": "gd94-03-30.sbd.miller.14832.sbeok.shnf",
@@ -11586,10 +11480,10 @@
     "type": "sbd"
   },
   "1994-04-06": {
-    "id": "gd94-04-06.sndchk.sbd.miller.13110.sbeok.shnf",
+    "id": "gd94-04-06.schoeps.ladner.10311.sbeok.shnf",
     "venue": "Miami Arena",
     "city": "Miami, FL",
-    "type": "sbd"
+    "type": "aud"
   },
   "1994-04-07": {
     "id": "gd94-04-07.dsbd.hinko.20187.sbeok.shnf",
@@ -11623,11 +11517,10 @@
     "type": "aud"
   },
   "1994-06-13": {
-    "id": "gd1994-06-13.137718.sbd.pset2.flac1644",
+    "id": "gd94-06-13.schoeps.pujol.8239.sbeok.shnf",
     "venue": "Memorial Stadium",
     "city": "Seattle, WA",
-    "type": "sbd",
-    "partial": "partial"
+    "type": "aud"
   },
   "1994-06-14": {
     "id": "gd1994-06-14.sbd.unknown.8710.shnf",
@@ -11738,10 +11631,10 @@
     "type": "aud"
   },
   "1994-07-26": {
-    "id": "gd1994-07-26.snchk.fm-sbd.koucky.91255.flac16",
+    "id": "gd1994-07-26.AKG451.Darbys2nd.120292.Flac2448",
     "venue": "Riverport Amphitheater",
     "city": "Maryland Heights, MO",
-    "type": "sbd"
+    "type": "aud"
   },
   "1994-07-27": {
     "id": "gd94-07-27.shure-smith.vernon.8725.sbeok.shnf",
@@ -11762,11 +11655,10 @@
     "type": "sbd"
   },
   "1994-08-01": {
-    "id": "gd94-08-01.set2-sbd.georges.1026.sbeok.shnf",
+    "id": "gd94-08-01.neumann.nawrocki.12522.sbeok.shnf",
     "venue": "The Palace",
     "city": "Auburn Hills, MI",
-    "type": "sbd",
-    "partial": "set2"
+    "type": "aud"
   },
   "1994-08-03": {
     "id": "gd1994-08-03.fob.schoepsCMC54.travitz-litz.85704.flac1648",
@@ -11781,11 +11673,10 @@
     "type": "aud"
   },
   "1994-09-16": {
-    "id": "gd1994-09-16.136859.set2.sbd.miller.flac16",
+    "id": "gd94-09-16.akg.seff.2642.sbeok.shnf",
     "venue": "Shoreline Amphitheatre",
     "city": "Mountain View, CA",
-    "type": "sbd",
-    "partial": "set2"
+    "type": "aud"
   },
   "1994-09-17": {
     "id": "gd94-09-17.sbd.ladner.10068.sbeok.shnf",
@@ -11874,19 +11765,19 @@
   "1994-10-13": {
     "id": "gd94-10-13.sbd.wiley.7800.sbefail.shnf",
     "venue": "Madison Square Garden",
-    "city": "NYC, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1994-10-14": {
     "id": "gd94-10-14.sbd.perkins.9054.sbeok.shnf",
     "venue": "Madison Square Garden",
-    "city": "NYC, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1994-10-15": {
     "id": "gd94-10-15.sbd.miller.27249.sbeok.flacf",
     "venue": "Madison Square Garden",
-    "city": "New York City, NY",
+    "city": "New York, NY",
     "type": "sbd"
   },
   "1994-10-17": {
@@ -11975,7 +11866,7 @@
   },
   "1995-01-01": {
     "id": "gd1995-01-01.EarthquakeCountrysessions.sbeok.97111.shnf",
-    "venue": "",
+    "venue": "Studio recordings, date uncertain",
     "city": "",
     "type": "sbd"
   },
@@ -12004,10 +11895,10 @@
     "type": "aud"
   },
   "1995-02-25": {
-    "id": "gd1995-02-25.143162.pset2.sbd.miller.flac1644",
+    "id": "gd1995-02-25.aud.seff.4777.shnf",
     "venue": "Oakland-Alameda County Coliseum",
     "city": "Oakland, CA",
-    "type": "sbd"
+    "type": "aud"
   },
   "1995-02-26": {
     "id": "gd1995-02-26.144290.sbd.miller.clugston.flac1644",
@@ -12130,10 +12021,10 @@
     "type": "sbd"
   },
   "1995-05-24": {
-    "id": "gd1995-05-24.sndchk.fm.gmb.91237.sbeok.flac16",
+    "id": "gd1995-05-24.nuemannKM140.unknown.larson.35153.sbeok.flac16",
     "venue": "Memorial Stadium",
     "city": "Seattle, WA",
-    "type": "sbd"
+    "type": "aud"
   },
   "1995-05-25": {
     "id": "gd1995-05-25.neumann.vernon.8481.shnf",
@@ -12196,10 +12087,10 @@
     "type": "aud"
   },
   "1995-06-21": {
-    "id": "gd1995-06-21.sndchk.fm.gmb.91352.flac16",
+    "id": "gd95-06-21.naks.5971.sbeok.shnf",
     "venue": "Knickerbocker Arena",
     "city": "Albany, NY",
-    "type": "sbd"
+    "type": "aud"
   },
   "1995-06-22": {
     "id": "gd95-06-22.naks.18802.sbeok.shnf",

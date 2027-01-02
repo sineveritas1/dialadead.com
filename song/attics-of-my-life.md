@@ -2,9 +2,9 @@
 
 # Attics of My Life
 
-The Grateful Dead played Attics of My Life on 49 nights that survive on tape, from May 14, 1970 to July 2, 1995. The most on tape from one year is 16, in 1970. The longest gap between tapes is 16.9 years, from October 28, 1972 to October 9, 1989.
+The Grateful Dead played Attics of My Life on 51 nights that survive on tape, from May 14, 1970 to July 2, 1995. The most on tape from one year is 17, in 1970. The longest gap between tapes is 16.9 years, from October 28, 1972 to October 9, 1989.
 
-**49** nights on tape
+**51** nights on tape
 
 **[May 14, 1970](https://dialadead.com/show/1970-05-14)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Attics of My Life on 49 nights that survive on tape, fr
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1970: 16, 1971: 2, 1972: 2, 1989: 3, 1990: 1, 1991: 3, 1992: 3, 1993: 7, 1994: 8, 1995: 4
+1970: 17, 1971: 2, 1972: 2, 1989: 3, 1990: 1, 1991: 3, 1992: 3, 1993: 7, 1994: 9, 1995: 4
 
 ## THE STORY
 
@@ -38,7 +38,7 @@ Story from [“Attics of My Life” on Wikipedia](https://en.wikipedia.org/wiki/
 
 - 7:40[December 27, 1970](https://dialadead.com/show/1970-12-27) — Legion Stadium, El Monte, CA
 - 7:39[June 5, 1970](https://dialadead.com/show/1970-06-05) — Fillmore West, San Francisco, CA
-- 7:27[July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York City, NY
+- 7:27[July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York, NY
 - 7:10[August 18, 1970](https://dialadead.com/show/1970-08-18) — Fillmore West, San Francisco, CA
 - 6:46[November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theater, Port Chester, NY
 
@@ -53,18 +53,19 @@ The songs that most often followed Attics of My Life in the same set, out of 45 
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (49)
+## EVERY NIGHT (51)
 
-### 1970 · 16 nights
+### 1970 · 17 nights
 
 - [May 14, 1970](https://dialadead.com/show/1970-05-14) — Meramec Community College, Kirkwood, MO
 - [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East (Late Show), New York, NY
-- [May 24, 1970](https://dialadead.com/show/1970-05-24) — Newcastle-Under-Lyme, Newcastle, EN
+- [May 24, 1970](https://dialadead.com/show/1970-05-24) — Newcastle-Under-Lyme, Newcastle-under-Lyme, England
+- [June 4, 1970](https://dialadead.com/show/1970-06-04) — Fillmore West, San Francisco, CA
 - [June 5, 1970](https://dialadead.com/show/1970-06-05) — Fillmore West, San Francisco, CA
 - [June 6, 1970](https://dialadead.com/show/1970-06-06) — Fillmore West, San Francisco, CA
 - [June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theater, Port Chester, NY
-- [July 10, 1970](https://dialadead.com/show/1970-07-10) — Fillmore East, NYC, NY
-- [July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York City, NY
+- [July 10, 1970](https://dialadead.com/show/1970-07-10) — Fillmore East, New York, NY
+- [July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York, NY
 - [August 17, 1970](https://dialadead.com/show/1970-08-17) — Fillmore West, San Francisco, CA
 - [August 18, 1970](https://dialadead.com/show/1970-08-18) — Fillmore West, San Francisco, CA
 - [September 20, 1970](https://dialadead.com/show/1970-09-20) — Fillmore East, New York, NY
@@ -76,8 +77,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1971 · 2 nights
 
-- [September 28, 1971](https://dialadead.com/show/1971-09-28) — Studio, Santa Venetia, CA
-- [September 30, 1971](https://dialadead.com/show/1971-09-30) — Studio, Santa Venetia, California
+- [September 28, 1971](https://dialadead.com/show/1971-09-28) — Rehearsal
+- [September 30, 1971](https://dialadead.com/show/1971-09-30) — Rehearsal
 
 ### 1972 · 2 nights
 
@@ -97,7 +98,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1991 · 3 nights
 
 - [September 8, 1991](https://dialadead.com/show/1991-09-08) — Madison Square Garden, New York, NY
-- [September 16, 1991](https://dialadead.com/show/1991-09-16) — Madison Square Garden, NYC, NY
+- [September 16, 1991](https://dialadead.com/show/1991-09-16) — Madison Square Garden, New York, NY
 - [September 26, 1991](https://dialadead.com/show/1991-09-26) — Boston Garden, Boston, MA
 
 ### 1992 · 3 nights
@@ -116,15 +117,16 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 28, 1993](https://dialadead.com/show/1993-09-28) — Boston Garden, Boston, MA
 - [December 17, 1993](https://dialadead.com/show/1993-12-17) — Oakland Coliseum Arena, Oakland, CA
 
-### 1994 · 8 nights
+### 1994 · 9 nights
 
 - [March 6, 1994](https://dialadead.com/show/1994-03-06) — Desert Sky Pavilion, Phoenix, AZ
 - [March 25, 1994](https://dialadead.com/show/1994-03-25) — Nassau Coliseum, Uniondale, NY
 - [June 17, 1994](https://dialadead.com/show/1994-06-17) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [July 1, 1994](https://dialadead.com/show/1994-07-01) — Shoreline Amphitheatre, Mountain View, CA
+- [July 26, 1994](https://dialadead.com/show/1994-07-26) — Riverport Amphitheater, Maryland Heights, MO
 - [August 3, 1994](https://dialadead.com/show/1994-08-03) — Giants Stadium, East Rutherford, NJ
 - [October 3, 1994](https://dialadead.com/show/1994-10-03) — Boston Garden, Boston, MA
-- [October 14, 1994](https://dialadead.com/show/1994-10-14) — Madison Square Garden, NYC, NY
+- [October 14, 1994](https://dialadead.com/show/1994-10-14) — Madison Square Garden, New York, NY
 - [December 18, 1994](https://dialadead.com/show/1994-12-18) — Sports Arena, Los Angeles, CA
 
 ### 1995 · 4 nights

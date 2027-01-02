@@ -19,9 +19,9 @@ The Grateful Dead played Feedback on 45 nights that survive on tape, from Septem
 ## LONGEST VERSIONS ON TAPE
 
 - 8:42[February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York, NY
-- 8:33[November 8, 1969](https://dialadead.com/show/1969-11-08) — Fillmore Auditorium, San Francisco, CA
-- 7:56[April 5, 1969](https://dialadead.com/show/1969-04-05) — Avalon Ballroom, San Francisco, CA
-- 7:54[March 2, 1969](https://dialadead.com/show/1969-03-02) — Fillmore West, San Francisco, CA
+- 8:17[November 8, 1969](https://dialadead.com/show/1969-11-08) — Fillmore Auditorium, San Francisco, CA
+- 7:55[April 5, 1969](https://dialadead.com/show/1969-04-05) — Avalon Ballroom, San Francisco, CA
+- 7:30[March 2, 1969](https://dialadead.com/show/1969-03-02) — Fillmore West, San Francisco, CA
 - 7:23[February 15, 1969](https://dialadead.com/show/1969-02-15) — Electric Factory, Philadelphia, PA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.

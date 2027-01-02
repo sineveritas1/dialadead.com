@@ -39,10 +39,10 @@ Story from [“Tomorrow Never Knows” on Wikipedia](https://en.wikipedia.org/wi
 ## LONGEST VERSIONS ON TAPE
 
 - 5:01[May 21, 1993](https://dialadead.com/show/1993-05-21) — Shoreline Amphitheatre, Mountain View, CA
-- 4:58[December 17, 1992](https://dialadead.com/show/1992-12-17) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - 4:37[March 21, 1993](https://dialadead.com/show/1993-03-21) — The Omni, Atlanta, GA
-- 4:16[May 19, 1992](https://dialadead.com/show/1992-05-19) — Cal Expo Amphitheatre, Sacramento, CA
 - 4:09[November 29, 1994](https://dialadead.com/show/1994-11-29) — McNichols Sports Arena, Denver, CO
+- 3:59[December 17, 1992](https://dialadead.com/show/1992-12-17) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 3:54[May 19, 1992](https://dialadead.com/show/1992-05-19) — Cal Expo Amphitheatre, Sacramento, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

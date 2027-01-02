@@ -48,9 +48,9 @@ Story from [“Turn On Your Love Light” on Wikipedia](https://en.wikipedia.org
 
 - 46:17[June 6, 1969](https://dialadead.com/show/1969-06-06) — Fillmore West, San Francisco, CA
 - 42:07[November 15, 1969](https://dialadead.com/show/1969-11-15) — Lanai Theater, Crockett, CA
-- 39:03[February 1, 1970](https://dialadead.com/show/1970-02-01) — The Warehouse, New Orleans, LA
+- 39:00[February 1, 1970](https://dialadead.com/show/1970-02-01) — The Warehouse, New Orleans, LA
 - 38:42[August 16, 1969](https://dialadead.com/show/1969-08-16) — Max Yasgur's Farm, Bethel, NY
-- 37:08[July 7, 1969](https://dialadead.com/show/1969-07-07) — Piedmont Park, Atlanta, GA
+- 37:05[July 7, 1969](https://dialadead.com/show/1969-07-07) — Piedmont Park, Atlanta, GA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

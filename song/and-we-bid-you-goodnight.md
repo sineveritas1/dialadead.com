@@ -21,8 +21,8 @@ The Grateful Dead played And We Bid You Goodnight on 53 nights that survive on t
 - 6:47[April 23, 1969](https://dialadead.com/show/1969-04-23) — The Ark, Boston, MA
 - 4:49[July 17, 1989](https://dialadead.com/show/1989-07-17) — Alpine Valley Music Theatre, East Troy, WI
 - 4:47[May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
-- 4:40[December 21, 1968](https://dialadead.com/show/1968-12-21) — Shrine Exhibition Hall, Los Angeles, CA
-- 4:39[February 12, 1969](https://dialadead.com/show/1969-02-12) — Fillmore East, New York, NY
+- 4:23[December 21, 1968](https://dialadead.com/show/1968-12-21) — Shrine Exhibition Hall, Los Angeles, CA
+- 4:18[February 15, 1969](https://dialadead.com/show/1969-02-15) — Electric Factory, Philadelphia, PA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

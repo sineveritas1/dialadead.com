@@ -19,7 +19,7 @@ The Grateful Dead played Searchin' on 3 nights that survive on tape, from August
 ## LONGEST VERSIONS ON TAPE
 
 - 6:17[November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theatre, Port Chester, NY
-- 3:18[August 29, 1969](https://dialadead.com/show/1969-08-29) — Family Dog at the Great Highway, San Francisco, CA
+- 3:04[August 29, 1969](https://dialadead.com/show/1969-08-29) — Family Dog at the Great Highway, San Francisco, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

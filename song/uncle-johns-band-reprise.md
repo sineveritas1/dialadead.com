@@ -19,7 +19,7 @@ The Grateful Dead played Uncle John's Band Reprise on 2 nights that survive on t
 ## LONGEST VERSIONS ON TAPE
 
 - 1:46[November 10, 1973](https://dialadead.com/show/1973-11-10) — Winterland Arena, San Francisco, CA
-- 1:41[April 21, 1985](https://dialadead.com/show/1985-04-21) — Marin Veterans Memorial Auditorium, San Rafael, CA
+- 1:34[April 21, 1985](https://dialadead.com/show/1985-04-21) — Marin Veterans Memorial Auditorium, San Rafael, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

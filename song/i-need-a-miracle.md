@@ -37,9 +37,9 @@ Story from [“I Need a Miracle (Grateful Dead song)” on Wikipedia](https://en
 ## LONGEST VERSIONS ON TAPE
 
 - 13:10*[October 8, 1984](https://dialadead.com/show/1984-10-08) — The Centrum, Worcester, MA
-- 12:03[December 31, 1978](https://dialadead.com/show/1978-12-31) — Winterland Arena, San Francisco, CA
-- 11:25[January 11, 1979](https://dialadead.com/show/1979-01-11) — Nassau Veterans Memorial Coliseum, Uniondale, NY
-- 9:39[August 30, 1978](https://dialadead.com/show/1978-08-30) — Red Rocks Amphitheatre, Morrison, CO
+- 11:24[December 31, 1978](https://dialadead.com/show/1978-12-31) — Winterland Arena, San Francisco, CA
+- 10:48[January 11, 1979](https://dialadead.com/show/1979-01-11) — Nassau Veterans Memorial Coliseum, Uniondale, NY
+- 8:45[August 30, 1978](https://dialadead.com/show/1978-08-30) — Red Rocks Amphitheatre, Morrison, CO
 - 8:05[January 14, 1979](https://dialadead.com/show/1979-01-14) — Utica Memorial Coliseum, Utica, NY
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.

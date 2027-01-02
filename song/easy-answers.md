@@ -18,11 +18,11 @@ The Grateful Dead played Easy Answers on 44 nights that survive on tape, from Ju
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:23[March 6, 1994](https://dialadead.com/show/1994-03-06) — Blockbuster Desert Sky Pavilion, Phoenix, AZ
-- 8:24[September 22, 1993](https://dialadead.com/show/1993-09-22) — Madison Square Garden, New York, NY
-- 8:14[May 19, 1995](https://dialadead.com/show/1995-05-19) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
-- 8:05[March 30, 1995](https://dialadead.com/show/1995-03-30) — The Omni, Atlanta, GA
-- 7:59[March 23, 1995](https://dialadead.com/show/1995-03-23) — Charlotte Coliseum, Charlotte, NC
+- 7:39[December 13, 1993](https://dialadead.com/show/1993-12-13) — San Diego Sports Arena, San Diego, CA
+- 7:27[June 28, 1995](https://dialadead.com/show/1995-06-28) — The Palace, Auburn Hills, MI
+- 7:23[May 19, 1995](https://dialadead.com/show/1995-05-19) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
+- 7:12[May 26, 1995](https://dialadead.com/show/1995-05-26) — Memorial Stadium, Seattle, WA
+- 7:09[June 10, 1994](https://dialadead.com/show/1994-06-10) — Cal Expo Amphitheatre, Sacramento, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

@@ -42,11 +42,11 @@ Story from [“The Bonnie Lass o' Fyvie” on Wikipedia](https://en.wikipedia.or
 
 ## LONGEST VERSIONS ON TAPE
 
-- 11:25[April 30, 1977](https://dialadead.com/show/1977-04-30) — The Palladium, New York, NY
-- 10:47[August 31, 1978](https://dialadead.com/show/1978-08-31) — Red Rocks Amphitheatre, Morrison, CO
-- 10:35[June 17, 1975](https://dialadead.com/show/1975-06-17) — Winterland Arena, San Francisco, CA
-- 10:29[October 22, 1978](https://dialadead.com/show/1978-10-22) — Winterland Arena, San Francisco, CA
-- 10:27[June 7, 1977](https://dialadead.com/show/1977-06-07) — Winterland Arena, San Francisco, CA
+- 10:15[June 7, 1977](https://dialadead.com/show/1977-06-07) — Winterland Arena, San Francisco, CA
+- 9:28[September 25, 1976](https://dialadead.com/show/1976-09-25) — Capital Centre, Landover, MD
+- 9:14[April 7, 1978](https://dialadead.com/show/1978-04-07) — The Sportatorium, Pembroke Pines, FL
+- 9:11[January 12, 1979](https://dialadead.com/show/1979-01-12) — The Spectrum, Philadelphia, PA
+- 9:09[March 18, 1977](https://dialadead.com/show/1977-03-18) — Winterland Arena, San Francisco, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

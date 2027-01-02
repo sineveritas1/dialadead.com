@@ -18,11 +18,11 @@ The Grateful Dead played New Minglewood Blues on 430 nights that survive on tape
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:31[June 20, 1983](https://dialadead.com/show/1983-06-20) — Merriweather Post Pavilion, Columbia, MD
-- 10:27[June 24, 1984](https://dialadead.com/show/1984-06-24) — Saratoga Performing Arts Center, Saratoga Springs, NY
-- 10:17[August 12, 1991](https://dialadead.com/show/1991-08-12) — Cal Expo Amphitheatre, Sacramento, CA
-- 10:13[March 2, 1981](https://dialadead.com/show/1981-03-02) — Cleveland Music Hall, Cleveland, OH
-- 10:11[March 27, 1986](https://dialadead.com/show/1986-03-27) — Cumberland County Civic Center, Portland, ME
+- 9:54[June 24, 1985](https://dialadead.com/show/1985-06-24) — Riverbend Music Center, Cincinnati, OH
+- 9:44[June 20, 1983](https://dialadead.com/show/1983-06-20) — Merriweather Post Pavilion, Columbia, MD
+- 9:31[June 21, 1989](https://dialadead.com/show/1989-06-21) — Shoreline Amphitheatre, Mountain View, CA
+- 9:21[July 29, 1982](https://dialadead.com/show/1982-07-29) — Red Rocks Amphitheatre, Morrison, CO
+- 9:20[October 12, 1983](https://dialadead.com/show/1983-10-12) — Madison Square Garden, New York, NY
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

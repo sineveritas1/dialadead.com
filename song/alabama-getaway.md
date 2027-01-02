@@ -53,11 +53,11 @@ Story from [“Alabama Getaway” on Wikipedia](https://en.wikipedia.org/wiki/Al
 
 ## LONGEST VERSIONS ON TAPE
 
-- 8:43[November 30, 1979](https://dialadead.com/show/1979-11-30) — Stanley Theatre, Pittsburgh, PA
+- 8:42[November 30, 1979](https://dialadead.com/show/1979-11-30) — Stanley Theatre, Pittsburgh, PA
 - 8:26[March 30, 1995](https://dialadead.com/show/1995-03-30) — The Omni, Atlanta, GA
-- 8:03[October 14, 1984](https://dialadead.com/show/1984-10-14) — Hartford Civic Center, Hartford, CT
-- 7:41[August 19, 1980](https://dialadead.com/show/1980-08-19) — Uptown Theatre, Chicago, IL
-- 7:34[March 7, 1981](https://dialadead.com/show/1981-03-07) — Cole Field House, U of Maryland, College Park, MD
+- 7:41[October 14, 1984](https://dialadead.com/show/1984-10-14) — Hartford Civic Center, Hartford, CT
+- 7:21[November 23, 1979](https://dialadead.com/show/1979-11-23) — Golden Hall, San Diego Community Concourse, San Diego, CA
+- 7:21[November 24, 1979](https://dialadead.com/show/1979-11-24) — Golden Hall, San Diego Community Concourse, San Diego, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

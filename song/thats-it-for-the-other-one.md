@@ -52,8 +52,8 @@ Story from [“That's It for the Other One” on Wikipedia](https://en.wikipedia
 
 - 29:32[February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
 - 28:04[October 22, 1971](https://dialadead.com/show/1971-10-22) — Auditorium Theatre, Chicago, IL
-- 22:53[October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, SUNY Stony Brook, Stony Brook, NY
 - 21:27[April 17, 1969](https://dialadead.com/show/1969-04-17) — Washington University, St. Louis, MO
+- 21:08[October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, SUNY Stony Brook, Stony Brook, NY
 - 19:55[February 22, 1969](https://dialadead.com/show/1969-02-22) — Dream Bowl, Vallejo, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.

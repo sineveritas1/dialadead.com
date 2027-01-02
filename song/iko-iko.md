@@ -26,11 +26,11 @@ Story from [“Iko Iko” on Wikipedia](https://en.wikipedia.org/wiki/Iko_Iko), 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 17:01[April 4, 1995](https://dialadead.com/show/1995-04-04) — Jefferson Civic Center Coliseum, Birmingham, AL
-- 13:27[March 27, 1994](https://dialadead.com/show/1994-03-27) — Nassau Veterans Memorial Coliseum, Uniondale, NY
+- 15:37[April 4, 1995](https://dialadead.com/show/1995-04-04) — Jefferson Civic Center Coliseum, Birmingham, AL
+- 12:54[March 27, 1994](https://dialadead.com/show/1994-03-27) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - 12:50[January 14, 1979](https://dialadead.com/show/1979-01-14) — Utica Memorial Coliseum, Utica, NY
-- 12:49[March 27, 1995](https://dialadead.com/show/1995-03-27) — The Omni, Atlanta, GA
-- 12:40[October 2, 1994](https://dialadead.com/show/1994-10-02) — Boston Garden, Boston, MA
+- 12:29[April 5, 1991](https://dialadead.com/show/1991-04-05) — The Omni, Atlanta, GA
+- 12:18[June 19, 1995](https://dialadead.com/show/1995-06-19) — Giants Stadium, East Rutherford, NJ
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

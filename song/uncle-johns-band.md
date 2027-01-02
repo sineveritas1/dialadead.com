@@ -69,7 +69,7 @@ Story from [“Uncle John's Band” on Wikipedia](https://en.wikipedia.org/wiki/
 - 17:36[October 5, 1994](https://dialadead.com/show/1994-10-05) — The Spectrum, Philadelphia, PA
 - 17:17[April 23, 1984](https://dialadead.com/show/1984-04-23) — Veterans Memorial Coliseum, New Haven, CT
 - 16:57*[May 21, 1982](https://dialadead.com/show/1982-05-21) — Greek Theatre, University of California, Berkeley, CA
-- 16:07[February 27, 1994](https://dialadead.com/show/1994-02-27) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 15:53[September 27, 1994](https://dialadead.com/show/1994-09-27) — Boston Garden, Boston, MA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

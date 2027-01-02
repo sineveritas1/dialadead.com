@@ -18,11 +18,11 @@ The Grateful Dead played Ship of Fools on 224 nights that survive on tape, from 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 12:26[August 17, 1989](https://dialadead.com/show/1989-08-17) — Greek Theatre, University of California, Berkeley, CA
-- 11:57[May 15, 1977](https://dialadead.com/show/1977-05-15) — St. Louis Arena, St. Louis, MO
-- 11:17[January 11, 1979](https://dialadead.com/show/1979-01-11) — Nassau Veterans Memorial Coliseum, Uniondale, NY
-- 11:16[May 18, 1977](https://dialadead.com/show/1977-05-18) — Fox Theatre, Atlanta, GA
-- 11:12[June 20, 1980](https://dialadead.com/show/1980-06-20) — West High Auditorium, Anchorage, AK
+- 11:09[January 11, 1979](https://dialadead.com/show/1979-01-11) — Nassau Veterans Memorial Coliseum, Uniondale, NY
+- 10:08[June 14, 1980](https://dialadead.com/show/1980-06-14) — Spokane Coliseum, Spokane, WA
+- 10:04[December 11, 1979](https://dialadead.com/show/1979-12-11) — Soldiers and Sailors Memorial Hall, Kansas City, KS
+- 10:00[November 24, 1979](https://dialadead.com/show/1979-11-24) — Golden Hall, San Diego Community Concourse, San Diego, CA
+- 10:00[December 5, 1979](https://dialadead.com/show/1979-12-05) — Uptown Theatre, Chicago, IL
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

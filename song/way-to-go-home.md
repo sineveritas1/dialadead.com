@@ -19,10 +19,10 @@ The Grateful Dead played Way to Go Home on 92 nights that survive on tape, from 
 ## LONGEST VERSIONS ON TAPE
 
 - 8:06[May 21, 1993](https://dialadead.com/show/1993-05-21) — Shoreline Amphitheatre, Mountain View, CA
-- 7:47[February 24, 1992](https://dialadead.com/show/1992-02-24) — Oakland-Alameda County Coliseum Arena, Oakland, CA
-- 7:26[March 5, 1994](https://dialadead.com/show/1994-03-05) — Blockbuster Desert Sky Pavilion, Phoenix, AZ
+- 7:41[February 24, 1992](https://dialadead.com/show/1992-02-24) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - 7:18[April 1, 1993](https://dialadead.com/show/1993-04-01) — Nassau Veterans Memorial Coliseum, Uniondale, NY
-- 7:16[June 18, 1995](https://dialadead.com/show/1995-06-18) — Giants Stadium, East Rutherford, NJ
+- 7:09[July 17, 1994](https://dialadead.com/show/1994-07-17) — RFK Stadium, Washington, DC
+- 6:48[June 14, 1994](https://dialadead.com/show/1994-06-14) — Memorial Stadium, Seattle, WA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

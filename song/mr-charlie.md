@@ -18,11 +18,11 @@ The Grateful Dead played Mr. Charlie on 47 nights that survive on tape, from Jul
 
 ## LONGEST VERSIONS ON TAPE
 
-- 6:43[April 7, 1972](https://dialadead.com/show/1972-04-07) — Wembley Empire Pool, London, England
-- 6:23[March 28, 1972](https://dialadead.com/show/1972-03-28) — Academy of Music, New York, NY
-- 6:03[March 21, 1972](https://dialadead.com/show/1972-03-21) — Academy of Music, New York, NY
-- 6:00[August 4, 1971](https://dialadead.com/show/1971-08-04) — Terminal Island Correctional Facility, San Pedro, CA
-- 5:48[May 26, 1972](https://dialadead.com/show/1972-05-26) — The Strand Lyceum, London, England
+- 5:06[July 31, 1971](https://dialadead.com/show/1971-07-31) — Yale Bowl, Yale University, New Haven, CT
+- 4:43[August 4, 1971](https://dialadead.com/show/1971-08-04) — Terminal Island Correctional Facility, San Pedro, CA
+- 4:27[May 7, 1972](https://dialadead.com/show/1972-05-07) — Bickershaw Festival, Wigan, England
+- 4:10[December 5, 1971](https://dialadead.com/show/1971-12-05) — Felt Forum, Madison Square Garden, New York, NY
+- 4:10[March 5, 1972](https://dialadead.com/show/1972-03-05) — Winterland Arena, San Francisco, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

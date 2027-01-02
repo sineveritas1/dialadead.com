@@ -57,11 +57,11 @@ Story from [“Brokedown Palace (song)” on Wikipedia](https://en.wikipedia.org
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:15[August 4, 1994](https://dialadead.com/show/1994-08-04) — Giants Stadium, East Rutherford, NJ
-- 8:48[August 16, 1987](https://dialadead.com/show/1987-08-16) — Town Park, Telluride, CO
-- 8:36[March 28, 1972](https://dialadead.com/show/1972-03-28) — Academy of Music, New York, NY
-- 8:11[September 22, 1988](https://dialadead.com/show/1988-09-22) — Madison Square Garden, New York, NY
-- 8:06[December 9, 1990](https://dialadead.com/show/1990-12-09) — Compton Terrace Amphitheatre, Tempe, AZ
+- 8:35[August 16, 1987](https://dialadead.com/show/1987-08-16) — Town Park, Telluride, CO
+- 8:15[August 4, 1994](https://dialadead.com/show/1994-08-04) — Giants Stadium, East Rutherford, NJ
+- 7:31[October 23, 1972](https://dialadead.com/show/1972-10-23) — Milwaukee Performing Arts Center, Milwaukee, WI
+- 7:23[June 8, 1977](https://dialadead.com/show/1977-06-08) — Winterland Arena, San Francisco, CA
+- 7:21[August 31, 1980](https://dialadead.com/show/1980-08-31) — Capital Centre, Landover, MD
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

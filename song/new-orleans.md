@@ -19,8 +19,8 @@ The Grateful Dead played New Orleans on 5 nights that survive on tape, from Augu
 ## LONGEST VERSIONS ON TAPE
 
 - 4:36[November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theatre, Port Chester, NY
-- 4:28[November 14, 1970](https://dialadead.com/show/1970-11-14) — 46th Street Rock Palace, Brooklyn, NY
-- 3:31[August 29, 1969](https://dialadead.com/show/1969-08-29) — Family Dog at the Great Highway, San Francisco, CA
+- 4:23[November 14, 1970](https://dialadead.com/show/1970-11-14) — 46th Street Rock Palace, Brooklyn, NY
+- 3:25[August 29, 1969](https://dialadead.com/show/1969-08-29) — Family Dog at the Great Highway, San Francisco, CA
 - 3:09[June 21, 1984](https://dialadead.com/show/1984-06-21) — Kingswood Music Theatre, Maple, Ontario, Canada
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.

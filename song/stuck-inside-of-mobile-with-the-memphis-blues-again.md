@@ -18,11 +18,11 @@ The Grateful Dead played Stuck Inside of Mobile with the Memphis Blues Again on 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 11:34[August 28, 1988](https://dialadead.com/show/1988-08-28) — Autzen Stadium, U. of Oregon, Eugene, OR
-- 11:28[October 16, 1989](https://dialadead.com/show/1989-10-16) — Meadowlands Arena, East Rutherford, NJ
-- 11:22[June 25, 1988](https://dialadead.com/show/1988-06-25) — Buckeye Lake Music Center, Hebron, OH
-- 11:11[August 5, 1989](https://dialadead.com/show/1989-08-05) — Cal Expo Amphitheatre, Sacramento, CA
-- 11:10[March 14, 1990](https://dialadead.com/show/1990-03-14) — Capital Centre, Landover, MD
+- 10:36[August 19, 1989](https://dialadead.com/show/1989-08-19) — Greek Theatre, University of California, Berkeley, CA
+- 10:11[April 11, 1988](https://dialadead.com/show/1988-04-11) — Joe Louis Arena, Detroit, MI
+- 9:51[August 28, 1988](https://dialadead.com/show/1988-08-28) — Autzen Stadium, U. of Oregon, Eugene, OR
+- 9:41[June 25, 1988](https://dialadead.com/show/1988-06-25) — Buckeye Lake Music Center, Hebron, OH
+- 9:23[September 5, 1988](https://dialadead.com/show/1988-09-05) — Capital Centre, Landover, MD
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

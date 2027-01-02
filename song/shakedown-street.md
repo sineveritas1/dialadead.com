@@ -47,11 +47,11 @@ Story from [“Shakedown Street (song)” on Wikipedia](https://en.wikipedia.org
 
 ## LONGEST VERSIONS ON TAPE
 
-- 18:18[October 25, 1979](https://dialadead.com/show/1979-10-25) — Veterans Memorial Coliseum, New Haven, CT
 - 17:47[December 5, 1979](https://dialadead.com/show/1979-12-05) — Uptown Theatre, Chicago, IL
-- 17:43[May 29, 1995](https://dialadead.com/show/1995-05-29) — Portland Meadows, Portland, OR
 - 17:18[October 31, 1979](https://dialadead.com/show/1979-10-31) — Nassau Veterans Memorial Coliseum, Uniondale, NY
-- 17:08[October 18, 1989](https://dialadead.com/show/1989-10-18) — The Spectrum, Philadelphia, PA
+- 17:18[May 29, 1995](https://dialadead.com/show/1995-05-29) — Portland Meadows, Portland, OR
+- 16:57[December 31, 1984](https://dialadead.com/show/1984-12-31) — San Francisco Civic Auditorium, San Francisco, CA
+- 16:55[February 17, 1979](https://dialadead.com/show/1979-02-17) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

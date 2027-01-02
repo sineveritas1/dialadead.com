@@ -20,7 +20,7 @@ The Grateful Dead played Mind Left Body Jam on 14 nights that survive on tape, f
 
 - 9:09[October 19, 1973](https://dialadead.com/show/1973-10-19) — Oklahoma City Fairgrounds Arena, Oklahoma City, OK
 - 8:01[March 24, 1990](https://dialadead.com/show/1990-03-24) — Knickerbocker Arena, Albany, NY
-- 7:16[December 2, 1973](https://dialadead.com/show/1973-12-02) — Boston Music Hall, Boston, MA
+- 7:03[December 2, 1973](https://dialadead.com/show/1973-12-02) — Boston Music Hall, Boston, MA
 - 6:12[March 10, 1993](https://dialadead.com/show/1993-03-10) — Rosemont Horizon, Rosemont, IL
 - 3:27[December 30, 1983](https://dialadead.com/show/1983-12-30) — San Francisco Civic Auditorium, San Francisco, CA
 

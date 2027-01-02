@@ -32,9 +32,9 @@ Story from [“It's All Over Now, Baby Blue” on Wikipedia](https://en.wikipedi
 
 - 10:49[December 5, 1969](https://dialadead.com/show/1969-12-05) — Fillmore West, San Francisco, CA
 - 9:36[December 27, 1981](https://dialadead.com/show/1981-12-27) — Oakland Auditorium Arena, Oakland, CA
-- 9:11[July 5, 1969](https://dialadead.com/show/1969-07-05) — Kinetic Playground, Chicago, IL
-- 9:10[June 27, 1969](https://dialadead.com/show/1969-06-27) — Veterans Auditorium, Santa Rosa, CA
-- 9:05[May 31, 1969](https://dialadead.com/show/1969-05-31) — McArthur Court, University of Oregon, Eugene, OR
+- 9:06[July 5, 1969](https://dialadead.com/show/1969-07-05) — Kinetic Playground, Chicago, IL
+- 8:40[May 31, 1969](https://dialadead.com/show/1969-05-31) — McArthur Court, University of Oregon, Eugene, OR
+- 8:25[June 27, 1969](https://dialadead.com/show/1969-06-27) — Veterans Auditorium, Santa Rosa, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

@@ -18,11 +18,11 @@ The Grateful Dead played Loose Lucy on 95 nights that survive on tape, from Febr
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:44[December 27, 1990](https://dialadead.com/show/1990-12-27) — Oakland-Alameda County Coliseum Arena, Oakland, CA
-- 10:35[May 5, 1990](https://dialadead.com/show/1990-05-05) — Cal State Dominguez Hills, Carson, CA
-- 10:14[March 27, 1991](https://dialadead.com/show/1991-03-27) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - 10:07[December 12, 1990](https://dialadead.com/show/1990-12-12) — McNichols Sports Arena, Denver, CO
-- 9:48[June 9, 1990](https://dialadead.com/show/1990-06-09) — Cal Expo Amphitheatre, Sacramento, CA
+- 8:25[December 27, 1990](https://dialadead.com/show/1990-12-27) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 8:23[April 7, 1995](https://dialadead.com/show/1995-04-07) — Tampa Stadium, Tampa, FL
+- 8:22[September 18, 1974](https://dialadead.com/show/1974-09-18) — Parc des Expositions, Dijon, France
+- 8:21[April 27, 1991](https://dialadead.com/show/1991-04-27) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

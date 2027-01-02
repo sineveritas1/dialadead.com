@@ -19,10 +19,10 @@ The Grateful Dead played Satisfaction on 31 nights that survive on tape, from No
 ## LONGEST VERSIONS ON TAPE
 
 - 7:21[July 7, 1986](https://dialadead.com/show/1986-07-07) — Robert F. Kennedy Stadium, Washington, DC
-- 7:16[April 25, 1983](https://dialadead.com/show/1983-04-25) — The Spectrum, Philadelphia, PA
 - 7:15[August 8, 1982](https://dialadead.com/show/1982-08-08) — Alpine Valley Music Theatre, East Troy, WI
 - 7:09[August 31, 1983](https://dialadead.com/show/1983-08-31) — Silva Hall, Hult Center, Eugene, OR
-- 7:02[August 1, 1994](https://dialadead.com/show/1994-08-01) — The Palace, Auburn Hills, MI
+- 6:53[June 18, 1992](https://dialadead.com/show/1992-06-18) — Charlotte Coliseum, Charlotte, NC
+- 6:47[August 1, 1994](https://dialadead.com/show/1994-08-01) — The Palace, Auburn Hills, MI
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

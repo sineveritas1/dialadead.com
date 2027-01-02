@@ -39,10 +39,10 @@ Story from [“Lost Sailor” on Wikipedia](https://en.wikipedia.org/wiki/Lost_S
 ## LONGEST VERSIONS ON TAPE
 
 - 10:28[August 23, 1980](https://dialadead.com/show/1980-08-23) — Alpine Valley Music Theatre, East Troy, WI
-- 10:01[May 1, 1980](https://dialadead.com/show/1980-05-01) — Greensboro Coliseum, Greensboro, NC
-- 9:12[December 31, 1979](https://dialadead.com/show/1979-12-31) — Oakland Auditorium Arena, Oakland, CA
-- 8:23[October 27, 1979](https://dialadead.com/show/1979-10-27) — Cape Cod Coliseum, South Yarmouth, MA
-- 8:10[March 31, 1983](https://dialadead.com/show/1983-03-31) — Warfield Theatre, San Francisco, CA
+- 9:56[May 1, 1980](https://dialadead.com/show/1980-05-01) — Greensboro Coliseum, Greensboro, NC
+- 8:51[December 31, 1979](https://dialadead.com/show/1979-12-31) — Oakland Auditorium Arena, Oakland, CA
+- 8:10[October 27, 1979](https://dialadead.com/show/1979-10-27) — Cape Cod Coliseum, South Yarmouth, MA
+- 8:04[July 11, 1981](https://dialadead.com/show/1981-07-11) — Alpine Valley Music Theatre, East Troy, WI
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

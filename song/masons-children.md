@@ -19,10 +19,10 @@ The Grateful Dead played Mason's Children on 17 nights that survive on tape, fro
 ## LONGEST VERSIONS ON TAPE
 
 - 11:30[December 28, 1969](https://dialadead.com/show/1969-12-28) — International Speedway, Hollywood, FL
-- 10:01[December 29, 1969](https://dialadead.com/show/1969-12-29) — Boston Tea Party, Boston, MA
-- 8:55[February 5, 1970](https://dialadead.com/show/1970-02-05) — Fillmore West, San Francisco, CA
-- 8:18[December 31, 1969](https://dialadead.com/show/1969-12-31) — Boston Tea Party, Boston, MA
-- 7:29[December 20, 1969](https://dialadead.com/show/1969-12-20) — Fillmore Auditorium, San Francisco, CA
+- 9:36[December 29, 1969](https://dialadead.com/show/1969-12-29) — Boston Tea Party, Boston, MA
+- 8:14[February 5, 1970](https://dialadead.com/show/1970-02-05) — Fillmore West, San Francisco, CA
+- 8:07[December 31, 1969](https://dialadead.com/show/1969-12-31) — Boston Tea Party, Boston, MA
+- 7:24[December 20, 1969](https://dialadead.com/show/1969-12-20) — Fillmore Auditorium, San Francisco, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

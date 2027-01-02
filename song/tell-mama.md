@@ -19,7 +19,7 @@ The Grateful Dead played Tell Mama on 2 nights that survive on tape, from Decemb
 ## LONGEST VERSIONS ON TAPE
 
 - 4:18[December 31, 1982](https://dialadead.com/show/1982-12-31) — Oakland Auditorium Arena, Oakland, CA
-- 3:54[December 30, 1982](https://dialadead.com/show/1982-12-30) — Oakland Auditorium Arena, Oakland, CA
+- 3:53[December 30, 1982](https://dialadead.com/show/1982-12-30) — Oakland Auditorium Arena, Oakland, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

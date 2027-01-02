@@ -27,10 +27,10 @@ Story from [“Walkin' Blues” on Wikipedia](https://en.wikipedia.org/wiki/Walk
 ## LONGEST VERSIONS ON TAPE
 
 - 11:29[August 12, 1991](https://dialadead.com/show/1991-08-12) — Cal Expo Amphitheatre, Sacramento, CA
-- 9:37[June 22, 1985](https://dialadead.com/show/1985-06-22) — Alpine Valley Music Theatre, East Troy, WI
-- 9:19[March 27, 1989](https://dialadead.com/show/1989-03-27) — The Omni, Atlanta, GA
-- 9:17[May 29, 1992](https://dialadead.com/show/1992-05-29) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
-- 9:07[May 10, 1991](https://dialadead.com/show/1991-05-10) — Shoreline Amphitheatre, Mountain View, CA
+- 8:41[June 22, 1985](https://dialadead.com/show/1985-06-22) — Alpine Valley Music Theatre, East Troy, WI
+- 8:35[July 1, 1985](https://dialadead.com/show/1985-07-01) — Merriweather Post Pavilion, Columbia, MD
+- 8:14[July 13, 1985](https://dialadead.com/show/1985-07-13) — Ventura County Fairgrounds, Ventura, CA
+- 7:31[April 9, 1989](https://dialadead.com/show/1989-04-09) — Freedom Hall, Louisville, KY
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

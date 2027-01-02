@@ -19,10 +19,10 @@ The Grateful Dead played Deal on 418 nights that survive on tape, from February 
 ## LONGEST VERSIONS ON TAPE
 
 - 13:12[October 5, 1994](https://dialadead.com/show/1994-10-05) — The Spectrum, Philadelphia, PA
-- 12:01[August 4, 1994](https://dialadead.com/show/1994-08-04) — Giants Stadium, East Rutherford, NJ
 - 12:00[July 29, 1994](https://dialadead.com/show/1994-07-29) — Buckeye Lake Music Center, Hebron, OH
-- 11:05[April 1, 1994](https://dialadead.com/show/1994-04-01) — The Omni, Atlanta, GA
+- 11:35[August 4, 1994](https://dialadead.com/show/1994-08-04) — Giants Stadium, East Rutherford, NJ
 - 11:01[June 22, 1983](https://dialadead.com/show/1983-06-22) — City Island, Harrisburg, PA
+- 10:54[April 1, 1994](https://dialadead.com/show/1994-04-01) — The Omni, Atlanta, GA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

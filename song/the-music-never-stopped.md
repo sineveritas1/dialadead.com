@@ -39,10 +39,10 @@ Story from [“The Music Never Stopped (song)” on Wikipedia](https://en.wikipe
 ## LONGEST VERSIONS ON TAPE
 
 - 12:38[August 1, 1994](https://dialadead.com/show/1994-08-01) — The Palace, Auburn Hills, MI
-- 11:29[October 21, 1983](https://dialadead.com/show/1983-10-21) — The Centrum, Worcester, MA
-- 11:24[March 31, 1985](https://dialadead.com/show/1985-03-31) — Cumberland County Civic Center, Portland, ME
-- 10:50[July 5, 1981](https://dialadead.com/show/1981-07-05) — Zoo Amphitheater, Oklahoma City, OK
+- 11:03[March 31, 1985](https://dialadead.com/show/1985-03-31) — Cumberland County Civic Center, Portland, ME
 - 10:37[April 21, 1978](https://dialadead.com/show/1978-04-21) — Rupp Arena, Lexington Center, Lexington, KY
+- 10:21[September 18, 1994](https://dialadead.com/show/1994-09-18) — Shoreline Amphitheatre, Mountain View, CA
+- 10:11[January 25, 1993](https://dialadead.com/show/1993-01-25) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

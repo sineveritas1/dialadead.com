@@ -18,11 +18,11 @@ The Grateful Dead played Maggie's Farm on 42 nights that survive on tape, from J
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:30[June 20, 1991](https://dialadead.com/show/1991-06-20) — Pine Knob Music Theatre, Clarkston, MI
-- 9:20[June 7, 1991](https://dialadead.com/show/1991-06-07) — Deer Creek Music Center, Noblesville, IN
-- 9:13[June 14, 1991](https://dialadead.com/show/1991-06-14) — Robert F. Kennedy Stadium, Washington, DC
-- 9:12[September 8, 1991](https://dialadead.com/show/1991-09-08) — Madison Square Garden, New York, NY
-- 9:08[September 22, 1991](https://dialadead.com/show/1991-09-22) — Boston Garden, Boston, MA
+- 8:25[May 10, 1991](https://dialadead.com/show/1991-05-10) — Shoreline Amphitheatre, Mountain View, CA
+- 7:52[June 19, 1993](https://dialadead.com/show/1993-06-19) — Soldier Field, Chicago, IL
+- 7:47[June 7, 1991](https://dialadead.com/show/1991-06-07) — Deer Creek Music Center, Noblesville, IN
+- 7:37[March 20, 1992](https://dialadead.com/show/1992-03-20) — Copps Coliseum, Hamilton, Ontario, Canada
+- 7:32[June 20, 1991](https://dialadead.com/show/1991-06-20) — Pine Knob Music Theatre, Clarkston, MI
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

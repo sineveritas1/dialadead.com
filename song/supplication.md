@@ -20,9 +20,9 @@ The Grateful Dead played Supplication on 117 nights that survive on tape, from M
 
 - 9:01[September 14, 1982](https://dialadead.com/show/1982-09-14) — University of Virginia, Charlottesville, VA
 - 8:58[October 31, 1984](https://dialadead.com/show/1984-10-31) — Berkeley Community Theatre, Berkeley, CA
-- 8:54[March 2, 1981](https://dialadead.com/show/1981-03-02) — Cleveland Music Hall, Cleveland, OH
 - 8:50[September 6, 1983](https://dialadead.com/show/1983-09-06) — Red Rocks Amphitheatre, Morrison, CO
 - 8:45[August 30, 1983](https://dialadead.com/show/1983-08-30) — Silva Hall, Hult Center, Eugene, OR
+- 8:01[October 18, 1983](https://dialadead.com/show/1983-10-18) — Cumberland County Civic Center, Portland, ME
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

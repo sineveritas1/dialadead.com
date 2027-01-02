@@ -56,11 +56,11 @@ Story from [“Candyman (Grateful Dead song)” on Wikipedia](https://en.wikiped
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:44[October 30, 1977](https://dialadead.com/show/1977-10-30) — Assembly Hall - Indiana University, Bloomington, IN
-- 10:02[April 6, 1978](https://dialadead.com/show/1978-04-06) — Curtis Hixon Convention Hall, Tampa, FL
 - 9:52[January 14, 1978](https://dialadead.com/show/1978-01-14) — Bakersfield Memorial Auditorium, Bakersfield, CA
-- 9:46[February 18, 1971](https://dialadead.com/show/1971-02-18) — Capitol Theatre, Port Chester, NY
-- 9:46[January 13, 1978](https://dialadead.com/show/1978-01-13) — Arlington Theater, Santa Barbara, CA
+- 9:32[November 14, 1970](https://dialadead.com/show/1970-11-14) — 46th Street Rock Palace, Brooklyn, NY
+- 9:04[August 2, 1976](https://dialadead.com/show/1976-08-02) — Colt Park, Hartford, CT
+- 9:02[November 18, 1978](https://dialadead.com/show/1978-11-18) — Uptown Theatre, Chicago, IL
+- 8:47[November 24, 1978](https://dialadead.com/show/1978-11-24) — Capitol Theatre, Passaic, NJ
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

@@ -20,9 +20,9 @@ The Grateful Dead played Oh Babe It Ain't No Lie on 17 nights that survive on ta
 
 - 8:16[October 29, 1980](https://dialadead.com/show/1980-10-29) — Radio City Music Hall, New York, NY
 - 7:03[October 23, 1980](https://dialadead.com/show/1980-10-23) — Radio City Music Hall, New York, NY
-- 6:39[October 11, 1980](https://dialadead.com/show/1980-10-11) — Warfield Theatre, San Francisco, CA
 - 6:34[October 9, 1980](https://dialadead.com/show/1980-10-09) — Warfield Theatre, San Francisco, CA
 - 6:25[September 30, 1980](https://dialadead.com/show/1980-09-30) — Warfield Theatre, San Francisco, CA
+- 6:25[October 11, 1980](https://dialadead.com/show/1980-10-11) — Warfield Theatre, San Francisco, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

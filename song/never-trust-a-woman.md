@@ -18,11 +18,11 @@ The Grateful Dead played Never Trust a Woman on 37 nights that survive on tape, 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:01[August 26, 1988](https://dialadead.com/show/1988-08-26) — Tacoma Dome, Tacoma, WA
-- 9:19[October 16, 1989](https://dialadead.com/show/1989-10-16) — Meadowlands Arena, East Rutherford, NJ
-- 9:13[June 21, 1984](https://dialadead.com/show/1984-06-21) — Kingswood Music Theatre, Maple, Ontario, Canada
+- 9:01[June 21, 1984](https://dialadead.com/show/1984-06-21) — Kingswood Music Theatre, Maple, Ontario, Canada
 - 8:31[September 10, 1985](https://dialadead.com/show/1985-09-10) — Henry J. Kaiser Convention Center, Oakland, CA
 - 8:28[April 3, 1982](https://dialadead.com/show/1982-04-03) — The Scope, Norfolk, VA
+- 8:15[August 26, 1988](https://dialadead.com/show/1988-08-26) — Tacoma Dome, Tacoma, WA
+- 7:54[August 28, 1981](https://dialadead.com/show/1981-08-28) — Long Beach Arena, Long Beach, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

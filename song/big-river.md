@@ -30,11 +30,11 @@ Story from [“Big River (Johnny Cash song)” on Wikipedia](https://en.wikipedi
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:24[December 5, 1979](https://dialadead.com/show/1979-12-05) — Uptown Theatre, Chicago, IL
-- 9:22[December 30, 1977](https://dialadead.com/show/1977-12-30) — Winterland Arena, San Francisco, CA
-- 9:10[May 4, 1977](https://dialadead.com/show/1977-05-04) — The Palladium, New York, NY
-- 9:02[August 15, 1987](https://dialadead.com/show/1987-08-15) — Town Park, Telluride, CO
-- 8:52[December 14, 1980](https://dialadead.com/show/1980-12-14) — Long Beach Arena, Long Beach, CA
+- 7:27[June 16, 1974](https://dialadead.com/show/1974-06-16) — Des Moines State Fair Grandstand, Des Moines, IA
+- 7:02[September 15, 1978](https://dialadead.com/show/1978-09-15) — Gizah Sound and Light Theater, Cairo, Egypt
+- 7:01[June 9, 1976](https://dialadead.com/show/1976-06-09) — Boston Music Hall, Boston, MA
+- 7:01[May 4, 1977](https://dialadead.com/show/1977-05-04) — The Palladium, New York, NY
+- 6:58[May 9, 1977](https://dialadead.com/show/1977-05-09) — Buffalo Memorial Auditorium, Buffalo, NY
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

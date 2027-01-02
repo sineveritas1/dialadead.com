@@ -41,10 +41,10 @@ Story from [“Playing in the Band” on Wikipedia](https://en.wikipedia.org/wik
 ## LONGEST VERSIONS ON TAPE
 
 - 46:26[May 21, 1974](https://dialadead.com/show/1974-05-21) — Edmundson Pavilion, U of Washington, Seattle, WA
-- 31:39[October 16, 1974](https://dialadead.com/show/1974-10-16) — Winterland Arena, San Francisco, CA
+- 31:25[October 16, 1974](https://dialadead.com/show/1974-10-16) — Winterland Arena, San Francisco, CA
 - 29:17[June 16, 1974](https://dialadead.com/show/1974-06-16) — Des Moines State Fair Grandstand, Des Moines, IA
 - 29:17[July 19, 1974](https://dialadead.com/show/1974-07-19) — Selland Arena, Fresno, CA
-- 28:56[June 22, 1974](https://dialadead.com/show/1974-06-22) — Jai-Alai Fronton, Miami, FL
+- 28:42[May 13, 1973](https://dialadead.com/show/1973-05-13) — Des Moines State Fairgrounds, Des Moines, IA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

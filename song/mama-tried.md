@@ -30,11 +30,11 @@ Story from [“Mama Tried (song)” on Wikipedia](https://en.wikipedia.org/wiki/
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:19[August 3, 1969](https://dialadead.com/show/1969-08-03) — Family Dog at the Great Highway, San Francisco, CA
-- 4:43[July 31, 1971](https://dialadead.com/show/1971-07-31) — Yale Bowl, Yale University, New Haven, CT
-- 4:40[June 28, 1969](https://dialadead.com/show/1969-06-28) — Veterans Auditorium, Santa Rosa, CA
-- 4:36[June 21, 1976](https://dialadead.com/show/1976-06-21) — Tower Theatre, Upper Darby, PA
-- 4:29[June 18, 1976](https://dialadead.com/show/1976-06-18) — Capitol Theatre, Passaic, NJ
+- 4:10[December 29, 1969](https://dialadead.com/show/1969-12-29) — Boston Tea Party, Boston, MA
+- 3:57[February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York, NY
+- 3:42[December 29, 1977](https://dialadead.com/show/1977-12-29) — Winterland Arena, San Francisco, CA
+- 3:34[January 21, 1971](https://dialadead.com/show/1971-01-21) — Freeborn Hall, University of California, Davis, CA
+- 3:29[June 28, 1969](https://dialadead.com/show/1969-06-28) — Veterans Auditorium, Santa Rosa, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

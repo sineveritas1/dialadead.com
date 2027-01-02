@@ -30,11 +30,11 @@ Story from [“Sitting on Top of the World” on Wikipedia](https://en.wikipedia
 
 ## LONGEST VERSIONS ON TAPE
 
-- 4:38[June 28, 1969](https://dialadead.com/show/1969-06-28) — Veterans Auditorium, Santa Rosa, CA
 - 4:36[November 5, 1970](https://dialadead.com/show/1970-11-05) — Capitol Theatre, Port Chester, NY
-- 4:32[August 23, 1969](https://dialadead.com/show/1969-08-23) — Pelletier Farm, St. Helens, OR
-- 4:32[December 5, 1971](https://dialadead.com/show/1971-12-05) — Felt Forum, Madison Square Garden, New York, NY
-- 4:28[May 31, 1969](https://dialadead.com/show/1969-05-31) — McArthur Court, University of Oregon, Eugene, OR
+- 4:31[December 5, 1971](https://dialadead.com/show/1971-12-05) — Felt Forum, Madison Square Garden, New York, NY
+- 4:28[June 28, 1969](https://dialadead.com/show/1969-06-28) — Veterans Auditorium, Santa Rosa, CA
+- 4:06[February 8, 1970](https://dialadead.com/show/1970-02-08) — Fillmore West, San Francisco, CA
+- 3:58[June 13, 1969](https://dialadead.com/show/1969-06-13) — Selland Arena, Fresno, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

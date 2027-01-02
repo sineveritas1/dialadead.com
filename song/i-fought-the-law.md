@@ -18,11 +18,11 @@ The Grateful Dead played I Fought the Law on 36 nights that survive on tape, fro
 
 ## LONGEST VERSIONS ON TAPE
 
-- 4:18[May 22, 1993](https://dialadead.com/show/1993-05-22) — Shoreline Amphitheatre, Mountain View, CA
-- 4:02[March 27, 1995](https://dialadead.com/show/1995-03-27) — The Omni, Atlanta, GA
-- 3:55[June 22, 1995](https://dialadead.com/show/1995-06-22) — Knickerbocker Arena, Albany, NY
-- 3:42[July 26, 1994](https://dialadead.com/show/1994-07-26) — Riverport Amphitheatre, Maryland Heights, MO
-- 3:31[June 21, 1993](https://dialadead.com/show/1993-06-21) — Deer Creek Music Center, Noblesville, IN
+- 3:57[March 27, 1995](https://dialadead.com/show/1995-03-27) — The Omni, Atlanta, GA
+- 3:19[March 20, 1994](https://dialadead.com/show/1994-03-20) — Richfield Coliseum, Richfield, OH
+- 3:19[June 8, 1994](https://dialadead.com/show/1994-06-08) — Cal Expo Amphitheatre, Sacramento, CA
+- 3:10[May 22, 1993](https://dialadead.com/show/1993-05-22) — Shoreline Amphitheatre, Mountain View, CA
+- 3:10[April 8, 1994](https://dialadead.com/show/1994-04-08) — Miami Arena, Miami, FL
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

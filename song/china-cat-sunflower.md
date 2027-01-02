@@ -49,10 +49,10 @@ Story from [“China Cat Sunflower” on Wikipedia](https://en.wikipedia.org/wik
 ## LONGEST VERSIONS ON TAPE
 
 - 13:04[June 26, 1974](https://dialadead.com/show/1974-06-26) — Providence Civic Center, Providence, RI
-- 11:36[August 5, 1974](https://dialadead.com/show/1974-08-05) — Philadelphia Civic Center, Philadelphia, PA
-- 11:05[June 30, 1974](https://dialadead.com/show/1974-06-30) — Springfield Civic Center Arena, Springfield, MA
-- 10:57[March 30, 1995](https://dialadead.com/show/1995-03-30) — The Omni, Atlanta, GA
+- 11:26[August 5, 1974](https://dialadead.com/show/1974-08-05) — Philadelphia Civic Center, Philadelphia, PA
+- 11:03[June 30, 1974](https://dialadead.com/show/1974-06-30) — Springfield Civic Center Arena, Springfield, MA
 - 10:48[March 3, 1981](https://dialadead.com/show/1981-03-03) — Cleveland Music Hall, Cleveland, OH
+- 10:46[March 30, 1995](https://dialadead.com/show/1995-03-30) — The Omni, Atlanta, GA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

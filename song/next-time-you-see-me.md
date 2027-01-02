@@ -41,10 +41,10 @@ Story from [“Next Time You See Me” on Wikipedia](https://en.wikipedia.org/wi
 ## LONGEST VERSIONS ON TAPE
 
 - 5:56[May 4, 1972](https://dialadead.com/show/1972-05-04) — L'Olympia, Paris, France
-- 5:44[December 12, 1969](https://dialadead.com/show/1969-12-12) — Thelma Theater, Los Angeles, CA
-- 5:43[May 6, 1970](https://dialadead.com/show/1970-05-06) — Kresge Plaza, Massachusetts Institute of Technology, Cambridge, MA
-- 5:39[July 2, 1971](https://dialadead.com/show/1971-07-02) — Fillmore West, San Francisco, CA
-- 5:29[February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theatre, Port Chester, NY
+- 5:29[December 12, 1969](https://dialadead.com/show/1969-12-12) — Thelma Theater, Los Angeles, CA
+- 5:26[April 29, 1972](https://dialadead.com/show/1972-04-29) — Musikhalle, Hamburg, Germany
+- 5:16[March 25, 1972](https://dialadead.com/show/1972-03-25) — Academy of Music, New York, NY
+- 5:01[December 7, 1971](https://dialadead.com/show/1971-12-07) — Felt Forum, Madison Square Garden, New York, NY
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

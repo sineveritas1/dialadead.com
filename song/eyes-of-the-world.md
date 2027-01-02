@@ -52,10 +52,10 @@ Story from [“Eyes of the World (Grateful Dead song)” on Wikipedia](https://e
 ## LONGEST VERSIONS ON TAPE
 
 - 25:11[October 17, 1994](https://dialadead.com/show/1994-10-17) — Madison Square Garden, New York, NY
-- 23:57[December 4, 1973](https://dialadead.com/show/1973-12-04) — Cincinnati Gardens, Cincinnati, OH
-- 23:11[November 5, 1979](https://dialadead.com/show/1979-11-05) — The Spectrum, Philadelphia, PA
-- 23:09[June 30, 1974](https://dialadead.com/show/1974-06-30) — Springfield Civic Center Arena, Springfield, MA
-- 22:56[March 31, 1991](https://dialadead.com/show/1991-03-31) — Greensboro Coliseum, Greensboro, NC
+- 23:43[December 4, 1973](https://dialadead.com/show/1973-12-04) — Cincinnati Gardens, Cincinnati, OH
+- 23:01[November 5, 1979](https://dialadead.com/show/1979-11-05) — The Spectrum, Philadelphia, PA
+- 22:51[March 31, 1991](https://dialadead.com/show/1991-03-31) — Greensboro Coliseum, Greensboro, NC
+- 22:19[June 30, 1974](https://dialadead.com/show/1974-06-30) — Springfield Civic Center Arena, Springfield, MA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

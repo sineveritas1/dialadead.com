@@ -21,7 +21,7 @@ The Grateful Dead played Alligator on 53 nights that survive on tape, from Janua
 - 15:43[January 22, 1968](https://dialadead.com/show/1968-01-22) — Eagles Auditorium, Seattle, WA
 - 14:33[September 3, 1967](https://dialadead.com/show/1967-09-03) — Dance Hall, Rio Nido, CA
 - 13:40[March 16, 1968](https://dialadead.com/show/1968-03-16) — Carousel Ballroom, San Francisco, CA
-- 13:19[February 15, 1969](https://dialadead.com/show/1969-02-15) — Electric Factory, Philadelphia, PA
+- 13:14[February 15, 1969](https://dialadead.com/show/1969-02-15) — Electric Factory, Philadelphia, PA
 - 12:17[November 11, 1967](https://dialadead.com/show/1967-11-11) — Shrine Auditorium, Los Angeles, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.

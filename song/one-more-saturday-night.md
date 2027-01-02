@@ -45,10 +45,10 @@ Story from [“One More Saturday Night (song)” on Wikipedia](https://en.wikipe
 ## LONGEST VERSIONS ON TAPE
 
 - 10:59[April 26, 1972](https://dialadead.com/show/1972-04-26) — Jahrhunderthalle, Frankfurt, Germany
-- 8:53[December 13, 1980](https://dialadead.com/show/1980-12-13) — Long Beach Arena, Long Beach, CA
-- 8:24[February 26, 1994](https://dialadead.com/show/1994-02-26) — Oakland-Alameda County Coliseum Arena, Oakland, CA
-- 8:22[March 26, 1988](https://dialadead.com/show/1988-03-26) — Hampton Coliseum, Hampton, VA
-- 8:20[February 10, 1979](https://dialadead.com/show/1979-02-10) — Soldiers and Sailors Memorial Hall, Kansas City, KS
+- 8:36[December 13, 1980](https://dialadead.com/show/1980-12-13) — Long Beach Arena, Long Beach, CA
+- 8:11[August 20, 1972](https://dialadead.com/show/1972-08-20) — San Jose Civic Auditorium, San Jose, CA
+- 6:59[February 10, 1979](https://dialadead.com/show/1979-02-10) — Soldiers and Sailors Memorial Hall, Kansas City, KS
+- 6:23[April 7, 1972](https://dialadead.com/show/1972-04-07) — Wembley Empire Pool, London, England
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

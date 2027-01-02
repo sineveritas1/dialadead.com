@@ -49,10 +49,10 @@ Story from [“Willie and the Hand Jive” on Wikipedia](https://en.wikipedia.or
 ## LONGEST VERSIONS ON TAPE
 
 - 8:11[May 7, 1972](https://dialadead.com/show/1972-05-07) — Bickershaw Festival, Wigan, England
-- 6:40[March 23, 1986](https://dialadead.com/show/1986-03-23) — The Spectrum, Philadelphia, PA
-- 6:37[February 12, 1986](https://dialadead.com/show/1986-02-12) — Henry J. Kaiser Convention Center, Oakland, CA
-- 6:20[April 12, 1986](https://dialadead.com/show/1986-04-12) — Irvine Meadows Amphitheatre, Irvine, CA
+- 6:14[February 12, 1986](https://dialadead.com/show/1986-02-12) — Henry J. Kaiser Convention Center, Oakland, CA
 - 6:08[April 4, 1987](https://dialadead.com/show/1987-04-04) — The Centrum, Worcester, MA
+- 6:07[December 16, 1986](https://dialadead.com/show/1986-12-16) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 6:00[March 31, 1986](https://dialadead.com/show/1986-03-31) — Providence Civic Center, Providence, RI
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

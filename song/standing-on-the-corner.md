@@ -19,10 +19,10 @@ The Grateful Dead played Standing on the Corner on 5 nights that survive on tape
 ## LONGEST VERSIONS ON TAPE
 
 - 3:40[May 19, 1966](https://dialadead.com/show/1966-05-19) — Avalon Ballroom, San Francisco, CA
-- 3:40[November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
+- 3:38[November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
 - 3:32[July 16, 1966](https://dialadead.com/show/1966-07-16) — Fillmore Auditorium, San Francisco, CA
-- 3:08[July 29, 1966](https://dialadead.com/show/1966-07-29) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
 - 3:06[July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
+- 2:59[July 29, 1966](https://dialadead.com/show/1966-07-29) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

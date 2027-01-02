@@ -30,11 +30,11 @@ Story from [“The Race Is On” on Wikipedia](https://en.wikipedia.org/wiki/The
 
 ## LONGEST VERSIONS ON TAPE
 
-- 4:43[October 29, 1980](https://dialadead.com/show/1980-10-29) — Radio City Music Hall, New York, NY
-- 4:16[July 1, 1973](https://dialadead.com/show/1973-07-01) — Universal Amphitheatre, Universal City, CA
-- 4:08[November 9, 1973](https://dialadead.com/show/1973-11-09) — Winterland Arena, San Francisco, CA
-- 4:02[June 16, 1974](https://dialadead.com/show/1974-06-16) — Des Moines State Fair Grandstand, Des Moines, IA
-- 4:00[May 5, 1990](https://dialadead.com/show/1990-05-05) — Cal State Dominguez Hills, Carson, CA
+- 4:25[October 29, 1980](https://dialadead.com/show/1980-10-29) — Radio City Music Hall, New York, NY
+- 3:54[November 26, 1980](https://dialadead.com/show/1980-11-26) — The Sportatorium, Pembroke Pines, FL
+- 3:53[May 7, 1970](https://dialadead.com/show/1970-05-07) — Dupont Gymnasium M.I.T., Cambridge, MA
+- 3:20[October 27, 1980](https://dialadead.com/show/1980-10-27) — Radio City Music Hall, New York, NY
+- 3:18[May 5, 1990](https://dialadead.com/show/1990-05-05) — Cal State Dominguez Hills, Carson, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

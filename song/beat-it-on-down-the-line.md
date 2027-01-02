@@ -26,11 +26,11 @@ Story from [“Beat It On Down the Line” on Wikipedia](https://en.wikipedia.or
 
 ## LONGEST VERSIONS ON TAPE
 
-- 6:03[October 21, 1971](https://dialadead.com/show/1971-10-21) — Auditorium Theatre, Chicago, IL
-- 5:56[January 13, 1978](https://dialadead.com/show/1978-01-13) — Arlington Theater, Santa Barbara, CA
-- 5:52[May 13, 1978](https://dialadead.com/show/1978-05-13) — The Spectrum, Philadelphia, PA
-- 5:30[June 16, 1974](https://dialadead.com/show/1974-06-16) — Des Moines State Fair Grandstand, Des Moines, IA
-- 5:19[December 23, 1970](https://dialadead.com/show/1970-12-23) — Winterland Arena, San Francisco, CA
+- 4:18[August 18, 1991](https://dialadead.com/show/1991-08-18) — Shoreline Amphitheatre, Mountain View, CA
+- 4:06[March 12, 1966](https://dialadead.com/show/1966-03-12) — Danish Center, Los Angeles, CA
+- 4:03[July 31, 1973](https://dialadead.com/show/1973-07-31) — Roosevelt Stadium, Jersey City, NJ
+- 4:00[March 28, 1994](https://dialadead.com/show/1994-03-28) — Nassau Veterans Memorial Coliseum, Uniondale, NY
+- 3:55[December 23, 1970](https://dialadead.com/show/1970-12-23) — Winterland Arena, San Francisco, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

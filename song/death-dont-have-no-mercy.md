@@ -39,10 +39,10 @@ Story from [“Death Don't Have No Mercy” on Wikipedia](https://en.wikipedia.o
 ## LONGEST VERSIONS ON TAPE
 
 - 12:40[February 14, 1969](https://dialadead.com/show/1969-02-14) — Electric Factory, Philadelphia, PA
-- 11:31[November 2, 1969](https://dialadead.com/show/1969-11-02) — Family Dog at the Great Highway, San Francisco, CA
-- 11:25[March 2, 1969](https://dialadead.com/show/1969-03-02) — Fillmore West, San Francisco, CA
 - 10:57[July 11, 1969](https://dialadead.com/show/1969-07-11) — NY State Pavilion, Flushing Meadows Park, Queens, NY
-- 10:27[January 17, 1969](https://dialadead.com/show/1969-01-17) — Robertson Gym, UC Santa Barbara, Santa Barbara, CA
+- 10:27[April 6, 1969](https://dialadead.com/show/1969-04-06) — Avalon Ballroom, San Francisco, CA
+- 10:22[March 2, 1969](https://dialadead.com/show/1969-03-02) — Fillmore West, San Francisco, CA
+- 9:58[January 17, 1969](https://dialadead.com/show/1969-01-17) — Robertson Gym, UC Santa Barbara, Santa Barbara, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

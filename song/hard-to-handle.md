@@ -30,11 +30,11 @@ Story from [“Hard to Handle (song)” on Wikipedia](https://en.wikipedia.org/w
 
 ## LONGEST VERSIONS ON TAPE
 
-- 13:08[April 26, 1971](https://dialadead.com/show/1971-04-26) — Fillmore East, New York, NY
-- 12:35[April 25, 1971](https://dialadead.com/show/1971-04-25) — Fillmore East, New York, NY
-- 11:30[April 28, 1971](https://dialadead.com/show/1971-04-28) — Fillmore East, New York, NY
+- 12:46[April 26, 1971](https://dialadead.com/show/1971-04-26) — Fillmore East, New York, NY
 - 11:23[November 5, 1970](https://dialadead.com/show/1970-11-05) — Capitol Theatre, Port Chester, NY
-- 11:09[June 21, 1971](https://dialadead.com/show/1971-06-21) — Chateau d'Herouville, Herouville, France
+- 10:11[May 29, 1971](https://dialadead.com/show/1971-05-29) — Winterland Arena, San Francisco, CA
+- 10:09[January 21, 1971](https://dialadead.com/show/1971-01-21) — Freeborn Hall, University of California, Davis, CA
+- 9:54[March 14, 1971](https://dialadead.com/show/1971-03-14) — Camp Randall Field House, University of Wisconsin, Madison, WI
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

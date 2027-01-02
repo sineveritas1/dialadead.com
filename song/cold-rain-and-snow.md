@@ -30,11 +30,11 @@ Story from [“Rain and Snow” on Wikipedia](https://en.wikipedia.org/wiki/Rain
 
 ## LONGEST VERSIONS ON TAPE
 
-- 11:27[December 5, 1979](https://dialadead.com/show/1979-12-05) — Uptown Theatre, Chicago, IL
-- 9:33[November 1, 1985](https://dialadead.com/show/1985-11-01) — Richmond Coliseum, Richmond, VA
-- 9:25[August 18, 1989](https://dialadead.com/show/1989-08-18) — Greek Theatre, University of California, Berkeley, CA
-- 8:53[July 16, 1976](https://dialadead.com/show/1976-07-16) — Orpheum Theatre, San Francisco, CA
-- 8:49[September 5, 1985](https://dialadead.com/show/1985-09-05) — Red Rocks Amphitheatre, Morrison, CO
+- 8:01[March 14, 1990](https://dialadead.com/show/1990-03-14) — Capital Centre, Landover, MD
+- 7:59[September 26, 1991](https://dialadead.com/show/1991-09-26) — Boston Garden, Boston, MA
+- 7:56[July 16, 1976](https://dialadead.com/show/1976-07-16) — Orpheum Theatre, San Francisco, CA
+- 7:55[May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
+- 7:52[July 7, 1984](https://dialadead.com/show/1984-07-07) — Alpine Valley Music Theatre, East Troy, WI
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

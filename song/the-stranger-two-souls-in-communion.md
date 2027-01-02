@@ -18,11 +18,11 @@ The Grateful Dead played The Stranger (Two Souls in Communion) on 12 nights that
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:19[March 27, 1972](https://dialadead.com/show/1972-03-27) — Academy of Music, New York, NY
-- 8:58[March 23, 1972](https://dialadead.com/show/1972-03-23) — Academy of Music, New York, NY
-- 8:50[March 22, 1972](https://dialadead.com/show/1972-03-22) — Academy of Music, New York, NY
 - 8:47[March 28, 1972](https://dialadead.com/show/1972-03-28) — Academy of Music, New York, NY
-- 8:33[May 26, 1972](https://dialadead.com/show/1972-05-26) — The Strand Lyceum, London, England
+- 8:11[March 26, 1972](https://dialadead.com/show/1972-03-26) — Academy of Music, New York, NY
+- 7:58[March 27, 1972](https://dialadead.com/show/1972-03-27) — Academy of Music, New York, NY
+- 7:26[May 23, 1972](https://dialadead.com/show/1972-05-23) — The Strand Lyceum, London, England
+- 7:16[May 11, 1972](https://dialadead.com/show/1972-05-11) — De Doelen, Rotterdam, Netherlands
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

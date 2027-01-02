@@ -19,10 +19,10 @@ The Grateful Dead played Doin' That Rag on 40 nights that survive on tape, from 
 ## LONGEST VERSIONS ON TAPE
 
 - 8:41[May 16, 1969](https://dialadead.com/show/1969-05-16) — Campolindo High School, Moraga, CA
-- 8:39[April 22, 1969](https://dialadead.com/show/1969-04-22) — The Ark, Boston, MA
-- 8:24[August 30, 1969](https://dialadead.com/show/1969-08-30) — Family Dog at the Great Highway, San Francisco, CA
-- 8:14[May 30, 1969](https://dialadead.com/show/1969-05-30) — Springer's Inn, Portland, OR
 - 8:14[July 12, 1969](https://dialadead.com/show/1969-07-12) — NY State Pavilion, Flushing Meadows Park, Queens, NY
+- 7:53[September 29, 1969](https://dialadead.com/show/1969-09-29) — Cafe au Go-Go, New York, NY
+- 7:39[May 30, 1969](https://dialadead.com/show/1969-05-30) — Springer's Inn, Portland, OR
+- 7:37[April 18, 1969](https://dialadead.com/show/1969-04-18) — Purdue University, Lafayette, IN
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

@@ -19,9 +19,9 @@ The Grateful Dead played Playing in the Band Jam on 27 nights that survive on ta
 ## LONGEST VERSIONS ON TAPE
 
 - 9:23[July 10, 1990](https://dialadead.com/show/1990-07-10) — Carter-Finley Stadium, Raleigh, NC
-- 8:12[March 28, 1986](https://dialadead.com/show/1986-03-28) — Cumberland County Civic Center, Portland, ME
+- 7:52[March 28, 1986](https://dialadead.com/show/1986-03-28) — Cumberland County Civic Center, Portland, ME
 - 7:13[April 29, 1980](https://dialadead.com/show/1980-04-29) — Fox Theatre, Atlanta, GA
-- 5:44[July 27, 1982](https://dialadead.com/show/1982-07-27) — Red Rocks Amphitheatre, Morrison, CO
+- 5:25[July 27, 1982](https://dialadead.com/show/1982-07-27) — Red Rocks Amphitheatre, Morrison, CO
 - 4:55[March 18, 1995](https://dialadead.com/show/1995-03-18) — The Spectrum, Philadelphia, PA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.

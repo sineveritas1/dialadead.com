@@ -51,11 +51,11 @@ Story from [“West L.A. Fadeaway” on Wikipedia](https://en.wikipedia.org/wiki
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:30[December 27, 1983](https://dialadead.com/show/1983-12-27) — San Francisco Civic Auditorium, San Francisco, CA
-- 10:16[June 23, 1990](https://dialadead.com/show/1990-06-23) — Autzen Stadium, U. of Oregon, Eugene, OR
-- 10:13[August 24, 1985](https://dialadead.com/show/1985-08-24) — Boreal Ridge Ski Resort, Donner Summit, CA
-- 10:07[June 25, 1992](https://dialadead.com/show/1992-06-25) — Soldier Field, Chicago, IL
-- 10:05[February 16, 1988](https://dialadead.com/show/1988-02-16) — Henry J. Kaiser Convention Center, Oakland, CA
+- 9:51[August 24, 1985](https://dialadead.com/show/1985-08-24) — Boreal Ridge Ski Resort, Donner Summit, CA
+- 9:32[August 31, 1983](https://dialadead.com/show/1983-08-31) — Silva Hall, Hult Center, Eugene, OR
+- 9:11[September 11, 1983](https://dialadead.com/show/1983-09-11) — Santa Fe Downs, Santa Fe, NM
+- 9:07[December 27, 1983](https://dialadead.com/show/1983-12-27) — San Francisco Civic Auditorium, San Francisco, CA
+- 9:06[September 7, 1983](https://dialadead.com/show/1983-09-07) — Red Rocks Amphitheatre, Morrison, CO
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

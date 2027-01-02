@@ -21,7 +21,7 @@ The Grateful Dead played I'm a Hog for You Baby on 4 nights that survive on tape
 - 3:36[April 6, 1971](https://dialadead.com/show/1971-04-06) — Manhattan Center, New York, NY
 - 3:09[March 25, 1966](https://dialadead.com/show/1966-03-25) — Trouper's Hall, Los Angeles, CA
 - 3:07[January 8, 1966](https://dialadead.com/show/1966-01-08) — Fillmore Auditorium, San Francisco, CA
-- 3:04[July 3, 1966](https://dialadead.com/show/1966-07-03) — Fillmore Auditorium, San Francisco, CA
+- 3:01[July 3, 1966](https://dialadead.com/show/1966-07-03) — Fillmore Auditorium, San Francisco, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

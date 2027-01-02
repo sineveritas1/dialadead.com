@@ -42,11 +42,11 @@ Story from [“Sugaree” on Wikipedia](https://en.wikipedia.org/wiki/Sugaree), 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 20:06[May 9, 1979](https://dialadead.com/show/1979-05-09) — Broome County Arena, Binghamton, NY
 - 18:39[May 28, 1977](https://dialadead.com/show/1977-05-28) — Hartford Civic Center, Hartford, CT
-- 18:29[March 27, 1995](https://dialadead.com/show/1995-03-27) — The Omni, Atlanta, GA
-- 18:20[September 6, 1980](https://dialadead.com/show/1980-09-06) — State Fairgrounds, Lewiston, ME
-- 18:17[May 5, 1977](https://dialadead.com/show/1977-05-05) — Veterans Memorial Coliseum, New Haven, CT
+- 18:31[May 9, 1979](https://dialadead.com/show/1979-05-09) — Broome County Arena, Binghamton, NY
+- 17:24[August 30, 1978](https://dialadead.com/show/1978-08-30) — Red Rocks Amphitheatre, Morrison, CO
+- 17:20[April 19, 1983](https://dialadead.com/show/1983-04-19) — Alfond Arena, U of Maine, Orono, ME
+- 17:13[October 16, 1977](https://dialadead.com/show/1977-10-16) — Assembly Center, Lousiana State U, Baton Rouge, LA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

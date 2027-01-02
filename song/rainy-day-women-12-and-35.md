@@ -16,13 +16,6 @@ The Grateful Dead played Rainy Day Women #12 And #35 on 2 nights that survive on
 
 1987: 1, 1994: 1
 
-## LONGEST VERSIONS ON TAPE
-
-- 5:19[July 26, 1987](https://dialadead.com/show/1987-07-26) — Anaheim Stadium, Anaheim, CA
-- 4:48[October 17, 1994](https://dialadead.com/show/1994-10-17) — Madison Square Garden, New York, NY
-
-Quiet tuning before and after the song is left out, so the track itself can run longer.
-
 ## EVERY NIGHT (2)
 
 ### 1987 · 1 night

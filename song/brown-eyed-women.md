@@ -32,11 +32,11 @@ Story from [“Brown-Eyed Women” on Wikipedia](https://en.wikipedia.org/wiki/B
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:03[March 22, 1985](https://dialadead.com/show/1985-03-22) — Hampton Coliseum, Hampton, VA
-- 8:35[August 28, 1981](https://dialadead.com/show/1981-08-28) — Long Beach Arena, Long Beach, CA
-- 8:13[August 5, 1974](https://dialadead.com/show/1974-08-05) — Philadelphia Civic Center, Philadelphia, PA
-- 8:05[April 29, 1977](https://dialadead.com/show/1977-04-29) — The Palladium, New York, NY
-- 8:01[June 10, 1976](https://dialadead.com/show/1976-06-10) — Boston Music Hall, Boston, MA
+- 6:42[September 29, 1994](https://dialadead.com/show/1994-09-29) — Boston Garden, Boston, MA
+- 6:23[March 27, 1987](https://dialadead.com/show/1987-03-27) — Hartford Civic Center, Hartford, CT
+- 6:22[October 23, 1972](https://dialadead.com/show/1972-10-23) — Milwaukee Performing Arts Center, Milwaukee, WI
+- 6:16[March 21, 1973](https://dialadead.com/show/1973-03-21) — Utica Memorial Auditorium, Utica, NY
+- 6:15[July 6, 1995](https://dialadead.com/show/1995-07-06) — Riverport Amphitheatre, Maryland Heights, MO
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

@@ -56,11 +56,11 @@ Story from [“Box of Rain” on Wikipedia](https://en.wikipedia.org/wiki/Box_of
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:07[December 13, 1990](https://dialadead.com/show/1990-12-13) — McNichols Sports Arena, Denver, CO
-- 6:31[December 31, 1972](https://dialadead.com/show/1972-12-31) — Winterland Arena, San Francisco, CA
 - 6:29[October 24, 1972](https://dialadead.com/show/1972-10-24) — Milwaukee Performing Arts Center, Milwaukee, WI
-- 6:17[October 27, 1972](https://dialadead.com/show/1972-10-27) — Veterans' Memorial Hall, Columbus, OH
-- 6:17[June 9, 1973](https://dialadead.com/show/1973-06-09) — Robert F. Kennedy Stadium, Washington, DC
+- 5:44[September 17, 1970](https://dialadead.com/show/1970-09-17) — Fillmore East, New York, NY
+- 5:44[March 28, 1989](https://dialadead.com/show/1989-03-28) — The Omni, Atlanta, GA
+- 5:42[April 1, 1994](https://dialadead.com/show/1994-04-01) — The Omni, Atlanta, GA
+- 5:41[March 24, 1993](https://dialadead.com/show/1993-03-24) — Dean Smith Center, Chapel Hill, NC
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

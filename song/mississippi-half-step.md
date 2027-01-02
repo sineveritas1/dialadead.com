@@ -36,11 +36,11 @@ Story from [“Mississippi Half-Step Uptown Toodeloo” on Wikipedia](https://en
 
 ## LONGEST VERSIONS ON TAPE
 
-- 13:33[October 28, 1979](https://dialadead.com/show/1979-10-28) — Cape Cod Coliseum, South Yarmouth, MA
-- 13:20[September 3, 1977](https://dialadead.com/show/1977-09-03) — Raceway Park, Englishtown, NJ
+- 13:32[October 28, 1979](https://dialadead.com/show/1979-10-28) — Cape Cod Coliseum, South Yarmouth, MA
 - 13:18[April 27, 1977](https://dialadead.com/show/1977-04-27) — Capitol Theatre, Passaic, NJ
-- 13:03[March 21, 1991](https://dialadead.com/show/1991-03-21) — Capital Centre, Landover, MD
-- 12:53[May 14, 1978](https://dialadead.com/show/1978-05-14) — Providence Civic Center, Providence, RI
+- 13:04[September 3, 1977](https://dialadead.com/show/1977-09-03) — Raceway Park, Englishtown, NJ
+- 12:28[May 7, 1977](https://dialadead.com/show/1977-05-07) — Boston Garden, Boston, MA
+- 11:56[May 20, 1995](https://dialadead.com/show/1995-05-20) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

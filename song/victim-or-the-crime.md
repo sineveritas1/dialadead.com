@@ -72,10 +72,10 @@ Story from [“Victim or the Crime” on Wikipedia](https://en.wikipedia.org/wik
 ## LONGEST VERSIONS ON TAPE
 
 - 12:32[June 11, 1991](https://dialadead.com/show/1991-06-11) — Charlotte Coliseum, Charlotte, NC
-- 11:58[March 21, 1991](https://dialadead.com/show/1991-03-21) — Capital Centre, Landover, MD
-- 11:38[October 19, 1989](https://dialadead.com/show/1989-10-19) — The Spectrum, Philadelphia, PA
-- 11:11[May 4, 1991](https://dialadead.com/show/1991-05-04) — Cal Expo Amphitheatre, Sacramento, CA
-- 10:52[June 26, 1994](https://dialadead.com/show/1994-06-26) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
+- 10:42[December 10, 1989](https://dialadead.com/show/1989-12-10) — Great Western LA Forum, Inglewood, CA
+- 10:42[May 4, 1991](https://dialadead.com/show/1991-05-04) — Cal Expo Amphitheatre, Sacramento, CA
+- 10:32[August 16, 1991](https://dialadead.com/show/1991-08-16) — Shoreline Amphitheatre, Mountain View, CA
+- 10:20[March 21, 1991](https://dialadead.com/show/1991-03-21) — Capital Centre, Landover, MD
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

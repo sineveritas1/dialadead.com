@@ -19,7 +19,7 @@ The Grateful Dead played The Times They Are A-Changin' on 2 nights that survive 
 ## LONGEST VERSIONS ON TAPE
 
 - 5:31[July 24, 1987](https://dialadead.com/show/1987-07-24) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
-- 4:57[July 4, 1987](https://dialadead.com/show/1987-07-04) — Sullivan Stadium, Foxboro, MA
+- 4:55[July 4, 1987](https://dialadead.com/show/1987-07-04) — Sullivan Stadium, Foxboro, MA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

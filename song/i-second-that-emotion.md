@@ -18,11 +18,11 @@ The Grateful Dead played I Second That Emotion on 7 nights that survive on tape,
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:02[April 14, 1971](https://dialadead.com/show/1971-04-14) — Davis Gym, Bucknell University, Lewisburg, PA
-- 5:59[April 13, 1971](https://dialadead.com/show/1971-04-13) — Catholic Youth Center, Scranton, PA
-- 5:54[April 18, 1971](https://dialadead.com/show/1971-04-18) — Lusk Field House, S.U.C.N.Y, Cortland, NY
+- 5:30[April 14, 1971](https://dialadead.com/show/1971-04-14) — Davis Gym, Bucknell University, Lewisburg, PA
 - 5:24[April 15, 1971](https://dialadead.com/show/1971-04-15) — Allegheny College, Meadville, PA
-- 5:20[April 25, 1971](https://dialadead.com/show/1971-04-25) — Fillmore East, New York, NY
+- 5:22[April 18, 1971](https://dialadead.com/show/1971-04-18) — Lusk Field House, S.U.C.N.Y, Cortland, NY
+- 5:16[April 13, 1971](https://dialadead.com/show/1971-04-13) — Catholic Youth Center, Scranton, PA
+- 5:15[April 25, 1971](https://dialadead.com/show/1971-04-25) — Fillmore East, New York, NY
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

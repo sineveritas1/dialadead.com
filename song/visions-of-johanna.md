@@ -32,11 +32,11 @@ Story from [“Visions of Johanna” on Wikipedia](https://en.wikipedia.org/wiki
 
 ## LONGEST VERSIONS ON TAPE
 
-- 11:44[March 19, 1986](https://dialadead.com/show/1986-03-19) — Hampton Coliseum, Hampton, VA
 - 11:24[April 7, 1995](https://dialadead.com/show/1995-04-07) — Tampa Stadium, Tampa, FL
-- 11:07[March 30, 1995](https://dialadead.com/show/1995-03-30) — The Omni, Atlanta, GA
+- 10:38[March 30, 1995](https://dialadead.com/show/1995-03-30) — The Omni, Atlanta, GA
+- 10:28[March 19, 1986](https://dialadead.com/show/1986-03-19) — Hampton Coliseum, Hampton, VA
 - 10:25[March 18, 1995](https://dialadead.com/show/1995-03-18) — The Spectrum, Philadelphia, PA
-- 10:14[February 24, 1995](https://dialadead.com/show/1995-02-24) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 9:56[February 21, 1995](https://dialadead.com/show/1995-02-21) — Delta Center, Salt Lake City, UT
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

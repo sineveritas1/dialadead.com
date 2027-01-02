@@ -18,11 +18,11 @@ The Grateful Dead played High Time on 130 nights that survive on tape, from June
 
 ## LONGEST VERSIONS ON TAPE
 
-- 11:48[June 14, 1976](https://dialadead.com/show/1976-06-14) — Beacon Theatre, New York, NY
-- 11:44[May 18, 1977](https://dialadead.com/show/1977-05-18) — Fox Theatre, Atlanta, GA
 - 11:23[July 16, 1976](https://dialadead.com/show/1976-07-16) — Orpheum Theatre, San Francisco, CA
-- 11:06[June 19, 1976](https://dialadead.com/show/1976-06-19) — Capitol Theatre, Passaic, NJ
-- 10:36[June 12, 1976](https://dialadead.com/show/1976-06-12) — Boston Music Hall, Boston, MA
+- 10:07[March 13, 1981](https://dialadead.com/show/1981-03-13) — Utica Memorial Auditorium, Utica, NY
+- 9:41[June 23, 1976](https://dialadead.com/show/1976-06-23) — Tower Theatre, Upper Darby, PA
+- 9:40[October 25, 1980](https://dialadead.com/show/1980-10-25) — Radio City Music Hall, New York, NY
+- 9:40[May 6, 1981](https://dialadead.com/show/1981-05-06) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

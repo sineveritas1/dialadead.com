@@ -51,10 +51,10 @@ Story from [“Crazy Fingers” on Wikipedia](https://en.wikipedia.org/wiki/Craz
 ## LONGEST VERSIONS ON TAPE
 
 - 15:30[September 30, 1976](https://dialadead.com/show/1976-09-30) — Mershon Auditorium, OSU, Columbus, OH
-- 14:38[June 9, 1976](https://dialadead.com/show/1976-06-09) — Boston Music Hall, Boston, MA
 - 14:22[July 13, 1976](https://dialadead.com/show/1976-07-13) — Orpheum Theatre, San Francisco, CA
 - 14:14[September 23, 1976](https://dialadead.com/show/1976-09-23) — Cameron Indoor Stadium, Duke U, Durham, NC
-- 13:47[June 18, 1976](https://dialadead.com/show/1976-06-18) — Capitol Theatre, Passaic, NJ
+- 14:03[June 9, 1976](https://dialadead.com/show/1976-06-09) — Boston Music Hall, Boston, MA
+- 12:53[June 18, 1976](https://dialadead.com/show/1976-06-18) — Capitol Theatre, Passaic, NJ
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

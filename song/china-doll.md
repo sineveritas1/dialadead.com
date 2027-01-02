@@ -20,9 +20,9 @@ The Grateful Dead played China Doll on 116 nights that survive on tape, from Feb
 
 - 11:11*[May 14, 1983](https://dialadead.com/show/1983-05-14) — Greek Theatre, University of California, Berkeley, CA
 - 10:32*[August 31, 1983](https://dialadead.com/show/1983-08-31) — Silva Hall, Hult Center, Eugene, OR
-- 10:13*[July 30, 1983](https://dialadead.com/show/1983-07-30) — Ventura County Fairgrounds, Ventura, CA
+- 10:12*[July 30, 1983](https://dialadead.com/show/1983-07-30) — Ventura County Fairgrounds, Ventura, CA
 - 9:28*[September 10, 1983](https://dialadead.com/show/1983-09-10) — Santa Fe Downs, Santa Fe, NM
-- 8:39[May 19, 1977](https://dialadead.com/show/1977-05-19) — Fox Theatre, Atlanta, GA
+- 8:35[October 11, 1983](https://dialadead.com/show/1983-10-11) — Madison Square Garden, New York, NY
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

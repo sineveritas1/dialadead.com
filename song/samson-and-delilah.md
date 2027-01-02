@@ -30,11 +30,11 @@ Story from [“Samson and Delilah (traditional song)” on Wikipedia](https://en
 
 ## LONGEST VERSIONS ON TAPE
 
-- 11:46[July 1, 1979](https://dialadead.com/show/1979-07-01) — Seattle Center Coliseum, Seattle, WA
-- 11:32[April 22, 1977](https://dialadead.com/show/1977-04-22) — The Spectrum, Philadelphia, PA
-- 11:26[February 5, 1978](https://dialadead.com/show/1978-02-05) — Uni Dome, U of Northern Iowa, Cedar Falls, IA
-- 11:14[December 11, 1994](https://dialadead.com/show/1994-12-11) — Oakland-Alameda County Coliseum Arena, Oakland, CA
-- 11:10[October 28, 1977](https://dialadead.com/show/1977-10-28) — Soldiers and Sailors Memorial Hall, Kansas City, KS
+- 10:55[February 5, 1978](https://dialadead.com/show/1978-02-05) — Uni Dome, U of Northern Iowa, Cedar Falls, IA
+- 10:51[April 27, 1977](https://dialadead.com/show/1977-04-27) — Capitol Theatre, Passaic, NJ
+- 10:35[March 27, 1994](https://dialadead.com/show/1994-03-27) — Nassau Veterans Memorial Coliseum, Uniondale, NY
+- 10:07[May 14, 1978](https://dialadead.com/show/1978-05-14) — Providence Civic Center, Providence, RI
+- 9:46[December 11, 1994](https://dialadead.com/show/1994-12-11) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

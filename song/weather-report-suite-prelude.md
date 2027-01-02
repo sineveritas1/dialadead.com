@@ -19,10 +19,10 @@ The Grateful Dead played Weather Report Suite Prelude on 32 nights that survive 
 ## LONGEST VERSIONS ON TAPE
 
 - 7:54*[March 26, 1973](https://dialadead.com/show/1973-03-26) — Baltimore Civic Center, Baltimore, MD
-- 6:42[December 1, 1973](https://dialadead.com/show/1973-12-01) — Boston Music Hall, Boston, MA
-- 6:27[July 25, 1974](https://dialadead.com/show/1974-07-25) — International Amphitheatre, Chicago, IL
+- 6:32[December 1, 1973](https://dialadead.com/show/1973-12-01) — Boston Music Hall, Boston, MA
 - 6:00[November 19, 1972](https://dialadead.com/show/1972-11-19) — Hofheinz Pavilion, Houston, TX
-- 5:05[February 24, 1974](https://dialadead.com/show/1974-02-24) — Winterland Arena, San Francisco, CA
+- 5:59[July 25, 1974](https://dialadead.com/show/1974-07-25) — International Amphitheatre, Chicago, IL
+- 4:39[February 24, 1974](https://dialadead.com/show/1974-02-24) — Winterland Arena, San Francisco, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

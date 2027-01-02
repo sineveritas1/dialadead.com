@@ -18,9 +18,9 @@ The Grateful Dead played Gimme Some Lovin' on 87 nights that survive on tape, fr
 
 ## LONGEST VERSIONS ON TAPE
 
-- 8:07[February 12, 1989](https://dialadead.com/show/1989-02-12) — Great Western LA Forum, Inglewood, CA
-- 7:16[September 22, 1987](https://dialadead.com/show/1987-09-22) — The Spectrum, Philadelphia, PA
-- 6:48[June 10, 1990](https://dialadead.com/show/1990-06-10) — Cal Expo Amphitheatre, Sacramento, CA
+- 8:03[February 12, 1989](https://dialadead.com/show/1989-02-12) — Great Western LA Forum, Inglewood, CA
+- 6:32[June 10, 1990](https://dialadead.com/show/1990-06-10) — Cal Expo Amphitheatre, Sacramento, CA
+- 6:10[September 22, 1987](https://dialadead.com/show/1987-09-22) — The Spectrum, Philadelphia, PA
 - 6:07[March 28, 1989](https://dialadead.com/show/1989-03-28) — The Omni, Atlanta, GA
 - 6:02[July 22, 1990](https://dialadead.com/show/1990-07-22) — World Music Theater, Tinley Park, IL
 

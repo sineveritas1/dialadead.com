@@ -43,11 +43,11 @@ Story from [“Hell in a Bucket” on Wikipedia](https://en.wikipedia.org/wiki/H
 
 ## LONGEST VERSIONS ON TAPE
 
-- 11:51[April 9, 1991](https://dialadead.com/show/1991-04-09) — Orlando Arena, Orlando, FL
-- 10:56[October 9, 1994](https://dialadead.com/show/1994-10-09) — USAir Arena, Landover, MD
-- 9:10[March 22, 1985](https://dialadead.com/show/1985-03-22) — Hampton Coliseum, Hampton, VA
-- 9:08[February 12, 1989](https://dialadead.com/show/1989-02-12) — Great Western LA Forum, Inglewood, CA
-- 8:47[October 25, 1989](https://dialadead.com/show/1989-10-25) — Miami Arena, Miami, FL
+- 9:12[October 9, 1994](https://dialadead.com/show/1994-10-09) — USAir Arena, Landover, MD
+- 7:42[April 7, 1987](https://dialadead.com/show/1987-04-07) — Meadowlands Arena, East Rutherford, NJ
+- 7:34[July 14, 1985](https://dialadead.com/show/1985-07-14) — Ventura County Fairgrounds, Ventura, CA
+- 7:32[August 24, 1985](https://dialadead.com/show/1985-08-24) — Boreal Ridge Ski Resort, Donner Summit, CA
+- 7:28[December 10, 1989](https://dialadead.com/show/1989-12-10) — Great Western LA Forum, Inglewood, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

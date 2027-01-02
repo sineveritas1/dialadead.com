@@ -20,9 +20,9 @@ The Grateful Dead played You Don't Have to Ask on 6 nights that survive on tape,
 
 - 7:49[July 3, 1966](https://dialadead.com/show/1966-07-03) — Fillmore Auditorium, San Francisco, CA
 - 6:41[March 25, 1966](https://dialadead.com/show/1966-03-25) — Trouper's Hall, Los Angeles, CA
-- 5:20[July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
-- 5:15[July 29, 1966](https://dialadead.com/show/1966-07-29) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
-- 3:07[May 19, 1966](https://dialadead.com/show/1966-05-19) — Avalon Ballroom, San Francisco, CA
+- 5:00[July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
+- 4:54[July 29, 1966](https://dialadead.com/show/1966-07-29) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
+- 3:58[July 16, 1966](https://dialadead.com/show/1966-07-16) — Fillmore Auditorium, San Francisco, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

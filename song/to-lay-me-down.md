@@ -21,8 +21,8 @@ The Grateful Dead played To Lay Me Down on 65 nights that survive on tape, from 
 - 11:33[May 4, 1981](https://dialadead.com/show/1981-05-04) — The Spectrum, Philadelphia, PA
 - 11:01[July 2, 1989](https://dialadead.com/show/1989-07-02) — Sullivan Stadium, Foxboro, MA
 - 10:35[March 23, 1981](https://dialadead.com/show/1981-03-23) — Rainbow Theater, London, England
-- 10:28[April 9, 1982](https://dialadead.com/show/1982-04-09) — Rochester Community War Memorial Auditorium, Rochester, NY
-- 9:56[February 10, 1989](https://dialadead.com/show/1989-02-10) — Great Western LA Forum, Inglewood, CA
+- 9:55[September 29, 1980](https://dialadead.com/show/1980-09-29) — Warfield Theatre, San Francisco, CA
+- 9:51[March 5, 1981](https://dialadead.com/show/1981-03-05) — Stanley Theatre, Pittsburgh, PA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

@@ -128,6 +128,8 @@ def measure(c, fetch_=True):
 NOT_SONGS = {'Drums', 'Space', 'Drumz', 'Drums/Space', 'Announcements', 'Stage Banter', 'Crowd/tuning', 'Yellow Dog Story'}
 
 # Real, though the other tapes split them around the drums, are cut, or leave them out.
+# Two songs on one track that the comparison can't see: the other tapes name both ("I Ain't Superstitious -> Down in the Bottom").
+WRONG = {("I Ain't Superstitious", '1985-06-28')}
 REAL = {('Dark Star', '1972-05-11'), ('The Other One', '1972-09-17'), ('The Other One', '1972-09-03'),
         ('Caution Jam', '1969-03-02'), ('Turn On Your Love Light', '1970-01-23'), ('In the Midnight Hour', '1967-09-03')}
 
@@ -182,14 +184,14 @@ def with_jam(song, d, s, best, c, raw={}):
     return any(a == song and b in q[i + 1:i + 2] and B._norm(b) not in have and ('Jam' in b or b.startswith('Caution')) for i, a in enumerate(q) for b in q[i + 1:i + 2])
 
 def write(c, others, m):
-    best = lengths(c, m); sus = suspects(best); oth = totals(others); dropped = []
-    for k, d in sorted(sus - REAL):
+    best, raw = lengths(c, m), lengths(c); sus = suspects(best) | suspects(raw); oth = totals(others); dropped = []
+    for k, d in sorted(sus - REAL - WRONG):
         s = best[k][d]; seen = [x for q, x in oth.get(k, {}).items() if q.startswith(d) and q != f'{d}/{c[d][0]}']
         # Most other tapes have it much shorter (one may be a copy with the same mistake). With none to ask, drop only a wild outlier.
-        rest = sorted((x for q, x in best[k].items() if q != d), reverse=True)
+        rest = sorted((x for q, x in raw[k].items() if q != d), reverse=True)
         if (seen and statistics.median(seen) < .85 * s) or (not seen and rest and s > 1.3 * rest[0]):
             dropped.append((k, d, s, max(seen, default=0)))
-    for k, d, _, _ in dropped: del best[k][d]
+    for k, d in WRONG | {x[:2] for x in dropped}: best[k].pop(d, None)
     out = {k: [[*x, 1] if with_jam(k, *x, best, c) else list(x) for x in sorted(v.items(), key=lambda x: (-x[1], x[0]))[:KEEP]] for k, v in sorted(best.items()) if v}
     json.dump(out, open(OUT, 'w'), ensure_ascii=False, separators=(',', ':'))
     print(f'{len(sus)} checked against other tapes, {len(dropped)} dropped')
@@ -202,5 +204,5 @@ if __name__ == '__main__':
     if '--fetch' in sys.argv: sys.exit()
     M = measure(C, not off)
     if off: O = load(OTHERS)
-    else: O = fetch(other_tapes({d for _, d in suspects(lengths(C, M))}, S), OTHERS)
+    else: O = fetch(other_tapes({d for _, d in suspects(lengths(C, M)) | suspects(lengths(C))}, S), OTHERS)
     write(C, O, M)

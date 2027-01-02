@@ -31,10 +31,10 @@ Story from [“Good Lovin'” on Wikipedia](https://en.wikipedia.org/wiki/Good_L
 ## LONGEST VERSIONS ON TAPE
 
 - 25:39[April 10, 1971](https://dialadead.com/show/1971-04-10) — East Hall, Franklin & Marshall College, Lancaster, PA
-- 24:32[April 18, 1971](https://dialadead.com/show/1971-04-18) — Lusk Field House, S.U.C.N.Y, Cortland, NY
-- 23:46[March 27, 1972](https://dialadead.com/show/1972-03-27) — Academy of Music, New York, NY
+- 24:30[April 18, 1971](https://dialadead.com/show/1971-04-18) — Lusk Field House, S.U.C.N.Y, Cortland, NY
 - 23:06[April 4, 1971](https://dialadead.com/show/1971-04-04) — Manhattan Center, New York, NY
-- 23:03[May 4, 1972](https://dialadead.com/show/1972-05-04) — L'Olympia, Paris, France
+- 22:51[May 4, 1972](https://dialadead.com/show/1972-05-04) — L'Olympia, Paris, France
+- 22:10[November 20, 1970](https://dialadead.com/show/1970-11-20) — The Palestra, U. of Rochester, Rochester, NY
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

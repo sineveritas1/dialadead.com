@@ -19,9 +19,9 @@ The Grateful Dead played Saint of Circumstance on 223 nights that survive on tap
 ## LONGEST VERSIONS ON TAPE
 
 - 13:36*[December 9, 1979](https://dialadead.com/show/1979-12-09) — Kiel Auditorium, St. Louis, MO
-- 12:10*[April 6, 1984](https://dialadead.com/show/1984-04-06) — Aladdin Theater, Las Vegas, NV
 - 12:09*[September 17, 1993](https://dialadead.com/show/1993-09-17) — Madison Square Garden, New York, NY
-- 12:01*[February 19, 1982](https://dialadead.com/show/1982-02-19) — Golden Hall, San Diego Community Concourse, San Diego, CA
+- 11:56*[February 19, 1982](https://dialadead.com/show/1982-02-19) — Golden Hall, San Diego Community Concourse, San Diego, CA
+- 11:53*[April 6, 1984](https://dialadead.com/show/1984-04-06) — Aladdin Theater, Las Vegas, NV
 - 10:47[October 9, 1994](https://dialadead.com/show/1994-10-09) — USAir Arena, Landover, MD
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.

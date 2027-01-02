@@ -84,11 +84,11 @@ Story from [“Friend of the Devil” on Wikipedia](https://en.wikipedia.org/wik
 
 ## LONGEST VERSIONS ON TAPE
 
-- 12:29[October 25, 1979](https://dialadead.com/show/1979-10-25) — Veterans Memorial Coliseum, New Haven, CT
-- 12:18[January 11, 1979](https://dialadead.com/show/1979-01-11) — Nassau Veterans Memorial Coliseum, Uniondale, NY
-- 12:04[February 20, 1991](https://dialadead.com/show/1991-02-20) — Oakland-Alameda County Coliseum Arena, Oakland, CA
-- 11:42[March 6, 1992](https://dialadead.com/show/1992-03-06) — Hampton Coliseum, Hampton, VA
-- 11:38[December 28, 1990](https://dialadead.com/show/1990-12-28) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 11:16[May 9, 1979](https://dialadead.com/show/1979-05-09) — Broome County Arena, Binghamton, NY
+- 10:31[October 22, 1980](https://dialadead.com/show/1980-10-22) — Radio City Music Hall, New York, NY
+- 10:18[April 7, 1987](https://dialadead.com/show/1987-04-07) — Meadowlands Arena, East Rutherford, NJ
+- 10:15[January 8, 1979](https://dialadead.com/show/1979-01-08) — Madison Square Garden, New York, NY
+- 10:12[July 2, 1989](https://dialadead.com/show/1989-07-02) — Sullivan Stadium, Foxboro, MA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

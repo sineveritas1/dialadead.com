@@ -19,10 +19,10 @@ The Grateful Dead played It Takes a Lot to Laugh, It Takes a Train to Cry on 7 n
 ## LONGEST VERSIONS ON TAPE
 
 - 7:39[June 10, 1973](https://dialadead.com/show/1973-06-10) — Robert F. Kennedy Stadium, Washington, DC
-- 6:56[March 16, 1992](https://dialadead.com/show/1992-03-16) — The Spectrum, Philadelphia, PA
-- 6:44[September 22, 1991](https://dialadead.com/show/1991-09-22) — Boston Garden, Boston, MA
-- 6:24[September 10, 1991](https://dialadead.com/show/1991-09-10) — Madison Square Garden, New York, NY
-- 6:07[June 24, 1991](https://dialadead.com/show/1991-06-24) — Sandstone Amphitheatre, Bonner Springs, KS
+- 5:06[September 22, 1991](https://dialadead.com/show/1991-09-22) — Boston Garden, Boston, MA
+- 4:31[August 18, 1991](https://dialadead.com/show/1991-08-18) — Shoreline Amphitheatre, Mountain View, CA
+- 4:27[June 24, 1991](https://dialadead.com/show/1991-06-24) — Sandstone Amphitheatre, Bonner Springs, KS
+- 4:24[March 16, 1992](https://dialadead.com/show/1992-03-16) — The Spectrum, Philadelphia, PA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

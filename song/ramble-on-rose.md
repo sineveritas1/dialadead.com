@@ -18,11 +18,11 @@ The Grateful Dead played Ramble On Rose on 316 nights that survive on tape, from
 
 ## LONGEST VERSIONS ON TAPE
 
-- 11:02[January 18, 1979](https://dialadead.com/show/1979-01-18) — Providence Civic Center, Providence, RI
-- 10:52[March 18, 1991](https://dialadead.com/show/1991-03-18) — Capital Centre, Landover, MD
-- 10:51[February 23, 1992](https://dialadead.com/show/1992-02-23) — Oakland-Alameda County Coliseum Arena, Oakland, CA
-- 10:41[December 27, 1987](https://dialadead.com/show/1987-12-27) — Oakland-Alameda County Coliseum Arena, Oakland, CA
-- 10:36[March 26, 1995](https://dialadead.com/show/1995-03-26) — The Omni, Atlanta, GA
+- 10:10[December 9, 1994](https://dialadead.com/show/1994-12-09) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 9:49[April 27, 1977](https://dialadead.com/show/1977-04-27) — Capitol Theatre, Passaic, NJ
+- 9:17[June 21, 1989](https://dialadead.com/show/1989-06-21) — Shoreline Amphitheatre, Mountain View, CA
+- 8:53[October 6, 1994](https://dialadead.com/show/1994-10-06) — The Spectrum, Philadelphia, PA
+- 8:52[April 7, 1972](https://dialadead.com/show/1972-04-07) — Wembley Empire Pool, London, England
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

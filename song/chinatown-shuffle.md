@@ -18,11 +18,11 @@ The Grateful Dead played Chinatown Shuffle on 28 nights that survive on tape, fr
 
 ## LONGEST VERSIONS ON TAPE
 
-- 4:37[March 28, 1972](https://dialadead.com/show/1972-03-28) — Academy of Music, New York, NY
-- 4:25[March 22, 1972](https://dialadead.com/show/1972-03-22) — Academy of Music, New York, NY
-- 4:21[April 16, 1972](https://dialadead.com/show/1972-04-16) — Stakladen, Aarhus University, Aarhus, Denmark
-- 3:57[March 23, 1972](https://dialadead.com/show/1972-03-23) — Academy of Music, New York, NY
-- 3:53[March 26, 1972](https://dialadead.com/show/1972-03-26) — Academy of Music, New York, NY
+- 2:52[May 11, 1972](https://dialadead.com/show/1972-05-11) — De Doelen, Rotterdam, Netherlands
+- 2:49[March 22, 1972](https://dialadead.com/show/1972-03-22) — Academy of Music, New York, NY
+- 2:49[May 10, 1972](https://dialadead.com/show/1972-05-10) — Concertgebouw, Amsterdam, Netherlands
+- 2:49[May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, Germany
+- 2:48[April 16, 1972](https://dialadead.com/show/1972-04-16) — Stakladen, Aarhus University, Aarhus, Denmark
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

@@ -28,9 +28,9 @@ Story from [“Man Smart (Woman Smarter)” on Wikipedia](https://en.wikipedia.o
 
 - 12:56[June 15, 1990](https://dialadead.com/show/1990-06-15) — Shoreline Amphitheatre, Mountain View, CA
 - 11:23*[April 22, 1983](https://dialadead.com/show/1983-04-22) — Veterans Memorial Coliseum, New Haven, CT
-- 10:44[September 27, 1994](https://dialadead.com/show/1994-09-27) — Boston Garden, Boston, MA
-- 10:29[April 3, 1985](https://dialadead.com/show/1985-04-03) — Providence Civic Center, Providence, RI
-- 10:25[October 14, 1989](https://dialadead.com/show/1989-10-14) — Meadowlands Arena, East Rutherford, NJ
+- 10:10[March 23, 1994](https://dialadead.com/show/1994-03-23) — Nassau Veterans Memorial Coliseum, Uniondale, NY
+- 10:09[October 14, 1989](https://dialadead.com/show/1989-10-14) — Meadowlands Arena, East Rutherford, NJ
+- 9:59[September 27, 1994](https://dialadead.com/show/1994-09-27) — Boston Garden, Boston, MA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

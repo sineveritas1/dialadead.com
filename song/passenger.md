@@ -50,11 +50,11 @@ Story from [“Passenger (Grateful Dead song)” on Wikipedia](https://en.wikipe
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:39[December 30, 1978](https://dialadead.com/show/1978-12-30) — Pauley Pavilion, UCLA, Los Angeles, CA
-- 7:35[May 11, 1979](https://dialadead.com/show/1979-05-11) — Billerica Forum, Billerica, MA
-- 7:35[October 31, 1979](https://dialadead.com/show/1979-10-31) — Nassau Veterans Memorial Coliseum, Uniondale, NY
-- 7:21[January 31, 1978](https://dialadead.com/show/1978-01-31) — Uptown Theatre, Chicago, IL
-- 7:15[October 28, 1977](https://dialadead.com/show/1977-10-28) — Soldiers and Sailors Memorial Hall, Kansas City, KS
+- 5:45[November 10, 1979](https://dialadead.com/show/1979-11-10) — Crisler Arena, University of Michigan, Ann Arbor, MI
+- 5:42[October 25, 1979](https://dialadead.com/show/1979-10-25) — Veterans Memorial Coliseum, New Haven, CT
+- 5:41[August 4, 1979](https://dialadead.com/show/1979-08-04) — Oakland Auditorium Arena, Oakland, CA
+- 5:40[January 12, 1979](https://dialadead.com/show/1979-01-12) — The Spectrum, Philadelphia, PA
+- 5:40[November 30, 1979](https://dialadead.com/show/1979-11-30) — Stanley Theatre, Pittsburgh, PA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

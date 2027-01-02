@@ -35,7 +35,7 @@ Story from [“I Want You (Bob Dylan song)” on Wikipedia](https://en.wikipedia
 ## LONGEST VERSIONS ON TAPE
 
 - 4:42[July 24, 1987](https://dialadead.com/show/1987-07-24) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
-- 4:26[July 4, 1987](https://dialadead.com/show/1987-07-04) — Sullivan Stadium, Foxboro, MA
+- 4:07[July 4, 1987](https://dialadead.com/show/1987-07-04) — Sullivan Stadium, Foxboro, MA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

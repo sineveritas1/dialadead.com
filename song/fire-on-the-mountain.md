@@ -49,10 +49,10 @@ Story from [“Fire on the Mountain (Grateful Dead song)” on Wikipedia](https:
 ## LONGEST VERSIONS ON TAPE
 
 - 22:42[June 19, 1994](https://dialadead.com/show/1994-06-19) — Autzen Stadium, U. of Oregon, Eugene, OR
-- 21:21[October 14, 1994](https://dialadead.com/show/1994-10-14) — Madison Square Garden, New York, NY
-- 20:50[November 1, 1979](https://dialadead.com/show/1979-11-01) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - 20:32[September 1, 1979](https://dialadead.com/show/1979-09-01) — Holleder Memorial Stadium, Rochester, NY
-- 20:18[March 30, 1994](https://dialadead.com/show/1994-03-30) — The Omni, Atlanta, GA
+- 20:20[October 14, 1994](https://dialadead.com/show/1994-10-14) — Madison Square Garden, New York, NY
+- 19:17[March 30, 1994](https://dialadead.com/show/1994-03-30) — The Omni, Atlanta, GA
+- 18:10[June 25, 1991](https://dialadead.com/show/1991-06-25) — Sandstone Amphitheatre, Bonner Springs, KS
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

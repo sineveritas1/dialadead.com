@@ -59,11 +59,11 @@ Story from [“Truckin'” on Wikipedia](https://en.wikipedia.org/wiki/Truckin')
 
 ## LONGEST VERSIONS ON TAPE
 
-- 18:33[September 20, 1974](https://dialadead.com/show/1974-09-20) — Palais Des Sports, Paris, France
 - 18:21[April 16, 1972](https://dialadead.com/show/1972-04-16) — Stakladen, Aarhus University, Aarhus, Denmark
 - 18:19[December 31, 1977](https://dialadead.com/show/1977-12-31) — Winterland Arena, San Francisco, CA
-- 18:03[October 29, 1973](https://dialadead.com/show/1973-10-29) — Kiel Auditorium, St. Louis, MO
+- 17:56[October 29, 1973](https://dialadead.com/show/1973-10-29) — Kiel Auditorium, St. Louis, MO
 - 17:52[July 31, 1974](https://dialadead.com/show/1974-07-31) — Dillon Stadium, Hartford, CT
+- 17:40[September 20, 1974](https://dialadead.com/show/1974-09-20) — Palais Des Sports, Paris, France
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

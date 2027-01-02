@@ -18,10 +18,10 @@ The Grateful Dead played Reuben and Cherise on 4 nights that survive on tape, fr
 
 ## LONGEST VERSIONS ON TAPE
 
-- 8:20[June 9, 1991](https://dialadead.com/show/1991-06-09) — Buckeye Lake Music Center, Hebron, OH
-- 8:16[April 7, 1991](https://dialadead.com/show/1991-04-07) — Orlando Arena, Orlando, FL
+- 7:59[April 7, 1991](https://dialadead.com/show/1991-04-07) — Orlando Arena, Orlando, FL
+- 7:58[June 9, 1991](https://dialadead.com/show/1991-06-09) — Buckeye Lake Music Center, Hebron, OH
 - 7:45[March 17, 1991](https://dialadead.com/show/1991-03-17) — Capital Centre, Landover, MD
-- 7:34[March 27, 1991](https://dialadead.com/show/1991-03-27) — Nassau Veterans Memorial Coliseum, Uniondale, NY
+- 7:32[March 27, 1991](https://dialadead.com/show/1991-03-27) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

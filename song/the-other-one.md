@@ -20,7 +20,7 @@ The Grateful Dead played The Other One on 548 nights that survive on tape, from 
 
 - 38:56[September 17, 1972](https://dialadead.com/show/1972-09-17) — Baltimore Civic Center, Baltimore, MD
 - 34:17[May 10, 1972](https://dialadead.com/show/1972-05-10) — Concertgebouw, Amsterdam, Netherlands
-- 34:15[September 9, 1972](https://dialadead.com/show/1972-09-09) — Hollywood Palladium, Hollywood, CA
+- 33:49[September 9, 1972](https://dialadead.com/show/1972-09-09) — Hollywood Palladium, Hollywood, CA
 - 31:04[May 7, 1972](https://dialadead.com/show/1972-05-07) — Bickershaw Festival, Wigan, England
 - 30:53[September 3, 1972](https://dialadead.com/show/1972-09-03) — Folsom Field, University of Colorado, Boulder, CO
 

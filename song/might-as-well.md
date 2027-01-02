@@ -19,10 +19,10 @@ The Grateful Dead played Might as Well on 111 nights that survive on tape, from 
 ## LONGEST VERSIONS ON TAPE
 
 - 9:50*[August 2, 1976](https://dialadead.com/show/1976-08-02) — Colt Park, Hartford, CT
-- 9:36[June 23, 1976](https://dialadead.com/show/1976-06-23) — Tower Theatre, Upper Darby, PA
-- 8:01[May 3, 1977](https://dialadead.com/show/1977-05-03) — The Palladium, New York, NY
-- 7:54[June 29, 1976](https://dialadead.com/show/1976-06-29) — Auditorium Theatre, Chicago, IL
-- 7:29[June 19, 1976](https://dialadead.com/show/1976-06-19) — Capitol Theatre, Passaic, NJ
+- 6:20[September 24, 1976](https://dialadead.com/show/1976-09-24) — William and Mary College Hall, Williamsburg, VA
+- 6:16[June 6, 1991](https://dialadead.com/show/1991-06-06) — Deer Creek Music Center, Noblesville, IN
+- 6:15[June 23, 1976](https://dialadead.com/show/1976-06-23) — Tower Theatre, Upper Darby, PA
+- 6:15[October 15, 1976](https://dialadead.com/show/1976-10-15) — Shrine Auditorium, Los Angeles, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

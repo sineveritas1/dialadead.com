@@ -20,7 +20,7 @@ The Grateful Dead played Corrina on 77 nights that survive on tape, from Februar
 
 - 20:23*[July 27, 1994](https://dialadead.com/show/1994-07-27) — Riverport Amphitheatre, Maryland Heights, MO
 - 15:37*[February 27, 1994](https://dialadead.com/show/1994-02-27) — Oakland-Alameda County Coliseum Arena, Oakland, CA
-- 15:33[May 28, 1995](https://dialadead.com/show/1995-05-28) — Portland Meadows, Portland, OR
+- 15:32[May 28, 1995](https://dialadead.com/show/1995-05-28) — Portland Meadows, Portland, OR
 - 15:23*[September 25, 1993](https://dialadead.com/show/1993-09-25) — Boston Garden, Boston, MA
 - 14:54[December 8, 1994](https://dialadead.com/show/1994-12-08) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 

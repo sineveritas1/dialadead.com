@@ -30,11 +30,11 @@ Story from [“I'm a King Bee” on Wikipedia](https://en.wikipedia.org/wiki/I'm
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:17[February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theatre, Port Chester, NY
 - 9:15[November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theatre, Port Chester, NY
-- 9:13[April 18, 1969](https://dialadead.com/show/1969-04-18) — Purdue University, Lafayette, IN
-- 9:13[July 4, 1969](https://dialadead.com/show/1969-07-04) — Kinetic Playground, Chicago, IL
-- 9:12[March 31, 1994](https://dialadead.com/show/1994-03-31) — The Omni, Atlanta, GA
+- 8:47[July 1, 1966](https://dialadead.com/show/1966-07-01) — Fillmore Auditorium, San Francisco, CA
+- 8:47[November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theatre, Port Chester, NY
+- 8:46[July 17, 1966](https://dialadead.com/show/1966-07-17) — Fillmore Auditorium, San Francisco, CA
+- 8:37[March 24, 1971](https://dialadead.com/show/1971-03-24) — Winterland Arena, San Francisco, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

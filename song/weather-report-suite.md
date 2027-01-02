@@ -43,10 +43,10 @@ Story from [“Weather Report Suite” on Wikipedia](https://en.wikipedia.org/wi
 ## LONGEST VERSIONS ON TAPE
 
 - 18:07[July 29, 1974](https://dialadead.com/show/1974-07-29) — Capital Centre, Landover, MD
-- 16:48[December 8, 1973](https://dialadead.com/show/1973-12-08) — Cameron Indoor Stadium, Duke U, Durham, NC
-- 16:43[June 26, 1974](https://dialadead.com/show/1974-06-26) — Providence Civic Center, Providence, RI
-- 16:40[October 23, 1973](https://dialadead.com/show/1973-10-23) — Metropolitan Sports Center, Bloomington, MN
-- 16:18[December 18, 1973](https://dialadead.com/show/1973-12-18) — Curtis Hixon Convention Hall, Tampa, FL
+- 16:19[December 8, 1973](https://dialadead.com/show/1973-12-08) — Cameron Indoor Stadium, Duke U, Durham, NC
+- 15:52[October 23, 1973](https://dialadead.com/show/1973-10-23) — Metropolitan Sports Center, Bloomington, MN
+- 15:38[June 26, 1974](https://dialadead.com/show/1974-06-26) — Providence Civic Center, Providence, RI
+- 15:29[March 23, 1974](https://dialadead.com/show/1974-03-23) — Cow Palace, Daly City, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

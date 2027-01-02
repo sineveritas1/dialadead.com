@@ -18,7 +18,6 @@ The Grateful Dead played Cardboard Cowboy on 4 nights that survive on tape, from
 
 ## LONGEST VERSIONS ON TAPE
 
-- 2:41[July 29, 1966](https://dialadead.com/show/1966-07-29) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
 - 2:39[July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
 - 2:29[July 16, 1966](https://dialadead.com/show/1966-07-16) — Fillmore Auditorium, San Francisco, CA
 

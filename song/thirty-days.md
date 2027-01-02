@@ -19,7 +19,7 @@ The Grateful Dead played Thirty Days on 2 nights that survive on tape, from Dece
 ## LONGEST VERSIONS ON TAPE
 
 - 1:22[November 4, 1977](https://dialadead.com/show/1977-11-04) — Cotterrell Gym, Colgate U, Hamilton, NY
-- 1:21[December 12, 1973](https://dialadead.com/show/1973-12-12) — The Omni, Atlanta, GA
+- 1:19[December 12, 1973](https://dialadead.com/show/1973-12-12) — The Omni, Atlanta, GA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

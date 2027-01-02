@@ -30,11 +30,11 @@ Story from [“Around and Around” on Wikipedia](https://en.wikipedia.org/wiki/
 
 ## LONGEST VERSIONS ON TAPE
 
-- 11:10[September 19, 1990](https://dialadead.com/show/1990-09-19) — Madison Square Garden, New York, NY
-- 11:06[December 16, 1978](https://dialadead.com/show/1978-12-16) — Nashville Municipal Auditorium, Nashville, TN
-- 10:55[December 30, 1978](https://dialadead.com/show/1978-12-30) — Pauley Pavilion, UCLA, Los Angeles, CA
-- 10:40[July 1, 1978](https://dialadead.com/show/1978-07-01) — Arrowhead Stadium, Kansas City, MO
-- 10:35[April 4, 1995](https://dialadead.com/show/1995-04-04) — Jefferson Civic Center Coliseum, Birmingham, AL
+- 10:12[December 16, 1978](https://dialadead.com/show/1978-12-16) — Nashville Municipal Auditorium, Nashville, TN
+- 10:05[June 12, 1976](https://dialadead.com/show/1976-06-12) — Boston Music Hall, Boston, MA
+- 9:54[January 25, 1993](https://dialadead.com/show/1993-01-25) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 9:43[April 4, 1995](https://dialadead.com/show/1995-04-04) — Jefferson Civic Center Coliseum, Birmingham, AL
+- 9:33[March 11, 1993](https://dialadead.com/show/1993-03-11) — Rosemont Horizon, Rosemont, IL
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

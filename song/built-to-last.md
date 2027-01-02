@@ -34,11 +34,11 @@ Story from [“Built to Last (Grateful Dead song)” on Wikipedia](https://en.wi
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:16[October 19, 1989](https://dialadead.com/show/1989-10-19) — The Spectrum, Philadelphia, PA
-- 6:35[August 18, 1989](https://dialadead.com/show/1989-08-18) — Greek Theatre, University of California, Berkeley, CA
-- 6:32[March 27, 1989](https://dialadead.com/show/1989-03-27) — The Omni, Atlanta, GA
-- 6:26[October 1, 1989](https://dialadead.com/show/1989-10-01) — Shoreline Amphitheatre, Mountain View, CA
-- 6:20[October 20, 1988](https://dialadead.com/show/1988-10-20) — The Summit, Houston, TX
+- 6:00[October 20, 1988](https://dialadead.com/show/1988-10-20) — The Summit, Houston, TX
+- 5:30[July 9, 1989](https://dialadead.com/show/1989-07-09) — Giants Stadium, East Rutherford, NJ
+- 5:06[March 26, 1990](https://dialadead.com/show/1990-03-26) — Knickerbocker Arena, Albany, NY
+- 4:57[April 29, 1989](https://dialadead.com/show/1989-04-29) — Irvine Meadows Amphitheatre, Irvine, CA
+- 4:56[April 11, 1989](https://dialadead.com/show/1989-04-11) — Rosemont Horizon, Rosemont, IL
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

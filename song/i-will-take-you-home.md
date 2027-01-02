@@ -21,8 +21,8 @@ The Grateful Dead played I Will Take You Home on 35 nights that survive on tape,
 - 5:44[June 17, 1990](https://dialadead.com/show/1990-06-17) — Shoreline Amphitheatre, Mountain View, CA
 - 5:27[May 6, 1989](https://dialadead.com/show/1989-05-06) — Frost Amphitheatre, Stanford University, Palo Alto, CA
 - 5:25[October 20, 1989](https://dialadead.com/show/1989-10-20) — The Spectrum, Philadelphia, PA
-- 5:23[October 23, 1989](https://dialadead.com/show/1989-10-23) — Charlotte Coliseum, Charlotte, NC
-- 4:47[October 18, 1988](https://dialadead.com/show/1988-10-18) — Keifer Lakefront Arena, New Orleans, LA
+- 5:22[October 23, 1989](https://dialadead.com/show/1989-10-23) — Charlotte Coliseum, Charlotte, NC
+- 4:44[October 18, 1988](https://dialadead.com/show/1988-10-18) — Keifer Lakefront Arena, New Orleans, LA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

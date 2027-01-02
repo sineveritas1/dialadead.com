@@ -34,8 +34,8 @@ Story from [“Throwing Stones” on Wikipedia](https://en.wikipedia.org/wiki/Th
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:54[May 13, 1983](https://dialadead.com/show/1983-05-13) — Greek Theatre, University of California, Berkeley, CA
 - 10:35[June 19, 1989](https://dialadead.com/show/1989-06-19) — Shoreline Amphitheatre, Mountain View, CA
+- 10:32[May 13, 1983](https://dialadead.com/show/1983-05-13) — Greek Theatre, University of California, Berkeley, CA
 - 10:31[June 25, 1983](https://dialadead.com/show/1983-06-25) — St. Paul Civic Center, St. Paul, MN
 - 10:27[May 25, 1993](https://dialadead.com/show/1993-05-25) — Cal Expo Amphitheatre, Sacramento, CA
 - 10:26[July 19, 1994](https://dialadead.com/show/1994-07-19) — Deer Creek Music Center, Noblesville, IN

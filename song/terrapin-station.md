@@ -21,8 +21,8 @@ The Grateful Dead played Terrapin Station on 303 nights that survive on tape, fr
 - 24:28*[June 23, 1993](https://dialadead.com/show/1993-06-23) — Deer Creek Music Center, Noblesville, IN
 - 23:19*[June 26, 1994](https://dialadead.com/show/1994-06-26) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - 22:49*[March 15, 1990](https://dialadead.com/show/1990-03-15) — Capital Centre, Landover, MD
-- 22:46*[December 6, 1989](https://dialadead.com/show/1989-12-06) — Oakland-Alameda County Coliseum Arena, Oakland, CA
-- 20:23*[February 21, 1991](https://dialadead.com/show/1991-02-21) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 22:27*[December 6, 1989](https://dialadead.com/show/1989-12-06) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 20:20*[February 21, 1991](https://dialadead.com/show/1991-02-21) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

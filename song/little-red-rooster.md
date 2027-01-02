@@ -18,11 +18,11 @@ The Grateful Dead played Little Red Rooster on 272 nights that survive on tape, 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 12:15[March 23, 1994](https://dialadead.com/show/1994-03-23) — Nassau Veterans Memorial Coliseum, Uniondale, NY
-- 12:12[September 16, 1990](https://dialadead.com/show/1990-09-16) — Madison Square Garden, New York, NY
 - 11:45[September 24, 1988](https://dialadead.com/show/1988-09-24) — Madison Square Garden, New York, NY
-- 11:42[September 13, 1983](https://dialadead.com/show/1983-09-13) — Manor Downs, Austin, TX
-- 11:38[June 20, 1983](https://dialadead.com/show/1983-06-20) — Merriweather Post Pavilion, Columbia, MD
+- 10:51[September 13, 1983](https://dialadead.com/show/1983-09-13) — Manor Downs, Austin, TX
+- 10:39[December 14, 1980](https://dialadead.com/show/1980-12-14) — Long Beach Arena, Long Beach, CA
+- 10:11[October 31, 1980](https://dialadead.com/show/1980-10-31) — Radio City Music Hall, New York, NY
+- 9:53[March 24, 1981](https://dialadead.com/show/1981-03-24) — Rainbow Theater, London, England
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

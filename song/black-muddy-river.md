@@ -44,10 +44,10 @@ Story from [“Black Muddy River” on Wikipedia](https://en.wikipedia.org/wiki/
 ## LONGEST VERSIONS ON TAPE
 
 - 8:20[April 2, 1987](https://dialadead.com/show/1987-04-02) — The Centrum, Worcester, MA
-- 8:00[July 29, 1988](https://dialadead.com/show/1988-07-29) — Laguna Seca Raceway, Monterey, CA
-- 7:54[May 10, 1987](https://dialadead.com/show/1987-05-10) — Laguna Seca Raceway, Monterey, CA
-- 7:32[August 18, 1987](https://dialadead.com/show/1987-08-18) — Compton Terrace Amphitheatre, Tempe, AZ
-- 7:22[August 26, 1988](https://dialadead.com/show/1988-08-26) — Tacoma Dome, Tacoma, WA
+- 7:53[May 10, 1987](https://dialadead.com/show/1987-05-10) — Laguna Seca Raceway, Monterey, CA
+- 7:09[August 26, 1988](https://dialadead.com/show/1988-08-26) — Tacoma Dome, Tacoma, WA
+- 6:49[June 17, 1988](https://dialadead.com/show/1988-06-17) — Metropolitan Sports Center, Bloomington, MN
+- 6:47[June 19, 1987](https://dialadead.com/show/1987-06-19) — Greek Theatre, University of California, Berkeley, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

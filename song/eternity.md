@@ -18,11 +18,11 @@ The Grateful Dead played Eternity on 43 nights that survive on tape, from Februa
 
 ## LONGEST VERSIONS ON TAPE
 
-- 12:05[December 16, 1994](https://dialadead.com/show/1994-12-16) — Los Angeles Sports Arena, Los Angeles, CA
+- 12:03[December 16, 1994](https://dialadead.com/show/1994-12-16) — Los Angeles Sports Arena, Los Angeles, CA
 - 11:53[March 21, 1994](https://dialadead.com/show/1994-03-21) — Richfield Coliseum, Richfield, OH
 - 11:06[March 25, 1994](https://dialadead.com/show/1994-03-25) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - 11:00[May 26, 1995](https://dialadead.com/show/1995-05-26) — Memorial Stadium, Seattle, WA
-- 10:44[July 24, 1994](https://dialadead.com/show/1994-07-24) — Soldier Field, Chicago, IL
+- 10:43[September 28, 1994](https://dialadead.com/show/1994-09-28) — Boston Garden, Boston, MA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

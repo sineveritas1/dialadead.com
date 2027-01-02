@@ -20,9 +20,9 @@ The Grateful Dead played Cryptical Envelopment on 100 nights that survive on tap
 
 - 11:58[February 14, 1969](https://dialadead.com/show/1969-02-14) — Electric Factory, Philadelphia, PA
 - 11:33[June 5, 1969](https://dialadead.com/show/1969-06-05) — Fillmore West, San Francisco, CA
-- 11:12[April 15, 1969](https://dialadead.com/show/1969-04-15) — The Music Box, Omaha, NE
-- 10:59[March 28, 1969](https://dialadead.com/show/1969-03-28) — Student Center, Modesto, CA
-- 10:32[March 2, 1969](https://dialadead.com/show/1969-03-02) — Fillmore West, San Francisco, CA
+- 11:11[April 15, 1969](https://dialadead.com/show/1969-04-15) — The Music Box, Omaha, NE
+- 10:21[April 6, 1969](https://dialadead.com/show/1969-04-06) — Avalon Ballroom, San Francisco, CA
+- 10:11[March 2, 1969](https://dialadead.com/show/1969-03-02) — Fillmore West, San Francisco, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

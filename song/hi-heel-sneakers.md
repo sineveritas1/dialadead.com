@@ -19,7 +19,7 @@ The Grateful Dead played Hi Heel Sneakers on 2 nights that survive on tape, from
 ## LONGEST VERSIONS ON TAPE
 
 - 7:13[August 3, 1969](https://dialadead.com/show/1969-08-03) — Family Dog at the Great Highway, San Francisco, CA
-- 4:32[November 19, 1966](https://dialadead.com/show/1966-11-19) — Fillmore Auditorium, San Francisco, CA
+- 4:28[November 19, 1966](https://dialadead.com/show/1966-11-19) — Fillmore Auditorium, San Francisco, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

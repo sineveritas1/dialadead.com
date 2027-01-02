@@ -18,7 +18,7 @@ The Grateful Dead played California Earthquake on 2 nights that survive on tape,
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:59[October 20, 1989](https://dialadead.com/show/1989-10-20) — The Spectrum, Philadelphia, PA
+- 5:52[October 20, 1989](https://dialadead.com/show/1989-10-20) — The Spectrum, Philadelphia, PA
 - 5:48[October 23, 1989](https://dialadead.com/show/1989-10-23) — Charlotte Coliseum, Charlotte, NC
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.

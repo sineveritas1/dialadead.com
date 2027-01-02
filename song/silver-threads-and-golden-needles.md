@@ -30,11 +30,11 @@ Story from [“Silver Threads and Golden Needles” on Wikipedia](https://en.wik
 
 ## LONGEST VERSIONS ON TAPE
 
-- 4:03[June 5, 1970](https://dialadead.com/show/1970-06-05) — Fillmore West, San Francisco, CA
-- 3:57[April 26, 1969](https://dialadead.com/show/1969-04-26) — Kinetic Playground, Chicago, IL
-- 3:54[June 28, 1969](https://dialadead.com/show/1969-06-28) — Veterans Auditorium, Santa Rosa, CA
 - 3:53[May 9, 1970](https://dialadead.com/show/1970-05-09) — Worcester Polytechnic Institute, Worcester, MA
 - 3:50[June 4, 1970](https://dialadead.com/show/1970-06-04) — Fillmore West, San Francisco, CA
+- 3:49[May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
+- 3:44[June 5, 1970](https://dialadead.com/show/1970-06-05) — Fillmore West, San Francisco, CA
+- 3:42[June 28, 1969](https://dialadead.com/show/1969-06-28) — Veterans Auditorium, Santa Rosa, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

@@ -36,11 +36,11 @@ Story from [“Bertha (song)” on Wikipedia](https://en.wikipedia.org/wiki/Bert
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:58[August 5, 1971](https://dialadead.com/show/1971-08-05) — Hollywood Palladium, Hollywood, CA
-- 9:32[May 5, 1977](https://dialadead.com/show/1977-05-05) — Veterans Memorial Coliseum, New Haven, CT
-- 9:28[April 6, 1971](https://dialadead.com/show/1971-04-06) — Manhattan Center, New York, NY
-- 9:22[October 19, 1994](https://dialadead.com/show/1994-10-19) — Madison Square Garden, New York, NY
-- 9:04[September 13, 1981](https://dialadead.com/show/1981-09-13) — Greek Theater, UC Berkeley, Berkeley, CA
+- 8:28[August 5, 1971](https://dialadead.com/show/1971-08-05) — Hollywood Palladium, Hollywood, CA
+- 8:27[October 19, 1994](https://dialadead.com/show/1994-10-19) — Madison Square Garden, New York, NY
+- 8:26[September 3, 1977](https://dialadead.com/show/1977-09-03) — Raceway Park, Englishtown, NJ
+- 8:13[September 13, 1983](https://dialadead.com/show/1983-09-13) — Manor Downs, Austin, TX
+- 8:06[September 28, 1994](https://dialadead.com/show/1994-09-28) — Boston Garden, Boston, MA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

@@ -33,8 +33,8 @@ Story from [“Good Morning, School Girl” on Wikipedia](https://en.wikipedia.o
 - 17:44[April 12, 1970](https://dialadead.com/show/1970-04-12) — Fillmore West, San Francisco, CA
 - 15:26[February 3, 1968](https://dialadead.com/show/1968-02-03) — The Crystal Ballroom, Portland, OR
 - 15:22[February 2, 1968](https://dialadead.com/show/1968-02-02) — The Crystal Ballroom, Portland, OR
-- 14:55[August 21, 1968](https://dialadead.com/show/1968-08-21) — Fillmore West, San Francisco, CA
-- 13:49[January 17, 1968](https://dialadead.com/show/1968-01-17) — Carousel Ballroom, San Francisco, CA
+- 14:54[August 21, 1968](https://dialadead.com/show/1968-08-21) — Fillmore West, San Francisco, CA
+- 13:45[January 17, 1968](https://dialadead.com/show/1968-01-17) — Carousel Ballroom, San Francisco, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

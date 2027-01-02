@@ -100,10 +100,10 @@ Story from [“Althea (song)” on Wikipedia](https://en.wikipedia.org/wiki/Alth
 ## LONGEST VERSIONS ON TAPE
 
 - 12:13[November 5, 1979](https://dialadead.com/show/1979-11-05) — The Spectrum, Philadelphia, PA
-- 12:00[December 1, 1979](https://dialadead.com/show/1979-12-01) — Stanley Theatre, Pittsburgh, PA
-- 11:36[December 12, 1994](https://dialadead.com/show/1994-12-12) — Oakland-Alameda County Coliseum Arena, Oakland, CA
-- 11:26[December 11, 1979](https://dialadead.com/show/1979-12-11) — Soldiers and Sailors Memorial Hall, Kansas City, KS
-- 11:23[December 3, 1979](https://dialadead.com/show/1979-12-03) — Uptown Theatre, Chicago, IL
+- 11:41[December 1, 1979](https://dialadead.com/show/1979-12-01) — Stanley Theatre, Pittsburgh, PA
+- 11:20[December 3, 1979](https://dialadead.com/show/1979-12-03) — Uptown Theatre, Chicago, IL
+- 11:14[December 11, 1979](https://dialadead.com/show/1979-12-11) — Soldiers and Sailors Memorial Hall, Kansas City, KS
+- 11:05[December 5, 1979](https://dialadead.com/show/1979-12-05) — Uptown Theatre, Chicago, IL
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

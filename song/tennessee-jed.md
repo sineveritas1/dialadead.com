@@ -18,11 +18,11 @@ The Grateful Dead played Tennessee Jed on 429 nights that survive on tape, from 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 13:10[May 1, 1977](https://dialadead.com/show/1977-05-01) — The Palladium, New York, NY
-- 12:51[October 28, 1977](https://dialadead.com/show/1977-10-28) — Soldiers and Sailors Memorial Hall, Kansas City, KS
-- 12:42[November 2, 1979](https://dialadead.com/show/1979-11-02) — Nassau Veterans Memorial Coliseum, Uniondale, NY
-- 12:13[May 28, 1977](https://dialadead.com/show/1977-05-28) — Hartford Civic Center, Hartford, CT
-- 11:51[May 5, 1977](https://dialadead.com/show/1977-05-05) — Veterans Memorial Coliseum, New Haven, CT
+- 11:30[December 30, 1978](https://dialadead.com/show/1978-12-30) — Pauley Pavilion, UCLA, Los Angeles, CA
+- 10:43[October 23, 1972](https://dialadead.com/show/1972-10-23) — Milwaukee Performing Arts Center, Milwaukee, WI
+- 10:29[April 29, 1977](https://dialadead.com/show/1977-04-29) — The Palladium, New York, NY
+- 10:02[April 28, 1980](https://dialadead.com/show/1980-04-28) — Boutwell Auditorium, Birmingham, AL
+- 10:00[September 16, 1990](https://dialadead.com/show/1990-09-16) — Madison Square Garden, New York, NY
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

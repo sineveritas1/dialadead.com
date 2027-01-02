@@ -41,9 +41,9 @@ Story from [“Estimated Prophet” on Wikipedia](https://en.wikipedia.org/wiki/
 ## LONGEST VERSIONS ON TAPE
 
 - 19:19*[July 26, 1994](https://dialadead.com/show/1994-07-26) — Riverport Amphitheatre, Maryland Heights, MO
-- 18:47*[December 26, 1979](https://dialadead.com/show/1979-12-26) — Oakland Auditorium Arena, Oakland, CA
-- 18:09[December 16, 1994](https://dialadead.com/show/1994-12-16) — Los Angeles Sports Arena, Los Angeles, CA
-- 17:58*[August 8, 1982](https://dialadead.com/show/1982-08-08) — Alpine Valley Music Theatre, East Troy, WI
+- 18:39*[December 26, 1979](https://dialadead.com/show/1979-12-26) — Oakland Auditorium Arena, Oakland, CA
+- 17:50[December 16, 1994](https://dialadead.com/show/1994-12-16) — Los Angeles Sports Arena, Los Angeles, CA
+- 17:43*[August 8, 1982](https://dialadead.com/show/1982-08-08) — Alpine Valley Music Theatre, East Troy, WI
 - 17:17*[August 1, 1994](https://dialadead.com/show/1994-08-01) — The Palace, Auburn Hills, MI
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.

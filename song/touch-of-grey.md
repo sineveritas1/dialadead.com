@@ -63,11 +63,11 @@ Story from [“Touch of Grey” on Wikipedia](https://en.wikipedia.org/wiki/Touc
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:14[March 18, 1991](https://dialadead.com/show/1991-03-18) — Capital Centre, Landover, MD
 - 9:04[August 16, 1987](https://dialadead.com/show/1987-08-16) — Town Park, Telluride, CO
-- 8:55[November 1, 1990](https://dialadead.com/show/1990-11-01) — Wembley Arena, London, England
-- 8:53[June 16, 1990](https://dialadead.com/show/1990-06-16) — Shoreline Amphitheatre, Mountain View, CA
-- 8:36[June 13, 1993](https://dialadead.com/show/1993-06-13) — Rich Stadium, Orchard Park, NY
+- 8:12[March 30, 1995](https://dialadead.com/show/1995-03-30) — The Omni, Atlanta, GA
+- 8:10[June 29, 1992](https://dialadead.com/show/1992-06-29) — Deer Creek Music Center, Noblesville, IN
+- 8:06[May 24, 1995](https://dialadead.com/show/1995-05-24) — Memorial Stadium, Seattle, WA
+- 7:54[October 28, 1985](https://dialadead.com/show/1985-10-28) — Fox Theatre, Atlanta, GA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

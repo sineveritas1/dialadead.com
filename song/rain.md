@@ -30,11 +30,11 @@ Story from [“Rain (Beatles song)” on Wikipedia](https://en.wikipedia.org/wik
 
 ## LONGEST VERSIONS ON TAPE
 
-- 6:06[March 28, 1994](https://dialadead.com/show/1994-03-28) — Nassau Veterans Memorial Coliseum, Uniondale, NY
-- 5:53[December 2, 1992](https://dialadead.com/show/1992-12-02) — McNichols Sports Arena, Denver, CO
-- 5:46[August 26, 1993](https://dialadead.com/show/1993-08-26) — Shoreline Amphitheatre, Mountain View, CA
-- 5:40[October 9, 1994](https://dialadead.com/show/1994-10-09) — USAir Arena, Landover, MD
-- 5:34[June 17, 1994](https://dialadead.com/show/1994-06-17) — Autzen Stadium, U. of Oregon, Eugene, OR
+- 5:15[June 17, 1994](https://dialadead.com/show/1994-06-17) — Autzen Stadium, U. of Oregon, Eugene, OR
+- 5:14[March 28, 1994](https://dialadead.com/show/1994-03-28) — Nassau Veterans Memorial Coliseum, Uniondale, NY
+- 5:13[July 29, 1994](https://dialadead.com/show/1994-07-29) — Buckeye Lake Music Center, Hebron, OH
+- 5:13[June 30, 1995](https://dialadead.com/show/1995-06-30) — Three Rivers Stadium, Pittsburgh, PA
+- 5:12[March 17, 1994](https://dialadead.com/show/1994-03-17) — Rosemont Horizon, Rosemont, IL
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

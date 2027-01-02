@@ -36,11 +36,11 @@ Story from [“Cumberland Blues” on Wikipedia](https://en.wikipedia.org/wiki/C
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:51[October 12, 1983](https://dialadead.com/show/1983-10-12) — Madison Square Garden, New York, NY
-- 9:22[June 27, 1984](https://dialadead.com/show/1984-06-27) — Merriweather Post Pavilion, Columbia, MD
-- 9:04[June 18, 1989](https://dialadead.com/show/1989-06-18) — Shoreline Amphitheatre, Mountain View, CA
-- 8:56[November 3, 1984](https://dialadead.com/show/1984-11-03) — Berkeley Community Theatre, Berkeley, CA
-- 8:33[February 1, 1970](https://dialadead.com/show/1970-02-01) — The Warehouse, New Orleans, LA
+- 9:38[October 12, 1983](https://dialadead.com/show/1983-10-12) — Madison Square Garden, New York, NY
+- 8:03[October 5, 1994](https://dialadead.com/show/1994-10-05) — The Spectrum, Philadelphia, PA
+- 7:41[December 28, 1969](https://dialadead.com/show/1969-12-28) — International Speedway, Hollywood, FL
+- 7:30[April 6, 1994](https://dialadead.com/show/1994-04-06) — Miami Arena, Miami, FL
+- 7:12[October 21, 1983](https://dialadead.com/show/1983-10-21) — The Centrum, Worcester, MA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

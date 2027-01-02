@@ -19,10 +19,10 @@ The Grateful Dead played Till the Morning Comes on 6 nights that survive on tape
 ## LONGEST VERSIONS ON TAPE
 
 - 4:15[October 11, 1970](https://dialadead.com/show/1970-10-11) — Marion Shea Auditorium, Paterson State College, Wayne, NJ
-- 4:01[October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, SUNY Stony Brook, Stony Brook, NY
-- 3:54[October 4, 1970](https://dialadead.com/show/1970-10-04) — Winterland Arena, San Francisco, CA
 - 3:43[September 18, 1970](https://dialadead.com/show/1970-09-18) — Fillmore East, New York, NY
-- 3:30[December 26, 1970](https://dialadead.com/show/1970-12-26) — Legion Stadium, El Monte, CA
+- 3:32[October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, SUNY Stony Brook, Stony Brook, NY
+- 3:17[December 26, 1970](https://dialadead.com/show/1970-12-26) — Legion Stadium, El Monte, CA
+- 3:14[October 4, 1970](https://dialadead.com/show/1970-10-04) — Winterland Arena, San Francisco, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

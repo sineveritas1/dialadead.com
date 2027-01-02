@@ -30,11 +30,11 @@ Story from [“Johnny B. Goode” on Wikipedia](https://en.wikipedia.org/wiki/Jo
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:20[December 31, 1990](https://dialadead.com/show/1990-12-31) — Oakland-Alameda County Coliseum Arena, Oakland, CA
-- 7:15[September 18, 1974](https://dialadead.com/show/1974-09-18) — Parc des Expositions, Dijon, France
-- 6:54[April 6, 1971](https://dialadead.com/show/1971-04-06) — Manhattan Center, New York, NY
-- 6:48[October 13, 1994](https://dialadead.com/show/1994-10-13) — Madison Square Garden, New York, NY
-- 6:35[February 19, 1982](https://dialadead.com/show/1982-02-19) — Golden Hall, San Diego Community Concourse, San Diego, CA
+- 6:57[December 31, 1990](https://dialadead.com/show/1990-12-31) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 5:49[June 23, 1976](https://dialadead.com/show/1976-06-23) — Tower Theatre, Upper Darby, PA
+- 5:49[August 14, 1981](https://dialadead.com/show/1981-08-14) — Seattle Center Coliseum, Seattle, WA
+- 5:32[July 31, 1971](https://dialadead.com/show/1971-07-31) — Yale Bowl, Yale University, New Haven, CT
+- 5:08[March 16, 1992](https://dialadead.com/show/1992-03-16) — The Spectrum, Philadelphia, PA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

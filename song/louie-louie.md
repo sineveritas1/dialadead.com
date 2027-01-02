@@ -37,8 +37,8 @@ Story from [“Louie Louie” on Wikipedia](https://en.wikipedia.org/wiki/Louie_
 - 7:55[September 20, 1988](https://dialadead.com/show/1988-09-20) — Madison Square Garden, New York, NY
 - 5:04[April 22, 1988](https://dialadead.com/show/1988-04-22) — Irvine Meadows Amphitheatre, Irvine, CA
 - 4:55[May 1, 1988](https://dialadead.com/show/1988-05-01) — Frost Amphitheatre, Stanford University, Palo Alto, CA
-- 4:54[April 9, 1989](https://dialadead.com/show/1989-04-09) — Freedom Hall, Louisville, KY
-- 4:09[April 15, 1988](https://dialadead.com/show/1988-04-15) — Rosemont Horizon, Rosemont, IL
+- 4:42[April 9, 1989](https://dialadead.com/show/1989-04-09) — Freedom Hall, Louisville, KY
+- 4:04[April 15, 1988](https://dialadead.com/show/1988-04-15) — Rosemont Horizon, Rosemont, IL
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

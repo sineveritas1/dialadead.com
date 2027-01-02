@@ -31,10 +31,10 @@ Story from [“St. Stephen (song)” on Wikipedia](https://en.wikipedia.org/wiki
 ## LONGEST VERSIONS ON TAPE
 
 - 12:02[June 9, 1976](https://dialadead.com/show/1976-06-09) — Boston Music Hall, Boston, MA
-- 11:41[May 5, 1977](https://dialadead.com/show/1977-05-05) — Veterans Memorial Coliseum, New Haven, CT
+- 11:36[May 5, 1977](https://dialadead.com/show/1977-05-05) — Veterans Memorial Coliseum, New Haven, CT
 - 10:57[June 23, 1976](https://dialadead.com/show/1976-06-23) — Tower Theatre, Upper Darby, PA
 - 10:44[June 15, 1976](https://dialadead.com/show/1976-06-15) — Beacon Theatre, New York, NY
-- 9:57[June 13, 1969](https://dialadead.com/show/1969-06-13) — Selland Arena, Fresno, CA
+- 9:53[July 13, 1976](https://dialadead.com/show/1976-07-13) — Orpheum Theatre, San Francisco, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

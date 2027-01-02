@@ -22,7 +22,7 @@ The Grateful Dead played How Long Blues on 5 nights that survive on tape, from J
 - 4:07[August 19, 1970](https://dialadead.com/show/1970-08-19) — Fillmore West, San Francisco, CA
 - 3:57[July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York, NY
 - 3:29[November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theatre, Port Chester, NY
-- 3:23[July 14, 1970](https://dialadead.com/show/1970-07-14) — Euphoria Ballroom, San Rafael, CA
+- 3:14[July 14, 1970](https://dialadead.com/show/1970-07-14) — Euphoria Ballroom, San Rafael, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

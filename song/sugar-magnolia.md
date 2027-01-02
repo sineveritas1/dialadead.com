@@ -57,11 +57,11 @@ Story from [“Sugar Magnolia” on Wikipedia](https://en.wikipedia.org/wiki/Sug
 
 ## LONGEST VERSIONS ON TAPE
 
-- 13:48[June 18, 1976](https://dialadead.com/show/1976-06-18) — Capitol Theatre, Passaic, NJ
-- 13:43[April 22, 1988](https://dialadead.com/show/1988-04-22) — Irvine Meadows Amphitheatre, Irvine, CA
-- 13:08[April 22, 1978](https://dialadead.com/show/1978-04-22) — Nashville Municipal Auditorium, Nashville, TN
-- 13:06[January 8, 1978](https://dialadead.com/show/1978-01-08) — Golden Hall, San Diego Community Concourse, San Diego, CA
-- 12:54[December 11, 1992](https://dialadead.com/show/1992-12-11) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 13:01[June 18, 1976](https://dialadead.com/show/1976-06-18) — Capitol Theatre, Passaic, NJ
+- 11:49[December 31, 1977](https://dialadead.com/show/1977-12-31) — Winterland Arena, San Francisco, CA
+- 11:33[August 4, 1976](https://dialadead.com/show/1976-08-04) — Roosevelt Stadium, Jersey City, NJ
+- 11:22[June 20, 1983](https://dialadead.com/show/1983-06-20) — Merriweather Post Pavilion, Columbia, MD
+- 11:04[October 2, 1976](https://dialadead.com/show/1976-10-02) — Riverfront Arena, Cincinnati, OH
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

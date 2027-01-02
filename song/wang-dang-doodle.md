@@ -31,10 +31,10 @@ Story from [“Wang Dang Doodle” on Wikipedia](https://en.wikipedia.org/wiki/W
 ## LONGEST VERSIONS ON TAPE
 
 - 10:47[September 11, 1983](https://dialadead.com/show/1983-09-11) — Santa Fe Downs, Santa Fe, NM
-- 10:03[September 13, 1991](https://dialadead.com/show/1991-09-13) — Madison Square Garden, New York, NY
-- 9:33[June 6, 1991](https://dialadead.com/show/1991-06-06) — Deer Creek Music Center, Noblesville, IN
 - 9:21[July 29, 1994](https://dialadead.com/show/1994-07-29) — Buckeye Lake Music Center, Hebron, OH
-- 9:11[December 30, 1991](https://dialadead.com/show/1991-12-30) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 8:53[February 22, 1992](https://dialadead.com/show/1992-02-22) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 8:30[September 13, 1991](https://dialadead.com/show/1991-09-13) — Madison Square Garden, New York, NY
+- 8:02[March 17, 1995](https://dialadead.com/show/1995-03-17) — The Spectrum, Philadelphia, PA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

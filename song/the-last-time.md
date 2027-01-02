@@ -19,10 +19,10 @@ The Grateful Dead played The Last Time on 70 nights that survive on tape, from F
 ## LONGEST VERSIONS ON TAPE
 
 - 11:26[December 8, 1993](https://dialadead.com/show/1993-12-08) — Los Angeles Sports Arena, Los Angeles, CA
-- 9:49[July 16, 1994](https://dialadead.com/show/1994-07-16) — Robert F. Kennedy Stadium, Washington, DC
-- 9:08[February 25, 1990](https://dialadead.com/show/1990-02-25) — Oakland-Alameda County Coliseum Arena, Oakland, CA
-- 7:31[June 25, 1994](https://dialadead.com/show/1994-06-25) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
-- 7:26[September 17, 1991](https://dialadead.com/show/1991-09-17) — Madison Square Garden, New York, NY
+- 7:22[June 25, 1994](https://dialadead.com/show/1994-06-25) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
+- 7:22[July 16, 1994](https://dialadead.com/show/1994-07-16) — Robert F. Kennedy Stadium, Washington, DC
+- 7:18[September 17, 1991](https://dialadead.com/show/1991-09-17) — Madison Square Garden, New York, NY
+- 7:05[December 30, 1991](https://dialadead.com/show/1991-12-30) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

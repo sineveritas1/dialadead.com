@@ -30,11 +30,11 @@ Story from [“Me and Bobby McGee” on Wikipedia](https://en.wikipedia.org/wiki
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:42[June 8, 1974](https://dialadead.com/show/1974-06-08) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
-- 8:55[April 28, 1971](https://dialadead.com/show/1971-04-28) — Fillmore East, New York, NY
-- 8:21[April 6, 1971](https://dialadead.com/show/1971-04-06) — Manhattan Center, New York, NY
-- 8:19[February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theatre, Port Chester, NY
-- 8:13[February 23, 1971](https://dialadead.com/show/1971-02-23) — Capitol Theatre, Port Chester, NY
+- 7:05[July 31, 1973](https://dialadead.com/show/1973-07-31) — Roosevelt Stadium, Jersey City, NJ
+- 6:55[August 14, 1971](https://dialadead.com/show/1971-08-14) — Berkeley Community Theatre, Berkeley, CA
+- 6:49[June 28, 1974](https://dialadead.com/show/1974-06-28) — Boston Garden, Boston, MA
+- 6:23[November 11, 1971](https://dialadead.com/show/1971-11-11) — Atlanta Municipal Auditorium, Atlanta, GA
+- 6:22[April 6, 1971](https://dialadead.com/show/1971-04-06) — Manhattan Center, New York, NY
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

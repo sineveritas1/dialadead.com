@@ -19,10 +19,10 @@ The Grateful Dead played Big Railroad Blues on 175 nights that survive on tape, 
 ## LONGEST VERSIONS ON TAPE
 
 - 8:13[June 8, 1994](https://dialadead.com/show/1994-06-08) — Cal Expo Amphitheatre, Sacramento, CA
-- 8:04[September 12, 1991](https://dialadead.com/show/1991-09-12) — Madison Square Garden, New York, NY
-- 8:00[April 19, 1984](https://dialadead.com/show/1984-04-19) — Philadelphia Civic Center, Philadelphia, PA
-- 7:43[October 21, 1983](https://dialadead.com/show/1983-10-21) — The Centrum, Worcester, MA
-- 7:39[October 15, 1983](https://dialadead.com/show/1983-10-15) — Hartford Civic Center, Hartford, CT
+- 7:41[October 21, 1983](https://dialadead.com/show/1983-10-21) — The Centrum, Worcester, MA
+- 7:32[October 15, 1983](https://dialadead.com/show/1983-10-15) — Hartford Civic Center, Hartford, CT
+- 7:10[October 9, 1983](https://dialadead.com/show/1983-10-09) — Greensboro Coliseum, Greensboro, NC
+- 7:09[September 2, 1983](https://dialadead.com/show/1983-09-02) — Boise Pavilion Boise State University, Boise, ID
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

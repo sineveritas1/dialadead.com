@@ -40,11 +40,11 @@ Story from [“Dire Wolf (song)” on Wikipedia](https://en.wikipedia.org/wiki/D
 
 ## LONGEST VERSIONS ON TAPE
 
-- 8:13[November 1, 1969](https://dialadead.com/show/1969-11-01) — Family Dog at the Great Highway, San Francisco, CA
-- 7:33[January 14, 1978](https://dialadead.com/show/1978-01-14) — Bakersfield Memorial Auditorium, Bakersfield, CA
-- 7:15[October 26, 1969](https://dialadead.com/show/1969-10-26) — Winterland Arena, San Francisco, CA
-- 6:36[May 13, 1978](https://dialadead.com/show/1978-05-13) — The Spectrum, Philadelphia, PA
-- 6:33[May 7, 1978](https://dialadead.com/show/1978-05-07) — Field House, Rensselaer Polytechnic Institute, Troy, NY
+- 7:35[November 1, 1969](https://dialadead.com/show/1969-11-01) — Family Dog at the Great Highway, San Francisco, CA
+- 5:56[February 1, 1970](https://dialadead.com/show/1970-02-01) — The Warehouse, New Orleans, LA
+- 5:32[June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theatre, Port Chester, NY
+- 5:31[September 27, 1969](https://dialadead.com/show/1969-09-27) — Fillmore East, New York, NY
+- 5:20[May 3, 1970](https://dialadead.com/show/1970-05-03) — Field House, Wesleyan University, Middletown, CT
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

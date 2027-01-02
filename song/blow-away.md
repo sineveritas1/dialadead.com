@@ -19,10 +19,10 @@ The Grateful Dead played Blow Away on 24 nights that survive on tape, from June 
 ## LONGEST VERSIONS ON TAPE
 
 - 12:26[July 7, 1989](https://dialadead.com/show/1989-07-07) — John F. Kennedy Stadium, Philadelphia, PA
-- 12:14[March 16, 1990](https://dialadead.com/show/1990-03-16) — Capital Centre, Landover, MD
-- 11:51[December 8, 1989](https://dialadead.com/show/1989-12-08) — Great Western LA Forum, Inglewood, CA
-- 11:40[September 29, 1989](https://dialadead.com/show/1989-09-29) — Shoreline Amphitheatre, Mountain View, CA
-- 11:34[March 26, 1990](https://dialadead.com/show/1990-03-26) — Knickerbocker Arena, Albany, NY
+- 11:53[March 16, 1990](https://dialadead.com/show/1990-03-16) — Capital Centre, Landover, MD
+- 11:50[December 8, 1989](https://dialadead.com/show/1989-12-08) — Great Western LA Forum, Inglewood, CA
+- 11:29[March 26, 1990](https://dialadead.com/show/1990-03-26) — Knickerbocker Arena, Albany, NY
+- 10:32[October 22, 1989](https://dialadead.com/show/1989-10-22) — Charlotte Coliseum, Charlotte, NC
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

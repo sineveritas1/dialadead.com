@@ -31,10 +31,10 @@ Story from [“Dear Mr. Fantasy” on Wikipedia](https://en.wikipedia.org/wiki/D
 ## LONGEST VERSIONS ON TAPE
 
 - 9:36[July 6, 1984](https://dialadead.com/show/1984-07-06) — Alpine Valley Music Theatre, East Troy, WI
-- 8:34[August 3, 1994](https://dialadead.com/show/1994-08-03) — Giants Stadium, East Rutherford, NJ
+- 8:24[August 3, 1994](https://dialadead.com/show/1994-08-03) — Giants Stadium, East Rutherford, NJ
 - 8:21[December 31, 1989](https://dialadead.com/show/1989-12-31) — Oakland-Alameda County Coliseum Arena, Oakland, CA
-- 7:35[October 11, 1984](https://dialadead.com/show/1984-10-11) — Augusta Civic Center, Augusta, ME
-- 7:31[October 19, 1989](https://dialadead.com/show/1989-10-19) — The Spectrum, Philadelphia, PA
+- 7:30[October 19, 1989](https://dialadead.com/show/1989-10-19) — The Spectrum, Philadelphia, PA
+- 7:13[October 11, 1984](https://dialadead.com/show/1984-10-11) — Augusta Civic Center, Augusta, ME
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

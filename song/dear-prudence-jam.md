@@ -19,7 +19,7 @@ The Grateful Dead played Dear Prudence Jam on 2 nights that survive on tape, fro
 ## LONGEST VERSIONS ON TAPE
 
 - 3:39[December 30, 1991](https://dialadead.com/show/1991-12-30) — Oakland-Alameda County Coliseum Arena, Oakland, CA
-- 2:28[June 8, 1992](https://dialadead.com/show/1992-06-08) — Richfield Coliseum, Richfield, OH
+- 2:15[June 8, 1992](https://dialadead.com/show/1992-06-08) — Richfield Coliseum, Richfield, OH
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

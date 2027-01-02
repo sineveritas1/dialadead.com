@@ -19,10 +19,10 @@ The Grateful Dead played Playing in the Band Reprise on 53 nights that survive o
 ## LONGEST VERSIONS ON TAPE
 
 - 10:55[August 2, 1976](https://dialadead.com/show/1976-08-02) — Colt Park, Hartford, CT
-- 10:22[September 9, 1991](https://dialadead.com/show/1991-09-09) — Madison Square Garden, New York, NY
+- 10:18[September 9, 1991](https://dialadead.com/show/1991-09-09) — Madison Square Garden, New York, NY
 - 9:02[January 25, 1993](https://dialadead.com/show/1993-01-25) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - 8:36[March 21, 1986](https://dialadead.com/show/1986-03-21) — Hampton Coliseum, Hampton, VA
-- 8:28[March 12, 1992](https://dialadead.com/show/1992-03-12) — Nassau Veterans Memorial Coliseum, Uniondale, NY
+- 8:18[March 12, 1992](https://dialadead.com/show/1992-03-12) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

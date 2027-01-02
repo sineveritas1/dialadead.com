@@ -18,11 +18,11 @@ The Grateful Dead played Stealin' on 11 nights that survive on tape, from Februa
 
 ## LONGEST VERSIONS ON TAPE
 
-- 3:38[July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
-- 3:11[July 1, 1966](https://dialadead.com/show/1966-07-01) — Fillmore Auditorium, San Francisco, CA
+- 3:09[July 1, 1966](https://dialadead.com/show/1966-07-01) — Fillmore Auditorium, San Francisco, CA
 - 3:08[July 17, 1966](https://dialadead.com/show/1966-07-17) — Fillmore Auditorium, San Francisco, CA
+- 3:05[July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
 - 3:03[February 25, 1966](https://dialadead.com/show/1966-02-25) — Empire Studios, Sunset Acid Test, Los Angeles, CA
-- 3:03[July 29, 1966](https://dialadead.com/show/1966-07-29) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
+- 3:02[July 29, 1966](https://dialadead.com/show/1966-07-29) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

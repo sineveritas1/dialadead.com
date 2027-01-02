@@ -52,11 +52,11 @@ Story from [“Dupree's Diamond Blues” on Wikipedia](https://en.wikipedia.org/
 
 ## LONGEST VERSIONS ON TAPE
 
-- 8:37[August 31, 1985](https://dialadead.com/show/1985-08-31) — Manor Downs, Austin, TX
-- 8:16[November 7, 1987](https://dialadead.com/show/1987-11-07) — Henry J. Kaiser Convention Center, Oakland, CA
-- 7:54[April 6, 1985](https://dialadead.com/show/1985-04-06) — The Spectrum, Philadelphia, PA
-- 7:50[December 28, 1984](https://dialadead.com/show/1984-12-28) — San Francisco Civic Auditorium, San Francisco, CA
-- 7:49[June 15, 1985](https://dialadead.com/show/1985-06-15) — Greek Theatre, University of California, Berkeley, CA
+- 7:33[April 6, 1985](https://dialadead.com/show/1985-04-06) — The Spectrum, Philadelphia, PA
+- 7:22[April 23, 1984](https://dialadead.com/show/1984-04-23) — Veterans Memorial Coliseum, New Haven, CT
+- 7:19[June 30, 1984](https://dialadead.com/show/1984-06-30) — Indianapolis Sports and Music Center, Indianapolis, IN
+- 7:17[February 19, 1985](https://dialadead.com/show/1985-02-19) — Henry J. Kaiser Convention Center, Oakland, CA
+- 7:15[July 1, 1985](https://dialadead.com/show/1985-07-01) — Merriweather Post Pavilion, Columbia, MD
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

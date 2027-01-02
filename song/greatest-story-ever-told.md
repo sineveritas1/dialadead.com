@@ -18,11 +18,11 @@ The Grateful Dead played Greatest Story Ever Told on 277 nights that survive on 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:46[November 30, 1979](https://dialadead.com/show/1979-11-30) — Stanley Theatre, Pittsburgh, PA
-- 7:38[October 2, 1972](https://dialadead.com/show/1972-10-02) — Springfield Civic Center Arena, Springfield, MA
-- 7:32[April 26, 1972](https://dialadead.com/show/1972-04-26) — Jahrhunderthalle, Frankfurt, Germany
-- 7:31[October 30, 1972](https://dialadead.com/show/1972-10-30) — Ford Auditorium, Detroit, MI
-- 7:13[December 5, 1979](https://dialadead.com/show/1979-12-05) — Uptown Theatre, Chicago, IL
+- 7:25[April 26, 1972](https://dialadead.com/show/1972-04-26) — Jahrhunderthalle, Frankfurt, Germany
+- 6:15[November 30, 1979](https://dialadead.com/show/1979-11-30) — Stanley Theatre, Pittsburgh, PA
+- 5:54[May 7, 1972](https://dialadead.com/show/1972-05-07) — Bickershaw Festival, Wigan, England
+- 5:50[June 30, 1974](https://dialadead.com/show/1974-06-30) — Springfield Civic Center Arena, Springfield, MA
+- 5:50[July 31, 1974](https://dialadead.com/show/1974-07-31) — Dillon Stadium, Hartford, CT
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

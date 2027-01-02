@@ -40,9 +40,9 @@ Story from [“Wharf Rat (song)” on Wikipedia](https://en.wikipedia.org/wiki/W
 
 - 16:29[April 25, 1977](https://dialadead.com/show/1977-04-25) — Capitol Theatre, Passaic, NJ
 - 15:51[July 18, 1976](https://dialadead.com/show/1976-07-18) — Orpheum Theatre, San Francisco, CA
-- 15:28[October 16, 1974](https://dialadead.com/show/1974-10-16) — Winterland Arena, San Francisco, CA
-- 14:22[May 7, 1977](https://dialadead.com/show/1977-05-07) — Boston Garden, Boston, MA
+- 13:56[May 7, 1977](https://dialadead.com/show/1977-05-07) — Boston Garden, Boston, MA
 - 13:53[October 14, 1977](https://dialadead.com/show/1977-10-14) — Hofheinz Pavilion, Houston, TX
+- 13:21[October 7, 1977](https://dialadead.com/show/1977-10-07) — University of New Mexico, Albuquerque, NM
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

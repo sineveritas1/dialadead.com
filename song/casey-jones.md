@@ -18,11 +18,11 @@ The Grateful Dead played Casey Jones on 301 nights that survive on tape, from Ju
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:57[April 7, 1971](https://dialadead.com/show/1971-04-07) — Boston Music Hall, Boston, MA
 - 9:57[October 2, 1977](https://dialadead.com/show/1977-10-02) — Paramount Theatre, Portland, OR
-- 9:29[June 27, 1969](https://dialadead.com/show/1969-06-27) — Veterans Auditorium, Santa Rosa, CA
-- 8:52[June 22, 1969](https://dialadead.com/show/1969-06-22) — Central Park, New York, NY
-- 8:49[July 7, 1969](https://dialadead.com/show/1969-07-07) — Piedmont Park, Atlanta, GA
+- 8:50[June 22, 1969](https://dialadead.com/show/1969-06-22) — Central Park, New York, NY
+- 8:12[August 2, 1969](https://dialadead.com/show/1969-08-02) — Family Dog at the Great Highway, San Francisco, CA
+- 7:54[October 28, 1977](https://dialadead.com/show/1977-10-28) — Soldiers and Sailors Memorial Hall, Kansas City, KS
+- 7:47[March 23, 1974](https://dialadead.com/show/1974-03-23) — Cow Palace, Daly City, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

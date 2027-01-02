@@ -18,11 +18,11 @@ The Grateful Dead played Tomorrow Is Forever on 10 nights that survive on tape, 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 6:04[December 11, 1972](https://dialadead.com/show/1972-12-11) — Winterland Ballroom, San Francisco, CA
-- 6:00[October 19, 1974](https://dialadead.com/show/1974-10-19) — Winterland Arena, San Francisco, CA
+- 5:57[October 19, 1974](https://dialadead.com/show/1974-10-19) — Winterland Arena, San Francisco, CA
 - 5:54[October 23, 1972](https://dialadead.com/show/1972-10-23) — Milwaukee Performing Arts Center, Milwaukee, WI
-- 5:43[November 13, 1972](https://dialadead.com/show/1972-11-13) — Soldiers and Sailors Memorial Hall, Kansas City, KS
-- 5:35[October 30, 1972](https://dialadead.com/show/1972-10-30) — Ford Auditorium, Detroit, MI
+- 5:33[October 30, 1972](https://dialadead.com/show/1972-10-30) — Ford Auditorium, Detroit, MI
+- 5:30[October 2, 1972](https://dialadead.com/show/1972-10-02) — Springfield Civic Center Arena, Springfield, MA
+- 5:25[November 13, 1972](https://dialadead.com/show/1972-11-13) — Soldiers and Sailors Memorial Hall, Kansas City, KS
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

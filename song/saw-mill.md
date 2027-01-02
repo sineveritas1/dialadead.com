@@ -20,9 +20,9 @@ The Grateful Dead played Saw Mill on 6 nights that survive on tape, from January
 
 - 4:03[September 18, 1970](https://dialadead.com/show/1970-09-18) — Fillmore East, New York, NY
 - 4:01[May 7, 1970](https://dialadead.com/show/1970-05-07) — Dupont Gymnasium M.I.T., Cambridge, MA
-- 3:53[January 31, 1970](https://dialadead.com/show/1970-01-31) — The Warehouse, New Orleans, LA
-- 3:44[May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
-- 3:27[May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
+- 3:24[May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
+- 3:10[May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
+- 2:59[January 31, 1970](https://dialadead.com/show/1970-01-31) — The Warehouse, New Orleans, LA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

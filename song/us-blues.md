@@ -36,11 +36,11 @@ Story from [“U.S. Blues” on Wikipedia](https://en.wikipedia.org/wiki/U.S._Bl
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:25[July 13, 1989](https://dialadead.com/show/1989-07-13) — RFK Stadium, Washington, DC
 - 9:03[August 2, 1976](https://dialadead.com/show/1976-08-02) — Colt Park, Hartford, CT
-- 8:58[April 3, 1987](https://dialadead.com/show/1987-04-03) — The Centrum, Worcester, MA
-- 8:57[August 4, 1974](https://dialadead.com/show/1974-08-04) — Philadelphia Civic Center, Philadelphia, PA
 - 8:29[October 28, 1979](https://dialadead.com/show/1979-10-28) — Cape Cod Coliseum, South Yarmouth, MA
+- 7:51[June 23, 1974](https://dialadead.com/show/1974-06-23) — Jai-Alai Fronton, Miami, FL
+- 7:43[December 27, 1979](https://dialadead.com/show/1979-12-27) — Oakland Auditorium Arena, Oakland, CA
+- 7:22[July 12, 1976](https://dialadead.com/show/1976-07-12) — Orpheum Theatre, San Francisco, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

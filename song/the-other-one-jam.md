@@ -21,7 +21,7 @@ The Grateful Dead played The Other One Jam on 10 nights that survive on tape, fr
 - 15:45[October 30, 1968](https://dialadead.com/show/1968-10-30) — The Matrix, San Francisco, CA
 - 14:09[October 20, 1989](https://dialadead.com/show/1989-10-20) — The Spectrum, Philadelphia, PA
 - 13:04[April 16, 1972](https://dialadead.com/show/1972-04-16) — Stakladen, Aarhus University, Aarhus, Denmark
-- 12:38[February 19, 1969](https://dialadead.com/show/1969-02-19) — Fillmore West, San Francisco, CA
+- 12:06[February 19, 1969](https://dialadead.com/show/1969-02-19) — Fillmore West, San Francisco, CA
 - 7:48[November 14, 1973](https://dialadead.com/show/1973-11-14) — San Diego Sports Arena, San Diego, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.

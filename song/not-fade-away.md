@@ -31,10 +31,10 @@ Story from [“Not Fade Away (song)” on Wikipedia](https://en.wikipedia.org/wi
 ## LONGEST VERSIONS ON TAPE
 
 - 20:59[September 3, 1977](https://dialadead.com/show/1977-09-03) — Raceway Park, Englishtown, NJ
-- 20:04[March 18, 1977](https://dialadead.com/show/1977-03-18) — Winterland Arena, San Francisco, CA
+- 19:34[March 18, 1977](https://dialadead.com/show/1977-03-18) — Winterland Arena, San Francisco, CA
 - 18:31[December 31, 1978](https://dialadead.com/show/1978-12-31) — Winterland Arena, San Francisco, CA
 - 16:46[May 26, 1977](https://dialadead.com/show/1977-05-26) — Baltimore Civic Center, Baltimore, MD
-- 16:46[May 28, 1977](https://dialadead.com/show/1977-05-28) — Hartford Civic Center, Hartford, CT
+- 16:40[May 28, 1977](https://dialadead.com/show/1977-05-28) — Hartford Civic Center, Hartford, CT
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

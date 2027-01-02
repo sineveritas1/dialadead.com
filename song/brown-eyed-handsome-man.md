@@ -18,7 +18,7 @@ The Grateful Dead played Brown-Eyed Handsome Man on 2 nights that survive on tap
 
 ## LONGEST VERSIONS ON TAPE
 
-- 4:30[May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
+- 4:29[May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
 - 4:21[May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.

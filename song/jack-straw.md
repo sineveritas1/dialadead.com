@@ -34,11 +34,11 @@ Story from [“Jack Straw (song)” on Wikipedia](https://en.wikipedia.org/wiki/
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:50[September 6, 1988](https://dialadead.com/show/1988-09-06) — Capital Centre, Landover, MD
-- 9:17[October 22, 1978](https://dialadead.com/show/1978-10-22) — Winterland Arena, San Francisco, CA
-- 9:08[July 26, 1972](https://dialadead.com/show/1972-07-26) — Paramount Theatre, Portland, OR
-- 8:54[August 16, 1991](https://dialadead.com/show/1991-08-16) — Shoreline Amphitheatre, Mountain View, CA
-- 8:50[August 22, 1993](https://dialadead.com/show/1993-08-22) — Autzen Stadium, U. of Oregon, Eugene, OR
+- 8:18[August 22, 1993](https://dialadead.com/show/1993-08-22) — Autzen Stadium, U. of Oregon, Eugene, OR
+- 8:11[April 25, 1983](https://dialadead.com/show/1983-04-25) — The Spectrum, Philadelphia, PA
+- 7:30[October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
+- 7:23[October 20, 1984](https://dialadead.com/show/1984-10-20) — Carrier Dome, Syracuse U, Syracuse, NY
+- 7:17[March 31, 1980](https://dialadead.com/show/1980-03-31) — Capitol Theatre, Passaic, NJ
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

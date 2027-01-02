@@ -32,11 +32,11 @@ Story from [“I Know You Rider” on Wikipedia](https://en.wikipedia.org/wiki/I
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:23[February 24, 1974](https://dialadead.com/show/1974-02-24) — Winterland Arena, San Francisco, CA
 - 10:16[September 8, 1973](https://dialadead.com/show/1973-09-08) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - 10:03[November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theatre, Port Chester, NY
-- 9:58[October 31, 1979](https://dialadead.com/show/1979-10-31) — Nassau Veterans Memorial Coliseum, Uniondale, NY
-- 9:20[July 16, 1994](https://dialadead.com/show/1994-07-16) — Robert F. Kennedy Stadium, Washington, DC
+- 9:27[February 24, 1974](https://dialadead.com/show/1974-02-24) — Winterland Arena, San Francisco, CA
+- 9:19[April 24, 1970](https://dialadead.com/show/1970-04-24) — Mammoth Gardens, Denver, CO
+- 9:19[September 7, 1983](https://dialadead.com/show/1983-09-07) — Red Rocks Amphitheatre, Morrison, CO
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

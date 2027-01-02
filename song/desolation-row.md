@@ -34,11 +34,11 @@ Story from [“Desolation Row” on Wikipedia](https://en.wikipedia.org/wiki/Des
 
 ## LONGEST VERSIONS ON TAPE
 
-- 13:36[July 19, 1990](https://dialadead.com/show/1990-07-19) — Deer Creek Music Center, Noblesville, IN
-- 13:23[September 18, 1990](https://dialadead.com/show/1990-09-18) — Madison Square Garden, New York, NY
-- 13:23[May 20, 1992](https://dialadead.com/show/1992-05-20) — Cal Expo Amphitheatre, Sacramento, CA
-- 13:18[September 24, 1991](https://dialadead.com/show/1991-09-24) — Boston Garden, Boston, MA
-- 13:07[March 24, 1991](https://dialadead.com/show/1991-03-24) — Knickerbocker Arena, Albany, NY
+- 12:20[June 15, 1990](https://dialadead.com/show/1990-06-15) — Shoreline Amphitheatre, Mountain View, CA
+- 12:10[September 24, 1991](https://dialadead.com/show/1991-09-24) — Boston Garden, Boston, MA
+- 11:58[September 18, 1990](https://dialadead.com/show/1990-09-18) — Madison Square Garden, New York, NY
+- 11:57[July 19, 1989](https://dialadead.com/show/1989-07-19) — Alpine Valley Music Theatre, East Troy, WI
+- 11:43[July 19, 1990](https://dialadead.com/show/1990-07-19) — Deer Creek Music Center, Noblesville, IN
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

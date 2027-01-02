@@ -18,11 +18,11 @@ The Grateful Dead played They Love Each Other on 226 nights that survive on tape
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:47[October 28, 1977](https://dialadead.com/show/1977-10-28) — Soldiers and Sailors Memorial Hall, Kansas City, KS
-- 10:41[April 3, 1982](https://dialadead.com/show/1982-04-03) — The Scope, Norfolk, VA
-- 10:38[October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
-- 10:31[September 3, 1985](https://dialadead.com/show/1985-09-03) — Starlight Theatre, Kansas City, MO
-- 10:27[April 29, 1977](https://dialadead.com/show/1977-04-29) — The Palladium, New York, NY
+- 9:35[September 27, 1994](https://dialadead.com/show/1994-09-27) — Boston Garden, Boston, MA
+- 9:27[August 16, 1980](https://dialadead.com/show/1980-08-16) — Mississippi River Festival, Edwardsville, IL
+- 9:26[October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
+- 9:07[June 19, 1991](https://dialadead.com/show/1991-06-19) — Pine Knob Music Theatre, Clarkston, MI
+- 8:42[September 12, 1990](https://dialadead.com/show/1990-09-12) — The Spectrum, Philadelphia, PA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

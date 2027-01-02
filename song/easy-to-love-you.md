@@ -18,11 +18,11 @@ The Grateful Dead played Easy to Love You on 46 nights that survive on tape, fro
 
 ## LONGEST VERSIONS ON TAPE
 
-- 6:35[May 6, 1990](https://dialadead.com/show/1990-05-06) — Cal State Dominguez Hills, Carson, CA
-- 6:32[March 15, 1990](https://dialadead.com/show/1990-03-15) — Capital Centre, Landover, MD
-- 6:25[June 17, 1990](https://dialadead.com/show/1990-06-17) — Shoreline Amphitheatre, Mountain View, CA
-- 6:12[April 2, 1990](https://dialadead.com/show/1990-04-02) — The Omni, Atlanta, GA
-- 5:48[November 4, 1979](https://dialadead.com/show/1979-11-04) — Providence Civic Center, Providence, RI
+- 5:45[July 18, 1990](https://dialadead.com/show/1990-07-18) — Deer Creek Music Center, Noblesville, IN
+- 5:39[March 22, 1990](https://dialadead.com/show/1990-03-22) — Copps Coliseum, Hamilton, Ontario, Canada
+- 5:28[July 6, 1990](https://dialadead.com/show/1990-07-06) — Cardinal Stadium, Louisville, KY
+- 5:25[June 17, 1990](https://dialadead.com/show/1990-06-17) — Shoreline Amphitheatre, Mountain View, CA
+- 5:20[March 15, 1990](https://dialadead.com/show/1990-03-15) — Capital Centre, Landover, MD
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

@@ -39,8 +39,8 @@ Story from [“Morning Dew” on Wikipedia](https://en.wikipedia.org/wiki/Mornin
 - 16:32[September 21, 1974](https://dialadead.com/show/1974-09-21) — Palais Des Sports, Paris, France
 - 16:28[December 31, 1976](https://dialadead.com/show/1976-12-31) — Cow Palace, Daly City, CA
 - 14:40[April 27, 1977](https://dialadead.com/show/1977-04-27) — Capitol Theatre, Passaic, NJ
-- 14:39[March 25, 1993](https://dialadead.com/show/1993-03-25) — Dean Smith Center, Chapel Hill, NC
-- 14:34[September 30, 1976](https://dialadead.com/show/1976-09-30) — Mershon Auditorium, OSU, Columbus, OH
+- 14:29[September 30, 1976](https://dialadead.com/show/1976-09-30) — Mershon Auditorium, OSU, Columbus, OH
+- 14:20[December 2, 1973](https://dialadead.com/show/1973-12-02) — Boston Music Hall, Boston, MA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

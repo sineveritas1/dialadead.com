@@ -19,10 +19,10 @@ The Grateful Dead played Let the Good Times Roll on 48 nights that survive on ta
 ## LONGEST VERSIONS ON TAPE
 
 - 6:29[September 12, 1988](https://dialadead.com/show/1988-09-12) — The Spectrum, Philadelphia, PA
-- 6:12[September 14, 1991](https://dialadead.com/show/1991-09-14) — Madison Square Garden, New York, NY
-- 5:44[July 30, 1988](https://dialadead.com/show/1988-07-30) — Laguna Seca Raceway, Monterey, CA
-- 5:38[September 14, 1988](https://dialadead.com/show/1988-09-14) — Madison Square Garden, New York, NY
-- 5:38[June 16, 1990](https://dialadead.com/show/1990-06-16) — Shoreline Amphitheatre, Mountain View, CA
+- 5:48[September 14, 1991](https://dialadead.com/show/1991-09-14) — Madison Square Garden, New York, NY
+- 4:55[December 31, 1988](https://dialadead.com/show/1988-12-31) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 4:52[June 16, 1990](https://dialadead.com/show/1990-06-16) — Shoreline Amphitheatre, Mountain View, CA
+- 4:51[December 28, 1989](https://dialadead.com/show/1989-12-28) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

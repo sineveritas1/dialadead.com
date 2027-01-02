@@ -19,10 +19,10 @@ The Grateful Dead played All Along the Watchtower on 122 nights that survive on 
 ## LONGEST VERSIONS ON TAPE
 
 - 9:37[March 16, 1992](https://dialadead.com/show/1992-03-16) — The Spectrum, Philadelphia, PA
-- 9:00[August 25, 1993](https://dialadead.com/show/1993-08-25) — Shoreline Amphitheatre, Mountain View, CA
 - 8:51[May 10, 1991](https://dialadead.com/show/1991-05-10) — Shoreline Amphitheatre, Mountain View, CA
 - 8:48[August 13, 1991](https://dialadead.com/show/1991-08-13) — Cal Expo Amphitheatre, Sacramento, CA
-- 8:47[October 28, 1991](https://dialadead.com/show/1991-10-28) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 8:47[March 17, 1995](https://dialadead.com/show/1995-03-17) — The Spectrum, Philadelphia, PA
+- 8:40[March 23, 1991](https://dialadead.com/show/1991-03-23) — Knickerbocker Arena, Albany, NY
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

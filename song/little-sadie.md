@@ -20,9 +20,9 @@ The Grateful Dead played Little Sadie on 7 nights that survive on tape, from Dec
 
 - 3:47[December 26, 1969](https://dialadead.com/show/1969-12-26) — McFarlin Auditorium, S.M.U., Dallas, TX
 - 3:40[December 19, 1969](https://dialadead.com/show/1969-12-19) — Fillmore Auditorium, San Francisco, CA
-- 3:25[January 31, 1970](https://dialadead.com/show/1970-01-31) — The Warehouse, New Orleans, LA
-- 3:10[February 23, 1970](https://dialadead.com/show/1970-02-23) — Austin Municipal Auditorium, Austin, TX
-- 3:04[February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
+- 3:17[January 31, 1970](https://dialadead.com/show/1970-01-31) — The Warehouse, New Orleans, LA
+- 3:03[February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
+- 2:53[February 23, 1970](https://dialadead.com/show/1970-02-23) — Austin Municipal Auditorium, Austin, TX
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

@@ -22,7 +22,7 @@ The Grateful Dead played Mountains of the Moon on 13 nights that survive on tape
 - 6:48[April 26, 1969](https://dialadead.com/show/1969-04-26) — Kinetic Playground, Chicago, IL
 - 6:10[April 5, 1969](https://dialadead.com/show/1969-04-05) — Avalon Ballroom, San Francisco, CA
 - 6:04[December 20, 1968](https://dialadead.com/show/1968-12-20) — Shrine Exhibition Hall, Los Angeles, CA
-- 5:35[June 7, 1969](https://dialadead.com/show/1969-06-07) — Fillmore West, San Francisco, CA
+- 5:30[June 7, 1969](https://dialadead.com/show/1969-06-07) — Fillmore West, San Francisco, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

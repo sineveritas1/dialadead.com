@@ -19,9 +19,9 @@ The Grateful Dead played Bird Song on 303 nights that survive on tape, from Febr
 ## LONGEST VERSIONS ON TAPE
 
 - 18:31[May 11, 1991](https://dialadead.com/show/1991-05-11) — Shoreline Amphitheatre, Mountain View, CA
-- 18:07[March 21, 1991](https://dialadead.com/show/1991-03-21) — Capital Centre, Landover, MD
-- 17:50[April 28, 1991](https://dialadead.com/show/1991-04-28) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
-- 17:38[March 7, 1981](https://dialadead.com/show/1981-03-07) — Cole Field House, U of Maryland, College Park, MD
+- 17:53[March 21, 1991](https://dialadead.com/show/1991-03-21) — Capital Centre, Landover, MD
+- 17:47[April 28, 1991](https://dialadead.com/show/1991-04-28) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
+- 17:17[March 7, 1981](https://dialadead.com/show/1981-03-07) — Cole Field House, U of Maryland, College Park, MD
 - 16:43[December 12, 1994](https://dialadead.com/show/1994-12-12) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.

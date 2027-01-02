@@ -18,11 +18,11 @@ The Grateful Dead played Funiculi Funicula on 18 nights that survive on tape, fr
 
 ## LONGEST VERSIONS ON TAPE
 
-- 3:13[March 2, 1987](https://dialadead.com/show/1987-03-02) — Henry J. Kaiser Convention Center, Oakland, CA
-- 2:46[April 21, 1978](https://dialadead.com/show/1978-04-21) — Rupp Arena, Lexington Center, Lexington, KY
-- 2:43[December 28, 1978](https://dialadead.com/show/1978-12-28) — Golden Hall, San Diego Community Concourse, San Diego, CA
+- 2:53[March 2, 1987](https://dialadead.com/show/1987-03-02) — Henry J. Kaiser Convention Center, Oakland, CA
+- 2:43[April 21, 1978](https://dialadead.com/show/1978-04-21) — Rupp Arena, Lexington Center, Lexington, KY
 - 2:42[October 2, 1977](https://dialadead.com/show/1977-10-02) — Paramount Theatre, Portland, OR
-- 2:22[June 7, 1977](https://dialadead.com/show/1977-06-07) — Winterland Arena, San Francisco, CA
+- 2:22[December 28, 1978](https://dialadead.com/show/1978-12-28) — Golden Hall, San Diego Community Concourse, San Diego, CA
+- 2:04[June 9, 1977](https://dialadead.com/show/1977-06-09) — Winterland Arena, San Francisco, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

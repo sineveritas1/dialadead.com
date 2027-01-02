@@ -19,10 +19,10 @@ The Grateful Dead played Baba O'Riley on 12 nights that survive on tape, from Ma
 ## LONGEST VERSIONS ON TAPE
 
 - 3:53[June 14, 1992](https://dialadead.com/show/1992-06-14) — Giants Stadium, East Rutherford, NJ
-- 3:53[July 1, 1992](https://dialadead.com/show/1992-07-01) — Buckeye Lake Music Center, Hebron, OH
-- 3:43[November 29, 1994](https://dialadead.com/show/1994-11-29) — McNichols Sports Arena, Denver, CO
-- 3:36[May 21, 1993](https://dialadead.com/show/1993-05-21) — Shoreline Amphitheatre, Mountain View, CA
-- 3:26[December 17, 1992](https://dialadead.com/show/1992-12-17) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 3:28[May 21, 1993](https://dialadead.com/show/1993-05-21) — Shoreline Amphitheatre, Mountain View, CA
+- 3:25[November 29, 1994](https://dialadead.com/show/1994-11-29) — McNichols Sports Arena, Denver, CO
+- 3:08[June 6, 1992](https://dialadead.com/show/1992-06-06) — Rich Stadium, Orchard Park, NY
+- 3:04[March 21, 1993](https://dialadead.com/show/1993-03-21) — The Omni, Atlanta, GA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

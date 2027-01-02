@@ -18,11 +18,11 @@ The Grateful Dead played Loser on 350 nights that survive on tape, from February
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:51[November 24, 1978](https://dialadead.com/show/1978-11-24) — Capitol Theatre, Passaic, NJ
-- 10:41[September 24, 1976](https://dialadead.com/show/1976-09-24) — William and Mary College Hall, Williamsburg, VA
-- 10:28[April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York, NY
-- 10:13[January 6, 1978](https://dialadead.com/show/1978-01-06) — Swing Auditorium, San Bernardino, CA
-- 10:10[July 2, 1971](https://dialadead.com/show/1971-07-02) — Fillmore West, San Francisco, CA
+- 10:05[April 27, 1977](https://dialadead.com/show/1977-04-27) — Capitol Theatre, Passaic, NJ
+- 9:48[September 13, 1983](https://dialadead.com/show/1983-09-13) — Manor Downs, Austin, TX
+- 9:44[August 4, 1976](https://dialadead.com/show/1976-08-04) — Roosevelt Stadium, Jersey City, NJ
+- 9:35[April 26, 1971](https://dialadead.com/show/1971-04-26) — Fillmore East, New York, NY
+- 9:26[November 24, 1978](https://dialadead.com/show/1978-11-24) — Capitol Theatre, Passaic, NJ
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

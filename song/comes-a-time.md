@@ -18,11 +18,11 @@ The Grateful Dead played Comes a Time on 69 nights that survive on tape, from Oc
 
 ## LONGEST VERSIONS ON TAPE
 
-- 15:55*[July 17, 1976](https://dialadead.com/show/1976-07-17) — Orpheum Theatre, San Francisco, CA
+- 14:23*[July 17, 1976](https://dialadead.com/show/1976-07-17) — Orpheum Theatre, San Francisco, CA
 - 12:48[May 12, 1977](https://dialadead.com/show/1977-05-12) — Auditorium Theatre, Chicago, IL
-- 11:44[May 21, 1977](https://dialadead.com/show/1977-05-21) — Lakeland Civic Center, Lakeland, FL
-- 11:32[May 9, 1977](https://dialadead.com/show/1977-05-09) — Buffalo Memorial Auditorium, Buffalo, NY
-- 11:27[May 4, 1977](https://dialadead.com/show/1977-05-04) — The Palladium, New York, NY
+- 11:18[May 4, 1977](https://dialadead.com/show/1977-05-04) — The Palladium, New York, NY
+- 11:06[May 9, 1977](https://dialadead.com/show/1977-05-09) — Buffalo Memorial Auditorium, Buffalo, NY
+- 11:06[May 21, 1977](https://dialadead.com/show/1977-05-21) — Lakeland Civic Center, Lakeland, FL
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

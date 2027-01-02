@@ -18,11 +18,11 @@ The Grateful Dead played Seastones on 16 nights that survive on tape, from June 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 31:46[October 20, 1974](https://dialadead.com/show/1974-10-20) — Winterland Arena, San Francisco, CA
+- 29:29[October 20, 1974](https://dialadead.com/show/1974-10-20) — Winterland Arena, San Francisco, CA
 - 27:01*[September 11, 1974](https://dialadead.com/show/1974-09-11) — Alexandra Palace, London, England
-- 26:23[October 18, 1974](https://dialadead.com/show/1974-10-18) — Winterland Arena, San Francisco, CA
-- 24:32[June 28, 1974](https://dialadead.com/show/1974-06-28) — Boston Garden, Boston, MA
-- 23:54[October 16, 1974](https://dialadead.com/show/1974-10-16) — Winterland Arena, San Francisco, CA
+- 25:49[October 18, 1974](https://dialadead.com/show/1974-10-18) — Winterland Arena, San Francisco, CA
+- 24:23[June 28, 1974](https://dialadead.com/show/1974-06-28) — Boston Garden, Boston, MA
+- 23:16[October 16, 1974](https://dialadead.com/show/1974-10-16) — Winterland Arena, San Francisco, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

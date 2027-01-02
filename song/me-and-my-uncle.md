@@ -35,10 +35,10 @@ Story from [“Me and My Uncle” on Wikipedia](https://en.wikipedia.org/wiki/Me
 ## LONGEST VERSIONS ON TAPE
 
 - 7:11[May 9, 1979](https://dialadead.com/show/1979-05-09) — Broome County Arena, Binghamton, NY
-- 6:26[September 11, 1974](https://dialadead.com/show/1974-09-11) — Alexandra Palace, London, England
-- 5:58[October 30, 1977](https://dialadead.com/show/1977-10-30) — Assembly Hall - Indiana University, Bloomington, IN
-- 5:52[May 7, 1969](https://dialadead.com/show/1969-05-07) — Polo Field, Golden Gate Park, San Francisco, CA
-- 5:30[December 30, 1977](https://dialadead.com/show/1977-12-30) — Winterland Arena, San Francisco, CA
+- 5:41[September 11, 1974](https://dialadead.com/show/1974-09-11) — Alexandra Palace, London, England
+- 5:32[May 7, 1969](https://dialadead.com/show/1969-05-07) — Polo Field, Golden Gate Park, San Francisco, CA
+- 5:05[May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
+- 4:29[November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theatre, Port Chester, NY
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

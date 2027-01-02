@@ -20,9 +20,9 @@ The Grateful Dead played Let It Grow on 266 nights that survive on tape, from Se
 
 - 22:28[September 2, 1979](https://dialadead.com/show/1979-09-02) — Augusta Civic Center, Augusta, ME
 - 19:56*[June 18, 1974](https://dialadead.com/show/1974-06-18) — Freedom Hall, Louisville, KY
-- 17:51[May 14, 1978](https://dialadead.com/show/1978-05-14) — Providence Civic Center, Providence, RI
-- 17:20[June 27, 1976](https://dialadead.com/show/1976-06-27) — Auditorium Theatre, Chicago, IL
-- 15:56[September 15, 1973](https://dialadead.com/show/1973-09-15) — Providence Civic Center, Providence, RI
+- 17:20[May 14, 1978](https://dialadead.com/show/1978-05-14) — Providence Civic Center, Providence, RI
+- 16:45[June 27, 1976](https://dialadead.com/show/1976-06-27) — Auditorium Theatre, Chicago, IL
+- 15:18[April 20, 1984](https://dialadead.com/show/1984-04-20) — Philadelphia Civic Center, Philadelphia, PA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

@@ -19,10 +19,10 @@ The Grateful Dead played Smokestack Lightning on 59 nights that survive on tape,
 ## LONGEST VERSIONS ON TAPE
 
 - 17:27[February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
-- 15:05[February 8, 1970](https://dialadead.com/show/1970-02-08) — Fillmore West, San Francisco, CA
 - 14:31[February 19, 1971](https://dialadead.com/show/1971-02-19) — Capitol Theatre, Port Chester, NY
-- 13:12[June 6, 1969](https://dialadead.com/show/1969-06-06) — Fillmore West, San Francisco, CA
-- 13:01[March 25, 1972](https://dialadead.com/show/1972-03-25) — Academy of Music, New York, NY
+- 14:23[February 8, 1970](https://dialadead.com/show/1970-02-08) — Fillmore West, San Francisco, CA
+- 12:46[March 25, 1972](https://dialadead.com/show/1972-03-25) — Academy of Music, New York, NY
+- 12:20[December 7, 1971](https://dialadead.com/show/1971-12-07) — Felt Forum, Madison Square Garden, New York, NY
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

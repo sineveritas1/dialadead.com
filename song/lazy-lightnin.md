@@ -22,7 +22,7 @@ The Grateful Dead played Lazy Lightnin' on 114 nights that survive on tape, from
 - 5:49[June 14, 1976](https://dialadead.com/show/1976-06-14) — Beacon Theatre, New York, NY
 - 5:13[January 8, 1979](https://dialadead.com/show/1979-01-08) — Madison Square Garden, New York, NY
 - 4:52[March 23, 1981](https://dialadead.com/show/1981-03-23) — Rainbow Theater, London, England
-- 4:29[December 31, 1977](https://dialadead.com/show/1977-12-31) — Winterland Arena, San Francisco, CA
+- 4:19[May 8, 1980](https://dialadead.com/show/1980-05-08) — Glens Falls Civic Center, Glens Falls, NY
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

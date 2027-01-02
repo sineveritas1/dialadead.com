@@ -18,11 +18,11 @@ The Grateful Dead played Sing Me Back Home on 37 nights that survive on tape, fr
 
 ## LONGEST VERSIONS ON TAPE
 
-- 11:30[May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, Germany
-- 11:29[May 7, 1972](https://dialadead.com/show/1972-05-07) — Bickershaw Festival, Wigan, England
-- 11:28[May 4, 1972](https://dialadead.com/show/1972-05-04) — L'Olympia, Paris, France
-- 11:21[July 2, 1971](https://dialadead.com/show/1971-07-02) — Fillmore West, San Francisco, CA
-- 10:54[July 31, 1971](https://dialadead.com/show/1971-07-31) — Yale Bowl, Yale University, New Haven, CT
+- 11:22[May 7, 1972](https://dialadead.com/show/1972-05-07) — Bickershaw Festival, Wigan, England
+- 11:13[May 4, 1972](https://dialadead.com/show/1972-05-04) — L'Olympia, Paris, France
+- 10:44[May 26, 1972](https://dialadead.com/show/1972-05-26) — The Strand Lyceum, London, England
+- 10:35[May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, Germany
+- 10:08[August 27, 1972](https://dialadead.com/show/1972-08-27) — Old Renaissance Faire Grounds, Veneta, OR
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

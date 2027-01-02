@@ -19,10 +19,10 @@ The Grateful Dead played Don't Need Love on 16 nights that survive on tape, from
 ## LONGEST VERSIONS ON TAPE
 
 - 8:08[June 26, 1984](https://dialadead.com/show/1984-06-26) — Merriweather Post Pavilion, Columbia, MD
-- 7:17[July 15, 1984](https://dialadead.com/show/1984-07-15) — Greek Theatre, University of California, Berkeley, CA
-- 7:05[April 3, 1986](https://dialadead.com/show/1986-04-03) — Hartford Civic Center, Hartford, CT
+- 6:59[April 3, 1986](https://dialadead.com/show/1986-04-03) — Hartford Civic Center, Hartford, CT
 - 6:46[November 20, 1985](https://dialadead.com/show/1985-11-20) — Henry J. Kaiser Convention Center, Oakland, CA
-- 6:41[July 3, 1984](https://dialadead.com/show/1984-07-03) — Starlight Theatre, Kansas City, MO
+- 6:27[March 28, 1984](https://dialadead.com/show/1984-03-28) — Marin Veterans Memorial Auditorium, San Rafael, CA
+- 6:24[October 12, 1984](https://dialadead.com/show/1984-10-12) — Augusta Civic Center, Augusta, ME
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

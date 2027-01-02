@@ -19,10 +19,10 @@ The Grateful Dead played It's a Sin on 15 nights that survive on tape, from Marc
 ## LONGEST VERSIONS ON TAPE
 
 - 7:37[August 28, 1969](https://dialadead.com/show/1969-08-28) — Family Dog at the Great Highway, San Francisco, CA
-- 6:56[April 11, 1969](https://dialadead.com/show/1969-04-11) — University Auditorium, U. Arizona, Tucson, AZ
-- 5:25[April 26, 1969](https://dialadead.com/show/1969-04-26) — Kinetic Playground, Chicago, IL
-- 5:23[April 5, 1969](https://dialadead.com/show/1969-04-05) — Avalon Ballroom, San Francisco, CA
 - 5:21[October 10, 1968](https://dialadead.com/show/1968-10-10) — The Matrix, San Francisco, CA
+- 4:52[April 5, 1969](https://dialadead.com/show/1969-04-05) — Avalon Ballroom, San Francisco, CA
+- 4:43[June 22, 1969](https://dialadead.com/show/1969-06-22) — Central Park, New York, NY
+- 4:34[April 11, 1969](https://dialadead.com/show/1969-04-11) — University Auditorium, U. Arizona, Tucson, AZ
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

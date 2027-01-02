@@ -21,8 +21,8 @@ The Grateful Dead played Spanish Jam on 47 nights that survive on tape, from Jan
 - 15:16[January 17, 1968](https://dialadead.com/show/1968-01-17) — Carousel Ballroom, San Francisco, CA
 - 11:57[January 27, 1968](https://dialadead.com/show/1968-01-27) — Eagles Auditorium, Seattle, WA
 - 9:53[February 11, 1970](https://dialadead.com/show/1970-02-11) — Fillmore East, New York, NY
-- 9:09[July 16, 1976](https://dialadead.com/show/1976-07-16) — Orpheum Theatre, San Francisco, CA
 - 8:59[May 16, 1981](https://dialadead.com/show/1981-05-16) — Barton Hall, Cornell University, Ithaca, NY
+- 8:57[January 22, 1968](https://dialadead.com/show/1968-01-22) — Eagles Auditorium, Seattle, WA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

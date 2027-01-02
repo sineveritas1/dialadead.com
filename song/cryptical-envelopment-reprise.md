@@ -20,8 +20,8 @@ The Grateful Dead played Cryptical Envelopment Reprise on 6 nights that survive 
 
 - 11:08[June 7, 1970](https://dialadead.com/show/1970-06-07) — Fillmore West, San Francisco, CA
 - 10:41[October 31, 1967](https://dialadead.com/show/1967-10-31) — Winterland Arena, San Francisco, CA
-- 8:34[October 22, 1967](https://dialadead.com/show/1967-10-22) — Winterland Arena, San Francisco, CA
-- 8:31[February 28, 1969](https://dialadead.com/show/1969-02-28) — Fillmore West, San Francisco, CA
+- 8:31[October 22, 1967](https://dialadead.com/show/1967-10-22) — Winterland Arena, San Francisco, CA
+- 8:30[February 28, 1969](https://dialadead.com/show/1969-02-28) — Fillmore West, San Francisco, CA
 - 7:20[May 3, 1969](https://dialadead.com/show/1969-05-03) — Winterland Arena, San Francisco, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.

@@ -18,11 +18,11 @@ The Grateful Dead played Feel Like a Stranger on 207 nights that survive on tape
 
 ## LONGEST VERSIONS ON TAPE
 
-- 12:53[September 6, 1980](https://dialadead.com/show/1980-09-06) — State Fairgrounds, Lewiston, ME
-- 12:42[September 30, 1981](https://dialadead.com/show/1981-09-30) — Playhouse Theater, Edinburgh, Scotland
 - 12:39[April 22, 1983](https://dialadead.com/show/1983-04-22) — Veterans Memorial Coliseum, New Haven, CT
-- 12:20[May 6, 1980](https://dialadead.com/show/1980-05-06) — Rec Hall, Penn State U, State College, PA
-- 12:14[October 7, 1994](https://dialadead.com/show/1994-10-07) — The Spectrum, Philadelphia, PA
+- 11:48[September 6, 1980](https://dialadead.com/show/1980-09-06) — State Fairgrounds, Lewiston, ME
+- 11:35[October 7, 1994](https://dialadead.com/show/1994-10-07) — The Spectrum, Philadelphia, PA
+- 11:11[October 5, 1984](https://dialadead.com/show/1984-10-05) — Charlotte Coliseum, Charlotte, NC
+- 11:05[September 3, 1980](https://dialadead.com/show/1980-09-03) — Springfield Civic Center Arena, Springfield, MA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

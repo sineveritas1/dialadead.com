@@ -18,11 +18,11 @@ The Grateful Dead played Monkey and the Engineer on 41 nights that survive on ta
 
 ## LONGEST VERSIONS ON TAPE
 
-- 4:09[October 18, 1980](https://dialadead.com/show/1980-10-18) — Saenger Performing Arts Center, New Orleans, LA
-- 3:46[October 11, 1980](https://dialadead.com/show/1980-10-11) — Warfield Theatre, San Francisco, CA
 - 3:42[October 31, 1980](https://dialadead.com/show/1980-10-31) — Radio City Music Hall, New York, NY
-- 3:41[May 22, 1981](https://dialadead.com/show/1981-05-22) — Warfield Theatre, San Francisco, CA
-- 3:40[December 31, 1980](https://dialadead.com/show/1980-12-31) — Oakland Auditorium Arena, Oakland, CA
+- 3:40[May 22, 1981](https://dialadead.com/show/1981-05-22) — Warfield Theatre, San Francisco, CA
+- 3:18[October 11, 1981](https://dialadead.com/show/1981-10-11) — Club Melk Weg, Amsterdam, Netherlands
+- 3:05[February 12, 1989](https://dialadead.com/show/1989-02-12) — Great Western LA Forum, Inglewood, CA
+- 2:58[October 22, 1980](https://dialadead.com/show/1980-10-22) — Radio City Music Hall, New York, NY
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

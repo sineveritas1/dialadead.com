@@ -30,11 +30,11 @@ Story from [“It Hurts Me Too” on Wikipedia](https://en.wikipedia.org/wiki/It
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:49[March 27, 1972](https://dialadead.com/show/1972-03-27) — Academy of Music, New York, NY
-- 9:26[March 22, 1972](https://dialadead.com/show/1972-03-22) — Academy of Music, New York, NY
 - 9:13[April 26, 1971](https://dialadead.com/show/1971-04-26) — Fillmore East, New York, NY
-- 8:49[December 15, 1971](https://dialadead.com/show/1971-12-15) — Hill Auditorium, Ann Arbor, MI
 - 8:46[March 28, 1972](https://dialadead.com/show/1972-03-28) — Academy of Music, New York, NY
+- 8:24[March 27, 1972](https://dialadead.com/show/1972-03-27) — Academy of Music, New York, NY
+- 8:22[March 22, 1972](https://dialadead.com/show/1972-03-22) — Academy of Music, New York, NY
+- 7:57[April 24, 1972](https://dialadead.com/show/1972-04-24) — Rheinhalle, Düsseldorf, Germany
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

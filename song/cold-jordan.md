@@ -18,11 +18,11 @@ The Grateful Dead played Cold Jordan on 9 nights that survive on tape, from May 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 2:42[May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
-- 2:37[May 1, 1970](https://dialadead.com/show/1970-05-01) — Alfred College, Alfred, NY
+- 2:40[May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
 - 2:37[May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
 - 2:31[June 7, 1970](https://dialadead.com/show/1970-06-07) — Fillmore West, San Francisco, CA
 - 2:31[August 18, 1970](https://dialadead.com/show/1970-08-18) — Fillmore West, San Francisco, CA
+- 2:30[August 5, 1970](https://dialadead.com/show/1970-08-05) — Golden Hall, San Diego Community Concourse, San Diego, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

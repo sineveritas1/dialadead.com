@@ -18,7 +18,6 @@ The Grateful Dead played I Ain't Superstitious on 9 nights that survive on tape,
 
 ## LONGEST VERSIONS ON TAPE
 
-- 6:56[June 28, 1985](https://dialadead.com/show/1985-06-28) — Hershey Park Stadium, Hershey, PA
 - 5:27[October 31, 1984](https://dialadead.com/show/1984-10-31) — Berkeley Community Theatre, Berkeley, CA
 - 2:38[June 21, 1985](https://dialadead.com/show/1985-06-21) — Alpine Valley Music Theatre, East Troy, WI
 

@@ -43,8 +43,8 @@ Story from [“Born Cross-Eyed” on Wikipedia](https://en.wikipedia.org/wiki/Bo
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:12[March 30, 1968](https://dialadead.com/show/1968-03-30) — Carousel Ballroom, San Francisco, CA
-- 3:08[January 23, 1968](https://dialadead.com/show/1968-01-23) — Eagles Auditorium, Seattle, WA
+- 3:12[February 3, 1968](https://dialadead.com/show/1968-02-03) — The Crystal Ballroom, Portland, OR
+- 3:02[January 23, 1968](https://dialadead.com/show/1968-01-23) — Eagles Auditorium, Seattle, WA
 - 2:54[January 20, 1968](https://dialadead.com/show/1968-01-20) — The Eureka Municipal Auditorium, Eureka, CA
 - 2:30[January 17, 1968](https://dialadead.com/show/1968-01-17) — Carousel Ballroom, San Francisco, CA
 - 1:40[January 22, 1968](https://dialadead.com/show/1968-01-22) — Eagles Auditorium, Seattle, WA

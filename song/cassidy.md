@@ -38,11 +38,11 @@ Story from [“Cassidy (song)” on Wikipedia](https://en.wikipedia.org/wiki/Cas
 
 ## LONGEST VERSIONS ON TAPE
 
-- 8:56[June 25, 1993](https://dialadead.com/show/1993-06-25) — Robert F. Kennedy Stadium, Washington, DC
-- 8:42[April 19, 1987](https://dialadead.com/show/1987-04-19) — Irvine Meadows Amphitheatre, Irvine, CA
-- 8:33[September 10, 1991](https://dialadead.com/show/1991-09-10) — Madison Square Garden, New York, NY
-- 8:31[February 25, 1990](https://dialadead.com/show/1990-02-25) — Oakland-Alameda County Coliseum Arena, Oakland, CA
-- 8:29[September 21, 1991](https://dialadead.com/show/1991-09-21) — Boston Garden, Boston, MA
+- 8:04[March 24, 1994](https://dialadead.com/show/1994-03-24) — Nassau Veterans Memorial Coliseum, Uniondale, NY
+- 8:00[April 4, 1994](https://dialadead.com/show/1994-04-04) — Orlando Arena, Orlando, FL
+- 7:56[October 31, 1980](https://dialadead.com/show/1980-10-31) — Radio City Music Hall, New York, NY
+- 7:55[November 21, 1978](https://dialadead.com/show/1978-11-21) — Rochester Community War Memorial Auditorium, Rochester, NY
+- 7:54[July 23, 1994](https://dialadead.com/show/1994-07-23) — Soldier Field, Chicago, IL
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

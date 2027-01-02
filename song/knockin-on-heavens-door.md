@@ -18,11 +18,11 @@ The Grateful Dead played Knockin' on Heaven's Door on 72 nights that survive on 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:17[November 7, 1987](https://dialadead.com/show/1987-11-07) — Henry J. Kaiser Convention Center, Oakland, CA
-- 10:10[December 9, 1989](https://dialadead.com/show/1989-12-09) — Great Western LA Forum, Inglewood, CA
-- 9:56[September 6, 1991](https://dialadead.com/show/1991-09-06) — Richfield Coliseum, Richfield, OH
-- 9:29[August 28, 1988](https://dialadead.com/show/1988-08-28) — Autzen Stadium, U. of Oregon, Eugene, OR
 - 9:22[March 31, 1988](https://dialadead.com/show/1988-03-31) — Meadowlands Arena, East Rutherford, NJ
+- 9:22[February 25, 1990](https://dialadead.com/show/1990-02-25) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 9:11[September 13, 1991](https://dialadead.com/show/1991-09-13) — Madison Square Garden, New York, NY
+- 9:09[June 19, 1988](https://dialadead.com/show/1988-06-19) — Alpine Valley Music Theatre, East Troy, WI
+- 9:05[September 18, 1990](https://dialadead.com/show/1990-09-18) — Madison Square Garden, New York, NY
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

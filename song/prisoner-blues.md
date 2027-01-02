@@ -19,7 +19,7 @@ The Grateful Dead played Prisoner Blues on 2 nights that survive on tape, from O
 ## LONGEST VERSIONS ON TAPE
 
 - 15:12[October 30, 1968](https://dialadead.com/show/1968-10-30) — The Matrix, San Francisco, CA
-- 13:03[October 8, 1968](https://dialadead.com/show/1968-10-08) — The Matrix, San Francisco, CA
+- 10:51[October 8, 1968](https://dialadead.com/show/1968-10-08) — The Matrix, San Francisco, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

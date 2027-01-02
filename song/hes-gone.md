@@ -18,11 +18,11 @@ The Grateful Dead played He's Gone on 329 nights that survive on tape, from Apri
 
 ## LONGEST VERSIONS ON TAPE
 
-- 23:47*[February 9, 1979](https://dialadead.com/show/1979-02-09) — Soldiers and Sailors Memorial Hall, Kansas City, KS
+- 23:06*[February 9, 1979](https://dialadead.com/show/1979-02-09) — Soldiers and Sailors Memorial Hall, Kansas City, KS
 - 21:58*[November 29, 1981](https://dialadead.com/show/1981-11-29) — Pittsburgh Civic Arena, Pittsburgh, PA
 - 21:46*[November 4, 1979](https://dialadead.com/show/1979-11-04) — Providence Civic Center, Providence, RI
 - 21:13*[August 23, 1980](https://dialadead.com/show/1980-08-23) — Alpine Valley Music Theatre, East Troy, WI
-- 20:23*[September 4, 1979](https://dialadead.com/show/1979-09-04) — Madison Square Garden, New York, NY
+- 20:18*[September 4, 1979](https://dialadead.com/show/1979-09-04) — Madison Square Garden, New York, NY
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

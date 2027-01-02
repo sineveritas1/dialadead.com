@@ -19,10 +19,10 @@ The Grateful Dead played Big Boy Pete on 9 nights that survive on tape, from Nov
 ## LONGEST VERSIONS ON TAPE
 
 - 4:04[March 1, 1970](https://dialadead.com/show/1970-03-01) — Family Dog at the Great Highway, San Francisco, CA
-- 3:24[November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
 - 3:24[December 31, 1969](https://dialadead.com/show/1969-12-31) — Boston Tea Party, Boston, MA
 - 3:18[September 6, 1969](https://dialadead.com/show/1969-09-06) — Family Dog at the Great Highway, San Francisco, CA
 - 3:10[November 17, 1978](https://dialadead.com/show/1978-11-17) — Rambler Room, Loyola College, Chicago, IL
+- 3:01[November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

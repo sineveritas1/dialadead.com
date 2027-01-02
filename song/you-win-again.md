@@ -30,11 +30,11 @@ Story from [“You Win Again (Hank Williams song)” on Wikipedia](https://en.wi
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:39[March 23, 1972](https://dialadead.com/show/1972-03-23) — Academy of Music, New York, NY
-- 5:28[March 26, 1972](https://dialadead.com/show/1972-03-26) — Academy of Music, New York, NY
-- 5:17[July 26, 1972](https://dialadead.com/show/1972-07-26) — Paramount Theatre, Portland, OR
-- 4:58[April 14, 1972](https://dialadead.com/show/1972-04-14) — Tivoli Theater, Copenhagen, Denmark
-- 4:57[September 26, 1972](https://dialadead.com/show/1972-09-26) — Stanley Theatre, Jersey City, NJ
+- 4:45[March 26, 1972](https://dialadead.com/show/1972-03-26) — Academy of Music, New York, NY
+- 4:43[March 28, 1972](https://dialadead.com/show/1972-03-28) — Academy of Music, New York, NY
+- 4:41[November 20, 1971](https://dialadead.com/show/1971-11-20) — Pauley Pavilion, UCLA, Los Angeles, CA
+- 4:33[May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, Germany
+- 4:08[July 26, 1972](https://dialadead.com/show/1972-07-26) — Paramount Theatre, Portland, OR
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

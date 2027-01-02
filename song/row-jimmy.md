@@ -19,10 +19,10 @@ The Grateful Dead played Row Jimmy on 274 nights that survive on tape, from Febr
 ## LONGEST VERSIONS ON TAPE
 
 - 15:08[June 21, 1995](https://dialadead.com/show/1995-06-21) — Knickerbocker Arena, Albany, NY
-- 14:22[March 18, 1991](https://dialadead.com/show/1991-03-18) — Capital Centre, Landover, MD
-- 14:09[January 15, 1979](https://dialadead.com/show/1979-01-15) — Springfield Civic Center Arena, Springfield, MA
-- 14:03[December 28, 1979](https://dialadead.com/show/1979-12-28) — Oakland Auditorium Arena, Oakland, CA
-- 13:44[May 8, 1977](https://dialadead.com/show/1977-05-08) — Barton Hall, Cornell University, Ithaca, NY
+- 12:56[May 28, 1995](https://dialadead.com/show/1995-05-28) — Portland Meadows, Portland, OR
+- 12:50[December 28, 1979](https://dialadead.com/show/1979-12-28) — Oakland Auditorium Arena, Oakland, CA
+- 12:46[October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
+- 12:39[March 18, 1991](https://dialadead.com/show/1991-03-18) — Capital Centre, Landover, MD
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

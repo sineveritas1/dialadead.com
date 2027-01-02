@@ -18,11 +18,11 @@ The Grateful Dead played Looks Like Rain on 414 nights that survive on tape, fro
 
 ## LONGEST VERSIONS ON TAPE
 
-- 11:28[May 5, 1977](https://dialadead.com/show/1977-05-05) — Veterans Memorial Coliseum, New Haven, CT
-- 11:06[May 19, 1977](https://dialadead.com/show/1977-05-19) — Fox Theatre, Atlanta, GA
-- 11:04[May 9, 1979](https://dialadead.com/show/1979-05-09) — Broome County Arena, Binghamton, NY
-- 11:00[September 2, 1983](https://dialadead.com/show/1983-09-02) — Boise Pavilion Boise State University, Boise, ID
-- 10:56[May 4, 1981](https://dialadead.com/show/1981-05-04) — The Spectrum, Philadelphia, PA
+- 10:52[May 9, 1979](https://dialadead.com/show/1979-05-09) — Broome County Arena, Binghamton, NY
+- 10:31[June 22, 1988](https://dialadead.com/show/1988-06-22) — Alpine Valley Music Theatre, East Troy, WI
+- 10:22[September 2, 1983](https://dialadead.com/show/1983-09-02) — Boise Pavilion Boise State University, Boise, ID
+- 10:00[February 6, 1989](https://dialadead.com/show/1989-02-06) — Henry J. Kaiser Convention Center, Oakland, CA
+- 9:58[June 10, 1994](https://dialadead.com/show/1994-06-10) — Cal Expo Amphitheatre, Sacramento, CA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

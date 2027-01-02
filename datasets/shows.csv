@@ -2,10 +2,10 @@ date,venue,city,recording_type,archive_org_id,play_url
 1965-11-01,Studio recording,"San Francisco, CA",soundboard,gd1965-11-01.sbd.bershaw.5417.sbeok.shnf,https://dialadead.com/?date=1965-11-01
 1965-11-03,Golden State Studios,"San Francisco, CA",soundboard,gd65-11-03.sbd.vernon.9044.sbeok.shnf,https://dialadead.com/?date=1965-11-03
 1966-01-08,Fillmore Auditorium,"San Francisco, CA",soundboard,gd1966-01-08.sbd.bershaw.5410.shnf,https://dialadead.com/?date=1966-01-08
-1966-01-29,363 6th Street,"San Francisco, CA",soundboard,gd1966-01-29.sbd.bershaw.5411.shnf,https://dialadead.com/?date=1966-01-29
+1966-01-29,Sound City Recording Studios,"San Francisco, CA",soundboard,gd1966-01-29.sbd.bershaw.5411.shnf,https://dialadead.com/?date=1966-01-29
 1966-02-05,The Questing Beast,"Berkeley, CA",soundboard,gd1966-02-05.136661.sbd.bruno.flac16,https://dialadead.com/?date=1966-02-05
 1966-02-12,Youth Opportunities Center,"Compton, CA",soundboard,gd1966-02-12.sbd.bershaw.9515.shnf,https://dialadead.com/?date=1966-02-12
-1966-02-25,Ivar Theater,"Los Angeles, CA",soundboard,gd66-02-25.sbd.unknown.1593.sbefail.shnf,https://dialadead.com/?date=1966-02-25
+1966-02-25,"Empire Studios, Sunset Acid Test","Los Angeles, CA",soundboard,gd66-02-25.sbd.unknown.1593.sbefail.shnf,https://dialadead.com/?date=1966-02-25
 1966-03-09,Practice session,"Los Angeles, CA",soundboard,gd1966-03-09.136654.practise.sbd.mr.dat48k.sirmick.flac16,https://dialadead.com/?date=1966-03-09
 1966-03-10,Practice session,"Los Angeles, CA",soundboard,gd1966-03-10.136655.sbd.sirmick.flac16,https://dialadead.com/?date=1966-03-10
 1966-03-12,Danish Center,"Los Angeles, CA",soundboard,gd66-acid-test-supplement.sbd.unknown.9514.shnf,https://dialadead.com/?date=1966-03-12
@@ -21,8 +21,8 @@ date,venue,city,recording_type,archive_org_id,play_url
 1966-07-30,P.N.E. Garden Auditorium,"Vancouver, BC, Canada",soundboard,gd1966-07-30.sbd.GEMS.94631.flac16,https://dialadead.com/?date=1966-07-30
 1966-09-16,Avalon Ballroom,"San Francisco, CA",soundboard,gd66-09-16.sbd.vernon.9127.sbeok.shnf,https://dialadead.com/?date=1966-09-16
 1966-10-02,San Francisco State University,"San Francisco, CA",soundboard,gd1966-10-02.sbd.bershaw.5413.shnf,https://dialadead.com/?date=1966-10-02
-1966-10-07,Winterland Arena,"San Francisco, CA",soundboard,gd66-10-07.sbd.unknown.14102.sbeok.shnf,https://dialadead.com/?date=1966-10-07
-1966-10-31,Winterland Arena,"San Francisco, CA",soundboard,gd1966-10-31.sbd.bershaw.5416.shnf,https://dialadead.com/?date=1966-10-31
+1966-10-07,Fillmore Auditorium,"San Francisco, CA",soundboard,gd66-10-07.sbd.unknown.14102.sbeok.shnf,https://dialadead.com/?date=1966-10-07
+1966-10-31,Acid Test film soundtrack,"San Francisco, CA",soundboard,gd1966-10-31.sbd.bershaw.5416.shnf,https://dialadead.com/?date=1966-10-31
 1966-11-18,Fillmore Auditorium,"San Francisco, CA",soundboard,gd1966-11-18.169871.sbd.flegel.ciaffa.miller.flac2444,https://dialadead.com/?date=1966-11-18
 1966-11-19,Fillmore Auditorium,"San Francisco, CA",soundboard,gd1966-11-19.sbd.miller.94106.sbeok.flac16,https://dialadead.com/?date=1966-11-19
 1966-11-29,The Matrix,"San Francisco, CA",soundboard,gd66-11-29.sbd.ret.20448.sbeok.shnf,https://dialadead.com/?date=1966-11-29
@@ -86,7 +86,7 @@ date,venue,city,recording_type,archive_org_id,play_url
 1968-12-20,Shrine Exhibition Hall,"Los Angeles, CA",soundboard,gd1968-12-20.sbd.miller.89663.sbeok.flac16,https://dialadead.com/?date=1968-12-20
 1968-12-21,Shrine Exhibition Hall,"Los Angeles, CA",soundboard,gd1968-12-21.sbd.miller.89718.sbeok.flac16,https://dialadead.com/?date=1968-12-21
 1968-12-29,Gulfstream Park Race Track,"Hallandale, FL",soundboard,gd1968-12-29.sbd.miller.80197.sbeok.flac16,https://dialadead.com/?date=1968-12-29
-1969-01-17,Civic Auditorium,"Santa Barbara, CA",soundboard,gd69-01-17.sbd.miller.89798.sbeok.flac16,https://dialadead.com/?date=1969-01-17
+1969-01-17,"Robertson Gym, UC Santa Barbara","Santa Barbara, CA",soundboard,gd69-01-17.sbd.miller.89798.sbeok.flac16,https://dialadead.com/?date=1969-01-17
 1969-01-18,CBS Studios in West Hollywood,"West Hollywood, CA",audience,gd1969-01-18.tv.ukmutt.33931.flac16,https://dialadead.com/?date=1969-01-18
 1969-01-24,Avalon Ballroom,"San Francisco, CA",soundboard,gd1969-01-24.sbd.fix.miller.110304.flac16,https://dialadead.com/?date=1969-01-24
 1969-01-25,Avalon Ballroom,"San Francisco, CA",soundboard,gd69-01-25.sbd.kaplan.7923.sbeok.shnf,https://dialadead.com/?date=1969-01-25
@@ -123,8 +123,8 @@ date,venue,city,recording_type,archive_org_id,play_url
 1969-04-21,The Ark,"Boston, MA",soundboard,gd69-04-21.sbd.bertha-ashley.19841.sbeok.shnf,https://dialadead.com/?date=1969-04-21
 1969-04-22,The Ark,"Boston, MA",soundboard,gd69-04-22.sbd.clugston.68.sbeok.shnf,https://dialadead.com/?date=1969-04-22
 1969-04-23,The Ark,"Boston, MA",soundboard,gd1969-04-23.sbd.miller.98968.sbeok.flac16,https://dialadead.com/?date=1969-04-23
-1969-04-25,Electric Theater,"Chicago, IL",soundboard,gd69-04-25.sbd.2596.sbeok.shnf,https://dialadead.com/?date=1969-04-25
-1969-04-26,Electric Theater,"Chicago, IL",soundboard,gd1969-04-26.sbd.gmb.96449.flac16,https://dialadead.com/?date=1969-04-26
+1969-04-25,Kinetic Playground,"Chicago, IL",soundboard,gd69-04-25.sbd.2596.sbeok.shnf,https://dialadead.com/?date=1969-04-25
+1969-04-26,Kinetic Playground,"Chicago, IL",soundboard,gd1969-04-26.sbd.gmb.96449.flac16,https://dialadead.com/?date=1969-04-26
 1969-04-27,Labor Temple,"Minneapolis, MN",soundboard,gd69-04-27.sbd.cotsman.5070.sbeok.shnf,https://dialadead.com/?date=1969-04-27
 1969-05-03,Winterland Arena,"San Francisco, CA",soundboard,gd1969-05-03.124068.mtx.dusborne.droncit.flac16,https://dialadead.com/?date=1969-05-03
 1969-05-07,"Polo Field, Golden Gate Park","San Francisco, CA",soundboard,gd69-05-07.sbd.cotsman.6028.sbeok.shnf,https://dialadead.com/?date=1969-05-07
@@ -133,7 +133,7 @@ date,venue,city,recording_type,archive_org_id,play_url
 1969-05-16,Campolindo High School,"Moraga, CA",soundboard,gd69-05-16.sbd.clugston.6316.sbeok.shnf,https://dialadead.com/?date=1969-05-16
 1969-05-23,Seminole Indian Village,"Hollywood, FL",soundboard,gd69-05-23.sbd.kaplan.12223.sbeok.shnf,https://dialadead.com/?date=1969-05-23
 1969-05-24,Seminole Indian Village,"Hollywood, FL",soundboard,gd69-05-24.sbd.kpfa.16177.sbeok.shnf,https://dialadead.com/?date=1969-05-24
-1969-05-29,"Robertson Gym, U.C.S.B.","Santa Barbara, CA",soundboard,gd69-05-29.sbd.jim.14018.sbeok.shnf,https://dialadead.com/?date=1969-05-29
+1969-05-29,"Robertson Gym, UC Santa Barbara","Santa Barbara, CA",soundboard,gd69-05-29.sbd.jim.14018.sbeok.shnf,https://dialadead.com/?date=1969-05-29
 1969-05-30,Springer's Inn,"Portland, OR",soundboard,gd1969-05-30.sbd.miller.87516.sbeok.flac16,https://dialadead.com/?date=1969-05-30
 1969-05-31,"McArthur Court, University of Oregon","Eugene, OR",soundboard,gd69-05-31.sbd.oleynick.76.sbeok.shnf,https://dialadead.com/?date=1969-05-31
 1969-06-01,Avalon Ballroom,"San Francisco, CA",soundboard,gd1969-06-01.136665.sbd.sirmick.flac16,https://dialadead.com/?date=1969-06-01
@@ -142,7 +142,7 @@ date,venue,city,recording_type,archive_org_id,play_url
 1969-06-07,Fillmore West,"San Francisco, CA",soundboard,gd69-06-07.sbd.kaplan.9074.sbeok.shnf,https://dialadead.com/?date=1969-06-07
 1969-06-08,Fillmore West,"San Francisco, CA",soundboard,gd69-06-08.sbd.cotsman.19285.sbeok.shnf,https://dialadead.com/?date=1969-06-08
 1969-06-11,California Hall,"San Francisco, CA",audience,gd1969-06-11.145953.aud.flac1644,https://dialadead.com/?date=1969-06-11
-1969-06-13,Fresno Convention Center,"Fresno, CA",soundboard,gd69-06-13.sbd.barbella.7775.sbeok.shnf,https://dialadead.com/?date=1969-06-13
+1969-06-13,Selland Arena,"Fresno, CA",soundboard,gd69-06-13.sbd.barbella.7775.sbeok.shnf,https://dialadead.com/?date=1969-06-13
 1969-06-14,Monterey Performing Arts Center,"Monterey, CA",soundboard,gd69-06-14.sbd.skinner.5182.sbeok.shnf,https://dialadead.com/?date=1969-06-14
 1969-06-20,Pacific Recording Studios,"San Mateo, CA",soundboard,gd1969-06-20.gd.aoxomoxoa.32074.sbefail.shnf,https://dialadead.com/?date=1969-06-20
 1969-06-21,Fillmore East,"New York, NY",soundboard,gd1969-06-21.sbd-late.bove.2195.sbeok.shnf,https://dialadead.com/?date=1969-06-21
@@ -150,8 +150,8 @@ date,venue,city,recording_type,archive_org_id,play_url
 1969-06-27,Veterans Auditorium,"Santa Rosa, CA",soundboard,gd69-06-27.sbd.samaritano.20547.sbeok.shnf,https://dialadead.com/?date=1969-06-27
 1969-06-28,Veterans Auditorium,"Santa Rosa, CA",soundboard,gd69-06-28.sbd.samaritano.20548.sbeok.shnf,https://dialadead.com/?date=1969-06-28
 1969-07-03,Reed's Ranch,"Colorado Springs, CO",soundboard,gd1969-07-03.132377.sbd.miller.flac16,https://dialadead.com/?date=1969-07-03
-1969-07-04,Electric Theater,"Chicago, IL",soundboard,gd69-07-04.sbd.sirmick.remaster.29294.shnf,https://dialadead.com/?date=1969-07-04
-1969-07-05,Electric Theater,"Chicago, IL",soundboard,gd69-07-05.sbd.cotsman.4282.sbefail.shnf,https://dialadead.com/?date=1969-07-05
+1969-07-04,Kinetic Playground,"Chicago, IL",soundboard,gd69-07-04.sbd.sirmick.remaster.29294.shnf,https://dialadead.com/?date=1969-07-04
+1969-07-05,Kinetic Playground,"Chicago, IL",soundboard,gd69-07-05.sbd.cotsman.4282.sbefail.shnf,https://dialadead.com/?date=1969-07-05
 1969-07-07,Piedmont Park,"Atlanta, GA",soundboard,gd69-07-07.sbd.clugston.3116.sbeok.shnf,https://dialadead.com/?date=1969-07-07
 1969-07-11,"NY State Pavilion, Flushing Meadows Park","Queens, NY",soundboard,gd1969-07-11.123417.sbd.latvala.lee.smith.flac24,https://dialadead.com/?date=1969-07-11
 1969-07-12,"NY State Pavilion, Flushing Meadows Park","Queens, NY",soundboard + audience,gd69-07-12.sbd-aud.hanno.4645.sbeok.shnf,https://dialadead.com/?date=1969-07-12
@@ -248,7 +248,7 @@ date,venue,city,recording_type,archive_org_id,play_url
 1970-06-05,Fillmore West,"San Francisco, CA",soundboard,gd70-06-05.sbd.hanno.7589.sbefail.shnf,https://dialadead.com/?date=1970-06-05
 1970-06-06,Fillmore West,"San Francisco, CA",soundboard,gd70-06-06.sbd.ashley.2172.sbeok.shnf,https://dialadead.com/?date=1970-06-06
 1970-06-07,Fillmore West,"San Francisco, CA",soundboard,gd70-06-07.sbd.hollister.98.sbeok.shnf,https://dialadead.com/?date=1970-06-07
-1970-06-13,Red Vest,"Oahu, HI",soundboard,gd70-06-13.sbd.hanno.9079.sbefail.shnf,https://dialadead.com/?date=1970-06-13
+1970-06-13,Honolulu Civic Auditorium,"Honolulu, HI",soundboard,gd70-06-13.sbd.hanno.9079.sbefail.shnf,https://dialadead.com/?date=1970-06-13
 1970-06-21,"Pauley Ballroom, U. of California","Berkeley, CA",audience,gd70-06-21.aud.hanno.6160.sbeok.shnf,https://dialadead.com/?date=1970-06-21
 1970-06-24,Capitol Theatre,"Port Chester, NY",audience,gd_nrps70-06-24.aud.pcrp5.23062.sbeok.flacf,https://dialadead.com/?date=1970-06-24
 1970-07-01,Winnipeg Fairgrounds,"Winnipeg, Manitoba, Canada",soundboard,gd70-07-01.sbd.cotsman.9624.sbeok.shnf,https://dialadead.com/?date=1970-07-01
@@ -257,7 +257,7 @@ date,venue,city,recording_type,archive_org_id,play_url
 1970-07-12,Fillmore East,"New York, NY",audience,gd1970-07-12.aud.unknown.sirmick.24663.sbefail.shnf,https://dialadead.com/?date=1970-07-12
 1970-07-14,Euphoria Ballroom,"San Rafael, CA",soundboard,gd70-07-14.sbd.cotsman.17815.sbeok.shnf,https://dialadead.com/?date=1970-07-14
 1970-07-16,Euphoria Ballroom,"San Rafael, CA",soundboard,gd70-07-16.sbd.clugston.6485.sbeok.shnf,https://dialadead.com/?date=1970-07-16
-1970-07-30,The Matrix,"San Francisco, CA",soundboard,gd70-07-30.sbd.cotsman.17077.sbeok.shnf,https://dialadead.com/?date=1970-07-30
+1970-07-30,Lion's Share,"San Anselmo, CA",soundboard,gd70-07-30.sbd.cotsman.17077.sbeok.shnf,https://dialadead.com/?date=1970-07-30
 1970-08-05,"Golden Hall, San Diego Community Concourse","San Diego, CA",soundboard,gd70-08-05.sbd.jupile.17271.sbeok.shnf,https://dialadead.com/?date=1970-08-05
 1970-08-17,Fillmore West,"San Francisco, CA",audience,gd70-08-17.aud.cotsman.12073.sbeok.shnf,https://dialadead.com/?date=1970-08-17
 1970-08-18,Fillmore West,"San Francisco, CA",audience,gd70-08-18.aud.yerys.1346.sbeok.shnf,https://dialadead.com/?date=1970-08-18
@@ -354,7 +354,7 @@ date,venue,city,recording_type,archive_org_id,play_url
 1971-10-24,Eastown Theater,"Detroit, MI",soundboard,gd1971-10-24.sbd.miller.125887.flac16,https://dialadead.com/?date=1971-10-24
 1971-10-26,"The Palestra, U. of Rochester","Rochester, NY",soundboard,gd71-10-26.sbd.cotsman.9761.sbeok.shnf,https://dialadead.com/?date=1971-10-26
 1971-10-27,Onondaga County War Memorial,"Syracuse, NY",soundboard,gd1971-10-27.sbd.miller.32668.sbeok.flac16,https://dialadead.com/?date=1971-10-27
-1971-10-29,Allan Theater,"Cleveland, OH",soundboard,gd71-10-29.sbd.miller.24999.sbeok.shnf,https://dialadead.com/?date=1971-10-29
+1971-10-29,Allen Theatre,"Cleveland, OH",soundboard,gd71-10-29.sbd.miller.24999.sbeok.shnf,https://dialadead.com/?date=1971-10-29
 1971-10-30,Taft Auditorium,"Cincinnati, OH",soundboard,gd1971-10-30.sbd.130823.MrBill.flac16,https://dialadead.com/?date=1971-10-30
 1971-10-31,Ohio Theatre,"Columbus, OH",soundboard,gd1971-10-31.142426.sbd.gans.eaton.miller.flac1644,https://dialadead.com/?date=1971-10-31
 1971-11-06,Harding Theater,"San Francisco, CA",soundboard,gd71-11-06.sbd.lai.6253.sbefail.shnf,https://dialadead.com/?date=1971-11-06
@@ -400,7 +400,7 @@ date,venue,city,recording_type,archive_org_id,play_url
 1972-05-04,L'Olympia,"Paris, France",soundboard,gd1972-05-04.sbd.miller.77294.sbeok.flac16,https://dialadead.com/?date=1972-05-04
 1972-05-07,Bickershaw Festival,"Wigan, England",soundboard + audience,gd72-05-07.sbd-aud.clugston.9193.sbeok.shnf,https://dialadead.com/?date=1972-05-07
 1972-05-10,Concertgebouw,"Amsterdam, Netherlands",soundboard,gd72-05-10.sbd.kaplan.1582.sbeok.shnf,https://dialadead.com/?date=1972-05-10
-1972-05-11,Rotterdam Civic Hall,"Rotterdam, Netherlands",soundboard,gd72-05-11.sbd.samaritano.9357.sbeok.shnf,https://dialadead.com/?date=1972-05-11
+1972-05-11,De Doelen,"Rotterdam, Netherlands",soundboard,gd72-05-11.sbd.samaritano.9357.sbeok.shnf,https://dialadead.com/?date=1972-05-11
 1972-05-13,Lille Fairgrounds,"Lille, France",soundboard,gd72-05-13.sbd.ladner.3457.sbeok.shnf,https://dialadead.com/?date=1972-05-13
 1972-05-16,Radio Luxembourg,"Luxembourg, Luxembourg",soundboard,gd72-05-16.sbd.unknown.10353.sbeok.shnf,https://dialadead.com/?date=1972-05-16
 1972-05-18,Kongressaal - Deutsches Museum,"Munich, Germany",soundboard,gd1972-05-18.sbd.miller.79057.sbeok.flac16,https://dialadead.com/?date=1972-05-18
@@ -450,7 +450,7 @@ date,venue,city,recording_type,archive_org_id,play_url
 1972-10-30,Ford Auditorium,"Detroit, MI",audience,gd72-10-30.aud.cotsman.10915.sbeok.shnf,https://dialadead.com/?date=1972-10-30
 1972-11-12,Soldiers and Sailors Memorial Hall,"Kansas City, KS",soundboard,gd72-11-12.sbd.cotsman.9771.sbeok.shnf,https://dialadead.com/?date=1972-11-12
 1972-11-13,Soldiers and Sailors Memorial Hall,"Kansas City, KS",audience,gd72-11-13.aud.hanno.10089.sbeok.shnf,https://dialadead.com/?date=1972-11-13
-1972-11-14,Oklahoma City Music Hall,"Oklahoma City, OK",soundboard,gd72-11-14.sbd.miller.22024.sbeok.shnf,https://dialadead.com/?date=1972-11-14
+1972-11-14,Civic Center Music Hall,"Oklahoma City, OK",soundboard,gd72-11-14.sbd.miller.22024.sbeok.shnf,https://dialadead.com/?date=1972-11-14
 1972-11-15,Civic Center Music Hall,"Oklahoma City, OK",soundboard,gd1972-11-15.sbd.miller.110631.flac16,https://dialadead.com/?date=1972-11-15
 1972-11-17,Century II Convention Hall,"Wichita, KS",soundboard,gd72-11-17.sbd.warner.15982.sbeok.shnf,https://dialadead.com/?date=1972-11-17
 1972-11-18,Hofheinz Pavilion,"Houston, TX",soundboard,gd1972-11-18.123077.sbd.miller.flac16,https://dialadead.com/?date=1972-11-18
@@ -484,7 +484,7 @@ date,venue,city,recording_type,archive_org_id,play_url
 1973-03-31,Buffalo Memorial Auditorium,"Buffalo, NY",soundboard,gd73-03-31.sbd.yerys.2237.sbeok.shnf,https://dialadead.com/?date=1973-03-31
 1973-04-02,Boston Garden,"Boston, MA",soundboard,gd73-04-02.sbd.miller.17346.sbeok.shnf,https://dialadead.com/?date=1973-04-02
 1973-05-13,Des Moines State Fairgrounds,"Des Moines, IA",soundboard,gd73-05-13.sbd.powell-ladner.24997.sbeok.shnf,https://dialadead.com/?date=1973-05-13
-1973-05-20,"Stadium, U.C Santa Barbara","Santa Barbara, CA",soundboard,gd73-05-20.sbd-patched.schlissel.24495.sbeok.shnf,https://dialadead.com/?date=1973-05-20
+1973-05-20,"Harder Stadium, UC Santa Barbara","Santa Barbara, CA",soundboard,gd73-05-20.sbd-patched.schlissel.24495.sbeok.shnf,https://dialadead.com/?date=1973-05-20
 1973-05-26,Kezar Stadium,"San Francisco, CA",soundboard,gd73-05-26.sbd.cribbs.17076.sbeok.shnf,https://dialadead.com/?date=1973-05-26
 1973-06-09,Robert F. Kennedy Stadium,"Washington, DC",soundboard,gd73-06-09.sbd.hollister.172.sbeok.shnf,https://dialadead.com/?date=1973-06-09
 1973-06-10,Robert F. Kennedy Stadium,"Washington, DC",soundboard,gd73-06-10.sbd.hollister.174.sbeok.shnf,https://dialadead.com/?date=1973-06-10
@@ -546,11 +546,11 @@ date,venue,city,recording_type,archive_org_id,play_url
 1974-05-17,P.N.E. Coliseum,"Vancouver, BC, Canada",soundboard,gd1974-05-17.sbd.miller.89972.sbeok.flac16,https://dialadead.com/?date=1974-05-17
 1974-05-19,Portland Memorial Coliseum,"Portland, OR",soundboard,gd74-05-19.sbd.clugston.6957.sbeok.shnf,https://dialadead.com/?date=1974-05-19
 1974-05-21,"Edmundson Pavilion, U of Washington","Seattle, WA",soundboard,gd74-05-21.sbd.belkin.2597.sbefail.shnf,https://dialadead.com/?date=1974-05-21
-1974-05-25,"Campus Stadium, UC Santa Barbara","Goleta, CA",soundboard,gd74-05-25.sbd.moog.2635.sbeok.shnf,https://dialadead.com/?date=1974-05-25
+1974-05-25,"Harder Stadium, UC Santa Barbara","Santa Barbara, CA",soundboard,gd74-05-25.sbd.moog.2635.sbeok.shnf,https://dialadead.com/?date=1974-05-25
 1974-06-08,Oakland-Alameda County Coliseum Stadium,"Oakland, CA",soundboard,gd1974-06-08.sbd.miller.97268.sbeok.flac16,https://dialadead.com/?date=1974-06-08
 1974-06-16,Des Moines State Fair Grandstand,"Des Moines, IA",soundboard,gd74-06-16.sbd.fink.17701.sbeok.shnf,https://dialadead.com/?date=1974-06-16
 1974-06-18,Freedom Hall,"Louisville, KY",soundboard,gd74-06-18.sbd.sacks.209.sbefail.shnf,https://dialadead.com/?date=1974-06-18
-1974-06-20,Atlanta Municipal Auditorium,"Atlanta, GA",soundboard,gd74-06-20.sbd.clugston.2179.sbeok.shnf,https://dialadead.com/?date=1974-06-20
+1974-06-20,The Omni,"Atlanta, GA",soundboard,gd74-06-20.sbd.clugston.2179.sbeok.shnf,https://dialadead.com/?date=1974-06-20
 1974-06-22,Jai-Alai Fronton,"Miami, FL",soundboard,gd74-06-22.sbd.obv.30972.flacf,https://dialadead.com/?date=1974-06-22
 1974-06-23,Jai-Alai Fronton,"Miami, FL",soundboard,gd74-06-23.sbd.cribbs.16780.sbeok.shnf,https://dialadead.com/?date=1974-06-23
 1974-06-26,Providence Civic Center,"Providence, RI",soundboard,gd1974-06-26.140081.sbd.miller.patched.flac1644,https://dialadead.com/?date=1974-06-26
@@ -562,13 +562,13 @@ date,venue,city,recording_type,archive_org_id,play_url
 1974-07-27,Roanoke Civic Center,"Roanoke, VA",soundboard,gd74-07-27.sbd.kaplan.2420.sbeok.shnf,https://dialadead.com/?date=1974-07-27
 1974-07-29,Capital Centre,"Landover, MD",soundboard,gd1974-07-29.sbd.miller.107756.flac16,https://dialadead.com/?date=1974-07-29
 1974-07-31,Dillon Stadium,"Hartford, CT",soundboard,gd1974-07-31.sbd.miller.32353.sbeok.flac16,https://dialadead.com/?date=1974-07-31
-1974-08-04,Philadelphia Civic Arena,"Philadelphia, PA",soundboard,gd74-08-04.sbd.sacks.1574.sbeok.shnf,https://dialadead.com/?date=1974-08-04
-1974-08-05,Philadelphia Civic Arena,"Philadelphia, PA",soundboard,gd1974-08-05.131660.mtx.dusborne.flac16,https://dialadead.com/?date=1974-08-05
+1974-08-04,Philadelphia Civic Center,"Philadelphia, PA",soundboard,gd74-08-04.sbd.sacks.1574.sbeok.shnf,https://dialadead.com/?date=1974-08-04
+1974-08-05,Philadelphia Civic Center,"Philadelphia, PA",soundboard,gd1974-08-05.131660.mtx.dusborne.flac16,https://dialadead.com/?date=1974-08-05
 1974-08-06,Roosevelt Stadium,"Jersey City, NJ",soundboard,gd74-08-06.sbd.deadlists.1463.sbeok.shnf,https://dialadead.com/?date=1974-08-06
 1974-09-09,Alexandra Palace,"London, England",soundboard,gd1974-09-09.135655.sbd.new.patched.miller.flac16,https://dialadead.com/?date=1974-09-09
 1974-09-10,Alexandra Palace,"London, England",soundboard,gd74-09-10.sbd.samaritano.18806.sbeok.shnf,https://dialadead.com/?date=1974-09-10
 1974-09-11,Alexandra Palace,"London, England",soundboard,gd74-09-11.sbd.powell.12183.sbeok.shnf,https://dialadead.com/?date=1974-09-11
-1974-09-14,Olympia Halle,"Munich, Germany",soundboard,gd74-09-14.sbd.miller.30653.sbeok.flacf,https://dialadead.com/?date=1974-09-14
+1974-09-14,Olympiahalle,"Munich, Germany",soundboard,gd74-09-14.sbd.miller.30653.sbeok.flacf,https://dialadead.com/?date=1974-09-14
 1974-09-18,Parc des Expositions,"Dijon, France",soundboard,gd74-09-18.sbd.miller.20732.sbeok.shnf,https://dialadead.com/?date=1974-09-18
 1974-09-20,Palais Des Sports,"Paris, France",soundboard,gd74-09-20.sbd.gasperini.5648.sbeok.shnf,https://dialadead.com/?date=1974-09-20
 1974-09-21,Palais Des Sports,"Paris, France",soundboard,gd74-09-21.sbd.miller.30654.sbeok.flacf,https://dialadead.com/?date=1974-09-21
@@ -646,7 +646,7 @@ date,venue,city,recording_type,archive_org_id,play_url
 1976-12-31,Cow Palace,"Daly City, CA",soundboard,gd1976-12-31.fm.hollister.15114.shnf,https://dialadead.com/?date=1976-12-31
 1977-02-17,Sound City,"Van Nuys, CA",soundboard,gd1977-02-17.145591.Goody-pitch-fix.flac1644,https://dialadead.com/?date=1977-02-17
 1977-02-26,Swing Auditorium,"San Bernardino, CA",soundboard,gd77-02-26.sbd.alphadog.9752.sbeok.shnf,https://dialadead.com/?date=1977-02-26
-1977-02-27,"Robertson Gym, U.C.S.B.","Santa Barbara, CA",audience,gd77-02-27.bertrando.vernon.10378.sbeok.shnf,https://dialadead.com/?date=1977-02-27
+1977-02-27,"Robertson Gym, UC Santa Barbara","Santa Barbara, CA",audience,gd77-02-27.bertrando.vernon.10378.sbeok.shnf,https://dialadead.com/?date=1977-02-27
 1977-03-01,"Fan mix, spring 1977 tour",,soundboard,gd1977-03-01.150848.sbd.flac16,https://dialadead.com/?date=1977-03-01
 1977-03-18,Winterland Arena,"San Francisco, CA",soundboard,gd77-03-18.sbd.unknown.254.sbeok.shnf,https://dialadead.com/?date=1977-03-18
 1977-03-19,Winterland Arena,"San Francisco, CA",soundboard,gd77-03-19.sbd.chinacat.255.sbeok.shnf,https://dialadead.com/?date=1977-03-19
@@ -748,7 +748,7 @@ date,venue,city,recording_type,archive_org_id,play_url
 1978-05-14,Providence Civic Center,"Providence, RI",soundboard,gd1978-05-14.sbd.miller.108996.flac16,https://dialadead.com/?date=1978-05-14
 1978-05-16,Uptown Theatre,"Chicago, IL",audience,gd78-05-16.akg.weiner.8333.sbeok.shnf,https://dialadead.com/?date=1978-05-16
 1978-05-17,Uptown Theatre,"Chicago, IL",soundboard,gd1978-05-17.sbd.scotton.miller.109000.flac16,https://dialadead.com/?date=1978-05-17
-1978-06-04,Campus Stadium - University Of California,"Santa Barbara, CA",soundboard,gd1978-06-04.sbd.cantor.miller.94407.sbeok.flac16,https://dialadead.com/?date=1978-06-04
+1978-06-04,"Harder Stadium, UC Santa Barbara","Santa Barbara, CA",soundboard,gd1978-06-04.sbd.cantor.miller.94407.sbeok.flac16,https://dialadead.com/?date=1978-06-04
 1978-06-25,"Autzen Stadium, U. of Oregon","Eugene, OR",soundboard,gd78-06-25.sbd.cotsman.7048.sbefail.shnf,https://dialadead.com/?date=1978-06-25
 1978-07-01,Arrowhead Stadium,"Kansas City, MO",audience,gd78-07-01.wagner.unknown.7355.sbeok.shnf,https://dialadead.com/?date=1978-07-01
 1978-07-03,St. Paul Civic Center,"St. Paul, MN",audience,gd78-07-03.wagner.7356.sbeok.shnf,https://dialadead.com/?date=1978-07-03
@@ -974,7 +974,7 @@ date,venue,city,recording_type,archive_org_id,play_url
 1981-03-21,Rainbow Theater,"London, England",soundboard,gd81-03-21.sbd.clugston.6666.sbeok.shnf,https://dialadead.com/?date=1981-03-21
 1981-03-23,Rainbow Theater,"London, England",audience,gd81-03-23.aud.macdonald.6685.sbeok.shnf,https://dialadead.com/?date=1981-03-23
 1981-03-24,Rainbow Theater,"London, England",audience,gd81-03-24.streeter.schlissel.10532.sbeok.shnf,https://dialadead.com/?date=1981-03-24
-1981-03-28,Gruga Halle,"Essen, Germany",soundboard,gd81-03-28.fm.hanno.3306.sbefail.shnf,https://dialadead.com/?date=1981-03-28
+1981-03-28,Grugahalle,"Essen, Germany",soundboard,gd81-03-28.fm.hanno.3306.sbefail.shnf,https://dialadead.com/?date=1981-03-28
 1981-04-25,The Stone,"San Francisco, CA",soundboard,gd1981-04-25.sbd.gems.103640.flac16,https://dialadead.com/?date=1981-04-25
 1981-04-30,Greensboro Coliseum,"Greensboro, NC",soundboard,gd1981-04-30.sbd.miller.91728.flac16,https://dialadead.com/?date=1981-04-30
 1981-05-01,Hampton Coliseum,"Hampton, VA",soundboard,gd1981-05-01.sbd.hinko.29087.sbeok.flacf,https://dialadead.com/?date=1981-05-01
@@ -1023,7 +1023,7 @@ date,venue,city,recording_type,archive_org_id,play_url
 1981-10-08,Forum Theater,"Copenhagen, Denmark",soundboard,gd81-10-08.sbd.macdonald.7918.sbeok.shnf,https://dialadead.com/?date=1981-10-08
 1981-10-10,StadtHalle,"Bremen, Germany",soundboard,gd81-10-10.sbd.jim.12998.sbefail.shnf,https://dialadead.com/?date=1981-10-10
 1981-10-11,Club Melk Weg,"Amsterdam, Netherlands",audience,gd81-10-11.aud.stevens.7917.sbeok.shnf,https://dialadead.com/?date=1981-10-11
-1981-10-12,Olympia Halle,"Munich, Germany",soundboard,gd81-10-12.sbd.macdonald.7916.sbeok.shnf,https://dialadead.com/?date=1981-10-12
+1981-10-12,Olympiahalle,"Munich, Germany",soundboard,gd81-10-12.sbd.macdonald.7916.sbeok.shnf,https://dialadead.com/?date=1981-10-12
 1981-10-13,Walter Koebel Halle,"Rüsselsheim, Germany",soundboard,gd81-10-13.sbd.jim.13143.sbefail.shnf,https://dialadead.com/?date=1981-10-13
 1981-10-15,Club Melk Weg,"Amsterdam, Netherlands",audience,gd81-10-15.aud-michael-the-belgian.unknown.25829.sbeok.shnf,https://dialadead.com/?date=1981-10-15
 1981-10-16,Club Melk Weg,"Amsterdam, Netherlands",soundboard,gd81-10-16.sbd.vinson.1217.sbeok.shnf,https://dialadead.com/?date=1981-10-16
@@ -1114,7 +1114,7 @@ date,venue,city,recording_type,archive_org_id,play_url
 1983-03-30,Warfield Theatre,"San Francisco, CA",soundboard,gd83-03-30.sbd.bennett.10919.sbeok.shnf,https://dialadead.com/?date=1983-03-30
 1983-03-31,Warfield Theatre,"San Francisco, CA",soundboard,gd1983-03-31.sbd.miller.32306.sbeok.flac16,https://dialadead.com/?date=1983-03-31
 1983-04-09,Hampton Coliseum,"Hampton, VA",soundboard,gd83-04-09.sbd.miller.27703.sbeok.shnf,https://dialadead.com/?date=1983-04-09
-1983-04-10,Morgantown Civic Center,"Morgantown, WV",soundboard,gd83-04-10.sbd.harrell.16579.sbeok.shnf,https://dialadead.com/?date=1983-04-10
+1983-04-10,West Virginia University Coliseum,"Morgantown, WV",soundboard,gd83-04-10.sbd.harrell.16579.sbeok.shnf,https://dialadead.com/?date=1983-04-10
 1983-04-12,Broome County Arena,"Binghamton, NY",soundboard,gd83-04-12.sbd.dodd.10075.sbeok.shnf,https://dialadead.com/?date=1983-04-12
 1983-04-13,"Patrick Gymnasium, University of Vermont","Burlington, VT",soundboard,gd83-04-13.sbd.sacks.1614.sbeok.shnf,https://dialadead.com/?date=1983-04-13
 1983-04-15,Rochester Community War Memorial Auditorium,"Rochester, NY",soundboard,gd1983-04-15.sbd.miller.32780.sbeok.flac16,https://dialadead.com/?date=1983-04-15
@@ -1268,7 +1268,7 @@ date,venue,city,recording_type,archive_org_id,play_url
 1985-06-16,"Greek Theatre, University of California","Berkeley, CA",soundboard,gd1985-06-16.sbd-pcm.miller.79021.sbeok.flac16,https://dialadead.com/?date=1985-06-16
 1985-06-21,Alpine Valley Music Theatre,"East Troy, WI",soundboard,gd85-06-21.sbd.barbella.11492.sbeok.shnf,https://dialadead.com/?date=1985-06-21
 1985-06-22,Alpine Valley Music Theatre,"East Troy, WI",soundboard,gd1985-06-22.sbd.hillwig.13478.sbeok.shnf,https://dialadead.com/?date=1985-06-22
-1985-06-24,River Bend Music Center,"Cincinnati, OH",soundboard,gd85-06-24.sbd.miller.25315.sbeok.shnf,https://dialadead.com/?date=1985-06-24
+1985-06-24,Riverbend Music Center,"Cincinnati, OH",soundboard,gd85-06-24.sbd.miller.25315.sbeok.shnf,https://dialadead.com/?date=1985-06-24
 1985-06-25,Blossom Music Center,"Cuyahoga Falls, OH",soundboard,gd85-06-25.sbd.miller.18663.sbeok.shnf,https://dialadead.com/?date=1985-06-25
 1985-06-27,Saratoga Performing Arts Center,"Saratoga Springs, NY",soundboard,gd85-06-27.sbd.clugston.6104.sbeok.shnf,https://dialadead.com/?date=1985-06-27
 1985-06-28,Hershey Park Stadium,"Hershey, PA",soundboard,gd85-06-28.sbd.lemon2.5822.sbeok.shnf,https://dialadead.com/?date=1985-06-28
@@ -1384,7 +1384,7 @@ date,venue,city,recording_type,archive_org_id,play_url
 1987-05-02,"Frost Amphitheatre, Stanford University","Palo Alto, CA",soundboard,gd1987-05-02.sbd.walker-scotton.miller.83737.sbeok.flac16,https://dialadead.com/?date=1987-05-02
 1987-05-03,"Frost Amphitheatre, Stanford University","Palo Alto, CA",soundboard,gd1987-05-03.sbd.walker-scotton.miller.83738.sbeok.flac16,https://dialadead.com/?date=1987-05-03
 1987-05-09,Laguna Seca Raceway,"Monterey, CA",soundboard,gd1987-05-09.sbd.walker-scotton.miller.83749.sbeok.flac16,https://dialadead.com/?date=1987-05-09
-1987-05-10,Laguna Seca Recreation Area,"Monterey, CA",soundboard,gd87-05-10.sbd.schneiderman.2256.sbeok.shnf,https://dialadead.com/?date=1987-05-10
+1987-05-10,Laguna Seca Raceway,"Monterey, CA",soundboard,gd87-05-10.sbd.schneiderman.2256.sbeok.shnf,https://dialadead.com/?date=1987-05-10
 1987-06-01,Club Front Studio,"San Rafael, CA",soundboard,gd1987-06-01.147314.sbd.flac1648,https://dialadead.com/?date=1987-06-01
 1987-06-12,Ventura County Fairgrounds,"Ventura, CA",soundboard,gd87-06-12.sbd.bertha-ashley.14854.sbeok.shnf,https://dialadead.com/?date=1987-06-12
 1987-06-13,Ventura County Fairgrounds,"Ventura, CA",soundboard,gd87-06-13.sbd.clugston.11895.sbefail.shnf,https://dialadead.com/?date=1987-06-13
@@ -1487,9 +1487,9 @@ date,venue,city,recording_type,archive_org_id,play_url
 1988-07-15,"Greek Theatre, University of California","Berkeley, CA",soundboard,gd1988-07-15.141964.UltraMatrix.sbd.cm.miller.flac1644,https://dialadead.com/?date=1988-07-15
 1988-07-16,"Greek Theatre, University of California","Berkeley, CA",soundboard,gd88-07-16.sbd-matrix.braverman.10080.sbeok.shnf,https://dialadead.com/?date=1988-07-16
 1988-07-17,"Greek Theatre, University of California","Berkeley, CA",soundboard,gd88-07-17.sbd.jeffm.1808.sbeok.shnf,https://dialadead.com/?date=1988-07-17
-1988-07-29,Laguna Seca Recreation Area,"Monterey, CA",soundboard,gd88-07-29.sbd.hayum.5395.sbeok.shnf,https://dialadead.com/?date=1988-07-29
-1988-07-30,Laguna Seca Recreation Area,"Monterey, CA",audience,gd88-07-30.nak700-reutelhuber.miller.21092.sbeok.shnf,https://dialadead.com/?date=1988-07-30
-1988-07-31,Laguna Seca Recreation Area,"Monterey, CA",soundboard,gd88-07-31.sbd.dauria.1669.sbeok.shnf,https://dialadead.com/?date=1988-07-31
+1988-07-29,Laguna Seca Raceway,"Monterey, CA",soundboard,gd88-07-29.sbd.hayum.5395.sbeok.shnf,https://dialadead.com/?date=1988-07-29
+1988-07-30,Laguna Seca Raceway,"Monterey, CA",audience,gd88-07-30.nak700-reutelhuber.miller.21092.sbeok.shnf,https://dialadead.com/?date=1988-07-30
+1988-07-31,Laguna Seca Raceway,"Monterey, CA",soundboard,gd88-07-31.sbd.dauria.1669.sbeok.shnf,https://dialadead.com/?date=1988-07-31
 1988-08-26,Tacoma Dome,"Tacoma, WA",soundboard,gd1988-08-26.143125.sbd.ultramatrix.block.blackwood.miller.clugston.flac1648,https://dialadead.com/?date=1988-08-26
 1988-08-28,"Autzen Stadium, U. of Oregon","Eugene, OR",soundboard,gd88-08-28.sbd.ladner.31107.sbeok.flacf,https://dialadead.com/?date=1988-08-28
 1988-09-02,Capital Centre,"Landover, MD",soundboard,gd1988-09-02.sbd.miller.28799.sbeok.flac16,https://dialadead.com/?date=1988-09-02
@@ -1655,7 +1655,7 @@ date,venue,city,recording_type,archive_org_id,play_url
 1990-09-27,Club Front Studio,"San Rafael, CA",soundboard,gd1990-09-27.157661.sbd.miller.flac16,https://dialadead.com/?date=1990-09-27
 1990-09-28,Front Street,"San Francisco, CA",soundboard,gd90-09-28.sbd.jeffm.13531.sbeok.shnf,https://dialadead.com/?date=1990-09-28
 1990-10-13,Ice Stadium,"Stockholm, Sweden",soundboard,gd90-10-13.dsbd.hinko.21971.sbeok.shnf,https://dialadead.com/?date=1990-10-13
-1990-10-17,Gruga Halle,"Essen, Germany",soundboard,gd90-10-17.dsbd.wiley.11613.sbeok.shnf,https://dialadead.com/?date=1990-10-17
+1990-10-17,Grugahalle,"Essen, Germany",soundboard,gd90-10-17.dsbd.wiley.11613.sbeok.shnf,https://dialadead.com/?date=1990-10-17
 1990-10-19,Internationales Congress Centrum,"Berlin, Germany",soundboard,gd90-10-19.dsbd-matrix.dieter.12892.sbeok.shnf,https://dialadead.com/?date=1990-10-19
 1990-10-20,Internationales Congress Centrum,"Berlin, Germany",soundboard,gd90-10-20.dsbd-matrix.dieter.12931.sbefail.shnf,https://dialadead.com/?date=1990-10-20
 1990-10-22,Festhalle,"Frankfurt, Germany",soundboard,gd90-10-22.sbd.gardner.8722.sbeok.shnf,https://dialadead.com/?date=1990-10-22
@@ -1910,7 +1910,7 @@ date,venue,city,recording_type,archive_org_id,play_url
 1994-03-30,The Omni,"Atlanta, GA",soundboard,gd94-03-30.sbd.miller.14832.sbeok.shnf,https://dialadead.com/?date=1994-03-30
 1994-03-31,The Omni,"Atlanta, GA",soundboard,gd1994-03-31.sbd.chaser.tetzeli.fix-10930.34841.reflac.flac16,https://dialadead.com/?date=1994-03-31
 1994-04-01,The Omni,"Atlanta, GA",soundboard,gd94-04-01.sbd.miller.14834.sbeok.shnf,https://dialadead.com/?date=1994-04-01
-1994-04-04,Sports Arena,"Orlando, FL",soundboard,gd94-04-04.sbd.ladner.11502.sbeok.shnf,https://dialadead.com/?date=1994-04-04
+1994-04-04,Orlando Arena,"Orlando, FL",soundboard,gd94-04-04.sbd.ladner.11502.sbeok.shnf,https://dialadead.com/?date=1994-04-04
 1994-04-06,Miami Arena,"Miami, FL",audience,gd94-04-06.schoeps.ladner.10311.sbeok.shnf,https://dialadead.com/?date=1994-04-06
 1994-04-07,Miami Arena,"Miami, FL",soundboard,gd94-04-07.dsbd.hinko.20187.sbeok.shnf,https://dialadead.com/?date=1994-04-07
 1994-04-08,Miami Arena,"Miami, FL",audience,gd94-04-08.schoeps.ladner.10503.sbeok.shnf,https://dialadead.com/?date=1994-04-08

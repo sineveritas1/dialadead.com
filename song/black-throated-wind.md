@@ -30,11 +30,11 @@ Story from [“Black-Throated Wind” on Wikipedia](https://en.wikipedia.org/wik
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:35[June 23, 1974](https://dialadead.com/show/1974-06-23) — Jai-Alai Fronton, Miami, FL
-- 9:08[July 21, 1972](https://dialadead.com/show/1972-07-21) — Paramount Northwest Theater, Seattle, WA
-- 8:54[June 26, 1974](https://dialadead.com/show/1974-06-26) — Providence Civic Center, Providence, RI
-- 8:30[March 23, 1972](https://dialadead.com/show/1972-03-23) — Academy of Music, New York, NY
-- 8:26[October 27, 1990](https://dialadead.com/show/1990-10-27) — The Zenith, Paris, France
+- 8:22[October 23, 1972](https://dialadead.com/show/1972-10-23) — Milwaukee Performing Arts Center, Milwaukee, WI
+- 7:22[November 11, 1973](https://dialadead.com/show/1973-11-11) — Winterland Arena, San Francisco, CA
+- 7:21[October 19, 1974](https://dialadead.com/show/1974-10-19) — Winterland Arena, San Francisco, CA
+- 7:08[September 4, 1991](https://dialadead.com/show/1991-09-04) — Richfield Coliseum, Richfield, OH
+- 7:02[June 17, 1994](https://dialadead.com/show/1994-06-17) — Autzen Stadium, U. of Oregon, Eugene, OR
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

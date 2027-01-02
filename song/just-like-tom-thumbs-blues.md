@@ -58,11 +58,11 @@ Story from [“Just Like Tom Thumb's Blues” on Wikipedia](https://en.wikipedia
 
 ## LONGEST VERSIONS ON TAPE
 
-- 8:04[September 12, 1991](https://dialadead.com/show/1991-09-12) — Madison Square Garden, New York, NY
-- 7:07[June 28, 1992](https://dialadead.com/show/1992-06-28) — Deer Creek Music Center, Noblesville, IN
-- 6:59[December 10, 1993](https://dialadead.com/show/1993-12-10) — Los Angeles Sports Arena, Los Angeles, CA
-- 6:57[March 15, 1990](https://dialadead.com/show/1990-03-15) — Capital Centre, Landover, MD
-- 6:47[June 16, 1993](https://dialadead.com/show/1993-06-16) — Freedom Hall, Louisville, KY
+- 6:33[March 22, 1993](https://dialadead.com/show/1993-03-22) — The Omni, Atlanta, GA
+- 6:18[September 12, 1991](https://dialadead.com/show/1991-09-12) — Madison Square Garden, New York, NY
+- 6:17[April 1, 1985](https://dialadead.com/show/1985-04-01) — Cumberland County Civic Center, Portland, ME
+- 6:04[July 27, 1994](https://dialadead.com/show/1994-07-27) — Riverport Amphitheatre, Maryland Heights, MO
+- 6:00[March 16, 1994](https://dialadead.com/show/1994-03-16) — Rosemont Horizon, Rosemont, IL
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

@@ -30,11 +30,11 @@ Story from [“El Paso (song)” on Wikipedia](https://en.wikipedia.org/wiki/El_
 
 ## LONGEST VERSIONS ON TAPE
 
-- 8:08[October 30, 1971](https://dialadead.com/show/1971-10-30) — Taft Auditorium, Cincinnati, OH
-- 8:02[April 26, 1972](https://dialadead.com/show/1972-04-26) — Jahrhunderthalle, Frankfurt, Germany
-- 7:57[March 22, 1972](https://dialadead.com/show/1972-03-22) — Academy of Music, New York, NY
-- 7:33[December 28, 1982](https://dialadead.com/show/1982-12-28) — Oakland Auditorium Arena, Oakland, CA
-- 7:31[June 24, 1995](https://dialadead.com/show/1995-06-24) — Robert F. Kennedy Stadium, Washington, DC
+- 7:57[October 30, 1971](https://dialadead.com/show/1971-10-30) — Taft Auditorium, Cincinnati, OH
+- 7:13[April 27, 1977](https://dialadead.com/show/1977-04-27) — Capitol Theatre, Passaic, NJ
+- 7:00[April 26, 1972](https://dialadead.com/show/1972-04-26) — Jahrhunderthalle, Frankfurt, Germany
+- 6:46[July 6, 1990](https://dialadead.com/show/1990-07-06) — Cardinal Stadium, Louisville, KY
+- 6:26[April 8, 1978](https://dialadead.com/show/1978-04-08) — Veterans Memorial Coliseum, Jacksonville, FL
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

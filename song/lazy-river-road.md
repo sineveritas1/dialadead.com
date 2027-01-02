@@ -19,10 +19,10 @@ The Grateful Dead played Lazy River Road on 66 nights that survive on tape, from
 ## LONGEST VERSIONS ON TAPE
 
 - 9:08[March 17, 1995](https://dialadead.com/show/1995-03-17) — The Spectrum, Philadelphia, PA
-- 8:39[March 26, 1995](https://dialadead.com/show/1995-03-26) — The Omni, Atlanta, GA
-- 8:32[June 19, 1993](https://dialadead.com/show/1993-06-19) — Soldier Field, Chicago, IL
-- 8:22[June 25, 1994](https://dialadead.com/show/1994-06-25) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
-- 8:22[September 16, 1994](https://dialadead.com/show/1994-09-16) — Shoreline Amphitheatre, Mountain View, CA
+- 8:02[March 10, 1993](https://dialadead.com/show/1993-03-10) — Rosemont Horizon, Rosemont, IL
+- 7:34[March 20, 1993](https://dialadead.com/show/1993-03-20) — The Omni, Atlanta, GA
+- 7:32[December 8, 1993](https://dialadead.com/show/1993-12-08) — Los Angeles Sports Arena, Los Angeles, CA
+- 7:31[March 25, 1994](https://dialadead.com/show/1994-03-25) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

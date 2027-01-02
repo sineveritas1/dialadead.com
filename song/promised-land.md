@@ -30,11 +30,11 @@ Story from [“Promised Land (Chuck Berry song)” on Wikipedia](https://en.wiki
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:10[November 3, 1984](https://dialadead.com/show/1984-11-03) — Berkeley Community Theatre, Berkeley, CA
-- 7:00[May 5, 1977](https://dialadead.com/show/1977-05-05) — Veterans Memorial Coliseum, New Haven, CT
-- 6:59[November 29, 1979](https://dialadead.com/show/1979-11-29) — Cleveland Public Auditorium, Cleveland, OH
-- 6:52[April 6, 1982](https://dialadead.com/show/1982-04-06) — The Spectrum, Philadelphia, PA
-- 6:48[December 15, 1978](https://dialadead.com/show/1978-12-15) — Boutwell Auditorium, Birmingham, AL
+- 6:21[August 25, 1993](https://dialadead.com/show/1993-08-25) — Shoreline Amphitheatre, Mountain View, CA
+- 6:09[April 27, 1977](https://dialadead.com/show/1977-04-27) — Capitol Theatre, Passaic, NJ
+- 5:47[June 13, 1994](https://dialadead.com/show/1994-06-13) — Memorial Stadium, Seattle, WA
+- 5:39[October 2, 1976](https://dialadead.com/show/1976-10-02) — Riverfront Arena, Cincinnati, OH
+- 5:33[September 18, 1990](https://dialadead.com/show/1990-09-18) — Madison Square Garden, New York, NY
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

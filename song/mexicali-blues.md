@@ -32,11 +32,11 @@ Story from [“Mexicali Blues (song)” on Wikipedia](https://en.wikipedia.org/w
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:42[March 29, 1995](https://dialadead.com/show/1995-03-29) — The Omni, Atlanta, GA
-- 7:40[November 1, 1979](https://dialadead.com/show/1979-11-01) — Nassau Veterans Memorial Coliseum, Uniondale, NY
-- 7:32[December 27, 1991](https://dialadead.com/show/1991-12-27) — Oakland-Alameda County Coliseum Arena, Oakland, CA
-- 7:32[June 13, 1993](https://dialadead.com/show/1993-06-13) — Rich Stadium, Orchard Park, NY
-- 7:23[March 23, 1972](https://dialadead.com/show/1972-03-23) — Academy of Music, New York, NY
+- 6:41[March 29, 1995](https://dialadead.com/show/1995-03-29) — The Omni, Atlanta, GA
+- 6:33[December 15, 1994](https://dialadead.com/show/1994-12-15) — Los Angeles Sports Arena, Los Angeles, CA
+- 6:31[April 10, 1987](https://dialadead.com/show/1987-04-10) — UIC Pavilion, University of Illinois, Chicago, IL
+- 6:12[June 11, 1991](https://dialadead.com/show/1991-06-11) — Charlotte Coliseum, Charlotte, NC
+- 6:00[May 4, 1979](https://dialadead.com/show/1979-05-04) — Hampton Coliseum, Hampton, VA
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

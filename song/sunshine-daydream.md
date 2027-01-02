@@ -18,11 +18,11 @@ The Grateful Dead played Sunshine Daydream on 42 nights that survive on tape, fr
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:23[April 28, 1991](https://dialadead.com/show/1991-04-28) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
-- 6:38[April 13, 1988](https://dialadead.com/show/1988-04-13) — Rosemont Horizon, Rosemont, IL
 - 6:22[September 12, 1991](https://dialadead.com/show/1991-09-12) — Madison Square Garden, New York, NY
-- 6:20[December 6, 1989](https://dialadead.com/show/1989-12-06) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - 6:11[December 31, 1988](https://dialadead.com/show/1988-12-31) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 5:36[April 28, 1991](https://dialadead.com/show/1991-04-28) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
+- 4:48[July 18, 1989](https://dialadead.com/show/1989-07-18) — Alpine Valley Music Theatre, East Troy, WI
+- 4:40[July 16, 1990](https://dialadead.com/show/1990-07-16) — Rich Stadium, Orchard Park, NY
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

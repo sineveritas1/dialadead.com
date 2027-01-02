@@ -20,9 +20,9 @@ The Grateful Dead played The Wheel on 257 nights that survive on tape, from June
 
 - 13:37[June 29, 1976](https://dialadead.com/show/1976-06-29) — Auditorium Theatre, Chicago, IL
 - 12:17*[August 28, 1981](https://dialadead.com/show/1981-08-28) — Long Beach Arena, Long Beach, CA
-- 10:26[May 7, 1977](https://dialadead.com/show/1977-05-07) — Boston Garden, Boston, MA
-- 9:12[July 16, 1976](https://dialadead.com/show/1976-07-16) — Orpheum Theatre, San Francisco, CA
-- 8:35*[October 1, 1976](https://dialadead.com/show/1976-10-01) — Market Square Arena, Indianapolis, IN
+- 8:53[July 16, 1976](https://dialadead.com/show/1976-07-16) — Orpheum Theatre, San Francisco, CA
+- 8:21[December 14, 1980](https://dialadead.com/show/1980-12-14) — Long Beach Arena, Long Beach, CA
+- 8:18*[October 1, 1976](https://dialadead.com/show/1976-10-01) — Market Square Arena, Indianapolis, IN
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

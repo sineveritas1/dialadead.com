@@ -37,9 +37,9 @@ Story from [“Going Down the Road Feeling Bad” on Wikipedia](https://en.wikip
 ## LONGEST VERSIONS ON TAPE
 
 - 10:34[October 31, 1971](https://dialadead.com/show/1971-10-31) — Ohio Theatre, Columbus, OH
-- 10:29[October 17, 1972](https://dialadead.com/show/1972-10-17) — The Fabulous Fox Theatre, St. Louis, MO
-- 10:24[August 5, 1971](https://dialadead.com/show/1971-08-05) — Hollywood Palladium, Hollywood, CA
 - 10:10[January 12, 1979](https://dialadead.com/show/1979-01-12) — The Spectrum, Philadelphia, PA
+- 10:09[October 17, 1972](https://dialadead.com/show/1972-10-17) — The Fabulous Fox Theatre, St. Louis, MO
+- 10:08[August 5, 1971](https://dialadead.com/show/1971-08-05) — Hollywood Palladium, Hollywood, CA
 - 9:56[October 30, 1971](https://dialadead.com/show/1971-10-30) — Taft Auditorium, Cincinnati, OH
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.

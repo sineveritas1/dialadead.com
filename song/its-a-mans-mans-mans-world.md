@@ -32,9 +32,9 @@ Story from [“It's a Man's Man's Man's World” on Wikipedia](https://en.wikipe
 
 - 12:44[June 5, 1970](https://dialadead.com/show/1970-06-05) — Fillmore West, San Francisco, CA
 - 12:34[August 18, 1970](https://dialadead.com/show/1970-08-18) — Fillmore West, San Francisco, CA
-- 10:00[September 18, 1970](https://dialadead.com/show/1970-09-18) — Fillmore East, New York, NY
 - 9:53[June 4, 1970](https://dialadead.com/show/1970-06-04) — Fillmore West, San Francisco, CA
-- 9:26[May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
+- 9:37[September 18, 1970](https://dialadead.com/show/1970-09-18) — Fillmore East, New York, NY
+- 8:58[May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
 
 Quiet tuning before and after the song is left out, so the track itself can run longer.
 

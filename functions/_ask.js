@@ -38,6 +38,21 @@ export function route(text,d){
   const wants=/\b(?:play(?! (?:at|in|on|there|with)\b)|put on|listen|hear|stream|queue)\b/.test(l)&&!/\b(?:did|does|do) (?:they|the (?:grateful )?dead|the band|he|she|\w+) (?:\w+ )?play\b/.test(l);
   const topical=/^(?:who|why|how (?:did|does|do|was|were|is)|what (?:is|was|were|are|does)|tell me|explain|describe|history)\b/.test(l);
 
+  // How a night felt, and nights by feel
+  let f=/\b(?:feels?|felt|vibe|mood|orb)\b/.test(l)&&!song&&strip(k.replace(/\b(?:how|feels?|feeling|felt|vibe|mood|orb|like|look)\b/g,' '));
+  if(f!==false&&(date||f)&&!/\b(?:songs?|music|band)\b/.test(l)) return ['feel_show',date?{date}:{query:f}];
+  f=q.match(/\b(?:(?:shows?|nights?|concerts?)(?: that (?:feel|felt|are|were))?|anything|something|more|most) (?:like|similar to|close to) (.+)$/i)||q.match(/\bsimilar to (.+)$/i);
+  if(f&&!song&&(date||/\d/.test(f[1]))) return ['match_show',{like:date||trim(f[1])}];
+  if(!song&&!date&&!topical&&/\b(?:nights?|shows?|concerts?)\b/.test(l)){
+    const t={}; let r=' '+k+' '; const see=(re,n,v)=>{if(re.test(r)){t[n]=v;r=r.replace(re,' ');}};
+    see(/\b(?:big|huge|major|long awaited)? ?(?:comebacks?|bust ?outs?|breakouts?)\b/g,'comeback','big');
+    see(/\b(?:long|stretched out|jammy|jammed out) (?:songs?|jams?|versions?)\b|\bjammy\b/g,'songs','long'); see(/\b(?:short|tight) songs?\b/g,'songs','short');
+    see(/\b(?:segues?|(?:ran|run|running|flow(?:s|ed|ing)?|strung) (?:in)?to(?:gether)?(?: each other)?)\b/g,'flow','together');
+    see(/\blong(?= (?:\w+ )?(?:nights?|shows?|concerts?)\b)/g,'show','long'); see(/\bshort(?= (?:\w+ )?(?:nights?|shows?|concerts?)\b)/g,'show','short');
+    see(/\bjerry(?: heavy)?(?= (?:nights?|shows?|concerts?)\b)/g,'singer','jerry'); see(/\bbob(?:by)?(?: heavy)?(?= (?:nights?|shows?|concerts?)\b)/g,'singer','bobby');
+    if(Object.keys(t).length){const q2=strip(r.replace(/\b(?:where|or|but|lots|lot|into|hit)\b/g,' '));return ['match_show',{...t,...(q2?{query:q2}:{})}];}
+  }
+
   // Two things and what ties them
   let m=q.match(/\bconnects? (?!to\b)(.+?) (?:and|with|to) (.+)$/i)||q.match(/\b(?:connections?|links?|relationship) between (.+?) and (.+)$/i)||q.match(/\bhow (?:does|do|is|are|was|were) (.+?) (?:connect(?:ed)?|relate[ds]?|link(?:ed)?|tie[ds]?) (?:to|with) (.+)$/i)||q.match(/\bwhat (?:do|does|did) (.+?) and (.+?) (?:share|have in common)\b/i);
   if(m) return ['dead_connections',{topic:trim(m[1]),to:trim(m[2])}];

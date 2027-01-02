@@ -14,6 +14,8 @@ Connect the MCP server at `https://dialadead.com/mcp` (Streamable HTTP, no login
 | Every version of a song | `every_version` | link to `https://dialadead.com/?song=Dark+Star` |
 | What ties to a person, song, venue, record or night | `dead_connections` | `https://dialadead.com/api/connections?topic=Owsley+Stanley` |
 | What two things share | `dead_connections` with `to` | `https://dialadead.com/api/connections?topic=Dark+Star&to=Winterland` |
+| How a night felt | `feel_show` | `https://dialadead.com/api/feel?date=1977-05-08` |
+| Nights by feel, or like one they love | `match_show` | `https://dialadead.com/api/match?like=1977-05-08` or `?show=long&singer=jerry&comeback=big` |
 | History | `dead_history` | `https://dialadead.com/api/history?q=Wall+of+Sound` |
 
 - Counts are nights that survive on tape, not every time a song was played.

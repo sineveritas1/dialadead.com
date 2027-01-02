@@ -61,12 +61,12 @@ Most people should use the main address above: it has every tool and the player.
 https://dialadead.com/mcp/lean
 ```
 
-- **Under 500 tokens to connect.** The main server takes about 7,000, because it describes 12 tools and all their results.
-- **Two tools, plain words.** `play_dead` gives a link that plays. `ask_dead` covers shows, setlists, songs, history and connections.
+- **Under 500 tokens to connect.** The main server takes about 8,500, because it describes 14 tools and all their results.
+- **Two tools, plain words.** `play_dead` gives a link that plays. `ask_dead` covers shows, setlists, songs, history, connections and how a night felt.
 - **Short answers.** Plain text with links and sources, and no audio file lists.
 - **Same shows and data,** free, with no key.
 
-What it leaves out: the in-chat player, custom mixes and structured results. It matches requests by pattern, so send one clear request at a time. We counted the tokens with OpenAI's o200k tokenizer on December 31, 2026; other models count a little differently. [Server card](https://dialadead.com/mcp/lean/server-card)
+What it leaves out: the in-chat player, custom mixes and structured results. It matches requests by pattern, so send one clear request at a time. We counted the tokens with OpenAI's o200k tokenizer on January 2, 2027; other models count a little differently. [Server card](https://dialadead.com/mcp/lean/server-card)
 
 ## Agent to agent
 
@@ -110,6 +110,12 @@ Tracks in order, with lengths and MP3 stream links.
 **on_this_day, random_show**
 What they say.
 
+**feel_show**
+How a night felt: its orb, drawn in the chat, and the five measured numbers behind it. You can push it.
+
+**match_show**
+Nights by feel, like “a long Jerry night with a big bust-out”, or the nights most like one you love.
+
 **dead_history**
 The stories behind the music: members, songs, venues, gear and culture. From Wikipedia ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), with links to fan essays.
 
@@ -129,7 +135,7 @@ curl -s https://dialadead.com/mcp \
 
 Prefer a skill to MCP? [SKILL.md](https://dialadead.com/.well-known/agent-skills/grateful-dead/SKILL.md) is one small file that shows a coding agent how to use the same lookups over plain web addresses.
 
-It is stateless Streamable HTTP and speaks MCP 2026-07-28 as well as the older handshake versions. The raw data is open too: [Dead Data](https://dialadead.com/data), [shows.json](https://dialadead.com/shows.json), [songs.json](https://dialadead.com/songs.json), [history search](https://dialadead.com/api/history?q=Wall%20of%20Sound), [connections](https://dialadead.com/api/connections?topic=Dark%20Star&to=Winterland), [the listening chart](https://dialadead.com/api/charts?days=7), [openapi.json](https://dialadead.com/openapi.json) and [llms.txt](https://dialadead.com/llms.txt).
+It is stateless Streamable HTTP and speaks MCP 2026-07-28 as well as the older handshake versions. The raw data is open too: [Dead Data](https://dialadead.com/data), [shows.json](https://dialadead.com/shows.json), [songs.json](https://dialadead.com/songs.json), [history search](https://dialadead.com/api/history?q=Wall%20of%20Sound), [connections](https://dialadead.com/api/connections?topic=Dark%20Star&to=Winterland), [the listening chart](https://dialadead.com/api/charts?days=7), [how a night felt](https://dialadead.com/api/feel?date=1977-05-08), [nights like it](https://dialadead.com/api/match?like=1977-05-08), [openapi.json](https://dialadead.com/openapi.json) and [llms.txt](https://dialadead.com/llms.txt).
 
 ## Free means free
 
@@ -141,7 +147,7 @@ Every tool, API and feed costs nothing, and your agent never needs a wallet. Age
 
 ## For AI in the browser
 
-In browsers that support WebMCP, which Chrome is still trying out, an assistant can work the [player](https://dialadead.com/) directly: play a show, play every version of a song, search, pause and skip. No connector needed.
+In browsers that support WebMCP, which Chrome is still trying out, an assistant can work the [player](https://dialadead.com/) directly: play a show, play every version of a song, search, pause, skip, and open the show’s orb. No connector needed.
 
 ## Write your own mix link
 

@@ -1,6 +1,6 @@
 {
   "name": "Dial-A-Dead",
-  "version": "1.10.0",
+  "version": "1.11.0",
   "description": "Grateful Dead music and history specialist. Finds and plays live concerts from 1965-1995, follows songs through the years, and answers questions about the band with sources. Free, no key. Matches requests by pattern, not with a language model: send one clear request at a time. No tickets, new tours or lyrics.",
   "supportedInterfaces": [
     {
@@ -81,6 +81,21 @@
         "Find every Dark Star from 1972",
         "Every Dark Star at Winterland",
         "Longest Playing in the Band"
+      ]
+    },
+    {
+      "id": "feel",
+      "name": "How a night felt, and nights like it",
+      "description": "Five measured numbers for a concert (length, minutes a song, how much ran together, the biggest comeback, Jerry or Bobby), and the nights that match a feel or another night.",
+      "tags": [
+        "music",
+        "recommendation",
+        "statistics"
+      ],
+      "examples": [
+        "How did 5/8/77 feel?",
+        "Nights like 5/8/77",
+        "A long Jerry night with a big comeback"
       ]
     },
     {

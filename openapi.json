@@ -137,6 +137,169 @@
         }
       }
     },
+    "/api/feel": {
+      "get": {
+        "summary": "How a concert felt: five measured numbers, their ranks and colors, and the night most like it",
+        "operationId": "feelShow",
+        "parameters": [
+          {
+            "name": "date",
+            "in": "query",
+            "required": false,
+            "description": "The night, YYYY-MM-DD. Give this or q",
+            "schema": {
+              "type": "string"
+            },
+            "example": "1977-05-08"
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "description": "Everyday words instead of a date. One match is picked at random",
+            "schema": {
+              "type": "string",
+              "maxLength": 100
+            },
+            "example": "Cornell 77"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "400": {
+            "description": "Something is missing from the request"
+          },
+          "404": {
+            "description": "No match"
+          }
+        }
+      }
+    },
+    "/api/match": {
+      "get": {
+        "summary": "Concerts by feel, or most like another night. Give like or at least one trait",
+        "operationId": "matchShow",
+        "parameters": [
+          {
+            "name": "like",
+            "in": "query",
+            "required": false,
+            "description": "Nights most like this date, or a name that fits one night",
+            "schema": {
+              "type": "string",
+              "maxLength": 100
+            },
+            "example": "1977-05-08"
+          },
+          {
+            "name": "show",
+            "in": "query",
+            "required": false,
+            "description": "How long the show ran",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "long",
+                "short"
+              ]
+            },
+            "example": "long"
+          },
+          {
+            "name": "songs",
+            "in": "query",
+            "required": false,
+            "description": "Long, stretched-out songs or short, tight ones",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "long",
+                "short"
+              ]
+            },
+            "example": "long"
+          },
+          {
+            "name": "flow",
+            "in": "query",
+            "required": false,
+            "description": "Songs that ran together or stood apart",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "together",
+                "separate"
+              ]
+            },
+            "example": "together"
+          },
+          {
+            "name": "comeback",
+            "in": "query",
+            "required": false,
+            "description": "A song back after a long time away, or none",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "big",
+                "small"
+              ]
+            },
+            "example": "big"
+          },
+          {
+            "name": "singer",
+            "in": "query",
+            "required": false,
+            "description": "Who sang more than usual",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "jerry",
+                "bobby"
+              ]
+            },
+            "example": "jerry"
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "description": "Only this venue, city, year, tour or era",
+            "schema": {
+              "type": "string",
+              "maxLength": 100
+            },
+            "example": "Brent era"
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 20,
+              "default": 5
+            },
+            "example": 5
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "400": {
+            "description": "Something is missing from the request"
+          },
+          "404": {
+            "description": "No match"
+          }
+        }
+      }
+    },
     "/api/connections": {
       "get": {
         "summary": "Dead Connections: the nights, people, songs, venues, records and essays tied to a topic, or what two topics share",

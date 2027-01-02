@@ -52,9 +52,10 @@ repo root.
 | `longest.json`, `build_lengths.py` | **Generated** top 10 longest versions per song. Lengths that stand out are checked against other tapes of the night (two songs on one track is common); `REAL` lists true ones that check would drop. ~30 min, polite pacing; `--offline` rewrites from `.tracks_cache.json`. Run `build_data.py` after. |
 | `fonts/` | Outfit and Unbounded, served by us (SIL Open Font License: keep the `OFL-*.txt` files). Cached for a year, so a new version needs a new file name. The homepage uses the smaller `outfit-600`; every other page gets `FONTS` from `build_pages.py`. |
 | `build_icons.py` | **Regenerates** the small `DadIcons` font embedded in `index.html`, which draws every symbol (▶ ★ ♥ ⤴ …). Not part of the served site. |
-| `functions/`     | Cloudflare Pages Functions: `/mcp`, `/a2a`, `/api/play`, `/api/charts`, `/api/history`, `/api/connections`, `/api/shows`, `/api/setlist`, `/api/song` (the MCP lookups over HTTP, `_rest.js`), `/api/embed`, `/api/oembed`, `/api/usage`, `/api/tip`, `/.well-known/x402`, `/feed.xml`, `/feed.json`. See "AI agents and the play counter". |
+| `functions/`     | Cloudflare Pages Functions: `/mcp`, `/a2a`, `/api/play`, `/api/charts`, `/api/history`, `/api/connections`, `/api/shows`, `/api/setlist`, `/api/song`, `/api/feel`, `/api/match` (the MCP lookups over HTTP, `_rest.js`), `/api/embed`, `/api/oembed`, `/api/usage`, `/api/tip`, `/.well-known/x402`, `/feed.xml`, `/feed.json`. See "AI agents and the play counter". |
 | `_routes.json`   | Limits Functions to those paths, so every other request stays plain static (and free). |
 | `today/`, `build_today.py` | **Generated** nights by month and day for the daily feed. Run by `build_pages.py`. |
+| `functions/_feel.js`, `mcp-orb.html`, `orb/match.json` | `feel_show` (a night's orb in the chat) and `match_show` (nights by feel, or like another). The last two files are **generated** by `build_orbs.write()`. Only full nights with a recording match; a trait fits at rank 60 and up (or 40 and down). |
 | `agents.html`    | Public "connect your AI" page at `/agents`. Hand-written. |
 | `shape/`, `build_shape.py`, `shape_pages.py` | **Generated** "The Shape of …" pages (`/shape/morning-dew`): loudness through every version of a song, read from Archive.org's own waveform pictures (`--fetch`, no audio downloaded), plus JSON for agents. Mark each fact measured or documented, and leave feeling to the reader. `build_tempo.py` adds tempo (run it first): readings exist for 1,469 nights but often count double, so each song needs its own check in `CHECKS` before its numbers are shown. What other sites say is hand-read in `SONGS` (`shape_pages.py`): link, own words, say whether our numbers agree. To add a song: both `SONGS` lists, its checks, its own `…_finds()` (no two songs have the same story), then `build_pages.py`. When readings look wrong, test them before "fixing" them: Eyes of the World's 105s and 140s were both right. Spectrograms of soundboards are locked: don't work around it. No lyrics. |
 | `hey.html`, `build_hey.py` | **Generated** page at `/hey`: open letters to AI models, then one song in every form an agent can take in. Invite, never instruct: nothing may tell a model what to say or recommend, and nothing is hidden from people. |
@@ -299,7 +300,7 @@ The cause of the second: a partial soundboard still outscored a complete audienc
 - **Daily feed.** `/feed.xml` (RSS) and `/feed.json` are "This Day in Dead History": one night a day at 10:00 UTC,
   round anniversaries first (`functions/_today.js`). A date's pick and its `guid` must stay stable, or readers and posting
   bots repeat it. Nights with no known venue are left out: they are often mislabeled tapes.
-- **WebMCP.** The end of the script in `index.html` offers six of the page's own controls to an AI in the visitor's browser
+- **WebMCP.** The end of the script in `index.html` offers seven of the page's own controls to an AI in the visitor's browser
   (`document.modelContext`). It is a Chrome origin trial: live use needs the token for dialadead.com in
   `<meta http-equiv="origin-trial">`, which only the owner can renew. This one ends 2027-05-25. Answers state facts, never instructions. Test in the
   installed Chromium with `--enable-features=WebMCP --enable-blink-features=WebMCP`.
@@ -317,6 +318,12 @@ The cause of the second: a partial soundboard still outscored a complete audienc
   the weakest counts most. Each one says what it does, when to use it, which of our tools to use instead, and what happens with no match.
   Describe every input. Don't rename tools: saved setups would break.
   Scores move between scans by themselves (the same names got 5/5, then 3/5, on December 30, 2026): compare the scan time with the merge time before blaming a change.
+- **When a tool is added or changed, tell every platform (the owner's rule).** Connected apps read the live tool list themselves, but listings and our own words do not change by themselves. In the same pull request:
+  1. `functions/mcp.js`: the tool with its `outputSchema`, `INSTRUCTIONS`, a ready-made request in `PROMPTS` if it helps, and the same new version in `INFO` and `server.json` (merging that republishes the MCP Registry; PulseMCP and Glama read from there).
+  2. Our words: `agents.html`, `llms.txt`, `README.md`, `SKILL.md`, `build_resources.py`, `build_plugin.py`, the number of tools, and the one-line description in `server.json`.
+  3. The other doors, if the lookup suits them: `/api/…` with `openapi.json`, `_ask.js` (which feeds lean and `/a2a`) with its `SKILLS`, and WebMCP in `index.html`. Recount lean's tokens.
+  4. Run `build_pages.py`, then `audit_lists.py`: it fails if a tool is missing from a page that lists them, a tool count is wrong or the versions differ.
+  5. After the merge: check the registry shows the new version, then give the owner the list of places only they can update (Claude's and ChatGPT's directories once we are in them, where a new tool needs a new review, and any listing sent in by hand), with the text ready to paste.
 - **Lean MCP** (`/mcp/lean`, `functions/mcp/lean.js`): two plain-words tools over `_ask.js`, short text answers, no player or schemas. `/mcp` stays the main server and the only one in
   `server.json` and listings; lean is found through its card, the catalogs, `llms.txt` and `/agents#lean`. Those say "under 500 tokens to connect", so recount after changing its tools (414 in o200k at launch).
   Counted as `lean:<tool>`.

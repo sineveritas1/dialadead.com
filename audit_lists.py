@@ -42,4 +42,9 @@ report('tape holds under 60% of the setlist', [(d, f'{len(tape[d] & listed[d]) /
 report('no setlist in order', [d for d in S if not listed.get(d)], True)
 on = {J['d'][int(o, 36)] for v in J['s'].values() for o in v.split(',')}
 report('tape with no song names', [d for d in S if d not in on], True)
+# Every MCP tool has to be named wherever we list them (the rule is "When a tool is added or changed" in CLAUDE.md).
+R = lambda f: open(f, encoding='utf-8').read(); M = R('functions/mcp.js'); tools = re.findall(r"^  tool\('(\w+)'", M, re.M)
+report('MCP tool missing from a page that lists them', [(t, f) for t in tools for f in ('agents.html', 'llms.txt', 'agents.md', 'index.md') if not re.search(rf'\b{t}\b', R(f))])
+report('wrong number of tools in the text', [(f, m[0]) for f in ('agents.html', 'llms.txt', 'README.md', 'build_resources.py', 'build_plugin.py', 'openapi.json') for m in re.finditer(r'\b(\d+) tools\b', R(f)) if int(m[1]) != len(tools)])
+report('server.json and functions/mcp.js say different versions', [v for v in [json.loads(R('server.json'))['version']] if f"'{v}'" not in M and f'"{v}"' not in M])
 print(f'\n{len(S)} shows, {len(J["s"])} songs, {sum(map(bool, listed.values()))} setlists, {len(O)} orbs. {bad} to fix.'); sys.exit(bool(bad))

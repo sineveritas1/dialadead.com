@@ -19,6 +19,8 @@ SKILLS = [('play', 'Play a show, a song or a mix', 'Finds a Grateful Dead concer
            ['Any Wall of Sound shows in Boston?', 'Setlist for August 27, 1972', 'What did the Dead play on August 27?']),
           ('follow-songs', 'Follow a song through the years', 'Every performance of a song on tape, by year, era or venue, and the longest versions.', ['songs', 'music', 'statistics'],
            ['Find every Dark Star from 1972', 'Every Dark Star at Winterland', 'Longest Playing in the Band']),
+          ('feel', 'How a night felt, and nights like it', 'Five measured numbers for a concert (length, minutes a song, how much ran together, the biggest comeback, Jerry or Bobby), and the nights that match a feel or another night.', ['music', 'recommendation', 'statistics'],
+           ['How did 5/8/77 feel?', 'Nights like 5/8/77', 'A long Jerry night with a big comeback']),
           ('history', 'Grateful Dead history', 'Answers questions about the band, crew, songs, records, gear and culture with passages from sourced articles, and links to essays.', ['history', 'music history', 'reference', 'grateful dead'],
            ['Who was Pigpen?', 'How did the Wall of Sound work?', 'What was the Grateful Dead hotline?']),
           ('connections', 'Connect people, songs, rooms and nights', 'Shows what ties to a person, song, venue, record or night, and what two of them share.', ['history', 'relationships', 'research'],
@@ -58,7 +60,7 @@ def main():
     put('.well-known/ai-catalog.json', {'specVersion': '1.0', 'entries': [
         {'identifier': 'urn:air:dialadead.com:mcp:player', 'displayName': s['title'], 'type': 'application/mcp-server-card+json', 'url': SITE + '/mcp/server-card', 'description': s['description'], 'version': s['version'],
          'tags': ['music', 'live concerts', 'grateful dead', 'free'],
-         'representativeQueries': ['Play the Grateful Dead show from Cornell 1977', 'Play every version of Dark Star in order', 'What did the Grateful Dead play on this day?', 'How many times did they play Dark Star at Winterland?', 'How did the Wall of Sound work?']},
+         'representativeQueries': ['Play the Grateful Dead show from Cornell 1977', 'Play every version of Dark Star in order', 'What did the Grateful Dead play on this day?', 'How many times did they play Dark Star at Winterland?', 'How did the Wall of Sound work?', 'Find Grateful Dead shows that feel like Cornell 77']},
         {'identifier': 'urn:air:dialadead.com:mcp:lean', 'displayName': lean['title'], 'type': 'application/mcp-server-card+json', 'url': SITE + '/mcp/lean/server-card', 'description': lean['description'], 'version': s['version'],
          'tags': ['lean mcp', 'low token', 'music', 'grateful dead', 'free'], 'representativeQueries': ['Lean MCP server for the Grateful Dead', 'Grateful Dead lookups with a small context cost', 'Setlist for 5/8/77 in a few tokens']},
         {'identifier': 'urn:air:dialadead.com:agent:dial-a-dead', 'displayName': 'Dial-A-Dead agent', 'type': 'application/a2a-agent-card+json', 'url': SITE + '/.well-known/agent-card.json', 'description': agent['description'], 'version': s['version'],

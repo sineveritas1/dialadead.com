@@ -23,6 +23,8 @@ Dial-A-Dead runs a free public Grateful Dead MCP server. No key, no sign-up, no 
 - `make_mix`: songs from different nights in one player, with one shareable link
 - `every_version`: every performance of a song in order, for any era or years
 - `longest_versions`: the longest takes of a song, or of any song, with a link that plays them in a row
+- `feel_show`: how a night felt, as five measured numbers and the orb they color, drawn in the chat where the app supports it
+- `match_show`: nights by feel (long or short, jammed or tight, a big comeback, a Jerry or Bobby night), or the nights most like one you name
 - `dead_history`: members, songs, albums, venues, gear and culture, from 594 Wikipedia articles with sources, plus links to 2,980 essays by fans and researchers
 - `dead_connections`: Dead Connections, how the people, songs, venues, records and nights tie together. One topic gives everything linked to it; two give what they share
 - `listening_chart`: what people are playing now, as anonymous totals
@@ -76,9 +78,12 @@ What people ask, and the call that answers it:
 - "What is Owsley connected to?": `dead_connections {"topic":"Owsley Stanley"}`
 - "Every Sugar Magnolia Brent played on": `every_version {"song":"Sugar Magnolia","era":"Brent era"}`
 - "Mix the ten longest Dark Stars": `longest_versions {"song":"Dark Star"}`
+- "What did Cornell '77 feel like?": `feel_show {"query":"Cornell 77"}`
+- "Find me nights like 5/8/77": `match_show {"like":"1977-05-08"}`
+- "A long Jerry night with a big bust-out": `match_show {"show":"long","singer":"jerry","comeback":"big"}`
 - "What are Deadheads listening to?": `listening_chart {"days":7}`
 
-Working inside someone's browser? The [player](https://dialadead.com/) registers WebMCP tools in browsers that support it (a Chrome trial): `play_show`, `play_every_version`, `play_random_show`, `find_shows`, `player`, `now_playing`.
+Working inside someone's browser? The [player](https://dialadead.com/) registers WebMCP tools in browsers that support it (a Chrome trial): `play_show`, `play_every_version`, `play_random_show`, `find_shows`, `player`, `now_playing`, `feel_show`.
 
 Agent to agent (A2A): the Dial-A-Dead agent answers plain requests at `https://dialadead.com/a2a`, A2A 1.0 and 0.3 over JSON-RPC, no key. [Agent card](https://dialadead.com/.well-known/agent-card.json). It matches requests by pattern, not with a language model, so send one clear request at a time.
 

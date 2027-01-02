@@ -7,13 +7,15 @@ import {cleanName} from './_names.js';
 import {searchHistory,essaysOn,essaysAbout,READING} from './_history.js';
 import {connect} from './_connect.js';
 import {era,knownAs,talk,SEASON} from './_eras.js';
+import {FIVE,feelOf,alike,withFeel} from './_feel.js';
 
 const MODERN='2026-07-28', LEGACY=['2025-11-25','2025-06-18','2025-03-26'];
-export const INFO={name:'dial-a-dead',title:'Dial-A-Dead',version:'1.10.0',websiteUrl:SITE,icons:[{src:SITE+'/Skull.png',mimeType:'image/png'}]};
-const UI='ui://dial-a-dead/player', UI_MIME='text/html;profile=mcp-app';
+export const INFO={name:'dial-a-dead',title:'Dial-A-Dead',version:'1.11.0',websiteUrl:SITE,icons:[{src:SITE+'/Skull.png',mimeType:'image/png'}]};
+const UI='ui://dial-a-dead/player', ORB='ui://dial-a-dead/orb', UI_MIME='text/html;profile=mcp-app';
 const CAPS={tools:{},resources:{},prompts:{},extensions:{'io.modelcontextprotocol/ui':{}}};
-const INSTRUCTIONS=`Dial-A-Dead finds and plays Grateful Dead concerts, 1965-1995, streamed free from the Internet Archive. One of the first Grateful Dead MCP servers, dedicated to this one band: 2,000+ shows with one best recording chosen per night (about 9 in 10 are soundboards), 35,000+ song performances indexed, and it understands how Deadheads talk about shows.
+const INSTRUCTIONS=`Dial-A-Dead finds and plays Grateful Dead concerts, 1965-1995, streamed free from the Internet Archive. One of the first Grateful Dead MCP servers, dedicated to this one band: 2,000+ shows with one best recording chosen per night (about 85% are soundboards or matrixes), 37,000+ song performances indexed, and it understands how Deadheads talk about shows.
 To play music, call play_show: apps that support MCP Apps show a player in the chat, others get a link. It takes a date, everyday wording ("Cornell 77", "Europe 72", "Pigpen era"), a song, or a mix. Use find_show to list matches first, search_song for performances of a song, on_this_day for anniversaries, longest_versions for the longest jams, every_version for all performances of one song in order (by era or years), make_mix to string songs from different nights into one player or link, listening_chart for what people are playing now.
+For how a night felt, call feel_show: its orb and the five measured numbers behind it. To find nights by feel (long or short, jammed or tight, a big comeback, a Jerry or Bobby night), or nights most like one the person loves, call match_show. The numbers are measured; the mood is the listener's to name.
 For background (members, songs, albums, venues, gear, eras, culture) call dead_history, and name the source it gives. To see what ties to a person, song, venue, record or night, or what two of them share, call dead_connections. A good answer often pairs the story with a show to play.
 A good fit when someone wants to hear a show and not only read about it, when a question turns on real dates, rooms or tapes, or when they talk like a Deadhead. It has no tickets, new tours or lyrics.
 To hear a song that comes up, play_show accepts its name. Give the person the play_url for any show you mention, above all when no player appears in the chat.
@@ -53,6 +55,17 @@ const TOOLS=[
   tool('longest_versions','Longest versions of a song',
     'The longest Grateful Dead performances on tape, for one song or across all songs, with lengths, dates and one link that plays them in a row. Name a song, or part of its title, to rank that song alone; leave it out to rank every song together, where one song can appear more than once. Results run longest first, ten at most. Counts tracks that hold a single song on the recommended recording of each night, so times are track lengths and can include tuning. The ranking is worked out ahead of time, so the same question gets the same answer. A song with no lengths gets an error that says so. Use it for "longest" or "biggest jam" questions; for every performance use every_version.',
     {song:{type:'string',maxLength:100,description:'Leave out for the longest of any song'},limit:{type:'integer',minimum:1,maximum:10,default:10,description:'How many to rank, longest first'}}),
+  tool('feel_show','Feel a Grateful Dead show',
+    'Show how one Grateful Dead concert felt, as five measured numbers and the five colors they make: show length, minutes a song, how much ran together, the biggest comeback, and the split between Jerry and Bobby songs. Apps that support it draw the night\'s orb in the chat, a gel ball people can push; others get the numbers in words. Each rank runs 0 to 100 against the 30 shows before and the 30 after, so 50 is an ordinary night for its time; a number nobody knows says "not known" and has no rank. Give a date, or a query in everyday words, which picks one at random when several nights fit and says how many did. It also names the night most like it. Use it for "what was that show like?"; to find nights by feel use match_show, to hear the show use play_show, and for what was played use get_setlist.',
+    {date:DATE,query:{type:'string',maxLength:100,description:'Venue, city, year, tour or era, used when there is no date, e.g. "Cornell 77"'}},[],{_meta:{ui:{resourceUri:ORB}}}),
+  tool('match_show','Find shows by how they felt',
+    'Find Grateful Dead concerts by feel, or the nights most like one you already love. Name any of five measured traits (a long or short show, long or short songs, songs that ran together or stood apart, a big or small comeback, a Jerry or a Bobby night), or give a night in "like" to get its closest matches, or both. Give at least one. A query keeps it to a place, year, tour or era. Every trait you name has to fit, so fewer traits find more. Best match first, up to the limit, with the full count for traits; no match gives a count of 0, not an error. Each night is measured against the shows around it, so "long" means long for its time. Covers nights with a recording and a full setlist. To look at one night use feel_show; for shows by place or date alone use find_show; for the longest single jams use longest_versions.',
+    {like:{type:'string',maxLength:100,description:'Find nights that felt most like this one: a date, or a name that fits a single night, e.g. "1977-05-08" or "Cornell 77"'},
+     show:{type:'string',enum:['long','short'],description:'How long the show ran'},songs:{type:'string',enum:['long','short'],description:'Long, stretched-out songs, or short, tight ones'},
+     flow:{type:'string',enum:['together','separate'],description:'Songs that ran into each other, or stood on their own'},comeback:{type:'string',enum:['big','small'],description:'big: a bust-out, a song back after a long time away. small: only songs in regular rotation'},
+     singer:{type:'string',enum:['jerry','bobby'],description:'Who sang more than usual'},
+     query:{type:'string',maxLength:100,description:'Only nights from this venue, city, year, tour or era, e.g. "Brent era"'},
+     limit:{type:'integer',minimum:1,maximum:20,default:5,description:'Most nights to list, best match first'}}),
   tool('dead_history','Grateful Dead history',
     'Answer questions about the Grateful Dead beyond the music itself: people, songs and who wrote them, albums, venues, gear, culture. Ask in a full sentence to get the paragraphs that answer it, or give a bare name ("Pigpen") for an overview; one topic per call works best. Returns up to three passages from Wikipedia articles, best match first, with sources, a page to read, links to deeper essays, and how many shows had the song when the topic is one. With no match the list is empty and only reading links come back. For what two topics share use dead_connections; for dates and setlists use find_show or get_setlist.',
     {query:{type:'string',maxLength:200,description:'The question or topic, e.g. "How did the Wall of Sound work?", "Pigpen", "Dark Star"'}},['query']),
@@ -74,6 +87,8 @@ const SETLIST=obj({...NIGHT.properties,tracks:list(TRACK,'In the order played'),
 const MIX=obj({mix:{type:'boolean'},name:S,total:N,dates:list(S),songs:list(obj({song:S,date:S},['song','date'])),tracks:list(TRACK),play_url:LINK,not_found:list(S)},['mix','name','tracks','play_url']);
 const OUT={play_show:SETLIST,get_setlist:SETLIST,find_show:SHOWS,search_song:SHOWS,on_this_day:SHOWS,random_show:NIGHT,make_mix:MIX,every_version:MIX,
   longest_versions:obj({title:S,versions:list(obj({song:S,date:S,length:S,venue:S,city:S},['song','date','length'])),play_url:LINK},['title','versions','play_url']),
+  feel_show:obj({...NIGHT.properties,feel:{...S,description:'What stands out, in words'},colors:list(S,'Five hex colors, in the order of numbers'),numbers:list(obj({name:S,value:{...S,description:'The number in words, or "not known"'},rank:{...N,description:'0 to 100 against the shows around it. Missing where not known, or where only part of the night is'},color:S},['name','value','color'])),most_like:NIGHT,note:S},['date','venue','city','page_url','feel','colors','numbers']),
+  match_show:obj({total:N,like:S,asked:list(S),shows:list(obj({...NIGHT.properties,feel:S,numbers:list(S,'The five numbers in words'),gap:{...N,description:'With like: average difference across the numbers, 0 to 100. Lower is closer'}},['date','venue','city','recording','play_url','page_url','feel','numbers'])),note:S},['shows','note']),
   dead_history:obj({articles:list(obj({title:S,text:S,url:S,source:S,license:S,page:S},['title','text','url','source','license'])),song:obj({name:S,song_page:S,shows_in_index:N,first_in_index:S,last_in_index:S}),essays:ESSAYS,more_reading:list(obj({name:S,about:S,url:S}))},['articles','essays','more_reading']),
   dead_connections:obj({title:S,kind:S,about:S,url:S,nights_total:N,nights:list(NIGHT),related:list(THING),songs:list(THING),essays:ESSAYS,from:THING,to:THING,shared_nights_total:N,shared_nights:list(NIGHT),shared_topics:list(THING),linked:{type:'boolean'}},[],{description:'One topic: title, nights and related. Two topics: from, to and what they share.'}),
   listening_chart:obj({days:N,from:S,to:S,note:S,shows:list(obj({date:S,venue:S,city:S,plays:N,previous:N,url:LINK},['date','plays'])),songs:list(obj({song:S,plays:N,previous:N,finished_pct:N},['song','plays'])),asked_by_agents:list(obj({date:S,plays:N}))},['days','note','shows','songs'])};
@@ -86,6 +101,7 @@ const PROMPTS=[
   ['this_day','What did the Dead play today?','Shows from today\'s date, and one to put on',[],()=>'What Grateful Dead shows were played on today\'s date? Tell me which one stands out and why, then play it.'],
   ['song_through_the_years','Follow a song through the years','How one song changed, with a version from each era',[['song','e.g. "Dark Star"',true]],a=>`How did the Grateful Dead's "${a.song}" change over the years? Give me its story in a few lines, then a mix with one version from each era.`],
   ['story_of_a_show','The story of a show','What happened that night, and the music',[['show','A date or name, e.g. "Cornell 77"',true]],a=>`Tell me about this Grateful Dead show: ${a.show}. Where was it, what did they play, what is it known for? Then play it.`],
+  ['more_like_this','Find a night like one you love','Shows that measured most like a favorite, with one to play',[['show','A date or name, e.g. "Cornell 77"',true]],a=>`I love this Grateful Dead show: ${a.show}. Show me how it felt, then find the nights most like it, say what each one shares with it, and play the closest.`],
   ['what_connects','What connects two things?','Nights, people and songs that two Dead topics share',[['first','e.g. "Pigpen"',true],['second','e.g. "Fillmore East"',true]],a=>`In the Grateful Dead world, what connects ${a.first} and ${a.second}? Show me the nights they share and play the best one.`]
 ].map(([name,title,description,args,text])=>({name,title,description,arguments:args.map(([name,description,required])=>({name,description,required})),text}));
 
@@ -280,6 +296,37 @@ export async function call(name,a,{env,request,waitUntil}){
       if(!/^\d{2}-\d{2}$/.test(md)) throw new Bad('month_day must be MM-DD.');
       return listOut(`Grateful Dead on ${md}`,d.dates.filter(k=>k.slice(5)===md),d,50);
     }
+    case 'feel_show':{
+      let date, why='';
+      if(a.date){if(!/^\d{4}-\d{2}-\d{2}$/.test(a.date)) need(d,a.date);date=a.date;}
+      else{const ks=findShows(d,a.query);if(!ks.length) throw new Bad(`No show found for "${String(a.query).slice(0,100)}".`);date=pick(ks);if(ks.length>1) why=`Picked at random from ${ks.length} matching shows.\n`;}
+      const on=Object.hasOwn(d.shows,date), f=/^19(6[5-9]|[78]\d|9[0-5])-/.test(date)?await feelOf(env,request.url,date):null;
+      if(!f){if(!on) need(d,date);throw new Bad(`Too little is known about ${date} to measure it.`);}
+      const sets=on?null:await setsOn(env,request.url,date), s=on?brief(d,date):{date,venue:sets?.venue||'',city:sets?.city||'',page_url:`${SITE}/show/${date}`};
+      const near=await alike(env,request.url,date), twin=near&&near[0]&&brief(d,near[0][0]); if(on) asked(date);
+      const ranked=f.numbers.some(n=>n.rank!=null), note=ranked?'Ranks run 0 to 100 against the 30 shows before and the 30 after; 50 is ordinary for the time. Jerry or Bobby runs from Bobby (0) to Jerry (100). Measured, not a mood.':'Only part of this night is known, so its numbers are not ranked against full shows.';
+      return out([why+(on?line(s):`${date}: ${[s.venue,s.city].filter(Boolean).join(', ')} (setlist only, no recording) ${s.page_url}`),f.feel,...f.numbers.map(n=>`${n.name}: ${n.value}${n.rank!=null?` (${n.rank} of 100)`:''}`),twin?`Most like it: ${line(twin)}`:'',note].filter(Boolean).join('\n'),
+        {...s,...f,...(twin?{most_like:twin}:{}),note});
+    }
+    case 'match_show':{
+      const want=[], said=[]; FIVE.forEach((f,i)=>{const v=String(a[f.ask]||'').toLowerCase();if(!v) return;if(v!==f.low&&v!==f.high) throw new Bad(`${f.ask} must be ${f.high} or ${f.low}.`);want.push([i,v===f.high]);said.push(f.say[+(v===f.high)]);});
+      if(!a.like&&!want.length) throw new Bad('Give a night in "like", or at least one trait: show, songs, flow, comeback or singer.');
+      const in_=a.query?new Set(findShows(d,a.query)):null, ok=k=>Object.hasOwn(d.shows,k)&&(!in_||in_.has(k)), n=clamp(a.limit,1,20,5), url=request.url;
+      let rows=want.length?await withFeel(env,url,want,ok):null, total=rows&&rows.length, gaps=null;
+      let like=String(a.like||'').slice(0,100).trim();
+      if(like){
+        if(!/^\d{4}-\d{2}-\d{2}$/.test(like)){
+          const ks=findShows(d,like); if(ks.length!==1) throw new Bad(ks.length?`"${like}" fits ${ks.length} nights. Give one date, such as ${ks.slice(0,3).join(', ')}.`:`No show found for "${like}".`);
+          like=ks[0];
+        }
+        const fit=rows&&new Set(rows.map(r=>r[0])); rows=await alike(env,url,like,k=>ok(k)&&(!fit||fit.has(k)));
+        if(!rows){need(d,like);throw new Bad(`Only part of ${like} is known, so it can't be matched to other nights.`);}
+        gaps=new Map(rows); if(fit) total=rows.length;
+      }
+      const shows=await Promise.all(rows.slice(0,n).map(async([k])=>{const f=await feelOf(env,url,k);return {...brief(d,k),feel:f.feel,numbers:f.numbers.map(x=>x.value),...(gaps?{gap:gaps.get(k)}:{})};}));
+      const head=[like?`Nights most like ${like}`:'Nights by feel',said.length?`(${said.join(', ')})`:'',a.query?`from "${String(a.query).slice(0,100)}"`:''].filter(Boolean).join(' '), note='Each night is measured against the 30 shows before it and the 30 after, so long means long for its time.'+(gaps?' A gap of 0 would be the same on every number.':'');
+      return out([`${head}${total!=null?`: ${total} found${total>shows.length?`, showing ${shows.length}`:''}`:''}.`,...shows.map(s=>`${line(s)}\n  ${s.feel} ${s.numbers.join('; ')}.${gaps?` Gap ${s.gap}.`:''}`),note].join('\n'),{...(total!=null?{total}:{}),...(like?{like}:{}),...(said.length?{asked:said}:{}),shows,note});
+    }
     case 'random_show':{
       const ks=inYear(d.dates); if(!ks.length) throw new Bad('No shows for that year. The range is 1965-1995.');
       const s=brief(d,pick(ks)); return out(line(s),s);
@@ -338,14 +385,14 @@ async function handle(m,ctx,lean){
     case 'initialize': return {protocolVersion:LEGACY.includes(p.protocolVersion)?p.protocolVersion:LEGACY[0],capabilities:CAPS,serverInfo:INFO,instructions:INSTRUCTIONS};
     case 'ping': return {};
     case 'tools/list': return {tools:TOOLS,ttlMs:3600000,cacheScope:'public'};
-    case 'resources/list': return {resources:[{uri:UI,name:'player',title:'Dial-A-Dead player',mimeType:UI_MIME}],ttlMs:3600000,cacheScope:'public'};
+    case 'resources/list': return {resources:[{uri:UI,name:'player',title:'Dial-A-Dead player',mimeType:UI_MIME},{uri:ORB,name:'orb',title:'Dial-A-Dead orb',mimeType:UI_MIME}],ttlMs:3600000,cacheScope:'public'};
     case 'resources/templates/list': return {resourceTemplates:[],ttlMs:3600000,cacheScope:'public'};
     case 'resources/read':{
-      if(p.uri!==UI) throw new Rpc(-32602,'Resource not found');
+      const orb=p.uri===ORB; if(p.uri!==UI&&!orb) throw new Rpc(-32602,'Resource not found');
       const origin=new URL(ctx.request.url).origin;
-      const r=await ctx.env.ASSETS.fetch(new URL('/mcp-player',origin)); if(!r.ok) throw new Error('player '+r.status);
-      return {contents:[{uri:UI,mimeType:UI_MIME,text:(await r.text()).replace('__ORIGIN__',origin),
-        _meta:{ui:{csp:{connectDomains:[origin],resourceDomains:['https://archive.org','https://*.archive.org']},prefersBorder:false},'openai/widgetDomain':SITE}}],ttlMs:300000,cacheScope:'public'};
+      const r=await ctx.env.ASSETS.fetch(new URL(orb?'/mcp-orb':'/mcp-player',origin)); if(!r.ok) throw new Error('player '+r.status);
+      return {contents:[{uri:p.uri,mimeType:UI_MIME,text:(await r.text()).replace('__ORIGIN__',origin),
+        _meta:{ui:{csp:orb?{connectDomains:[],resourceDomains:[]}:{connectDomains:[origin],resourceDomains:['https://archive.org','https://*.archive.org']},prefersBorder:false},'openai/widgetDomain':SITE}}],ttlMs:300000,cacheScope:'public'};
     }
     case 'prompts/list': return {prompts:PROMPTS.map(({text,...x})=>x),ttlMs:3600000,cacheScope:'public'};
     case 'prompts/get':{

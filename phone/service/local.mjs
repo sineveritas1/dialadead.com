@@ -41,5 +41,7 @@ globalThis.fetch=async(u,o)=>{
 const mcp=await import(new URL('functions/mcp.js','file://'+REPO+'/'));
 const lib=await import(new URL('functions/_lib.js','file://'+REPO+'/'));
 export const tracksOf=id=>mcp.tracksOf(id,env,ORIGIN);
+export const index=()=>lib.load(env,ORIGIN);
+export const norm=lib.norm;
 export const shows=async()=>(await lib.load(env,ORIGIN)).shows;
 export const serveMcp=request=>mcp.serve({request,env,waitUntil(){}});

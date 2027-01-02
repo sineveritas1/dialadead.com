@@ -5,7 +5,7 @@ import {spawn} from 'node:child_process';
 import {createWriteStream} from 'node:fs';
 import {readFile,rm,mkdir,stat,statfs,access} from 'node:fs/promises';
 import {join} from 'node:path';
-import {DATA,tracksOf,shows,serveMcp} from './local.mjs';
+import {DATA,tracksOf,shows,serveMcp,norm} from './local.mjs';
 
 const PORT=+process.env.DAD_PORT||8090, LIB=join(DATA,'library'), STREAM=join(DATA,'stream');
 const RATE=8000;                                         // u-law: 8,000 bytes is one second
@@ -101,19 +101,25 @@ function load(call,tape,i){
 async function tidy(call){
   const keep=new Set(), want=(t,i)=>{if(t&&i>=0) keep.add(t.id+'/'+i);};
   if(call.now){want(call.now,call.i);want(call.now,step(call.now,call.i+1,1));}
-  if(call.offer) want(call.offer,step(call.offer,0,1));
+  if(call.offer) want(call.offer,step(call.offer,call.from||0,1));
   for(const [k,s] of call.streams) if(!keep.has(k)){call.streams.delete(k);await s.drop();}
 }
 const callOf=(id,make)=>{let c=calls.get(id); if(!c){if(!make) throw new Nope(404,{error:'no such call'});calls.set(id,c={streams:new Map(),now:null,offer:null,i:0});} c.seen=Date.now(); return c;};
 const about=t=>({date:t.date,venue:t.venue,city:t.city,type:t.type,source:t.source,fallback:t.fallback,partial:t.partial,tracks:t.tracks.length});
 
-async function offer(id,{date}){
+async function offer(id,{date,song}){
   const c=callOf(id,true); c.offer=c.now?.date===date?c.now:await pick(date);
-  load(c,c.offer,step(c.offer,0,1)); await tidy(c); return about(c.offer);
+  c.from=Math.max(0,song?songAt(c.offer,song):0);
+  load(c,c.offer,step(c.offer,c.from,1)); await tidy(c); return about(c.offer);
 }
-async function queue(id,{date,track}){
+// The song asked for: the longest track by that name, so a reprise or a fragment doesn't win.
+function songAt(t,song){
+  const q=norm(song), secs=x=>String(x.length||'').split(':').reduce((a,b)=>a*60+ +b,0)||0; let hit=-1;
+  t.tracks.forEach((x,i)=>{if(x.name.split('>').some(p=>norm(p)===q)&&(hit<0||secs(x)>secs(t.tracks[hit]))) hit=i;}); return hit;
+}
+async function queue(id,{date,track,song}){
   const c=callOf(id,true), t=c.offer?.date===date?c.offer:c.now?.date===date?c.now:await pick(date);
-  const from=Number.isInteger(track)&&track>0?Math.min(track,t.tracks.length)-1:0, i=step(t,from,1); if(i<0) throw new Nope(404,{error:'nothing to play on that tape'});
+  const from=Number.isInteger(track)&&track>0?Math.min(track,t.tracks.length)-1:Math.max(0,song?songAt(t,song):0), i=step(t,from,1); if(i<0) throw new Nope(404,{error:'nothing to play on that tape'});
   c.now=t; c.i=i; c.offer=null; load(c,t,i); await tidy(c); return {...about(t),track:i+1,title:t.tracks[i].name};
 }
 async function current(id){

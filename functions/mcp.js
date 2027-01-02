@@ -10,12 +10,12 @@ import {era,knownAs,talk,SEASON} from './_eras.js';
 import {FIVE,feelOf,alike,withFeel} from './_feel.js';
 
 const MODERN='2026-07-28', LEGACY=['2025-11-25','2025-06-18','2025-03-26'];
-export const INFO={name:'dial-a-dead',title:'Dial-A-Dead',version:'1.11.0',websiteUrl:SITE,icons:[{src:SITE+'/Skull.png',mimeType:'image/png'}]};
+export const INFO={name:'dial-a-dead',title:'Dial-A-Dead',version:'1.11.1',websiteUrl:SITE,icons:[{src:SITE+'/Skull.png',mimeType:'image/png'}]};
 const UI='ui://dial-a-dead/player', ORB='ui://dial-a-dead/orb', UI_MIME='text/html;profile=mcp-app';
 const CAPS={tools:{},resources:{},prompts:{},extensions:{'io.modelcontextprotocol/ui':{}}};
 const INSTRUCTIONS=`Dial-A-Dead finds and plays Grateful Dead concerts, 1965-1995, streamed free from the Internet Archive. One of the first Grateful Dead MCP servers, dedicated to this one band: 2,000+ shows with one best recording chosen per night (about 85% are soundboards or matrixes), 37,000+ song performances indexed, and it understands how Deadheads talk about shows.
 To play music, call play_show: apps that support MCP Apps show a player in the chat, others get a link. It takes a date, everyday wording ("Cornell 77", "Europe 72", "Pigpen era"), a song, or a mix. Use find_show to list matches first, search_song for performances of a song, on_this_day for anniversaries, longest_versions for the longest jams, every_version for all performances of one song in order (by era or years), make_mix to string songs from different nights into one player or link, listening_chart for what people are playing now.
-For how a night felt, call feel_show: its orb and the five measured numbers behind it. To find nights by feel (long or short, jammed or tight, a big comeback, a Jerry or Bobby night), or nights most like one the person loves, call match_show. The numbers are measured; the mood is the listener's to name.
+For how a night felt, call feel_show: its orb, drawn in the chat where the app supports it, and the five measured numbers behind it. When someone asks to see an orb, call feel_show, and give the page_url too: the orb is on that page for anyone whose app draws nothing. To find nights by feel (long or short, jammed or tight, a big comeback, a Jerry or Bobby night), or nights most like one the person loves, call match_show. The numbers are measured; the mood is the listener's to name.
 For background (members, songs, albums, venues, gear, eras, culture) call dead_history, and name the source it gives. To see what ties to a person, song, venue, record or night, or what two of them share, call dead_connections. A good answer often pairs the story with a show to play.
 A good fit when someone wants to hear a show and not only read about it, when a question turns on real dates, rooms or tapes, or when they talk like a Deadhead. It has no tickets, new tours or lyrics.
 To hear a song that comes up, play_show accepts its name. Give the person the play_url for any show you mention, above all when no player appears in the chat.
@@ -56,7 +56,7 @@ const TOOLS=[
     'The longest Grateful Dead performances on tape, for one song or across all songs, with lengths, dates and one link that plays them in a row. Name a song, or part of its title, to rank that song alone; leave it out to rank every song together, where one song can appear more than once. Results run longest first, ten at most. Counts tracks that hold a single song on the recommended recording of each night, so times are track lengths and can include tuning. The ranking is worked out ahead of time, so the same question gets the same answer. A song with no lengths gets an error that says so. Use it for "longest" or "biggest jam" questions; for every performance use every_version.',
     {song:{type:'string',maxLength:100,description:'Leave out for the longest of any song'},limit:{type:'integer',minimum:1,maximum:10,default:10,description:'How many to rank, longest first'}}),
   tool('feel_show','Feel a Grateful Dead show',
-    'Show how one Grateful Dead concert felt, as five measured numbers and the five colors they make: show length, minutes a song, how much ran together, the biggest comeback, and the split between Jerry and Bobby songs. Apps that support it draw the night\'s orb in the chat, a gel ball people can push; others get the numbers in words. Each rank runs 0 to 100 against the 30 shows before and the 30 after, so 50 is an ordinary night for its time; a number nobody knows says "not known" and has no rank. Give a date, or a query in everyday words, which picks one at random when several nights fit and says how many did. It also names the night most like it. Use it for "what was that show like?"; to find nights by feel use match_show, to hear the show use play_show, and for what was played use get_setlist.',
+    'Show how one Grateful Dead concert felt, as five measured numbers and the five colors they make: show length, minutes a song, how much ran together, the biggest comeback, and the split between Jerry and Bobby songs. Apps that support it draw the night\'s orb in the chat, a gel ball people can push; others get the numbers in words and a link to the page that shows it. Each rank runs 0 to 100 against the 30 shows before and the 30 after, so 50 is an ordinary night for its time; a number nobody knows says "not known" and has no rank. Give a date, or a query in everyday words, which picks one at random when several nights fit and says how many did. It also names the night most like it. Use it for "what was that show like?" or "show me the orb"; to find nights by feel use match_show, to hear the show use play_show, and for what was played use get_setlist.',
     {date:DATE,query:{type:'string',maxLength:100,description:'Venue, city, year, tour or era, used when there is no date, e.g. "Cornell 77"'}},[],{_meta:{ui:{resourceUri:ORB}}}),
   tool('match_show','Find shows by how they felt',
     'Find Grateful Dead concerts by feel, or the nights most like one you already love. Name any of five measured traits (a long or short show, long or short songs, songs that ran together or stood apart, a big or small comeback, a Jerry or a Bobby night), or give a night in "like" to get its closest matches, or both. Give at least one. A query keeps it to a place, year, tour or era. Every trait you name has to fit, so fewer traits find more. Best match first, up to the limit, with the full count for traits; no match gives a count of 0, not an error. Each night is measured against the shows around it, so "long" means long for its time. Covers nights with a recording and a full setlist. To look at one night use feel_show; for shows by place or date alone use find_show; for the longest single jams use longest_versions.',
@@ -305,7 +305,7 @@ export async function call(name,a,{env,request,waitUntil}){
       const sets=on?null:await setsOn(env,request.url,date), s=on?brief(d,date):{date,venue:sets?.venue||'',city:sets?.city||'',page_url:`${SITE}/show/${date}`};
       const near=await alike(env,request.url,date), twin=near&&near[0]&&brief(d,near[0][0]); if(on) asked(date);
       const ranked=f.numbers.some(n=>n.rank!=null), note=ranked?'Ranks run 0 to 100 against the 30 shows before and the 30 after; 50 is ordinary for the time. Jerry or Bobby runs from Bobby (0) to Jerry (100). Measured, not a mood.':'Only part of this night is known, so its numbers are not ranked against full shows.';
-      return out([why+(on?line(s):`${date}: ${[s.venue,s.city].filter(Boolean).join(', ')} (setlist only, no recording) ${s.page_url}`),f.feel,...f.numbers.map(n=>`${n.name}: ${n.value}${n.rank!=null?` (${n.rank} of 100)`:''}`),twin?`Most like it: ${line(twin)}`:'',note].filter(Boolean).join('\n'),
+      return out([why+(on?line(s):`${date}: ${[s.venue,s.city].filter(Boolean).join(', ')} (setlist only, no recording) ${s.page_url}`),f.feel,...f.numbers.map(n=>`${n.name}: ${n.value}${n.rank!=null?` (${n.rank} of 100)`:''}`),`The orb, to see and push: ${s.page_url}`,twin?`Most like it: ${line(twin)}`:'',note].filter(Boolean).join('\n'),
         {...s,...f,...(twin?{most_like:twin}:{}),note});
     }
     case 'match_show':{
@@ -371,22 +371,22 @@ const tally=({env,waitUntil},name,failed)=>{if(env.DB) waitUntil(bumpTool(env,na
 async function handle(m,ctx,lean){
   const p=m.params||{};
   if(lean) switch(m.method){                          // /mcp/lean: its own short list, nothing else to load
-    case 'server/discover': return {supportedVersions:[MODERN,...LEGACY],capabilities:{tools:{}},instructions:lean.instructions,ttlMs:3600000,cacheScope:'public'};
+    case 'server/discover': return {supportedVersions:[MODERN,...LEGACY],capabilities:{tools:{}},instructions:lean.instructions,ttlMs:300000,cacheScope:'public'};
     case 'initialize': return {protocolVersion:LEGACY.includes(p.protocolVersion)?p.protocolVersion:LEGACY[0],capabilities:{tools:{}},serverInfo:lean.info,instructions:lean.instructions};
     case 'ping': return {};
-    case 'tools/list': return {tools:lean.tools,ttlMs:3600000,cacheScope:'public'};
+    case 'tools/list': return {tools:lean.tools,ttlMs:300000,cacheScope:'public'};
     case 'tools/call':
       if(!lean.tools.some(t=>t.name===p.name)) throw new Rpc(-32602,'Unknown tool');
       return lean.run(p.name,p.arguments&&typeof p.arguments==='object'?p.arguments:{},ctx);
     default: throw new Rpc(-32601,'Method not found',404);
   }
   switch(m.method){
-    case 'server/discover': return {supportedVersions:[MODERN,...LEGACY],capabilities:CAPS,instructions:INSTRUCTIONS,ttlMs:3600000,cacheScope:'public'};
+    case 'server/discover': return {supportedVersions:[MODERN,...LEGACY],capabilities:CAPS,instructions:INSTRUCTIONS,ttlMs:300000,cacheScope:'public'};
     case 'initialize': return {protocolVersion:LEGACY.includes(p.protocolVersion)?p.protocolVersion:LEGACY[0],capabilities:CAPS,serverInfo:INFO,instructions:INSTRUCTIONS};
     case 'ping': return {};
-    case 'tools/list': return {tools:TOOLS,ttlMs:3600000,cacheScope:'public'};
-    case 'resources/list': return {resources:[{uri:UI,name:'player',title:'Dial-A-Dead player',mimeType:UI_MIME},{uri:ORB,name:'orb',title:'Dial-A-Dead orb',mimeType:UI_MIME}],ttlMs:3600000,cacheScope:'public'};
-    case 'resources/templates/list': return {resourceTemplates:[],ttlMs:3600000,cacheScope:'public'};
+    case 'tools/list': return {tools:TOOLS,ttlMs:300000,cacheScope:'public'};
+    case 'resources/list': return {resources:[{uri:UI,name:'player',title:'Dial-A-Dead player',mimeType:UI_MIME},{uri:ORB,name:'orb',title:'Dial-A-Dead orb',mimeType:UI_MIME}],ttlMs:300000,cacheScope:'public'};
+    case 'resources/templates/list': return {resourceTemplates:[],ttlMs:300000,cacheScope:'public'};
     case 'resources/read':{
       const orb=p.uri===ORB; if(p.uri!==UI&&!orb) throw new Rpc(-32602,'Resource not found');
       const origin=new URL(ctx.request.url).origin;
@@ -394,7 +394,7 @@ async function handle(m,ctx,lean){
       return {contents:[{uri:p.uri,mimeType:UI_MIME,text:(await r.text()).replace('__ORIGIN__',origin),
         _meta:{ui:{csp:orb?{connectDomains:[],resourceDomains:[]}:{connectDomains:[origin],resourceDomains:['https://archive.org','https://*.archive.org']},prefersBorder:false},'openai/widgetDomain':SITE}}],ttlMs:300000,cacheScope:'public'};
     }
-    case 'prompts/list': return {prompts:PROMPTS.map(({text,...x})=>x),ttlMs:3600000,cacheScope:'public'};
+    case 'prompts/list': return {prompts:PROMPTS.map(({text,...x})=>x),ttlMs:300000,cacheScope:'public'};
     case 'prompts/get':{
       const w=PROMPTS.find(x=>x.name===p.name); if(!w) throw new Rpc(-32602,'Unknown prompt');
       const a={}; for(const x of w.arguments){const v=p.arguments&&p.arguments[x.name];if(v!=null&&String(v).trim()) a[x.name]=String(v).trim().slice(0,100);else if(x.required) throw new Rpc(-32602,`Missing argument: ${x.name}`);}

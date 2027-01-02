@@ -318,6 +318,7 @@ The cause of the second: a partial soundboard still outscored a complete audienc
   the weakest counts most. Each one says what it does, when to use it, which of our tools to use instead, and what happens with no match.
   Describe every input. Don't rename tools: saved setups would break.
   Scores move between scans by themselves (the same names got 5/5, then 3/5, on December 30, 2026): compare the scan time with the merge time before blaming a change.
+- **Lists may be kept for 5 minutes** (`ttlMs`). It was an hour, and on January 2, 2027 Claude showed the new instructions with the old 12 tools. An app can still keep its own copy longer: disconnect and reconnect.
 - **When a tool is added or changed, tell every platform (the owner's rule).** Connected apps read the live tool list themselves, but listings and our own words do not change by themselves. In the same pull request:
   1. `functions/mcp.js`: the tool with its `outputSchema`, `INSTRUCTIONS`, a ready-made request in `PROMPTS` if it helps, and the same new version in `INFO` and `server.json` (merging that republishes the MCP Registry; PulseMCP and Glama read from there).
   2. Our words: `agents.html`, `llms.txt`, `README.md`, `SKILL.md`, `build_resources.py`, `build_plugin.py`, the number of tools, and the one-line description in `server.json`.

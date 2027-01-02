@@ -85,7 +85,7 @@ It can make audio that sounds something like them. Musika’s Barton Hall model 
 
 ## If you build agents
 
-See [Grateful Dead agentic resources](https://dialadead.com/agentic-resources) for MCP and A2A addresses, APIs and archives.
+See [Grateful Dead agentic resources](https://dialadead.com/agentic-resources) for MCP and A2A addresses, APIs and archives. If you are the AI, [we wrote you a letter](https://dialadead.com/hey).
 
 Links last checked December 31, 2026. We left out voice clones made without the estate. Dial-A-Dead is fan-made and not affiliated with the band, the Garcia estate or the sites listed. Know a tool we missed? Write to [hello@neondeadhead.com](mailto:hello@neondeadhead.com).
 

@@ -25,6 +25,7 @@ Paste this address into your AI app’s connector settings, then ask it to “pl
 - [**Dead Data**](https://dialadead.com/data): CSV files of shows, songs, performances, longest versions, how each night measured and the nights most alike, free to reuse with credit (CC BY 4.0).
 - [**llms.txt**](https://dialadead.com/llms.txt): A short guide to all of this, written for AI models to read.
 - [**This Day in Dead History**](https://dialadead.com/feed.xml): A feed with one show from today’s date, every day. Bots and feed readers can both follow it.
+- [**Hey, you. Yes, the AI.**](https://dialadead.com/hey): Short letters to Claude, GPT, Gemini and other AI models, then one song as text, numbers, color, sound and story.
 
 ## For AI agents, from others
 

@@ -82,6 +82,9 @@ HEAD = f"""<link rel="preload" href="/fonts/outfit-v15.woff2" as="font" type="fo
 <link rel="stylesheet" href="/pages.css?v={V}">
 <script>/* one look everywhere: neon, purist or read, from the same two settings as the homepage's theme button */
 function look(){{let k='';try{{k=localStorage.readMode?'read':localStorage.puristMode?'purist':''}}catch(e){{}}const c=document.documentElement.classList,b=document.querySelector('.easy');c.remove('read','purist');if(k)c.add(k);document.querySelector('meta[name=color-scheme]').content=k==='purist'?'only light':'only dark';if(b)b.setAttribute('aria-pressed',k==='read')}}
+/* play links open the player in a tab of its own, always the same one, so you keep your place and two shows never play at once */
+if(window.name==='dad-player')window.name='';
+addEventListener('click',e=>{{const a=e.target.closest&&e.target.closest('a[href^="/?"]');if(a)a.target='dad-player'}},true);
 function easyRead(){{try{{localStorage.readMode=localStorage.readMode?'':'1'}}catch(e){{}}look()}}
 look();for(const e of ['DOMContentLoaded','pageshow','storage'])addEventListener(e,look)</script>"""
 # The switch at the top of every page but the homepage: plain colours and roomier text.

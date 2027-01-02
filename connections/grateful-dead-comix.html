@@ -21,14 +21,15 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Grateful Dead Comix and the Grateful Dead", "url": "https://dialadead.com/connections/grateful-dead-comix", "isBasedOn": "https://en.wikipedia.org/wiki/Grateful_Dead_Comix", "license": "https://creativecommons.org/licenses/by-sa/4.0/", "publisher": {"@type": "Organization", "name": "NeonDeadhead", "url": "https://neondeadhead.com"}}</script>
 <link rel="preload" href="/fonts/outfit-v15.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/unbounded-v12.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/pages.css?v=12">
-<script>try{const h=document.documentElement,L=localStorage;if(L.puristMode){h.className='purist';document.querySelector('meta[name=color-scheme]').content='only light'}if(L.readMode)h.classList.add('read')}catch(e){}
-function easyRead(b){const on=b?document.documentElement.classList.toggle('read'):document.documentElement.classList.contains('read');document.querySelector('.easy').setAttribute('aria-pressed',on);if(b)try{localStorage.readMode=on?'1':''}catch(e){}}
-addEventListener('DOMContentLoaded',()=>easyRead())</script>
+<link rel="stylesheet" href="/pages.css?v=13">
+<script>/* one look everywhere: neon, purist or read, from the same two settings as the homepage's theme button */
+function look(){let k='';try{k=localStorage.readMode?'read':localStorage.puristMode?'purist':''}catch(e){}const c=document.documentElement.classList,b=document.querySelector('.easy');c.remove('read','purist');if(k)c.add(k);document.querySelector('meta[name=color-scheme]').content=k==='purist'?'only light':'only dark';if(b)b.setAttribute('aria-pressed',k==='read')}
+function easyRead(){try{localStorage.readMode=localStorage.readMode?'':'1'}catch(e){}look()}
+look();for(const e of ['DOMContentLoaded','pageshow','storage'])addEventListener(e,look)</script>
 </head>
 <body>
 <main class="machine">
-<a class="brand" href="/"><img src="https://res.cloudinary.com/dmbeoutyi/image/upload/w_72,h_72,c_fill,f_auto,q_auto/v1774666557/Untitled_design_16_v575qu.png" alt="" width="36" height="36">DIAL·A·DEAD</a><button class="easy" type="button" aria-pressed="false" onclick="easyRead(1)">Easy read</button>
+<a class="brand" href="/"><img src="https://res.cloudinary.com/dmbeoutyi/image/upload/w_72,h_72,c_fill,f_auto,q_auto/v1774666557/Untitled_design_16_v575qu.png" alt="" width="36" height="36">DIAL·A·DEAD</a><button class="easy" type="button" aria-pressed="false" onclick="easyRead()">Easy read</button>
 <div class="crumbs"><a href="/">Home</a> › <a href="/connections">Connections</a> › <a href="/connections#media">Films, books and magazines</a></div>
 <h1>Grateful Dead Comix</h1>
 <div class="lead"><p><a href="/connections/grateful-dead">Grateful Dead</a> Comix was a comic book title published by Kitchen Sink Press in the 1990s. The comics included lyrics from Grateful Dead songs adapted into stories, as well as material about the band itself. A total of 9 issues were published from 1991 to 1994.</p><p>Issues 1 through 7 were published in a larger, magazine format in 1991 and 1992. Volume 2 issues 1 and 2 were published in standard comic book format in 1993 and 1994.</p><p>Timothy Truman drew a number of the stories in the comic series. Nina Paley drew adaptations of the songs &quot;<a href="/connections/casey-jones-grateful-dead-song">Casey Jones</a>&quot; and &quot;<a href="/song/truckin">Truckin&#x27;</a>&quot;. Other artists whose work was published in Grateful Dead Comix include Dan Steffan, Rand Holmes, Terry LaBan, Dan Burr, Mary Fleener, Gilbert Shelton, Paul Mavrides, Reed Waller, Kate Worley, Hilary Barta, William Stout, Paul Ollswang, James Vance, and Jean Giraud.</p></div>

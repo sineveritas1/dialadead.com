@@ -21,14 +21,15 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "In the Dark and the Grateful Dead", "url": "https://dialadead.com/connections/in-the-dark-grateful-dead-album", "isBasedOn": "https://en.wikipedia.org/wiki/In_the_Dark_(Grateful_Dead_album)", "license": "https://creativecommons.org/licenses/by-sa/4.0/", "publisher": {"@type": "Organization", "name": "NeonDeadhead", "url": "https://neondeadhead.com"}}</script>
 <link rel="preload" href="/fonts/outfit-v15.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/unbounded-v12.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/pages.css?v=12">
-<script>try{const h=document.documentElement,L=localStorage;if(L.puristMode){h.className='purist';document.querySelector('meta[name=color-scheme]').content='only light'}if(L.readMode)h.classList.add('read')}catch(e){}
-function easyRead(b){const on=b?document.documentElement.classList.toggle('read'):document.documentElement.classList.contains('read');document.querySelector('.easy').setAttribute('aria-pressed',on);if(b)try{localStorage.readMode=on?'1':''}catch(e){}}
-addEventListener('DOMContentLoaded',()=>easyRead())</script>
+<link rel="stylesheet" href="/pages.css?v=13">
+<script>/* one look everywhere: neon, purist or read, from the same two settings as the homepage's theme button */
+function look(){let k='';try{k=localStorage.readMode?'read':localStorage.puristMode?'purist':''}catch(e){}const c=document.documentElement.classList,b=document.querySelector('.easy');c.remove('read','purist');if(k)c.add(k);document.querySelector('meta[name=color-scheme]').content=k==='purist'?'only light':'only dark';if(b)b.setAttribute('aria-pressed',k==='read')}
+function easyRead(){try{localStorage.readMode=localStorage.readMode?'':'1'}catch(e){}look()}
+look();for(const e of ['DOMContentLoaded','pageshow','storage'])addEventListener(e,look)</script>
 </head>
 <body>
 <main class="machine">
-<a class="brand" href="/"><img src="https://res.cloudinary.com/dmbeoutyi/image/upload/w_72,h_72,c_fill,f_auto,q_auto/v1774666557/Untitled_design_16_v575qu.png" alt="" width="36" height="36">DIAL·A·DEAD</a><button class="easy" type="button" aria-pressed="false" onclick="easyRead(1)">Easy read</button>
+<a class="brand" href="/"><img src="https://res.cloudinary.com/dmbeoutyi/image/upload/w_72,h_72,c_fill,f_auto,q_auto/v1774666557/Untitled_design_16_v575qu.png" alt="" width="36" height="36">DIAL·A·DEAD</a><button class="easy" type="button" aria-pressed="false" onclick="easyRead()">Easy read</button>
 <div class="crumbs"><a href="/">Home</a> › <a href="/connections">Connections</a> › <a href="/connections#records">Records</a></div>
 <h1>In the Dark</h1>
 <div class="lead"><p>In the Dark is the twelfth studio album (nineteenth overall) by American rock band the <a href="/connections/grateful-dead">Grateful Dead</a>. It was released on July 6, 1987, by Arista Records.</p><p>In the Dark was the band&#x27;s first album in six years, and their first studio album since 1980&#x27;s <a href="/connections/go-to-heaven">Go to Heaven</a>. It became unexpectedly popular, achieving double platinum certification in the U.S. It reached No. 6 on the Billboard 200 chart, the Grateful Dead&#x27;s only top ten album. &quot;<a href="/song/touch-of-grey">Touch of Grey</a>&quot; peaked at No. 9 on the Billboard Hot 100, the band&#x27;s only top forty single; it also became a frequently played music video on MTV. &quot;<a href="/song/hell-in-a-bucket">Hell in a Bucket</a>&quot; and &quot;<a href="/song/throwing-stones">Throwing Stones</a>&quot; (for which videos were also made) also achieved significant album-oriented rock radio airplay.</p></div>

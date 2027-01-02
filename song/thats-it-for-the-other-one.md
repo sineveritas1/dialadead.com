@@ -2,11 +2,11 @@
 
 # That's It for the Other One
 
-The Grateful Dead played That's It for the Other One on 26 nights that survive on tape, from October 22, 1967 to June 16, 1985. The most on tape from one year is 8, in 1968. The longest gap between tapes is 13.7 years, from October 22, 1971 to June 16, 1985.
+The Grateful Dead played That's It for the Other One on 30 nights that survive on tape, from August 5, 1967 to June 16, 1985. The most on tape from one year is 9, in 1969. The longest gap between tapes is 13.7 years, from October 22, 1971 to June 16, 1985.
 
-**26** nights on tape
+**30** nights on tape
 
-**[Oct 22, 1967](https://dialadead.com/show/1967-10-22)** first on tape
+**[Aug 5, 1967](https://dialadead.com/show/1967-08-05)** first on tape
 
 **[Jun 16, 1985](https://dialadead.com/show/1985-06-16)** last on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played That's It for the Other One on 26 nights that survive o
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1967: 1, 1968: 8, 1969: 8, 1970: 4, 1971: 4, 1985: 1
+1967: 2, 1968: 8, 1969: 9, 1970: 5, 1971: 5, 1985: 1
 
 ## THE STORY
 
@@ -50,16 +50,17 @@ Story from [“That's It for the Other One” on Wikipedia](https://en.wikipedia
 
 ## LONGEST VERSIONS ON TAPE
 
-- 29:57[February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York , NY
+- 29:57[February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
 - 28:04[October 22, 1971](https://dialadead.com/show/1971-10-22) — Auditorium Theatre, Chicago, IL
+- 22:53[October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, S.U.N.Y., Stony Brook, NY
 - 21:27[April 17, 1969](https://dialadead.com/show/1969-04-17) — Washington University, St. Louis, MO
 - 19:55[February 22, 1969](https://dialadead.com/show/1969-02-22) — Dream Bowl, Vallejo, CA
-- 19:50[April 28, 1971](https://dialadead.com/show/1971-04-28) — Fillmore East, New York, NY
 
-## EVERY NIGHT (26)
+## EVERY NIGHT (30)
 
-### 1967 · 1 night
+### 1967 · 2 nights
 
+- [August 5, 1967](https://dialadead.com/show/1967-08-05) — O'Keefe Center, Toronto, Ontario, Canada
 - [October 22, 1967](https://dialadead.com/show/1967-10-22) — Winterland Arena, San Francisco, CA
 
 ### 1968 · 8 nights
@@ -73,7 +74,7 @@ Story from [“That's It for the Other One” on Wikipedia](https://en.wikipedia
 - [September 2, 1968](https://dialadead.com/show/1968-09-02) — Betty Nelson's Organic Raspberry Farm, Sultan, WA
 - [December 21, 1968](https://dialadead.com/show/1968-12-21) — Shrine Exhibition Hall, Los Angeles, CA
 
-### 1969 · 8 nights
+### 1969 · 9 nights
 
 - [January 17, 1969](https://dialadead.com/show/1969-01-17) — Civic Auditorium, Santa Barbara, CA
 - [January 24, 1969](https://dialadead.com/show/1969-01-24) — Avalon Ballroom, San Francisco, CA
@@ -82,17 +83,20 @@ Story from [“That's It for the Other One” on Wikipedia](https://en.wikipedia
 - [February 27, 1969](https://dialadead.com/show/1969-02-27) — Fillmore West, San Francisco, CA
 - [February 28, 1969](https://dialadead.com/show/1969-02-28) — Fillmore West, San Francisco, CA
 - [April 17, 1969](https://dialadead.com/show/1969-04-17) — Washington University, St. Louis, MO
-- [April 18, 1969](https://dialadead.com/show/1969-04-18) — Purdue University, Layfayette, IN
+- [April 18, 1969](https://dialadead.com/show/1969-04-18) — Purdue University, Lafayette, IN
+- [November 7, 1969](https://dialadead.com/show/1969-11-07) — Fillmore Auditorium, San Francisco, CA
 
-### 1970 · 4 nights
+### 1970 · 5 nights
 
-- [February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York , NY
+- [February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
 - [April 15, 1970](https://dialadead.com/show/1970-04-15) — Winterland Arena, San Francisco, CA
 - [May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
 - [October 17, 1970](https://dialadead.com/show/1970-10-17) — Cleveland Music Hall, Cleveland, OH
+- [October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, S.U.N.Y., Stony Brook, NY
 
-### 1971 · 4 nights
+### 1971 · 5 nights
 
+- [January 21, 1971](https://dialadead.com/show/1971-01-21) — Freeborn Hall, University of California, Davis, CA
 - [April 28, 1971](https://dialadead.com/show/1971-04-28) — Fillmore East, New York, NY
 - [June 21, 1971](https://dialadead.com/show/1971-06-21) — Chateau d'Herouville, Herouville, France
 - [August 5, 1971](https://dialadead.com/show/1971-08-05) — Hollywood Palladium, Hollywood, CA

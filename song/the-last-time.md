@@ -22,7 +22,7 @@ The Grateful Dead played The Last Time on 69 nights that survive on tape, from F
 - 9:49[July 16, 1994](https://dialadead.com/show/1994-07-16) — Robert F. Kennedy Stadium, Washington, DC
 - 9:08[February 25, 1990](https://dialadead.com/show/1990-02-25) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - 7:31[June 25, 1994](https://dialadead.com/show/1994-06-25) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
-- 7:26[September 17, 1991](https://dialadead.com/show/1991-09-17) — Madison Square Garden, NYC, NY
+- 7:26[September 17, 1991](https://dialadead.com/show/1991-09-17) — Madison Square Garden, New York, NY
 
 ## WHAT CAME NEXT
 
@@ -42,7 +42,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [February 25, 1990](https://dialadead.com/show/1990-02-25) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [March 16, 1990](https://dialadead.com/show/1990-03-16) — Capital Centre, Landover, MD
-- [March 22, 1990](https://dialadead.com/show/1990-03-22) — Copps Coliseum, Hamilton, Ontario
+- [March 22, 1990](https://dialadead.com/show/1990-03-22) — Copps Coliseum, Hamilton, Ontario, Canada
 - [April 2, 1990](https://dialadead.com/show/1990-04-02) — The Omni, Atlanta, GA
 - [May 6, 1990](https://dialadead.com/show/1990-05-06) — Cal State Dominguez Hills, Carson, CA
 - [June 10, 1990](https://dialadead.com/show/1990-06-10) — Cal Expo, Sacramento, CA
@@ -51,7 +51,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1991 · 5 nights
 
 - [September 9, 1991](https://dialadead.com/show/1991-09-09) — Madison Square Garden, New York, NY
-- [September 17, 1991](https://dialadead.com/show/1991-09-17) — Madison Square Garden, NYC, NY
+- [September 17, 1991](https://dialadead.com/show/1991-09-17) — Madison Square Garden, New York, NY
 - [September 22, 1991](https://dialadead.com/show/1991-09-22) — Boston Garden, Boston, MA
 - [October 31, 1991](https://dialadead.com/show/1991-10-31) — Oakland-Alameda County Coliseum, Oakland, CA
 - [December 30, 1991](https://dialadead.com/show/1991-12-30) — Oakland Coliseum Arena, Oakland, CA
@@ -61,7 +61,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 1, 1992](https://dialadead.com/show/1992-03-01) — The Omni, Atlanta, GA
 - [March 6, 1992](https://dialadead.com/show/1992-03-06) — Hampton Coliseum, Hampton, VA
 - [March 11, 1992](https://dialadead.com/show/1992-03-11) — Nassau Coliseum, Uniondale, NY
-- [March 21, 1992](https://dialadead.com/show/1992-03-21) — Copps Coliseum, Hamilton Ontario, CA
+- [March 21, 1992](https://dialadead.com/show/1992-03-21) — Copps Coliseum, Hamilton, Ontario, Canada
 - [May 24, 1992](https://dialadead.com/show/1992-05-24) — Shoreline Amphitheatre, Mountain View, CA
 - [June 8, 1992](https://dialadead.com/show/1992-06-08) — Richfield Coliseum, Richfield, OH
 - [June 12, 1992](https://dialadead.com/show/1992-06-12) — Knickerbocker Arena, Albany, NY
@@ -109,7 +109,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 16, 1994](https://dialadead.com/show/1994-09-16) — Shoreline Amphitheatre, Mountain View, CA
 - [October 1, 1994](https://dialadead.com/show/1994-10-01) — Boston Garden, Boston, MA
 - [October 7, 1994](https://dialadead.com/show/1994-10-07) — The Spectrum, Philadelphia, PA
-- [October 15, 1994](https://dialadead.com/show/1994-10-15) — Madison Square Garden, New York City, NY
+- [October 15, 1994](https://dialadead.com/show/1994-10-15) — Madison Square Garden, New York, NY
 - [November 29, 1994](https://dialadead.com/show/1994-11-29) — McNichols Sports Arena, Denver, CO
 - [December 15, 1994](https://dialadead.com/show/1994-12-15) — Sports Arena, Los Angeles, CA
 - [December 18, 1994](https://dialadead.com/show/1994-12-18) — Sports Arena, Los Angeles, CA

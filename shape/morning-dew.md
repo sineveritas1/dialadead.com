@@ -2,7 +2,7 @@
 
 # The Shape of Morning Dew
 
-This is what 237 versions of one song look like. Each picture runs from the start of the song to the end, and taller means louder. Tap any version to see it up close.
+This is what 246 versions of one song look like. Each picture runs from the start of the song to the end, and taller means louder. Tap any version to see it up close.
 
 ### May 8, 1977
 
@@ -18,8 +18,8 @@ Barton Hall, Cornell University, Ithaca, NY
 
 ## What the shape shows
 
-- **It has a valley.** Since 1968, 220 of 231 versions drop below half their peak level in the middle, usually about 62% of the way through. Then comes the climb.
-- **The valley wasn’t there at first.** In 1967, 4 of 6 versions never drop that far. They also run about 6:30, against 11:14 later.
+- **It has a valley.** Since 1968, 227 of 239 versions drop below half their peak level in the middle, usually about 62% of the way through. Then comes the climb.
+- **The valley wasn’t there at first.** In 1967, 4 of 7 versions never drop that far. They also run about 6:24, against 11:14 later.
 - **The longest climb** we measured is on [September 21, 1974](https://dialadead.com/show/1974-09-21): about 5:01 from the quietest point to near full volume.
 
 ## How it changed
@@ -27,25 +27,25 @@ Barton Hall, Cornell University, Ithaca, NY
 Every version from each era, averaged into one shape.
 
 **1965–1967** The Warlocks to the Haight
-6 versions, usually about 6:30
+7 versions, usually about 6:24
 
 **1968–1970** Primal Dead
-62 versions, usually about 10:14
+62 versions, usually about 10:12
 
 **1971–1974** Europe and the Wall
-41 versions, usually about 12:31
+43 versions, usually about 12:28
 
 **1975–1979** The return
-8 versions, usually about 13:47
+8 versions, usually about 13:41
 
 **1979–1986** Brent’s first years
-39 versions, usually about 11:02
+42 versions, usually about 10:59
 
 **1987–1990** Touch of Grey
 44 versions, usually about 11:08
 
 **1990–1995** The last years
-37 versions, usually about 12:00
+40 versions, usually about 12:04
 
 ## How fast
 
@@ -55,7 +55,7 @@ It was quick in 1967, going by the one tape we could time. It slowed until the e
 
 ### See the numbers, and how we checked them
 
-165 nights have a reading. Archive.org made most of them with a program called Essentia, which often counts this song double. So we timed how long the chords take to come round again on 11 fan-made tapes. It is 16 beats every time, from 1967 to 1994, which shows what the real count is.
+170 nights have a reading. Archive.org made most of them with a program called Essentia, which often counts this song double. So we timed how long the chords take to come round again on 11 fan-made tapes. It is 16 beats every time, from 1967 to 1994, which shows what the real count is.
 
 1967: one round of the chords takes 10.2 seconds, or 94 beats a minute
 1968: one round of the chords takes 11.9 seconds, or 81 beats a minute
@@ -69,7 +69,7 @@ It was quick in 1967, going by the one tape we could time. It slowed until the e
 1990: one round of the chords takes 13.7 seconds, or 70 beats a minute
 1994: one round of the chords takes 11.5 seconds, or 83 beats a minute
 
-Middle of each year: 1967: 94, 1968: 84, 1969: 76, 1970: 77, 1971: 66, 1972: 59, 1973: 58, 1974: 55, 1977: 62, 1978: 68, 1979: 60, 1980: 66, 1981: 65, 1982: 74, 1983: 72, 1984: 69, 1985: 67, 1986: 74, 1987: 62, 1988: 64, 1989: 63, 1990: 68, 1991: 68, 1992: 72, 1993: 75, 1994: 76, 1995: 77.
+Middle of each year: 1967: 94, 1968: 84, 1969: 76, 1970: 77, 1971: 64, 1972: 59, 1973: 58, 1974: 55, 1977: 62, 1978: 68, 1979: 60, 1980: 66, 1981: 65, 1982: 74, 1983: 74, 1984: 69, 1985: 67, 1986: 74, 1987: 62, 1988: 64, 1989: 63, 1990: 68, 1991: 68, 1992: 72, 1993: 75, 1994: 76, 1995: 77.
 
 ## What others found
 
@@ -102,8 +102,9 @@ Bonnie Dobson wrote it in Los Angeles after an evening of talk about nuclear war
 - [1/14/67 9:11](https://dialadead.com/show/1967-01-14)
 - [1/27/67 6:24](https://dialadead.com/show/1967-01-27)
 - [3/18/67 5:15](https://dialadead.com/show/1967-03-18)
+- [8/5/67 5:37](https://dialadead.com/show/1967-08-05)
 - [9/15/67 6:00](https://dialadead.com/show/1967-09-15)
-- [10/22/67 7:22](https://dialadead.com/show/1967-10-22)
+- [10/22/67 7:21](https://dialadead.com/show/1967-10-22)
 - [11/10/67 6:36](https://dialadead.com/show/1967-11-10)
 - [1/17/68 7:40](https://dialadead.com/show/1968-01-17)
 - [2/14/68 6:25](https://dialadead.com/show/1968-02-14)
@@ -123,7 +124,7 @@ Bonnie Dobson wrote it in Los Angeles after an evening of talk about nuclear war
 - [3/29/69 10:05](https://dialadead.com/show/1969-03-29)
 - [4/12/69 9:38](https://dialadead.com/show/1969-04-12)
 - [4/13/69 11:14](https://dialadead.com/show/1969-04-13)
-- [4/15/69 10:53](https://dialadead.com/show/1969-04-15)
+- [4/15/69 10:09](https://dialadead.com/show/1969-04-15)
 - [4/17/69 10:22](https://dialadead.com/show/1969-04-17)
 - [4/18/69 12:06](https://dialadead.com/show/1969-04-18)
 - [4/20/69 9:38](https://dialadead.com/show/1969-04-20)
@@ -148,7 +149,7 @@ Bonnie Dobson wrote it in Los Angeles after an evening of talk about nuclear war
 - [9/1/69 10:40](https://dialadead.com/show/1969-09-01)
 - [9/27/69 10:35](https://dialadead.com/show/1969-09-27)
 - [11/1/69 11:22](https://dialadead.com/show/1969-11-01)
-- [11/7/69 10:52](https://dialadead.com/show/1969-11-07)
+- [11/7/69 12:04](https://dialadead.com/show/1969-11-07)
 - [12/10/69 12:34](https://dialadead.com/show/1969-12-10)
 - [12/11/69 11:02](https://dialadead.com/show/1969-12-11)
 - [1/3/70 9:21](https://dialadead.com/show/1970-01-03)
@@ -171,6 +172,7 @@ Bonnie Dobson wrote it in Los Angeles after an evening of talk about nuclear war
 - [4/4/71 10:42](https://dialadead.com/show/1971-04-04)
 - [4/28/71 12:39](https://dialadead.com/show/1971-04-28)
 - [4/29/71 11:01](https://dialadead.com/show/1971-04-29)
+- [5/30/71 9:36](https://dialadead.com/show/1971-05-30)
 - [6/21/71 11:19](https://dialadead.com/show/1971-06-21)
 - [8/6/71 11:25](https://dialadead.com/show/1971-08-06)
 - [5/11/72 11:55](https://dialadead.com/show/1972-05-11)
@@ -179,13 +181,14 @@ Bonnie Dobson wrote it in Los Angeles after an evening of talk about nuclear war
 - [5/26/72 11:49](https://dialadead.com/show/1972-05-26)
 - [7/22/72 12:07](https://dialadead.com/show/1972-07-22)
 - [8/24/72 13:43](https://dialadead.com/show/1972-08-24)
-- [9/16/72 12:03](https://dialadead.com/show/1972-09-16)
+- [9/16/72 12:05](https://dialadead.com/show/1972-09-16)
 - [9/21/72 11:48](https://dialadead.com/show/1972-09-21)
 - [9/27/72 11:57](https://dialadead.com/show/1972-09-27)
 - [10/2/72 13:35](https://dialadead.com/show/1972-10-02)
 - [10/18/72 11:06](https://dialadead.com/show/1972-10-18)
 - [10/21/72 12:04](https://dialadead.com/show/1972-10-21)
-- [11/13/72 11:24](https://dialadead.com/show/1972-11-13)
+- [10/27/72 11:52](https://dialadead.com/show/1972-10-27)
+- [11/13/72 11:33](https://dialadead.com/show/1972-11-13)
 - [12/15/72 13:04](https://dialadead.com/show/1972-12-15)
 - [12/31/72 13:38](https://dialadead.com/show/1972-12-31)
 - [3/16/73 11:41](https://dialadead.com/show/1973-03-16)
@@ -210,7 +213,7 @@ Bonnie Dobson wrote it in Los Angeles after an evening of talk about nuclear war
 - [10/18/74 13:18](https://dialadead.com/show/1974-10-18)
 - [9/23/76 13:23](https://dialadead.com/show/1976-09-23)
 - [12/31/76 17:03](https://dialadead.com/show/1976-12-31)
-- [2/27/77 13:44](https://dialadead.com/show/1977-02-27)
+- [2/27/77 13:32](https://dialadead.com/show/1977-02-27)
 - [4/27/77 14:40](https://dialadead.com/show/1977-04-27)
 - [5/8/77 13:50](https://dialadead.com/show/1977-05-08)
 - [5/22/77 14:21](https://dialadead.com/show/1977-05-22)
@@ -218,8 +221,9 @@ Bonnie Dobson wrote it in Los Angeles after an evening of talk about nuclear war
 - [4/15/78 10:52](https://dialadead.com/show/1978-04-15)
 - [11/8/79 10:49](https://dialadead.com/show/1979-11-08)
 - [5/16/80 10:05](https://dialadead.com/show/1980-05-16)
+- [8/20/80 11:30](https://dialadead.com/show/1980-08-20)
 - [9/2/80 11:06](https://dialadead.com/show/1980-09-02)
-- [10/14/80 10:07](https://dialadead.com/show/1980-10-14)
+- [10/14/80 10:09](https://dialadead.com/show/1980-10-14)
 - [8/12/81 11:32](https://dialadead.com/show/1981-08-12)
 - [8/31/81 11:41](https://dialadead.com/show/1981-08-31)
 - [9/11/81 10:55](https://dialadead.com/show/1981-09-11)
@@ -237,6 +241,7 @@ Bonnie Dobson wrote it in Los Angeles after an evening of talk about nuclear war
 - [4/13/83 11:11](https://dialadead.com/show/1983-04-13)
 - [4/20/83 9:42](https://dialadead.com/show/1983-04-20)
 - [4/26/83 10:31](https://dialadead.com/show/1983-04-26)
+- [5/14/83 10:04](https://dialadead.com/show/1983-05-14)
 - [6/18/83 11:56](https://dialadead.com/show/1983-06-18)
 - [6/24/83 13:36](https://dialadead.com/show/1983-06-24)
 - [9/11/83 10:10](https://dialadead.com/show/1983-09-11)
@@ -247,6 +252,7 @@ Bonnie Dobson wrote it in Los Angeles after an evening of talk about nuclear war
 - [6/27/84 11:58](https://dialadead.com/show/1984-06-27)
 - [7/22/84 10:40](https://dialadead.com/show/1984-07-22)
 - [10/12/84 12:09](https://dialadead.com/show/1984-10-12)
+- [10/31/84 10:25](https://dialadead.com/show/1984-10-31)
 - [4/7/85 9:07](https://dialadead.com/show/1985-04-07)
 - [6/14/85 11:16](https://dialadead.com/show/1985-06-14)
 - [6/28/85 11:03](https://dialadead.com/show/1985-06-28)
@@ -291,7 +297,7 @@ Bonnie Dobson wrote it in Los Angeles after an evening of talk about nuclear war
 - [6/21/89 11:49](https://dialadead.com/show/1989-06-21)
 - [7/4/89 11:14](https://dialadead.com/show/1989-07-04)
 - [7/10/89 10:34](https://dialadead.com/show/1989-07-10)
-- [8/20/89 11:21](https://dialadead.com/show/1989-08-20)
+- [7/19/89 12:07](https://dialadead.com/show/1989-07-19)
 - [10/8/89 11:37](https://dialadead.com/show/1989-10-08)
 - [12/27/89 13:14](https://dialadead.com/show/1989-12-27)
 - [2/27/90 11:03](https://dialadead.com/show/1990-02-27)
@@ -317,6 +323,7 @@ Bonnie Dobson wrote it in Los Angeles after an evening of talk about nuclear war
 - [5/31/92 11:25](https://dialadead.com/show/1992-05-31)
 - [6/14/92 10:26](https://dialadead.com/show/1992-06-14)
 - [6/18/92 10:18](https://dialadead.com/show/1992-06-18)
+- [12/3/92 13:13](https://dialadead.com/show/1992-12-03)
 - [12/13/92 11:25](https://dialadead.com/show/1992-12-13)
 - [2/21/93 10:35](https://dialadead.com/show/1993-02-21)
 - [3/16/93 11:20](https://dialadead.com/show/1993-03-16)
@@ -328,6 +335,7 @@ Bonnie Dobson wrote it in Los Angeles after an evening of talk about nuclear war
 - [12/8/93 9:37](https://dialadead.com/show/1993-12-08)
 - [3/17/94 12:32](https://dialadead.com/show/1994-03-17)
 - [3/27/94 14:08](https://dialadead.com/show/1994-03-27)
+- [6/13/94 13:47](https://dialadead.com/show/1994-06-13)
 - [6/26/94 11:10](https://dialadead.com/show/1994-06-26)
 - [7/20/94 13:12](https://dialadead.com/show/1994-07-20)
 - [10/7/94 13:24](https://dialadead.com/show/1994-10-07)
@@ -336,6 +344,7 @@ Bonnie Dobson wrote it in Los Angeles after an evening of talk about nuclear war
 - [3/26/95 10:39](https://dialadead.com/show/1995-03-26)
 - [4/5/95 12:41](https://dialadead.com/show/1995-04-05)
 - [5/20/95 11:32](https://dialadead.com/show/1995-05-20)
+- [6/21/95 13:59](https://dialadead.com/show/1995-06-21)
 
 ## For AI agents
 
@@ -345,7 +354,7 @@ An AI that only reads text can follow this too. Here is the version at the top o
 ▃▅▃▃▃▃▃▃▃▄▂▃▆▄▄▄▆▆▇▆▆▇▇▇▇▇▆▃▃▃▂▂▂▂▃▃▃▂▄▄▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇█▄▁
 ```
 
-All 237 versions are in one free file, with the quietest and loudest moments in seconds, the tempo, who was in the band, what came before and after, and what other sites say: [https://dialadead.com/shape/morning-dew.json](https://dialadead.com/shape/morning-dew.json). Each fact is marked **measured** or **documented**. What it feels like is left to whoever is listening.
+All 246 versions are in one free file, with the quietest and loudest moments in seconds, the tempo, who was in the band, what came before and after, and what other sites say: [https://dialadead.com/shape/morning-dew.json](https://dialadead.com/shape/morning-dew.json). Each fact is marked **measured** or **documented**. What it feels like is left to whoever is listening.
 
 ## How we measured, and what it can’t tell you
 

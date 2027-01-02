@@ -2,9 +2,9 @@
 
 # Gimme Some Lovin'
 
-The Grateful Dead played Gimme Some Lovin' on 84 nights that survive on tape, from November 2, 1984 to July 22, 1990. The most on tape from one year is 20, in 1988.
+The Grateful Dead played Gimme Some Lovin' on 85 nights that survive on tape, from November 2, 1984 to July 22, 1990. The most on tape from one year is 20, in 1988.
 
-**84** nights on tape
+**85** nights on tape
 
 **[Nov 2, 1984](https://dialadead.com/show/1984-11-02)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Gimme Some Lovin' on 84 nights that survive on tape, fr
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1984: 2, 1985: 15, 1986: 9, 1987: 17, 1988: 20, 1989: 14, 1990: 7
+1984: 2, 1985: 15, 1986: 9, 1987: 17, 1988: 20, 1989: 14, 1990: 8
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -36,7 +36,7 @@ The songs that most often followed Gimme Some Lovin' in the same set, out of 86 
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (84)
+## EVERY NIGHT (85)
 
 ### 1984 · 2 nights
 
@@ -54,7 +54,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [August 30, 1985](https://dialadead.com/show/1985-08-30) — Southern Star Amphitheater, Houston, TX
 - [September 5, 1985](https://dialadead.com/show/1985-09-05) — Red Rocks Amphitheatre, Morrison, CO
 - [September 11, 1985](https://dialadead.com/show/1985-09-11) — Henry J. Kaiser Convention Center, Oakland, CA
-- [October 26, 1985](https://dialadead.com/show/1985-10-26) — Sun Dome, Tampa, Fl
+- [October 26, 1985](https://dialadead.com/show/1985-10-26) — Sun Dome, Tampa, FL
 - [November 1, 1985](https://dialadead.com/show/1985-11-01) — Richmond Coliseum, Richmond, VA
 - [November 7, 1985](https://dialadead.com/show/1985-11-07) — Community War Memorial Auditorium, Rochester, NY
 - [November 16, 1985](https://dialadead.com/show/1985-11-16) — Long Beach Arena, Long Beach, CA
@@ -86,7 +86,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [August 13, 1987](https://dialadead.com/show/1987-08-13) — Red Rocks Amphitheatre, Morrison, CO
 - [August 20, 1987](https://dialadead.com/show/1987-08-20) — Park West Ski Resort, Park City, UT
 - [September 9, 1987](https://dialadead.com/show/1987-09-09) — Providence Civic Center, Providence, RI
-- [September 15, 1987](https://dialadead.com/show/1987-09-15) — Madison Square Garden, NYC, NY
+- [September 15, 1987](https://dialadead.com/show/1987-09-15) — Madison Square Garden, New York, NY
 - [September 22, 1987](https://dialadead.com/show/1987-09-22) — The Spectrum, Philadelphia, PA
 - [October 2, 1987](https://dialadead.com/show/1987-10-02) — Shoreline Amphitheatre, Mountain View, CA
 - [November 6, 1987](https://dialadead.com/show/1987-11-06) — Henry J Kaiser Convention Center, Oakland, CA
@@ -99,20 +99,20 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 16, 1988](https://dialadead.com/show/1988-03-16) — Henry J Kaiser Convention Center, Oakland, CA
 - [March 26, 1988](https://dialadead.com/show/1988-03-26) — Hampton Coliseum, Hampton, VA
 - [March 30, 1988](https://dialadead.com/show/1988-03-30) — Meadowlands Arena, East Rutherford, NJ
-- [April 3, 1988](https://dialadead.com/show/1988-04-03) — Civic Center, Hartford , CT
+- [April 3, 1988](https://dialadead.com/show/1988-04-03) — Civic Center, Hartford, CT
 - [April 7, 1988](https://dialadead.com/show/1988-04-07) — The Centrum, Worcester, MA
 - [April 11, 1988](https://dialadead.com/show/1988-04-11) — Joe Louis Arena, Detroit, MI
 - [April 14, 1988](https://dialadead.com/show/1988-04-14) — Rosemont Horizon, Rosemont, IL
 - [April 22, 1988](https://dialadead.com/show/1988-04-22) — Irvine Meadows, Irvine, CA
 - [June 17, 1988](https://dialadead.com/show/1988-06-17) — Metropolitan Sports Center, Bloomington, MN
 - [June 23, 1988](https://dialadead.com/show/1988-06-23) — Alpine Valley Music Theatre, East Troy, WI
-- [July 2, 1988](https://dialadead.com/show/1988-07-02) — Oxford Plains Speedway, Oxford , ME
+- [July 2, 1988](https://dialadead.com/show/1988-07-02) — Oxford Plains Speedway, Oxford, ME
 - [July 15, 1988](https://dialadead.com/show/1988-07-15) — Greek Theatre, U. Of California, Berkeley, CA
 - [July 29, 1988](https://dialadead.com/show/1988-07-29) — Laguna Seca Recreation Area, Monterey, CA
 - [September 5, 1988](https://dialadead.com/show/1988-09-05) — Capital Centre, Landover, MD
-- [September 14, 1988](https://dialadead.com/show/1988-09-14) — Madison Square Garden, NYC, NY
+- [September 14, 1988](https://dialadead.com/show/1988-09-14) — Madison Square Garden, New York, NY
 - [October 2, 1988](https://dialadead.com/show/1988-10-02) — Shoreline Amphitheatre, Mountain View, CA
-- [October 16, 1988](https://dialadead.com/show/1988-10-16) — Bayfront Center, St. Petersburg , FL
+- [October 16, 1988](https://dialadead.com/show/1988-10-16) — Bayfront Center, St. Petersburg, FL
 - [December 9, 1988](https://dialadead.com/show/1988-12-09) — Long Beach Arena, Long Beach, CA
 - [December 31, 1988](https://dialadead.com/show/1988-12-31) — Oakland Coliseum Arena, Oakland, CA
 
@@ -133,13 +133,14 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 25, 1989](https://dialadead.com/show/1989-10-25) — Miami Arena, Miami, FL
 - [December 28, 1989](https://dialadead.com/show/1989-12-28) — Coliseum Arean, Oakland, CA
 
-### 1990 · 7 nights
+### 1990 · 8 nights
 
 - [February 25, 1990](https://dialadead.com/show/1990-02-25) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [March 19, 1990](https://dialadead.com/show/1990-03-19) — Hartford Civic Center, Hartford, CT
 - [March 26, 1990](https://dialadead.com/show/1990-03-26) — Knickerbocker Arena, Albany, NY
 - [March 30, 1990](https://dialadead.com/show/1990-03-30) — Nassau Coliseum, Uniondale, NY
 - [June 10, 1990](https://dialadead.com/show/1990-06-10) — Cal Expo, Sacramento, CA
+- [July 4, 1990](https://dialadead.com/show/1990-07-04) — Sandstone Ampitheatre, Bonner Springs, KS
 - [July 16, 1990](https://dialadead.com/show/1990-07-16) — Rich Stadium, Orchard Park, NY
 - [July 22, 1990](https://dialadead.com/show/1990-07-22) — World Music Theater, Tinley Park, IL
 

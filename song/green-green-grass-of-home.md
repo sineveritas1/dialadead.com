@@ -2,9 +2,9 @@
 
 # Green, Green Grass of Home
 
-The Grateful Dead played Green, Green Grass of Home on 4 nights that survive on tape, from June 6, 1969 to February 7, 1970.
+The Grateful Dead played Green, Green Grass of Home on 5 nights that survive on tape, from June 6, 1969 to February 7, 1970.
 
-**4** nights on tape
+**5** nights on tape
 
 **[Jun 6, 1969](https://dialadead.com/show/1969-06-06)** first on tape
 
@@ -14,22 +14,23 @@ The Grateful Dead played Green, Green Grass of Home on 4 nights that survive on 
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1969: 3, 1970: 1
+1969: 4, 1970: 1
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:14[June 27, 1969](https://dialadead.com/show/1969-06-27) — Veterans Auditorium, Santa Rosa, CA
 - 5:12[July 3, 1969](https://dialadead.com/show/1969-07-03) — Reed's Ranch, Colorado Springs, CO
 - 4:25[June 6, 1969](https://dialadead.com/show/1969-06-06) — Fillmore West, San Francisco, CA
 - 4:13[February 7, 1970](https://dialadead.com/show/1970-02-07) — Fillmore West, San Francisco, CA
+- 3:44[July 12, 1969](https://dialadead.com/show/1969-07-12) — NY State Pavilion, Flushing Meadows Park, Queens, NY
 
-## EVERY NIGHT (4)
+## EVERY NIGHT (5)
 
-### 1969 · 3 nights
+### 1969 · 4 nights
 
 - [June 6, 1969](https://dialadead.com/show/1969-06-06) — Fillmore West, San Francisco, CA
 - [June 27, 1969](https://dialadead.com/show/1969-06-27) — Veterans Auditorium, Santa Rosa, CA
 - [July 3, 1969](https://dialadead.com/show/1969-07-03) — Reed's Ranch, Colorado Springs, CO
+- [July 12, 1969](https://dialadead.com/show/1969-07-12) — NY State Pavilion, Flushing Meadows Park, Queens, NY
 
 ### 1970 · 1 night
 

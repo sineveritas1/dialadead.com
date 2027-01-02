@@ -2,9 +2,9 @@
 
 # Don't Need Love
 
-The Grateful Dead played Don't Need Love on 15 nights that survive on tape, from March 28, 1984 to April 13, 1986. The most on tape from one year is 9, in 1984.
+The Grateful Dead played Don't Need Love on 16 nights that survive on tape, from March 28, 1984 to April 13, 1986. The most on tape from one year is 10, in 1984.
 
-**15** nights on tape
+**16** nights on tape
 
 **[Mar 28, 1984](https://dialadead.com/show/1984-03-28)** first on tape
 
@@ -14,15 +14,15 @@ The Grateful Dead played Don't Need Love on 15 nights that survive on tape, from
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1984: 9, 1985: 4, 1986: 2
+1984: 10, 1985: 4, 1986: 2
 
 ## LONGEST VERSIONS ON TAPE
 
+- 8:08[June 26, 1984](https://dialadead.com/show/1984-06-26) — Merriweather Post Pavilion, Columbia, MD
 - 7:17[July 15, 1984](https://dialadead.com/show/1984-07-15) — Greek Theatre, U. Of California, Berkeley, CA
 - 7:05[April 3, 1986](https://dialadead.com/show/1986-04-03) — Hartford Civic Center, Hartford, CT
 - 6:46[November 20, 1985](https://dialadead.com/show/1985-11-20) — Henry J. Kaiser Convention Center, Oakland, CA
 - 6:41[July 3, 1984](https://dialadead.com/show/1984-07-03) — Starlight Theater, Kansas City, MO
-- 6:27[March 28, 1984](https://dialadead.com/show/1984-03-28) — Marin County Veterans Auditorium, San Rafael, CA
 
 ## WHAT CAME NEXT
 
@@ -32,9 +32,9 @@ The songs that most often followed Don't Need Love in the same set, out of 16 ti
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (15)
+## EVERY NIGHT (16)
 
-### 1984 · 9 nights
+### 1984 · 10 nights
 
 - [March 28, 1984](https://dialadead.com/show/1984-03-28) — Marin County Veterans Auditorium, San Rafael, CA
 - [April 14, 1984](https://dialadead.com/show/1984-04-14) — Hampton Coliseum, Hampton, VA
@@ -45,11 +45,12 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 3, 1984](https://dialadead.com/show/1984-07-03) — Starlight Theater, Kansas City, MO
 - [July 15, 1984](https://dialadead.com/show/1984-07-15) — Greek Theatre, U. Of California, Berkeley, CA
 - [October 12, 1984](https://dialadead.com/show/1984-10-12) — Augusta Civic Center, Augusta, ME
+- [October 27, 1984](https://dialadead.com/show/1984-10-27) — Berkeley Community Theater, Berkeley, CA
 
 ### 1985 · 4 nights
 
 - [September 3, 1985](https://dialadead.com/show/1985-09-03) — Starlight Theatre, Kansas City, MO
-- [October 26, 1985](https://dialadead.com/show/1985-10-26) — Sun Dome, Tampa, Fl
+- [October 26, 1985](https://dialadead.com/show/1985-10-26) — Sun Dome, Tampa, FL
 - [November 5, 1985](https://dialadead.com/show/1985-11-05) — The Centrum, Worcester, MA
 - [November 20, 1985](https://dialadead.com/show/1985-11-20) — Henry J. Kaiser Convention Center, Oakland, CA
 

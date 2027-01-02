@@ -8,14 +8,14 @@ In addition to [Phil Lesh](https://dialadead.com/connections/phil-lesh), this ve
 
 ## HEAR ITS SONGS LIVE
 
-- [Big Boss Man](https://dialadead.com/song/big-boss-man) 71
+- [Big Boss Man](https://dialadead.com/song/big-boss-man) 72
 - [New Potato Caboose](https://dialadead.com/song/new-potato-caboose) 21
-- [St. Stephen](https://dialadead.com/song/st-stephen) 146
-- [Dupree's Diamond Blues](https://dialadead.com/song/duprees-diamond-blues) 77
-- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 285
-- [Mr. Charlie](https://dialadead.com/song/mr-charlie) 45
-- [Franklin's Tower](https://dialadead.com/song/franklins-tower) 218
-- [Broken Arrow](https://dialadead.com/song/broken-arrow) 33
+- [St. Stephen](https://dialadead.com/song/st-stephen) 153
+- [Dupree's Diamond Blues](https://dialadead.com/song/duprees-diamond-blues) 79
+- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 298
+- [Mr. Charlie](https://dialadead.com/song/mr-charlie) 47
+- [Franklin's Tower](https://dialadead.com/song/franklins-tower) 222
+- [Broken Arrow](https://dialadead.com/song/broken-arrow) 35
 
 ## THE FULL STORY
 

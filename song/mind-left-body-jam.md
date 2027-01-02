@@ -2,9 +2,9 @@
 
 # Mind Left Body Jam
 
-The Grateful Dead played Mind Left Body Jam on 13 nights that survive on tape, from October 19, 1973 to March 10, 1993. The most on tape from one year is 5, in 1973. The longest gap between tapes is 9.2 years, from October 17, 1974 to December 30, 1983.
+The Grateful Dead played Mind Left Body Jam on 14 nights that survive on tape, from October 19, 1973 to March 10, 1993. The most on tape from one year is 5, in 1973. The longest gap between tapes is 9.2 years, from October 17, 1974 to December 30, 1983.
 
-**13** nights on tape
+**14** nights on tape
 
 **[Oct 19, 1973](https://dialadead.com/show/1973-10-19)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Mind Left Body Jam on 13 nights that survive on tape, f
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1973: 5, 1974: 5, 1983: 1, 1990: 1, 1993: 1
+1973: 5, 1974: 5, 1983: 1, 1984: 1, 1990: 1, 1993: 1
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -35,7 +35,7 @@ The songs that most often followed Mind Left Body Jam in the same set, out of 29
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (13)
+## EVERY NIGHT (14)
 
 ### 1973 · 5 nights
 
@@ -56,6 +56,10 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1983 · 1 night
 
 - [December 30, 1983](https://dialadead.com/show/1983-12-30) — San Francisco Civic Auditorium, San Francisco, CA
+
+### 1984 · 1 night
+
+- [October 31, 1984](https://dialadead.com/show/1984-10-31) — Berkeley Community Theater, Berkeley, CA
 
 ### 1990 · 1 night
 

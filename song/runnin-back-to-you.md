@@ -16,12 +16,17 @@ The Grateful Dead played Runnin' Back to You on 2 nights that survive on tape, f
 
 1971: 2
 
+## LONGEST VERSIONS ON TAPE
+
+- 5:35[April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York, NY
+- 5:04[April 27, 1971](https://dialadead.com/show/1971-04-27) — Fillmore East, New York, NY
+
 ## EVERY NIGHT (2)
 
 ### 1971 · 2 nights
 
 - [April 27, 1971](https://dialadead.com/show/1971-04-27) — Fillmore East, New York, NY
-- [April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York City, NY
+- [April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York, NY
 
 ## ASK YOUR AI
 

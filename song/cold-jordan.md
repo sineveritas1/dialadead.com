@@ -20,8 +20,8 @@ The Grateful Dead played Cold Jordan on 8 nights that survive on tape, from May 
 
 - 3:09[June 7, 1970](https://dialadead.com/show/1970-06-07) — Fillmore West, San Francisco, CA
 - 2:42[May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East (Late Show), New York, NY
+- 2:37[May 1, 1970](https://dialadead.com/show/1970-05-01) — Alfred College, Alfred, NY
 - 2:37[May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
-- 2:35[May 1, 1970](https://dialadead.com/show/1970-05-01) — Alfred College, Alfred, NY
 - 2:31[August 18, 1970](https://dialadead.com/show/1970-08-18) — Fillmore West, San Francisco, CA
 
 ## EVERY NIGHT (8)
@@ -32,7 +32,7 @@ The Grateful Dead played Cold Jordan on 8 nights that survive on tape, from May 
 - [May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
 - [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East (Late Show), New York, NY
 - [June 7, 1970](https://dialadead.com/show/1970-06-07) — Fillmore West, San Francisco, CA
-- [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York City, NY
+- [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York, NY
 - [August 5, 1970](https://dialadead.com/show/1970-08-05) — Golden Hall Community Concourse, San Diego, CA
 - [August 18, 1970](https://dialadead.com/show/1970-08-18) — Fillmore West, San Francisco, CA
 - [August 19, 1970](https://dialadead.com/show/1970-08-19) — Fillmore West, San Francisco, CA

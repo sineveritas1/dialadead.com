@@ -6,11 +6,11 @@
 
 ## HEAR ITS SONGS LIVE
 
-- [Fire on the Mountain](https://dialadead.com/song/fire-on-the-mountain) 248
-- [I Need a Miracle](https://dialadead.com/song/i-need-a-miracle) 262
+- [Fire on the Mountain](https://dialadead.com/song/fire-on-the-mountain) 257
+- [I Need a Miracle](https://dialadead.com/song/i-need-a-miracle) 272
 - [If I Had the World to Give](https://dialadead.com/song/if-i-had-the-world-to-give) 4
-- [Shakedown Street](https://dialadead.com/song/shakedown-street) 162
-- [Stagger Lee](https://dialadead.com/song/stagger-lee) 141
+- [Shakedown Street](https://dialadead.com/song/shakedown-street) 163
+- [Stagger Lee](https://dialadead.com/song/stagger-lee) 146
 - [From the Heart of Me](https://dialadead.com/song/from-the-heart-of-me) 24
 - [Ollin Arageed](https://dialadead.com/song/ollin-arageed) 11
 

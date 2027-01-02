@@ -2,19 +2,19 @@
 
 # Ripple
 
-The Grateful Dead played Ripple on 39 nights that survive on tape, from August 18, 1970 to September 27, 1989. The most on tape from one year is 23, in 1980. The longest gap between tapes is 9.0 years, from September 28, 1971 to September 25, 1980.
+The Grateful Dead played Ripple on 42 nights that survive on tape, from August 18, 1970 to September 3, 1988. The most on tape from one year is 27, in 1980. The longest gap between tapes is 9.0 years, from September 28, 1971 to September 25, 1980.
 
-**39** nights on tape
+**42** nights on tape
 
 **[Aug 18, 1970](https://dialadead.com/show/1970-08-18)** first on tape
 
-**[Sep 27, 1989](https://dialadead.com/show/1989-09-27)** last on tape
+**[Sep 3, 1988](https://dialadead.com/show/1988-09-03)** last on tape
 
 [▶ PLAY EVERY VERSION](https://dialadead.com/?song=Ripple)
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1970: 5, 1971: 5, 1980: 23, 1981: 4, 1988: 1, 1989: 1
+1970: 5, 1971: 5, 1980: 27, 1981: 4, 1988: 1
 
 ## THE STORY
 
@@ -51,10 +51,10 @@ Story from [“Ripple (song)” on Wikipedia](https://en.wikipedia.org/wiki/Ripp
 ## LONGEST VERSIONS ON TAPE
 
 - 7:53[February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theater, Port Chester, NY
-- 7:52[April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York City, NY
 - 6:06[April 28, 1971](https://dialadead.com/show/1971-04-28) — Fillmore East, New York, NY
 - 5:39[February 20, 1971](https://dialadead.com/show/1971-02-20) — Capitol Theater, Port Chester, NY
 - 5:33[November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theater, Port Chester, NY
+- 5:29[December 6, 1980](https://dialadead.com/show/1980-12-06) — Mill Valley Recreation Center, Mill Valley, CA
 
 ## WHAT CAME NEXT
 
@@ -64,7 +64,7 @@ The songs that most often followed Ripple in the same set, out of 11 times in th
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (39)
+## EVERY NIGHT (42)
 
 ### 1970 · 5 nights
 
@@ -79,10 +79,10 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [February 20, 1971](https://dialadead.com/show/1971-02-20) — Capitol Theater, Port Chester, NY
 - [February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theater, Port Chester, NY
 - [April 28, 1971](https://dialadead.com/show/1971-04-28) — Fillmore East, New York, NY
-- [April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York City, NY
-- [September 28, 1971](https://dialadead.com/show/1971-09-28) — Studio, Santa Venetia, CA
+- [April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York, NY
+- [September 28, 1971](https://dialadead.com/show/1971-09-28) — Rehearsal
 
-### 1980 · 23 nights
+### 1980 · 27 nights
 
 - [September 25, 1980](https://dialadead.com/show/1980-09-25) — Warfield Theater, San Francisco, CA
 - [September 26, 1980](https://dialadead.com/show/1980-09-26) — Warfield Theater, San Francisco, CA
@@ -93,18 +93,22 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 3, 1980](https://dialadead.com/show/1980-10-03) — Warfield Theatre, San Francisco, CA
 - [October 4, 1980](https://dialadead.com/show/1980-10-04) — Warfield Theater, San Francisco, CA
 - [October 6, 1980](https://dialadead.com/show/1980-10-06) — Warfield Theater, San Francisco, CA
+- [October 7, 1980](https://dialadead.com/show/1980-10-07) — Warfield Theater, San Francisco, CA
 - [October 9, 1980](https://dialadead.com/show/1980-10-09) — Warfield Theater, San Francisco, CA
 - [October 10, 1980](https://dialadead.com/show/1980-10-10) — Warfield Theater, San Francisco, CA
 - [October 11, 1980](https://dialadead.com/show/1980-10-11) — Warfield Theater, San Francisco, CA
 - [October 13, 1980](https://dialadead.com/show/1980-10-13) — Warfield Theater, San Francisco, CA
+- [October 14, 1980](https://dialadead.com/show/1980-10-14) — Warfield Theater, San Francisco, CA
 - [October 18, 1980](https://dialadead.com/show/1980-10-18) — Saenger Performing Arts Center, New Orleans, LA
 - [October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
-- [October 22, 1980](https://dialadead.com/show/1980-10-22) — Radio City Music Hall, New York City, NY
+- [October 22, 1980](https://dialadead.com/show/1980-10-22) — Radio City Music Hall, New York, NY
 - [October 23, 1980](https://dialadead.com/show/1980-10-23) — Radio City Music Hall, New York, NY
+- [October 25, 1980](https://dialadead.com/show/1980-10-25) — Radio City Music Hall, New York, NY
 - [October 26, 1980](https://dialadead.com/show/1980-10-26) — Radio City Music Hall, New York, NY
-- [October 27, 1980](https://dialadead.com/show/1980-10-27) — Radio City Music Hall, NYC, NY
+- [October 27, 1980](https://dialadead.com/show/1980-10-27) — Radio City Music Hall, New York, NY
+- [October 29, 1980](https://dialadead.com/show/1980-10-29) — Radio City Music Hall, New York, NY
 - [October 30, 1980](https://dialadead.com/show/1980-10-30) — Radio City Music Hall, New York, NY
-- [October 31, 1980](https://dialadead.com/show/1980-10-31) — Radio City Music Hall, New York City, NY
+- [October 31, 1980](https://dialadead.com/show/1980-10-31) — Radio City Music Hall, New York, NY
 - [December 6, 1980](https://dialadead.com/show/1980-12-06) — Mill Valley Recreation Center, Mill Valley, CA
 - [December 31, 1980](https://dialadead.com/show/1980-12-31) — Oakland Auditorium Arena, Oakland, CA
 
@@ -118,10 +122,6 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1988 · 1 night
 
 - [September 3, 1988](https://dialadead.com/show/1988-09-03) — Capital Centre, Landover, MD
-
-### 1989 · 1 night
-
-- [September 27, 1989](https://dialadead.com/show/1989-09-27) — Warfield Theater, San Francisco, CA
 
 ## READ MORE ELSEWHERE
 

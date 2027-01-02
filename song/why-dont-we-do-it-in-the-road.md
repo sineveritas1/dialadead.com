@@ -18,11 +18,11 @@ The Grateful Dead played Why Don't We Do It in the Road on 7 nights that survive
 
 ## LONGEST VERSIONS ON TAPE
 
-- 6:01[November 3, 1984](https://dialadead.com/show/1984-11-03) — Berkeley Community Theater, Berkeley, CA
 - 4:45[April 13, 1985](https://dialadead.com/show/1985-04-13) — Irvine Meadows, Irvine, CA
 - 4:36[March 30, 1986](https://dialadead.com/show/1986-03-30) — Providence Civic Center, Providence, RI
 - 4:15[July 15, 1984](https://dialadead.com/show/1984-07-15) — Greek Theatre, U. Of California, Berkeley, CA
 - 3:55[July 6, 1984](https://dialadead.com/show/1984-07-06) — Alpine Valley Music Theatre, East Troy, WI
+- 3:54[April 7, 1985](https://dialadead.com/show/1985-04-07) — The Spectrum, Philadelphia, PA
 
 ## EVERY NIGHT (7)
 

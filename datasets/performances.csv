@@ -53,6 +53,7 @@ date,song
 1966-05-19,It's a Sin
 1966-05-19,Mindbender
 1966-05-19,New Minglewood Blues
+1966-05-19,Sick and Tired
 1966-05-19,Silver Threads and Golden Needles
 1966-05-19,Sitting on Top of the World
 1966-05-19,Standing on the Corner
@@ -148,13 +149,22 @@ date,song
 1966-11-19,Pain In My Heart
 1966-11-19,Smokestack Lightning
 1966-11-19,The Same Thing
+1966-11-29,Big Boy Pete
 1966-11-29,Cold Rain and Snow
+1966-11-29,Cream Puff War
+1966-11-29,Down So Long
 1966-11-29,Early Morning Rain
 1966-11-29,Good Morning Little Schoolgirl
 1966-11-29,I Just Want to Make Love to You
+1966-11-29,I Know You Rider
+1966-11-29,It Hurts Me Too
+1966-11-29,It's a Sin
 1966-11-29,Lindy
 1966-11-29,Me and My Uncle
+1966-11-29,Mindbender
+1966-11-29,Sick and Tired
 1966-11-29,Something On Your Mind
+1966-11-29,Standing on the Corner
 1966-11-29,Stealin'
 1966-11-29,The Same Thing
 1966-11-29,Viola Lee Blues
@@ -166,6 +176,7 @@ date,song
 1966-12-01,Dancing in the Street
 1966-12-01,Death Don't Have No Mercy
 1966-12-01,Deep Elem Blues
+1966-12-01,Down So Long
 1966-12-01,I Know You Rider
 1966-12-01,It Hurts Me Too
 1966-12-01,Lindy
@@ -221,7 +232,14 @@ date,song
 1967-06-18,Viola Lee Blues
 1967-08-04,New Potato Caboose
 1967-08-04,Viola Lee Blues
-1967-08-05,Alligator
+1967-08-05,Big Boss Man
+1967-08-05,Cold Rain and Snow
+1967-08-05,Dancing in the Street
+1967-08-05,Deep Elem Blues
+1967-08-05,I Know You Rider
+1967-08-05,It Hurts Me Too
+1967-08-05,Morning Dew
+1967-08-05,That's It for the Other One
 1967-08-05,Turn On Your Love Light
 1967-09-03,Alligator
 1967-09-03,Big Boss Man
@@ -247,8 +265,11 @@ date,song
 1967-10-20,Viola Lee Blues
 1967-10-22,Beat It On Down the Line
 1967-10-22,Cold Rain and Snow
+1967-10-22,Cryptical Envelopment
+1967-10-22,Cryptical Envelopment Reprise
 1967-10-22,It Hurts Me Too
 1967-10-22,Morning Dew
+1967-10-22,New Potato Caboose
 1967-10-22,That's It for the Other One
 1967-10-22,Turn On Your Love Light
 1967-10-31,Alligator
@@ -268,11 +289,12 @@ date,song
 1967-11-10,Morning Dew
 1967-11-10,The Other One
 1967-11-10,Viola Lee Blues
-1967-11-11,Cryptical Envelopment
+1967-11-11,Alligator
+1967-11-11,Beat It On Down the Line
+1967-11-11,Caution (Do Not Stop on Tracks)
 1967-11-11,Death Don't Have No Mercy
+1967-11-11,Feedback
 1967-11-11,Good Morning Little Schoolgirl
-1967-11-11,New Potato Caboose
-1967-11-11,The Other One
 1967-11-11,Turn On Your Love Light
 1967-11-14,Born Cross-Eyed
 1967-11-14,Dark Star
@@ -627,10 +649,14 @@ date,song
 1969-02-07,Caution (Do Not Stop on Tracks)
 1969-02-07,China Cat Sunflower Jam
 1969-02-07,Cryptical Envelopment
+1969-02-07,Dark Star
 1969-02-07,Death Don't Have No Mercy
 1969-02-07,Drums
 1969-02-07,Feedback
+1969-02-07,St. Stephen
+1969-02-07,The Eleven
 1969-02-07,The Other One
+1969-02-07,Turn On Your Love Light
 1969-02-12,Alligator
 1969-02-12,And We Bid You Goodnight
 1969-02-12,Caution (Do Not Stop on Tracks)
@@ -839,11 +865,21 @@ date,song
 1969-04-13,St. Stephen
 1969-04-13,The Eleven
 1969-04-13,Turn On Your Love Light
+1969-04-15,Beat It On Down the Line
 1969-04-15,China Cat Sunflower
+1969-04-15,Cryptical Envelopment
+1969-04-15,Dark Star
 1969-04-15,Doin' That Rag
+1969-04-15,Drums
+1969-04-15,Hard to Handle
 1969-04-15,It Hurts Me Too
 1969-04-15,It's a Sin
 1969-04-15,Morning Dew
+1969-04-15,Sitting on Top of the World
+1969-04-15,St. Stephen
+1969-04-15,The Eleven
+1969-04-15,The Other One
+1969-04-15,Turn On Your Love Light
 1969-04-17,Caution (Do Not Stop on Tracks)
 1969-04-17,Dark Star
 1969-04-17,Good Morning Little Schoolgirl
@@ -1128,6 +1164,15 @@ date,song
 1969-06-21,Turn On Your Love Light
 1969-06-22,Casey Jones
 1969-06-22,Dancing in the Street
+1969-06-22,Dark Star
+1969-06-22,Hard to Handle
+1969-06-22,It's a Sin
+1969-06-22,Me and My Uncle
+1969-06-22,Silver Threads and Golden Needles
+1969-06-22,Sitting on Top of the World
+1969-06-22,St. Stephen
+1969-06-22,The Other One
+1969-06-22,Turn On Your Love Light
 1969-06-27,Big Boss Man
 1969-06-27,Casey Jones
 1969-06-27,Dark Star
@@ -1209,7 +1254,14 @@ date,song
 1969-07-11,Sitting on Top of the World
 1969-07-11,The Other One
 1969-07-11,Turn On Your Love Light
+1969-07-12,China Cat Sunflower
 1969-07-12,Dark Star
+1969-07-12,Doin' That Rag
+1969-07-12,"Green, Green Grass of Home"
+1969-07-12,High Time
+1969-07-12,Mama Tried
+1969-07-12,Mountains of the Moon
+1969-07-12,Slewfoot
 1969-07-12,St. Stephen
 1969-07-12,The Eleven
 1969-07-12,The Other One
@@ -1379,18 +1431,34 @@ date,song
 1969-11-01,Morning Dew
 1969-11-01,Turn On Your Love Light
 1969-11-01,Uncle John's Band Jam
+1969-11-02,Big Boss Man
+1969-11-02,Casey Jones
 1969-11-02,Cold Rain and Snow
+1969-11-02,Dancing in the Street
 1969-11-02,Dark Star
 1969-11-02,Death Don't Have No Mercy
+1969-11-02,Good Lovin'
 1969-11-02,In the Midnight Hour
+1969-11-02,Mama Tried
+1969-11-02,Next Time You See Me
+1969-11-02,Seasons of My Heart
 1969-11-02,St. Stephen
 1969-11-02,The Eleven
 1969-11-07,Casey Jones
+1969-11-07,China Cat Sunflower
+1969-11-07,Cold Rain and Snow
+1969-11-07,Dark Star
 1969-11-07,Good Lovin'
 1969-11-07,Hard to Handle
+1969-11-07,High Time
+1969-11-07,I Know You Rider
 1969-11-07,Mama Tried
+1969-11-07,Me and My Uncle
 1969-11-07,Morning Dew
 1969-11-07,Next Time You See Me
+1969-11-07,That's It for the Other One
+1969-11-07,Turn On Your Love Light
+1969-11-07,Uncle John's Band Jam
 1969-11-08,And We Bid You Goodnight
 1969-11-08,Caution (Do Not Stop on Tracks)
 1969-11-08,Dark Star
@@ -1696,6 +1764,7 @@ date,song
 1970-01-03,Bid You Goodnight Jam
 1970-01-03,Big Boss Man
 1970-01-03,Black Peter
+1970-01-03,Casey Jones
 1970-01-03,Caution (Do Not Stop on Tracks)
 1970-01-03,China Cat Sunflower
 1970-01-03,Cold Rain and Snow
@@ -1838,15 +1907,22 @@ date,song
 1970-02-04,In the Midnight Hour
 1970-02-04,Not Fade Away
 1970-02-04,St. Stephen
+1970-02-05,Alligator
 1970-02-05,Big Boss Man
 1970-02-05,Black Peter
 1970-02-05,Caution (Do Not Stop on Tracks)
-1970-02-05,Caution Jam
+1970-02-05,China Cat Sunflower
 1970-02-05,Cumberland Blues
+1970-02-05,Dark Star
+1970-02-05,Drums
+1970-02-05,I Know You Rider
 1970-02-05,Mason's Children
+1970-02-05,Me and My Uncle
 1970-02-05,Not Fade Away
 1970-02-05,Seasons of My Heart
 1970-02-05,The Eleven
+1970-02-05,The Main Ten
+1970-02-05,The Other One
 1970-02-05,The Race Is On
 1970-02-05,Uncle John's Band
 1970-02-06,Black Peter
@@ -2062,16 +2138,22 @@ date,song
 1970-03-20,Turn On Your Love Light
 1970-03-20,Uncle John's Band
 1970-03-20,Viola Lee Blues
-1970-03-21,Big Boss Man
-1970-03-21,Cumberland Blues
-1970-03-21,Death Don't Have No Mercy
-1970-03-21,Dire Wolf
-1970-03-21,Good Lovin'
-1970-03-21,He Was a Friend of Mine
-1970-03-21,Me and My Uncle
-1970-03-21,The Seven
-1970-03-21,Viola Lee Blues
-1970-03-21,Walking the Dog
+1970-03-21,And We Bid You Goodnight
+1970-03-21,Black Peter
+1970-03-21,Casey Jones
+1970-03-21,Cosmic Charlie
+1970-03-21,Dancing in the Street
+1970-03-21,Deep Elem Blues
+1970-03-21,Don't Ease Me In
+1970-03-21,Easy Wind
+1970-03-21,Friend of the Devil
+1970-03-21,In the Midnight Hour
+1970-03-21,Katie Mae
+1970-03-21,Not Fade Away
+1970-03-21,St. Stephen
+1970-03-21,Turn On Your Love Light
+1970-03-21,Uncle John's Band
+1970-03-21,Wake Up Little Susie
 1970-03-24,Cold Rain and Snow
 1970-03-24,Dark Star
 1970-03-24,Don't Ease Me In
@@ -2167,11 +2249,18 @@ date,song
 1970-04-24,St. Stephen
 1970-04-24,The Eleven
 1970-04-24,Uncle John's Band
+1970-05-01,Candyman
 1970-05-01,Cold Jordan
 1970-05-01,Cryptical Envelopment
+1970-05-01,Cumberland Blues
+1970-05-01,Deep Elem Blues
 1970-05-01,Drums
 1970-05-01,Hard to Handle
 1970-05-01,High Time
+1970-05-01,I Know You Rider
+1970-05-01,Mama Tried
+1970-05-01,Me and My Uncle
+1970-05-01,Monkey and the Engineer
 1970-05-01,New Speedway Boogie
 1970-05-01,Not Fade Away
 1970-05-01,The Other One
@@ -2345,9 +2434,29 @@ date,song
 1970-05-24,St. Stephen
 1970-05-24,The Other One
 1970-05-24,Turn On Your Love Light
+1970-06-04,Attics of My Life
+1970-06-04,Black Peter
+1970-06-04,Candyman
+1970-06-04,Casey Jones
+1970-06-04,China Cat Sunflower
+1970-06-04,Cumberland Blues
+1970-06-04,Deep Elem Blues
+1970-06-04,Friend of the Devil
+1970-06-04,Good Lovin'
+1970-06-04,Hard to Handle
+1970-06-04,I Know You Rider
 1970-06-04,In the Midnight Hour
 1970-06-04,"It's All Over Now, Baby Blue"
+1970-06-04,It's a Man's Man's Man's World
+1970-06-04,It's a Sin
+1970-06-04,Me and My Uncle
+1970-06-04,Monkey and the Engineer
+1970-06-04,New Minglewood Blues
 1970-06-04,Not Fade Away
+1970-06-04,Silver Threads and Golden Needles
+1970-06-04,St. Stephen
+1970-06-04,"Swing Low, Sweet Chariot"
+1970-06-04,Uncle John's Band
 1970-06-05,Attics of My Life
 1970-06-05,Black Peter
 1970-06-05,Casey Jones
@@ -2607,13 +2716,28 @@ date,song
 1970-08-30,Easy Wind
 1970-08-30,Uncle John's Band
 1970-09-17,Dark Star
+1970-09-18,And We Bid You Goodnight
 1970-09-18,Black Peter
+1970-09-18,Brokedown Palace
+1970-09-18,Candyman
+1970-09-18,Casey Jones
+1970-09-18,Cryptical Envelopment
 1970-09-18,Dancing in the Street
+1970-09-18,Drums
+1970-09-18,Good Lovin'
+1970-09-18,It's a Man's Man's Man's World
+1970-09-18,Mama Tried
 1970-09-18,Me and My Uncle
 1970-09-18,Not Fade Away
 1970-09-18,Operator
+1970-09-18,Saw Mill
 1970-09-18,St. Stephen
+1970-09-18,Sugar Magnolia
+1970-09-18,The Other One
+1970-09-18,The Race Is On
+1970-09-18,Till the Morning Comes
 1970-09-18,Truckin'
+1970-09-18,Workingman's Blues
 1970-09-19,China Cat Sunflower Jam
 1970-09-19,Dark Star
 1970-09-19,Darkness Jam
@@ -2752,19 +2876,28 @@ date,song
 1970-10-30,Truckin'
 1970-10-30,Turn On Your Love Light
 1970-10-31,Big Boss Man
+1970-10-31,Brokedown Palace
 1970-10-31,Casey Jones
+1970-10-31,China Cat Sunflower
+1970-10-31,Cold Rain and Snow
 1970-10-31,Cosmic Charlie
-1970-10-31,Cryptical Envelopment
-1970-10-31,Drums
+1970-10-31,Cumberland Blues
+1970-10-31,Dark Hollow
+1970-10-31,Dire Wolf
 1970-10-31,Goin' Down the Road Feeling Bad
 1970-10-31,Good Lovin'
 1970-10-31,Hard to Handle
+1970-10-31,I Know You Rider
 1970-10-31,Mama Tried
+1970-10-31,Me and My Uncle
 1970-10-31,Next Time You See Me
 1970-10-31,Not Fade Away
 1970-10-31,St. Stephen
 1970-10-31,Sugar Magnolia
-1970-10-31,The Other One
+1970-10-31,That's It for the Other One
+1970-10-31,Till the Morning Comes
+1970-10-31,Uncle John's Band
+1970-10-31,Viola Lee Blues
 1970-10-31,Workingman's Blues
 1970-11-05,Dark Star
 1970-11-05,Drums
@@ -2892,6 +3025,38 @@ date,song
 1970-11-12,I Know You Rider
 1970-11-12,Mama Tried
 1970-11-12,Till the Morning Comes
+1970-11-13,Casey Jones
+1970-11-13,Cumberland Blues
+1970-11-13,Dark Star
+1970-11-13,Don't Ease Me In
+1970-11-13,Drums
+1970-11-13,Goin' Down the Road Feeling Bad
+1970-11-13,Good Lovin'
+1970-11-13,In the Midnight Hour
+1970-11-13,Me and Bobby McGee
+1970-11-13,Not Fade Away
+1970-11-13,Uncle John's Band
+1970-11-13,Walking the Dog
+1970-11-13,You Don't Love Me
+1970-11-14,Brokedown Palace
+1970-11-14,Candyman
+1970-11-14,Casey Jones
+1970-11-14,China Cat Sunflower
+1970-11-14,Cold Rain and Snow
+1970-11-14,Cumberland Blues
+1970-11-14,Goin' Down the Road Feeling Bad
+1970-11-14,Good Lovin'
+1970-11-14,Hard to Handle
+1970-11-14,I Know You Rider
+1970-11-14,It's All Over Now
+1970-11-14,Me and Bobby McGee
+1970-11-14,Me and My Uncle
+1970-11-14,New Minglewood Blues
+1970-11-14,New Orleans
+1970-11-14,Not Fade Away
+1970-11-14,Sugar Magnolia
+1970-11-14,Truckin'
+1970-11-14,Turn On Your Love Light
 1970-11-16,Big Railroad Blues
 1970-11-16,Casey Jones
 1970-11-16,China Cat Sunflower
@@ -2989,11 +3154,15 @@ date,song
 1970-12-17,Hard to Handle
 1970-12-17,Me and My Uncle
 1970-12-17,Uncle John's Band
+1970-12-23,Beat It On Down the Line
 1970-12-23,Casey Jones
+1970-12-23,Cumberland Blues
+1970-12-23,Deep Elem Blues
 1970-12-23,Dire Wolf
-1970-12-23,Drums
 1970-12-23,Good Lovin'
+1970-12-23,I'm a King Bee
 1970-12-23,Me and Bobby McGee
+1970-12-23,Me and My Uncle
 1970-12-23,Uncle John's Band
 1970-12-26,Beat It On Down the Line
 1970-12-26,Big Railroad Blues
@@ -3071,9 +3240,18 @@ date,song
 1970-12-31,Uncle John's Band
 1971-01-21,Around and Around
 1971-01-21,Casey Jones
+1971-01-21,China Cat Sunflower
+1971-01-21,Cold Rain and Snow
+1971-01-21,Cosmic Charlie
 1971-01-21,Cumberland Blues
+1971-01-21,Dire Wolf
+1971-01-21,Hard to Handle
 1971-01-21,I Know You Rider
 1971-01-21,Mama Tried
+1971-01-21,Me and My Uncle
+1971-01-21,Smokestack Lightning
+1971-01-21,That's It for the Other One
+1971-01-21,Truckin'
 1971-01-22,Beat It On Down the Line
 1971-01-22,Brokedown Palace
 1971-01-22,Casey Jones
@@ -3724,21 +3902,41 @@ date,song
 1971-04-29,Sugar Magnolia
 1971-04-29,Truckin'
 1971-04-29,Uncle John's Band
+1971-05-29,Casey Jones
+1971-05-29,Cumberland Blues
 1971-05-29,Deal
 1971-05-29,Drums
 1971-05-29,Goin' Down the Road Feeling Bad
+1971-05-29,Hard to Handle
+1971-05-29,It Hurts Me Too
+1971-05-29,Loser
+1971-05-29,Me and Bobby McGee
+1971-05-29,Me and My Uncle
 1971-05-29,Not Fade Away
+1971-05-29,Playing in the Band
+1971-05-29,Promised Land
+1971-05-29,Sing Me Back Home
 1971-05-29,Sugar Magnolia
 1971-05-29,The Other One
 1971-05-29,Truckin'
 1971-05-29,Wharf Rat
-1971-05-30,Big Boss Man
+1971-05-30,Bertha
 1971-05-30,Casey Jones
+1971-05-30,China Cat Sunflower
 1971-05-30,Cumberland Blues
 1971-05-30,Deal
+1971-05-30,Good Lovin'
 1971-05-30,I Know You Rider
+1971-05-30,Johnny B. Goode
+1971-05-30,Loser
+1971-05-30,Me and Bobby McGee
 1971-05-30,Me and My Uncle
+1971-05-30,Morning Dew
+1971-05-30,Next Time You See Me
+1971-05-30,Playing in the Band
+1971-05-30,Promised Land
 1971-05-30,Sugar Magnolia
+1971-05-30,The Rub
 1971-05-30,Truckin'
 1971-05-30,Turn On Your Love Light
 1971-05-30,Uncle John's Band
@@ -4398,15 +4596,27 @@ date,song
 1971-11-20,The Other One
 1971-11-20,Truckin'
 1971-11-20,You Win Again
+1971-12-01,Beat It On Down the Line
 1971-12-01,Big Boss Man
+1971-12-01,Big Railroad Blues
+1971-12-01,Casey Jones
+1971-12-01,Comes a Time
 1971-12-01,Cryptical Envelopment
 1971-12-01,Drums
+1971-12-01,El Paso
 1971-12-01,Goin' Down the Road Feeling Bad
+1971-12-01,Jack Straw
 1971-12-01,Me and Bobby McGee
 1971-12-01,Me and My Uncle
+1971-12-01,Mr. Charlie
 1971-12-01,Not Fade Away
+1971-12-01,One More Saturday Night
 1971-12-01,Ramble On Rose
+1971-12-01,Sugaree
+1971-12-01,Tennessee Jed
 1971-12-01,The Other One
+1971-12-01,The Rub
+1971-12-01,Truckin'
 1971-12-02,Beat It On Down the Line
 1971-12-02,Bertha
 1971-12-02,Big Railroad Blues
@@ -5141,17 +5351,32 @@ date,song
 1972-05-04,Uncle John's Band
 1972-05-04,You Win Again
 1972-05-07,Beat It On Down the Line
+1972-05-07,Big Boss Man
 1972-05-07,Black Throated Wind
+1972-05-07,Casey Jones
 1972-05-07,China Cat Sunflower
 1972-05-07,Chinatown Shuffle
+1972-05-07,Dark Star
+1972-05-07,Drums
+1972-05-07,Goin' Down the Road Feeling Bad
+1972-05-07,Good Lovin'
+1972-05-07,Greatest Story Ever Told
 1972-05-07,He's Gone
 1972-05-07,I Know You Rider
+1972-05-07,Jack Straw
 1972-05-07,Mr. Charlie
 1972-05-07,Next Time You See Me
+1972-05-07,Not Fade Away
+1972-05-07,One More Saturday Night
 1972-05-07,Playing in the Band
+1972-05-07,Ramble On Rose
+1972-05-07,Sing Me Back Home
+1972-05-07,Sugar Magnolia
 1972-05-07,Sugaree
 1972-05-07,Tennessee Jed
-1972-05-07,Truckin'
+1972-05-07,The Other One
+1972-05-07,Turn On Your Love Light
+1972-05-07,Willie and the Hand Jive
 1972-05-10,Beat It On Down the Line
 1972-05-10,Bertha
 1972-05-10,Big Boss Man
@@ -5304,14 +5529,27 @@ date,song
 1972-05-23,Tennessee Jed
 1972-05-23,The Stranger (Two Souls in Communion)
 1972-05-23,Uncle John's Band
+1972-05-24,Beat It On Down the Line
 1972-05-24,Black Peter
+1972-05-24,Black Throated Wind
+1972-05-24,Casey Jones
+1972-05-24,China Cat Sunflower
+1972-05-24,Chinatown Shuffle
+1972-05-24,Cold Rain and Snow
+1972-05-24,Deal
+1972-05-24,Dire Wolf
 1972-05-24,Drums
+1972-05-24,I Know You Rider
+1972-05-24,It Hurts Me Too
+1972-05-24,Jack Straw
+1972-05-24,Me and My Uncle
 1972-05-24,Mexicali Blues
+1972-05-24,Mr. Charlie
+1972-05-24,Playing in the Band
 1972-05-24,Rockin' Pneumonia
-1972-05-24,Sing Me Back Home
-1972-05-24,Sugar Magnolia
 1972-05-24,The Other One
 1972-05-24,Truckin'
+1972-05-24,You Win Again
 1972-05-25,Big Boss Man
 1972-05-25,Big Railroad Blues
 1972-05-25,Black Throated Wind
@@ -5790,13 +6028,30 @@ date,song
 1972-09-15,Tennessee Jed
 1972-09-15,The Other One
 1972-09-15,Truckin'
+1972-09-16,Bertha
+1972-09-16,Big Railroad Blues
+1972-09-16,Big River
+1972-09-16,Bird Song
+1972-09-16,Black Throated Wind
 1972-09-16,Brokedown Palace
 1972-09-16,Dark Star
+1972-09-16,Deal
+1972-09-16,Don't Ease Me In
+1972-09-16,El Paso
 1972-09-16,Goin' Down the Road Feeling Bad
 1972-09-16,Greatest Story Ever Told
+1972-09-16,He's Gone
+1972-09-16,Jack Straw
+1972-09-16,Me and My Uncle
+1972-09-16,Mexicali Blues
 1972-09-16,Morning Dew
 1972-09-16,Not Fade Away
+1972-09-16,One More Saturday Night
 1972-09-16,Playing in the Band
+1972-09-16,Promised Land
+1972-09-16,Ramble On Rose
+1972-09-16,Stella Blue
+1972-09-16,You Win Again
 1972-09-17,Big River
 1972-09-17,Bird Song
 1972-09-17,Black Throated Wind
@@ -6185,10 +6440,28 @@ date,song
 1972-10-23,Tennessee Jed
 1972-10-23,Tomorrow Is Forever
 1972-10-23,Uncle John's Band
+1972-10-24,Beat It On Down the Line
+1972-10-24,Big Railroad Blues
+1972-10-24,Big River
+1972-10-24,Bird Song
+1972-10-24,Black Throated Wind
+1972-10-24,Box of Rain
 1972-10-24,Casey Jones
+1972-10-24,China Cat Sunflower
+1972-10-24,Deal
+1972-10-24,Don't Ease Me In
 1972-10-24,Drums
+1972-10-24,El Paso
+1972-10-24,Friend of the Devil
 1972-10-24,He's Gone
+1972-10-24,I Know You Rider
+1972-10-24,Jack Straw
 1972-10-24,Johnny B. Goode
+1972-10-24,Mexicali Blues
+1972-10-24,Playing in the Band
+1972-10-24,Promised Land
+1972-10-24,Ramble On Rose
+1972-10-24,Sugaree
 1972-10-24,The Other One
 1972-10-24,Truckin'
 1972-10-26,Beat It On Down the Line
@@ -6220,13 +6493,25 @@ date,song
 1972-10-27,Black Throated Wind
 1972-10-27,Box of Rain
 1972-10-27,Brown-Eyed Women
+1972-10-27,Deal
 1972-10-27,El Paso
+1972-10-27,Greatest Story Ever Told
 1972-10-27,Jack Straw
 1972-10-27,Loser
 1972-10-27,Me and Bobby McGee
 1972-10-27,Mexicali Blues
+1972-10-27,Mississippi Half-Step
+1972-10-27,Morning Dew
+1972-10-27,One More Saturday Night
+1972-10-27,Promised Land
+1972-10-27,Ramble On Rose
+1972-10-27,Sugar Magnolia
 1972-10-27,Sugaree
 1972-10-27,Tennessee Jed
+1972-10-27,The Other One
+1972-10-27,Tomorrow Is Forever
+1972-10-27,Truckin'
+1972-10-27,Uncle John's Band
 1972-10-28,Attics of My Life
 1972-10-28,Beat It On Down the Line
 1972-10-28,Big River
@@ -6300,8 +6585,28 @@ date,song
 1972-11-12,Stella Blue
 1972-11-12,Tennessee Jed
 1972-11-12,Truckin'
+1972-11-13,Around and Around
+1972-11-13,Beat It On Down the Line
+1972-11-13,Black Throated Wind
+1972-11-13,Box of Rain
+1972-11-13,Brown-Eyed Women
+1972-11-13,Candyman
+1972-11-13,Casey Jones
+1972-11-13,China Cat Sunflower
+1972-11-13,Cold Rain and Snow
 1972-11-13,Dark Star
+1972-11-13,El Paso
+1972-11-13,I Know You Rider
+1972-11-13,Jack Straw
+1972-11-13,Johnny B. Goode
+1972-11-13,Loser
+1972-11-13,Me and Bobby McGee
 1972-11-13,Morning Dew
+1972-11-13,Playing in the Band
+1972-11-13,Promised Land
+1972-11-13,Ramble On Rose
+1972-11-13,Sugar Magnolia
+1972-11-13,Tomorrow Is Forever
 1972-11-14,Around and Around
 1972-11-14,Beat It On Down the Line
 1972-11-14,Bertha
@@ -7541,16 +7846,29 @@ date,song
 1973-09-12,Stella Blue
 1973-09-12,Weather Report Suite Part 1
 1973-09-12,Weather Report Suite Prelude
+1973-09-15,Beat It On Down the Line
 1973-09-15,Big River
+1973-09-15,Bird Song
+1973-09-15,Brown-Eyed Women
+1973-09-15,Deal
 1973-09-15,Drums
+1973-09-15,El Paso
 1973-09-15,Eyes of the World
+1973-09-15,Greatest Story Ever Told
+1973-09-15,Jack Straw
 1973-09-15,Let It Grow
 1973-09-15,Let Me Sing Your Blues Away
+1973-09-15,Looks Like Rain
+1973-09-15,Me and My Uncle
 1973-09-15,Mississippi Half-Step
 1973-09-15,One More Saturday Night
+1973-09-15,Playing in the Band
+1973-09-15,Ramble On Rose
 1973-09-15,Row Jimmy
 1973-09-15,Stella Blue
 1973-09-15,Sugar Magnolia
+1973-09-15,Sugaree
+1973-09-15,Tennessee Jed
 1973-09-15,Truckin'
 1973-09-15,Weather Report Suite Part 1
 1973-09-15,Weather Report Suite Prelude
@@ -7578,12 +7896,23 @@ date,song
 1973-09-17,Weather Report Suite Prelude
 1973-09-17,You Ain't Woman Enough
 1973-09-20,Around and Around
+1973-09-20,Beat It On Down the Line
 1973-09-20,China Cat Sunflower
 1973-09-20,Deal
+1973-09-20,El Paso
 1973-09-20,Eyes of the World
 1973-09-20,Greatest Story Ever Told
 1973-09-20,I Know You Rider
+1973-09-20,Looks Like Rain
+1973-09-20,Loser
+1973-09-20,Mexicali Blues
+1973-09-20,Nobody's Fault But Mine Jam
+1973-09-20,Promised Land
 1973-09-20,Row Jimmy
+1973-09-20,Stella Blue
+1973-09-20,Sugar Magnolia
+1973-09-20,Tennessee Jed
+1973-09-20,They Love Each Other
 1973-09-20,Truckin'
 1973-09-21,Beat It On Down the Line
 1973-09-21,Big Railroad Blues
@@ -8975,12 +9304,18 @@ date,song
 1974-09-09,El Paso
 1974-09-09,It Must Have Been the Roses
 1974-09-09,Jack Straw
+1974-09-09,Johnny B. Goode
 1974-09-09,Mexicali Blues
+1974-09-09,One More Saturday Night
 1974-09-09,Playing in the Band
 1974-09-09,Promised Land
 1974-09-09,Row Jimmy
 1974-09-09,Scarlet Begonias
+1974-09-09,Ship of Fools
+1974-09-09,Tennessee Jed
 1974-09-09,Truckin'
+1974-09-09,U.S. Blues
+1974-09-09,Uncle John's Band
 1974-09-09,Wharf Rat
 1974-09-10,Around and Around
 1974-09-10,Beat It On Down the Line
@@ -9797,17 +10132,28 @@ date,song
 1976-07-14,They Love Each Other
 1976-07-14,Wharf Rat
 1976-07-16,Around and Around
+1976-07-16,Big River
+1976-07-16,Brown-Eyed Women
+1976-07-16,Cassidy
+1976-07-16,Cold Rain and Snow
 1976-07-16,Cosmic Charlie
+1976-07-16,Deal
 1976-07-16,Drums
 1976-07-16,High Time
+1976-07-16,Looks Like Rain
+1976-07-16,Mama Tried
+1976-07-16,Peggy-O
 1976-07-16,Playing in the Band
 1976-07-16,Playing in the Band Reprise
+1976-07-16,Row Jimmy
 1976-07-16,Samson and Delilah
-1976-07-16,Space
+1976-07-16,Scarlet Begonias
 1976-07-16,Spanish Jam
 1976-07-16,Stronger Than Dirt
 1976-07-16,Sugar Magnolia
+1976-07-16,The Music Never Stopped
 1976-07-16,The Wheel
+1976-07-16,U.S. Blues
 1976-07-17,Big River
 1976-07-17,Comes a Time
 1976-07-17,Deal
@@ -10006,13 +10352,24 @@ date,song
 1976-09-28,Samson and Delilah
 1976-09-28,Tennessee Jed
 1976-09-28,The Wheel
+1976-09-30,Around and Around
 1976-09-30,Crazy Fingers
+1976-09-30,Drums
+1976-09-30,El Paso
 1976-09-30,It Must Have Been the Roses
 1976-09-30,It's All Over Now
 1976-09-30,Lazy Lightnin'
+1976-09-30,Looks Like Rain
+1976-09-30,New Minglewood Blues
+1976-09-30,Not Fade Away
+1976-09-30,Peggy-O
+1976-09-30,Ramble On Rose
 1976-09-30,Samson and Delilah
-1976-09-30,Scarlet Begonias
+1976-09-30,St. Stephen
+1976-09-30,Sugaree
 1976-09-30,Supplication
+1976-09-30,The Music Never Stopped
+1976-09-30,Wharf Rat
 1976-10-01,Bertha
 1976-10-01,Big River
 1976-10-01,Brown-Eyed Women
@@ -10060,8 +10417,19 @@ date,song
 1976-10-03,Comes a Time
 1976-10-03,Dancing in the Street
 1976-10-03,Drums
+1976-10-03,El Paso
 1976-10-03,Good Lovin'
+1976-10-03,It Must Have Been the Roses
+1976-10-03,Looks Like Rain
+1976-10-03,Loser
+1976-10-03,New Minglewood Blues
 1976-10-03,Not Fade Away
+1976-10-03,Playing in the Band
+1976-10-03,Ramble On Rose
+1976-10-03,Samson and Delilah
+1976-10-03,Scarlet Begonias
+1976-10-03,Sugaree
+1976-10-03,The Music Never Stopped
 1976-10-03,The Wheel
 1976-10-09,Drums
 1976-10-09,Franklin's Tower
@@ -10185,13 +10553,27 @@ date,song
 1977-02-26,Sugaree
 1977-02-26,Tennessee Jed
 1977-02-26,Terrapin Station
+1977-02-26,The Music Never Stopped
 1977-02-26,The Wheel
 1977-02-26,They Love Each Other
 1977-02-26,U.S. Blues
+1977-02-27,Drums
+1977-02-27,El Paso
+1977-02-27,Estimated Prophet
+1977-02-27,Good Lovin'
 1977-02-27,Johnny B. Goode
+1977-02-27,Loser
+1977-02-27,Mississippi Half-Step
 1977-02-27,Morning Dew
+1977-02-27,Not Fade Away
+1977-02-27,Peggy-O
+1977-02-27,Ramble On Rose
+1977-02-27,Samson and Delilah
+1977-02-27,Scarlet Begonias
+1977-02-27,St. Stephen
 1977-02-27,Sugar Magnolia
 1977-02-27,Terrapin Station
+1977-02-27,The Music Never Stopped
 1977-03-18,Around and Around
 1977-03-18,Brown-Eyed Women
 1977-03-18,Cassidy
@@ -10387,22 +10769,46 @@ date,song
 1977-04-30,The Music Never Stopped
 1977-05-01,Beer Barrel Polka
 1977-05-01,Brokedown Palace
+1977-05-01,Brown-Eyed Women
+1977-05-01,Cassidy
 1977-05-01,Comes a Time
 1977-05-01,Dancing in the Street
 1977-05-01,Drums
+1977-05-01,El Paso
+1977-05-01,Estimated Prophet
+1977-05-01,It Must Have Been the Roses
+1977-05-01,Lazy Lightnin'
+1977-05-01,Might as Well
 1977-05-01,Playing in the Band
+1977-05-01,Ramble On Rose
+1977-05-01,Samson and Delilah
+1977-05-01,Sunrise
+1977-05-01,Supplication
+1977-05-01,Tennessee Jed
 1977-05-01,The Other One
+1977-05-01,They Love Each Other
 1977-05-03,Bertha
 1977-05-03,Deal
+1977-05-03,Drums
+1977-05-03,Estimated Prophet
+1977-05-03,Eyes of the World
+1977-05-03,Friend of the Devil
 1977-05-03,Good Lovin'
 1977-05-03,Jack Straw
 1977-05-03,Lazy Lightnin'
 1977-05-03,Me and My Uncle
+1977-05-03,Might as Well
+1977-05-03,Not Fade Away
 1977-05-03,Peggy-O
 1977-05-03,Promised Land
-1977-05-03,Row Jimmy
+1977-05-03,Samson and Delilah
 1977-05-03,Ship of Fools
+1977-05-03,Space
+1977-05-03,Sugaree
 1977-05-03,Supplication
+1977-05-03,The Music Never Stopped
+1977-05-03,Uncle John's Band
+1977-05-03,Wharf Rat
 1977-05-04,Big River
 1977-05-04,Brown-Eyed Women
 1977-05-04,Cassidy
@@ -10856,6 +11262,7 @@ date,song
 1977-09-03,Samson and Delilah
 1977-09-03,Terrapin Station
 1977-09-03,The Music Never Stopped
+1977-09-03,They Love Each Other
 1977-09-03,Truckin'
 1977-09-28,Around and Around
 1977-09-28,Bertha
@@ -10931,13 +11338,25 @@ date,song
 1977-10-02,The Wheel
 1977-10-02,Truckin'
 1977-10-02,Wharf Rat
+1977-10-06,Around and Around
+1977-10-06,Bertha
 1977-10-06,Black Peter
+1977-10-06,Dire Wolf
 1977-10-06,Drums
+1977-10-06,Estimated Prophet
+1977-10-06,Eyes of the World
+1977-10-06,Friend of the Devil
+1977-10-06,Good Lovin'
+1977-10-06,Jack Straw
 1977-10-06,Looks Like Rain
+1977-10-06,Loser
+1977-10-06,New Minglewood Blues
 1977-10-06,Not Fade Away
 1977-10-06,Promised Land
 1977-10-06,Tennessee Jed
-1977-10-06,Terrapin Station
+1977-10-06,The Music Never Stopped
+1977-10-06,They Love Each Other
+1977-10-06,Uncle John's Band
 1977-10-07,One More Saturday Night
 1977-10-07,Sugar Magnolia
 1977-10-07,The Wheel
@@ -11425,6 +11844,22 @@ date,song
 1978-01-14,Samson and Delilah
 1978-01-14,Space
 1978-01-14,They Love Each Other
+1978-01-15,Bertha
+1978-01-15,Big River
+1978-01-15,Brown-Eyed Women
+1978-01-15,Dire Wolf
+1978-01-15,Friend of the Devil
+1978-01-15,Good Lovin'
+1978-01-15,It Must Have Been the Roses
+1978-01-15,Mexicali Blues
+1978-01-15,Passenger
+1978-01-15,Playing in the Band
+1978-01-15,Samson and Delilah
+1978-01-15,Sugar Magnolia
+1978-01-15,Sunrise
+1978-01-15,Terrapin Station
+1978-01-15,The Music Never Stopped
+1978-01-15,Wharf Rat
 1978-01-17,Bertha
 1978-01-17,Black Peter
 1978-01-17,Candyman
@@ -11553,13 +11988,23 @@ date,song
 1978-02-03,The Wheel
 1978-02-03,They Love Each Other
 1978-02-04,Around and Around
+1978-02-04,Beat It On Down the Line
 1978-02-04,Black Peter
+1978-02-04,Candyman
 1978-02-04,Dancing in the Street
+1978-02-04,Deal
 1978-02-04,Drums
 1978-02-04,Dupree's Diamond Blues
+1978-02-04,It's All Over Now
+1978-02-04,Jack Straw
+1978-02-04,Mama Tried
+1978-02-04,Me and My Uncle
 1978-02-04,Not Fade Away
+1978-02-04,One More Saturday Night
 1978-02-04,Playing in the Band
+1978-02-04,Row Jimmy
 1978-02-04,Samson and Delilah
+1978-02-04,Tennessee Jed
 1978-02-04,Terrapin Station
 1978-02-05,Around and Around
 1978-02-05,Bertha
@@ -11580,6 +12025,25 @@ date,song
 1978-02-05,Truckin'
 1978-02-05,U.S. Blues
 1978-02-05,Wharf Rat
+1978-04-06,Around and Around
+1978-04-06,Bertha
+1978-04-06,Big River
+1978-04-06,Candyman
+1978-04-06,Dire Wolf
+1978-04-06,Drums
+1978-04-06,Estimated Prophet
+1978-04-06,Friend of the Devil
+1978-04-06,Good Lovin'
+1978-04-06,He's Gone
+1978-04-06,It Must Have Been the Roses
+1978-04-06,Lazy Lightnin'
+1978-04-06,Me and My Uncle
+1978-04-06,Passenger
+1978-04-06,Samson and Delilah
+1978-04-06,Supplication
+1978-04-06,The Other One
+1978-04-06,U.S. Blues
+1978-04-06,Wharf Rat
 1978-04-07,Black Peter
 1978-04-07,Cassidy
 1978-04-07,Drums
@@ -11845,11 +12309,23 @@ date,song
 1978-05-05,Supplication
 1978-05-05,They Love Each Other
 1978-05-05,Werewolves of London
+1978-05-06,Beat It On Down the Line
+1978-05-06,Big River
+1978-05-06,Deal
 1978-05-06,Drums
+1978-05-06,It Must Have Been the Roses
+1978-05-06,Looks Like Rain
+1978-05-06,Loser
+1978-05-06,Me and My Uncle
+1978-05-06,New Minglewood Blues
 1978-05-06,One More Saturday Night
+1978-05-06,Peggy-O
 1978-05-06,Playing in the Band
+1978-05-06,Samson and Delilah
 1978-05-06,Space
 1978-05-06,Sugar Magnolia
+1978-05-06,Sugaree
+1978-05-06,Sunrise
 1978-05-06,Terrapin Station
 1978-05-06,Wharf Rat
 1978-05-07,Around and Around
@@ -11932,15 +12408,24 @@ date,song
 1978-05-11,Supplication
 1978-05-11,Tennessee Jed
 1978-05-11,Werewolves of London
+1978-05-13,Beat It On Down the Line
 1978-05-13,Bertha
 1978-05-13,Black Peter
+1978-05-13,Candyman
+1978-05-13,Dire Wolf
 1978-05-13,Drums
+1978-05-13,El Paso
 1978-05-13,Good Lovin'
+1978-05-13,Jack Straw
+1978-05-13,New Minglewood Blues
 1978-05-13,One More Saturday Night
+1978-05-13,Peggy-O
 1978-05-13,Playing in the Band
+1978-05-13,Row Jimmy
 1978-05-13,Space
 1978-05-13,Sugar Magnolia
 1978-05-13,Terrapin Station
+1978-05-13,The Music Never Stopped
 1978-05-13,Truckin'
 1978-05-14,Around and Around
 1978-05-14,Big River
@@ -11960,13 +12445,27 @@ date,song
 1978-05-14,Ship of Fools
 1978-05-14,They Love Each Other
 1978-05-14,U.S. Blues
+1978-05-16,Brown-Eyed Women
+1978-05-16,Cassidy
 1978-05-16,Comes a Time
+1978-05-16,Dire Wolf
 1978-05-16,Drums
+1978-05-16,El Paso
 1978-05-16,Estimated Prophet
+1978-05-16,Fire on the Mountain
 1978-05-16,He's Gone
+1978-05-16,Jack Straw
 1978-05-16,Johnny B. Goode
+1978-05-16,Mama Tried
+1978-05-16,Mexicali Blues
+1978-05-16,Passenger
+1978-05-16,Peggy-O
+1978-05-16,Row Jimmy
+1978-05-16,Scarlet Begonias
+1978-05-16,Ship of Fools
 1978-05-16,Space
 1978-05-16,Sugar Magnolia
+1978-05-16,The Music Never Stopped
 1978-05-17,Around and Around
 1978-05-17,Big River
 1978-05-17,Dancing in the Street
@@ -12131,13 +12630,20 @@ date,song
 1978-08-18,Stagger Lee
 1978-08-30,Around and Around
 1978-08-30,Brown-Eyed Women
+1978-08-30,Deal
 1978-08-30,Drums
 1978-08-30,Estimated Prophet
 1978-08-30,Eyes of the World
 1978-08-30,I Need a Miracle
 1978-08-30,If I Had the World to Give
 1978-08-30,Iko Iko
+1978-08-30,Looks Like Rain
+1978-08-30,Mama Tried
+1978-08-30,Mexicali Blues
+1978-08-30,Promised Land
 1978-08-30,Space
+1978-08-30,Stagger Lee
+1978-08-30,Sugaree
 1978-08-30,The Other One
 1978-08-30,U.S. Blues
 1978-08-31,Black Peter
@@ -12327,16 +12833,6 @@ date,song
 1978-10-22,Peggy-O
 1978-10-22,Samson and Delilah
 1978-10-22,Scarlet Begonias
-1978-11-08,China Cat Sunflower
-1978-11-08,Deal
-1978-11-08,Don't Ease Me In
-1978-11-08,I Know You Rider
-1978-11-08,It's All Over Now
-1978-11-08,Looks Like Rain
-1978-11-08,Mama Tried
-1978-11-08,Mexicali Blues
-1978-11-08,New Minglewood Blues
-1978-11-08,Stagger Lee
 1978-11-13,Around and Around
 1978-11-13,Black Peter
 1978-11-13,Cassidy
@@ -12377,15 +12873,26 @@ date,song
 1978-11-14,Stagger Lee
 1978-11-14,Sugaree
 1978-11-14,Wharf Rat
+1978-11-16,Beat It On Down the Line
 1978-11-16,Big River
+1978-11-16,Black Peter
 1978-11-16,Brown-Eyed Women
 1978-11-16,Dancing in the Street
 1978-11-16,Deal
+1978-11-16,Dire Wolf
+1978-11-16,Drums
 1978-11-16,Fire on the Mountain
+1978-11-16,He's Gone
+1978-11-16,Looks Like Rain
 1978-11-16,Me and My Uncle
+1978-11-16,New Minglewood Blues
 1978-11-16,Samson and Delilah
 1978-11-16,Scarlet Begonias
+1978-11-16,Space
+1978-11-16,Stagger Lee
 1978-11-16,They Love Each Other
+1978-11-16,Truckin'
+1978-11-16,U.S. Blues
 1978-11-17,Big Boy Pete
 1978-11-17,Dark Hollow
 1978-11-17,Deep Elem Blues
@@ -12596,17 +13103,28 @@ date,song
 1978-12-17,Sugar Magnolia
 1978-12-17,The Music Never Stopped
 1978-12-17,They Love Each Other
+1978-12-19,Around and Around
 1978-12-19,Big River
+1978-12-19,Casey Jones
+1978-12-19,Drums
 1978-12-19,El Paso
+1978-12-19,Fire on the Mountain
 1978-12-19,Franklin's Tower
 1978-12-19,Lazy Lightnin'
 1978-12-19,Loser
 1978-12-19,Me and My Uncle
 1978-12-19,Mississippi Half-Step
 1978-12-19,New Minglewood Blues
+1978-12-19,Not Fade Away
+1978-12-19,Promised Land
 1978-12-19,Row Jimmy
+1978-12-19,Scarlet Begonias
+1978-12-19,Stagger Lee
+1978-12-19,Stella Blue
 1978-12-19,Supplication
+1978-12-19,The Other One
 1978-12-19,They Love Each Other
+1978-12-19,Truckin'
 1978-12-21,Bertha
 1978-12-21,Black Peter
 1978-12-21,Brown-Eyed Women
@@ -12986,25 +13504,45 @@ date,song
 1979-01-21,U.S. Blues
 1979-02-03,Brown-Eyed Women
 1979-02-03,Candyman
+1979-02-03,Casey Jones
 1979-02-03,China Cat Sunflower
+1979-02-03,Drums
+1979-02-03,Estimated Prophet
+1979-02-03,Eyes of the World
+1979-02-03,Fire on the Mountain
 1979-02-03,From the Heart of Me
 1979-02-03,I Know You Rider
-1979-02-03,Looks Like Rain
+1979-02-03,I Need a Miracle
 1979-02-03,Mama Tried
 1979-02-03,Mexicali Blues
 1979-02-03,New Minglewood Blues
+1979-02-03,One More Saturday Night
 1979-02-03,Promised Land
+1979-02-03,Scarlet Begonias
 1979-02-03,Stagger Lee
 1979-02-03,The Music Never Stopped
+1979-02-03,The Other One
+1979-02-03,Wharf Rat
 1979-02-04,Around and Around
+1979-02-04,Big River
 1979-02-04,Black Peter
+1979-02-04,Cassidy
 1979-02-04,Drums
+1979-02-04,El Paso
+1979-02-04,Franklin's Tower
+1979-02-04,Friend of the Devil
 1979-02-04,From the Heart of Me
 1979-02-04,Iko Iko
+1979-02-04,Lazy Lightnin'
+1979-02-04,Me and My Uncle
+1979-02-04,Mississippi Half-Step
+1979-02-04,Peggy-O
 1979-02-04,Playing in the Band
 1979-02-04,Samson and Delilah
 1979-02-04,Shakedown Street
 1979-02-04,Space
+1979-02-04,Supplication
+1979-02-04,Tennessee Jed
 1979-02-04,Terrapin Station
 1979-02-04,U.S. Blues
 1979-02-06,Around and Around
@@ -13062,17 +13600,26 @@ date,song
 1979-02-09,Stagger Lee
 1979-02-09,Tennessee Jed
 1979-02-09,Truckin'
+1979-02-10,Big River
+1979-02-10,Brown-Eyed Women
+1979-02-10,Deal
+1979-02-10,Don't Ease Me In
 1979-02-10,Drums
 1979-02-10,Estimated Prophet
 1979-02-10,Eyes of the World
 1979-02-10,Fire on the Mountain
 1979-02-10,From the Heart of Me
 1979-02-10,I Need a Miracle
+1979-02-10,It's All Over Now
+1979-02-10,Jack Straw
+1979-02-10,Me and My Uncle
+1979-02-10,New Minglewood Blues
 1979-02-10,One More Saturday Night
 1979-02-10,Scarlet Begonias
 1979-02-10,Space
 1979-02-10,Sugar Magnolia
 1979-02-10,The Other One
+1979-02-10,They Love Each Other
 1979-02-10,Wharf Rat
 1979-02-11,China Cat Sunflower
 1979-02-11,Drums
@@ -13332,14 +13879,26 @@ date,song
 1979-05-13,Wharf Rat
 1979-06-28,Around and Around
 1979-06-28,Black Peter
+1979-06-28,Don't Ease Me In
 1979-06-28,Drums
 1979-06-28,Eyes of the World
 1979-06-28,Fire on the Mountain
+1979-06-28,It's All Over Now
+1979-06-28,Loser
+1979-06-28,Mama Tried
+1979-06-28,Mexicali Blues
+1979-06-28,New Minglewood Blues
 1979-06-28,Not Fade Away
+1979-06-28,Passenger
+1979-06-28,Peggy-O
 1979-06-28,Playing in the Band
 1979-06-28,Samson and Delilah
 1979-06-28,Scarlet Begonias
 1979-06-28,Ship of Fools
+1979-06-28,Stagger Lee
+1979-06-28,The Music Never Stopped
+1979-06-28,They Love Each Other
+1979-06-28,U.S. Blues
 1979-06-30,Bertha
 1979-06-30,Big River
 1979-06-30,Candyman
@@ -13465,13 +14024,25 @@ date,song
 1979-08-13,Truckin'
 1979-08-13,Wharf Rat
 1979-08-14,Drums
+1979-08-14,Easy to Love You
 1979-08-14,Good Lovin'
+1979-08-14,Jack Straw
+1979-08-14,Jack-A-Roe
 1979-08-14,Johnny B. Goode
+1979-08-14,Mama Tried
+1979-08-14,Mexicali Blues
 1979-08-14,Not Fade Away
+1979-08-14,Passenger
 1979-08-14,Playing in the Band
+1979-08-14,Promised Land
+1979-08-14,Samson and Delilah
+1979-08-14,Ship of Fools
 1979-08-14,Space
+1979-08-14,Stagger Lee
 1979-08-14,Stella Blue
+1979-08-14,Tennessee Jed
 1979-08-14,Terrapin Station
+1979-08-14,The Music Never Stopped
 1979-08-14,U.S. Blues
 1979-08-31,Althea
 1979-08-31,Around and Around
@@ -13593,24 +14164,44 @@ date,song
 1979-09-06,Stella Blue
 1979-09-06,Sugar Magnolia
 1979-09-06,Terrapin Station
+1979-10-24,Dire Wolf
 1979-10-24,Drums
+1979-10-24,Easy to Love You
 1979-10-24,Fire on the Mountain
 1979-10-24,Johnny B. Goode
+1979-10-24,Loser
+1979-10-24,Lost Sailor
+1979-10-24,Mama Tried
+1979-10-24,Mexicali Blues
+1979-10-24,New Minglewood Blues
 1979-10-24,Playing in the Band
+1979-10-24,Playing in the Band Reprise
+1979-10-24,Promised Land
+1979-10-24,Saint of Circumstance
 1979-10-24,Samson and Delilah
 1979-10-24,Scarlet Begonias
 1979-10-24,Space
 1979-10-24,Terrapin Station
+1979-10-24,They Love Each Other
 1979-10-24,Wharf Rat
+1979-10-25,Brown-Eyed Women
+1979-10-25,Cassidy
+1979-10-25,Deal
+1979-10-25,Don't Ease Me In
 1979-10-25,Drums
+1979-10-25,El Paso
 1979-10-25,Estimated Prophet
 1979-10-25,Eyes of the World
 1979-10-25,Friend of the Devil
 1979-10-25,Good Lovin'
+1979-10-25,It's All Over Now
+1979-10-25,Looks Like Rain
 1979-10-25,Passenger
+1979-10-25,Peggy-O
 1979-10-25,Shakedown Street
 1979-10-25,Space
 1979-10-25,Stella Blue
+1979-10-25,Tennessee Jed
 1979-10-25,U.S. Blues
 1979-10-27,Around and Around
 1979-10-27,Big River
@@ -14133,13 +14724,25 @@ date,song
 1979-12-26,The Other One
 1979-12-26,Uncle John's Band
 1979-12-27,Beat It On Down the Line
+1979-12-27,Black Peter
+1979-12-27,Brokedown Palace
 1979-12-27,Cassidy
+1979-12-27,China Cat Sunflower
 1979-12-27,Deal
 1979-12-27,Don't Ease Me In
+1979-12-27,Drums
 1979-12-27,El Paso
+1979-12-27,Eyes of the World
+1979-12-27,I Know You Rider
 1979-12-27,Jack Straw
+1979-12-27,Lost Sailor
 1979-12-27,Peggy-O
+1979-12-27,Saint of Circumstance
+1979-12-27,Samson and Delilah
+1979-12-27,Space
+1979-12-27,Sugar Magnolia
 1979-12-27,They Love Each Other
+1979-12-27,U.S. Blues
 1979-12-28,Alabama Getaway
 1979-12-28,Bertha
 1979-12-28,Casey Jones
@@ -14159,27 +14762,6 @@ date,song
 1979-12-28,Terrapin Station
 1979-12-28,The Music Never Stopped
 1979-12-28,Uncle John's Band
-1979-12-29,Bertha
-1979-12-29,China Cat Sunflower
-1979-12-29,China Doll
-1979-12-29,Drums
-1979-12-29,Good Lovin'
-1979-12-29,I Know You Rider
-1979-12-29,It Must Have Been the Roses
-1979-12-29,Jack Straw
-1979-12-29,Johnny B. Goode
-1979-12-29,Looks Like Rain
-1979-12-29,Loser
-1979-12-29,Mama Tried
-1979-12-29,New Minglewood Blues
-1979-12-29,Not Fade Away
-1979-12-29,Playing in the Band
-1979-12-29,Promised Land
-1979-12-29,Sugaree
-1979-12-29,Sunrise
-1979-12-29,Tennessee Jed
-1979-12-29,Terrapin Station
-1979-12-29,They Love Each Other
 1979-12-30,Around and Around
 1979-12-30,Big River
 1979-12-30,Brokedown Palace
@@ -14460,14 +15042,27 @@ date,song
 1980-05-08,Truckin'
 1980-05-08,U.S. Blues
 1980-05-08,Uncle John's Band
+1980-05-10,Alabama Getaway
+1980-05-10,Althea
 1980-05-10,China Cat Sunflower
 1980-05-10,Comes a Time
+1980-05-10,Deal
 1980-05-10,Drums
+1980-05-10,El Paso
 1980-05-10,Estimated Prophet
+1980-05-10,Far from Me
 1980-05-10,Feel Like a Stranger
 1980-05-10,He's Gone
 1980-05-10,I Know You Rider
+1980-05-10,Lost Sailor
+1980-05-10,Mexicali Blues
+1980-05-10,New Minglewood Blues
 1980-05-10,Not Fade Away
+1980-05-10,One More Saturday Night
+1980-05-10,Passenger
+1980-05-10,Peggy-O
+1980-05-10,Saint of Circumstance
+1980-05-10,Sugar Magnolia
 1980-05-10,Uncle John's Band
 1980-05-11,Alabama Getaway
 1980-05-11,Around and Around
@@ -14577,18 +15172,28 @@ date,song
 1980-05-16,Saint of Circumstance
 1980-05-16,Space
 1980-05-16,Truckin'
+1980-05-29,Alabama Getaway
+1980-05-29,Althea
 1980-05-29,Around and Around
+1980-05-29,Candyman
 1980-05-29,Comes a Time
+1980-05-29,Deal
 1980-05-29,Drums
+1980-05-29,El Paso
 1980-05-29,Estimated Prophet
 1980-05-29,Eyes of the World
+1980-05-29,Far from Me
 1980-05-29,Feel Like a Stranger
 1980-05-29,Johnny B. Goode
+1980-05-29,Let It Grow
 1980-05-29,Lost Sailor
+1980-05-29,Mexicali Blues
+1980-05-29,New Minglewood Blues
+1980-05-29,Promised Land
 1980-05-29,Saint of Circumstance
 1980-05-29,Ship of Fools
 1980-05-29,Space
-1980-05-29,The Other One Jam
+1980-05-29,They Love Each Other
 1980-05-29,U.S. Blues
 1980-05-30,Alabama Getaway
 1980-05-30,Althea
@@ -14609,31 +15214,53 @@ date,song
 1980-05-30,Scarlet Begonias
 1980-05-30,Space
 1980-05-30,The Music Never Stopped
+1980-05-31,Alabama Getaway
+1980-05-31,Althea
 1980-05-31,Bertha
 1980-05-31,Brokedown Palace
+1980-05-31,Cassidy
+1980-05-31,Deal
 1980-05-31,Drums
+1980-05-31,Far from Me
 1980-05-31,Feel Like a Stranger
 1980-05-31,I Need a Miracle
+1980-05-31,Looks Like Rain
+1980-05-31,Loser
 1980-05-31,Lost Sailor
+1980-05-31,New Minglewood Blues
+1980-05-31,Peggy-O
+1980-05-31,Promised Land
 1980-05-31,Saint of Circumstance
 1980-05-31,Ship of Fools
 1980-05-31,Space
 1980-05-31,Sugar Magnolia
+1980-05-31,Sunshine Daydream
 1980-05-31,The Other One
 1980-05-31,U.S. Blues
 1980-05-31,Wharf Rat
+1980-06-05,Alabama Getaway
+1980-06-05,Althea
 1980-06-05,Around and Around
 1980-06-05,Black Peter
 1980-06-05,China Cat Sunflower
+1980-06-05,Don't Ease Me In
 1980-06-05,Drums
+1980-06-05,Easy to Love You
+1980-06-05,El Paso
+1980-06-05,Feel Like a Stranger
 1980-06-05,I Know You Rider
 1980-06-05,Johnny B. Goode
+1980-06-05,Looks Like Rain
 1980-06-05,Lost Sailor
+1980-06-05,Mexicali Blues
+1980-06-05,New Minglewood Blues
+1980-06-05,Promised Land
 1980-06-05,Saint of Circumstance
 1980-06-05,Space
+1980-06-05,Tennessee Jed
 1980-06-05,Terrapin Station
+1980-06-05,They Love Each Other
 1980-06-05,Truckin'
-1980-06-05,U.S. Blues
 1980-06-07,Alabama Getaway
 1980-06-07,Althea
 1980-06-07,Bertha
@@ -14812,38 +15439,28 @@ date,song
 1980-06-21,Supplication
 1980-06-21,Terrapin Station
 1980-06-21,Truckin'
-1980-06-27,Alabama Getaway
-1980-06-27,Althea
-1980-06-27,Around and Around
-1980-06-27,Black Peter
-1980-06-27,Deal
-1980-06-27,Don't Ease Me In
-1980-06-27,Drums
-1980-06-27,Easy to Love You
-1980-06-27,Estimated Prophet
-1980-06-27,Franklin's Tower
-1980-06-27,Friend of the Devil
-1980-06-27,Greatest Story Ever Told
-1980-06-27,Jack Straw
-1980-06-27,Johnny B. Goode
-1980-06-27,Let It Grow
-1980-06-27,Lost Sailor
-1980-06-27,Mama Tried
-1980-06-27,Mexicali Blues
-1980-06-27,Not Fade Away
-1980-06-27,Saint of Circumstance
-1980-06-27,Ship of Fools
-1980-06-27,The Other One
+1980-06-29,Althea
+1980-06-29,Big Railroad Blues
 1980-06-29,Black Peter
+1980-06-29,Deal
 1980-06-29,Don't Ease Me In
 1980-06-29,Drums
+1980-06-29,Easy to Love You
 1980-06-29,Estimated Prophet
 1980-06-29,Feel Like a Stranger
 1980-06-29,Fire on the Mountain
+1980-06-29,Looks Like Rain
+1980-06-29,Loser
+1980-06-29,Lost Sailor
+1980-06-29,New Minglewood Blues
+1980-06-29,Promised Land
+1980-06-29,Saint of Circumstance
 1980-06-29,Scarlet Begonias
 1980-06-29,Space
 1980-06-29,Sugar Magnolia
+1980-06-29,Sunshine Daydream
 1980-06-29,The Other One
+1980-06-29,U.S. Blues
 1980-07-01,Alabama Getaway
 1980-07-01,Althea
 1980-07-01,Around and Around
@@ -14935,16 +15552,27 @@ date,song
 1980-08-19,Playing in the Band
 1980-08-19,Row Jimmy
 1980-08-19,Space
+1980-08-20,Althea
 1980-08-20,Beat It On Down the Line
 1980-08-20,Big Railroad Blues
 1980-08-20,Deal
+1980-08-20,Drums
 1980-08-20,El Paso
 1980-08-20,Far from Me
+1980-08-20,Good Lovin'
+1980-08-20,Greatest Story Ever Told
 1980-08-20,Jack Straw
 1980-08-20,Let It Grow
 1980-08-20,Looks Like Rain
 1980-08-20,Loser
+1980-08-20,Lost Sailor
+1980-08-20,Morning Dew
+1980-08-20,Not Fade Away
 1980-08-20,Ramble On Rose
+1980-08-20,Saint of Circumstance
+1980-08-20,Space
+1980-08-20,Terrapin Station
+1980-08-20,U.S. Blues
 1980-08-21,Alabama Getaway
 1980-08-21,Cold Rain and Snow
 1980-08-21,Drums
@@ -15094,16 +15722,29 @@ date,song
 1980-08-30,Space
 1980-08-30,Sugar Magnolia
 1980-08-30,Sunshine Daydream
+1980-08-31,Alabama Getaway
+1980-08-31,Althea
+1980-08-31,Brokedown Palace
 1980-08-31,Comes a Time
+1980-08-31,Deal
 1980-08-31,Drums
+1980-08-31,Far from Me
 1980-08-31,Good Lovin'
 1980-08-31,Greatest Story Ever Told
 1980-08-31,I Need a Miracle
+1980-08-31,Lazy Lightnin'
+1980-08-31,Little Red Rooster
 1980-08-31,Lost Sailor
+1980-08-31,Mama Tried
+1980-08-31,Mexicali Blues
+1980-08-31,Promised Land
 1980-08-31,Saint of Circumstance
 1980-08-31,Space
 1980-08-31,Stella Blue
+1980-08-31,Supplication
+1980-08-31,Tennessee Jed
 1980-08-31,The Other One
+1980-08-31,They Love Each Other
 1980-08-31,Truckin'
 1980-08-31,Uncle John's Band
 1980-09-02,Alabama Getaway
@@ -15173,23 +15814,61 @@ date,song
 1980-09-04,U.S. Blues
 1980-09-04,Wharf Rat
 1980-09-06,Alabama Getaway
+1980-09-06,Althea
+1980-09-06,Brokedown Palace
+1980-09-06,China Cat Sunflower
+1980-09-06,Drums
 1980-09-06,Far from Me
 1980-09-06,Feel Like a Stranger
 1980-09-06,Friend of the Devil
 1980-09-06,Greatest Story Ever Told
+1980-09-06,I Know You Rider
 1980-09-06,Little Red Rooster
+1980-09-06,Lost Sailor
 1980-09-06,Me and My Uncle
 1980-09-06,Mexicali Blues
+1980-09-06,Not Fade Away
+1980-09-06,One More Saturday Night
+1980-09-06,Playing in the Band
+1980-09-06,Promised Land
+1980-09-06,Saint of Circumstance
+1980-09-06,Shakedown Street
+1980-09-06,Space
+1980-09-06,Sugar Magnolia
 1980-09-06,Sugaree
 1980-09-06,Tennessee Jed
+1980-09-06,The Wheel
+1980-09-06,Uncle John's Band
+1980-09-25,Alabama Getaway
+1980-09-25,Althea
+1980-09-25,Around and Around
 1980-09-25,Bird Song
+1980-09-25,China Cat Sunflower
 1980-09-25,Dark Hollow
+1980-09-25,Deal
+1980-09-25,Drums
+1980-09-25,Friend of the Devil
+1980-09-25,Good Lovin'
+1980-09-25,Greatest Story Ever Told
+1980-09-25,I Know You Rider
 1980-09-25,I've Been All Around This World
 1980-09-25,It Must Have Been the Roses
+1980-09-25,Jack Straw
 1980-09-25,Jack-A-Roe
+1980-09-25,Little Red Rooster
+1980-09-25,Loser
+1980-09-25,Mama Tried
+1980-09-25,Mexicali Blues
+1980-09-25,Monkey and the Engineer
 1980-09-25,Oh Babe It Ain't No Lie
+1980-09-25,Playing in the Band
 1980-09-25,Ripple
 1980-09-25,Rosalie McFall
+1980-09-25,Samson and Delilah
+1980-09-25,Ship of Fools
+1980-09-25,Space
+1980-09-25,U.S. Blues
+1980-09-25,Wharf Rat
 1980-09-26,Big River
 1980-09-26,Bird Song
 1980-09-26,Black Peter
@@ -15220,14 +15899,36 @@ date,song
 1980-09-26,Sugaree
 1980-09-26,Tennessee Jed
 1980-09-26,To Lay Me Down
+1980-09-27,Althea
 1980-09-27,Bird Song
+1980-09-27,C.C. Rider
+1980-09-27,Cold Rain and Snow
 1980-09-27,Dark Hollow
+1980-09-27,Deal
+1980-09-27,Drums
+1980-09-27,Franklin's Tower
+1980-09-27,Goin' Down the Road Feeling Bad
+1980-09-27,He's Gone
+1980-09-27,I Need a Miracle
 1980-09-27,It Must Have Been the Roses
 1980-09-27,Jack-A-Roe
+1980-09-27,Johnny B. Goode
+1980-09-27,Let It Grow
+1980-09-27,Little Red Rooster
+1980-09-27,Mama Tried
+1980-09-27,Mexicali Blues
+1980-09-27,Mississippi Half-Step
 1980-09-27,Monkey and the Engineer
 1980-09-27,Oh Babe It Ain't No Lie
 1980-09-27,On the Road Again
+1980-09-27,One More Saturday Night
+1980-09-27,Ramble On Rose
 1980-09-27,Ripple
+1980-09-27,Row Jimmy
+1980-09-27,Space
+1980-09-27,Stella Blue
+1980-09-27,The Other One
+1980-09-27,The Race Is On
 1980-09-27,To Lay Me Down
 1980-09-29,Althea
 1980-09-29,Around and Around
@@ -15298,55 +15999,160 @@ date,song
 1980-10-01,Little Red Rooster
 1980-10-01,Passenger
 1980-10-01,Row Jimmy
+1980-10-02,Alabama Getaway
+1980-10-02,Bertha
 1980-10-02,Bird Song
 1980-10-02,Cassidy
-1980-10-02,Heaven Help the Fool
+1980-10-02,China Cat Sunflower
+1980-10-02,Comes a Time
+1980-10-02,Dark Hollow
+1980-10-02,Drums
+1980-10-02,Greatest Story Ever Told
+1980-10-02,I Know You Rider
 1980-10-02,Iko Iko
+1980-10-02,It Must Have Been the Roses
+1980-10-02,It's All Over Now
 1980-10-02,Jack-A-Roe
+1980-10-02,Looks Like Rain
+1980-10-02,Loser
+1980-10-02,Lost Sailor
+1980-10-02,Mama Tried
+1980-10-02,Mexicali Blues
 1980-10-02,On the Road Again
+1980-10-02,Peggy-O
+1980-10-02,Playing in the Band
 1980-10-02,Ripple
+1980-10-02,Saint of Circumstance
+1980-10-02,Space
+1980-10-02,Stella Blue
+1980-10-02,Sugar Magnolia
+1980-10-02,Terrapin Station
 1980-10-02,The Race Is On
 1980-10-02,To Lay Me Down
-1980-10-02,Wharf Rat
+1980-10-03,Big River
 1980-10-03,Bird Song
+1980-10-03,Black Peter
+1980-10-03,Brokedown Palace
 1980-10-03,China Doll
 1980-10-03,Dark Hollow
 1980-10-03,Dire Wolf
+1980-10-03,Drums
+1980-10-03,Fire on the Mountain
+1980-10-03,Good Lovin'
 1980-10-03,Heaven Help the Fool
 1980-10-03,I've Been All Around This World
+1980-10-03,Jack Straw
 1980-10-03,Jack-A-Roe
+1980-10-03,Me and My Uncle
 1980-10-03,Monkey and the Engineer
+1980-10-03,New Minglewood Blues
 1980-10-03,On the Road Again
+1980-10-03,Playing in the Band
 1980-10-03,Ripple
+1980-10-03,Row Jimmy
+1980-10-03,Samson and Delilah
+1980-10-03,Scarlet Begonias
+1980-10-03,Ship of Fools
+1980-10-03,Space
+1980-10-03,Sugaree
+1980-10-03,Tennessee Jed
+1980-10-03,The Music Never Stopped
+1980-10-03,The Wheel
 1980-10-04,Alabama Getaway
+1980-10-04,Althea
 1980-10-04,Candyman
 1980-10-04,Dark Hollow
+1980-10-04,Deal
 1980-10-04,Deep Elem Blues
+1980-10-04,Drums
+1980-10-04,Estimated Prophet
+1980-10-04,Eyes of the World
+1980-10-04,Feel Like a Stranger
+1980-10-04,Franklin's Tower
 1980-10-04,Greatest Story Ever Told
+1980-10-04,High Time
+1980-10-04,I Need a Miracle
 1980-10-04,It Must Have Been the Roses
+1980-10-04,Let It Grow
+1980-10-04,Little Red Rooster
 1980-10-04,Mama Tried
 1980-10-04,Mexicali Blues
 1980-10-04,Monkey and the Engineer
+1980-10-04,Not Fade Away
 1980-10-04,Oh Babe It Ain't No Lie
 1980-10-04,On the Road Again
+1980-10-04,One More Saturday Night
+1980-10-04,Passenger
+1980-10-04,Ramble On Rose
 1980-10-04,Ripple
 1980-10-04,Rosalie McFall
+1980-10-04,Space
 1980-10-04,The Race Is On
 1980-10-04,To Lay Me Down
+1980-10-04,Uncle John's Band
+1980-10-04,Wharf Rat
+1980-10-06,Beat It On Down the Line
 1980-10-06,Bird Song
+1980-10-06,Black Peter
+1980-10-06,Brown-Eyed Women
 1980-10-06,Cassidy
+1980-10-06,China Cat Sunflower
 1980-10-06,China Doll
+1980-10-06,Deal
 1980-10-06,Dire Wolf
+1980-10-06,Drums
 1980-10-06,Heaven Help the Fool
+1980-10-06,I Know You Rider
 1980-10-06,I've Been All Around This World
+1980-10-06,It Must Have Been the Roses
 1980-10-06,Jack-A-Roe
+1980-10-06,Johnny B. Goode
+1980-10-06,Lazy Lightnin'
+1980-10-06,Looks Like Rain
+1980-10-06,Lost Sailor
 1980-10-06,Monkey and the Engineer
+1980-10-06,New Minglewood Blues
 1980-10-06,On the Road Again
+1980-10-06,Peggy-O
 1980-10-06,Ripple
+1980-10-06,Saint of Circumstance
+1980-10-06,Samson and Delilah
+1980-10-06,Space
+1980-10-06,Sugar Magnolia
+1980-10-06,Supplication
+1980-10-06,Terrapin Station
+1980-10-06,The Other One
+1980-10-06,They Love Each Other
+1980-10-06,Truckin'
+1980-10-07,Alabama Getaway
+1980-10-07,Althea
+1980-10-07,Big River
 1980-10-07,Cold Rain and Snow
+1980-10-07,Dark Hollow
+1980-10-07,Deal
+1980-10-07,Deep Elem Blues
+1980-10-07,Don't Ease Me In
+1980-10-07,Drums
+1980-10-07,El Paso
+1980-10-07,Estimated Prophet
+1980-10-07,Good Lovin'
+1980-10-07,He's Gone
+1980-10-07,Heaven Help the Fool
+1980-10-07,I Need a Miracle
+1980-10-07,Iko Iko
+1980-10-07,Let It Grow
+1980-10-07,Little Red Rooster
+1980-10-07,Loser
+1980-10-07,Me and My Uncle
+1980-10-07,Monkey and the Engineer
 1980-10-07,New Minglewood Blues
+1980-10-07,Ripple
+1980-10-07,Rosalie McFall
 1980-10-07,Shakedown Street
+1980-10-07,Space
+1980-10-07,Stella Blue
 1980-10-07,The Wheel
+1980-10-07,To Lay Me Down
 1980-10-09,Alabama Getaway
 1980-10-09,Bird Song
 1980-10-09,Brown-Eyed Women
@@ -15377,56 +16183,132 @@ date,song
 1980-10-09,The Music Never Stopped
 1980-10-09,The Race Is On
 1980-10-09,Wharf Rat
+1980-10-10,Althea
+1980-10-10,Around and Around
+1980-10-10,Beat It On Down the Line
+1980-10-10,Big Railroad Blues
+1980-10-10,Big River
 1980-10-10,Bird Song
+1980-10-10,Black Peter
+1980-10-10,Candyman
 1980-10-10,Dark Hollow
+1980-10-10,Drums
+1980-10-10,Estimated Prophet
+1980-10-10,Eyes of the World
+1980-10-10,Fire on the Mountain
+1980-10-10,Franklin's Tower
 1980-10-10,Heaven Help the Fool
 1980-10-10,It Must Have Been the Roses
+1980-10-10,Jack Straw
 1980-10-10,Jack-A-Roe
+1980-10-10,Me and My Uncle
+1980-10-10,Mississippi Half-Step
 1980-10-10,Monkey and the Engineer
+1980-10-10,New Minglewood Blues
+1980-10-10,Nobody's Fault But Mine Jam
 1980-10-10,On the Road Again
+1980-10-10,Promised Land
 1980-10-10,Ripple
+1980-10-10,Row Jimmy
+1980-10-10,Samson and Delilah
+1980-10-10,Scarlet Begonias
+1980-10-10,Space
 1980-10-10,To Lay Me Down
+1980-10-10,Truckin'
+1980-10-10,U.S. Blues
+1980-10-11,Althea
+1980-10-11,Brokedown Palace
 1980-10-11,Cassidy
+1980-10-11,China Cat Sunflower
 1980-10-11,China Doll
 1980-10-11,Dark Hollow
 1980-10-11,Deep Elem Blues
 1980-10-11,Dire Wolf
+1980-10-11,Drums
+1980-10-11,Feel Like a Stranger
+1980-10-11,Goin' Down the Road Feeling Bad
 1980-10-11,Heaven Help the Fool
+1980-10-11,I Know You Rider
+1980-10-11,Let It Grow
+1980-10-11,Looks Like Rain
+1980-10-11,Loser
+1980-10-11,Lost Sailor
+1980-10-11,Mama Tried
+1980-10-11,Mexicali Blues
 1980-10-11,Monkey and the Engineer
+1980-10-11,Not Fade Away
 1980-10-11,Oh Babe It Ain't No Lie
+1980-10-11,One More Saturday Night
+1980-10-11,Passenger
+1980-10-11,Ramble On Rose
 1980-10-11,Ripple
 1980-10-11,Rosalie McFall
+1980-10-11,Saint of Circumstance
+1980-10-11,Space
+1980-10-11,They Love Each Other
+1980-10-11,Wharf Rat
+1980-10-13,Around and Around
+1980-10-13,Big Railroad Blues
 1980-10-13,Bird Song
+1980-10-13,C.C. Rider
+1980-10-13,Casey Jones
+1980-10-13,Cold Rain and Snow
+1980-10-13,Deal
 1980-10-13,Deep Elem Blues
+1980-10-13,Drums
 1980-10-13,El Paso
+1980-10-13,He's Gone
 1980-10-13,Heaven Help the Fool
 1980-10-13,Jack-A-Roe
+1980-10-13,Johnny B. Goode
+1980-10-13,Lazy Lightnin'
+1980-10-13,Lost Sailor
+1980-10-13,New Minglewood Blues
 1980-10-13,On the Road Again
+1980-10-13,Peggy-O
 1980-10-13,Ripple
+1980-10-13,Saint of Circumstance
+1980-10-13,Ship of Fools
+1980-10-13,Space
+1980-10-13,Stella Blue
+1980-10-13,Sugaree
+1980-10-13,Supplication
+1980-10-13,The Other One
 1980-10-13,The Race Is On
 1980-10-13,To Lay Me Down
 1980-10-14,Alabama Getaway
+1980-10-14,Bird Song
+1980-10-14,Brokedown Palace
 1980-10-14,Candyman
+1980-10-14,Cassidy
+1980-10-14,China Doll
+1980-10-14,Dark Hollow
+1980-10-14,Dire Wolf
 1980-10-14,Drums
 1980-10-14,Estimated Prophet
 1980-10-14,Fire on the Mountain
 1980-10-14,Friend of the Devil
 1980-10-14,Good Lovin'
 1980-10-14,Greatest Story Ever Told
+1980-10-14,Heaven Help the Fool
 1980-10-14,I Need a Miracle
+1980-10-14,I've Been All Around This World
+1980-10-14,It Must Have Been the Roses
 1980-10-14,Let It Grow
 1980-10-14,Little Red Rooster
 1980-10-14,Me and My Uncle
 1980-10-14,Mexicali Blues
+1980-10-14,Monkey and the Engineer
 1980-10-14,Morning Dew
 1980-10-14,Playing in the Band
-1980-10-14,Playing in the Band Reprise
+1980-10-14,Ripple
 1980-10-14,Scarlet Begonias
 1980-10-14,Space
 1980-10-14,Tennessee Jed
 1980-10-14,Terrapin Station
 1980-10-14,The Music Never Stopped
 1980-10-14,The Wheel
+1980-10-14,U.S. Blues
 1980-10-14,Uncle John's Band
 1980-10-18,Alabama Getaway
 1980-10-18,Althea
@@ -15543,6 +16425,36 @@ date,song
 1980-10-23,The Wheel
 1980-10-23,Truckin'
 1980-10-23,Wharf Rat
+1980-10-25,Around and Around
+1980-10-25,Big River
+1980-10-25,Bird Song
+1980-10-25,Black Peter
+1980-10-25,Cold Rain and Snow
+1980-10-25,Deal
+1980-10-25,Deep Elem Blues
+1980-10-25,Dire Wolf
+1980-10-25,Drums
+1980-10-25,El Paso
+1980-10-25,Franklin's Tower
+1980-10-25,Heaven Help the Fool
+1980-10-25,High Time
+1980-10-25,I've Been All Around This World
+1980-10-25,Looks Like Rain
+1980-10-25,Lost Sailor
+1980-10-25,Me and My Uncle
+1980-10-25,Mississippi Half-Step
+1980-10-25,Monkey and the Engineer
+1980-10-25,New Minglewood Blues
+1980-10-25,One More Saturday Night
+1980-10-25,Playing in the Band
+1980-10-25,Ramble On Rose
+1980-10-25,Ripple
+1980-10-25,Saint of Circumstance
+1980-10-25,The Other One
+1980-10-25,The Race Is On
+1980-10-25,To Lay Me Down
+1980-10-25,U.S. Blues
+1980-10-25,Uncle John's Band
 1980-10-26,Althea
 1980-10-26,Brokedown Palace
 1980-10-26,Brown-Eyed Women
@@ -15596,20 +16508,39 @@ date,song
 1980-10-27,To Lay Me Down
 1980-10-27,Truckin'
 1980-10-27,Wharf Rat
+1980-10-29,Althea
 1980-10-29,Big River
+1980-10-29,Bird Song
 1980-10-29,Black Peter
 1980-10-29,Candyman
+1980-10-29,China Cat Sunflower
+1980-10-29,Dire Wolf
+1980-10-29,Drums
+1980-10-29,Estimated Prophet
 1980-10-29,Feel Like a Stranger
 1980-10-29,Franklin's Tower
+1980-10-29,Heaven Help the Fool
+1980-10-29,I Know You Rider
+1980-10-29,It Must Have Been the Roses
 1980-10-29,Little Red Rooster
+1980-10-29,Looks Like Rain
 1980-10-29,Me and My Uncle
+1980-10-29,Oh Babe It Ain't No Lie
+1980-10-29,On the Road Again
+1980-10-29,Ripple
 1980-10-29,Saint of Circumstance
 1980-10-29,Space
 1980-10-29,Sugar Magnolia
+1980-10-29,Tennessee Jed
+1980-10-29,Terrapin Station
+1980-10-29,The Music Never Stopped
+1980-10-29,The Race Is On
 1980-10-29,The Wheel
+1980-10-29,U.S. Blues
 1980-10-30,Alabama Getaway
 1980-10-30,Althea
 1980-10-30,Dark Hollow
+1980-10-30,Deep Elem Blues
 1980-10-30,Good Lovin'
 1980-10-30,He's Gone
 1980-10-30,Heaven Help the Fool
@@ -15701,12 +16632,23 @@ date,song
 1980-11-28,Terrapin Station
 1980-11-28,To Lay Me Down
 1980-11-28,U.S. Blues
+1980-11-29,Alabama Getaway
+1980-11-29,Althea
+1980-11-29,Candyman
 1980-11-29,Casey Jones
+1980-11-29,Don't Ease Me In
 1980-11-29,Drums
 1980-11-29,Estimated Prophet
 1980-11-29,Franklin's Tower
 1980-11-29,Good Lovin'
 1980-11-29,He's Gone
+1980-11-29,Lost Sailor
+1980-11-29,Mama Tried
+1980-11-29,Mexicali Blues
+1980-11-29,New Minglewood Blues
+1980-11-29,Promised Land
+1980-11-29,Row Jimmy
+1980-11-29,Saint of Circumstance
 1980-11-29,Shakedown Street
 1980-11-29,Space
 1980-11-29,Stella Blue
@@ -16052,25 +16994,48 @@ date,song
 1981-03-04,Rosalie McFall
 1981-03-04,The Race Is On
 1981-03-04,To Lay Me Down
+1981-03-05,Alabama Getaway
+1981-03-05,Althea
 1981-03-05,Around and Around
+1981-03-05,C.C. Rider
 1981-03-05,Drums
 1981-03-05,Fire on the Mountain
+1981-03-05,Friend of the Devil
+1981-03-05,Greatest Story Ever Told
 1981-03-05,Johnny B. Goode
+1981-03-05,Mama Tried
+1981-03-05,Mexicali Blues
+1981-03-05,New Minglewood Blues
 1981-03-05,Not Fade Away
 1981-03-05,Passenger
 1981-03-05,Playing in the Band
 1981-03-05,Scarlet Begonias
 1981-03-05,Space
+1981-03-05,Tennessee Jed
+1981-03-05,The Music Never Stopped
+1981-03-05,To Lay Me Down
+1981-03-05,U.S. Blues
 1981-03-05,Wharf Rat
+1981-03-06,Brown-Eyed Women
+1981-03-06,Cassidy
+1981-03-06,Deal
+1981-03-06,Don't Ease Me In
 1981-03-06,Drums
+1981-03-06,El Paso
 1981-03-06,Estimated Prophet
 1981-03-06,Franklin's Tower
 1981-03-06,It Must Have Been the Roses
+1981-03-06,Jack Straw
+1981-03-06,Let It Grow
+1981-03-06,Little Red Rooster
+1981-03-06,Peggy-O
+1981-03-06,Row Jimmy
 1981-03-06,Samson and Delilah
 1981-03-06,Space
 1981-03-06,Stella Blue
 1981-03-06,Sugar Magnolia
 1981-03-06,The Other One
+1981-03-06,They Love Each Other
 1981-03-07,Alabama Getaway
 1981-03-07,Around and Around
 1981-03-07,Big River
@@ -16158,20 +17123,47 @@ date,song
 1981-03-12,U.S. Blues
 1981-03-13,Althea
 1981-03-13,Cassidy
+1981-03-13,Cold Rain and Snow
+1981-03-13,Don't Ease Me In
+1981-03-13,Drums
+1981-03-13,El Paso
+1981-03-13,Estimated Prophet
+1981-03-13,Eyes of the World
+1981-03-13,High Time
+1981-03-13,It Must Have Been the Roses
+1981-03-13,Jack-A-Roe
+1981-03-13,Little Red Rooster
+1981-03-13,Lost Sailor
 1981-03-13,New Minglewood Blues
+1981-03-13,Saint of Circumstance
+1981-03-13,Samson and Delilah
 1981-03-13,Shakedown Street
+1981-03-13,Space
+1981-03-13,Sugar Magnolia
 1981-03-13,The Music Never Stopped
+1981-03-13,They Love Each Other
+1981-03-13,Wharf Rat
 1981-03-14,Alabama Getaway
+1981-03-14,Althea
 1981-03-14,Bertha
+1981-03-14,Big River
+1981-03-14,C.C. Rider
+1981-03-14,China Cat Sunflower
 1981-03-14,Drums
+1981-03-14,Feel Like a Stranger
 1981-03-14,Good Lovin'
 1981-03-14,Greatest Story Ever Told
+1981-03-14,I Know You Rider
 1981-03-14,I Need a Miracle
 1981-03-14,Lost Sailor
-1981-03-14,One More Saturday Night
+1981-03-14,Me and My Uncle
+1981-03-14,Passenger
+1981-03-14,Peggy-O
 1981-03-14,Saint of Circumstance
 1981-03-14,Ship of Fools
+1981-03-14,Space
 1981-03-14,Stella Blue
+1981-03-14,Sugaree
 1981-03-14,The Other One
 1981-03-20,Althea
 1981-03-20,Around and Around
@@ -16576,16 +17568,31 @@ date,song
 1981-05-16,Stella Blue
 1981-05-16,Truckin'
 1981-05-16,Uncle John's Band
+1981-05-17,(I Can't Get No) Satisfaction
+1981-05-17,Alabama Getaway
+1981-05-17,Big Railroad Blues
+1981-05-17,Candyman
+1981-05-17,China Cat Sunflower
 1981-05-17,Cold Rain and Snow
 1981-05-17,Drums
 1981-05-17,Estimated Prophet
 1981-05-17,He's Gone
+1981-05-17,I Know You Rider
+1981-05-17,Little Red Rooster
+1981-05-17,Looks Like Rain
+1981-05-17,Mama Tried
+1981-05-17,Mexicali Blues
+1981-05-17,New Minglewood Blues
+1981-05-17,Peggy-O
+1981-05-17,Promised Land
 1981-05-17,Saint of Circumstance
 1981-05-17,Samson and Delilah
 1981-05-17,Ship of Fools
 1981-05-17,Space
 1981-05-17,Sugar Magnolia
+1981-05-17,Sunshine Daydream
 1981-05-17,The Other One
+1981-05-17,They Love Each Other
 1981-05-17,Wharf Rat
 1981-05-22,Bird Song
 1981-05-22,Cassidy
@@ -16733,17 +17740,27 @@ date,song
 1981-07-10,Space
 1981-07-10,Sugaree
 1981-07-10,Uncle John's Band
+1981-07-11,Alabama Getaway
+1981-07-11,Big River
+1981-07-11,Bird Song
 1981-07-11,Brokedown Palace
-1981-07-11,Drums
+1981-07-11,China Cat Sunflower
 1981-07-11,Goin' Down the Road Feeling Bad
+1981-07-11,Greatest Story Ever Told
 1981-07-11,He's Gone
+1981-07-11,I Know You Rider
 1981-07-11,I Need a Miracle
+1981-07-11,Little Red Rooster
 1981-07-11,Lost Sailor
+1981-07-11,Me and My Uncle
+1981-07-11,New Minglewood Blues
 1981-07-11,One More Saturday Night
+1981-07-11,Peggy-O
 1981-07-11,Saint of Circumstance
 1981-07-11,Ship of Fools
 1981-07-11,Space
 1981-07-11,Stella Blue
+1981-07-11,Tennessee Jed
 1981-07-11,The Other One
 1981-07-11,Truckin'
 1981-07-13,(I Can't Get No) Satisfaction
@@ -17784,14 +18801,25 @@ date,song
 1982-02-21,Space
 1982-02-21,Stella Blue
 1982-02-21,Sugar Magnolia
+1982-03-13,Alabama Getaway
 1982-03-13,Around and Around
 1982-03-13,Black Peter
+1982-03-13,Brown-Eyed Women
+1982-03-13,C.C. Rider
+1982-03-13,Cassidy
+1982-03-13,China Cat Sunflower
+1982-03-13,Don't Ease Me In
 1982-03-13,Drums
 1982-03-13,Estimated Prophet
 1982-03-13,Eyes of the World
 1982-03-13,Feel Like a Stranger
 1982-03-13,Franklin's Tower
+1982-03-13,Friend of the Devil
 1982-03-13,Good Lovin'
+1982-03-13,Greatest Story Ever Told
+1982-03-13,I Know You Rider
+1982-03-13,It Must Have Been the Roses
+1982-03-13,New Minglewood Blues
 1982-03-13,Space
 1982-03-13,The Other One
 1982-03-14,Althea
@@ -17900,15 +18928,24 @@ date,song
 1982-04-06,Terrapin Station
 1982-04-06,The Other One
 1982-04-06,Truckin'
+1982-04-08,Big River
 1982-04-08,Black Peter
 1982-04-08,Drums
 1982-04-08,Estimated Prophet
 1982-04-08,Eyes of the World
+1982-04-08,Feel Like a Stranger
+1982-04-08,Friend of the Devil
 1982-04-08,Funiculi Funicula
 1982-04-08,Johnny B. Goode
+1982-04-08,Let It Grow
+1982-04-08,Little Red Rooster
+1982-04-08,Me and My Uncle
 1982-04-08,Not Fade Away
 1982-04-08,Playing in the Band
+1982-04-08,Playing in the Band Reprise
+1982-04-08,Ramble On Rose
 1982-04-08,Space
+1982-04-08,They Love Each Other
 1982-04-08,U.S. Blues
 1982-04-08,Uncle John's Band
 1982-04-09,(I Can't Get No) Satisfaction
@@ -18257,12 +19294,22 @@ date,song
 1982-07-28,Truckin'
 1982-07-29,Around and Around
 1982-07-29,Brokedown Palace
+1982-07-29,Cassidy
+1982-07-29,Cold Rain and Snow
 1982-07-29,Crazy Fingers
 1982-07-29,Drums
+1982-07-29,Feel Like a Stranger
+1982-07-29,Friend of the Devil
 1982-07-29,Goin' Down the Road Feeling Bad
 1982-07-29,Good Lovin'
 1982-07-29,I Need a Miracle
+1982-07-29,Looks Like Rain
+1982-07-29,Loser
+1982-07-29,Might as Well
+1982-07-29,New Minglewood Blues
+1982-07-29,Samson and Delilah
 1982-07-29,Space
+1982-07-29,Tennessee Jed
 1982-07-29,The Other One
 1982-07-29,Wharf Rat
 1982-07-31,Alabama Getaway
@@ -19204,17 +20251,26 @@ date,song
 1983-04-17,The Wheel
 1983-04-17,Throwing Stones
 1983-04-17,Touch of Grey
+1983-04-19,Around and Around
 1983-04-19,Big River
 1983-04-19,Dire Wolf
+1983-04-19,Drums
 1983-04-19,Dupree's Diamond Blues
-1983-04-19,Friend of the Devil
-1983-04-19,It's All Over Now
+1983-04-19,Good Lovin'
+1983-04-19,He's Gone
 1983-04-19,Jack Straw
 1983-04-19,Lazy Lightnin'
 1983-04-19,Might as Well
 1983-04-19,On the Road Again
+1983-04-19,Samson and Delilah
+1983-04-19,Space
+1983-04-19,Spanish Jam
+1983-04-19,Sugaree
 1983-04-19,Supplication
+1983-04-19,Truckin'
+1983-04-19,U.S. Blues
 1983-04-19,West L.A. Fadeaway
+1983-04-19,Wharf Rat
 1983-04-20,Bertha
 1983-04-20,China Cat Sunflower
 1983-04-20,Cumberland Blues
@@ -19260,15 +20316,25 @@ date,song
 1983-04-22,Spoonful
 1983-04-22,Stella Blue
 1983-04-22,Truckin'
+1983-04-23,Alabama Getaway
 1983-04-23,Brokedown Palace
+1983-04-23,Candyman
 1983-04-23,Drums
+1983-04-23,Far from Me
 1983-04-23,Fire on the Mountain
+1983-04-23,Greatest Story Ever Told
+1983-04-23,Lazy Lightnin'
 1983-04-23,Lost Sailor
+1983-04-23,New Minglewood Blues
 1983-04-23,Not Fade Away
 1983-04-23,One More Saturday Night
+1983-04-23,Peggy-O
 1983-04-23,Saint of Circumstance
 1983-04-23,Scarlet Begonias
 1983-04-23,Space
+1983-04-23,Supplication
+1983-04-23,Tennessee Jed
+1983-04-23,The Music Never Stopped
 1983-04-23,The Other One
 1983-04-23,Throwing Stones
 1983-04-23,Wharf Rat
@@ -19332,12 +20398,21 @@ date,song
 1983-05-13,West L.A. Fadeaway
 1983-05-13,Wharf Rat
 1983-05-14,Bertha
+1983-05-14,China Doll
+1983-05-14,Drums
 1983-05-14,Feel Like a Stranger
 1983-05-14,Friend of the Devil
 1983-05-14,Me and My Uncle
 1983-05-14,Mexicali Blues
+1983-05-14,Morning Dew
 1983-05-14,My Brother Esau
+1983-05-14,One More Saturday Night
+1983-05-14,Playing in the Band
+1983-05-14,Shakedown Street
+1983-05-14,Space
+1983-05-14,Sugar Magnolia
 1983-05-14,Tennessee Jed
+1983-05-14,The Wheel
 1983-05-15,Althea
 1983-05-15,Brown-Eyed Women
 1983-05-15,Cassidy
@@ -19871,14 +20946,26 @@ date,song
 1983-09-18,Wharf Rat
 1983-09-24,Alabama Getaway
 1983-09-24,Bird Song
+1983-09-24,Brokedown Palace
+1983-09-24,China Cat Sunflower
 1983-09-24,Deep Elem Blues
+1983-09-24,Drums
 1983-09-24,Hell in a Bucket
+1983-09-24,I Know You Rider
 1983-09-24,Keep Your Day Job
 1983-09-24,Looks Like Rain
+1983-09-24,Man Smart (Woman Smarter)
 1983-09-24,Me and My Uncle
 1983-09-24,Mexicali Blues
+1983-09-24,Not Fade Away
+1983-09-24,One More Saturday Night
 1983-09-24,Promised Land
+1983-09-24,Ship of Fools
+1983-09-24,Space
 1983-09-24,They Love Each Other
+1983-09-24,Throwing Stones
+1983-09-24,Truckin'
+1983-09-24,Uncle John's Band
 1983-10-08,Brown-Eyed Women
 1983-10-08,Cassidy
 1983-10-08,Crazy Fingers
@@ -20206,25 +21293,6 @@ date,song
 1983-12-31,Sugar Magnolia
 1983-12-31,Throwing Stones
 1983-12-31,Touch of Grey
-1984-01-20,Bertha
-1984-01-20,Bird Song
-1984-01-20,Black Peter
-1984-01-20,C.C. Rider
-1984-01-20,Drums
-1984-01-20,Greatest Story Ever Told
-1984-01-20,He's Gone
-1984-01-20,Jack Straw
-1984-01-20,My Brother Esau
-1984-01-20,Ramble On Rose
-1984-01-20,Revolution
-1984-01-20,Samson and Delilah
-1984-01-20,Shakedown Street
-1984-01-20,Smokestack Lightning
-1984-01-20,Space
-1984-01-20,The Other One
-1984-01-20,The Wheel
-1984-01-20,Turn On Your Love Light
-1984-01-20,West L.A. Fadeaway
 1984-03-28,Around and Around
 1984-03-28,Beat It On Down the Line
 1984-03-28,C.C. Rider
@@ -20343,22 +21411,6 @@ date,song
 1984-04-07,Uncle John's Band
 1984-04-07,West L.A. Fadeaway
 1984-04-07,Wharf Rat
-1984-04-08,Black Muddy River
-1984-04-08,Black Peter
-1984-04-08,Crazy Fingers
-1984-04-08,Drums
-1984-04-08,Jack Straw
-1984-04-08,Let It Grow
-1984-04-08,Little Red Rooster
-1984-04-08,Loser
-1984-04-08,Playing in the Band
-1984-04-08,Queen Jane Approximately
-1984-04-08,Space
-1984-04-08,Stagger Lee
-1984-04-08,The Other One
-1984-04-08,Turn On Your Love Light
-1984-04-08,Uncle John's Band
-1984-04-08,West L.A. Fadeaway
 1984-04-13,Around and Around
 1984-04-13,Beat It On Down the Line
 1984-04-13,Bird Song
@@ -20862,17 +21914,26 @@ date,song
 1984-06-27,Throwing Stones
 1984-06-27,Why Don't We Do It in the Road
 1984-06-29,Around and Around
+1984-06-29,Bertha
+1984-06-29,Bird Song
 1984-06-29,Black Peter
+1984-06-29,C.C. Rider
 1984-06-29,Dear Mr. Fantasy
+1984-06-29,Don't Ease Me In
 1984-06-29,Drums
+1984-06-29,Greatest Story Ever Told
+1984-06-29,Hell in a Bucket
 1984-06-29,Johnny B. Goode
 1984-06-29,Man Smart (Woman Smarter)
 1984-06-29,Scarlet Begonias
 1984-06-29,Space
+1984-06-29,The Music Never Stopped
 1984-06-29,The Other One
 1984-06-29,The Wheel
+1984-06-29,They Love Each Other
 1984-06-29,Touch of Grey
 1984-06-29,U.S. Blues
+1984-06-29,West L.A. Fadeaway
 1984-06-30,Deal
 1984-06-30,Dire Wolf
 1984-06-30,Drums
@@ -21208,16 +22269,25 @@ date,song
 1984-10-12,Space
 1984-10-12,The Music Never Stopped
 1984-10-12,Uncle John's Band
+1984-10-14,Alabama Getaway
 1984-10-14,China Cat Sunflower
 1984-10-14,China Doll
-1984-10-14,Drums
+1984-10-14,Dire Wolf
+1984-10-14,Dupree's Diamond Blues
 1984-10-14,Estimated Prophet
 1984-10-14,Eyes of the World
+1984-10-14,Greatest Story Ever Told
 1984-10-14,High Time
 1984-10-14,I Know You Rider
+1984-10-14,I Need a Miracle
+1984-10-14,Little Red Rooster
+1984-10-14,Loser
+1984-10-14,Might as Well
+1984-10-14,My Brother Esau
+1984-10-14,New Minglewood Blues
 1984-10-14,Not Fade Away
+1984-10-14,Row Jimmy
 1984-10-14,Samson and Delilah
-1984-10-14,Space
 1984-10-14,Throwing Stones
 1984-10-14,Turn On Your Love Light
 1984-10-15,Bird Song
@@ -21295,8 +22365,27 @@ date,song
 1984-10-20,Turn On Your Love Light
 1984-10-20,West L.A. Fadeaway
 1984-10-27,Beat It On Down the Line
+1984-10-27,Black Peter
+1984-10-27,Candyman
+1984-10-27,China Cat Sunflower
+1984-10-27,Don't Need Love
+1984-10-27,Drums
+1984-10-27,Dupree's Diamond Blues
 1984-10-27,Goin' Down the Road Feeling Bad
+1984-10-27,He's Gone
+1984-10-27,Hell in a Bucket
+1984-10-27,I Know You Rider
+1984-10-27,It's All Over Now
+1984-10-27,Keep Your Day Job
+1984-10-27,Man Smart (Woman Smarter)
+1984-10-27,Me and My Uncle
+1984-10-27,Mexicali Blues
+1984-10-27,Might as Well
 1984-10-27,One More Saturday Night
+1984-10-27,Space
+1984-10-27,Sugaree
+1984-10-27,Truckin'
+1984-10-27,Wang Dang Doodle
 1984-10-28,Althea
 1984-10-28,Bird Song
 1984-10-28,C.C. Rider
@@ -21331,7 +22420,28 @@ date,song
 1984-10-30,Tennessee Jed
 1984-10-30,The Other One
 1984-10-30,U.S. Blues
+1984-10-31,(I Can't Get No) Satisfaction
+1984-10-31,Around and Around
+1984-10-31,Big Railroad Blues
+1984-10-31,Big River
+1984-10-31,Don't Ease Me In
+1984-10-31,Drums
+1984-10-31,He's Gone
+1984-10-31,I Ain't Superstitious
+1984-10-31,I Need a Miracle
+1984-10-31,Lazy Lightnin'
+1984-10-31,Mama Tried
+1984-10-31,Mind Left Body Jam
+1984-10-31,Morning Dew
+1984-10-31,New Minglewood Blues
+1984-10-31,One More Saturday Night
+1984-10-31,Ramble On Rose
+1984-10-31,Samson and Delilah
 1984-10-31,Shakedown Street
+1984-10-31,Ship of Fools
+1984-10-31,Space
+1984-10-31,Supplication
+1984-10-31,Touch of Grey
 1984-11-02,Bertha
 1984-11-02,Casey Jones
 1984-11-02,Drums
@@ -23014,13 +24124,21 @@ date,song
 1986-03-27,Truckin'
 1986-03-27,Wang Dang Doodle
 1986-03-27,Wharf Rat
+1986-03-28,Althea
 1986-03-28,Around and Around
+1986-03-28,Beat It On Down the Line
+1986-03-28,Box of Rain
 1986-03-28,Dear Mr. Fantasy
 1986-03-28,Drums
 1986-03-28,Franklin's Tower
 1986-03-28,Good Lovin'
 1986-03-28,I Need a Miracle
+1986-03-28,Iko Iko
 1986-03-28,"It's All Over Now, Baby Blue"
+1986-03-28,Loser
+1986-03-28,Me and My Uncle
+1986-03-28,Mexicali Blues
+1986-03-28,Never Trust a Woman
 1986-03-28,Playing in the Band
 1986-03-28,Playing in the Band Jam
 1986-03-28,Playing in the Band Reprise
@@ -23404,16 +24522,24 @@ date,song
 1986-06-29,U.S. Blues
 1986-06-29,Wharf Rat
 1986-06-30,Bertha
+1986-06-30,Big River
+1986-06-30,Cassidy
 1986-06-30,Drums
+1986-06-30,Feel Like a Stranger
+1986-06-30,Friend of the Devil
 1986-06-30,Good Lovin'
 1986-06-30,He's Gone
 1986-06-30,I Need a Miracle
+1986-06-30,Let It Grow
+1986-06-30,Loser
+1986-06-30,Mama Tried
 1986-06-30,Man Smart (Woman Smarter)
 1986-06-30,Ship of Fools
 1986-06-30,Smokestack Lightning
 1986-06-30,Space
 1986-06-30,Stella Blue
 1986-06-30,The Mighty Quinn (Quinn the Eskimo)
+1986-06-30,West L.A. Fadeaway
 1986-07-02,Alabama Getaway
 1986-07-02,Black Peter
 1986-07-02,Box of Rain
@@ -23841,26 +24967,6 @@ date,song
 1987-03-27,Touch of Grey
 1987-03-27,Uncle John's Band
 1987-03-27,West L.A. Fadeaway
-1987-03-28,Bird Song
-1987-03-28,Box of Rain
-1987-03-28,Drums
-1987-03-28,Feel Like a Stranger
-1987-03-28,Franklin's Tower
-1987-03-28,It Must Have Been the Roses
-1987-03-28,Man Smart (Woman Smarter)
-1987-03-28,Not Fade Away
-1987-03-28,Ship of Fools
-1987-03-28,Space
-1987-03-28,Stella Blue
-1987-03-28,The Mighty Quinn (Quinn the Eskimo)
-1987-03-28,The Music Never Stopped
-1987-03-28,The Other One
-1987-03-28,Throwing Stones
-1987-03-28,Touch of Grey
-1987-03-28,Truckin'
-1987-03-28,Walkin' Blues
-1987-03-28,When I Paint My Masterpiece
-1987-03-28,When Push Comes to Shove
 1987-03-29,Bertha
 1987-03-29,Black Muddy River
 1987-03-29,China Doll
@@ -24879,17 +25985,25 @@ date,song
 1987-09-09,West L.A. Fadeaway
 1987-09-09,When I Paint My Masterpiece
 1987-09-11,All Along the Watchtower
+1987-09-11,Bertha
+1987-09-11,Candyman
+1987-09-11,Deal
 1987-09-11,Dear Mr. Fantasy
+1987-09-11,Desolation Row
 1987-09-11,Drums
 1987-09-11,Estimated Prophet
 1987-09-11,Eyes of the World
 1987-09-11,Goin' Down the Road Feeling Bad
+1987-09-11,New Minglewood Blues
+1987-09-11,Promised Land
 1987-09-11,Space
 1987-09-11,Sugar Magnolia
 1987-09-11,Sugaree
 1987-09-11,Sunshine Daydream
+1987-09-11,Tons of Steel
 1987-09-11,Touch of Grey
 1987-09-11,Wharf Rat
+1987-09-11,When Push Comes to Shove
 1987-09-12,Big River
 1987-09-12,Black Muddy River
 1987-09-12,Cassidy
@@ -25949,16 +27063,24 @@ date,song
 1988-06-20,Victim or the Crime
 1988-06-20,West L.A. Fadeaway
 1988-06-20,Wharf Rat
+1988-06-22,Candyman
 1988-06-22,Drums
 1988-06-22,Foolish Heart
+1988-06-22,Hell in a Bucket
 1988-06-22,I Will Take You Home
+1988-06-22,Let It Grow
+1988-06-22,Let the Good Times Roll
 1988-06-22,Looks Like Rain
+1988-06-22,Queen Jane Approximately
 1988-06-22,Scarlet Begonias
 1988-06-22,Space
 1988-06-22,Stella Blue
+1988-06-22,Tennessee Jed
 1988-06-22,The Mighty Quinn (Quinn the Eskimo)
 1988-06-22,The Wheel
 1988-06-22,Turn On Your Love Light
+1988-06-22,Walkin' Blues
+1988-06-22,When Push Comes to Shove
 1988-06-23,All Along the Watchtower
 1988-06-23,Believe It or Not
 1988-06-23,Bird Song
@@ -25980,6 +27102,25 @@ date,song
 1988-06-23,Space
 1988-06-23,Stagger Lee
 1988-06-23,When I Paint My Masterpiece
+1988-06-25,Blow Away
+1988-06-25,Box of Rain
+1988-06-25,Cassidy
+1988-06-25,Deal
+1988-06-25,Drums
+1988-06-25,Feel Like a Stranger
+1988-06-25,Foolish Heart
+1988-06-25,Franklin's Tower
+1988-06-25,Knockin' on Heaven's Door
+1988-06-25,Not Fade Away
+1988-06-25,Space
+1988-06-25,Stuck Inside of Mobile with the Memphis Blues Again
+1988-06-25,Sugaree
+1988-06-25,Terrapin Station
+1988-06-25,The Other One
+1988-06-25,Throwing Stones
+1988-06-25,Victim or the Crime
+1988-06-25,West L.A. Fadeaway
+1988-06-25,Wharf Rat
 1988-06-26,Big Railroad Blues
 1988-06-26,Big River
 1988-06-26,Black Muddy River
@@ -26160,15 +27301,24 @@ date,song
 1988-07-30,Drums
 1988-07-30,Estimated Prophet
 1988-07-30,Eyes of the World
+1988-07-30,Feel Like a Stranger
 1988-07-30,Goin' Down the Road Feeling Bad
+1988-07-30,Knockin' on Heaven's Door
+1988-07-30,Let the Good Times Roll
+1988-07-30,Loser
+1988-07-30,New Minglewood Blues
 1988-07-30,One More Saturday Night
+1988-07-30,Row Jimmy
 1988-07-30,Smokestack Lightning
 1988-07-30,Space
+1988-07-30,Stuck Inside of Mobile with the Memphis Blues Again
+1988-07-30,The Music Never Stopped
 1988-07-30,Throwing Stones
 1988-07-30,Touch of Grey
 1988-07-30,U.S. Blues
 1988-07-30,Victim or the Crime
 1988-07-30,Wharf Rat
+1988-07-30,When Push Comes to Shove
 1988-07-31,Big River
 1988-07-31,Bird Song
 1988-07-31,Drums
@@ -26845,6 +27995,25 @@ date,song
 1989-02-05,Standing on the Moon
 1989-02-05,Touch of Grey
 1989-02-05,We Can Run
+1989-02-06,Beer Barrel Polka
+1989-02-06,Black Muddy River
+1989-02-06,Brown-Eyed Women
+1989-02-06,Cassidy
+1989-02-06,Drums
+1989-02-06,Hell in a Bucket
+1989-02-06,Jack-A-Roe
+1989-02-06,Looks Like Rain
+1989-02-06,Not Fade Away
+1989-02-06,Queen Jane Approximately
+1989-02-06,Scarlet Begonias
+1989-02-06,Space
+1989-02-06,Stella Blue
+1989-02-06,Sugaree
+1989-02-06,Tennessee Jed
+1989-02-06,Terrapin Station
+1989-02-06,The Other One
+1989-02-06,Turn On Your Love Light
+1989-02-06,Wang Dang Doodle
 1989-02-07,Bird Song
 1989-02-07,Drums
 1989-02-07,Foolish Heart
@@ -27335,13 +28504,21 @@ date,song
 1989-05-07,Turn On Your Love Light
 1989-05-07,Victim or the Crime
 1989-05-27,Althea
+1989-05-27,Bird Song
+1989-05-27,Blow Away
+1989-05-27,Brokedown Palace
 1989-05-27,Drums
+1989-05-27,Fire on the Mountain
 1989-05-27,Greatest Story Ever Told
+1989-05-27,Hell in a Bucket
 1989-05-27,I Will Take You Home
 1989-05-27,Iko Iko
+1989-05-27,Promised Land
 1989-05-27,Space
+1989-05-27,Stuck Inside of Mobile with the Memphis Blues Again
 1989-05-27,The Other One
 1989-05-27,Touch of Grey
+1989-05-27,Truckin'
 1989-05-27,Turn On Your Love Light
 1989-05-27,Walkin' Blues
 1989-05-27,Wharf Rat
@@ -27527,13 +28704,23 @@ date,song
 1989-07-12,Touch of Grey
 1989-07-12,Turn On Your Love Light
 1989-07-13,Cold Rain and Snow
+1989-07-13,Drums
+1989-07-13,Good Lovin'
+1989-07-13,He's Gone
 1989-07-13,Hell in a Bucket
+1989-07-13,I Will Take You Home
 1989-07-13,Let It Grow
 1989-07-13,Little Red Rooster
+1989-07-13,Looks Like Rain
+1989-07-13,Space
 1989-07-13,Stuck Inside of Mobile with the Memphis Blues Again
 1989-07-13,Tennessee Jed
+1989-07-13,Terrapin Station
+1989-07-13,The Other One
+1989-07-13,Throwing Stones
 1989-07-13,To Lay Me Down
 1989-07-13,U.S. Blues
+1989-07-13,Wharf Rat
 1989-07-15,All Along the Watchtower
 1989-07-15,Bertha
 1989-07-15,Bird Song
@@ -27597,6 +28784,25 @@ date,song
 1989-07-18,The Mighty Quinn (Quinn the Eskimo)
 1989-07-18,Throwing Stones
 1989-07-18,Touch of Grey
+1989-07-19,Althea
+1989-07-19,Box of Rain
+1989-07-19,Deal
+1989-07-19,Desolation Row
+1989-07-19,Drums
+1989-07-19,Foolish Heart
+1989-07-19,Hell in a Bucket
+1989-07-19,Looks Like Rain
+1989-07-19,Mama Tried
+1989-07-19,Mexicali Blues
+1989-07-19,Morning Dew
+1989-07-19,Space
+1989-07-19,Sugaree
+1989-07-19,Terrapin Station
+1989-07-19,The Other One
+1989-07-19,The Wheel
+1989-07-19,Turn On Your Love Light
+1989-07-19,Victim or the Crime
+1989-07-19,West L.A. Fadeaway
 1989-08-04,Althea
 1989-08-04,Bertha
 1989-08-04,Built to Last
@@ -27716,56 +28922,6 @@ date,song
 1989-08-19,Uncle John's Band
 1989-08-19,We Can Run
 1989-08-19,Wharf Rat
-1989-08-20,Althea
-1989-08-20,Beat It On Down the Line
-1989-08-20,Big Railroad Blues
-1989-08-20,Deal
-1989-08-20,Drums
-1989-08-20,El Paso
-1989-08-20,Far from Me
-1989-08-20,Good Lovin'
-1989-08-20,Greatest Story Ever Told
-1989-08-20,Jack Straw
-1989-08-20,Let It Grow
-1989-08-20,Looks Like Rain
-1989-08-20,Loser
-1989-08-20,Lost Sailor
-1989-08-20,Morning Dew
-1989-08-20,Not Fade Away
-1989-08-20,Ramble On Rose
-1989-08-20,Saint of Circumstance
-1989-08-20,Space
-1989-08-20,Terrapin Station
-1989-08-20,U.S. Blues
-1989-09-09,All Along the Watchtower
-1989-09-09,Believe It or Not
-1989-09-09,Big River
-1989-09-09,Brown-Eyed Women
-1989-09-09,Candyman
-1989-09-09,China Cat Sunflower
-1989-09-09,Drums
-1989-09-09,Hell in a Bucket
-1989-09-09,I Know You Rider
-1989-09-09,I Will Take You Home
-1989-09-09,Me and My Uncle
-1989-09-09,New Minglewood Blues
-1989-09-09,Playing in the Band
-1989-09-09,Queen Jane Approximately
-1989-09-09,Space
-1989-09-09,Sugar Magnolia
-1989-09-09,Sugaree
-1989-09-09,Terrapin Station
-1989-09-27,Bird Song
-1989-09-27,Dark Hollow
-1989-09-27,Dire Wolf
-1989-09-27,It Must Have Been the Roses
-1989-09-27,Jack-A-Roe
-1989-09-27,Monkey and the Engineer
-1989-09-27,Oh Babe It Ain't No Lie
-1989-09-27,On the Road Again
-1989-09-27,Ripple
-1989-09-27,The Race Is On
-1989-09-27,To Lay Me Down
 1989-09-29,Bird Song
 1989-09-29,Blow Away
 1989-09-29,China Cat Sunflower
@@ -28801,6 +29957,25 @@ date,song
 1990-06-24,The Other One
 1990-06-24,Wharf Rat
 1990-06-24,When I Paint My Masterpiece
+1990-07-04,Cold Rain and Snow
+1990-07-04,Drums
+1990-07-04,Fire on the Mountain
+1990-07-04,Foolish Heart
+1990-07-04,Gimme Some Lovin'
+1990-07-04,It's All Over Now
+1990-07-04,Just a Little Light
+1990-07-04,Loose Lucy
+1990-07-04,Loser
+1990-07-04,Promised Land
+1990-07-04,Queen Jane Approximately
+1990-07-04,Scarlet Begonias
+1990-07-04,Space
+1990-07-04,Stella Blue
+1990-07-04,Sugar Magnolia
+1990-07-04,The Wheel
+1990-07-04,U.S. Blues
+1990-07-04,Victim or the Crime
+1990-07-04,Walkin' Blues
 1990-07-06,Around and Around
 1990-07-06,China Cat Sunflower
 1990-07-06,Desolation Row
@@ -29383,6 +30558,25 @@ date,song
 1990-10-28,Victim or the Crime
 1990-10-28,Walkin' Blues
 1990-10-28,Wharf Rat
+1990-10-30,Bertha
+1990-10-30,Black Peter
+1990-10-30,Brown-Eyed Women
+1990-10-30,Drums
+1990-10-30,Foolish Heart
+1990-10-30,I Need a Miracle
+1990-10-30,Jack Straw
+1990-10-30,Let It Grow
+1990-10-30,Looks Like Rain
+1990-10-30,Picasso Moon
+1990-10-30,Queen Jane Approximately
+1990-10-30,Row Jimmy
+1990-10-30,Space
+1990-10-30,Terrapin Station
+1990-10-30,The Valley Road
+1990-10-30,The Weight
+1990-10-30,The Wheel
+1990-10-30,Turn On Your Love Light
+1990-10-30,Wang Dang Doodle
 1990-10-31,All Along the Watchtower
 1990-10-31,Around and Around
 1990-10-31,Big River
@@ -31433,6 +32627,22 @@ date,song
 1992-05-20,U.S. Blues
 1992-05-20,Walkin' Blues
 1992-05-20,Wharf Rat
+1992-05-21,All Along the Watchtower
+1992-05-21,Bird Song
+1992-05-21,Drums
+1992-05-21,Estimated Prophet
+1992-05-21,Fire on the Mountain
+1992-05-21,Gloria
+1992-05-21,He's Gone
+1992-05-21,Maggie's Farm
+1992-05-21,Me and My Uncle
+1992-05-21,Row Jimmy
+1992-05-21,Scarlet Begonias
+1992-05-21,Space
+1992-05-21,Standing on the Moon
+1992-05-21,Touch of Grey
+1992-05-21,Turn On Your Love Light
+1992-05-21,Wang Dang Doodle
 1992-05-23,Box of Rain
 1992-05-23,Candyman
 1992-05-23,Cassidy
@@ -31731,17 +32941,25 @@ date,song
 1992-06-20,Uncle John's Band
 1992-06-20,Wang Dang Doodle
 1992-06-22,Around and Around
+1992-06-22,Beat It On Down the Line
 1992-06-22,Dark Star
+1992-06-22,Deal
 1992-06-22,Drums
 1992-06-22,Fire on the Mountain
 1992-06-22,Goin' Down the Road Feeling Bad
+1992-06-22,It Must Have Been the Roses
+1992-06-22,Jack Straw
 1992-06-22,Knockin' on Heaven's Door
+1992-06-22,Loser
+1992-06-22,Queen Jane Approximately
+1992-06-22,Ramble On Rose
 1992-06-22,Scarlet Begonias
 1992-06-22,Space
 1992-06-22,Spanish Jam
 1992-06-22,Stella Blue
 1992-06-22,The Other One
 1992-06-22,Victim or the Crime
+1992-06-22,Walkin' Blues
 1992-06-23,Big Railroad Blues
 1992-06-23,Black Throated Wind
 1992-06-23,Brokedown Palace
@@ -31876,20 +33094,36 @@ date,song
 1992-12-02,Way to Go Home
 1992-12-02,Wharf Rat
 1992-12-03,Cassidy
+1992-12-03,Corrina
 1992-12-03,Don't Ease Me In
+1992-12-03,Drums
+1992-12-03,Eyes of the World
+1992-12-03,Gloria
 1992-12-03,Little Red Rooster
+1992-12-03,Morning Dew
 1992-12-03,Peggy-O
+1992-12-03,Playing in the Band
 1992-12-03,Queen Jane Approximately
-1992-12-03,Tennessee Jed
+1992-12-03,Ramble On Rose
+1992-12-03,Space
+1992-12-03,Terrapin Station
+1992-12-03,The Other One
 1992-12-03,Touch of Grey
 1992-12-05,All Along the Watchtower
 1992-12-05,Black Peter
+1992-12-05,Candyman
 1992-12-05,Drums
 1992-12-05,Estimated Prophet
 1992-12-05,Fire on the Mountain
+1992-12-05,Hell in a Bucket
+1992-12-05,Just Like Tom Thumb's Blues
+1992-12-05,Let the Good Times Roll
+1992-12-05,New Minglewood Blues
 1992-12-05,One More Saturday Night
 1992-12-05,Scarlet Begonias
-1992-12-05,Space
+1992-12-05,Sugaree
+1992-12-05,Tennessee Jed
+1992-12-05,The Music Never Stopped
 1992-12-05,The Weight
 1992-12-05,The Wheel
 1992-12-06,Althea
@@ -33498,8 +34732,16 @@ date,song
 1994-02-26,Black Throated Wind
 1994-02-26,Broken Arrow
 1994-02-26,Cold Rain and Snow
+1994-02-26,Drums
+1994-02-26,Estimated Prophet
+1994-02-26,Eyes of the World
+1994-02-26,I Need a Miracle
 1994-02-26,Liberty
 1994-02-26,Loose Lucy
+1994-02-26,One More Saturday Night
+1994-02-26,Space
+1994-02-26,Standing on the Moon
+1994-02-26,Terrapin Station
 1994-02-26,The Music Never Stopped
 1994-02-26,Wang Dang Doodle
 1994-02-27,Corrina
@@ -33735,16 +34977,26 @@ date,song
 1994-03-27,The Other One
 1994-03-27,Uncle John's Band
 1994-03-28,All Along the Watchtower
+1994-03-28,Beat It On Down the Line
+1994-03-28,Bertha
 1994-03-28,Box of Rain
+1994-03-28,Brokedown Palace
 1994-03-28,Days Between
 1994-03-28,Drums
 1994-03-28,Goin' Down the Road Feeling Bad
+1994-03-28,Greatest Story Ever Told
 1994-03-28,He's Gone
+1994-03-28,It Must Have Been the Roses
+1994-03-28,Let the Good Times Roll
+1994-03-28,Peggy-O
 1994-03-28,Rain
 1994-03-28,Space
 1994-03-28,That Would Be Something
+1994-03-28,The Music Never Stopped
 1994-03-28,Turn On Your Love Light
 1994-03-28,Victim or the Crime
+1994-03-28,West L.A. Fadeaway
+1994-03-28,When I Paint My Masterpiece
 1994-03-30,Dark Star
 1994-03-30,Drums
 1994-03-30,El Paso
@@ -33816,7 +35068,25 @@ date,song
 1994-04-04,Truckin'
 1994-04-04,Way to Go Home
 1994-04-04,When I Paint My Masterpiece
-1994-04-06,Comes a Time
+1994-04-06,All Along the Watchtower
+1994-04-06,Broken Arrow
+1994-04-06,Cumberland Blues
+1994-04-06,Drums
+1994-04-06,El Paso
+1994-04-06,Here Comes Sunshine
+1994-04-06,Jack Straw
+1994-04-06,Jack-A-Roe
+1994-04-06,Johnny B. Goode
+1994-04-06,Man Smart (Woman Smarter)
+1994-04-06,Promised Land
+1994-04-06,Row Jimmy
+1994-04-06,Samson and Delilah
+1994-04-06,Space
+1994-04-06,Standing on the Moon
+1994-04-06,The Wheel
+1994-04-06,Wang Dang Doodle
+1994-04-06,Way to Go Home
+1994-04-06,West L.A. Fadeaway
 1994-04-07,Drums
 1994-04-07,Eyes of the World
 1994-04-07,Friend of the Devil
@@ -33897,12 +35167,22 @@ date,song
 1994-06-10,Touch of Grey
 1994-06-10,Way to Go Home
 1994-06-10,Wharf Rat
+1994-06-13,Bird Song
 1994-06-13,Corrina
 1994-06-13,Drums
 1994-06-13,Fire on the Mountain
+1994-06-13,Hell in a Bucket
+1994-06-13,I Need a Miracle
+1994-06-13,Morning Dew
+1994-06-13,New Minglewood Blues
+1994-06-13,Promised Land
+1994-06-13,Queen Jane Approximately
+1994-06-13,Row Jimmy
 1994-06-13,Scarlet Begonias
 1994-06-13,Space
+1994-06-13,Tennessee Jed
 1994-06-13,Terrapin Station
+1994-06-13,U.S. Blues
 1994-06-14,Althea
 1994-06-14,Beer Barrel Polka
 1994-06-14,Drums
@@ -34233,7 +35513,25 @@ date,song
 1994-07-24,Space
 1994-07-24,Throwing Stones
 1994-07-24,Way to Go Home
+1994-07-26,Attics of My Life
 1994-07-26,Childhood's End
+1994-07-26,China Cat Sunflower
+1994-07-26,Drums
+1994-07-26,Easy Answers
+1994-07-26,Estimated Prophet
+1994-07-26,Friend of the Devil
+1994-07-26,I Fought the Law
+1994-07-26,I Know You Rider
+1994-07-26,Jack Straw
+1994-07-26,Lazy River Road
+1994-07-26,Little Red Rooster
+1994-07-26,Queen Jane Approximately
+1994-07-26,Ship of Fools
+1994-07-26,Space
+1994-07-26,Sugar Magnolia
+1994-07-26,Tennessee Jed
+1994-07-26,The Wheel
+1994-07-26,Victim or the Crime
 1994-07-27,Around and Around
 1994-07-27,Black Throated Wind
 1994-07-27,Box of Rain
@@ -34293,14 +35591,20 @@ date,song
 1994-07-31,Truckin'
 1994-08-01,(I Can't Get No) Satisfaction
 1994-08-01,All Along the Watchtower
+1994-08-01,Childhood's End
 1994-08-01,Drums
 1994-08-01,Estimated Prophet
 1994-08-01,Fire on the Mountain
 1994-08-01,Liberty
+1994-08-01,Peggy-O
+1994-08-01,Picasso Moon
 1994-08-01,Samba in the Rain
 1994-08-01,Scarlet Begonias
 1994-08-01,Space
+1994-08-01,Stagger Lee
 1994-08-01,Stella Blue
+1994-08-01,The Music Never Stopped
+1994-08-01,The Same Thing
 1994-08-01,Victim or the Crime
 1994-08-03,Attics of My Life
 1994-08-03,Bird Song
@@ -34341,17 +35645,24 @@ date,song
 1994-08-04,Uncle John's Band
 1994-08-04,Walkin' Blues
 1994-08-04,Way to Go Home
+1994-09-16,Black Throated Wind
+1994-09-16,Cassidy
+1994-09-16,Cold Rain and Snow
 1994-09-16,Crazy Fingers
+1994-09-16,Deal
 1994-09-16,Drums
 1994-09-16,Estimated Prophet
 1994-09-16,Eyes of the World
 1994-09-16,Good Lovin'
 1994-09-16,If the Shoe Fits
+1994-09-16,Lazy River Road
 1994-09-16,Liberty
 1994-09-16,Space
+1994-09-16,Stagger Lee
 1994-09-16,The Last Time
 1994-09-16,The Wheel
 1994-09-16,Victim or the Crime
+1994-09-16,Wang Dang Doodle
 1994-09-17,Corrina
 1994-09-17,Don't Ease Me In
 1994-09-17,Drums
@@ -34985,9 +36296,22 @@ date,song
 1995-02-24,Visions of Johanna
 1995-02-24,Way to Go Home
 1995-02-24,When I Paint My Masterpiece
+1995-02-25,Deal
+1995-02-25,Drums
+1995-02-25,Easy Answers
+1995-02-25,Feel Like a Stranger
+1995-02-25,Just Like Tom Thumb's Blues
+1995-02-25,Looks Like Rain
+1995-02-25,Lucy in the Sky with Diamonds
+1995-02-25,New Minglewood Blues
+1995-02-25,New Speedway Boogie
 1995-02-25,One More Saturday Night
+1995-02-25,Peggy-O
+1995-02-25,Row Jimmy
 1995-02-25,Space
+1995-02-25,Terrapin Station
 1995-02-25,The Other One
+1995-02-25,Victim or the Crime
 1995-02-25,Wharf Rat
 1995-02-26,Box of Rain
 1995-02-26,Days Between
@@ -35318,8 +36642,23 @@ date,song
 1995-05-21,The Other One
 1995-05-21,Unbroken Chain
 1995-05-21,West L.A. Fadeaway
-1995-05-24,Childhood's End
-1995-05-24,Rain
+1995-05-24,Big River
+1995-05-24,Bird Song
+1995-05-24,Drums
+1995-05-24,Estimated Prophet
+1995-05-24,I Need a Miracle
+1995-05-24,I Want to Tell You
+1995-05-24,Iko Iko
+1995-05-24,Lazy River Road
+1995-05-24,Me and My Uncle
+1995-05-24,New Minglewood Blues
+1995-05-24,Saint of Circumstance
+1995-05-24,Space
+1995-05-24,Touch of Grey
+1995-05-24,Turn On Your Love Light
+1995-05-24,U.S. Blues
+1995-05-24,Way to Go Home
+1995-05-24,Wharf Rat
 1995-05-25,Bertha
 1995-05-25,Cassidy
 1995-05-25,Drums
@@ -35366,6 +36705,7 @@ date,song
 1995-05-28,Let It Grow
 1995-05-28,Peggy-O
 1995-05-28,Row Jimmy
+1995-05-28,Samson and Delilah
 1995-05-28,Space
 1995-05-28,Wang Dang Doodle
 1995-05-28,Way to Go Home
@@ -35500,7 +36840,23 @@ date,song
 1995-06-19,Throwing Stones
 1995-06-19,Turn On Your Love Light
 1995-06-19,Unbroken Chain
+1995-06-21,Broken Arrow
+1995-06-21,Drums
+1995-06-21,Easy Answers
+1995-06-21,Fire on the Mountain
+1995-06-21,Hell in a Bucket
 1995-06-21,It's All Too Much
+1995-06-21,Loser
+1995-06-21,Man Smart (Woman Smarter)
+1995-06-21,Morning Dew
+1995-06-21,Playing in the Band
+1995-06-21,Promised Land
+1995-06-21,Row Jimmy
+1995-06-21,Scarlet Begonias
+1995-06-21,Space
+1995-06-21,Supplication Jam
+1995-06-21,Take Me to the River
+1995-06-21,U.S. Blues
 1995-06-22,All Along the Watchtower
 1995-06-22,Around and Around
 1995-06-22,Black Peter

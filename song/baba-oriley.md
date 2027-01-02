@@ -48,7 +48,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [March 21, 1993](https://dialadead.com/show/1993-03-21) — The Omni, Atlanta, GA
 - [May 21, 1993](https://dialadead.com/show/1993-05-21) — Shoreline Amphitheatre, Mountain View, CA
-- [September 20, 1993](https://dialadead.com/show/1993-09-20) — Madison Square Garden, New York City, NY
+- [September 20, 1993](https://dialadead.com/show/1993-09-20) — Madison Square Garden, New York, NY
 
 ### 1994 · 1 night
 

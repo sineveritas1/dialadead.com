@@ -20,8 +20,6 @@ The Grateful Dead played Hide Away on 4 nights that survive on tape, from Novemb
 
 - 3:11[November 7, 1971](https://dialadead.com/show/1971-11-07) — Harding Theater, San Francisco, CA
 - 2:55[June 21, 1989](https://dialadead.com/show/1989-06-21) — Shoreline Amphitheatre, Mountain View, CA
-- 2:31[January 1, 1975](https://dialadead.com/show/1975-01-01) — Ace's Studio, Mill Valley, CA
-- 2:12[March 12, 1975](https://dialadead.com/show/1975-03-12) — Ace's Studio, Mill Valley, CA
 
 ## EVERY NIGHT (4)
 

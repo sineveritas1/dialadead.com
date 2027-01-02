@@ -18,16 +18,17 @@ The Grateful Dead played The Frozen Logger on 6 nights that survive on tape, fro
 
 ## LONGEST VERSIONS ON TAPE
 
+- 6:41[September 7, 1985](https://dialadead.com/show/1985-09-07) — Red Rocks Amphitheatre, Morrison, CO
 - 2:28[August 25, 1972](https://dialadead.com/show/1972-08-25) — Berkeley Community Theatre, Berkeley, CA
 - 1:39[December 26, 1970](https://dialadead.com/show/1970-12-26) — Legion Stadium, El Monte, CA
-- 1:26[November 16, 1970](https://dialadead.com/show/1970-11-16) — Fillmore East, NYC, NY
+- 1:26[November 16, 1970](https://dialadead.com/show/1970-11-16) — Fillmore East, New York, NY
 
 ## EVERY NIGHT (6)
 
 ### 1970 · 3 nights
 
 - [May 7, 1970](https://dialadead.com/show/1970-05-07) — Dupont Gymnasium M.I.T., Cambridge, MA
-- [November 16, 1970](https://dialadead.com/show/1970-11-16) — Fillmore East, NYC, NY
+- [November 16, 1970](https://dialadead.com/show/1970-11-16) — Fillmore East, New York, NY
 - [December 26, 1970](https://dialadead.com/show/1970-12-26) — Legion Stadium, El Monte, CA
 
 ### 1971 · 1 night

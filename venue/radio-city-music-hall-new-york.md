@@ -22,14 +22,14 @@ The [Grateful Dead](https://dialadead.com/connections/grateful-dead) played eigh
 
 ## PLAYED HERE MOST
 
-- [Ripple](https://dialadead.com/song/ripple) 6
-- [On the Road Again](https://dialadead.com/song/on-the-road-again) 5
-- [Saint of Circumstance](https://dialadead.com/song/saint-of-circumstance) 5
+- [Ripple](https://dialadead.com/song/ripple) 8
+- [On the Road Again](https://dialadead.com/song/on-the-road-again) 6
+- [Saint of Circumstance](https://dialadead.com/song/saint-of-circumstance) 6
+- [Heaven Help the Fool](https://dialadead.com/song/heaven-help-the-fool) 6
+- [Monkey and the Engineer](https://dialadead.com/song/monkey-and-the-engineer) 5
+- [Bird Song](https://dialadead.com/song/bird-song) 5
+- [Lost Sailor](https://dialadead.com/song/lost-sailor) 5
 - [Good Lovin'](https://dialadead.com/song/good-lovin) 4
-- [Monkey and the Engineer](https://dialadead.com/song/monkey-and-the-engineer) 4
-- [Lost Sailor](https://dialadead.com/song/lost-sailor) 4
-- [Little Red Rooster](https://dialadead.com/song/little-red-rooster) 4
-- [Heaven Help the Fool](https://dialadead.com/song/heaven-help-the-fool) 4
 
 ## EVERY NIGHT (8)
 

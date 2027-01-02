@@ -2,19 +2,19 @@
 
 # Man Smart (Woman Smarter)
 
-The Grateful Dead played Man Smart (Woman Smarter) on 194 nights that survive on tape, from July 2, 1981 to May 20, 1995. The most on tape from one year is 23, in 1982.
+The Grateful Dead played Man Smart (Woman Smarter) on 197 nights that survive on tape, from July 2, 1981 to June 21, 1995. The most on tape from one year is 23, in 1982.
 
-**194** nights on tape
+**197** nights on tape
 
 **[Jul 2, 1981](https://dialadead.com/show/1981-07-02)** first on tape
 
-**[May 20, 1995](https://dialadead.com/show/1995-05-20)** last on tape
+**[Jun 21, 1995](https://dialadead.com/show/1995-06-21)** last on tape
 
 [▶ PLAY EVERY VERSION](https://dialadead.com/?song=Man+Smart+%28Woman+Smarter%29)
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1981: 12, 1982: 23, 1983: 17, 1984: 14, 1985: 18, 1986: 9, 1987: 22, 1988: 15, 1989: 16, 1990: 12, 1991: 9, 1992: 7, 1993: 10, 1994: 8, 1995: 2
+1981: 12, 1982: 23, 1983: 18, 1984: 15, 1985: 18, 1986: 9, 1987: 21, 1988: 15, 1989: 16, 1990: 12, 1991: 9, 1992: 7, 1993: 10, 1994: 9, 1995: 3
 
 ## THE STORY
 
@@ -34,7 +34,7 @@ Story from [“Man Smart (Woman Smarter)” on Wikipedia](https://en.wikipedia.o
 
 ## WHAT CAME NEXT
 
-The songs that most often followed Man Smart (Woman Smarter) in the same set, out of 196 times in the setlists we have.
+The songs that most often followed Man Smart (Woman Smarter) in the same set, out of 197 times in the setlists we have.
 
 - [Ship of Fools](https://dialadead.com/song/ship-of-fools) 42
 - [Drums](https://dialadead.com/song/drums) 36
@@ -44,7 +44,7 @@ The songs that most often followed Man Smart (Woman Smarter) in the same set, ou
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (194)
+## EVERY NIGHT (197)
 
 ### 1981 · 12 nights
 
@@ -56,7 +56,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 11, 1981](https://dialadead.com/show/1981-09-11) — Greek Theatre, U. Of California, Berkeley, CA
 - [September 27, 1981](https://dialadead.com/show/1981-09-27) — Capital Centre, Landover, MD
 - [October 6, 1981](https://dialadead.com/show/1981-10-06) — Rainbow Theater, London, England
-- [October 10, 1981](https://dialadead.com/show/1981-10-10) — StadtHalle, Bremen, GE
+- [October 10, 1981](https://dialadead.com/show/1981-10-10) — StadtHalle, Bremen, Germany
 - [October 15, 1981](https://dialadead.com/show/1981-10-15) — Club Melk Weg, Amsterdam, Netherlands
 - [November 30, 1981](https://dialadead.com/show/1981-11-30) — Hara Arena, Dayton, OH
 - [December 28, 1981](https://dialadead.com/show/1981-12-28) — Oakland Auditorium Arena, Oakland, CA
@@ -80,14 +80,14 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [August 28, 1982](https://dialadead.com/show/1982-08-28) — Oregon County Fair, Veneta, OR
 - [September 5, 1982](https://dialadead.com/show/1982-09-05) — Glen Helen Regional Park, Devore, CA
 - [September 12, 1982](https://dialadead.com/show/1982-09-12) — Lakeland Civic Center, Lakeland, FL
-- [September 20, 1982](https://dialadead.com/show/1982-09-20) — Madison Square Garden, New York City, NY
+- [September 20, 1982](https://dialadead.com/show/1982-09-20) — Madison Square Garden, New York, NY
 - [October 17, 1982](https://dialadead.com/show/1982-10-17) — Santa Fe Downs, Santa Fe, NM
 - [November 25, 1982](https://dialadead.com/show/1982-11-25) — Bob Marley Performing Arts Center, Montego Bay, Jamaica
 - [November 26, 1982](https://dialadead.com/show/1982-11-26) — Bob Marley Performing Arts Center, Montego Bay, Jamaica
 - [December 28, 1982](https://dialadead.com/show/1982-12-28) — Oakland Auditorium Arena, Oakland, CA
 - [December 31, 1982](https://dialadead.com/show/1982-12-31) — Oakland Auditorium Arena, Oakland, CA
 
-### 1983 · 17 nights
+### 1983 · 18 nights
 
 - [March 30, 1983](https://dialadead.com/show/1983-03-30) — Warfield Theater, San Francisco, CA
 - [April 10, 1983](https://dialadead.com/show/1983-04-10) — Morgantown Civic Center, Morgantown, WV
@@ -96,18 +96,19 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 26, 1983](https://dialadead.com/show/1983-04-26) — The Spectrum, Philadelphia, PA
 - [June 21, 1983](https://dialadead.com/show/1983-06-21) — Merriweather Post Pavilion, Columbia, MD
 - [June 25, 1983](https://dialadead.com/show/1983-06-25) — St. Paul Civic Center, St. Paul, MN
-- [June 28, 1983](https://dialadead.com/show/1983-06-28) — Poplar Creek Music Theater, Hofman Estates, IL
+- [June 28, 1983](https://dialadead.com/show/1983-06-28) — Poplar Creek Music Theater, Hoffman Estates, IL
 - [August 20, 1983](https://dialadead.com/show/1983-08-20) — Frost Amphitheatre - Stanford University, Palo Alto, CA
 - [August 26, 1983](https://dialadead.com/show/1983-08-26) — Portland Memorial Coliseum, Portland, OR
 - [September 4, 1983](https://dialadead.com/show/1983-09-04) — Park West Ski Resort, Park City, UT
 - [September 10, 1983](https://dialadead.com/show/1983-09-10) — Santa Fe Downs, Santa Fe, NM
+- [September 24, 1983](https://dialadead.com/show/1983-09-24) — Santa Cruz County Fairgrounds, Watsonville, CA
 - [October 9, 1983](https://dialadead.com/show/1983-10-09) — Greensboro Coliseum, Greensboro, NC
-- [October 12, 1983](https://dialadead.com/show/1983-10-12) — Madison Square Garden, NYC, NY
+- [October 12, 1983](https://dialadead.com/show/1983-10-12) — Madison Square Garden, New York, NY
 - [October 17, 1983](https://dialadead.com/show/1983-10-17) — Olympic Arena, Lake Placid, NY
 - [October 22, 1983](https://dialadead.com/show/1983-10-22) — Carrier Dome, Syracuse U, Syracuse, NY
 - [December 30, 1983](https://dialadead.com/show/1983-12-30) — San Francisco Civic Auditorium, San Francisco, CA
 
-### 1984 · 14 nights
+### 1984 · 15 nights
 
 - [March 31, 1984](https://dialadead.com/show/1984-03-31) — Marin County Veterans Auditorium, San Rafael, CA
 - [April 17, 1984](https://dialadead.com/show/1984-04-17) — Niagara Falls Convention Center, Niagara Falls, NY
@@ -121,7 +122,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 13, 1984](https://dialadead.com/show/1984-07-13) — Greek Theatre, U. Of California, Berkeley, CA
 - [July 22, 1984](https://dialadead.com/show/1984-07-22) — Ventura County Fairgrounds, Ventura, CA
 - [October 11, 1984](https://dialadead.com/show/1984-10-11) — Augusta Civic Center, Augusta, ME
-- [October 17, 1984](https://dialadead.com/show/1984-10-17) — Brendan Byrne Arena, East Rutherford , NJ
+- [October 17, 1984](https://dialadead.com/show/1984-10-17) — Brendan Byrne Arena, East Rutherford, NJ
+- [October 27, 1984](https://dialadead.com/show/1984-10-27) — Berkeley Community Theater, Berkeley, CA
 - [December 31, 1984](https://dialadead.com/show/1984-12-31) — San Francisco Civic Auditorium, San Francisco, CA
 
 ### 1985 · 18 nights
@@ -140,7 +142,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 13, 1985](https://dialadead.com/show/1985-07-13) — Ventura County Fairgrounds, Ventura, CA
 - [September 2, 1985](https://dialadead.com/show/1985-09-02) — Zoo Amphitheater, Oklahoma City, OK
 - [September 11, 1985](https://dialadead.com/show/1985-09-11) — Henry J. Kaiser Convention Center, Oakland, CA
-- [October 26, 1985](https://dialadead.com/show/1985-10-26) — Sun Dome, Tampa, Fl
+- [October 26, 1985](https://dialadead.com/show/1985-10-26) — Sun Dome, Tampa, FL
 - [October 28, 1985](https://dialadead.com/show/1985-10-28) — Fox Theater, Atlanta, GA
 - [November 5, 1985](https://dialadead.com/show/1985-11-05) — The Centrum, Worcester, MA
 - [December 31, 1985](https://dialadead.com/show/1985-12-31) — Oakland-Alameda County Coliseum, Oakland, CA
@@ -157,12 +159,11 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [December 17, 1986](https://dialadead.com/show/1986-12-17) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
 - [December 30, 1986](https://dialadead.com/show/1986-12-30) — Henry J. Kaiser Convention Center, Oakland, CA
 
-### 1987 · 22 nights
+### 1987 · 21 nights
 
 - [January 30, 1987](https://dialadead.com/show/1987-01-30) — San Francisco Civic Auditorium, San Francisco, CA
 - [March 2, 1987](https://dialadead.com/show/1987-03-02) — Henry J. Kaiser Convention Center, Oakland, CA
 - [March 23, 1987](https://dialadead.com/show/1987-03-23) — Hampton Coliseum, Hampton, VA
-- [March 28, 1987](https://dialadead.com/show/1987-03-28) — Hampton Coliseum, Hampton, VA
 - [March 29, 1987](https://dialadead.com/show/1987-03-29) — The Spectrum, Philadelphia, PA
 - [April 3, 1987](https://dialadead.com/show/1987-04-03) — The Centrum, Worcester, MA
 - [April 7, 1987](https://dialadead.com/show/1987-04-07) — Meadowlands Arena, East Rutherford, NJ
@@ -176,7 +177,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [August 12, 1987](https://dialadead.com/show/1987-08-12) — Red Rocks Amphitheatre, Morrison, CO
 - [August 20, 1987](https://dialadead.com/show/1987-08-20) — Park West Ski Resort, Park City, UT
 - [September 12, 1987](https://dialadead.com/show/1987-09-12) — Capital Centre, Landover, MD
-- [September 18, 1987](https://dialadead.com/show/1987-09-18) — Madison Square Garden, New York City, NY
+- [September 18, 1987](https://dialadead.com/show/1987-09-18) — Madison Square Garden, New York, NY
 - [October 2, 1987](https://dialadead.com/show/1987-10-02) — Shoreline Amphitheatre, Mountain View, CA
 - [November 13, 1987](https://dialadead.com/show/1987-11-13) — Long Beach Arena, Long Beach, CA
 - [December 28, 1987](https://dialadead.com/show/1987-12-28) — Oakland Coliseum Arena, Oakland, CA
@@ -186,8 +187,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [February 17, 1988](https://dialadead.com/show/1988-02-17) — Henry J. Kaiser Auditorium, Oakland, CA
 - [March 18, 1988](https://dialadead.com/show/1988-03-18) — Henry J Kaiser Convention Center, Oakland, CA
-- [March 28, 1988](https://dialadead.com/show/1988-03-28) — Coliseum, Hampton , VA
-- [April 3, 1988](https://dialadead.com/show/1988-04-03) — Civic Center, Hartford , CT
+- [March 28, 1988](https://dialadead.com/show/1988-03-28) — Coliseum, Hampton, VA
+- [April 3, 1988](https://dialadead.com/show/1988-04-03) — Civic Center, Hartford, CT
 - [April 11, 1988](https://dialadead.com/show/1988-04-11) — Joe Louis Arena, Detroit, MI
 - [April 30, 1988](https://dialadead.com/show/1988-04-30) — Frost Amphitheatre, Palo Alto, CA
 - [June 23, 1988](https://dialadead.com/show/1988-06-23) — Alpine Valley Music Theatre, East Troy, WI
@@ -195,8 +196,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 31, 1988](https://dialadead.com/show/1988-07-31) — Laguna Seca Recreation Area, Monterey, CA
 - [September 3, 1988](https://dialadead.com/show/1988-09-03) — Capital Centre, Landover, MD
 - [September 12, 1988](https://dialadead.com/show/1988-09-12) — The Spectrum, Philadelphia, PA
-- [September 18, 1988](https://dialadead.com/show/1988-09-18) — Madison Square Garden, NYC, NY
-- [September 24, 1988](https://dialadead.com/show/1988-09-24) — Madison Square Garden, New York , NY
+- [September 18, 1988](https://dialadead.com/show/1988-09-18) — Madison Square Garden, New York, NY
+- [September 24, 1988](https://dialadead.com/show/1988-09-24) — Madison Square Garden, New York, NY
 - [October 21, 1988](https://dialadead.com/show/1988-10-21) — Reunion Arena, Dallas, TX
 - [December 11, 1988](https://dialadead.com/show/1988-12-11) — Long Beach Arena, Long Beach, CA
 
@@ -250,7 +251,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [March 2, 1992](https://dialadead.com/show/1992-03-02) — The Omni, Atlanta, GA
 - [March 13, 1992](https://dialadead.com/show/1992-03-13) — Nassau Coliseum, Uniondale, NY
-- [March 20, 1992](https://dialadead.com/show/1992-03-20) — Copps Coliseum, Hamilton Ontario, CA
+- [March 20, 1992](https://dialadead.com/show/1992-03-20) — Copps Coliseum, Hamilton, Ontario, Canada
 - [May 23, 1992](https://dialadead.com/show/1992-05-23) — Shoreline Amphitheatre, Mountain View, CA
 - [May 31, 1992](https://dialadead.com/show/1992-05-31) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - [June 18, 1992](https://dialadead.com/show/1992-06-18) — Charlotte Coliseum, Charlotte, NC
@@ -265,13 +266,14 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 22, 1993](https://dialadead.com/show/1993-05-22) — Shoreline Amphitheatre, Mountain View, CA
 - [June 9, 1993](https://dialadead.com/show/1993-06-09) — The Palace, Auburn Hills, MI
 - [June 21, 1993](https://dialadead.com/show/1993-06-21) — Deer Creek Music Center, Noblesville, IN
-- [September 17, 1993](https://dialadead.com/show/1993-09-17) — Madison Square Garden, New York , NY
+- [September 17, 1993](https://dialadead.com/show/1993-09-17) — Madison Square Garden, New York, NY
 - [September 24, 1993](https://dialadead.com/show/1993-09-24) — Boston Garden, Boston, MA
 - [December 13, 1993](https://dialadead.com/show/1993-12-13) — San Diego International Sports Arena, San Diego, CA
 
-### 1994 · 8 nights
+### 1994 · 9 nights
 
 - [March 23, 1994](https://dialadead.com/show/1994-03-23) — Nassau Coliseum, Uniondale, NY
+- [April 6, 1994](https://dialadead.com/show/1994-04-06) — Miami Arena, Miami, FL
 - [June 18, 1994](https://dialadead.com/show/1994-06-18) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [July 1, 1994](https://dialadead.com/show/1994-07-01) — Shoreline Amphitheatre, Mountain View, CA
 - [July 21, 1994](https://dialadead.com/show/1994-07-21) — Deer Creek Music Center, Noblesville, IN
@@ -280,10 +282,11 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 17, 1994](https://dialadead.com/show/1994-10-17) — Madison Square Garden, New York, NY
 - [December 19, 1994](https://dialadead.com/show/1994-12-19) — Sports Arena, Los Angeles, CA
 
-### 1995 · 2 nights
+### 1995 · 3 nights
 
 - [March 24, 1995](https://dialadead.com/show/1995-03-24) — Charlotte Coliseum, Charlotte, NC
 - [May 20, 1995](https://dialadead.com/show/1995-05-20) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
+- [June 21, 1995](https://dialadead.com/show/1995-06-21) — Knickerbocker Arena, Albany, NY
 
 ## CONNECTED
 

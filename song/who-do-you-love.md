@@ -32,7 +32,7 @@ Story from [“Who Do You Love? (Bo Diddley song)” on Wikipedia](https://en.wi
 
 ### 1966 · 1 night
 
-- [March 9, 1966](https://dialadead.com/show/1966-03-09)
+- [March 9, 1966](https://dialadead.com/show/1966-03-09) — Practice session, Los Angeles, CA
 
 ### 1970 · 1 night
 

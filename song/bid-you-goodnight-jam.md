@@ -24,7 +24,7 @@ The Grateful Dead played Bid You Goodnight Jam on 2 nights that survive on tape,
 
 ### 1970 · 1 night
 
-- [January 3, 1970](https://dialadead.com/show/1970-01-03) — Fillmore East, New York City, NY
+- [January 3, 1970](https://dialadead.com/show/1970-01-03) — Fillmore East, New York, NY
 
 ## ASK YOUR AI
 

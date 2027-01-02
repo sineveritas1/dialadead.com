@@ -77,16 +77,17 @@ def clean_name(raw):
         s = re.sub(r'\b\w', lambda m: m.group(0).upper(), s)
     return canon(s) or '—'
 
+# Rainbow and Cecilia are New Riders songs, 1970-72.
 # Not songs: tuning, crowd noise, stage talk, encore markers.
 SKIP = re.compile(r'^(\(?(fade|cut)s?\b.*|.*\b(tuning|tunning|tune up|banter|crowd|announcements?|applause|countdown|noodling|soundcheck|sound check|rap)\b.*|'
-                  r'(set \d |band |bill graham )?intro(duction)?s?( .*)?|outro|encore( break)?|silence|dead air|untitled|unknown|'
+                  r'(set \d |band |bill graham )?intro(duction)?s?( .*)?|outro|encore( break| call)?|[^a-z]+|rainbow|cecilia|silence|dead air|untitled|unknown|'
                   r'track ?\d*|part \d|jam|instrumental|(stage )?talk(ing)?|.*\btease|.*\bchant|take a step back|yellow dog story|happy birthday.*|bobs joke|bob.s joke|'
                   r'a mexican story.*|phil . billy|gentlemen, start your engines|jam without jerry|set ?\d*|disc ?\d*|reprise|.*\bsplice\b.*|—|-)$', I)
 
 # On some 1970-71 tapes the opening band, New Riders of the Purple Sage, is on the same recording.
 NRPS = {_norm(x) for x in ("All I Ever Wanted", "Connection", "Dirty Business", "Fair Chance to Know", "Glendale Train",
         "Henry", "Honky Tonk Woman", "Honky Tonk Women", "I Don't Know You", "Last Lonely Eagle", "Lodi", "Louisiana Lady",
-        "Portland Woman", "Six Days on the Road", "Superman", "Sweet Lovin' One", "Truck Drivin' Man", "Truck Driving Man", "Whatcha Gonna Do", "The Weight")}
+        "Portland Woman", "Six Days on the Road", "Superman", "Sweet Lovin' One", "Truck Drivin' Man", "Truck Driving Man", "Whatcha Gonna Do", "Watcha Gonna Do", "The Weight")}
 def not_theirs(song, day):
     # "Good Times" before 1988 can be either of two songs, so it is left out.
     return (day < '1972' and _norm(song) in NRPS) or (song == 'Let the Good Times Roll' and day < '1988')

@@ -22,7 +22,7 @@ The Grateful Dead played Little Sadie on 7 nights that survive on tape, from Dec
 - 3:47[December 26, 1969](https://dialadead.com/show/1969-12-26) — McFarlin Auditorium, S.M.U., Dallas, TX
 - 3:25[January 31, 1970](https://dialadead.com/show/1970-01-31) — The Warehouse, New Orleans, LA
 - 3:10[February 23, 1970](https://dialadead.com/show/1970-02-23) — The Auditorium, Austin, TX
-- 3:04[February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York , NY
+- 3:04[February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
 
 ## EVERY NIGHT (7)
 
@@ -34,13 +34,13 @@ The Grateful Dead played Little Sadie on 7 nights that survive on tape, from Dec
 ### 1970 · 4 nights
 
 - [January 31, 1970](https://dialadead.com/show/1970-01-31) — The Warehouse, New Orleans, LA
-- [February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York , NY
+- [February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
 - [February 23, 1970](https://dialadead.com/show/1970-02-23) — The Auditorium, Austin, TX
 - [February 28, 1970](https://dialadead.com/show/1970-02-28) — Family Dog at the Great Highway, San Francisco, CA
 
 ### 1980 · 1 night
 
-- [October 31, 1980](https://dialadead.com/show/1980-10-31) — Radio City Music Hall, New York City, NY
+- [October 31, 1980](https://dialadead.com/show/1980-10-31) — Radio City Music Hall, New York, NY
 
 ## ASK YOUR AI
 

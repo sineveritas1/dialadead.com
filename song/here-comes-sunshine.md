@@ -2,9 +2,9 @@
 
 # Here Comes Sunshine
 
-The Grateful Dead played Here Comes Sunshine on 62 nights that survive on tape, from February 9, 1973 to July 2, 1995. The most on tape from one year is 29, in 1973. The longest gap between tapes is 18.8 years, from February 23, 1974 to December 6, 1992.
+The Grateful Dead played Here Comes Sunshine on 63 nights that survive on tape, from February 9, 1973 to July 2, 1995. The most on tape from one year is 29, in 1973. The longest gap between tapes is 18.8 years, from February 23, 1974 to December 6, 1992.
 
-**62** nights on tape
+**63** nights on tape
 
 **[Feb 9, 1973](https://dialadead.com/show/1973-02-09)** first on tape
 
@@ -14,15 +14,15 @@ The Grateful Dead played Here Comes Sunshine on 62 nights that survive on tape, 
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1973: 29, 1974: 1, 1992: 3, 1993: 11, 1994: 10, 1995: 8
+1973: 29, 1974: 1, 1992: 3, 1993: 11, 1994: 11, 1995: 8
 
 ## LONGEST VERSIONS ON TAPE
 
-- 20:27[April 2, 1973](https://dialadead.com/show/1973-04-02) — Boston Garden, Boston, MA
 - 15:43[December 6, 1973](https://dialadead.com/show/1973-12-06) — Public Hall, Cleveland, OH
 - 14:30[December 19, 1973](https://dialadead.com/show/1973-12-19) — Curtis Hixon Convention Hall, Tampa, FL
 - 13:10[November 14, 1973](https://dialadead.com/show/1973-11-14) — San Diego Sports Arena, San Diego, CA
 - 12:42[May 26, 1973](https://dialadead.com/show/1973-05-26) — Kezar Stadium, San Francisco, CA
+- 12:19[September 21, 1973](https://dialadead.com/show/1973-09-21) — The Spectrum, Philadelphia, PA
 
 ## WHAT CAME NEXT
 
@@ -36,7 +36,7 @@ The songs that most often followed Here Comes Sunshine in the same set, out of 6
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (62)
+## EVERY NIGHT (63)
 
 ### 1973 · 29 nights
 
@@ -60,7 +60,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 7, 1973](https://dialadead.com/show/1973-09-07) — Nassau Coliseum, Uniondale, NY
 - [September 21, 1973](https://dialadead.com/show/1973-09-21) — The Spectrum, Philadelphia, PA
 - [September 26, 1973](https://dialadead.com/show/1973-09-26) — War Memorial, Buffalo, NY
-- [October 21, 1973](https://dialadead.com/show/1973-10-21) — Omaha Civic Auditorium, Omaha, Nb
+- [October 21, 1973](https://dialadead.com/show/1973-10-21) — Omaha Civic Auditorium, Omaha, NE
 - [October 25, 1973](https://dialadead.com/show/1973-10-25) — Dane County Coliseum, Madison, WI
 - [October 30, 1973](https://dialadead.com/show/1973-10-30) — Kiel Auditorium, St. Louis, MO
 - [November 14, 1973](https://dialadead.com/show/1973-11-14) — San Diego Sports Arena, San Diego, CA
@@ -94,16 +94,17 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 30, 1993](https://dialadead.com/show/1993-09-30) — Boston Garden, Boston, MA
 - [December 17, 1993](https://dialadead.com/show/1993-12-17) — Oakland Coliseum Arena, Oakland, CA
 
-### 1994 · 10 nights
+### 1994 · 11 nights
 
 - [March 18, 1994](https://dialadead.com/show/1994-03-18) — Rosemont Horizon Arena, Rosemont, IL
 - [March 30, 1994](https://dialadead.com/show/1994-03-30) — The Omni, Atlanta, GA
+- [April 6, 1994](https://dialadead.com/show/1994-04-06) — Miami Arena, Miami, FL
 - [June 10, 1994](https://dialadead.com/show/1994-06-10) — Cal Expo, Sacramento, CA
 - [July 3, 1994](https://dialadead.com/show/1994-07-03) — Shoreline Amphitheatre, Mountain View, CA
 - [July 20, 1994](https://dialadead.com/show/1994-07-20) — Deer Creek Music Center, Noblesville, IN
 - [July 27, 1994](https://dialadead.com/show/1994-07-27) — Riverport Amphitheatre, Maryland Heights, MO
 - [October 9, 1994](https://dialadead.com/show/1994-10-09) — USAir Arena, Landover, MD
-- [October 15, 1994](https://dialadead.com/show/1994-10-15) — Madison Square Garden, New York City, NY
+- [October 15, 1994](https://dialadead.com/show/1994-10-15) — Madison Square Garden, New York, NY
 - [December 1, 1994](https://dialadead.com/show/1994-12-01) — McNichols Sports Arena, Denver, CO
 - [December 11, 1994](https://dialadead.com/show/1994-12-11) — Oakland-Alameda County Coliseum, Oakland, CA
 

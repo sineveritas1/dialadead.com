@@ -6,10 +6,10 @@
 
 ## HEAR THE NIGHTS IT NAMES
 
-- [April 7, 1972](https://dialadead.com/show/1972-04-07) — Wembley Empire Pool, London, EN
+- [April 7, 1972](https://dialadead.com/show/1972-04-07) — Wembley Empire Pool, London, England
 - [April 14, 1972](https://dialadead.com/show/1972-04-14) — Tivoli Theater, Copenhagen, Denmark
-- [April 17, 1972](https://dialadead.com/show/1972-04-17) — Tivolis Koncertsal, København (Copenhagen), Dänemark (Denmark)
-- [April 26, 1972](https://dialadead.com/show/1972-04-26) — Jahrhunderthalle, Frankfurt, West Germany
+- [April 17, 1972](https://dialadead.com/show/1972-04-17) — Tivolis Koncertsal, Copenhagen, Denmark
+- [April 26, 1972](https://dialadead.com/show/1972-04-26) — Jahrhunderthalle, Frankfurt, Germany
 - [May 3, 1972](https://dialadead.com/show/1972-05-03) — Olympia Theater, Paris, France
 - [May 4, 1972](https://dialadead.com/show/1972-05-04) — L'Olympia, Paris, France
 - [May 7, 1972](https://dialadead.com/show/1972-05-07) — Bickershaw Festival, Wigan, England

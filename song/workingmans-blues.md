@@ -2,9 +2,9 @@
 
 # Workingman's Blues
 
-The Grateful Dead played Workingman's Blues on 7 nights that survive on tape, from May 2, 1970 to December 1, 1973. The longest gap between tapes is 3.1 years, from November 6, 1970 to December 1, 1973.
+The Grateful Dead played Workingman's Blues on 8 nights that survive on tape, from May 2, 1970 to December 1, 1973. The longest gap between tapes is 3.1 years, from November 6, 1970 to December 1, 1973.
 
-**7** nights on tape
+**8** nights on tape
 
 **[May 2, 1970](https://dialadead.com/show/1970-05-02)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Workingman's Blues on 7 nights that survive on tape, fr
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1970: 6, 1973: 1
+1970: 7, 1973: 1
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -22,16 +22,17 @@ The Grateful Dead played Workingman's Blues on 7 nights that survive on tape, fr
 - 5:16[November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theater, Port Chester, NY
 - 5:06[May 7, 1970](https://dialadead.com/show/1970-05-07) — Dupont Gymnasium M.I.T., Cambridge, MA
 - 4:45[June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theater, Port Chester, NY
-- 4:04[October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, S.U.N.Y., Stony Brook, NY
+- 4:05[September 18, 1970](https://dialadead.com/show/1970-09-18) — Fillmore East, New York, NY
 
-## EVERY NIGHT (7)
+## EVERY NIGHT (8)
 
-### 1970 · 6 nights
+### 1970 · 7 nights
 
 - [May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
 - [May 3, 1970](https://dialadead.com/show/1970-05-03) — Field House, Wesleyan University, Middletown, CT
 - [May 7, 1970](https://dialadead.com/show/1970-05-07) — Dupont Gymnasium M.I.T., Cambridge, MA
 - [June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theater, Port Chester, NY
+- [September 18, 1970](https://dialadead.com/show/1970-09-18) — Fillmore East, New York, NY
 - [October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, S.U.N.Y., Stony Brook, NY
 - [November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theater, Port Chester, NY
 

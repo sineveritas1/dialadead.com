@@ -8,7 +8,7 @@ McKernan grew up heavily influenced by African-American music, particularly the 
 
 Unlike the other members of the Grateful Dead, McKernan avoided psychedelic drugs, preferring to drink alcohol (namely whiskey and flavored fortified wine). By 1971, his health had been affected by alcoholism and liver damage and doctors advised him to stop touring. Following a hiatus, McKernan resumed touring with the group in December 1971, but was forced to retire from touring altogether six months later. He was found dead of a gastrointestinal hemorrhage on March 8, 1973, aged 27, and is buried at Alta Mesa Memorial Park in Palo Alto.
 
-**408** nights on tape while in the band
+**410** nights on tape while in the band
 
 **[Nov 1, 1965](https://dialadead.com/show/1965-11-01)** first of them
 

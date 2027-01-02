@@ -2,9 +2,9 @@
 
 # New Speedway Boogie
 
-The Grateful Dead played New Speedway Boogie on 47 nights that survive on tape, from December 20, 1969 to July 2, 1995. The most on tape from one year is 15, in 1970. The longest gap between tapes is 20.4 years, from September 20, 1970 to February 19, 1991.
+The Grateful Dead played New Speedway Boogie on 48 nights that survive on tape, from December 20, 1969 to July 2, 1995. The most on tape from one year is 15, in 1970. The longest gap between tapes is 20.4 years, from September 20, 1970 to February 19, 1991.
 
-**47** nights on tape
+**48** nights on tape
 
 **[Dec 20, 1969](https://dialadead.com/show/1969-12-20)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played New Speedway Boogie on 47 nights that survive on tape, 
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1969: 3, 1970: 15, 1991: 10, 1992: 6, 1993: 1, 1994: 7, 1995: 5
+1969: 3, 1970: 15, 1991: 10, 1992: 6, 1993: 1, 1994: 7, 1995: 6
 
 ## THE STORY
 
@@ -54,7 +54,7 @@ The songs that most often followed New Speedway Boogie in the same set, out of 5
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (47)
+## EVERY NIGHT (48)
 
 ### 1969 · 3 nights
 
@@ -74,7 +74,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 5, 1970](https://dialadead.com/show/1970-06-05) — Fillmore West, San Francisco, CA
 - [June 7, 1970](https://dialadead.com/show/1970-06-07) — Fillmore West, San Francisco, CA
 - [June 13, 1970](https://dialadead.com/show/1970-06-13) — Red Vest, Oahu, HI
-- [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York City, NY
+- [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York, NY
 - [July 14, 1970](https://dialadead.com/show/1970-07-14) — Euphoria Ballroom, San Rafael, CA
 - [August 18, 1970](https://dialadead.com/show/1970-08-18) — Fillmore West, San Francisco, CA
 - [August 19, 1970](https://dialadead.com/show/1970-08-19) — Fillmore West, San Francisco, CA
@@ -113,12 +113,13 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 13, 1994](https://dialadead.com/show/1994-07-13) — Franklin County Airport, Highgate, VT
 - [July 31, 1994](https://dialadead.com/show/1994-07-31) — The Palace, Auburn Hills, MI
 - [October 6, 1994](https://dialadead.com/show/1994-10-06) — The Spectrum, Philadelphia, PA
-- [October 15, 1994](https://dialadead.com/show/1994-10-15) — Madison Square Garden, New York City, NY
+- [October 15, 1994](https://dialadead.com/show/1994-10-15) — Madison Square Garden, New York, NY
 - [December 19, 1994](https://dialadead.com/show/1994-12-19) — Sports Arena, Los Angeles, CA
 
-### 1995 · 5 nights
+### 1995 · 6 nights
 
 - [February 19, 1995](https://dialadead.com/show/1995-02-19) — Delta Center, Salt Lake City, UT
+- [February 25, 1995](https://dialadead.com/show/1995-02-25) — Oakland-Alameda County Coliseum, Oakland, CA
 - [March 17, 1995](https://dialadead.com/show/1995-03-17) — The Spectrum, Philadelphia, PA
 - [June 2, 1995](https://dialadead.com/show/1995-06-02) — Shoreline Amphitheatre, Mountain View, CA
 - [June 24, 1995](https://dialadead.com/show/1995-06-24) — Robert F. Kennedy Stadium, Washington, DC

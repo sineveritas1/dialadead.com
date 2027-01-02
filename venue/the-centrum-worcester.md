@@ -4,7 +4,7 @@
 
 Worcester, MA
 
-**13** nights on tape
+**12** nights on tape
 
 **[1983](https://dialadead.com/show/1983-10-20)** first on tape
 
@@ -23,40 +23,25 @@ The [Grateful Dead](https://dialadead.com/connections/grateful-dead) played the 
 ## PLAYED HERE MOST
 
 - [Big Railroad Blues](https://dialadead.com/song/big-railroad-blues) 5
-- [Black Peter](https://dialadead.com/song/black-peter) 5
 - [Around and Around](https://dialadead.com/song/around-and-around) 5
-- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 5
 - [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 4
-- [The Other One](https://dialadead.com/song/the-other-one) 4
+- [Black Peter](https://dialadead.com/song/black-peter) 4
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 4
 - [Wharf Rat](https://dialadead.com/song/wharf-rat) 4
 - [Tennessee Jed](https://dialadead.com/song/tennessee-jed) 4
+- [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 4
 
-## EVERY NIGHT (13)
-
-### 1983 · 2 nights
+## EVERY NIGHT (12)
 
 - [October 20, 1983](https://dialadead.com/show/1983-10-20)
 - [October 21, 1983](https://dialadead.com/show/1983-10-21)
-
-### 1984 · 3 nights
-
-- [April 8, 1984](https://dialadead.com/show/1984-04-08)
 - [October 8, 1984](https://dialadead.com/show/1984-10-08)
 - [October 9, 1984](https://dialadead.com/show/1984-10-09)
-
-### 1985 · 2 nights
-
 - [November 4, 1985](https://dialadead.com/show/1985-11-04)
 - [November 5, 1985](https://dialadead.com/show/1985-11-05)
-
-### 1987 · 3 nights
-
 - [April 2, 1987](https://dialadead.com/show/1987-04-02)
 - [April 3, 1987](https://dialadead.com/show/1987-04-03)
 - [April 4, 1987](https://dialadead.com/show/1987-04-04)
-
-### 1988 · 3 nights
-
 - [April 7, 1988](https://dialadead.com/show/1988-04-07)
 - [April 8, 1988](https://dialadead.com/show/1988-04-08)
 - [April 9, 1988](https://dialadead.com/show/1988-04-09)

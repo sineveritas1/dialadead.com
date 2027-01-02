@@ -2,9 +2,9 @@
 
 # Beer Barrel Polka
 
-The Grateful Dead played Beer Barrel Polka on 11 nights that survive on tape, from February 9, 1973 to June 14, 1994. The most on tape from one year is 4, in 1973. The longest gap between tapes is 10.3 years, from May 1, 1977 to August 16, 1987.
+The Grateful Dead played Beer Barrel Polka on 12 nights that survive on tape, from February 9, 1973 to June 14, 1994. The most on tape from one year is 4, in 1973. The longest gap between tapes is 10.3 years, from May 1, 1977 to August 16, 1987.
 
-**11** nights on tape
+**12** nights on tape
 
 **[Feb 9, 1973](https://dialadead.com/show/1973-02-09)** first on tape
 
@@ -14,17 +14,17 @@ The Grateful Dead played Beer Barrel Polka on 11 nights that survive on tape, fr
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1973: 4, 1974: 2, 1976: 1, 1977: 1, 1987: 1, 1988: 1, 1994: 1
+1973: 4, 1974: 2, 1976: 1, 1977: 1, 1987: 1, 1988: 1, 1989: 1, 1994: 1
 
 ## LONGEST VERSIONS ON TAPE
 
+- 2:37[May 1, 1977](https://dialadead.com/show/1977-05-01) — The Palladium, New York, NY
 - 2:06[August 16, 1987](https://dialadead.com/show/1987-08-16) — Town Park, Telluride, CO
 - 2:02[June 14, 1994](https://dialadead.com/show/1994-06-14) — Memorial Stadium, Seattle, WA
 - 1:53[February 17, 1973](https://dialadead.com/show/1973-02-17) — St. Paul Auditorium, St. Paul, MN
 - 1:51[June 22, 1976](https://dialadead.com/show/1976-06-22) — The Tower Theatre, Upper Darby, PA
-- 1:43[May 1, 1977](https://dialadead.com/show/1977-05-01) — The Palladium, New York, NY
 
-## EVERY NIGHT (11)
+## EVERY NIGHT (12)
 
 ### 1973 · 4 nights
 
@@ -53,6 +53,10 @@ The Grateful Dead played Beer Barrel Polka on 11 nights that survive on tape, fr
 ### 1988 · 1 night
 
 - [September 16, 1988](https://dialadead.com/show/1988-09-16) — Madison Square Garden, New York, NY
+
+### 1989 · 1 night
+
+- [February 6, 1989](https://dialadead.com/show/1989-02-06) — Henry J Kaiser Convention Center, Oakland, CA
 
 ### 1994 · 1 night
 

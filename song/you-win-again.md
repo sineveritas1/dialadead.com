@@ -2,9 +2,9 @@
 
 # You Win Again
 
-The Grateful Dead played You Win Again on 22 nights that survive on tape, from November 14, 1971 to September 26, 1972. The most on tape from one year is 12, in 1972.
+The Grateful Dead played You Win Again on 24 nights that survive on tape, from November 14, 1971 to September 26, 1972. The most on tape from one year is 14, in 1972.
 
-**22** nights on tape
+**24** nights on tape
 
 **[Nov 14, 1971](https://dialadead.com/show/1971-11-14)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played You Win Again on 22 nights that survive on tape, from N
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1971: 10, 1972: 12
+1971: 10, 1972: 14
 
 ## THE STORY
 
@@ -33,7 +33,7 @@ Story from [“You Win Again (Hank Williams song)” on Wikipedia](https://en.wi
 - 5:52[March 28, 1972](https://dialadead.com/show/1972-03-28) — Academy of Music, New York, NY
 - 5:39[March 23, 1972](https://dialadead.com/show/1972-03-23) — Academy of Music, New York, NY
 - 5:28[March 26, 1972](https://dialadead.com/show/1972-03-26) — Academy of Music, New York, NY
-- 5:17[July 26, 1972](https://dialadead.com/show/1972-07-26) — Paramount Theatre, Portland, Oregon
+- 5:17[July 26, 1972](https://dialadead.com/show/1972-07-26) — Paramount Theatre, Portland, OR
 - 4:58[April 14, 1972](https://dialadead.com/show/1972-04-14) — Tivoli Theater, Copenhagen, Denmark
 
 ## WHAT CAME NEXT
@@ -46,7 +46,7 @@ The songs that most often followed You Win Again in the same set, out of 25 time
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (22)
+## EVERY NIGHT (24)
 
 ### 1971 · 10 nights
 
@@ -54,14 +54,14 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [November 15, 1971](https://dialadead.com/show/1971-11-15) — Austin Municipal Auditorium, Austin, TX
 - [November 17, 1971](https://dialadead.com/show/1971-11-17) — Albuquerque Civic Auditorium, Albuquerque, NM
 - [November 20, 1971](https://dialadead.com/show/1971-11-20) — Pauley Pavilion - University of California, Los Angeles, CA
-- [December 4, 1971](https://dialadead.com/show/1971-12-04) — Felt Forum, Madison Square Garden, New York City, NY
+- [December 4, 1971](https://dialadead.com/show/1971-12-04) — Felt Forum, Madison Square Garden, New York, NY
 - [December 5, 1971](https://dialadead.com/show/1971-12-05) — Felt Forum, Madison Square Garden, New York, NY
 - [December 7, 1971](https://dialadead.com/show/1971-12-07) — Felt Forum, Madison Square Garden, New York, NY
 - [December 14, 1971](https://dialadead.com/show/1971-12-14) — Hill Auditorium, Ann Arbor, MI
 - [December 15, 1971](https://dialadead.com/show/1971-12-15) — Hill Auditorium, Ann Arbor, MI
 - [December 31, 1971](https://dialadead.com/show/1971-12-31) — Winterland Arena, San Francisco, CA
 
-### 1972 · 12 nights
+### 1972 · 14 nights
 
 - [January 2, 1972](https://dialadead.com/show/1972-01-02) — Winterland Arena, San Francisco, CA
 - [March 5, 1972](https://dialadead.com/show/1972-03-05) — Winterland Arena, San Francisco, CA
@@ -70,10 +70,12 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 26, 1972](https://dialadead.com/show/1972-03-26) — Academy of Music, New York, NY
 - [March 28, 1972](https://dialadead.com/show/1972-03-28) — Academy of Music, New York, NY
 - [April 14, 1972](https://dialadead.com/show/1972-04-14) — Tivoli Theater, Copenhagen, Denmark
-- [April 26, 1972](https://dialadead.com/show/1972-04-26) — Jahrhunderthalle, Frankfurt, West Germany
+- [April 26, 1972](https://dialadead.com/show/1972-04-26) — Jahrhunderthalle, Frankfurt, Germany
 - [May 4, 1972](https://dialadead.com/show/1972-05-04) — L'Olympia, Paris, France
-- [May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, West Germany
-- [July 26, 1972](https://dialadead.com/show/1972-07-26) — Paramount Theatre, Portland, Oregon
+- [May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, Germany
+- [May 24, 1972](https://dialadead.com/show/1972-05-24) — Strand Lyceum, London, England
+- [July 26, 1972](https://dialadead.com/show/1972-07-26) — Paramount Theatre, Portland, OR
+- [September 16, 1972](https://dialadead.com/show/1972-09-16) — Boston Music Hall, Boston, MA
 - [September 26, 1972](https://dialadead.com/show/1972-09-26) — Stanley Theatre, Jersey City, NJ
 
 ## CONNECTED

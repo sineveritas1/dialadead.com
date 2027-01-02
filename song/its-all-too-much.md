@@ -35,7 +35,7 @@ Story from [“It's All Too Much” on Wikipedia](https://en.wikipedia.org/wiki/
 - 7:09[July 8, 1995](https://dialadead.com/show/1995-07-08) — Soldier Field, Chicago, IL
 - 6:47[March 18, 1995](https://dialadead.com/show/1995-03-18) — The Spectrum, Philadelphia, PA
 - 6:08[March 26, 1995](https://dialadead.com/show/1995-03-26) — The Omni, Atlanta, GA
-- 5:49[June 21, 1995](https://dialadead.com/show/1995-06-21) — Knickerbocker Arena, Albany, NY
+- 6:01[June 21, 1995](https://dialadead.com/show/1995-06-21) — Knickerbocker Arena, Albany, NY
 
 ## EVERY NIGHT (5)
 

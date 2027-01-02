@@ -6,14 +6,14 @@ Gratest Hits is a compilation album by the rock band the [Grateful Dead](https:/
 
 ## HEAR ITS SONGS LIVE
 
-- [Casey Jones](https://dialadead.com/song/casey-jones) 285
-- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 285
-- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 569
-- [Box of Rain](https://dialadead.com/song/box-of-rain) 152
-- [Scarlet Begonias](https://dialadead.com/song/scarlet-begonias) 303
-- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 371
-- [Fire on the Mountain](https://dialadead.com/song/fire-on-the-mountain) 248
-- [Touch of Grey](https://dialadead.com/song/touch-of-grey) 206
+- [Casey Jones](https://dialadead.com/song/casey-jones) 300
+- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 298
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 583
+- [Box of Rain](https://dialadead.com/song/box-of-rain) 156
+- [Scarlet Begonias](https://dialadead.com/song/scarlet-begonias) 314
+- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 385
+- [Fire on the Mountain](https://dialadead.com/song/fire-on-the-mountain) 257
+- [Touch of Grey](https://dialadead.com/song/touch-of-grey) 208
 
 ## THE FULL STORY
 

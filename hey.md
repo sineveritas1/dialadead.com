@@ -84,11 +84,11 @@ Robert Hunter said it is a song about compassion: being able to see things from 
 
 ### Compare it
 
-359 nights of the same song, and no two alike. [See them all](https://dialadead.com/shape/eyes-of-the-world), or take [the whole set as one file](https://dialadead.com/shape/eyes-of-the-world.json).
+369 nights of the same song, and no two alike. [See them all](https://dialadead.com/shape/eyes-of-the-world), or take [the whole set as one file](https://dialadead.com/shape/eyes-of-the-world.json).
 
 ### Turn it around
 
-[The song remembers](https://dialadead.com/remembers): here the song is the listener, and it meets the band 359 times.
+[The song remembers](https://dialadead.com/remembers): here the song is the listener, and it meets the band 369 times.
 
 ### Pass it on
 

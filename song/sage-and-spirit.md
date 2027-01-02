@@ -16,6 +16,11 @@ The Grateful Dead played Sage And Spirit on 2 nights that survive on tape, from 
 
 1975: 1, 1980: 1
 
+## LONGEST VERSIONS ON TAPE
+
+- 3:21[August 13, 1975](https://dialadead.com/show/1975-08-13) — Great American Music Hall, San Francisco, CA
+- 3:04[October 31, 1980](https://dialadead.com/show/1980-10-31) — Radio City Music Hall, New York, NY
+
 ## EVERY NIGHT (2)
 
 ### 1975 · 1 night
@@ -24,7 +29,7 @@ The Grateful Dead played Sage And Spirit on 2 nights that survive on tape, from 
 
 ### 1980 · 1 night
 
-- [October 31, 1980](https://dialadead.com/show/1980-10-31) — Radio City Music Hall, New York City, NY
+- [October 31, 1980](https://dialadead.com/show/1980-10-31) — Radio City Music Hall, New York, NY
 
 ## ASK YOUR AI
 

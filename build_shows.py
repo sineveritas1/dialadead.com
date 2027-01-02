@@ -407,6 +407,9 @@ def main():
         log('\n--dry-run: shows.json not written.')
         return
 
+    import show_fixes                    # wrong dates, blank rooms, city spellings, fuller tapes
+    shows = show_fixes.apply(shows)
+
     with open(SHOWS_FILE, 'w') as fh:
         json.dump(shows, fh, indent=2, ensure_ascii=False)
         fh.write('\n')

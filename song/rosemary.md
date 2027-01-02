@@ -16,11 +16,6 @@ The Grateful Dead played Rosemary on 2 nights that survive on tape, from Decembe
 
 1968: 1, 1969: 1
 
-## LONGEST VERSIONS ON TAPE
-
-- 4:47[December 7, 1968](https://dialadead.com/show/1968-12-07) — Bellarmine College, Louisville, KY
-- 2:04[June 20, 1969](https://dialadead.com/show/1969-06-20) — Pacific Recording Studios, San Mateo, CA
-
 ## EVERY NIGHT (2)
 
 ### 1968 · 1 night

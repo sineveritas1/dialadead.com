@@ -2,19 +2,19 @@
 
 # Dark Hollow
 
-The Grateful Dead played Dark Hollow on 31 nights that survive on tape, from February 14, 1970 to September 27, 1989. The most on tape from one year is 14, in 1980. The longest gap between tapes is 8.4 years, from April 25, 1981 to September 27, 1989.
+The Grateful Dead played Dark Hollow on 34 nights that survive on tape, from February 14, 1970 to April 25, 1981. The most on tape from one year is 17, in 1980. The longest gap between tapes is 7.6 years, from April 29, 1971 to November 17, 1978.
 
-**31** nights on tape
+**34** nights on tape
 
 **[Feb 14, 1970](https://dialadead.com/show/1970-02-14)** first on tape
 
-**[Sep 27, 1989](https://dialadead.com/show/1989-09-27)** last on tape
+**[Apr 25, 1981](https://dialadead.com/show/1981-04-25)** last on tape
 
 [▶ PLAY EVERY VERSION](https://dialadead.com/?song=Dark+Hollow)
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1970: 10, 1971: 2, 1978: 1, 1980: 14, 1981: 3, 1989: 1
+1970: 11, 1971: 2, 1978: 1, 1980: 17, 1981: 3
 
 ## THE STORY
 
@@ -33,10 +33,10 @@ Story from [“Dark Hollow (song)” on Wikipedia](https://en.wikipedia.org/wiki
 ## LONGEST VERSIONS ON TAPE
 
 - 6:03[October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
-- 5:47[April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York City, NY
+- 5:47[April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York, NY
 - 5:39[September 25, 1980](https://dialadead.com/show/1980-09-25) — Warfield Theater, San Francisco, CA
-- 4:55[April 25, 1981](https://dialadead.com/show/1981-04-25) — The Stone, San Francisco, CA
-- 4:42[October 26, 1980](https://dialadead.com/show/1980-10-26) — Radio City Music Hall, New York, NY
+- 5:17[October 7, 1980](https://dialadead.com/show/1980-10-07) — Warfield Theater, San Francisco, CA
+- 5:12[October 14, 1980](https://dialadead.com/show/1980-10-14) — Warfield Theater, San Francisco, CA
 
 ## WHAT CAME NEXT
 
@@ -47,42 +47,46 @@ The songs that most often followed Dark Hollow in the same set, out of 28 times 
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (31)
+## EVERY NIGHT (34)
 
-### 1970 · 10 nights
+### 1970 · 11 nights
 
-- [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York , NY
-- [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York City, NY
-- [July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York City, NY
+- [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York, NY
+- [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York, NY
+- [July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York, NY
 - [July 14, 1970](https://dialadead.com/show/1970-07-14) — Euphoria Ballroom, San Rafael, CA
 - [August 5, 1970](https://dialadead.com/show/1970-08-05) — Golden Hall Community Concourse, San Diego, CA
 - [August 18, 1970](https://dialadead.com/show/1970-08-18) — Fillmore West, San Francisco, CA
 - [August 19, 1970](https://dialadead.com/show/1970-08-19) — Fillmore West, San Francisco, CA
 - [September 20, 1970](https://dialadead.com/show/1970-09-20) — Fillmore East, New York, NY
+- [October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, S.U.N.Y., Stony Brook, NY
 - [November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theater, Port Chester, NY
 - [November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theater, Port Chester, NY
 
 ### 1971 · 2 nights
 
 - [February 19, 1971](https://dialadead.com/show/1971-02-19) — Capitol Theatre, Port Chester, NY
-- [April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York City, NY
+- [April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York, NY
 
 ### 1978 · 1 night
 
 - [November 17, 1978](https://dialadead.com/show/1978-11-17) — Rambler Room, Loyola College, Chicago, IL
 
-### 1980 · 14 nights
+### 1980 · 17 nights
 
 - [September 25, 1980](https://dialadead.com/show/1980-09-25) — Warfield Theater, San Francisco, CA
 - [September 26, 1980](https://dialadead.com/show/1980-09-26) — Warfield Theater, San Francisco, CA
 - [September 27, 1980](https://dialadead.com/show/1980-09-27) — Warfield Theatre, San Francisco, CA
 - [September 29, 1980](https://dialadead.com/show/1980-09-29) — Warfield Theater, San Francisco, CA
 - [September 30, 1980](https://dialadead.com/show/1980-09-30) — Warfield Theater, San Francisco, CA
+- [October 2, 1980](https://dialadead.com/show/1980-10-02) — Warfield Theater, San Francisco, CA
 - [October 3, 1980](https://dialadead.com/show/1980-10-03) — Warfield Theatre, San Francisco, CA
 - [October 4, 1980](https://dialadead.com/show/1980-10-04) — Warfield Theater, San Francisco, CA
+- [October 7, 1980](https://dialadead.com/show/1980-10-07) — Warfield Theater, San Francisco, CA
 - [October 9, 1980](https://dialadead.com/show/1980-10-09) — Warfield Theater, San Francisco, CA
 - [October 10, 1980](https://dialadead.com/show/1980-10-10) — Warfield Theater, San Francisco, CA
 - [October 11, 1980](https://dialadead.com/show/1980-10-11) — Warfield Theater, San Francisco, CA
+- [October 14, 1980](https://dialadead.com/show/1980-10-14) — Warfield Theater, San Francisco, CA
 - [October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
 - [October 23, 1980](https://dialadead.com/show/1980-10-23) — Radio City Music Hall, New York, NY
 - [October 26, 1980](https://dialadead.com/show/1980-10-26) — Radio City Music Hall, New York, NY
@@ -93,10 +97,6 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [February 17, 1981](https://dialadead.com/show/1981-02-17) — Club Front, San Rafael, CA
 - [March 4, 1981](https://dialadead.com/show/1981-03-04) — Club Front, San Rafael, CA
 - [April 25, 1981](https://dialadead.com/show/1981-04-25) — The Stone, San Francisco, CA
-
-### 1989 · 1 night
-
-- [September 27, 1989](https://dialadead.com/show/1989-09-27) — Warfield Theater, San Francisco, CA
 
 ## CONNECTED
 

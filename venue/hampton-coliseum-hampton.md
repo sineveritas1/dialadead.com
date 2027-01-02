@@ -4,7 +4,7 @@
 
 Hampton, VA
 
-**22** nights on tape
+**21** nights on tape
 
 **[1979](https://dialadead.com/show/1979-05-04)** first on tape
 
@@ -32,16 +32,16 @@ Other performers include: The Who, Bon Jovi, Led Zeppelin, Van Halen, Iron Maide
 
 ## PLAYED HERE MOST
 
-- [Truckin'](https://dialadead.com/song/truckin) 9
-- [Feel Like a Stranger](https://dialadead.com/song/feel-like-a-stranger) 9
+- [Truckin'](https://dialadead.com/song/truckin) 8
 - [The Wheel](https://dialadead.com/song/the-wheel) 8
+- [Feel Like a Stranger](https://dialadead.com/song/feel-like-a-stranger) 8
 - [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 7
-- [Franklin's Tower](https://dialadead.com/song/franklins-tower) 7
-- [Throwing Stones](https://dialadead.com/song/throwing-stones) 7
 - [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 6
 - [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 6
+- [Mexicali Blues](https://dialadead.com/song/mexicali-blues) 6
+- [U.S. Blues](https://dialadead.com/song/us-blues) 6
 
-## EVERY NIGHT (22)
+## EVERY NIGHT (21)
 
 ### 1979 · 1 night
 
@@ -75,12 +75,11 @@ Other performers include: The Who, Bon Jovi, Led Zeppelin, Van Halen, Iron Maide
 - [March 20, 1986](https://dialadead.com/show/1986-03-20)
 - [March 21, 1986](https://dialadead.com/show/1986-03-21)
 
-### 1987 · 4 nights
+### 1987 · 3 nights
 
 - [March 22, 1987](https://dialadead.com/show/1987-03-22)
 - [March 23, 1987](https://dialadead.com/show/1987-03-23)
 - [March 24, 1987](https://dialadead.com/show/1987-03-24)
-- [March 28, 1987](https://dialadead.com/show/1987-03-28)
 
 ### 1988 · 3 nights
 

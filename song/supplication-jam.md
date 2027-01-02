@@ -2,29 +2,29 @@
 
 # Supplication Jam
 
-The Grateful Dead played Supplication Jam on 8 nights that survive on tape, from September 4, 1980 to August 14, 1991. The longest gap between tapes is 5.3 years, from April 13, 1986 to August 14, 1991.
+The Grateful Dead played Supplication Jam on 9 nights that survive on tape, from September 4, 1980 to June 21, 1995. The longest gap between tapes is 5.3 years, from April 13, 1986 to August 14, 1991.
 
-**8** nights on tape
+**9** nights on tape
 
 **[Sep 4, 1980](https://dialadead.com/show/1980-09-04)** first on tape
 
-**[Aug 14, 1991](https://dialadead.com/show/1991-08-14)** last on tape
+**[Jun 21, 1995](https://dialadead.com/show/1995-06-21)** last on tape
 
 [▶ PLAY EVERY VERSION](https://dialadead.com/?song=Supplication+Jam)
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1980: 1, 1985: 2, 1986: 4, 1991: 1
+1980: 1, 1985: 2, 1986: 4, 1991: 1, 1995: 1
 
 ## LONGEST VERSIONS ON TAPE
 
+- 10:54[June 21, 1995](https://dialadead.com/show/1995-06-21) — Knickerbocker Arena, Albany, NY
 - 5:20[March 29, 1985](https://dialadead.com/show/1985-03-29) — Nassau Coliseum, Uniondale, NY
 - 5:16[March 21, 1986](https://dialadead.com/show/1986-03-21) — Hampton Coliseum, Hampton, VA
 - 4:49[September 4, 1980](https://dialadead.com/show/1980-09-04) — Providence Civic Center, Providence, RI
 - 4:42[April 13, 1986](https://dialadead.com/show/1986-04-13) — Irvine Meadows Amphitheatre, Laguna Hills, CA
-- 4:38[June 27, 1985](https://dialadead.com/show/1985-06-27) — Saratoga Performing Arts Center, Saratoga Springs, NY
 
-## EVERY NIGHT (8)
+## EVERY NIGHT (9)
 
 ### 1980 · 1 night
 
@@ -45,6 +45,10 @@ The Grateful Dead played Supplication Jam on 8 nights that survive on tape, from
 ### 1991 · 1 night
 
 - [August 14, 1991](https://dialadead.com/show/1991-08-14) — Cal Expo, Sacramento, CA
+
+### 1995 · 1 night
+
+- [June 21, 1995](https://dialadead.com/show/1995-06-21) — Knickerbocker Arena, Albany, NY
 
 ## ASK YOUR AI
 

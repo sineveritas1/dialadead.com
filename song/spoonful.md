@@ -93,7 +93,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1991 · 4 nights
 
 - [March 25, 1991](https://dialadead.com/show/1991-03-25) — Knickerbocker Arena, Albany, NY
-- [September 14, 1991](https://dialadead.com/show/1991-09-14) — Madison Square Garden, NYC, NY
+- [September 14, 1991](https://dialadead.com/show/1991-09-14) — Madison Square Garden, New York, NY
 - [September 22, 1991](https://dialadead.com/show/1991-09-22) — Boston Garden, Boston, MA
 - [October 31, 1991](https://dialadead.com/show/1991-10-31) — Oakland-Alameda County Coliseum, Oakland, CA
 

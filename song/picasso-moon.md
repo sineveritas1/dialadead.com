@@ -2,9 +2,9 @@
 
 # Picasso Moon
 
-The Grateful Dead played Picasso Moon on 74 nights that survive on tape, from April 28, 1989 to June 25, 1995. The most on tape from one year is 16, in 1991.
+The Grateful Dead played Picasso Moon on 76 nights that survive on tape, from April 28, 1989 to June 25, 1995. The most on tape from one year is 16, in 1990.
 
-**74** nights on tape
+**76** nights on tape
 
 **[Apr 28, 1989](https://dialadead.com/show/1989-04-28)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Picasso Moon on 74 nights that survive on tape, from Ap
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1989: 6, 1990: 15, 1991: 16, 1992: 11, 1993: 12, 1994: 11, 1995: 3
+1989: 6, 1990: 16, 1991: 16, 1992: 11, 1993: 12, 1994: 12, 1995: 3
 
 ## THE STORY
 
@@ -61,7 +61,7 @@ The songs that most often followed Picasso Moon in the same set, out of 62 times
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (74)
+## EVERY NIGHT (76)
 
 ### 1989 · 6 nights
 
@@ -72,7 +72,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 20, 1989](https://dialadead.com/show/1989-10-20) — The Spectrum, Philadelphia, PA
 - [October 25, 1989](https://dialadead.com/show/1989-10-25) — Miami Arena, Miami, FL
 
-### 1990 · 15 nights
+### 1990 · 16 nights
 
 - [March 19, 1990](https://dialadead.com/show/1990-03-19) — Hartford Civic Center, Hartford, CT
 - [March 26, 1990](https://dialadead.com/show/1990-03-26) — Knickerbocker Arena, Albany, NY
@@ -82,11 +82,12 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 17, 1990](https://dialadead.com/show/1990-06-17) — Shoreline Amphitheatre, Mountain View, CA
 - [June 24, 1990](https://dialadead.com/show/1990-06-24) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [July 6, 1990](https://dialadead.com/show/1990-07-06) — Cardinal Stadium, Louisville, KY
-- [July 19, 1990](https://dialadead.com/show/1990-07-19) — Deer Creek Music Center, Noblesville, Indiana
+- [July 19, 1990](https://dialadead.com/show/1990-07-19) — Deer Creek Music Center, Noblesville, IN
 - [July 23, 1990](https://dialadead.com/show/1990-07-23) — World Music Theater, Tinley Park, IL
 - [September 7, 1990](https://dialadead.com/show/1990-09-07) — Richfield Coliseum, Richfield, OH
 - [September 18, 1990](https://dialadead.com/show/1990-09-18) — Madison Square Garden, New York, NY
-- [October 17, 1990](https://dialadead.com/show/1990-10-17) — Gruga Halle, Essen, GE
+- [October 17, 1990](https://dialadead.com/show/1990-10-17) — Gruga Halle, Essen, Germany
+- [October 30, 1990](https://dialadead.com/show/1990-10-30) — Wembley Arena, London, England
 - [December 8, 1990](https://dialadead.com/show/1990-12-08) — Compton Terrace Amphitheatre, Tempe, AZ
 - [December 14, 1990](https://dialadead.com/show/1990-12-14) — McNichols Sports Arena, Denver, CO
 
@@ -105,7 +106,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 28, 1991](https://dialadead.com/show/1991-06-28) — Mile High Stadium, Denver, CO
 - [August 13, 1991](https://dialadead.com/show/1991-08-13) — Cal Expo, Sacramento, CA
 - [September 9, 1991](https://dialadead.com/show/1991-09-09) — Madison Square Garden, New York, NY
-- [September 17, 1991](https://dialadead.com/show/1991-09-17) — Madison Square Garden, NYC, NY
+- [September 17, 1991](https://dialadead.com/show/1991-09-17) — Madison Square Garden, New York, NY
 - [September 26, 1991](https://dialadead.com/show/1991-09-26) — Boston Garden, Boston, MA
 - [October 30, 1991](https://dialadead.com/show/1991-10-30) — Oakland-Alameda County Coliseum, Oakland, CA
 
@@ -126,7 +127,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1993 · 12 nights
 
 - [January 26, 1993](https://dialadead.com/show/1993-01-26) — Oakland-Alameda County Coliseum, Oakland, CA
-- [March 17, 1993](https://dialadead.com/show/1993-03-17) — Capital Centre, Landover , MD
+- [March 17, 1993](https://dialadead.com/show/1993-03-17) — Capital Centre, Landover, MD
 - [March 22, 1993](https://dialadead.com/show/1993-03-22) — The Omni, Atlanta, GA
 - [April 2, 1993](https://dialadead.com/show/1993-04-02) — Nassau Coliseum, Uniondale, NY
 - [May 15, 1993](https://dialadead.com/show/1993-05-15) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
@@ -138,7 +139,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 24, 1993](https://dialadead.com/show/1993-09-24) — Boston Garden, Boston, MA
 - [December 8, 1993](https://dialadead.com/show/1993-12-08) — Sports Arena, Los Angeles, CA
 
-### 1994 · 11 nights
+### 1994 · 12 nights
 
 - [March 21, 1994](https://dialadead.com/show/1994-03-21) — Richfield Coliseum, Richfield, OH
 - [March 25, 1994](https://dialadead.com/show/1994-03-25) — Nassau Coliseum, Uniondale, NY
@@ -147,6 +148,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 1, 1994](https://dialadead.com/show/1994-07-01) — Shoreline Amphitheatre, Mountain View, CA
 - [July 16, 1994](https://dialadead.com/show/1994-07-16) — Robert F. Kennedy Stadium, Washington, DC
 - [July 23, 1994](https://dialadead.com/show/1994-07-23) — Soldier Field, Chicago, IL
+- [August 1, 1994](https://dialadead.com/show/1994-08-01) — The Palace, Auburn Hills, MI
 - [August 4, 1994](https://dialadead.com/show/1994-08-04) — Giants Stadium, East Rutherford, NJ
 - [October 2, 1994](https://dialadead.com/show/1994-10-02) — Boston Garden, Boston, MA
 - [October 11, 1994](https://dialadead.com/show/1994-10-11) — USAir Arena, Landover, MD

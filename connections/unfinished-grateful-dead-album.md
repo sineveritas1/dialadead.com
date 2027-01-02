@@ -10,13 +10,13 @@ On November 22, 2019, the Grateful Dead organization released a live album calle
 
 - [So Many Roads](https://dialadead.com/song/so-many-roads) 54
 - [Wave to the Wind](https://dialadead.com/song/wave-to-the-wind) 21
-- [Corrina](https://dialadead.com/song/corrina) 76
-- [Way to Go Home](https://dialadead.com/song/way-to-go-home) 89
+- [Corrina](https://dialadead.com/song/corrina) 77
+- [Way to Go Home](https://dialadead.com/song/way-to-go-home) 91
 - [Eternity](https://dialadead.com/song/eternity) 43
-- [Lazy River Road](https://dialadead.com/song/lazy-river-road) 63
+- [Lazy River Road](https://dialadead.com/song/lazy-river-road) 66
 - [Liberty](https://dialadead.com/song/liberty) 54
 - [Days Between](https://dialadead.com/song/days-between) 41
-- [Easy Answers](https://dialadead.com/song/easy-answers) 41
+- [Easy Answers](https://dialadead.com/song/easy-answers) 44
 - [Samba in the Rain](https://dialadead.com/song/samba-in-the-rain) 37
 - [If the Shoe Fits](https://dialadead.com/song/if-the-shoe-fits) 16
 - [Childhood's End](https://dialadead.com/song/childhoods-end) 11

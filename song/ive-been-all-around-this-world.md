@@ -2,9 +2,9 @@
 
 # I've Been All Around This World
 
-The Grateful Dead played I've Been All Around This World on 21 nights that survive on tape, from December 19, 1969 to October 11, 1981. The most on tape from one year is 12, in 1980. The longest gap between tapes is 10.2 years, from July 11, 1970 to September 25, 1980.
+The Grateful Dead played I've Been All Around This World on 23 nights that survive on tape, from December 19, 1969 to October 11, 1981. The most on tape from one year is 14, in 1980. The longest gap between tapes is 10.2 years, from July 11, 1970 to September 25, 1980.
 
-**21** nights on tape
+**23** nights on tape
 
 **[Dec 19, 1969](https://dialadead.com/show/1969-12-19)** first on tape
 
@@ -14,13 +14,13 @@ The Grateful Dead played I've Been All Around This World on 21 nights that survi
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1969: 2, 1970: 4, 1980: 12, 1981: 3
+1969: 2, 1970: 4, 1980: 14, 1981: 3
 
 ## LONGEST VERSIONS ON TAPE
 
 - 6:26[December 31, 1980](https://dialadead.com/show/1980-12-31) — Oakland Auditorium Arena, Oakland, CA
-- 5:46[September 25, 1980](https://dialadead.com/show/1980-09-25) — Warfield Theater, San Francisco, CA
-- 5:45[October 27, 1980](https://dialadead.com/show/1980-10-27) — Radio City Music Hall, NYC, NY
+- 5:52[September 25, 1980](https://dialadead.com/show/1980-09-25) — Warfield Theater, San Francisco, CA
+- 5:45[October 27, 1980](https://dialadead.com/show/1980-10-27) — Radio City Music Hall, New York, NY
 - 5:28[September 29, 1980](https://dialadead.com/show/1980-09-29) — Warfield Theater, San Francisco, CA
 - 5:21[October 18, 1980](https://dialadead.com/show/1980-10-18) — Saenger Performing Arts Center, New Orleans, LA
 
@@ -34,7 +34,7 @@ The songs that most often followed I've Been All Around This World in the same s
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (21)
+## EVERY NIGHT (23)
 
 ### 1969 · 2 nights
 
@@ -44,11 +44,11 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1970 · 4 nights
 
 - [January 31, 1970](https://dialadead.com/show/1970-01-31) — The Warehouse, New Orleans, LA
-- [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York , NY
+- [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York, NY
 - [March 8, 1970](https://dialadead.com/show/1970-03-08) — Star Theatre, Phoenix, AZ
-- [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York City, NY
+- [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York, NY
 
-### 1980 · 12 nights
+### 1980 · 14 nights
 
 - [September 25, 1980](https://dialadead.com/show/1980-09-25) — Warfield Theater, San Francisco, CA
 - [September 26, 1980](https://dialadead.com/show/1980-09-26) — Warfield Theater, San Francisco, CA
@@ -56,9 +56,11 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 3, 1980](https://dialadead.com/show/1980-10-03) — Warfield Theatre, San Francisco, CA
 - [October 6, 1980](https://dialadead.com/show/1980-10-06) — Warfield Theater, San Francisco, CA
 - [October 9, 1980](https://dialadead.com/show/1980-10-09) — Warfield Theater, San Francisco, CA
+- [October 14, 1980](https://dialadead.com/show/1980-10-14) — Warfield Theater, San Francisco, CA
 - [October 18, 1980](https://dialadead.com/show/1980-10-18) — Saenger Performing Arts Center, New Orleans, LA
-- [October 22, 1980](https://dialadead.com/show/1980-10-22) — Radio City Music Hall, New York City, NY
-- [October 27, 1980](https://dialadead.com/show/1980-10-27) — Radio City Music Hall, NYC, NY
+- [October 22, 1980](https://dialadead.com/show/1980-10-22) — Radio City Music Hall, New York, NY
+- [October 25, 1980](https://dialadead.com/show/1980-10-25) — Radio City Music Hall, New York, NY
+- [October 27, 1980](https://dialadead.com/show/1980-10-27) — Radio City Music Hall, New York, NY
 - [October 30, 1980](https://dialadead.com/show/1980-10-30) — Radio City Music Hall, New York, NY
 - [December 6, 1980](https://dialadead.com/show/1980-12-06) — Mill Valley Recreation Center, Mill Valley, CA
 - [December 31, 1980](https://dialadead.com/show/1980-12-31) — Oakland Auditorium Arena, Oakland, CA

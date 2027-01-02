@@ -28,6 +28,7 @@ Usage:
     python3 build_pages.py
 """
 import html, json, os, re, shutil
+from show_fixes import concert
 from collections import defaultdict
 from datetime import date
 from urllib.parse import quote_plus
@@ -297,7 +298,7 @@ def show_page(k, s, prev, nxt, songs, room='', extra='', sets=(), known=()):
     body = [f'<div class="crumbs"><a href="/">Home</a> › <a href="/shows">Shows</a> › <a href="/year/{y}">{y}</a> › {esc(ld_date)}</div>',
             show_h1(k)]
     if w: body.append(f'<div class="where">{f'<a href="{room}">{esc(w)}</a>' if room else esc(w)}</div>')
-    body.append(f'<div class="meta">{rec} recording · Archive.org</div>')
+    body.append(f'<div class="meta">{"" if concert(k, s) else "Not a concert: studio, rehearsal or odds and ends · "}{rec} recording · Archive.org</div>')
     body.append(f'<a class="play" href="/?date={k}">▶ PLAY THIS SHOW</a>')
     import build_orbs; body.append(build_orbs.html(k, num_date(k)))
     if sets: body.append(SL.section(sets, known, songs))

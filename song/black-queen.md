@@ -19,7 +19,7 @@ The Grateful Dead played Black Queen on 2 nights that survive on tape, from Dece
 ## LONGEST VERSIONS ON TAPE
 
 - 11:45[December 10, 1969](https://dialadead.com/show/1969-12-10) — Thelma Theater, Los Angeles, CA
-- 7:54[April 16, 1983](https://dialadead.com/show/1983-04-16) — Brendan Byrne Arena, East Rutherford , NJ
+- 7:54[April 16, 1983](https://dialadead.com/show/1983-04-16) — Brendan Byrne Arena, East Rutherford, NJ
 
 ## EVERY NIGHT (2)
 
@@ -29,7 +29,7 @@ The Grateful Dead played Black Queen on 2 nights that survive on tape, from Dece
 
 ### 1983 · 1 night
 
-- [April 16, 1983](https://dialadead.com/show/1983-04-16) — Brendan Byrne Arena, East Rutherford , NJ
+- [April 16, 1983](https://dialadead.com/show/1983-04-16) — Brendan Byrne Arena, East Rutherford, NJ
 
 ## ASK YOUR AI
 

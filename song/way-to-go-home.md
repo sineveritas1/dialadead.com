@@ -2,9 +2,9 @@
 
 # Way to Go Home
 
-The Grateful Dead played Way to Go Home on 89 nights that survive on tape, from February 23, 1992 to June 28, 1995. The most on tape from one year is 30, in 1993.
+The Grateful Dead played Way to Go Home on 91 nights that survive on tape, from February 23, 1992 to June 28, 1995. The most on tape from one year is 30, in 1993.
 
-**89** nights on tape
+**91** nights on tape
 
 **[Feb 23, 1992](https://dialadead.com/show/1992-02-23)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Way to Go Home on 89 nights that survive on tape, from 
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1992: 22, 1993: 30, 1994: 26, 1995: 11
+1992: 22, 1993: 30, 1994: 27, 1995: 12
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -36,7 +36,7 @@ The songs that most often followed Way to Go Home in the same set, out of 92 tim
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (89)
+## EVERY NIGHT (91)
 
 ### 1992 · 22 nights
 
@@ -47,7 +47,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 8, 1992](https://dialadead.com/show/1992-03-08) — Capital Centre, Landover, MD
 - [March 13, 1992](https://dialadead.com/show/1992-03-13) — Nassau Coliseum, Uniondale, NY
 - [March 17, 1992](https://dialadead.com/show/1992-03-17) — The Spectrum, Philadelphia, PA
-- [March 21, 1992](https://dialadead.com/show/1992-03-21) — Copps Coliseum, Hamilton Ontario, CA
+- [March 21, 1992](https://dialadead.com/show/1992-03-21) — Copps Coliseum, Hamilton, Ontario, Canada
 - [March 24, 1992](https://dialadead.com/show/1992-03-24) — The Palace, Auburn Hills, MI
 - [May 19, 1992](https://dialadead.com/show/1992-05-19) — Cal Expo Amphitheatre, Sacramento, CA
 - [May 24, 1992](https://dialadead.com/show/1992-05-24) — Shoreline Amphitheatre, Mountain View, CA
@@ -69,7 +69,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [February 23, 1993](https://dialadead.com/show/1993-02-23) — Oakland-Alameda County Coliseum, Oakland, CA
 - [March 10, 1993](https://dialadead.com/show/1993-03-10) — Rosemont Horizon, Rosemont, IL
 - [March 14, 1993](https://dialadead.com/show/1993-03-14) — Richfield Coliseum, Richfield, OH
-- [March 18, 1993](https://dialadead.com/show/1993-03-18) — Capital Centre, Landover , MD
+- [March 18, 1993](https://dialadead.com/show/1993-03-18) — Capital Centre, Landover, MD
 - [March 21, 1993](https://dialadead.com/show/1993-03-21) — The Omni, Atlanta, GA
 - [March 25, 1993](https://dialadead.com/show/1993-03-25) — Dean Smith Center, Chapel Hill, NC
 - [March 28, 1993](https://dialadead.com/show/1993-03-28) — Knickerbocker Arena, Albany, NY
@@ -81,14 +81,14 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 5, 1993](https://dialadead.com/show/1993-06-05) — Giants Stadium, East Rutherford, NJ
 - [June 8, 1993](https://dialadead.com/show/1993-06-08) — The Palace, Auburn Hills, MI
 - [June 13, 1993](https://dialadead.com/show/1993-06-13) — Rich Stadium, Orchard Park, NY
-- [June 19, 1993](https://dialadead.com/show/1993-06-19) — Soldier Field, Chicago, Il
+- [June 19, 1993](https://dialadead.com/show/1993-06-19) — Soldier Field, Chicago, IL
 - [June 23, 1993](https://dialadead.com/show/1993-06-23) — Deer Creek Music Center, Noblesville, IN
 - [June 26, 1993](https://dialadead.com/show/1993-06-26) — Robert F. Kennedy Stadium, Washington, DC
 - [August 21, 1993](https://dialadead.com/show/1993-08-21) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [August 26, 1993](https://dialadead.com/show/1993-08-26) — Shoreline Amphitheatre, Mountain View, CA
 - [September 10, 1993](https://dialadead.com/show/1993-09-10) — Richfield Coliseum, Richfield, OH
 - [September 14, 1993](https://dialadead.com/show/1993-09-14) — The Spectrum, Philadelphia, PA
-- [September 16, 1993](https://dialadead.com/show/1993-09-16) — Madison Square Garden, New York City, NY
+- [September 16, 1993](https://dialadead.com/show/1993-09-16) — Madison Square Garden, New York, NY
 - [September 21, 1993](https://dialadead.com/show/1993-09-21) — Madison Square Garden, New York, NY
 - [September 24, 1993](https://dialadead.com/show/1993-09-24) — Boston Garden, Boston, MA
 - [September 29, 1993](https://dialadead.com/show/1993-09-29) — Boston Garden, Boston, MA
@@ -96,7 +96,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [December 13, 1993](https://dialadead.com/show/1993-12-13) — San Diego International Sports Arena, San Diego, CA
 - [December 18, 1993](https://dialadead.com/show/1993-12-18) — Oakland-Alameda County Coliseum, Oakland, CA
 
-### 1994 · 26 nights
+### 1994 · 27 nights
 
 - [February 25, 1994](https://dialadead.com/show/1994-02-25) — Oakland-Alameda County Coliseum, Oakland, CA
 - [March 5, 1994](https://dialadead.com/show/1994-03-05) — Desert Sky Pavilion, Phoenix, AZ
@@ -105,6 +105,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 24, 1994](https://dialadead.com/show/1994-03-24) — Nassau Coliseum, Uniondale, NY
 - [March 31, 1994](https://dialadead.com/show/1994-03-31) — The Omni, Atlanta, GA
 - [April 4, 1994](https://dialadead.com/show/1994-04-04) — Sports Arena, Orlando, FL
+- [April 6, 1994](https://dialadead.com/show/1994-04-06) — Miami Arena, Miami, FL
 - [June 10, 1994](https://dialadead.com/show/1994-06-10) — Cal Expo, Sacramento, CA
 - [June 14, 1994](https://dialadead.com/show/1994-06-14) — Memorial Stadium, Seattle, WA
 - [June 19, 1994](https://dialadead.com/show/1994-06-19) — Autzen Stadium, U. of Oregon, Eugene, OR
@@ -119,13 +120,13 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 1, 1994](https://dialadead.com/show/1994-10-01) — Boston Garden, Boston, MA
 - [October 6, 1994](https://dialadead.com/show/1994-10-06) — The Spectrum, Philadelphia, PA
 - [October 9, 1994](https://dialadead.com/show/1994-10-09) — USAir Arena, Landover, MD
-- [October 15, 1994](https://dialadead.com/show/1994-10-15) — Madison Square Garden, New York City, NY
+- [October 15, 1994](https://dialadead.com/show/1994-10-15) — Madison Square Garden, New York, NY
 - [October 19, 1994](https://dialadead.com/show/1994-10-19) — Madison Square Garden, New York, NY
 - [December 1, 1994](https://dialadead.com/show/1994-12-01) — McNichols Sports Arena, Denver, CO
 - [December 9, 1994](https://dialadead.com/show/1994-12-09) — Oakland-Alameda County Coliseum, Oakland, CA
 - [December 15, 1994](https://dialadead.com/show/1994-12-15) — Sports Arena, Los Angeles, CA
 
-### 1995 · 11 nights
+### 1995 · 12 nights
 
 - [February 24, 1995](https://dialadead.com/show/1995-02-24) — Oakland-Alameda County Coliseum, Oakland, CA
 - [March 19, 1995](https://dialadead.com/show/1995-03-19) — The Spectrum, Philadelphia, PA
@@ -133,6 +134,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 1, 1995](https://dialadead.com/show/1995-04-01) — Pyramid Arena, Memphis, TN
 - [April 5, 1995](https://dialadead.com/show/1995-04-05) — Jefferson Civic Center Coliseum, Birmingham, AL
 - [May 19, 1995](https://dialadead.com/show/1995-05-19) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
+- [May 24, 1995](https://dialadead.com/show/1995-05-24) — Memorial Stadium, Seattle, WA
 - [May 28, 1995](https://dialadead.com/show/1995-05-28) — Portland Meadows, Portland, OR
 - [June 2, 1995](https://dialadead.com/show/1995-06-02) — Shoreline Amphitheatre, Mountain View, CA
 - [June 18, 1995](https://dialadead.com/show/1995-06-18) — Giants Stadium, East Rutherford, NJ

@@ -28,13 +28,13 @@ For an indeterminate period from 1969 to 1970, the Fillmore Auditorium was opera
 
 ## PLAYED HERE MOST
 
-- [Cold Rain and Snow](https://dialadead.com/song/cold-rain-and-snow) 5
+- [Cold Rain and Snow](https://dialadead.com/song/cold-rain-and-snow) 6
+- [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 4
 - [I'm a King Bee](https://dialadead.com/song/im-a-king-bee) 4
 - [Next Time You See Me](https://dialadead.com/song/next-time-you-see-me) 4
 - [Cream Puff War](https://dialadead.com/song/cream-puff-war) 4
 - [Good Lovin'](https://dialadead.com/song/good-lovin) 4
 - [It's All Over Now, Baby Blue](https://dialadead.com/song/its-all-over-now-baby-blue) 4
-- [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 3
 - [Stealin'](https://dialadead.com/song/stealin) 3
 
 ## EVERY NIGHT (13)

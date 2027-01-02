@@ -2,9 +2,9 @@
 
 # Rain
 
-The Grateful Dead played Rain on 20 nights that survive on tape, from December 2, 1992 to June 30, 1995. The most on tape from one year is 7, in 1994.
+The Grateful Dead played Rain on 19 nights that survive on tape, from December 2, 1992 to June 30, 1995. The most on tape from one year is 7, in 1994.
 
-**20** nights on tape
+**19** nights on tape
 
 **[Dec 2, 1992](https://dialadead.com/show/1992-12-02)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Rain on 20 nights that survive on tape, from December 2
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1992: 2, 1993: 6, 1994: 7, 1995: 5
+1992: 2, 1993: 6, 1994: 7, 1995: 4
 
 ## THE STORY
 
@@ -31,12 +31,12 @@ Story from [“Rain (Beatles song)” on Wikipedia](https://en.wikipedia.org/wik
 ## LONGEST VERSIONS ON TAPE
 
 - 6:38[March 17, 1994](https://dialadead.com/show/1994-03-17) — Rosemont Horizon, Rosemont, IL
-- 5:59[March 28, 1994](https://dialadead.com/show/1994-03-28) — Nassau Coliseum, Uniondale, NY
+- 6:06[March 28, 1994](https://dialadead.com/show/1994-03-28) — Nassau Coliseum, Uniondale, NY
 - 5:53[December 2, 1992](https://dialadead.com/show/1992-12-02) — McNichols Sports Arena, Denver, CO
 - 5:46[August 26, 1993](https://dialadead.com/show/1993-08-26) — Shoreline Amphitheatre, Mountain View, CA
 - 5:40[October 9, 1994](https://dialadead.com/show/1994-10-09) — USAir Arena, Landover, MD
 
-## EVERY NIGHT (20)
+## EVERY NIGHT (19)
 
 ### 1992 · 2 nights
 
@@ -48,7 +48,7 @@ Story from [“Rain (Beatles song)” on Wikipedia](https://en.wikipedia.org/wik
 - [April 1, 1993](https://dialadead.com/show/1993-04-01) — Nassau Coliseum, Uniondale, NY
 - [May 25, 1993](https://dialadead.com/show/1993-05-25) — Cal Expo, Sacramento, CA
 - [August 26, 1993](https://dialadead.com/show/1993-08-26) — Shoreline Amphitheatre, Mountain View, CA
-- [September 16, 1993](https://dialadead.com/show/1993-09-16) — Madison Square Garden, New York City, NY
+- [September 16, 1993](https://dialadead.com/show/1993-09-16) — Madison Square Garden, New York, NY
 - [September 26, 1993](https://dialadead.com/show/1993-09-26) — Boston Garden, Boston, MA
 - [December 8, 1993](https://dialadead.com/show/1993-12-08) — Sports Arena, Los Angeles, CA
 
@@ -62,11 +62,10 @@ Story from [“Rain (Beatles song)” on Wikipedia](https://en.wikipedia.org/wik
 - [July 29, 1994](https://dialadead.com/show/1994-07-29) — Buckeye Lake Music Center, Hebron, OH
 - [October 9, 1994](https://dialadead.com/show/1994-10-09) — USAir Arena, Landover, MD
 
-### 1995 · 5 nights
+### 1995 · 4 nights
 
 - [February 20, 1995](https://dialadead.com/show/1995-02-20) — Delta Center, Salt Lake City, UT
 - [March 18, 1995](https://dialadead.com/show/1995-03-18) — The Spectrum, Philadelphia, PA
-- [May 24, 1995](https://dialadead.com/show/1995-05-24) — Memorial Stadium, Seattle, WA
 - [June 25, 1995](https://dialadead.com/show/1995-06-25) — Robert F. Kennedy Stadium, Washington, DC
 - [June 30, 1995](https://dialadead.com/show/1995-06-30) — Three Rivers Stadium, Pittsburgh, PA
 

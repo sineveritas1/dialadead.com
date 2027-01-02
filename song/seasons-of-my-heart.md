@@ -2,9 +2,9 @@
 
 # Seasons of My Heart
 
-The Grateful Dead played Seasons of My Heart on 7 nights that survive on tape, from August 2, 1969 to May 7, 1970.
+The Grateful Dead played Seasons of My Heart on 8 nights that survive on tape, from August 2, 1969 to May 7, 1970.
 
-**7** nights on tape
+**8** nights on tape
 
 **[Aug 2, 1969](https://dialadead.com/show/1969-08-02)** first on tape
 
@@ -14,21 +14,22 @@ The Grateful Dead played Seasons of My Heart on 7 nights that survive on tape, f
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1969: 2, 1970: 5
+1969: 3, 1970: 5
 
 ## LONGEST VERSIONS ON TAPE
 
 - 5:10[February 7, 1970](https://dialadead.com/show/1970-02-07) — Fillmore West, San Francisco, CA
 - 5:04[January 31, 1970](https://dialadead.com/show/1970-01-31) — The Warehouse, New Orleans, LA
 - 4:35[December 31, 1969](https://dialadead.com/show/1969-12-31) — Boston Tea Party, Boston, MA
-- 3:56[February 23, 1970](https://dialadead.com/show/1970-02-23) — The Auditorium, Austin, TX
-- 3:51[February 5, 1970](https://dialadead.com/show/1970-02-05) — Fillmore West, San Francisco, CA
+- 4:34[November 2, 1969](https://dialadead.com/show/1969-11-02) — Family Dog at the Great Highway, San Francisco, CA
+- 4:26[February 5, 1970](https://dialadead.com/show/1970-02-05) — Fillmore West, San Francisco, CA
 
-## EVERY NIGHT (7)
+## EVERY NIGHT (8)
 
-### 1969 · 2 nights
+### 1969 · 3 nights
 
 - [August 2, 1969](https://dialadead.com/show/1969-08-02) — Family Dog at the Great Highway, San Francisco, CA
+- [November 2, 1969](https://dialadead.com/show/1969-11-02) — Family Dog at the Great Highway, San Francisco, CA
 - [December 31, 1969](https://dialadead.com/show/1969-12-31) — Boston Tea Party, Boston, MA
 
 ### 1970 · 5 nights

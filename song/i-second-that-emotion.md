@@ -33,7 +33,7 @@ The Grateful Dead played I Second That Emotion on 6 nights that survive on tape,
 - [April 15, 1971](https://dialadead.com/show/1971-04-15) — Allegheny College, Meadville, PA
 - [April 18, 1971](https://dialadead.com/show/1971-04-18) — Lusk Field House, S.U.C.N.Y, Cortland, NY
 - [April 25, 1971](https://dialadead.com/show/1971-04-25) — Fillmore East, New York, NY
-- [April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York City, NY
+- [April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York, NY
 
 ## ASK YOUR AI
 

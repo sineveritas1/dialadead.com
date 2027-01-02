@@ -9,22 +9,22 @@ A songbook under the same name was released alongside this album which provides 
 ## HEAR ITS SONGS LIVE
 
 - [The Golden Road (To Unlimited Devotion)](https://dialadead.com/song/the-golden-road-to-unlimited-devotion) 2
-- [Truckin'](https://dialadead.com/song/truckin) 508
-- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 305
-- [Casey Jones](https://dialadead.com/song/casey-jones) 285
-- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 285
-- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 569
-- [Ripple](https://dialadead.com/song/ripple) 39
-- [One More Saturday Night](https://dialadead.com/song/one-more-saturday-night) 314
-- [Box of Rain](https://dialadead.com/song/box-of-rain) 152
-- [Eyes of the World](https://dialadead.com/song/eyes-of-the-world) 366
-- [U.S. Blues](https://dialadead.com/song/us-blues) 290
-- [Franklin's Tower](https://dialadead.com/song/franklins-tower) 218
-- [The Music Never Stopped](https://dialadead.com/song/the-music-never-stopped) 213
-- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 371
-- [Fire on the Mountain](https://dialadead.com/song/fire-on-the-mountain) 248
-- [Touch of Grey](https://dialadead.com/song/touch-of-grey) 206
-- [Hell in a Bucket](https://dialadead.com/song/hell-in-a-bucket) 205
+- [Truckin'](https://dialadead.com/song/truckin) 518
+- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 316
+- [Casey Jones](https://dialadead.com/song/casey-jones) 300
+- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 298
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 583
+- [Ripple](https://dialadead.com/song/ripple) 42
+- [One More Saturday Night](https://dialadead.com/song/one-more-saturday-night) 330
+- [Box of Rain](https://dialadead.com/song/box-of-rain) 156
+- [Eyes of the World](https://dialadead.com/song/eyes-of-the-world) 375
+- [U.S. Blues](https://dialadead.com/song/us-blues) 307
+- [Franklin's Tower](https://dialadead.com/song/franklins-tower) 222
+- [The Music Never Stopped](https://dialadead.com/song/the-music-never-stopped) 233
+- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 385
+- [Fire on the Mountain](https://dialadead.com/song/fire-on-the-mountain) 257
+- [Touch of Grey](https://dialadead.com/song/touch-of-grey) 208
+- [Hell in a Bucket](https://dialadead.com/song/hell-in-a-bucket) 213
 
 ## THE FULL STORY
 

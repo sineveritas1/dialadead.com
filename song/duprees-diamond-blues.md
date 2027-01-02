@@ -2,9 +2,9 @@
 
 # Dupree's Diamond Blues
 
-The Grateful Dead played Dupree's Diamond Blues on 77 nights that survive on tape, from January 24, 1969 to October 13, 1994. The most on tape from one year is 16, in 1969. The longest gap between tapes is 8.2 years, from July 11, 1969 to October 2, 1977.
+The Grateful Dead played Dupree's Diamond Blues on 79 nights that survive on tape, from January 24, 1969 to October 13, 1994. The most on tape from one year is 16, in 1969. The longest gap between tapes is 8.2 years, from July 11, 1969 to October 2, 1977.
 
-**77** nights on tape
+**79** nights on tape
 
 **[Jan 24, 1969](https://dialadead.com/show/1969-01-24)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Dupree's Diamond Blues on 77 nights that survive on tap
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1969: 16, 1977: 3, 1978: 2, 1982: 8, 1983: 8, 1984: 11, 1985: 16, 1986: 4, 1987: 3, 1988: 3, 1989: 1, 1990: 1, 1994: 1
+1969: 16, 1977: 3, 1978: 2, 1982: 8, 1983: 8, 1984: 13, 1985: 16, 1986: 4, 1987: 3, 1988: 3, 1989: 1, 1990: 1, 1994: 1
 
 ## THE STORY
 
@@ -70,7 +70,7 @@ The songs that most often followed Dupree's Diamond Blues in the same set, out o
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (77)
+## EVERY NIGHT (79)
 
 ### 1969 · 16 nights
 
@@ -84,10 +84,10 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 20, 1969](https://dialadead.com/show/1969-04-20) — Clark University, Worcester, MA
 - [April 22, 1969](https://dialadead.com/show/1969-04-22) — The Ark, Boston, MA
 - [April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
-- [June 1, 1969](https://dialadead.com/show/1969-06-01) — Avalon Ballroom, San Framcisco, CA
+- [June 1, 1969](https://dialadead.com/show/1969-06-01) — Avalon Ballroom, San Francisco, CA
 - [June 7, 1969](https://dialadead.com/show/1969-06-07) — Fillmore West, San Francisco, CA
 - [June 20, 1969](https://dialadead.com/show/1969-06-20) — Pacific Recording Studios, San Mateo, CA
-- [June 21, 1969](https://dialadead.com/show/1969-06-21) — Fillmore East, New York City, NY
+- [June 21, 1969](https://dialadead.com/show/1969-06-21) — Fillmore East, New York, NY
 - [June 27, 1969](https://dialadead.com/show/1969-06-27) — Veterans Auditorium, Santa Rosa, CA
 - [July 11, 1969](https://dialadead.com/show/1969-07-11) — NY State Pavilion, Flushing Meadow Park, Queens, NY
 
@@ -109,7 +109,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 15, 1982](https://dialadead.com/show/1982-09-15) — Capital Centre, Landover, MD
 - [September 17, 1982](https://dialadead.com/show/1982-09-17) — Cumberland County Civic Center, Portland, ME
 - [September 18, 1982](https://dialadead.com/show/1982-09-18) — Boston Garden, Boston, MA
-- [September 20, 1982](https://dialadead.com/show/1982-09-20) — Madison Square Garden, New York City, NY
+- [September 20, 1982](https://dialadead.com/show/1982-09-20) — Madison Square Garden, New York, NY
 - [October 9, 1982](https://dialadead.com/show/1982-10-09) — Frost Amphitheatre, Palo Alto, CA
 - [December 30, 1982](https://dialadead.com/show/1982-12-30) — Oakland Auditorium Arena, Oakland, CA
 
@@ -119,23 +119,25 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 12, 1983](https://dialadead.com/show/1983-04-12) — Broome County Arena, Binghamton, NY
 - [April 17, 1983](https://dialadead.com/show/1983-04-17) — Meadowlands Arena, East Rutherford, NJ
 - [April 19, 1983](https://dialadead.com/show/1983-04-19) — Alfond Arena, U of Maine, Orono, ME
-- [June 27, 1983](https://dialadead.com/show/1983-06-27) — Poplar Creek Music Theater, Hofman Estates, IL
+- [June 27, 1983](https://dialadead.com/show/1983-06-27) — Poplar Creek Music Theater, Hoffman Estates, IL
 - [August 31, 1983](https://dialadead.com/show/1983-08-31) — Silva Hall, Hult Center, Eugene, OR
 - [September 6, 1983](https://dialadead.com/show/1983-09-06) — Red Rocks Amphitheatre, Morrison, CO
 - [October 18, 1983](https://dialadead.com/show/1983-10-18) — Cumberland County Civic Center, Portland, ME
 
-### 1984 · 11 nights
+### 1984 · 13 nights
 
 - [March 31, 1984](https://dialadead.com/show/1984-03-31) — Marin County Veterans Auditorium, San Rafael, CA
 - [April 16, 1984](https://dialadead.com/show/1984-04-16) — Community War Memorial Auditorium, Rochester, NY
 - [April 23, 1984](https://dialadead.com/show/1984-04-23) — Veterans' Memorial Coliseum, New Haven, CT
 - [May 6, 1984](https://dialadead.com/show/1984-05-06) — Silva Hall, Hult Center, Eugene, OR
 - [June 9, 1984](https://dialadead.com/show/1984-06-09) — Cal Expo, Sacramento, CA
-- [June 21, 1984](https://dialadead.com/show/1984-06-21) — Kingswood Music Theatre, Maple, Ontario
+- [June 21, 1984](https://dialadead.com/show/1984-06-21) — Kingswood Music Theatre, Maple, Ontario, Canada
 - [June 30, 1984](https://dialadead.com/show/1984-06-30) — Indianapolis Sports and Music Center, Indianapolis, IN
 - [July 7, 1984](https://dialadead.com/show/1984-07-07) — Alpine Valley Music Theatre, East Troy, WI
 - [July 13, 1984](https://dialadead.com/show/1984-07-13) — Greek Theatre, U. Of California, Berkeley, CA
 - [October 5, 1984](https://dialadead.com/show/1984-10-05) — Charlotte Coliseum, Charlotte, NC
+- [October 14, 1984](https://dialadead.com/show/1984-10-14) — Hartford Civic Center, Hartford, CT
+- [October 27, 1984](https://dialadead.com/show/1984-10-27) — Berkeley Community Theater, Berkeley, CA
 - [December 28, 1984](https://dialadead.com/show/1984-12-28) — San Francisco Civic Auditorium, San Francisco, CA
 
 ### 1985 · 16 nights
@@ -151,7 +153,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [August 31, 1985](https://dialadead.com/show/1985-08-31) — Manor Downs, Austin, TX
 - [September 7, 1985](https://dialadead.com/show/1985-09-07) — Red Rocks Amphitheatre, Morrison, CO
 - [September 15, 1985](https://dialadead.com/show/1985-09-15) — Devore Field, Chula Vista, CA
-- [October 26, 1985](https://dialadead.com/show/1985-10-26) — Sun Dome, Tampa, Fl
+- [October 26, 1985](https://dialadead.com/show/1985-10-26) — Sun Dome, Tampa, FL
 - [November 2, 1985](https://dialadead.com/show/1985-11-02) — Richmond Coliseum, Richmond, VA
 - [November 16, 1985](https://dialadead.com/show/1985-11-16) — Long Beach Arena, Long Beach, CA
 - [November 22, 1985](https://dialadead.com/show/1985-11-22) — Henry J. Kaiser Convention Center, Oakland, CA
@@ -173,7 +175,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1988 · 3 nights
 
 - [September 12, 1988](https://dialadead.com/show/1988-09-12) — The Spectrum, Philadelphia, PA
-- [September 23, 1988](https://dialadead.com/show/1988-09-23) — Madison Square Garden, NYC, NY
+- [September 23, 1988](https://dialadead.com/show/1988-09-23) — Madison Square Garden, New York, NY
 - [October 21, 1988](https://dialadead.com/show/1988-10-21) — Reunion Arena, Dallas, TX
 
 ### 1989 · 1 night
@@ -186,7 +188,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1994 · 1 night
 
-- [October 13, 1994](https://dialadead.com/show/1994-10-13) — Madison Square Garden, NYC, NY
+- [October 13, 1994](https://dialadead.com/show/1994-10-13) — Madison Square Garden, New York, NY
 
 ## CONNECTED
 

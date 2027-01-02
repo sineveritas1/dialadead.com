@@ -4,18 +4,17 @@
 
 Anchorage, AK
 
-**4** nights on tape
+**3** nights on tape
 
 **[1980](https://dialadead.com/show/1980-06-19)** first on tape
 
-**[1980](https://dialadead.com/show/1980-06-27)** last on tape
+**[1980](https://dialadead.com/show/1980-06-21)** last on tape
 
-## EVERY NIGHT (4)
+## EVERY NIGHT (3)
 
 - [June 19, 1980](https://dialadead.com/show/1980-06-19)
 - [June 20, 1980](https://dialadead.com/show/1980-06-20)
 - [June 21, 1980](https://dialadead.com/show/1980-06-21)
-- [June 27, 1980](https://dialadead.com/show/1980-06-27)
 
 Counted from tapes on Archive.org. The band played here more often than survives on tape in some years.
 

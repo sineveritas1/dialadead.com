@@ -16,6 +16,11 @@ The Grateful Dead played Stars And Stripes Forever on 2 nights that survive on t
 
 1971: 1, 1972: 1
 
+## LONGEST VERSIONS ON TAPE
+
+- 2:08[September 9, 1972](https://dialadead.com/show/1972-09-09) — Hollywood Palladium, Hollywood, CA
+- 1:08[December 15, 1971](https://dialadead.com/show/1971-12-15) — Hill Auditorium, Ann Arbor, MI
+
 ## EVERY NIGHT (2)
 
 ### 1971 · 1 night

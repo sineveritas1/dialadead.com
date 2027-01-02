@@ -2,9 +2,9 @@
 
 # Believe It or Not
 
-The Grateful Dead played Believe It or Not on 8 nights that survive on tape, from June 1, 1988 to March 22, 1990.
+The Grateful Dead played Believe It or Not on 7 nights that survive on tape, from June 1, 1988 to March 22, 1990.
 
-**8** nights on tape
+**7** nights on tape
 
 **[Jun 1, 1988](https://dialadead.com/show/1988-06-01)** first on tape
 
@@ -14,34 +14,30 @@ The Grateful Dead played Believe It or Not on 8 nights that survive on tape, fro
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1988: 6, 1989: 1, 1990: 1
+1988: 6, 1990: 1
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:23[September 9, 1989](https://dialadead.com/show/1989-09-09) — The Spectrum, Philadelphia, PA
 - 9:20[September 9, 1988](https://dialadead.com/show/1988-09-09) — The Spectrum, Philadelphia, PA
-- 8:35[June 30, 1988](https://dialadead.com/show/1988-06-30) — Rochester Silver Stadium, Rochester , NY
+- 8:35[June 30, 1988](https://dialadead.com/show/1988-06-30) — Rochester Silver Stadium, Rochester, NY
 - 7:35[June 23, 1988](https://dialadead.com/show/1988-06-23) — Alpine Valley Music Theatre, East Troy, WI
 - 6:58[July 29, 1988](https://dialadead.com/show/1988-07-29) — Laguna Seca Recreation Area, Monterey, CA
+- 6:46[October 21, 1988](https://dialadead.com/show/1988-10-21) — Reunion Arena, Dallas, TX
 
-## EVERY NIGHT (8)
+## EVERY NIGHT (7)
 
 ### 1988 · 6 nights
 
-- [June 1, 1988](https://dialadead.com/show/1988-06-01)
+- [June 1, 1988](https://dialadead.com/show/1988-06-01) — Demo tape, spring 1988
 - [June 23, 1988](https://dialadead.com/show/1988-06-23) — Alpine Valley Music Theatre, East Troy, WI
-- [June 30, 1988](https://dialadead.com/show/1988-06-30) — Rochester Silver Stadium, Rochester , NY
+- [June 30, 1988](https://dialadead.com/show/1988-06-30) — Rochester Silver Stadium, Rochester, NY
 - [July 29, 1988](https://dialadead.com/show/1988-07-29) — Laguna Seca Recreation Area, Monterey, CA
 - [September 9, 1988](https://dialadead.com/show/1988-09-09) — The Spectrum, Philadelphia, PA
 - [October 21, 1988](https://dialadead.com/show/1988-10-21) — Reunion Arena, Dallas, TX
 
-### 1989 · 1 night
-
-- [September 9, 1989](https://dialadead.com/show/1989-09-09) — The Spectrum, Philadelphia, PA
-
 ### 1990 · 1 night
 
-- [March 22, 1990](https://dialadead.com/show/1990-03-22) — Copps Coliseum, Hamilton, Ontario
+- [March 22, 1990](https://dialadead.com/show/1990-03-22) — Copps Coliseum, Hamilton, Ontario, Canada
 
 ## ASK YOUR AI
 

@@ -10,15 +10,15 @@ Sage & Spirit was a cross-marketing promotion with Dogfish Head Brewery. The cov
 
 ## HEAR ITS SONGS LIVE
 
-- [High Time](https://dialadead.com/song/high-time) 124
-- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 569
-- [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) 325
-- [Jack Straw](https://dialadead.com/song/jack-straw) 455
-- [Eyes of the World](https://dialadead.com/song/eyes-of-the-world) 366
+- [High Time](https://dialadead.com/song/high-time) 129
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 583
+- [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) 337
+- [Jack Straw](https://dialadead.com/song/jack-straw) 471
+- [Eyes of the World](https://dialadead.com/song/eyes-of-the-world) 375
 - [Unbroken Chain](https://dialadead.com/song/unbroken-chain) 11
 - [If I Had the World to Give](https://dialadead.com/song/if-i-had-the-world-to-give) 4
-- [Lost Sailor](https://dialadead.com/song/lost-sailor) 135
-- [Saint of Circumstance](https://dialadead.com/song/saint-of-circumstance) 210
+- [Lost Sailor](https://dialadead.com/song/lost-sailor) 146
+- [Saint of Circumstance](https://dialadead.com/song/saint-of-circumstance) 222
 
 ## THE FULL STORY
 

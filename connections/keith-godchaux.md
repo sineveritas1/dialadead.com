@@ -4,7 +4,7 @@
 
 Keith Richard Godchaux (July 19, 1948 – July 23, 1980) was an American pianist best known for his tenure in the rock group the [Grateful Dead](https://dialadead.com/connections/grateful-dead) from 1971 to 1979. Following their departure from the Dead, he and his wife [Donna](https://dialadead.com/connections/donna-jean-godchaux) formed the [Heart of Gold Band](https://dialadead.com/connections/heart-of-gold-band) in 1980, but Godchaux died from injuries sustained in a car accident shortly after their first concert.
 
-**465** nights on tape while in the band
+**463** nights on tape while in the band
 
 **[Oct 19, 1971](https://dialadead.com/show/1971-10-19)** first of them
 

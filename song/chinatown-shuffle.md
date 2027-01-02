@@ -2,9 +2,9 @@
 
 # Chinatown Shuffle
 
-The Grateful Dead played Chinatown Shuffle on 27 nights that survive on tape, from December 31, 1971 to May 26, 1972. The most on tape from one year is 26, in 1972.
+The Grateful Dead played Chinatown Shuffle on 28 nights that survive on tape, from December 31, 1971 to May 26, 1972. The most on tape from one year is 27, in 1972.
 
-**27** nights on tape
+**28** nights on tape
 
 **[Dec 31, 1971](https://dialadead.com/show/1971-12-31)** first on tape
 
@@ -14,15 +14,15 @@ The Grateful Dead played Chinatown Shuffle on 27 nights that survive on tape, fr
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1971: 1, 1972: 26
+1971: 1, 1972: 27
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:21[May 7, 1972](https://dialadead.com/show/1972-05-07) — Bickershaw Festival, Wigan, England
 - 4:48[March 27, 1972](https://dialadead.com/show/1972-03-27) — Academy of Music, New York, NY
 - 4:37[March 28, 1972](https://dialadead.com/show/1972-03-28) — Academy of Music, New York, NY
 - 4:25[March 22, 1972](https://dialadead.com/show/1972-03-22) — Academy of Music, New York, NY
 - 4:21[April 16, 1972](https://dialadead.com/show/1972-04-16) — Stakladen, Aarhus University, Aarhus, Denmark
+- 3:57[March 23, 1972](https://dialadead.com/show/1972-03-23) — Academy of Music, New York, NY
 
 ## WHAT CAME NEXT
 
@@ -35,13 +35,13 @@ The songs that most often followed Chinatown Shuffle in the same set, out of 28 
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (27)
+## EVERY NIGHT (28)
 
 ### 1971 · 1 night
 
 - [December 31, 1971](https://dialadead.com/show/1971-12-31) — Winterland Arena, San Francisco, CA
 
-### 1972 · 26 nights
+### 1972 · 27 nights
 
 - [January 2, 1972](https://dialadead.com/show/1972-01-02) — Winterland Arena, San Francisco, CA
 - [March 21, 1972](https://dialadead.com/show/1972-03-21) — Academy of Music, New York, NY
@@ -50,13 +50,13 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 26, 1972](https://dialadead.com/show/1972-03-26) — Academy of Music, New York, NY
 - [March 27, 1972](https://dialadead.com/show/1972-03-27) — Academy of Music, New York, NY
 - [March 28, 1972](https://dialadead.com/show/1972-03-28) — Academy of Music, New York, NY
-- [April 7, 1972](https://dialadead.com/show/1972-04-07) — Wembley Empire Pool, London, EN
+- [April 7, 1972](https://dialadead.com/show/1972-04-07) — Wembley Empire Pool, London, England
 - [April 11, 1972](https://dialadead.com/show/1972-04-11) — Newcastle City Hall, Newcastle, England
 - [April 14, 1972](https://dialadead.com/show/1972-04-14) — Tivoli Theater, Copenhagen, Denmark
 - [April 16, 1972](https://dialadead.com/show/1972-04-16) — Stakladen, Aarhus University, Aarhus, Denmark
-- [April 17, 1972](https://dialadead.com/show/1972-04-17) — Tivolis Koncertsal, København (Copenhagen), Dänemark (Denmark)
-- [April 24, 1972](https://dialadead.com/show/1972-04-24) — Rheinhalle, Duesseldorf, Germany
-- [April 26, 1972](https://dialadead.com/show/1972-04-26) — Jahrhunderthalle, Frankfurt, West Germany
+- [April 17, 1972](https://dialadead.com/show/1972-04-17) — Tivolis Koncertsal, Copenhagen, Denmark
+- [April 24, 1972](https://dialadead.com/show/1972-04-24) — Rheinhalle, Düsseldorf, Germany
+- [April 26, 1972](https://dialadead.com/show/1972-04-26) — Jahrhunderthalle, Frankfurt, Germany
 - [April 29, 1972](https://dialadead.com/show/1972-04-29) — Musikhalle, Hamburg, Germany
 - [May 3, 1972](https://dialadead.com/show/1972-05-03) — Olympia Theater, Paris, France
 - [May 4, 1972](https://dialadead.com/show/1972-05-04) — L'Olympia, Paris, France
@@ -65,8 +65,9 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 11, 1972](https://dialadead.com/show/1972-05-11) — Rotterdam Civic Hall, Rotterdam, Netherlands
 - [May 13, 1972](https://dialadead.com/show/1972-05-13) — Lille Fairgrounds, Lille, France
 - [May 16, 1972](https://dialadead.com/show/1972-05-16) — Radio Luxembourg, Luxembourg, Luxembourg
-- [May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, West Germany
+- [May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, Germany
 - [May 23, 1972](https://dialadead.com/show/1972-05-23) — The Strand Lyceum, London, England
+- [May 24, 1972](https://dialadead.com/show/1972-05-24) — Strand Lyceum, London, England
 - [May 25, 1972](https://dialadead.com/show/1972-05-25) — Strand Lyceum, London, England
 - [May 26, 1972](https://dialadead.com/show/1972-05-26) — The Strand Lyceum, London, England
 

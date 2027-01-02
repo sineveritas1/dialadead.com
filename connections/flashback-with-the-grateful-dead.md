@@ -6,16 +6,16 @@ Flashback with the [Grateful Dead](https://dialadead.com/connections/grateful-de
 
 ## HEAR ITS SONGS LIVE
 
-- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 518
-- [Truckin'](https://dialadead.com/song/truckin) 508
-- [U.S. Blues](https://dialadead.com/song/us-blues) 290
-- [The Music Never Stopped](https://dialadead.com/song/the-music-never-stopped) 213
+- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 540
+- [Truckin'](https://dialadead.com/song/truckin) 518
+- [U.S. Blues](https://dialadead.com/song/us-blues) 307
+- [The Music Never Stopped](https://dialadead.com/song/the-music-never-stopped) 233
 - [Unbroken Chain](https://dialadead.com/song/unbroken-chain) 11
-- [Shakedown Street](https://dialadead.com/song/shakedown-street) 162
-- [Alabama Getaway](https://dialadead.com/song/alabama-getaway) 125
-- [Touch of Grey](https://dialadead.com/song/touch-of-grey) 206
-- [Throwing Stones](https://dialadead.com/song/throwing-stones) 259
-- [Standing on the Moon](https://dialadead.com/song/standing-on-the-moon) 73
+- [Shakedown Street](https://dialadead.com/song/shakedown-street) 163
+- [Alabama Getaway](https://dialadead.com/song/alabama-getaway) 139
+- [Touch of Grey](https://dialadead.com/song/touch-of-grey) 208
+- [Throwing Stones](https://dialadead.com/song/throwing-stones) 261
+- [Standing on the Moon](https://dialadead.com/song/standing-on-the-moon) 76
 
 ## THE FULL STORY
 

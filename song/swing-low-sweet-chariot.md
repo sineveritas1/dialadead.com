@@ -2,11 +2,11 @@
 
 # Swing Low, Sweet Chariot
 
-The Grateful Dead played Swing Low, Sweet Chariot on 7 nights that survive on tape, from June 7, 1970 to August 19, 1970.
+The Grateful Dead played Swing Low, Sweet Chariot on 8 nights that survive on tape, from June 4, 1970 to August 19, 1970.
 
-**7** nights on tape
+**8** nights on tape
 
-**[Jun 7, 1970](https://dialadead.com/show/1970-06-07)** first on tape
+**[Jun 4, 1970](https://dialadead.com/show/1970-06-04)** first on tape
 
 **[Aug 19, 1970](https://dialadead.com/show/1970-08-19)** last on tape
 
@@ -14,23 +14,24 @@ The Grateful Dead played Swing Low, Sweet Chariot on 7 nights that survive on ta
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1970: 7
+1970: 8
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:24[June 7, 1970](https://dialadead.com/show/1970-06-07) — Fillmore West, San Francisco, CA
 - 3:20[August 18, 1970](https://dialadead.com/show/1970-08-18) — Fillmore West, San Francisco, CA
 - 3:19[June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theater, Port Chester, NY
 - 3:10[August 5, 1970](https://dialadead.com/show/1970-08-05) — Golden Hall Community Concourse, San Diego, CA
 - 3:08[July 30, 1970](https://dialadead.com/show/1970-07-30) — The Matrix, San Francisco, CA
+- 3:01[June 4, 1970](https://dialadead.com/show/1970-06-04) — Fillmore West, San Francisco, CA
 
-## EVERY NIGHT (7)
+## EVERY NIGHT (8)
 
-### 1970 · 7 nights
+### 1970 · 8 nights
 
+- [June 4, 1970](https://dialadead.com/show/1970-06-04) — Fillmore West, San Francisco, CA
 - [June 7, 1970](https://dialadead.com/show/1970-06-07) — Fillmore West, San Francisco, CA
 - [June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theater, Port Chester, NY
-- [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York City, NY
+- [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York, NY
 - [July 30, 1970](https://dialadead.com/show/1970-07-30) — The Matrix, San Francisco, CA
 - [August 5, 1970](https://dialadead.com/show/1970-08-05) — Golden Hall Community Concourse, San Diego, CA
 - [August 18, 1970](https://dialadead.com/show/1970-08-18) — Fillmore West, San Francisco, CA

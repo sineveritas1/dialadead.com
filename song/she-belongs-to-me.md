@@ -21,8 +21,8 @@ The Grateful Dead played She Belongs to Me on 9 nights that survive on tape, fro
 - 8:39[November 8, 1985](https://dialadead.com/show/1985-11-08) — Community War Memorial Auditorium, Rochester, NY
 - 8:15[August 31, 1985](https://dialadead.com/show/1985-08-31) — Manor Downs, Austin, TX
 - 7:51[June 15, 1985](https://dialadead.com/show/1985-06-15) — Greek Theatre, U. Of California, Berkeley, CA
+- 7:40[November 1, 1985](https://dialadead.com/show/1985-11-01) — Richmond Coliseum, Richmond, VA
 - 7:38[November 21, 1985](https://dialadead.com/show/1985-11-21) — Henry J. Kaiser Convention Center, Oakland, CA
-- 7:25[September 15, 1985](https://dialadead.com/show/1985-09-15) — Devore Field, Chula Vista, CA
 
 ## EVERY NIGHT (9)
 

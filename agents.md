@@ -38,8 +38,8 @@ Look for “connectors” in your AI app's settings, choose to add a custom one,
 
 - **One of the first** Grateful Dead MCP servers.
 - **It plays.** Ask for Cornell '77 and you get the music, not a page about it.
-- **One best tape per night,** chosen from 18,000+ recordings. About 9 in 10 are soundboards.
-- **35,000+ performances** of 384 songs, searchable by song and year.
+- **One best tape per night,** chosen from 18,000+ recordings. About 85% are soundboards or matrixes.
+- **37,000+ performances** of 386 songs, searchable by song and year.
 - **It speaks Deadhead:** “Europe '72”, “Wall of Sound”, “Pigpen era”, “5/8/77”.
 - **Dedicated to one band,** made by Deadheads, for Deadheads.
 

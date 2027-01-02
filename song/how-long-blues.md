@@ -20,7 +20,7 @@ The Grateful Dead played How Long Blues on 5 nights that survive on tape, from J
 
 - 4:40[February 12, 1989](https://dialadead.com/show/1989-02-12) — Great Western Forum, Inglewood, CA
 - 4:07[August 19, 1970](https://dialadead.com/show/1970-08-19) — Fillmore West, San Francisco, CA
-- 3:57[July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York City, NY
+- 3:57[July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York, NY
 - 3:29[November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theater, Port Chester, NY
 - 3:23[July 14, 1970](https://dialadead.com/show/1970-07-14) — Euphoria Ballroom, San Rafael, CA
 
@@ -28,7 +28,7 @@ The Grateful Dead played How Long Blues on 5 nights that survive on tape, from J
 
 ### 1970 · 4 nights
 
-- [July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York City, NY
+- [July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York, NY
 - [July 14, 1970](https://dialadead.com/show/1970-07-14) — Euphoria Ballroom, San Rafael, CA
 - [August 19, 1970](https://dialadead.com/show/1970-08-19) — Fillmore West, San Francisco, CA
 - [November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theater, Port Chester, NY

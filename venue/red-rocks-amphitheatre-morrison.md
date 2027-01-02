@@ -34,8 +34,8 @@ The Grateful Dead performed at Red Rocks 20 times. 7/7/78 and 7/8/78 have been r
 - [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 7
 - [Around and Around](https://dialadead.com/song/around-and-around) 7
 - [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 7
+- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 6
 - [The Other One](https://dialadead.com/song/the-other-one) 6
-- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 6
 
 ## EVERY NIGHT (20)
 

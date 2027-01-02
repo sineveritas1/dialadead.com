@@ -20,7 +20,7 @@ The Grateful Dead played Send Me To The Moon on 2 nights that survive on tape, f
 
 ### 1966 · 2 nights
 
-- [March 12, 1966](https://dialadead.com/show/1966-03-12) — Danish Center, ???, CA
+- [March 12, 1966](https://dialadead.com/show/1966-03-12) — Danish Center, Los Angeles, CA
 - [October 2, 1966](https://dialadead.com/show/1966-10-02) — San Francisco State University, San Francisco, CA
 
 ## ASK YOUR AI

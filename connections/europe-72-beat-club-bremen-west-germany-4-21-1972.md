@@ -8,7 +8,7 @@ The video shot for the Beat-Club TV episode was shown in movie theaters in the U
 
 ## HEAR THE NIGHTS IT NAMES
 
-- [April 21, 1972](https://dialadead.com/show/1972-04-21) — Beat Club, Bremen, GE
+- [April 21, 1972](https://dialadead.com/show/1972-04-21) — Beat Club, Bremen, Germany
 
 ## THE FULL STORY
 

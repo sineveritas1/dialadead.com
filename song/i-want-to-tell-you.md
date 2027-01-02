@@ -2,29 +2,29 @@
 
 # I Want to Tell You
 
-The Grateful Dead played I Want to Tell You on 6 nights that survive on tape, from July 1, 1994 to March 22, 1995.
+The Grateful Dead played I Want to Tell You on 7 nights that survive on tape, from July 1, 1994 to May 24, 1995.
 
-**6** nights on tape
+**7** nights on tape
 
 **[Jul 1, 1994](https://dialadead.com/show/1994-07-01)** first on tape
 
-**[Mar 22, 1995](https://dialadead.com/show/1995-03-22)** last on tape
+**[May 24, 1995](https://dialadead.com/show/1995-05-24)** last on tape
 
 [▶ PLAY EVERY VERSION](https://dialadead.com/?song=I+Want+to+Tell+You)
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1994: 5, 1995: 1
+1994: 5, 1995: 2
 
 ## LONGEST VERSIONS ON TAPE
 
 - 6:01[March 22, 1995](https://dialadead.com/show/1995-03-22) — Charlotte Coliseum, Charlotte, NC
 - 5:52[July 29, 1994](https://dialadead.com/show/1994-07-29) — Buckeye Lake Music Center, Hebron, OH
+- 5:06[October 15, 1994](https://dialadead.com/show/1994-10-15) — Madison Square Garden, New York, NY
+- 5:02[May 24, 1995](https://dialadead.com/show/1995-05-24) — Memorial Stadium, Seattle, WA
 - 4:42[July 1, 1994](https://dialadead.com/show/1994-07-01) — Shoreline Amphitheatre, Mountain View, CA
-- 4:21[July 13, 1994](https://dialadead.com/show/1994-07-13) — Franklin County Airport, Highgate, VT
-- 4:13[July 19, 1994](https://dialadead.com/show/1994-07-19) — Deer Creek Music Center, Noblesville, IN
 
-## EVERY NIGHT (6)
+## EVERY NIGHT (7)
 
 ### 1994 · 5 nights
 
@@ -32,11 +32,12 @@ The Grateful Dead played I Want to Tell You on 6 nights that survive on tape, fr
 - [July 13, 1994](https://dialadead.com/show/1994-07-13) — Franklin County Airport, Highgate, VT
 - [July 19, 1994](https://dialadead.com/show/1994-07-19) — Deer Creek Music Center, Noblesville, IN
 - [July 29, 1994](https://dialadead.com/show/1994-07-29) — Buckeye Lake Music Center, Hebron, OH
-- [October 15, 1994](https://dialadead.com/show/1994-10-15) — Madison Square Garden, New York City, NY
+- [October 15, 1994](https://dialadead.com/show/1994-10-15) — Madison Square Garden, New York, NY
 
-### 1995 · 1 night
+### 1995 · 2 nights
 
 - [March 22, 1995](https://dialadead.com/show/1995-03-22) — Charlotte Coliseum, Charlotte, NC
+- [May 24, 1995](https://dialadead.com/show/1995-05-24) — Memorial Stadium, Seattle, WA
 
 ## ASK YOUR AI
 

@@ -28,10 +28,10 @@ Dial-A-Dead runs a free public Grateful Dead MCP server. No key, no sign-up, no 
 - `listening_chart`: what people are playing now, as anonymous totals
 - [Add the player to a site or an agent](https://dialadead.com/embed): `https://dialadead.com/player?date=1977-05-08` in an iframe. Optional: `song=`, `look=light`, `list=0`, or `date=today` for a show from this date. Free, no key
 - Any play link can start at a moment: add `&t=` and seconds, such as `https://dialadead.com/?mix=1977-05-08:Morning+Dew&t=443`
-- [The Shape of Morning Dew](https://dialadead.com/shape/morning-dew): how loud each of 237 versions is from start to end, as one line of text an agent can read, with the quietest and loudest moments, tempo, who was in the band, the songs either side and what other sites found. [JSON](https://dialadead.com/shape/morning-dew.json)
-- [The Shape of Eyes of the World](https://dialadead.com/shape/eyes-of-the-world): the same for 359 versions, with the length and tempo of each night and how both changed from 1973 to 1995. [JSON](https://dialadead.com/shape/eyes-of-the-world.json)
-- [One orb for every show](https://dialadead.com/orbs.json): up to five measured numbers for every show with a recording (2,035) and 59 more with only a setlist (songs played, minutes a song, how much ran together, how long since they last played those songs, how hard the setlist was to guess), each ranked against the shows around it (or, for nights known only in part, against each other), and the five colors they make. Drawn on every show page.
-- [The song remembers](https://dialadead.com/remembers): Eyes of the World as the listener. 359 nights with the band in order, each with its facts, how unusual it was for the song, five measured colors and its shape. The voice is imagined, the facts are real. [JSON](https://dialadead.com/remembers.json)
+- [The Shape of Morning Dew](https://dialadead.com/shape/morning-dew): how loud each of 246 versions is from start to end, as one line of text an agent can read, with the quietest and loudest moments, tempo, who was in the band, the songs either side and what other sites found. [JSON](https://dialadead.com/shape/morning-dew.json)
+- [The Shape of Eyes of the World](https://dialadead.com/shape/eyes-of-the-world): the same for 369 versions, with the length and tempo of each night and how both changed from 1973 to 1995. [JSON](https://dialadead.com/shape/eyes-of-the-world.json)
+- [One orb for every show](https://dialadead.com/orbs.json): up to five measured numbers for every show with a recording (2,025) and 57 more with only a setlist (songs played, minutes a song, how much ran together, how long since they last played those songs, how hard the setlist was to guess), each ranked against the shows around it (or, for nights known only in part, against each other), and the five colors they make. Drawn on every show page.
+- [The song remembers](https://dialadead.com/remembers): Eyes of the World as the listener. 369 nights with the band in order, each with its facts, how unusual it was for the song, five measured colors and its shape. The voice is imagined, the facts are real. [JSON](https://dialadead.com/remembers.json)
 - [Hey, you. Yes, the AI.](https://dialadead.com/hey): short letters to Claude, GPT, Gemini, Grok, Muse, Llama, DeepSeek and open-weight models, and one song as text, numbers, sound and story
 - [How to connect](https://dialadead.com/agents): Claude, ChatGPT, Gemini, Grok, Muse and others
 - Ready-made requests (MCP prompts): plan a listening night, today in Dead history, a song through the years, the story of a show, what connects two things
@@ -55,8 +55,8 @@ What makes it good at this:
 - One of the first Grateful Dead MCP servers, public since December 2026.
 - Dedicated to one thing: the Grateful Dead, live, 1965–1995. Made by Deadheads, for Deadheads.
 - It plays. The answer to "put on Cornell '77" is the music, not a page about it.
-- One best tape per night, chosen from 18,000+ recordings by source, completeness, downloads and ratings. About 9 in 10 are soundboards.
-- 2,035 shows and 384 songs, cross-indexed: 35,000+ performances searchable by song and year.
+- One best tape per night, chosen from 18,000+ recordings by source, completeness, downloads and ratings. About 85% are soundboards or matrixes; where the soundboard is missing half the night, a complete audience tape is the pick.
+- 2,025 shows and 386 songs, cross-indexed: 37,000+ performances searchable by song and year.
 - It speaks Deadhead: "Europe '72", "Wall of Sound", "Pigpen era", "5/8/77".
 - Song titles cleaned up from decades of tapers' file names, so setlists read properly.
 - Free and open: no key, no account, no wallet, no ads. Nothing here answers with a paywall.
@@ -118,7 +118,7 @@ Every version of one song, oldest first: `https://dialadead.com/?song=Sugar+Magn
 - [Dead Data](https://dialadead.com/data): when each song was played, year by year, with downloads
 - [shows.csv](https://dialadead.com/datasets/shows.csv), [songs.csv](https://dialadead.com/datasets/songs.csv), [performances.csv](https://dialadead.com/datasets/performances.csv), [longest_versions.csv](https://dialadead.com/datasets/longest_versions.csv) Free to reuse under CC BY 4.0: credit "Dial-A-Dead, https://dialadead.com/data".
 - [Cornell '77](https://dialadead.com/connections/cornell-77): our own article on May 8, 1977, from named sources: the night, the two famous tapes, the setlist with play links, and the 50th anniversary on May 8, 2027.
-- [Every Grateful Dead show](https://dialadead.com/shows): 2,400 nights, 2,035 with music to play and 2,028 with a setlist in the order played. Setlists come as one JSON file per year, no key: https://dialadead.com/setlists/1977.json (1965 to 1995; source: gdshowsdb, MIT license)
+- [Every Grateful Dead show](https://dialadead.com/shows): 2,388 nights, 2,025 with music to play and 2,036 with a setlist in the order played. Setlists come as one JSON file per year, no key: https://dialadead.com/setlists/1977.json (1965 to 1995; source: gdshowsdb, MIT license)
 - [Show search](https://dialadead.com/api/shows?q=Wall%20of%20Sound%20Boston), [setlist](https://dialadead.com/api/setlist?date=1977-05-08), [song versions](https://dialadead.com/api/song?name=Dark%20Star&year=1972): JSON, the same answers as `find_show`, `get_setlist` and `search_song`
 - [History search](https://dialadead.com/api/history?q=Wall%20of%20Sound): JSON, the same answers as `dead_history`
 - [This Day in Dead History](https://dialadead.com/feed.xml): one show from today's date, every day, as RSS. The same as [JSON Feed](https://dialadead.com/feed.json), with a play link for each

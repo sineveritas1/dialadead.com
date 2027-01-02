@@ -76,7 +76,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1969 · 1 night
 
-- [June 1, 1969](https://dialadead.com/show/1969-06-01) — Avalon Ballroom, San Framcisco, CA
+- [June 1, 1969](https://dialadead.com/show/1969-06-01) — Avalon Ballroom, San Francisco, CA
 
 ## CONNECTED
 

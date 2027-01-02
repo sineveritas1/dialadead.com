@@ -24,12 +24,12 @@ From 1967 through 1989, the [Grateful Dead](https://dialadead.com/connections/gr
 
 - [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 17
 - [Don't Ease Me In](https://dialadead.com/song/dont-ease-me-in) 16
+- [Not Fade Away](https://dialadead.com/song/not-fade-away) 16
 - [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 16
 - [Mexicali Blues](https://dialadead.com/song/mexicali-blues) 16
 - [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 15
-- [Not Fade Away](https://dialadead.com/song/not-fade-away) 15
-- [The Other One](https://dialadead.com/song/the-other-one) 14
-- [Jack Straw](https://dialadead.com/song/jack-straw) 14
+- [The Other One](https://dialadead.com/song/the-other-one) 15
+- [Cassidy](https://dialadead.com/song/cassidy) 15
 
 ## EVERY NIGHT (56)
 

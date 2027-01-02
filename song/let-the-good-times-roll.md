@@ -2,9 +2,9 @@
 
 # Let the Good Times Roll
 
-The Grateful Dead played Let the Good Times Roll on 44 nights that survive on tape, from April 30, 1988 to May 29, 1995. The most on tape from one year is 11, in 1989.
+The Grateful Dead played Let the Good Times Roll on 48 nights that survive on tape, from April 30, 1988 to May 29, 1995. The most on tape from one year is 11, in 1988.
 
-**44** nights on tape
+**48** nights on tape
 
 **[Apr 30, 1988](https://dialadead.com/show/1988-04-30)** first on tape
 
@@ -14,15 +14,15 @@ The Grateful Dead played Let the Good Times Roll on 44 nights that survive on ta
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1988: 9, 1989: 11, 1990: 8, 1991: 4, 1992: 3, 1993: 4, 1994: 3, 1995: 2
+1988: 11, 1989: 11, 1990: 8, 1991: 4, 1992: 4, 1993: 4, 1994: 4, 1995: 2
 
 ## LONGEST VERSIONS ON TAPE
 
 - 7:08[September 12, 1988](https://dialadead.com/show/1988-09-12) — The Spectrum, Philadelphia, PA
-- 6:12[September 14, 1991](https://dialadead.com/show/1991-09-14) — Madison Square Garden, NYC, NY
-- 5:38[September 14, 1988](https://dialadead.com/show/1988-09-14) — Madison Square Garden, NYC, NY
+- 6:12[September 14, 1991](https://dialadead.com/show/1991-09-14) — Madison Square Garden, New York, NY
+- 5:44[July 30, 1988](https://dialadead.com/show/1988-07-30) — Laguna Seca Recreation Area, Monterey, CA
+- 5:38[September 14, 1988](https://dialadead.com/show/1988-09-14) — Madison Square Garden, New York, NY
 - 5:38[June 16, 1990](https://dialadead.com/show/1990-06-16) — Shoreline Amphitheatre, Mountain View, CA
-- 5:34[May 6, 1989](https://dialadead.com/show/1989-05-06) — Frost Amphitheatre, Palo Alto, CA
 
 ## WHAT CAME NEXT
 
@@ -36,16 +36,18 @@ The songs that most often followed Let the Good Times Roll in the same set, out 
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (44)
+## EVERY NIGHT (48)
 
-### 1988 · 9 nights
+### 1988 · 11 nights
 
 - [April 30, 1988](https://dialadead.com/show/1988-04-30) — Frost Amphitheatre, Palo Alto, CA
+- [June 22, 1988](https://dialadead.com/show/1988-06-22) — Alpine Valley Music Theatre, East Troy, WI
+- [July 30, 1988](https://dialadead.com/show/1988-07-30) — Laguna Seca Recreation Area, Monterey, CA
 - [September 3, 1988](https://dialadead.com/show/1988-09-03) — Capital Centre, Landover, MD
 - [September 8, 1988](https://dialadead.com/show/1988-09-08) — The Spectrum, Philadelphia, PA
 - [September 12, 1988](https://dialadead.com/show/1988-09-12) — The Spectrum, Philadelphia, PA
-- [September 14, 1988](https://dialadead.com/show/1988-09-14) — Madison Square Garden, NYC, NY
-- [September 23, 1988](https://dialadead.com/show/1988-09-23) — Madison Square Garden, NYC, NY
+- [September 14, 1988](https://dialadead.com/show/1988-09-14) — Madison Square Garden, New York, NY
+- [September 23, 1988](https://dialadead.com/show/1988-09-23) — Madison Square Garden, New York, NY
 - [October 21, 1988](https://dialadead.com/show/1988-10-21) — Reunion Arena, Dallas, TX
 - [December 9, 1988](https://dialadead.com/show/1988-12-09) — Long Beach Arena, Long Beach, CA
 - [December 31, 1988](https://dialadead.com/show/1988-12-31) — Oakland Coliseum Arena, Oakland, CA
@@ -60,7 +62,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [August 19, 1989](https://dialadead.com/show/1989-08-19) — Greek Theatre, U. Of California, Berkeley, CA
 - [September 29, 1989](https://dialadead.com/show/1989-09-29) — Shoreline Amphitheatre, Mountain View, CA
 - [October 11, 1989](https://dialadead.com/show/1989-10-11) — Meadowlands Arena, East Rutherford, NJ
-- [October 15, 1989](https://dialadead.com/show/1989-10-15) — Brendan Byrne Arena, East Rutherford , NJ
+- [October 15, 1989](https://dialadead.com/show/1989-10-15) — Brendan Byrne Arena, East Rutherford, NJ
 - [December 8, 1989](https://dialadead.com/show/1989-12-08) — Great Western Forum, Inglewood, CA
 - [December 28, 1989](https://dialadead.com/show/1989-12-28) — Coliseum Arean, Oakland, CA
 
@@ -79,14 +81,15 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [April 4, 1991](https://dialadead.com/show/1991-04-04) — The Omni, Atlanta, GA
 - [September 4, 1991](https://dialadead.com/show/1991-09-04) — Richfield Coliseum, Richfield, OH
-- [September 14, 1991](https://dialadead.com/show/1991-09-14) — Madison Square Garden, NYC, NY
+- [September 14, 1991](https://dialadead.com/show/1991-09-14) — Madison Square Garden, New York, NY
 - [September 24, 1991](https://dialadead.com/show/1991-09-24) — Boston Garden, Boston, MA
 
-### 1992 · 3 nights
+### 1992 · 4 nights
 
 - [March 8, 1992](https://dialadead.com/show/1992-03-08) — Capital Centre, Landover, MD
 - [March 16, 1992](https://dialadead.com/show/1992-03-16) — The Spectrum, Philadelphia, PA
 - [May 25, 1992](https://dialadead.com/show/1992-05-25) — Shoreline Amphitheatre, Mountain View, CA
+- [December 5, 1992](https://dialadead.com/show/1992-12-05) — Compton Terrace Amphitheatre, Tempe, AZ
 
 ### 1993 · 4 nights
 
@@ -95,8 +98,9 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 23, 1993](https://dialadead.com/show/1993-06-23) — Deer Creek Music Center, Noblesville, IN
 - [December 8, 1993](https://dialadead.com/show/1993-12-08) — Sports Arena, Los Angeles, CA
 
-### 1994 · 3 nights
+### 1994 · 4 nights
 
+- [March 28, 1994](https://dialadead.com/show/1994-03-28) — Nassau Coliseum, Uniondale, NY
 - [June 24, 1994](https://dialadead.com/show/1994-06-24) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - [July 13, 1994](https://dialadead.com/show/1994-07-13) — Franklin County Airport, Highgate, VT
 - [September 28, 1994](https://dialadead.com/show/1994-09-28) — Boston Garden, Boston, MA

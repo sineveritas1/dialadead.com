@@ -2,9 +2,9 @@
 
 # Take Me to the River
 
-The Grateful Dead played Take Me to the River on 3 nights that survive on tape, from April 1, 1995 to July 6, 1995.
+The Grateful Dead played Take Me to the River on 4 nights that survive on tape, from April 1, 1995 to July 6, 1995.
 
-**3** nights on tape
+**4** nights on tape
 
 **[Apr 1, 1995](https://dialadead.com/show/1995-04-01)** first on tape
 
@@ -14,13 +14,21 @@ The Grateful Dead played Take Me to the River on 3 nights that survive on tape, 
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1995: 3
+1995: 4
 
-## EVERY NIGHT (3)
+## LONGEST VERSIONS ON TAPE
 
-### 1995 · 3 nights
+- 6:18[June 21, 1995](https://dialadead.com/show/1995-06-21) — Knickerbocker Arena, Albany, NY
+- 4:54[June 30, 1995](https://dialadead.com/show/1995-06-30) — Three Rivers Stadium, Pittsburgh, PA
+- 4:50[July 6, 1995](https://dialadead.com/show/1995-07-06) — Riverport Amphitheatre, Maryland Heights, MO
+- 4:10[April 1, 1995](https://dialadead.com/show/1995-04-01) — Pyramid Arena, Memphis, TN
+
+## EVERY NIGHT (4)
+
+### 1995 · 4 nights
 
 - [April 1, 1995](https://dialadead.com/show/1995-04-01) — Pyramid Arena, Memphis, TN
+- [June 21, 1995](https://dialadead.com/show/1995-06-21) — Knickerbocker Arena, Albany, NY
 - [June 30, 1995](https://dialadead.com/show/1995-06-30) — Three Rivers Stadium, Pittsburgh, PA
 - [July 6, 1995](https://dialadead.com/show/1995-07-06) — Riverport Amphitheatre, Maryland Heights, MO
 

@@ -7,15 +7,15 @@ Skeletons from the Closet: The Best of [Grateful Dead](https://dialadead.com/con
 ## HEAR ITS SONGS LIVE
 
 - [The Golden Road (To Unlimited Devotion)](https://dialadead.com/song/the-golden-road-to-unlimited-devotion) 2
-- [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 313
-- [St. Stephen](https://dialadead.com/song/st-stephen) 146
+- [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 323
+- [St. Stephen](https://dialadead.com/song/st-stephen) 153
 - [Rosemary](https://dialadead.com/song/rosemary) 2
-- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 305
-- [Casey Jones](https://dialadead.com/song/casey-jones) 285
-- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 285
-- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 569
-- [Mexicali Blues](https://dialadead.com/song/mexicali-blues) 411
-- [One More Saturday Night](https://dialadead.com/song/one-more-saturday-night) 314
+- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 316
+- [Casey Jones](https://dialadead.com/song/casey-jones) 300
+- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 298
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 583
+- [Mexicali Blues](https://dialadead.com/song/mexicali-blues) 432
+- [One More Saturday Night](https://dialadead.com/song/one-more-saturday-night) 330
 
 ## THE FULL STORY
 

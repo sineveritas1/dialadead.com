@@ -4,7 +4,7 @@
 
 Vincent Leo Welnick (February 21, 1951 – June 2, 2006) was an American keyboardist and singer-songwriter, best known for playing with the band The Tubes during the 1970s and 1980s and with the [Grateful Dead](https://dialadead.com/connections/grateful-dead) in the 1990s. He was inducted into the Rock and Roll Hall of Fame in 1994 as a member of the Grateful Dead.
 
-**385** nights on tape while in the band
+**384** nights on tape while in the band
 
 **[Sep 7, 1990](https://dialadead.com/show/1990-09-07)** first of them
 

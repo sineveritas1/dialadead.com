@@ -24,12 +24,12 @@ The [Grateful Dead](https://dialadead.com/connections/grateful-dead) played two 
 
 - [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 9
 - [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 9
-- [El Paso](https://dialadead.com/song/el-paso) 7
+- [El Paso](https://dialadead.com/song/el-paso) 8
 - [Mr. Charlie](https://dialadead.com/song/mr-charlie) 7
+- [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) 7
 - [Black Throated Wind](https://dialadead.com/song/black-throated-wind) 7
 - [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 6
-- [Casey Jones](https://dialadead.com/song/casey-jones) 6
-- [Deal](https://dialadead.com/song/deal) 6
+- [Not Fade Away](https://dialadead.com/song/not-fade-away) 6
 
 ## EVERY NIGHT (12)
 

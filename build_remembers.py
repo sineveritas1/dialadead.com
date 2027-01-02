@@ -13,7 +13,7 @@ import json, math, struct, zlib
 from datetime import date
 PATH, SONG, WARM = '/remembers', 'Eyes of the World', 12
 TITLE = 'The song remembers'
-DESC = 'Eyes of the World tells its own life: 359 nights with the Grateful Dead, in order, with a liquid orb that shows how unusual each night was. Real facts, an imagined voice.'
+DESC = 'Eyes of the World tells its own life: 369 nights with the Grateful Dead, in order, with a liquid orb that shows how unusual each night was. Real facts, an imagined voice.'
 MOODS = [(0, 'familiar'), (10, 'at ease'), (20, 'a little new'), (32, 'awake'), (45, 'surprised'), (60, 'far from home'), (78, 'never like this')]
 READS = ['length', 'tempo', 'quiet', 'peak', 'shape']
 # one color for each reading: cool is less than usual for the song, green is usual, warm is more. Before it has a usual, every color at once.

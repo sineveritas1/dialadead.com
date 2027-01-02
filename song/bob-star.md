@@ -19,14 +19,14 @@ The Grateful Dead played Bob Star on 2 nights that survive on tape, from April 1
 ## LONGEST VERSIONS ON TAPE
 
 - 6:01[April 15, 1983](https://dialadead.com/show/1983-04-15) — War Memorial Auditorium, Rochester, NY
-- 1:39[April 16, 1983](https://dialadead.com/show/1983-04-16) — Brendan Byrne Arena, East Rutherford , NJ
+- 1:39[April 16, 1983](https://dialadead.com/show/1983-04-16) — Brendan Byrne Arena, East Rutherford, NJ
 
 ## EVERY NIGHT (2)
 
 ### 1983 · 2 nights
 
 - [April 15, 1983](https://dialadead.com/show/1983-04-15) — War Memorial Auditorium, Rochester, NY
-- [April 16, 1983](https://dialadead.com/show/1983-04-16) — Brendan Byrne Arena, East Rutherford , NJ
+- [April 16, 1983](https://dialadead.com/show/1983-04-16) — Brendan Byrne Arena, East Rutherford, NJ
 
 ## ASK YOUR AI
 

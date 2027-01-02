@@ -4,7 +4,7 @@
 
 Mickey Hart (born Michael Steven Hartman, September 11, 1943) is an American percussionist. He is best known as one of the two drummers of the rock band [Grateful Dead](https://dialadead.com/connections/grateful-dead). He was a member of the Grateful Dead from September 1967 until February 1971, and again from October 1974 until their final show in July 1995. He and fellow Dead drummer [Bill Kreutzmann](https://dialadead.com/connections/bill-kreutzmann) earned the nickname "[the rhythm devils](https://dialadead.com/connections/rhythm-devils)".
 
-**1,712** nights on tape while in the band
+**1,702** nights on tape while in the band
 
 **[Oct 20, 1967](https://dialadead.com/show/1967-10-20)** first of them
 

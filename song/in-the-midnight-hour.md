@@ -2,9 +2,9 @@
 
 # In the Midnight Hour
 
-The Grateful Dead played In the Midnight Hour on 38 nights that survive on tape, from March 12, 1966 to October 17, 1994. The most on tape from one year is 7, in 1985. The longest gap between tapes is 11.7 years, from April 29, 1971 to December 31, 1982.
+The Grateful Dead played In the Midnight Hour on 40 nights that survive on tape, from March 12, 1966 to October 17, 1994. The most on tape from one year is 7, in 1985. The longest gap between tapes is 11.7 years, from April 29, 1971 to December 31, 1982.
 
-**38** nights on tape
+**40** nights on tape
 
 **[Mar 12, 1966](https://dialadead.com/show/1966-03-12)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played In the Midnight Hour on 38 nights that survive on tape,
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1966: 3, 1967: 1, 1968: 2, 1969: 2, 1970: 3, 1971: 3, 1982: 1, 1983: 1, 1984: 1, 1985: 7, 1986: 4, 1987: 2, 1988: 1, 1989: 1, 1991: 1, 1992: 1, 1993: 1, 1994: 3
+1966: 3, 1967: 1, 1968: 2, 1969: 2, 1970: 5, 1971: 3, 1982: 1, 1983: 1, 1984: 1, 1985: 7, 1986: 4, 1987: 2, 1988: 1, 1989: 1, 1991: 1, 1992: 1, 1993: 1, 1994: 3
 
 ## THE STORY
 
@@ -44,11 +44,11 @@ The songs that most often followed In the Midnight Hour in the same set, out of 
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (38)
+## EVERY NIGHT (40)
 
 ### 1966 · 3 nights
 
-- [March 12, 1966](https://dialadead.com/show/1966-03-12) — Danish Center, ???, CA
+- [March 12, 1966](https://dialadead.com/show/1966-03-12) — Danish Center, Los Angeles, CA
 - [September 16, 1966](https://dialadead.com/show/1966-09-16) — Avalon Ballroom, San Francisco, CA
 - [November 19, 1966](https://dialadead.com/show/1966-11-19) — Fillmore Auditorium, San Francisco, CA
 
@@ -66,17 +66,19 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [November 2, 1969](https://dialadead.com/show/1969-11-02) — Family Dog at the Great Highway, San Francisco, CA
 - [December 30, 1969](https://dialadead.com/show/1969-12-30) — Boston Tea Party, Boston, MA
 
-### 1970 · 3 nights
+### 1970 · 5 nights
 
 - [February 4, 1970](https://dialadead.com/show/1970-02-04) — Family Dog at the Great Highway, San Francisco, CA
+- [March 21, 1970](https://dialadead.com/show/1970-03-21) — Capitol Theater, Port Chester, NY
 - [June 4, 1970](https://dialadead.com/show/1970-06-04) — Fillmore West, San Francisco, CA
+- [November 13, 1970](https://dialadead.com/show/1970-11-13) — 46th Street Rock Palace, Brooklyn, NY
 - [December 27, 1970](https://dialadead.com/show/1970-12-27) — Legion Stadium, El Monte, CA
 
 ### 1971 · 3 nights
 
 - [April 6, 1971](https://dialadead.com/show/1971-04-06) — Manhattan Center, New York, NY
 - [April 10, 1971](https://dialadead.com/show/1971-04-10) — East Hall, Franklin & Marshall College, Lancaster, PA
-- [April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York City, NY
+- [April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York, NY
 
 ### 1982 · 1 night
 
@@ -95,7 +97,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 8, 1985](https://dialadead.com/show/1985-04-08) — The Spectrum, Philadelphia, PA
 - [June 16, 1985](https://dialadead.com/show/1985-06-16) — Greek Theater, Berkeley, CA
 - [June 27, 1985](https://dialadead.com/show/1985-06-27) — Saratoga Performing Arts Center, Saratoga Springs, NY
-- [October 26, 1985](https://dialadead.com/show/1985-10-26) — Sun Dome, Tampa, Fl
+- [October 26, 1985](https://dialadead.com/show/1985-10-26) — Sun Dome, Tampa, FL
 - [November 7, 1985](https://dialadead.com/show/1985-11-07) — Community War Memorial Auditorium, Rochester, NY
 - [November 21, 1985](https://dialadead.com/show/1985-11-21) — Henry J. Kaiser Convention Center, Oakland, CA
 - [December 31, 1985](https://dialadead.com/show/1985-12-31) — Oakland-Alameda County Coliseum, Oakland, CA

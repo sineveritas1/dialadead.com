@@ -2,9 +2,9 @@
 
 # Never Trust a Woman
 
-The Grateful Dead played Never Trust a Woman on 35 nights that survive on tape, from August 28, 1981 to July 23, 1990. The most on tape from one year is 8, in 1981.
+The Grateful Dead played Never Trust a Woman on 36 nights that survive on tape, from August 28, 1981 to July 23, 1990. The most on tape from one year is 8, in 1981.
 
-**35** nights on tape
+**36** nights on tape
 
 **[Aug 28, 1981](https://dialadead.com/show/1981-08-28)** first on tape
 
@@ -14,17 +14,17 @@ The Grateful Dead played Never Trust a Woman on 35 nights that survive on tape, 
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1981: 8, 1982: 5, 1984: 2, 1985: 2, 1986: 1, 1987: 6, 1988: 6, 1989: 3, 1990: 2
+1981: 8, 1982: 5, 1984: 2, 1985: 2, 1986: 2, 1987: 6, 1988: 6, 1989: 3, 1990: 2
 
 ## LONGEST VERSIONS ON TAPE
 
 - 10:30[July 23, 1990](https://dialadead.com/show/1990-07-23) — World Music Theater, Tinley Park, IL
 - 10:01[August 26, 1988](https://dialadead.com/show/1988-08-26) — Tacoma Dome, Tacoma, WA
 - 9:19[October 16, 1989](https://dialadead.com/show/1989-10-16) — Meadowlands Arena, East Rutherford, NJ
-- 9:13[June 21, 1984](https://dialadead.com/show/1984-06-21) — Kingswood Music Theatre, Maple, Ontario
+- 9:13[June 21, 1984](https://dialadead.com/show/1984-06-21) — Kingswood Music Theatre, Maple, Ontario, Canada
 - 8:31[September 10, 1985](https://dialadead.com/show/1985-09-10) — Henry J. Kaiser Convention Center, Oakland, CA
 
-## EVERY NIGHT (35)
+## EVERY NIGHT (36)
 
 ### 1981 · 8 nights
 
@@ -48,15 +48,16 @@ The Grateful Dead played Never Trust a Woman on 35 nights that survive on tape, 
 ### 1984 · 2 nights
 
 - [April 26, 1984](https://dialadead.com/show/1984-04-26) — Providence Civic Center, Providence, RI
-- [June 21, 1984](https://dialadead.com/show/1984-06-21) — Kingswood Music Theatre, Maple, Ontario
+- [June 21, 1984](https://dialadead.com/show/1984-06-21) — Kingswood Music Theatre, Maple, Ontario, Canada
 
 ### 1985 · 2 nights
 
 - [September 10, 1985](https://dialadead.com/show/1985-09-10) — Henry J. Kaiser Convention Center, Oakland, CA
 - [November 17, 1985](https://dialadead.com/show/1985-11-17) — Long Beach Arena, Long Beach, CA
 
-### 1986 · 1 night
+### 1986 · 2 nights
 
+- [March 28, 1986](https://dialadead.com/show/1986-03-28) — Cumberland County Civic Center, Portland, ME
 - [May 11, 1986](https://dialadead.com/show/1986-05-11) — Frost Amphitheatre - Stanford University, Palo Alto, CA
 
 ### 1987 · 6 nights
@@ -70,12 +71,12 @@ The Grateful Dead played Never Trust a Woman on 35 nights that survive on tape, 
 
 ### 1988 · 6 nights
 
-- [April 4, 1988](https://dialadead.com/show/1988-04-04) — Civic Center, Hartford , CT
+- [April 4, 1988](https://dialadead.com/show/1988-04-04) — Civic Center, Hartford, CT
 - [June 19, 1988](https://dialadead.com/show/1988-06-19) — Alpine Valley Music Theatre, East Troy, WI
 - [July 15, 1988](https://dialadead.com/show/1988-07-15) — Greek Theatre, U. Of California, Berkeley, CA
 - [August 26, 1988](https://dialadead.com/show/1988-08-26) — Tacoma Dome, Tacoma, WA
-- [September 18, 1988](https://dialadead.com/show/1988-09-18) — Madison Square Garden, NYC, NY
-- [October 16, 1988](https://dialadead.com/show/1988-10-16) — Bayfront Center, St. Petersburg , FL
+- [September 18, 1988](https://dialadead.com/show/1988-09-18) — Madison Square Garden, New York, NY
+- [October 16, 1988](https://dialadead.com/show/1988-10-16) — Bayfront Center, St. Petersburg, FL
 
 ### 1989 · 3 nights
 

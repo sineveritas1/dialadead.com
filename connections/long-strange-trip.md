@@ -14,7 +14,7 @@ Long Strange Trip was nominated for a Grammy Award for Best Music Film.
 
 ## NIGHTS IN THIS STORY
 
-- [May 24, 1970](https://dialadead.com/show/1970-05-24) — Newcastle-Under-Lyme, Newcastle, EN
+- [May 24, 1970](https://dialadead.com/show/1970-05-24) — Newcastle-Under-Lyme, Newcastle-under-Lyme, England
 
 ## THE FULL STORY
 

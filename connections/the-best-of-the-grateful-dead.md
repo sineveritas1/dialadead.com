@@ -8,38 +8,38 @@ The Best of the Grateful Dead includes songs from all the studio albums in the b
 
 ## HEAR ITS SONGS LIVE
 
-- [Cream Puff War](https://dialadead.com/song/cream-puff-war) 12
+- [Cream Puff War](https://dialadead.com/song/cream-puff-war) 13
 - [The Golden Road (To Unlimited Devotion)](https://dialadead.com/song/the-golden-road-to-unlimited-devotion) 2
 - [Born Cross-Eyed](https://dialadead.com/song/born-cross-eyed) 10
-- [Dark Star](https://dialadead.com/song/dark-star) 205
-- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 518
-- [St. Stephen](https://dialadead.com/song/st-stephen) 146
-- [Truckin'](https://dialadead.com/song/truckin) 508
-- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 305
-- [Casey Jones](https://dialadead.com/song/casey-jones) 285
-- [Easy Wind](https://dialadead.com/song/easy-wind) 40
-- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 285
-- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 569
-- [Ripple](https://dialadead.com/song/ripple) 39
-- [Box of Rain](https://dialadead.com/song/box-of-rain) 152
-- [Eyes of the World](https://dialadead.com/song/eyes-of-the-world) 366
-- [Scarlet Begonias](https://dialadead.com/song/scarlet-begonias) 303
-- [The Music Never Stopped](https://dialadead.com/song/the-music-never-stopped) 213
-- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 371
-- [Fire on the Mountain](https://dialadead.com/song/fire-on-the-mountain) 248
-- [Terrapin Station](https://dialadead.com/song/terrapin-station) 292
+- [Dark Star](https://dialadead.com/song/dark-star) 212
+- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 540
+- [St. Stephen](https://dialadead.com/song/st-stephen) 153
+- [Truckin'](https://dialadead.com/song/truckin) 518
+- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 316
+- [Casey Jones](https://dialadead.com/song/casey-jones) 300
+- [Easy Wind](https://dialadead.com/song/easy-wind) 41
+- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 298
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 583
+- [Ripple](https://dialadead.com/song/ripple) 42
+- [Box of Rain](https://dialadead.com/song/box-of-rain) 156
+- [Eyes of the World](https://dialadead.com/song/eyes-of-the-world) 375
+- [Scarlet Begonias](https://dialadead.com/song/scarlet-begonias) 314
+- [The Music Never Stopped](https://dialadead.com/song/the-music-never-stopped) 233
+- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 385
+- [Fire on the Mountain](https://dialadead.com/song/fire-on-the-mountain) 257
+- [Terrapin Station](https://dialadead.com/song/terrapin-station) 301
 - [Unbroken Chain](https://dialadead.com/song/unbroken-chain) 11
-- [I Need a Miracle](https://dialadead.com/song/i-need-a-miracle) 262
-- [Shakedown Street](https://dialadead.com/song/shakedown-street) 162
-- [Far from Me](https://dialadead.com/song/far-from-me) 68
-- [Feel Like a Stranger](https://dialadead.com/song/feel-like-a-stranger) 194
-- [Touch of Grey](https://dialadead.com/song/touch-of-grey) 206
-- [Throwing Stones](https://dialadead.com/song/throwing-stones) 259
-- [Hell in a Bucket](https://dialadead.com/song/hell-in-a-bucket) 205
+- [I Need a Miracle](https://dialadead.com/song/i-need-a-miracle) 272
+- [Shakedown Street](https://dialadead.com/song/shakedown-street) 163
+- [Far from Me](https://dialadead.com/song/far-from-me) 72
+- [Feel Like a Stranger](https://dialadead.com/song/feel-like-a-stranger) 203
+- [Touch of Grey](https://dialadead.com/song/touch-of-grey) 208
+- [Throwing Stones](https://dialadead.com/song/throwing-stones) 261
+- [Hell in a Bucket](https://dialadead.com/song/hell-in-a-bucket) 213
 - [Black Muddy River](https://dialadead.com/song/black-muddy-river) 65
-- [Blow Away](https://dialadead.com/song/blow-away) 21
-- [Foolish Heart](https://dialadead.com/song/foolish-heart) 82
-- [Standing on the Moon](https://dialadead.com/song/standing-on-the-moon) 73
+- [Blow Away](https://dialadead.com/song/blow-away) 23
+- [Foolish Heart](https://dialadead.com/song/foolish-heart) 86
+- [Standing on the Moon](https://dialadead.com/song/standing-on-the-moon) 76
 
 ## THE FULL STORY
 

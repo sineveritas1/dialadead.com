@@ -8,15 +8,16 @@ Rare Cuts and Oddities 1966 was re-released as a limited-edition, two-disc LP in
 
 ## HEAR ITS SONGS LIVE
 
-- [Caution (Do Not Stop on Tracks)](https://dialadead.com/song/caution-do-not-stop-on-tracks) 49
-- [I'm a King Bee](https://dialadead.com/song/im-a-king-bee) 34
+- [Caution (Do Not Stop on Tracks)](https://dialadead.com/song/caution-do-not-stop-on-tracks) 50
+- [I'm a King Bee](https://dialadead.com/song/im-a-king-bee) 35
 - [Hey Little One](https://dialadead.com/song/hey-little-one) 4
 - [You See a Broken Heart](https://dialadead.com/song/you-see-a-broken-heart) 2
-- [Cream Puff War](https://dialadead.com/song/cream-puff-war) 12
-- [Silver Threads and Golden Needles](https://dialadead.com/song/silver-threads-and-golden-needles) 10
-- [Standing on the Corner](https://dialadead.com/song/standing-on-the-corner) 3
-- [Not Fade Away](https://dialadead.com/song/not-fade-away) 527
-- [Big Railroad Blues](https://dialadead.com/song/big-railroad-blues) 165
+- [Cream Puff War](https://dialadead.com/song/cream-puff-war) 13
+- [Sick and Tired](https://dialadead.com/song/sick-and-tired) 2
+- [Silver Threads and Golden Needles](https://dialadead.com/song/silver-threads-and-golden-needles) 12
+- [Standing on the Corner](https://dialadead.com/song/standing-on-the-corner) 4
+- [Not Fade Away](https://dialadead.com/song/not-fade-away) 538
+- [Big Railroad Blues](https://dialadead.com/song/big-railroad-blues) 172
 - [Walking the Dog](https://dialadead.com/song/walking-the-dog) 6
 
 ## THE FULL STORY
@@ -34,7 +35,7 @@ Rare Cuts and Oddities 1966 was re-released as a limited-edition, two-disc LP in
 - "[Silver Threads and Golden Needles](https://dialadead.com/song/silver-threads-and-golden-needles)" (Dick Reynolds, Jack Rhodes) – 3:00
 - "[Not Fade Away](https://dialadead.com/song/not-fade-away)" (Buddy Holly, Norman Petty) – 3:51
 - "[Big Railroad Blues](https://dialadead.com/song/big-railroad-blues)" (Noah Lewis) – 3:10
-- "Sick and Tired" (Dave Bartholomew, Chris Kenner) – 3:19
+- "[Sick and Tired](https://dialadead.com/song/sick-and-tired)" (Dave Bartholomew, Chris Kenner) – 3:19
 - "Empty Heart" (Mick Jagger, Brian Jones, Keith Richards, Charlie Watts, Bill Wyman) – 6:18
 - "Gangster of Love" (Johnny "Guitar" Watson) – 4:35
 - "Don't Mess Up a Good Thing" (Oliver Sain) – 2:56

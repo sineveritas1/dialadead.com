@@ -2,13 +2,13 @@
 
 # Every Grateful Dead show
 
-The Grateful Dead’s nights from 1965 to 1995, 2,400 of them. You can play 2,035 here, free, and read setlists in the order played for 2,028. AI agents get the same thing, music included, through a free MCP server and JSON API with no key.
+The Grateful Dead’s nights from 1965 to 1995, 2,388 of them. You can play 2,025 here, free, and read setlists in the order played for 2,036. AI agents get the same thing, music included, through a free MCP server and JSON API with no key.
 
-**2,400** nights
+**2,388** nights
 
-**2,035** with music to play
+**2,025** with music to play
 
-**2,028** with a setlist
+**2,036** with a setlist
 
 ## PICK A YEAR
 
@@ -17,7 +17,7 @@ The Grateful Dead’s nights from 1965 to 1995, 2,400 of them. You can play 2,03
 - [1967](https://dialadead.com/year/1967) 20 to play, 107 more
 - [1968](https://dialadead.com/year/1968) 38 to play, 84 more
 - [1969](https://dialadead.com/year/1969) 111 to play, 29 more
-- [1970](https://dialadead.com/year/1970) 98 to play, 38 more
+- [1970](https://dialadead.com/year/1970) 100 to play, 36 more
 - [1971](https://dialadead.com/year/1971) 79 to play, 5 more
 - [1972](https://dialadead.com/year/1972) 87 to play
 - [1973](https://dialadead.com/year/1973) 74 to play
@@ -25,20 +25,20 @@ The Grateful Dead’s nights from 1965 to 1995, 2,400 of them. You can play 2,03
 - [1975](https://dialadead.com/year/1975) 23 to play
 - [1976](https://dialadead.com/year/1976) 44 to play
 - [1977](https://dialadead.com/year/1977) 62 to play
-- [1978](https://dialadead.com/year/1978) 86 to play, 1 more
-- [1979](https://dialadead.com/year/1979) 78 to play
-- [1980](https://dialadead.com/year/1980) 89 to play
-- [1981](https://dialadead.com/year/1981) 90 to play
+- [1978](https://dialadead.com/year/1978) 84 to play, 1 more
+- [1979](https://dialadead.com/year/1979) 77 to play
+- [1980](https://dialadead.com/year/1980) 88 to play
+- [1981](https://dialadead.com/year/1981) 89 to play
 - [1982](https://dialadead.com/year/1982) 63 to play
 - [1983](https://dialadead.com/year/1983) 66 to play
-- [1984](https://dialadead.com/year/1984) 66 to play
+- [1984](https://dialadead.com/year/1984) 64 to play
 - [1985](https://dialadead.com/year/1985) 72 to play
 - [1986](https://dialadead.com/year/1986) 47 to play
-- [1987](https://dialadead.com/year/1987) 87 to play
+- [1987](https://dialadead.com/year/1987) 86 to play
 - [1988](https://dialadead.com/year/1988) 82 to play
-- [1989](https://dialadead.com/year/1989) 77 to play
+- [1989](https://dialadead.com/year/1989) 74 to play
 - [1990](https://dialadead.com/year/1990) 78 to play
-- [1991](https://dialadead.com/year/1991) 78 to play
+- [1991](https://dialadead.com/year/1991) 77 to play
 - [1992](https://dialadead.com/year/1992) 56 to play
 - [1993](https://dialadead.com/year/1993) 82 to play
 - [1994](https://dialadead.com/year/1994) 84 to play

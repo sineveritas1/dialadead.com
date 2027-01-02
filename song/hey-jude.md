@@ -19,10 +19,10 @@ The Grateful Dead played Hey Jude on 16 nights that survive on tape, from March 
 ## LONGEST VERSIONS ON TAPE
 
 - 7:53[March 1, 1969](https://dialadead.com/show/1969-03-01) — Fillmore West, San Francisco, CA
-- 5:44[March 17, 1988](https://dialadead.com/show/1988-03-17) — Henry J Kaiser Convention Center, Oakland, CA
 - 5:01[June 9, 1990](https://dialadead.com/show/1990-06-09) — Cal Expo, Sacramento, CA
 - 3:49[July 2, 1989](https://dialadead.com/show/1989-07-02) — Sullivan Stadium, Foxboro, MA
 - 3:48[October 14, 1988](https://dialadead.com/show/1988-10-14) — Miami Arena, Miami, FL
+- 3:24[October 20, 1988](https://dialadead.com/show/1988-10-20) — The Summit, Houston, TX
 
 ## EVERY NIGHT (16)
 
@@ -37,7 +37,7 @@ The Grateful Dead played Hey Jude on 16 nights that survive on tape, from March 
 ### 1988 · 7 nights
 
 - [March 17, 1988](https://dialadead.com/show/1988-03-17) — Henry J Kaiser Convention Center, Oakland, CA
-- [April 4, 1988](https://dialadead.com/show/1988-04-04) — Civic Center, Hartford , CT
+- [April 4, 1988](https://dialadead.com/show/1988-04-04) — Civic Center, Hartford, CT
 - [April 9, 1988](https://dialadead.com/show/1988-04-09) — The Centrum, Worcester, MA
 - [April 15, 1988](https://dialadead.com/show/1988-04-15) — Rosemont Horizon, Rosemont, IL
 - [October 14, 1988](https://dialadead.com/show/1988-10-14) — Miami Arena, Miami, FL
@@ -53,7 +53,7 @@ The Grateful Dead played Hey Jude on 16 nights that survive on tape, from March 
 
 ### 1990 · 3 nights
 
-- [March 22, 1990](https://dialadead.com/show/1990-03-22) — Copps Coliseum, Hamilton, Ontario
+- [March 22, 1990](https://dialadead.com/show/1990-03-22) — Copps Coliseum, Hamilton, Ontario, Canada
 - [April 1, 1990](https://dialadead.com/show/1990-04-01) — The Omni, Atlanta, GA
 - [June 9, 1990](https://dialadead.com/show/1990-06-09) — Cal Expo, Sacramento, CA
 

@@ -2,11 +2,11 @@
 
 # Walking the Dog
 
-The Grateful Dead played Walking the Dog on 6 nights that survive on tape, from March 21, 1970 to November 21, 1985. The longest gap between tapes is 13.4 years, from November 9, 1970 to March 29, 1984.
+The Grateful Dead played Walking the Dog on 6 nights that survive on tape, from November 9, 1970 to November 21, 1985. The longest gap between tapes is 13.4 years, from November 13, 1970 to March 29, 1984.
 
 **6** nights on tape
 
-**[Mar 21, 1970](https://dialadead.com/show/1970-03-21)** first on tape
+**[Nov 9, 1970](https://dialadead.com/show/1970-11-09)** first on tape
 
 **[Nov 21, 1985](https://dialadead.com/show/1985-11-21)** last on tape
 
@@ -18,18 +18,18 @@ The Grateful Dead played Walking the Dog on 6 nights that survive on tape, from 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:20[March 21, 1970](https://dialadead.com/show/1970-03-21) — Capitol Theater, Port Chester, NY
 - 5:23[March 29, 1984](https://dialadead.com/show/1984-03-29) — Marin County Veterans Auditorium, San Rafael, CA
 - 5:08[November 21, 1985](https://dialadead.com/show/1985-11-21) — Henry J. Kaiser Convention Center, Oakland, CA
 - 5:07[November 11, 1985](https://dialadead.com/show/1985-11-11) — Meadowlands Arena, East Rutherford, NJ
 - 5:06[November 9, 1970](https://dialadead.com/show/1970-11-09) — Action House, Island Park, NY
+- 4:59[November 13, 1970](https://dialadead.com/show/1970-11-13) — 46th Street Rock Palace, Brooklyn, NY
 
 ## EVERY NIGHT (6)
 
 ### 1970 · 2 nights
 
-- [March 21, 1970](https://dialadead.com/show/1970-03-21) — Capitol Theater, Port Chester, NY
 - [November 9, 1970](https://dialadead.com/show/1970-11-09) — Action House, Island Park, NY
+- [November 13, 1970](https://dialadead.com/show/1970-11-13) — 46th Street Rock Palace, Brooklyn, NY
 
 ### 1984 · 1 night
 

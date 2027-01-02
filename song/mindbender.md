@@ -2,34 +2,35 @@
 
 # Mindbender
 
-The Grateful Dead played Mindbender on 2 nights that survive on tape, from November 3, 1965 to May 19, 1966.
+The Grateful Dead played Mindbender on 3 nights that survive on tape, from November 3, 1965 to November 29, 1966.
 
-**2** nights on tape
+**3** nights on tape
 
 **[Nov 3, 1965](https://dialadead.com/show/1965-11-03)** first on tape
 
-**[May 19, 1966](https://dialadead.com/show/1966-05-19)** last on tape
+**[Nov 29, 1966](https://dialadead.com/show/1966-11-29)** last on tape
 
 [▶ PLAY EVERY VERSION](https://dialadead.com/?song=Mindbender)
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1965: 1, 1966: 1
+1965: 1, 1966: 2
 
 ## LONGEST VERSIONS ON TAPE
 
 - 3:05[May 19, 1966](https://dialadead.com/show/1966-05-19) — Avalon Ballroom, San Francisco, CA
-- 2:42[November 3, 1965](https://dialadead.com/show/1965-11-03) — Golden State Studios, San Francisco, CA
+- 3:00[November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
 
-## EVERY NIGHT (2)
+## EVERY NIGHT (3)
 
 ### 1965 · 1 night
 
 - [November 3, 1965](https://dialadead.com/show/1965-11-03) — Golden State Studios, San Francisco, CA
 
-### 1966 · 1 night
+### 1966 · 2 nights
 
 - [May 19, 1966](https://dialadead.com/show/1966-05-19) — Avalon Ballroom, San Francisco, CA
+- [November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
 
 ## ASK YOUR AI
 

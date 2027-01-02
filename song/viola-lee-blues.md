@@ -2,13 +2,13 @@
 
 # Viola Lee Blues
 
-The Grateful Dead played Viola Lee Blues on 27 nights that survive on tape, from March 12, 1966 to July 11, 1970. The most on tape from one year is 9, in 1966.
+The Grateful Dead played Viola Lee Blues on 27 nights that survive on tape, from March 12, 1966 to October 31, 1970. The most on tape from one year is 9, in 1966.
 
 **27** nights on tape
 
 **[Mar 12, 1966](https://dialadead.com/show/1966-03-12)** first on tape
 
-**[Jul 11, 1970](https://dialadead.com/show/1970-07-11)** last on tape
+**[Oct 31, 1970](https://dialadead.com/show/1970-10-31)** last on tape
 
 [▶ PLAY EVERY VERSION](https://dialadead.com/?song=Viola+Lee+Blues)
 
@@ -20,9 +20,9 @@ The Grateful Dead played Viola Lee Blues on 27 nights that survive on tape, from
 
 - 22:50[September 3, 1967](https://dialadead.com/show/1967-09-03) — Dance Hall, Rio Nido, CA
 - 21:07[March 3, 1968](https://dialadead.com/show/1968-03-03) — Haight Street, San Francisco, CA
-- 20:20[August 4, 1967](https://dialadead.com/show/1967-08-04) — O'Keefe Center, Toronto, ON
+- 20:20[August 4, 1967](https://dialadead.com/show/1967-08-04) — O'Keefe Center, Toronto, Ontario, Canada
 - 19:09[January 27, 1967](https://dialadead.com/show/1967-01-27) — Avalon Ballroom, San Francisco, CA
-- 18:54[July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York City, NY
+- 18:54[July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York, NY
 
 ## WHAT CAME NEXT
 
@@ -37,12 +37,12 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1966 · 9 nights
 
-- [March 12, 1966](https://dialadead.com/show/1966-03-12) — Danish Center, ???, CA
+- [March 12, 1966](https://dialadead.com/show/1966-03-12) — Danish Center, Los Angeles, CA
 - [March 19, 1966](https://dialadead.com/show/1966-03-19) — Carthay Studios, Los Angeles, CA
 - [May 19, 1966](https://dialadead.com/show/1966-05-19) — Avalon Ballroom, San Francisco, CA
 - [July 16, 1966](https://dialadead.com/show/1966-07-16) — Fillmore Auditorium, San Francisco, CA
-- [July 29, 1966](https://dialadead.com/show/1966-07-29) — P.N.E. Garden Auditorium, Vancouver B.C., Canada
-- [July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, British Columbia
+- [July 29, 1966](https://dialadead.com/show/1966-07-29) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
+- [July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
 - [November 18, 1966](https://dialadead.com/show/1966-11-18) — Fillmore Auditorium, San Francisco, CA
 - [November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
 - [December 1, 1966](https://dialadead.com/show/1966-12-01) — The Matrix, San Francisco, CA
@@ -53,7 +53,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [January 27, 1967](https://dialadead.com/show/1967-01-27) — Avalon Ballroom, San Francisco, CA
 - [March 18, 1967](https://dialadead.com/show/1967-03-18) — Winterland Arena, San Francisco, CA
 - [June 18, 1967](https://dialadead.com/show/1967-06-18) — Monterey Fairgrounds, Monterey, CA
-- [August 4, 1967](https://dialadead.com/show/1967-08-04) — O'Keefe Center, Toronto, ON
+- [August 4, 1967](https://dialadead.com/show/1967-08-04) — O'Keefe Center, Toronto, Ontario, Canada
 - [September 3, 1967](https://dialadead.com/show/1967-09-03) — Dance Hall, Rio Nido, CA
 - [September 15, 1967](https://dialadead.com/show/1967-09-15) — Hollywood Bowl, Hollywood, CA
 - [October 20, 1967](https://dialadead.com/show/1967-10-20) — American Studios, North Hollywood, CA
@@ -72,10 +72,10 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1970 · 5 nights
 
 - [March 20, 1970](https://dialadead.com/show/1970-03-20) — Capitol Theater, Port Chester, NY
-- [March 21, 1970](https://dialadead.com/show/1970-03-21) — Capitol Theater, Port Chester, NY
 - [April 12, 1970](https://dialadead.com/show/1970-04-12) — Fillmore West, San Francisco, CA
 - [May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
-- [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York City, NY
+- [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York, NY
+- [October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, S.U.N.Y., Stony Brook, NY
 
 ## READ MORE ELSEWHERE
 

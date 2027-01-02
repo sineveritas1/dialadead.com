@@ -2,9 +2,9 @@
 
 # Cream Puff War
 
-The Grateful Dead played Cream Puff War on 12 nights that survive on tape, from May 19, 1966 to April 8, 1967. The most on tape from one year is 10, in 1966.
+The Grateful Dead played Cream Puff War on 13 nights that survive on tape, from May 19, 1966 to April 8, 1967. The most on tape from one year is 11, in 1966.
 
-**12** nights on tape
+**13** nights on tape
 
 **[May 19, 1966](https://dialadead.com/show/1966-05-19)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Cream Puff War on 12 nights that survive on tape, from 
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1966: 10, 1967: 2
+1966: 11, 1967: 2
 
 ## THE STORY
 
@@ -39,25 +39,26 @@ Story from [“Cream Puff War” on Wikipedia](https://en.wikipedia.org/wiki/Cre
 ## LONGEST VERSIONS ON TAPE
 
 - 9:09[December 1, 1966](https://dialadead.com/show/1966-12-01) — The Matrix, San Francisco, CA
-- 8:04[July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, British Columbia
-- 7:44[July 29, 1966](https://dialadead.com/show/1966-07-29) — P.N.E. Garden Auditorium, Vancouver B.C., Canada
+- 8:04[July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
+- 7:44[July 29, 1966](https://dialadead.com/show/1966-07-29) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
 - 7:35[November 19, 1966](https://dialadead.com/show/1966-11-19) — Fillmore Auditorium, San Francisco, CA
 - 6:19[March 18, 1967](https://dialadead.com/show/1967-03-18) — Winterland Arena, San Francisco, CA
 
-## EVERY NIGHT (12)
+## EVERY NIGHT (13)
 
-### 1966 · 10 nights
+### 1966 · 11 nights
 
 - [May 19, 1966](https://dialadead.com/show/1966-05-19) — Avalon Ballroom, San Francisco, CA
-- [July 1, 1966](https://dialadead.com/show/1966-07-01) — Unknown (perhaps Fillmore Auditorium), San Francisco, CA
+- [July 1, 1966](https://dialadead.com/show/1966-07-01) — Fillmore Auditorium, San Francisco, CA
 - [July 16, 1966](https://dialadead.com/show/1966-07-16) — Fillmore Auditorium, San Francisco, CA
 - [July 17, 1966](https://dialadead.com/show/1966-07-17) — Fillmore Auditorium, San Francisco, CA
-- [July 29, 1966](https://dialadead.com/show/1966-07-29) — P.N.E. Garden Auditorium, Vancouver B.C., Canada
-- [July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, British Columbia
+- [July 29, 1966](https://dialadead.com/show/1966-07-29) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
+- [July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
 - [October 7, 1966](https://dialadead.com/show/1966-10-07) — Winterland Arena, San Francisco, CA
 - [November 19, 1966](https://dialadead.com/show/1966-11-19) — Fillmore Auditorium, San Francisco, CA
+- [November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
 - [December 1, 1966](https://dialadead.com/show/1966-12-01) — The Matrix, San Francisco, CA
-- [December 5, 1966](https://dialadead.com/show/1966-12-05) — Studio, San Francisco, CA
+- [December 5, 1966](https://dialadead.com/show/1966-12-05) — Studio session, San Francisco, CA
 
 ### 1967 · 2 nights
 

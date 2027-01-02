@@ -2,9 +2,9 @@
 
 # Lucy in the Sky with Diamonds
 
-The Grateful Dead played Lucy in the Sky with Diamonds on 18 nights that survive on tape, from March 17, 1993 to June 28, 1995. The most on tape from one year is 8, in 1993.
+The Grateful Dead played Lucy in the Sky with Diamonds on 19 nights that survive on tape, from March 17, 1993 to June 28, 1995. The most on tape from one year is 8, in 1993.
 
-**18** nights on tape
+**19** nights on tape
 
 **[Mar 17, 1993](https://dialadead.com/show/1993-03-17)** first on tape
 
@@ -14,21 +14,21 @@ The Grateful Dead played Lucy in the Sky with Diamonds on 18 nights that survive
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1993: 8, 1994: 4, 1995: 6
+1993: 8, 1994: 4, 1995: 7
 
 ## LONGEST VERSIONS ON TAPE
 
 - 7:48[March 17, 1995](https://dialadead.com/show/1995-03-17) — The Spectrum, Philadelphia, PA
 - 5:07[December 13, 1993](https://dialadead.com/show/1993-12-13) — San Diego International Sports Arena, San Diego, CA
+- 5:06[March 17, 1993](https://dialadead.com/show/1993-03-17) — Capital Centre, Landover, MD
 - 5:03[August 25, 1993](https://dialadead.com/show/1993-08-25) — Shoreline Amphitheatre, Mountain View, CA
 - 4:49[July 23, 1994](https://dialadead.com/show/1994-07-23) — Soldier Field, Chicago, IL
-- 4:41[December 8, 1994](https://dialadead.com/show/1994-12-08) — Oakland-Alameda County Coliseum, Oakland, CA
 
-## EVERY NIGHT (18)
+## EVERY NIGHT (19)
 
 ### 1993 · 8 nights
 
-- [March 17, 1993](https://dialadead.com/show/1993-03-17) — Capital Centre, Landover , MD
+- [March 17, 1993](https://dialadead.com/show/1993-03-17) — Capital Centre, Landover, MD
 - [March 24, 1993](https://dialadead.com/show/1993-03-24) — Dean Smith Center, Chapel Hill, NC
 - [May 15, 1993](https://dialadead.com/show/1993-05-15) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - [May 23, 1993](https://dialadead.com/show/1993-05-23) — Shoreline Amphitheatre, Mountain View, CA
@@ -44,8 +44,9 @@ The Grateful Dead played Lucy in the Sky with Diamonds on 18 nights that survive
 - [December 8, 1994](https://dialadead.com/show/1994-12-08) — Oakland-Alameda County Coliseum, Oakland, CA
 - [December 16, 1994](https://dialadead.com/show/1994-12-16) — Sports Arena, Los Angeles, CA
 
-### 1995 · 6 nights
+### 1995 · 7 nights
 
+- [February 25, 1995](https://dialadead.com/show/1995-02-25) — Oakland-Alameda County Coliseum, Oakland, CA
 - [March 17, 1995](https://dialadead.com/show/1995-03-17) — The Spectrum, Philadelphia, PA
 - [March 30, 1995](https://dialadead.com/show/1995-03-30) — The Omni, Atlanta, GA
 - [May 19, 1995](https://dialadead.com/show/1995-05-19) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV

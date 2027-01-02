@@ -16,6 +16,11 @@ The Grateful Dead played Got My Mojo Workin on 2 nights that survive on tape, fr
 
 1977: 1, 1978: 1
 
+## LONGEST VERSIONS ON TAPE
+
+- 10:31[October 21, 1978](https://dialadead.com/show/1978-10-21) — Winterland Arena, San Francisco, CA
+- 4:39[April 22, 1977](https://dialadead.com/show/1977-04-22) — The Spectrum, Philadelphia, PA
+
 ## EVERY NIGHT (2)
 
 ### 1977 · 1 night

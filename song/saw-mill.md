@@ -2,37 +2,38 @@
 
 # Saw Mill
 
-The Grateful Dead played Saw Mill on 5 nights that survive on tape, from January 31, 1970 to May 15, 1970.
+The Grateful Dead played Saw Mill on 6 nights that survive on tape, from January 31, 1970 to September 18, 1970.
 
-**5** nights on tape
+**6** nights on tape
 
 **[Jan 31, 1970](https://dialadead.com/show/1970-01-31)** first on tape
 
-**[May 15, 1970](https://dialadead.com/show/1970-05-15)** last on tape
+**[Sep 18, 1970](https://dialadead.com/show/1970-09-18)** last on tape
 
 [▶ PLAY EVERY VERSION](https://dialadead.com/?song=Saw+Mill)
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1970: 5
+1970: 6
 
 ## LONGEST VERSIONS ON TAPE
 
 - 4:24[May 7, 1970](https://dialadead.com/show/1970-05-07) — Dupont Gymnasium M.I.T., Cambridge, MA
+- 4:03[September 18, 1970](https://dialadead.com/show/1970-09-18) — Fillmore East, New York, NY
 - 3:53[January 31, 1970](https://dialadead.com/show/1970-01-31) — The Warehouse, New Orleans, LA
 - 3:44[May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East (Late Show), New York, NY
 - 3:27[May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
-- 2:52[February 7, 1970](https://dialadead.com/show/1970-02-07) — Fillmore West, San Francisco, CA
 
-## EVERY NIGHT (5)
+## EVERY NIGHT (6)
 
-### 1970 · 5 nights
+### 1970 · 6 nights
 
 - [January 31, 1970](https://dialadead.com/show/1970-01-31) — The Warehouse, New Orleans, LA
 - [February 7, 1970](https://dialadead.com/show/1970-02-07) — Fillmore West, San Francisco, CA
 - [May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
 - [May 7, 1970](https://dialadead.com/show/1970-05-07) — Dupont Gymnasium M.I.T., Cambridge, MA
 - [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East (Late Show), New York, NY
+- [September 18, 1970](https://dialadead.com/show/1970-09-18) — Fillmore East, New York, NY
 
 ## ASK YOUR AI
 

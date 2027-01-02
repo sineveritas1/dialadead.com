@@ -2,9 +2,9 @@
 
 # Caution (Do Not Stop on Tracks)
 
-The Grateful Dead played Caution (Do Not Stop on Tracks) on 49 nights that survive on tape, from November 3, 1965 to May 11, 1972. The most on tape from one year is 14, in 1969.
+The Grateful Dead played Caution (Do Not Stop on Tracks) on 50 nights that survive on tape, from November 3, 1965 to May 11, 1972. The most on tape from one year is 14, in 1969.
 
-**49** nights on tape
+**50** nights on tape
 
 **[Nov 3, 1965](https://dialadead.com/show/1965-11-03)** first on tape
 
@@ -14,12 +14,12 @@ The Grateful Dead played Caution (Do Not Stop on Tracks) on 49 nights that survi
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1965: 1, 1966: 2, 1967: 7, 1968: 12, 1969: 14, 1970: 6, 1971: 1, 1972: 6
+1965: 1, 1966: 2, 1967: 8, 1968: 12, 1969: 14, 1970: 6, 1971: 1, 1972: 6
 
 ## LONGEST VERSIONS ON TAPE
 
 - 24:28[June 14, 1968](https://dialadead.com/show/1968-06-14) — Fillmore East, New York, NY
-- 23:44[April 17, 1972](https://dialadead.com/show/1972-04-17) — Tivolis Koncertsal, København (Copenhagen), Dänemark (Denmark)
+- 23:44[April 17, 1972](https://dialadead.com/show/1972-04-17) — Tivolis Koncertsal, Copenhagen, Denmark
 - 22:41[December 12, 1969](https://dialadead.com/show/1969-12-12) — Thelma Theater, Los Angeles, CA
 - 22:15[November 10, 1967](https://dialadead.com/show/1967-11-10) — Shrine Auditorium, Los Angeles, CA
 - 20:38[April 29, 1972](https://dialadead.com/show/1972-04-29) — Musikhalle, Hamburg, Germany
@@ -35,7 +35,7 @@ The songs that most often followed Caution (Do Not Stop on Tracks) in the same s
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (49)
+## EVERY NIGHT (50)
 
 ### 1965 · 1 night
 
@@ -46,7 +46,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [January 8, 1966](https://dialadead.com/show/1966-01-08) — Fillmore Auditorium, San Francisco, CA
 - [February 25, 1966](https://dialadead.com/show/1966-02-25) — Ivar Theater, Los Angeles, CA
 
-### 1967 · 7 nights
+### 1967 · 8 nights
 
 - [January 27, 1967](https://dialadead.com/show/1967-01-27) — Avalon Ballroom, San Francisco, CA
 - [June 18, 1967](https://dialadead.com/show/1967-06-18) — Monterey Fairgrounds, Monterey, CA
@@ -55,6 +55,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 20, 1967](https://dialadead.com/show/1967-10-20) — American Studios, North Hollywood, CA
 - [October 31, 1967](https://dialadead.com/show/1967-10-31) — Winterland Arena, San Francisco, CA
 - [November 10, 1967](https://dialadead.com/show/1967-11-10) — Shrine Auditorium, Los Angeles, CA
+- [November 11, 1967](https://dialadead.com/show/1967-11-11) — Shrine Auditorium, Los Angeles, CA
 
 ### 1968 · 12 nights
 
@@ -77,7 +78,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [February 4, 1969](https://dialadead.com/show/1969-02-04) — The Music Box, Omaha, NE
 - [February 5, 1969](https://dialadead.com/show/1969-02-05) — Soldiers & Sailors Memorial Auditorium, Kansas City, KS
 - [February 7, 1969](https://dialadead.com/show/1969-02-07) — Stanley Theater, Pittsburgh, PA
-- [February 12, 1969](https://dialadead.com/show/1969-02-12) — Fillmore East, New York City, NY
+- [February 12, 1969](https://dialadead.com/show/1969-02-12) — Fillmore East, New York, NY
 - [February 15, 1969](https://dialadead.com/show/1969-02-15) — Electric Factory, Philadelphia, PA
 - [February 28, 1969](https://dialadead.com/show/1969-02-28) — Fillmore West, San Francisco, CA
 - [March 2, 1969](https://dialadead.com/show/1969-03-02) — Fillmore West, San Francisco, CA
@@ -90,9 +91,9 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1970 · 6 nights
 
-- [January 3, 1970](https://dialadead.com/show/1970-01-03) — Fillmore East, New York City, NY
+- [January 3, 1970](https://dialadead.com/show/1970-01-03) — Fillmore East, New York, NY
 - [February 5, 1970](https://dialadead.com/show/1970-02-05) — Fillmore West, San Francisco, CA
-- [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York , NY
+- [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York, NY
 - [September 20, 1970](https://dialadead.com/show/1970-09-20) — Fillmore East, New York, NY
 - [November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theater, Port Chester, NY
 - [November 10, 1970](https://dialadead.com/show/1970-11-10) — Action House, Island Park, NY
@@ -106,7 +107,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 22, 1972](https://dialadead.com/show/1972-03-22) — Academy of Music, New York, NY
 - [April 8, 1972](https://dialadead.com/show/1972-04-08) — Wembley Empire Pool, London, England
 - [April 14, 1972](https://dialadead.com/show/1972-04-14) — Tivoli Theater, Copenhagen, Denmark
-- [April 17, 1972](https://dialadead.com/show/1972-04-17) — Tivolis Koncertsal, København (Copenhagen), Dänemark (Denmark)
+- [April 17, 1972](https://dialadead.com/show/1972-04-17) — Tivolis Koncertsal, Copenhagen, Denmark
 - [April 29, 1972](https://dialadead.com/show/1972-04-29) — Musikhalle, Hamburg, Germany
 - [May 11, 1972](https://dialadead.com/show/1972-05-11) — Rotterdam Civic Hall, Rotterdam, Netherlands
 

@@ -4,11 +4,11 @@
 
 Chicago, IL
 
-**17** nights on tape
+**16** nights on tape
 
 **[1978](https://dialadead.com/show/1978-01-30)** first on tape
 
-**[1989](https://dialadead.com/show/1989-08-20)** last on tape
+**[1981](https://dialadead.com/show/1981-02-28)** last on tape
 
 ## THE ROOM
 
@@ -30,13 +30,13 @@ In 1976, Davis revived the Uptown as a major concert venue after more restoratio
 - [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 7
 - [Big River](https://dialadead.com/song/big-river) 7
 - [Samson and Delilah](https://dialadead.com/song/samson-and-delilah) 7
+- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 6
 - [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 6
 - [Johnny B. Goode](https://dialadead.com/song/johnny-b-goode) 6
-- [Deal](https://dialadead.com/song/deal) 6
 - [Jack Straw](https://dialadead.com/song/jack-straw) 6
 - [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 6
 
-## EVERY NIGHT (17)
+## EVERY NIGHT (16)
 
 ### 1978 · 7 nights
 
@@ -65,10 +65,6 @@ In 1976, Davis revived the Uptown as a major concert venue after more restoratio
 - [February 26, 1981](https://dialadead.com/show/1981-02-26)
 - [February 27, 1981](https://dialadead.com/show/1981-02-27)
 - [February 28, 1981](https://dialadead.com/show/1981-02-28)
-
-### 1989 · 1 night
-
-- [August 20, 1989](https://dialadead.com/show/1989-08-20)
 
 ## READ MORE ELSEWHERE
 

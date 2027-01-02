@@ -2,9 +2,9 @@
 
 # I Fought the Law
 
-The Grateful Dead played I Fought the Law on 35 nights that survive on tape, from March 14, 1993 to June 22, 1995. The most on tape from one year is 22, in 1993.
+The Grateful Dead played I Fought the Law on 36 nights that survive on tape, from March 14, 1993 to June 22, 1995. The most on tape from one year is 22, in 1993.
 
-**35** nights on tape
+**36** nights on tape
 
 **[Mar 14, 1993](https://dialadead.com/show/1993-03-14)** first on tape
 
@@ -14,22 +14,22 @@ The Grateful Dead played I Fought the Law on 35 nights that survive on tape, fro
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1993: 22, 1994: 11, 1995: 2
+1993: 22, 1994: 12, 1995: 2
 
 ## LONGEST VERSIONS ON TAPE
 
 - 4:18[May 22, 1993](https://dialadead.com/show/1993-05-22) — Shoreline Amphitheatre, Mountain View, CA
 - 4:02[March 27, 1995](https://dialadead.com/show/1995-03-27) — The Omni, Atlanta, GA
 - 3:55[June 22, 1995](https://dialadead.com/show/1995-06-22) — Knickerbocker Arena, Albany, NY
+- 3:42[July 26, 1994](https://dialadead.com/show/1994-07-26) — Riverport Amphitheater, Maryland Heights, MO
 - 3:31[June 21, 1993](https://dialadead.com/show/1993-06-21) — Deer Creek Music Center, Noblesville, IN
-- 3:29[September 22, 1993](https://dialadead.com/show/1993-09-22) — Madison Square Garden, NYC, NY
 
-## EVERY NIGHT (35)
+## EVERY NIGHT (36)
 
 ### 1993 · 22 nights
 
 - [March 14, 1993](https://dialadead.com/show/1993-03-14) — Richfield Coliseum, Richfield, OH
-- [March 18, 1993](https://dialadead.com/show/1993-03-18) — Capital Centre, Landover , MD
+- [March 18, 1993](https://dialadead.com/show/1993-03-18) — Capital Centre, Landover, MD
 - [March 22, 1993](https://dialadead.com/show/1993-03-22) — The Omni, Atlanta, GA
 - [March 27, 1993](https://dialadead.com/show/1993-03-27) — Knickerbocker Arena, Albany, NY
 - [March 31, 1993](https://dialadead.com/show/1993-03-31) — Nassau Coliseum, Uniondale, NY
@@ -44,14 +44,14 @@ The Grateful Dead played I Fought the Law on 35 nights that survive on tape, fro
 - [August 27, 1993](https://dialadead.com/show/1993-08-27) — Shoreline Amphitheatre, Mountain View, CA
 - [September 9, 1993](https://dialadead.com/show/1993-09-09) — Richfield Coliseum, Richfield, OH
 - [September 13, 1993](https://dialadead.com/show/1993-09-13) — The Spectrum, Philadelphia, PA
-- [September 17, 1993](https://dialadead.com/show/1993-09-17) — Madison Square Garden, New York , NY
-- [September 22, 1993](https://dialadead.com/show/1993-09-22) — Madison Square Garden, NYC, NY
+- [September 17, 1993](https://dialadead.com/show/1993-09-17) — Madison Square Garden, New York, NY
+- [September 22, 1993](https://dialadead.com/show/1993-09-22) — Madison Square Garden, New York, NY
 - [September 25, 1993](https://dialadead.com/show/1993-09-25) — Boston Garden, Boston, MA
 - [December 8, 1993](https://dialadead.com/show/1993-12-08) — Sports Arena, Los Angeles, CA
 - [December 12, 1993](https://dialadead.com/show/1993-12-12) — San Diego International Sports Arena, San Diego, CA
 - [December 17, 1993](https://dialadead.com/show/1993-12-17) — Oakland Coliseum Arena, Oakland, CA
 
-### 1994 · 11 nights
+### 1994 · 12 nights
 
 - [February 25, 1994](https://dialadead.com/show/1994-02-25) — Oakland-Alameda County Coliseum, Oakland, CA
 - [March 5, 1994](https://dialadead.com/show/1994-03-05) — Desert Sky Pavilion, Phoenix, AZ
@@ -62,6 +62,7 @@ The Grateful Dead played I Fought the Law on 35 nights that survive on tape, fro
 - [April 8, 1994](https://dialadead.com/show/1994-04-08) — Miami Arena, Miami, FL
 - [June 8, 1994](https://dialadead.com/show/1994-06-08) — Cal Expo, Sacramento, CA
 - [June 18, 1994](https://dialadead.com/show/1994-06-18) — Autzen Stadium, U. of Oregon, Eugene, OR
+- [July 26, 1994](https://dialadead.com/show/1994-07-26) — Riverport Amphitheater, Maryland Heights, MO
 - [September 29, 1994](https://dialadead.com/show/1994-09-29) — Boston Garden, Boston, MA
 - [October 10, 1994](https://dialadead.com/show/1994-10-10) — USAir Arena, Landover, MD
 

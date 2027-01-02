@@ -2,9 +2,9 @@
 
 # Death Don't Have No Mercy
 
-The Grateful Dead played Death Don't Have No Mercy on 44 nights that survive on tape, from January 8, 1966 to April 2, 1990. The most on tape from one year is 20, in 1969. The longest gap between tapes is 19.5 years, from March 21, 1970 to September 29, 1989.
+The Grateful Dead played Death Don't Have No Mercy on 43 nights that survive on tape, from January 8, 1966 to April 2, 1990. The most on tape from one year is 20, in 1969. The longest gap between tapes is 19.7 years, from January 16, 1970 to September 29, 1989.
 
-**44** nights on tape
+**43** nights on tape
 
 **[Jan 8, 1966](https://dialadead.com/show/1966-01-08)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Death Don't Have No Mercy on 44 nights that survive on 
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1966: 4, 1967: 2, 1968: 12, 1969: 20, 1970: 2, 1989: 3, 1990: 1
+1966: 4, 1967: 2, 1968: 12, 1969: 20, 1970: 1, 1989: 3, 1990: 1
 
 ## THE STORY
 
@@ -40,9 +40,9 @@ Story from [“Death Don't Have No Mercy” on Wikipedia](https://en.wikipedia.o
 
 - 12:51[February 14, 1969](https://dialadead.com/show/1969-02-14) — Electric Factory, Philadelphia, PA
 - 11:46[April 6, 1969](https://dialadead.com/show/1969-04-06) — Avalon Ballroom, San Francisco, CA
-- 11:32[February 7, 1969](https://dialadead.com/show/1969-02-07) — Stanley Theater, Pittsburgh, PA
-- 11:29[November 2, 1969](https://dialadead.com/show/1969-11-02) — Family Dog at the Great Highway, San Francisco, CA
+- 11:31[November 2, 1969](https://dialadead.com/show/1969-11-02) — Family Dog at the Great Highway, San Francisco, CA
 - 11:25[March 2, 1969](https://dialadead.com/show/1969-03-02) — Fillmore West, San Francisco, CA
+- 10:57[July 11, 1969](https://dialadead.com/show/1969-07-11) — NY State Pavilion, Flushing Meadow Park, Queens, NY
 
 ## WHAT CAME NEXT
 
@@ -54,12 +54,12 @@ The songs that most often followed Death Don't Have No Mercy in the same set, ou
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (44)
+## EVERY NIGHT (43)
 
 ### 1966 · 4 nights
 
 - [January 8, 1966](https://dialadead.com/show/1966-01-08) — Fillmore Auditorium, San Francisco, CA
-- [March 12, 1966](https://dialadead.com/show/1966-03-12) — Danish Center, ???, CA
+- [March 12, 1966](https://dialadead.com/show/1966-03-12) — Danish Center, Los Angeles, CA
 - [March 19, 1966](https://dialadead.com/show/1966-03-19) — Carthay Studios, Los Angeles, CA
 - [December 1, 1966](https://dialadead.com/show/1966-12-01) — The Matrix, San Francisco, CA
 
@@ -90,7 +90,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [February 2, 1969](https://dialadead.com/show/1969-02-02) — Labor Temple, Minneapolis, MN
 - [February 4, 1969](https://dialadead.com/show/1969-02-04) — The Music Box, Omaha, NE
 - [February 7, 1969](https://dialadead.com/show/1969-02-07) — Stanley Theater, Pittsburgh, PA
-- [February 12, 1969](https://dialadead.com/show/1969-02-12) — Fillmore East, New York City, NY
+- [February 12, 1969](https://dialadead.com/show/1969-02-12) — Fillmore East, New York, NY
 - [February 14, 1969](https://dialadead.com/show/1969-02-14) — Electric Factory, Philadelphia, PA
 - [February 15, 1969](https://dialadead.com/show/1969-02-15) — Electric Factory, Philadelphia, PA
 - [February 22, 1969](https://dialadead.com/show/1969-02-22) — Dream Bowl, Vallejo, CA
@@ -106,10 +106,9 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 26, 1969](https://dialadead.com/show/1969-09-26) — Fillmore East, New York, NY
 - [November 2, 1969](https://dialadead.com/show/1969-11-02) — Family Dog at the Great Highway, San Francisco, CA
 
-### 1970 · 2 nights
+### 1970 · 1 night
 
 - [January 16, 1970](https://dialadead.com/show/1970-01-16) — Springer's Inn Portland, Portland, OR
-- [March 21, 1970](https://dialadead.com/show/1970-03-21) — Capitol Theater, Port Chester, NY
 
 ### 1989 · 3 nights
 

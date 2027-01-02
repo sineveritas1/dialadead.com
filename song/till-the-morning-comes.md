@@ -2,11 +2,11 @@
 
 # Till the Morning Comes
 
-The Grateful Dead played Till the Morning Comes on 4 nights that survive on tape, from October 4, 1970 to December 26, 1970.
+The Grateful Dead played Till the Morning Comes on 6 nights that survive on tape, from September 18, 1970 to December 26, 1970.
 
-**4** nights on tape
+**6** nights on tape
 
-**[Oct 4, 1970](https://dialadead.com/show/1970-10-04)** first on tape
+**[Sep 18, 1970](https://dialadead.com/show/1970-09-18)** first on tape
 
 **[Dec 26, 1970](https://dialadead.com/show/1970-12-26)** last on tape
 
@@ -14,21 +14,24 @@ The Grateful Dead played Till the Morning Comes on 4 nights that survive on tape
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1970: 4
+1970: 6
 
 ## LONGEST VERSIONS ON TAPE
 
 - 4:15[October 11, 1970](https://dialadead.com/show/1970-10-11) — Marion Shea Auditorium, Paterson State College, Wayne, NJ
+- 4:01[October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, S.U.N.Y., Stony Brook, NY
 - 3:54[October 4, 1970](https://dialadead.com/show/1970-10-04) — Winterland Arena, San Francisco, CA
+- 3:43[September 18, 1970](https://dialadead.com/show/1970-09-18) — Fillmore East, New York, NY
 - 3:30[December 26, 1970](https://dialadead.com/show/1970-12-26) — Legion Stadium, El Monte, CA
-- 1:46[November 12, 1970](https://dialadead.com/show/1970-11-12) — 46th Street Rock Palace, Brooklyn, NY
 
-## EVERY NIGHT (4)
+## EVERY NIGHT (6)
 
-### 1970 · 4 nights
+### 1970 · 6 nights
 
+- [September 18, 1970](https://dialadead.com/show/1970-09-18) — Fillmore East, New York, NY
 - [October 4, 1970](https://dialadead.com/show/1970-10-04) — Winterland Arena, San Francisco, CA
 - [October 11, 1970](https://dialadead.com/show/1970-10-11) — Marion Shea Auditorium, Paterson State College, Wayne, NJ
+- [October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, S.U.N.Y., Stony Brook, NY
 - [November 12, 1970](https://dialadead.com/show/1970-11-12) — 46th Street Rock Palace, Brooklyn, NY
 - [December 26, 1970](https://dialadead.com/show/1970-12-26) — Legion Stadium, El Monte, CA
 

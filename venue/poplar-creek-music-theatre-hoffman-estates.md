@@ -2,7 +2,7 @@
 
 # Poplar Creek Music Theater
 
-Hofman Estates, IL
+Hoffman Estates, IL
 
 **2** nights on tape
 
@@ -18,4 +18,4 @@ Hofman Estates, IL
 Counted from tapes on Archive.org. The band played here more often than survives on tape in some years.
 
 ---
-Source: https://dialadead.com/venue/poplar-creek-music-theatre-hofman-estates · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt
+Source: https://dialadead.com/venue/poplar-creek-music-theatre-hoffman-estates · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt

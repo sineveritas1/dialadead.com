@@ -45,6 +45,11 @@ According to the Grateful Dead Family Discography:
 
 Story from [“The Golden Road (To Unlimited Devotion)” on Wikipedia](https://en.wikipedia.org/wiki/The_Golden_Road_%28To_Unlimited_Devotion%29), by its contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). We turned it into plain text, left out tables and references, and added the links.
 
+## LONGEST VERSIONS ON TAPE
+
+- 2:12[May 5, 1967](https://dialadead.com/show/1967-05-05) — Fillmore Auditorium, San Francisco, CA
+- 1:56[March 18, 1967](https://dialadead.com/show/1967-03-18) — Winterland Arena, San Francisco, CA
+
 ## EVERY NIGHT (2)
 
 ### 1967 · 2 nights

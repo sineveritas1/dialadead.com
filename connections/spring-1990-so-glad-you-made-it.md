@@ -6,23 +6,23 @@
 
 ## HEAR ITS SONGS LIVE
 
-- [Beat It On Down the Line](https://dialadead.com/song/beat-it-on-down-the-line) 301
-- [Morning Dew](https://dialadead.com/song/morning-dew) 237
-- [Not Fade Away](https://dialadead.com/song/not-fade-away) 527
-- [It's All Over Now](https://dialadead.com/song/its-all-over-now) 154
-- [Attics of My Life](https://dialadead.com/song/attics-of-my-life) 49
-- [Loser](https://dialadead.com/song/loser) 328
-- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 576
-- [Bird Song](https://dialadead.com/song/bird-song) 290
-- [Eyes of the World](https://dialadead.com/song/eyes-of-the-world) 366
-- [Scarlet Begonias](https://dialadead.com/song/scarlet-begonias) 303
-- [Samson and Delilah](https://dialadead.com/song/samson-and-delilah) 345
-- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 371
-- [Easy to Love You](https://dialadead.com/song/easy-to-love-you) 43
-- [Feel Like a Stranger](https://dialadead.com/song/feel-like-a-stranger) 194
-- [West L.A. Fadeaway](https://dialadead.com/song/west-la-fadeaway) 135
-- [Gimme Some Lovin'](https://dialadead.com/song/gimme-some-lovin) 84
-- [Blow Away](https://dialadead.com/song/blow-away) 21
+- [Beat It On Down the Line](https://dialadead.com/song/beat-it-on-down-the-line) 318
+- [Morning Dew](https://dialadead.com/song/morning-dew) 246
+- [Not Fade Away](https://dialadead.com/song/not-fade-away) 538
+- [It's All Over Now](https://dialadead.com/song/its-all-over-now) 160
+- [Attics of My Life](https://dialadead.com/song/attics-of-my-life) 51
+- [Loser](https://dialadead.com/song/loser) 349
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 589
+- [Bird Song](https://dialadead.com/song/bird-song) 299
+- [Eyes of the World](https://dialadead.com/song/eyes-of-the-world) 375
+- [Scarlet Begonias](https://dialadead.com/song/scarlet-begonias) 314
+- [Samson and Delilah](https://dialadead.com/song/samson-and-delilah) 363
+- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 385
+- [Easy to Love You](https://dialadead.com/song/easy-to-love-you) 46
+- [Feel Like a Stranger](https://dialadead.com/song/feel-like-a-stranger) 203
+- [West L.A. Fadeaway](https://dialadead.com/song/west-la-fadeaway) 139
+- [Gimme Some Lovin'](https://dialadead.com/song/gimme-some-lovin) 85
+- [Blow Away](https://dialadead.com/song/blow-away) 23
 - [The Last Time](https://dialadead.com/song/the-last-time) 69
 
 ## THE FULL STORY

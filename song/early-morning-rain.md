@@ -16,11 +16,6 @@ The Grateful Dead played Early Morning Rain on 2 nights that survive on tape, fr
 
 1965: 1, 1966: 1
 
-## LONGEST VERSIONS ON TAPE
-
-- 3:31[November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
-- 3:21[November 3, 1965](https://dialadead.com/show/1965-11-03) — Golden State Studios, San Francisco, CA
-
 ## EVERY NIGHT (2)
 
 ### 1965 · 1 night

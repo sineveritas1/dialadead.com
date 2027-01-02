@@ -2,9 +2,9 @@
 
 # Revolution
 
-The Grateful Dead played Revolution on 12 nights that survive on tape, from October 12, 1983 to March 28, 1990. The most on tape from one year is 4, in 1983. The longest gap between tapes is 4.3 years, from November 8, 1985 to March 15, 1990.
+The Grateful Dead played Revolution on 11 nights that survive on tape, from October 12, 1983 to March 28, 1990. The most on tape from one year is 4, in 1983. The longest gap between tapes is 4.3 years, from November 8, 1985 to March 15, 1990.
 
-**12** nights on tape
+**11** nights on tape
 
 **[Oct 12, 1983](https://dialadead.com/show/1983-10-12)** first on tape
 
@@ -14,28 +14,27 @@ The Grateful Dead played Revolution on 12 nights that survive on tape, from Octo
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1983: 4, 1984: 3, 1985: 3, 1990: 2
+1983: 4, 1984: 2, 1985: 3, 1990: 2
 
 ## LONGEST VERSIONS ON TAPE
 
 - 6:27[April 8, 1985](https://dialadead.com/show/1985-04-08) — The Spectrum, Philadelphia, PA
 - 6:02[October 20, 1984](https://dialadead.com/show/1984-10-20) — Carrier Dome, Syracuse U, Syracuse, NY
 - 6:02[November 8, 1985](https://dialadead.com/show/1985-11-08) — Community War Memorial Auditorium, Rochester, NY
-- 5:37[January 20, 1984](https://dialadead.com/show/1984-01-20) — Carrier Dome, Syracuse U, Syracuse, NY
 - 5:18[October 17, 1983](https://dialadead.com/show/1983-10-17) — Olympic Arena, Lake Placid, NY
+- 5:14[October 31, 1983](https://dialadead.com/show/1983-10-31) — Marin County Veterans Auditorium, San Rafael, CA
 
-## EVERY NIGHT (12)
+## EVERY NIGHT (11)
 
 ### 1983 · 4 nights
 
-- [October 12, 1983](https://dialadead.com/show/1983-10-12) — Madison Square Garden, NYC, NY
+- [October 12, 1983](https://dialadead.com/show/1983-10-12) — Madison Square Garden, New York, NY
 - [October 17, 1983](https://dialadead.com/show/1983-10-17) — Olympic Arena, Lake Placid, NY
 - [October 22, 1983](https://dialadead.com/show/1983-10-22) — Carrier Dome, Syracuse U, Syracuse, NY
 - [October 31, 1983](https://dialadead.com/show/1983-10-31) — Marin County Veterans Auditorium, San Rafael, CA
 
-### 1984 · 3 nights
+### 1984 · 2 nights
 
-- [January 20, 1984](https://dialadead.com/show/1984-01-20) — Carrier Dome, Syracuse U, Syracuse, NY
 - [October 9, 1984](https://dialadead.com/show/1984-10-09) — The Centrum, Worcester, MA
 - [October 20, 1984](https://dialadead.com/show/1984-10-20) — Carrier Dome, Syracuse U, Syracuse, NY
 

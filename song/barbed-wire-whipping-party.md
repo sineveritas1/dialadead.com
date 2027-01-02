@@ -16,11 +16,6 @@ The Grateful Dead played Barbed Wire Whipping Party on 2 nights that survive on 
 
 1969: 1, 1988: 1
 
-## LONGEST VERSIONS ON TAPE
-
-- 1:21[September 17, 1969](https://dialadead.com/show/1969-09-17) — Alembic Studios, San Francisco, CA
-- 1:21[June 1, 1988](https://dialadead.com/show/1988-06-01)
-
 ## EVERY NIGHT (2)
 
 ### 1969 · 1 night
@@ -29,7 +24,7 @@ The Grateful Dead played Barbed Wire Whipping Party on 2 nights that survive on 
 
 ### 1988 · 1 night
 
-- [June 1, 1988](https://dialadead.com/show/1988-06-01)
+- [June 1, 1988](https://dialadead.com/show/1988-06-01) — Demo tape, spring 1988
 
 ## ASK YOUR AI
 

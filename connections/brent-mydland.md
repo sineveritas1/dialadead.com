@@ -8,7 +8,7 @@ Growing up in Concord, California, Mydland took up music while in elementary sch
 
 In between touring, mid summer 1990, Mydland died of an accidental drug overdose.
 
-**837** nights on tape while in the band
+**828** nights on tape while in the band
 
 **[Apr 22, 1979](https://dialadead.com/show/1979-04-22)** first of them
 

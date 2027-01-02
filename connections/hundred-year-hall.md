@@ -12,7 +12,7 @@ The concert in its entirety was later released as part of [Europe '72: The Compl
 
 ## HEAR THE NIGHTS IT NAMES
 
-- [April 26, 1972](https://dialadead.com/show/1972-04-26) — Jahrhunderthalle, Frankfurt, West Germany
+- [April 26, 1972](https://dialadead.com/show/1972-04-26) — Jahrhunderthalle, Frankfurt, Germany
 
 ## THE FULL STORY
 

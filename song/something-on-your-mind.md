@@ -18,8 +18,8 @@ The Grateful Dead played Something On Your Mind on 2 nights that survive on tape
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:09[November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
 - 4:57[December 1, 1966](https://dialadead.com/show/1966-12-01) — The Matrix, San Francisco, CA
+- 4:51[November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
 
 ## EVERY NIGHT (2)
 

@@ -10,7 +10,7 @@ The film is known by several different names. The cover of the video box says bo
 
 ## NIGHTS IN THIS STORY
 
-- [May 9, 1987](https://dialadead.com/show/1987-05-09) — Laguna Seca Raceway, Monterey , CA
+- [May 9, 1987](https://dialadead.com/show/1987-05-09) — Laguna Seca Raceway, Monterey, CA
 
 ## THE FULL STORY
 

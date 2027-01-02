@@ -4,7 +4,7 @@
 
 Donna Jean Thatcher Godchaux-MacKay (August 22, 1947 – November 2, 2025) was an American singer best known as a member of the rock band the [Grateful Dead](https://dialadead.com/connections/grateful-dead) from 1972 to 1979. In addition to the Dead, she performed with the [Jerry Garcia Band](https://dialadead.com/connections/jerry-garcia-band) and the short-lived [Heart of Gold Band](https://dialadead.com/connections/heart-of-gold-band), all alongside her first husband, [Keith Godchaux](https://dialadead.com/connections/keith-godchaux). She formed the [Donna Jean Godchaux Band](https://dialadead.com/connections/donna-jean-godchaux-band) in 2006.
 
-**430** nights on tape while in the band
+**428** nights on tape while in the band
 
 **[Mar 25, 1972](https://dialadead.com/show/1972-03-25)** first of them
 

@@ -2,9 +2,9 @@
 
 # Keep Your Day Job
 
-The Grateful Dead played Keep Your Day Job on 53 nights that survive on tape, from August 28, 1982 to April 4, 1986. The most on tape from one year is 18, in 1984.
+The Grateful Dead played Keep Your Day Job on 54 nights that survive on tape, from August 28, 1982 to April 4, 1986. The most on tape from one year is 19, in 1984.
 
-**53** nights on tape
+**54** nights on tape
 
 **[Aug 28, 1982](https://dialadead.com/show/1982-08-28)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Keep Your Day Job on 53 nights that survive on tape, fr
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1982: 6, 1983: 9, 1984: 18, 1985: 16, 1986: 4
+1982: 6, 1983: 9, 1984: 19, 1985: 16, 1986: 4
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -24,14 +24,14 @@ The Grateful Dead played Keep Your Day Job on 53 nights that survive on tape, fr
 - 5:25[August 29, 1982](https://dialadead.com/show/1982-08-29) — Seattle Center Coliseum, Seattle, WA
 - 5:21[December 31, 1982](https://dialadead.com/show/1982-12-31) — Oakland Auditorium Arena, Oakland, CA
 
-## EVERY NIGHT (53)
+## EVERY NIGHT (54)
 
 ### 1982 · 6 nights
 
 - [August 28, 1982](https://dialadead.com/show/1982-08-28) — Oregon County Fair, Veneta, OR
 - [August 29, 1982](https://dialadead.com/show/1982-08-29) — Seattle Center Coliseum, Seattle, WA
 - [September 15, 1982](https://dialadead.com/show/1982-09-15) — Capital Centre, Landover, MD
-- [September 20, 1982](https://dialadead.com/show/1982-09-20) — Madison Square Garden, New York City, NY
+- [September 20, 1982](https://dialadead.com/show/1982-09-20) — Madison Square Garden, New York, NY
 - [December 26, 1982](https://dialadead.com/show/1982-12-26) — Oakland Auditorium Arena, Oakland, CA
 - [December 31, 1982](https://dialadead.com/show/1982-12-31) — Oakland Auditorium Arena, Oakland, CA
 
@@ -39,7 +39,7 @@ The Grateful Dead played Keep Your Day Job on 53 nights that survive on tape, fr
 
 - [September 24, 1983](https://dialadead.com/show/1983-09-24) — Santa Cruz County Fairgrounds, Watsonville, CA
 - [October 8, 1983](https://dialadead.com/show/1983-10-08) — Richmond Coliseum, Richmond, VA
-- [October 11, 1983](https://dialadead.com/show/1983-10-11) — Madison Square Garden, New York City, NY
+- [October 11, 1983](https://dialadead.com/show/1983-10-11) — Madison Square Garden, New York, NY
 - [October 14, 1983](https://dialadead.com/show/1983-10-14) — Hartford Civic Center, Hartford, CT
 - [October 15, 1983](https://dialadead.com/show/1983-10-15) — Hartford Civic Center, Hartford, CT
 - [October 20, 1983](https://dialadead.com/show/1983-10-20) — The Centrum, Worcester, MA
@@ -47,7 +47,7 @@ The Grateful Dead played Keep Your Day Job on 53 nights that survive on tape, fr
 - [October 30, 1983](https://dialadead.com/show/1983-10-30) — Marin County Veterans Auditorium, San Rafael, CA
 - [December 30, 1983](https://dialadead.com/show/1983-12-30) — San Francisco Civic Auditorium, San Francisco, CA
 
-### 1984 · 18 nights
+### 1984 · 19 nights
 
 - [March 29, 1984](https://dialadead.com/show/1984-03-29) — Marin County Veterans Auditorium, San Rafael, CA
 - [April 13, 1984](https://dialadead.com/show/1984-04-13) — Hampton Coliseum, Hampton, VA
@@ -67,6 +67,7 @@ The Grateful Dead played Keep Your Day Job on 53 nights that survive on tape, fr
 - [October 6, 1984](https://dialadead.com/show/1984-10-06) — Richmond Coliseum, Richmond, VA
 - [October 11, 1984](https://dialadead.com/show/1984-10-11) — Augusta Civic Center, Augusta, ME
 - [October 15, 1984](https://dialadead.com/show/1984-10-15) — Hartford Civic Center, Hartford, CT
+- [October 27, 1984](https://dialadead.com/show/1984-10-27) — Berkeley Community Theater, Berkeley, CA
 
 ### 1985 · 16 nights
 

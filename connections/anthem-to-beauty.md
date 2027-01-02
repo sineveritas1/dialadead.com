@@ -6,19 +6,19 @@ Anthem to Beauty is a music documentary about the making of the [Grateful Dead](
 
 ## HEAR ITS SONGS LIVE
 
-- [The Other One](https://dialadead.com/song/the-other-one) 532
+- [The Other One](https://dialadead.com/song/the-other-one) 544
 - [Born Cross-Eyed](https://dialadead.com/song/born-cross-eyed) 10
-- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 518
-- [St. Stephen](https://dialadead.com/song/st-stephen) 146
-- [Mountains of the Moon](https://dialadead.com/song/mountains-of-the-moon) 12
-- [Truckin'](https://dialadead.com/song/truckin) 508
-- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 285
-- [Candyman](https://dialadead.com/song/candyman) 251
-- [Attics of My Life](https://dialadead.com/song/attics-of-my-life) 49
-- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 569
-- [Brokedown Palace](https://dialadead.com/song/brokedown-palace) 197
-- [Ripple](https://dialadead.com/song/ripple) 39
-- [Box of Rain](https://dialadead.com/song/box-of-rain) 152
+- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 540
+- [St. Stephen](https://dialadead.com/song/st-stephen) 153
+- [Mountains of the Moon](https://dialadead.com/song/mountains-of-the-moon) 13
+- [Truckin'](https://dialadead.com/song/truckin) 518
+- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 298
+- [Candyman](https://dialadead.com/song/candyman) 267
+- [Attics of My Life](https://dialadead.com/song/attics-of-my-life) 51
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 583
+- [Brokedown Palace](https://dialadead.com/song/brokedown-palace) 209
+- [Ripple](https://dialadead.com/song/ripple) 42
+- [Box of Rain](https://dialadead.com/song/box-of-rain) 156
 
 ## THE FULL STORY
 

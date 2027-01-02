@@ -18,16 +18,16 @@ The Grateful Dead played Stander on the Mountain on 3 nights that survive on tap
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:18[October 28, 1990](https://dialadead.com/show/1990-10-28) — The Zenith, Paris, FR
-- 7:06[November 1, 1990](https://dialadead.com/show/1990-11-01) — Wembley Arena, London, EN
+- 7:18[October 28, 1990](https://dialadead.com/show/1990-10-28) — The Zenith, Paris, France
+- 7:06[November 1, 1990](https://dialadead.com/show/1990-11-01) — Wembley Arena, London, England
 - 6:49[December 3, 1990](https://dialadead.com/show/1990-12-03) — Oakland Coliseum, Oakland, CA
 
 ## EVERY NIGHT (3)
 
 ### 1990 · 3 nights
 
-- [October 28, 1990](https://dialadead.com/show/1990-10-28) — The Zenith, Paris, FR
-- [November 1, 1990](https://dialadead.com/show/1990-11-01) — Wembley Arena, London, EN
+- [October 28, 1990](https://dialadead.com/show/1990-10-28) — The Zenith, Paris, France
+- [November 1, 1990](https://dialadead.com/show/1990-11-01) — Wembley Arena, London, England
 - [December 3, 1990](https://dialadead.com/show/1990-12-03) — Oakland Coliseum, Oakland, CA
 
 ## ASK YOUR AI

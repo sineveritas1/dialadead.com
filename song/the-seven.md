@@ -2,28 +2,27 @@
 
 # The Seven
 
-The Grateful Dead played The Seven on 4 nights that survive on tape, from October 8, 1968 to March 21, 1970.
+The Grateful Dead played The Seven on 3 nights that survive on tape, from October 8, 1968 to September 29, 1969.
 
-**4** nights on tape
+**3** nights on tape
 
 **[Oct 8, 1968](https://dialadead.com/show/1968-10-08)** first on tape
 
-**[Mar 21, 1970](https://dialadead.com/show/1970-03-21)** last on tape
+**[Sep 29, 1969](https://dialadead.com/show/1969-09-29)** last on tape
 
 [▶ PLAY EVERY VERSION](https://dialadead.com/?song=The+Seven)
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1968: 2, 1969: 1, 1970: 1
+1968: 2, 1969: 1
 
 ## LONGEST VERSIONS ON TAPE
 
 - 19:05[October 8, 1968](https://dialadead.com/show/1968-10-08) — The Matrix, San Francisco, CA
 - 10:01[October 10, 1968](https://dialadead.com/show/1968-10-10) — The Matrix, San Francisco, CA
-- 7:15[September 29, 1969](https://dialadead.com/show/1969-09-29) — Cafe au Go-Go, New York City, NY
-- 1:54[March 21, 1970](https://dialadead.com/show/1970-03-21) — Capitol Theater, Port Chester, NY
+- 7:15[September 29, 1969](https://dialadead.com/show/1969-09-29) — Cafe au Go-Go, New York, NY
 
-## EVERY NIGHT (4)
+## EVERY NIGHT (3)
 
 ### 1968 · 2 nights
 
@@ -32,11 +31,7 @@ The Grateful Dead played The Seven on 4 nights that survive on tape, from Octobe
 
 ### 1969 · 1 night
 
-- [September 29, 1969](https://dialadead.com/show/1969-09-29) — Cafe au Go-Go, New York City, NY
-
-### 1970 · 1 night
-
-- [March 21, 1970](https://dialadead.com/show/1970-03-21) — Capitol Theater, Port Chester, NY
+- [September 29, 1969](https://dialadead.com/show/1969-09-29) — Cafe au Go-Go, New York, NY
 
 ## ASK YOUR AI
 

@@ -2,9 +2,9 @@
 
 # Tons of Steel
 
-The Grateful Dead played Tons of Steel on 29 nights that survive on tape, from December 28, 1984 to September 23, 1987. The most on tape from one year is 16, in 1987.
+The Grateful Dead played Tons of Steel on 30 nights that survive on tape, from December 28, 1984 to September 23, 1987. The most on tape from one year is 17, in 1987.
 
-**29** nights on tape
+**30** nights on tape
 
 **[Dec 28, 1984](https://dialadead.com/show/1984-12-28)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Tons of Steel on 29 nights that survive on tape, from D
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1984: 1, 1985: 6, 1986: 6, 1987: 16
+1984: 1, 1985: 6, 1986: 6, 1987: 17
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -26,13 +26,13 @@ The Grateful Dead played Tons of Steel on 29 nights that survive on tape, from D
 
 ## WHAT CAME NEXT
 
-The songs that most often followed Tons of Steel in the same set, out of 26 times in the setlists we have.
+The songs that most often followed Tons of Steel in the same set, out of 29 times in the setlists we have.
 
 - [Desolation Row](https://dialadead.com/song/desolation-row) 3
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (29)
+## EVERY NIGHT (30)
 
 ### 1984 · 1 night
 
@@ -56,7 +56,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 18, 1986](https://dialadead.com/show/1986-04-18) — Berkeley Community Theatre, Berkeley, CA
 - [December 17, 1986](https://dialadead.com/show/1986-12-17) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
 
-### 1987 · 16 nights
+### 1987 · 17 nights
 
 - [March 3, 1987](https://dialadead.com/show/1987-03-03) — Henry J. Kaiser Convention Center, Oakland, CA
 - [March 23, 1987](https://dialadead.com/show/1987-03-23) — Hampton Coliseum, Hampton, VA
@@ -64,7 +64,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 6, 1987](https://dialadead.com/show/1987-04-06) — Meadowlands Arena, East Rutherford, NJ
 - [April 11, 1987](https://dialadead.com/show/1987-04-11) — UIC Pavilion - University of Illinois, Chicago, IL
 - [April 19, 1987](https://dialadead.com/show/1987-04-19) — Irvine Meadows, Irvine, CA
-- [May 9, 1987](https://dialadead.com/show/1987-05-09) — Laguna Seca Raceway, Monterey , CA
+- [May 9, 1987](https://dialadead.com/show/1987-05-09) — Laguna Seca Raceway, Monterey, CA
 - [June 14, 1987](https://dialadead.com/show/1987-06-14) — Ventura County Fairgrounds, Ventura, CA
 - [June 26, 1987](https://dialadead.com/show/1987-06-26) — Alpine Valley Music Theatre, East Troy, WI
 - [July 2, 1987](https://dialadead.com/show/1987-07-02) — Silver Stadium, Rochester, NY
@@ -73,6 +73,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 26, 1987](https://dialadead.com/show/1987-07-26) — Anaheim Stadium, Anaheim, CA
 - [August 11, 1987](https://dialadead.com/show/1987-08-11) — Red Rocks Amphitheatre, Morrison, CO
 - [August 22, 1987](https://dialadead.com/show/1987-08-22) — Calaveras Co. Fairgrounds, Angel's Camp, CA
+- [September 11, 1987](https://dialadead.com/show/1987-09-11) — Capital Centre, Landover, MD
 - [September 23, 1987](https://dialadead.com/show/1987-09-23) — The Spectrum, Philadelphia, PA
 
 ## ASK YOUR AI

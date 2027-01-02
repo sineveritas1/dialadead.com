@@ -6,39 +6,39 @@ Ladies and Gentlemen... the [Grateful Dead](https://dialadead.com/connections/gr
 
 ## HEAR ITS SONGS LIVE
 
-- [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 522
-- [I'm a King Bee](https://dialadead.com/song/im-a-king-bee) 34
-- [Cold Rain and Snow](https://dialadead.com/song/cold-rain-and-snow) 227
-- [Next Time You See Me](https://dialadead.com/song/next-time-you-see-me) 79
-- [Beat It On Down the Line](https://dialadead.com/song/beat-it-on-down-the-line) 301
-- [In the Midnight Hour](https://dialadead.com/song/in-the-midnight-hour) 38
-- [Good Lovin'](https://dialadead.com/song/good-lovin) 404
-- [It Hurts Me Too](https://dialadead.com/song/it-hurts-me-too) 51
-- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 392
-- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 585
-- [Morning Dew](https://dialadead.com/song/morning-dew) 237
-- [Alligator](https://dialadead.com/song/alligator) 49
-- [Drums](https://dialadead.com/song/drums) 1498
-- [Dark Star](https://dialadead.com/song/dark-star) 205
-- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 518
-- [And We Bid You Goodnight](https://dialadead.com/song/and-we-bid-you-goodnight) 49
-- [St. Stephen](https://dialadead.com/song/st-stephen) 146
-- [Not Fade Away](https://dialadead.com/song/not-fade-away) 527
-- [Truckin'](https://dialadead.com/song/truckin) 508
-- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 305
-- [Casey Jones](https://dialadead.com/song/casey-jones) 285
-- [Cumberland Blues](https://dialadead.com/song/cumberland-blues) 208
-- [Dark Hollow](https://dialadead.com/song/dark-hollow) 31
-- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 569
-- [El Paso](https://dialadead.com/song/el-paso) 366
-- [Ripple](https://dialadead.com/song/ripple) 39
-- [Goin' Down the Road Feeling Bad](https://dialadead.com/song/goin-down-the-road-feeling-bad) 288
-- [Me and Bobby McGee](https://dialadead.com/song/me-and-bobby-mcgee) 115
-- [Bertha](https://dialadead.com/song/bertha) 384
-- [Loser](https://dialadead.com/song/loser) 328
-- [Wharf Rat](https://dialadead.com/song/wharf-rat) 386
-- [Bird Song](https://dialadead.com/song/bird-song) 290
-- [Sing Me Back Home](https://dialadead.com/song/sing-me-back-home) 35
+- [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 544
+- [I'm a King Bee](https://dialadead.com/song/im-a-king-bee) 35
+- [Cold Rain and Snow](https://dialadead.com/song/cold-rain-and-snow) 242
+- [Next Time You See Me](https://dialadead.com/song/next-time-you-see-me) 81
+- [Beat It On Down the Line](https://dialadead.com/song/beat-it-on-down-the-line) 318
+- [In the Midnight Hour](https://dialadead.com/song/in-the-midnight-hour) 40
+- [Good Lovin'](https://dialadead.com/song/good-lovin) 418
+- [It Hurts Me Too](https://dialadead.com/song/it-hurts-me-too) 55
+- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 425
+- [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 612
+- [Morning Dew](https://dialadead.com/song/morning-dew) 246
+- [Alligator](https://dialadead.com/song/alligator) 50
+- [Drums](https://dialadead.com/song/drums) 1534
+- [Dark Star](https://dialadead.com/song/dark-star) 212
+- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 540
+- [And We Bid You Goodnight](https://dialadead.com/song/and-we-bid-you-goodnight) 51
+- [St. Stephen](https://dialadead.com/song/st-stephen) 153
+- [Not Fade Away](https://dialadead.com/song/not-fade-away) 538
+- [Truckin'](https://dialadead.com/song/truckin) 518
+- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 316
+- [Casey Jones](https://dialadead.com/song/casey-jones) 300
+- [Cumberland Blues](https://dialadead.com/song/cumberland-blues) 215
+- [Dark Hollow](https://dialadead.com/song/dark-hollow) 34
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 583
+- [El Paso](https://dialadead.com/song/el-paso) 387
+- [Ripple](https://dialadead.com/song/ripple) 42
+- [Goin' Down the Road Feeling Bad](https://dialadead.com/song/goin-down-the-road-feeling-bad) 293
+- [Me and Bobby McGee](https://dialadead.com/song/me-and-bobby-mcgee) 120
+- [Bertha](https://dialadead.com/song/bertha) 392
+- [Loser](https://dialadead.com/song/loser) 349
+- [Wharf Rat](https://dialadead.com/song/wharf-rat) 398
+- [Bird Song](https://dialadead.com/song/bird-song) 299
+- [Sing Me Back Home](https://dialadead.com/song/sing-me-back-home) 36
 - [I Second That Emotion](https://dialadead.com/song/i-second-that-emotion) 6
 
 ## THE FULL STORY

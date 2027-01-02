@@ -2,9 +2,9 @@
 
 # Katie Mae
 
-The Grateful Dead played Katie Mae on 9 nights that survive on tape, from January 31, 1970 to July 12, 1970.
+The Grateful Dead played Katie Mae on 10 nights that survive on tape, from January 31, 1970 to July 12, 1970. The most on tape from one year is 10, in 1970.
 
-**9** nights on tape
+**10** nights on tape
 
 **[Jan 31, 1970](https://dialadead.com/show/1970-01-31)** first on tape
 
@@ -14,29 +14,30 @@ The Grateful Dead played Katie Mae on 9 nights that survive on tape, from Januar
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1970: 9
+1970: 10
 
 ## LONGEST VERSIONS ON TAPE
 
 - 7:03[January 31, 1970](https://dialadead.com/show/1970-01-31) — The Warehouse, New Orleans, LA
-- 6:45[February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York , NY
+- 6:51[March 21, 1970](https://dialadead.com/show/1970-03-21) — Capitol Theater, Port Chester, NY
+- 6:45[February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
 - 5:32[May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East (Late Show), New York, NY
-- 5:26[February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York , NY
-- 4:32[March 20, 1970](https://dialadead.com/show/1970-03-20) — Capitol Theater, Port Chester, NY
+- 5:26[February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York, NY
 
-## EVERY NIGHT (9)
+## EVERY NIGHT (10)
 
-### 1970 · 9 nights
+### 1970 · 10 nights
 
 - [January 31, 1970](https://dialadead.com/show/1970-01-31) — The Warehouse, New Orleans, LA
-- [February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York , NY
-- [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York , NY
+- [February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
+- [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York, NY
 - [March 8, 1970](https://dialadead.com/show/1970-03-08) — Star Theatre, Phoenix, AZ
 - [March 20, 1970](https://dialadead.com/show/1970-03-20) — Capitol Theater, Port Chester, NY
+- [March 21, 1970](https://dialadead.com/show/1970-03-21) — Capitol Theater, Port Chester, NY
 - [April 3, 1970](https://dialadead.com/show/1970-04-03) — Field House, U. of Cincinnati, Cincinnati, OH
 - [April 9, 1970](https://dialadead.com/show/1970-04-09) — Fillmore West, San Francisco, CA
 - [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East (Late Show), New York, NY
-- [July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York City, NY
+- [July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York, NY
 
 ## ASK YOUR AI
 

@@ -2,7 +2,7 @@
 
 # O'Keefe Center
 
-Toronto, ON
+Toronto, Ontario, Canada
 
 **2** nights on tape
 

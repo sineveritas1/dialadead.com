@@ -2,19 +2,19 @@
 
 # He Was a Friend of Mine
 
-The Grateful Dead played He Was a Friend of Mine on 18 nights that survive on tape, from July 16, 1966 to March 21, 1970. The most on tape from one year is 12, in 1969.
+The Grateful Dead played He Was a Friend of Mine on 17 nights that survive on tape, from July 16, 1966 to December 12, 1969. The most on tape from one year is 12, in 1969.
 
-**18** nights on tape
+**17** nights on tape
 
 **[Jul 16, 1966](https://dialadead.com/show/1966-07-16)** first on tape
 
-**[Mar 21, 1970](https://dialadead.com/show/1970-03-21)** last on tape
+**[Dec 12, 1969](https://dialadead.com/show/1969-12-12)** last on tape
 
 [▶ PLAY EVERY VERSION](https://dialadead.com/?song=He+Was+a+Friend+of+Mine)
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1966: 2, 1967: 2, 1968: 1, 1969: 12, 1970: 1
+1966: 2, 1967: 2, 1968: 1, 1969: 12
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -32,7 +32,7 @@ The songs that most often followed He Was a Friend of Mine in the same set, out 
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (18)
+## EVERY NIGHT (17)
 
 ### 1966 · 2 nights
 
@@ -62,10 +62,6 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 6, 1969](https://dialadead.com/show/1969-09-06) — Family Dog at the Great Highway, San Francisco, CA
 - [November 1, 1969](https://dialadead.com/show/1969-11-01) — Family Dog at the Great Highway, San Francisco, CA
 - [December 12, 1969](https://dialadead.com/show/1969-12-12) — Thelma Theater, Los Angeles, CA
-
-### 1970 · 1 night
-
-- [March 21, 1970](https://dialadead.com/show/1970-03-21) — Capitol Theater, Port Chester, NY
 
 ## ASK YOUR AI
 

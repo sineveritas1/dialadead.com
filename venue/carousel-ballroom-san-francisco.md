@@ -16,8 +16,8 @@ San Francisco, CA
 - [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 6
 - [Dark Star](https://dialadead.com/song/dark-star) 6
 - [Good Morning Little Schoolgirl](https://dialadead.com/song/good-morning-little-schoolgirl) 4
-- [Feedback](https://dialadead.com/song/feedback) 4
 - [That's It for the Other One](https://dialadead.com/song/thats-it-for-the-other-one) 4
+- [Feedback](https://dialadead.com/song/feedback) 4
 - [Born Cross-Eyed](https://dialadead.com/song/born-cross-eyed) 4
 - [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 4
 

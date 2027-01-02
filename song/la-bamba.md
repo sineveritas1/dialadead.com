@@ -18,8 +18,7 @@ The Grateful Dead played La Bamba on 5 nights that survive on tape, from Novembe
 
 ## LONGEST VERSIONS ON TAPE
 
-- 2:01[September 23, 1987](https://dialadead.com/show/1987-09-23) — The Spectrum, Philadelphia, PA
-- 1:27[September 18, 1987](https://dialadead.com/show/1987-09-18) — Madison Square Garden, New York City, NY
+- 1:27[September 18, 1987](https://dialadead.com/show/1987-09-18) — Madison Square Garden, New York, NY
 - 1:11[November 11, 1970](https://dialadead.com/show/1970-11-11) — 46th Street Rock Palace, Brooklyn, NY
 
 ## EVERY NIGHT (5)
@@ -32,7 +31,7 @@ The Grateful Dead played La Bamba on 5 nights that survive on tape, from Novembe
 
 - [September 7, 1987](https://dialadead.com/show/1987-09-07) — Providence Civic Center, Providence, RI
 - [September 13, 1987](https://dialadead.com/show/1987-09-13) — Capital Centre, Landover, MD
-- [September 18, 1987](https://dialadead.com/show/1987-09-18) — Madison Square Garden, New York City, NY
+- [September 18, 1987](https://dialadead.com/show/1987-09-18) — Madison Square Garden, New York, NY
 - [September 23, 1987](https://dialadead.com/show/1987-09-23) — The Spectrum, Philadelphia, PA
 
 ## ASK YOUR AI

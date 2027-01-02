@@ -1,0 +1,39 @@
+; The phone company (VoIP.ms). Used only when VOIPMS_USER is in /etc/dialadead.env.
+; It signs in from inside the house, so no router ports are opened. Calls come in; nothing here can send one out:
+; the sign-in is not given to the endpoint, the dialplan has no Dial, and the program that dials is not loaded.
+[voipms]
+type = registration
+transport = lan
+outbound_auth = voipms
+server_uri = sip:@VOIPMS_SERVER@
+client_uri = sip:@VOIPMS_USER@@@VOIPMS_SERVER@
+contact_user = bertha
+retry_interval = 60
+forbidden_retry_interval = 600
+expiration = 300
+[voipms]
+type = auth
+auth_type = userpass
+username = @VOIPMS_USER@
+password = @VOIPMS_PASS@
+[voipms]
+type = aor
+contact = sip:@VOIPMS_SERVER@
+qualify_frequency = 60
+[voipms]
+type = endpoint
+transport = lan
+context = dialadead
+aors = voipms
+disallow = all
+allow = ulaw
+direct_media = no
+allow_transfer = no
+rtp_symmetric = yes
+force_rport = yes
+rtp_timeout = 60
+dtmf_mode = auto
+[voipms]
+type = identify
+endpoint = voipms
+match = @VOIPMS_SERVER@

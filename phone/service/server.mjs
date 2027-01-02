@@ -34,7 +34,7 @@ class Stream{
   constructor(url,base){this.url=url;this.base=base;this.complete=false;this.failed=null;this.stop=new AbortController();this.run();}
   bytes(){return stat(this.base+'.ulaw').then(s=>s.size,()=>0);}
   async run(){
-    const ff=this.ff=spawn('ffmpeg',['-v','error','-nostdin','-y','-f','mp3','-i','pipe:0','-vn','-ac','1','-af',LOUD,'-ar',String(RATE),'-f','mulaw','-flush_packets','1',this.base+'.ulaw'],{stdio:['pipe','ignore','pipe']});
+    const ff=this.ff=spawn('nice',['-n','10','ffmpeg','-v','error','-nostdin','-y','-f','mp3','-i','pipe:0','-vn','-ac','1','-af',LOUD,'-ar',String(RATE),'-f','mulaw','-flush_packets','1',this.base+'.ulaw'],{stdio:['pipe','ignore','pipe']});
     let err=''; ff.stderr.on('data',d=>{err=(err+d).slice(-300);}); ff.stdin.on('error',()=>{});
     const ended=new Promise(r=>{ff.on('close',r);ff.on('error',e=>{err=e.message;r(1);});});
     try{

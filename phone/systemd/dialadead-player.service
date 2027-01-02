@@ -1,7 +1,7 @@
 [Unit]
 Description=Dial-A-Dead music player
-After=asterisk.service dialadead-service.service
-Wants=asterisk.service dialadead-service.service
+After=asterisk.service dialadead-service.service dialadead-voice.service
+Wants=asterisk.service dialadead-service.service dialadead-voice.service
 
 [Service]
 User=dialadead

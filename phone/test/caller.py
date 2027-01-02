@@ -7,8 +7,6 @@
 """
 import argparse, hashlib, random, re, socket, struct, threading, time, wave
 
-try: import audioop
-except ImportError: audioop = None                          # gone in Python 3.13, so do it by hand
 def _dec(b):
     b = ~b & 255; t = ((b & 15) << 3) + 132 << ((b & 112) >> 4); return 132 - t if b & 128 else t - 132
 DEC = [_dec(b) for b in range(256)]
@@ -24,7 +22,7 @@ class Call:
         self.sip = socket.socket(socket.AF_INET, socket.SOCK_DGRAM); self.sip.bind((host, 0)); self.sip.settimeout(10)
         self.rtp = socket.socket(socket.AF_INET, socket.SOCK_DGRAM); self.rtp.bind((host, 0)); self.rtp.settimeout(.5)
         self.me = f'{host}:{self.sip.getsockname()[1]}'; self.cid = f'{random.random()}'; self.tag = str(random.randrange(10**8)); self.seq = 1; self.totag = ''
-        self.heard = []; self.queue = []; self.up = False; self.ended = False; self.marks = []
+        self.heard = []; self.sent = []; self.queue = []; self.up = False; self.ended = False; self.marks = []
     def req(self, m, extra='', body='', seq=None):
         uri = f'sip:{self.num}@{self.srv[0]}'; to = f'<{uri}>' + (f';tag={self.totag}' if self.totag else '')
         s = (f'{m} {uri} SIP/2.0\r\nVia: SIP/2.0/UDP {self.me};branch=z9hG4bK{random.randrange(10**9)};rport\r\nMax-Forwards: 70\r\nFrom: <sip:{self.user}@{self.srv[0]}>;tag={self.tag}\r\n'
@@ -63,6 +61,7 @@ class Call:
                 ev, i = x; p = struct.pack('!BBHII', 128, 101 | (128 if i == 0 else 0), seq & 65535, self.ev if i else ts, ssrc) + struct.pack('!BBH', ev, 10 | (128 if i >= 7 else 0), min(i + 1, 8) * 160)
                 if i == 0: self.ev = ts
             else: p = struct.pack('!BBHII', 128, 0, seq & 65535, ts, ssrc) + (x or hum[n % 9])
+            if isinstance(x, bytes): self.sent.append((time.time() - self.t0, x))
             self.rtp.sendto(p, self.dst); seq += 1; ts += 160; n += 1; nxt += .02; time.sleep(max(0, nxt - time.time()))
     def rx(self):
         while self.up:
@@ -92,13 +91,17 @@ class Call:
     def hangup(self):
         if self.up: self.seq += 1; self.req('BYE'); time.sleep(.3); self.up = False
     def save(self, path):
-        """What was heard, with silence where nothing came."""
-        buf = bytearray()
-        for at, b in self.heard:
-            i = int(at * 8000)
-            if i > len(buf) + 800: buf += b'\xff' * (i - len(buf))
-            buf += b
-        with wave.open(path, 'wb') as w: w.setparams((1, 2, 8000, 0, 'NONE', '')); w.writeframes(lin(bytes(buf)))
+        """What was heard, with silence where nothing came. Both sides of the call go to NAME-both.wav."""
+        def side(got):
+            buf = bytearray()
+            for at, b in got:
+                i = int(at * 8000)
+                if i > len(buf) + 800: buf += b'\xff' * (i - len(buf))
+                buf += b
+            return [DEC[x] for x in buf]
+        a, b = side(self.heard), side(self.sent); b += [0] * (len(a) - len(b))
+        for name, x in ((path, a), (path[:-4] + '-both.wav', [max(-32767, min(32767, p + q)) for p, q in zip(a, b)])):
+            with wave.open(name, 'wb') as w: w.setparams((1, 2, 8000, 0, 'NONE', '')); w.writeframes(struct.pack(f'<{len(x)}h', *x))
 
 if __name__ == '__main__':
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)

@@ -3,6 +3,8 @@
 // answer them in a few milliseconds, for any number of callers. The model is only for open conversation, and it may
 // only use facts the tools returned.
 import {index,REPO} from './local.mjs';
+import {KNOWN} from './known.mjs';
+import {readFileSync} from 'node:fs';
 const {route}=await import('file://'+REPO+'/functions/_ask.js');
 const {norm}=await import('file://'+REPO+'/functions/_lib.js');
 const SVC=`http://127.0.0.1:${+process.env.DAD_PORT||8090}`, LLM=process.env.DAD_LLM_URL||'', MODEL=process.env.DAD_LLM_MODEL||'qwen2.5:1.5b';
@@ -84,6 +86,8 @@ export function understand(said,{offer=null,paused=false}={}){
   if(is(/\b(?:are you|is this) (?:with |run by |from |part of |connected to |affiliated with )?(?:the (?:band|dead|grateful dead)|official)\b/)) return {do:'fan'};
   if(is(/^(?:help|what can (?:you|i|we) (?:do|say|ask).*|how (?:does|do) (?:this|it|i use this|you) work.*|what do i (?:do|say)|how do i .*|options|menu|instructions)$/)) return {do:'help'};
   if(is(/^(?:thank you|thanks)(?: (?:so much|a lot|bertha|very much))*(?: that (?:was|is) .*)?$/)) return {do:'thanks'};
+  if(is(/^(?:how are you|how(?:'s| is) it going|how you doing|what'?s up|how(?:'ve| have) you been)\b/)) return {do:'howareyou'};
+  if(is(/^(?:do you (?:like|love|prefer)|what do you think|are you (?:a fan|into))\b/)) return {do:'music_only'};
   if(is(/^(?:repeat(?: that)?|say (?:that|it) again|what did you say|what was that|huh|what|pardon|sorry|come again|i didn'?t (?:catch|hear) (?:that|you))$/)) return {do:'again'};
   if(is(/^(?:can i |let me )?(?:talk|speak) to (?:a |an )?(?:real |actual )?(?:person|human|operator|somebody|someone)|^(?:a )?(?:real |actual )(?:person|human)|^operator\b/)) return {do:'who'};
   return look(t.replace(/^(?:(?:yes|yeah|no|nope|nah|ok|okay|sure|actually|but|and|or|maybe) )+/,'').replace(/^(?:do you (?:have|got)|have you got|you got|is there) /,'').replace(/ (?:instead|then|please)$/,''));
@@ -159,35 +163,62 @@ Speak in one or two short, warm, unhurried sentences, a little amused. Plain wor
 Use ONLY the facts given below. If they do not answer the question, say you are not sure and offer to find a tape instead. Never guess a date, place, name or song.`;
 const spoken=s=>s.replace(/https?:\/\/\S+/g,'').replace(/\[[^\]]*\]|[*_#`"“”]/g,' ').replace(/[\u{1F000}-\u{1FFFF}\u2600-\u27BF]/gu,'').replace(/\(([^)]*)\)/g,(m,x)=>/\d{4}|born|;/.test(x)?'':`, ${x},`).replace(/[–—]/g,', ').replace(/\s+([,.?!])/g,'$1').replace(/,\s*,/g,',').replace(/\s+/g,' ').trim();
 const sentences=s=>s.match(/(?:\b(?:Mr|Mrs|Dr|St|Jr|vs|No|[A-Z])\.|[^.!?])+[.!?]+(?=\s|$)|[^.!?]+$/g)?.map(x=>x.trim()).filter(x=>x.length>1)||[];
+// "13:04" and "3 hr 34 min" the way a person says them.
+const aloud=s=>String(s||'').replace(/\b(\d+):(\d\d)\b/g,(m,a,b)=>`${+b>=30?+a+1:a} minutes`).replace(/(\d+) hr\b/g,(m,h)=>h+(h==='1'?' hour':' hours')).replace(/hours? (\d+) min\b/g,m=>m.replace(' ',' and ').replace(/min$/,'minutes')).replace(/(\d+) min\b/g,'$1 minutes');
+// The sentence in the band history that answers the question, if one plainly does.
+const STEM={wrote:'writ',written:'writ',writing:'writ',writes:'writ',writer:'writ',died:'die',dead:'dead',death:'die',dying:'die',born:'born',birth:'born',joined:'join',left:'leav',leave:'leav',played:'play',began:'start',formed:'start',founded:'start',started:'start',sang:'sing',sung:'sing',singer:'sing'};
+const stem=w=>STEM[w]||(w.length>5?w.slice(0,5):w);
+const DULL=new Set('the a an and or of in on at to is was were are be been did do does who what when where why how year time many much that this it its they them their he she his her him with for from by you me i know think tell about there any ever band grateful dead kind get got have has had real really some old'.split(' '));
+function bestLine(t,lines){
+  const q=[...new Set(words(t).split(' ').filter(w=>w.length>1&&!DULL.has(w)).map(stem))]; if(q.length<2) return '';
+  const when=/\b(?:when|what year|how old)\b/.test(t); let best='',top=0;
+  for(const l of lines){if(l.length>260) continue; const k=new Set(words(l).split(' ').map(stem)), n=q.filter(w=>k.has(w)).length/q.length+(when&&/\d{4}/.test(l)?.1:0)-l.length/5000; if(n>top){top=n;best=l;}}
+  return top>=.74?best:'';
+}
+// Is this article about what was asked? All of its name for a plain reading, any of it for a single line.
+const onTopic=(title,t,whole)=>{const k=words(t).split(' ').map(stem), w=words(title.replace(/"[^"]*"/g,'').replace(/\(.*?\)/g,'')).split(' ').filter(x=>x.length>2&&!DULL.has(x)), nick=(title.match(/"([^"]+)"/)||[])[1];
+  return nick&&k.includes(stem(words(nick)))||w.length>0&&(whole?w.every(x=>k.includes(stem(x))||k.includes(stem(x+'s'))||k.includes(stem(x.replace(/s$/,'')))):w.some(x=>k.includes(stem(x))));};
+const WROTE=JSON.parse(readFileSync(new URL('writers.json',import.meta.url),'utf8'));
+function writers(t){
+  if(!/\b(?:who (?:wrote|composed|penned)|whose song|written by|who did .* write)\b/.test(t)) return null;
+  const k=' '+words(t)+' ', hit=TITLES.filter(([w])=>k.includes(' '+w+' ')).sort((a,b)=>b[0].length-a[0].length)[0]?.[1]||closeTo(t.replace(/.*\bwrote\b/,''))?.name, w=hit&&WROTE[hit];
+  if(!w) return ''; if(w[0]==='traditional') return `${hit} is an old traditional tune. Nobody knows who wrote it first.`; if(w[0]==='the whole band') return `The whole band gets the credit for ${hit}.`;
+  return `${hit} is credited to ${w.length>1?w.slice(0,-1).join(', ')+' and '+w.at(-1):w[0]}.`;
+}
 let busy=0; export const modelOn=()=>!!LLM;
 // Facts for a question: the show on the table, or the site's band history.
 export async function factsFor(q,about){
-  const t=tidyWords(q), y=yearIn(t), bits=[]; let first='';
-  if(about){const r=await mcp('feel_show',{date:about.date}).catch(()=>({})); const n=(r.numbers||[]).map(x=>x.value).filter(Boolean); first=[about.note||r.feel,n[0]&&`${n[0]}`].filter(Boolean).join('. ')+'.';
+  const t=tidyWords(q), y=yearIn(t), bits=[]; let first='', plain=false;
+  if(about){const r=await mcp('feel_show',{date:about.date}).catch(()=>({})); const n=(r.numbers||[]).map(x=>x.value).filter(Boolean); const long=(n[1]||'').match(/longest song ([^,]+), ([\d:]+)/); first=aloud([about.note||r.feel,long?`${long[1]} goes ${long[2]}`:'',n[0]&&`${n[0]} in all`].filter(Boolean).join('. ')+'.'); plain=!!(about.note||r.feel||n.length);
     const s=d.shows[about.date]; bits.push(`The show: ${about.date}, ${s.venue}, ${s.city}. ${s.type==='aud'?'An audience tape.':'A soundboard tape.'} ${about.note||r.feel||''}. ${n.join('. ')}.`);}
+  else if((first=writers(t))!==null){bits.push(first);plain=true;}
+  else if((first=y&&/\bkeyboard|piano/.test(t)?'':KNOWN.find(([re])=>re.test(t))?.[1]||'')){bits.push(first);plain=true;}
   else{
-    if(y&&/\b(?:keyboard\w*|piano|organ|keys)\b/.test(t)){const r=await mcp('find_show',{query:y,limit:1}).catch(()=>({})), k=r.shows?.[0]?.keyboard_era; if(k){first=`In ${y} that was ${k}.`;bits.push(`In ${y} the keyboard player was ${k}.`);}}
+    if(y&&/\b(?:keyboard\w*|piano|organ|keys)\b/.test(t)){const r=await mcp('find_show',{query:y,limit:1}).catch(()=>({})), k=r.shows?.[0]?.keyboard_era; if(k){first=`In ${y} that was ${k}.`;bits.push(`In ${y} the keyboard player was ${k}.`);plain=true;}}
     const r=await mcp('dead_history',{query:t.replace(/^(?:tell me (?:a story |something )?about|do you know(?: about)?|what do you know about) /,'').slice(0,200)}).catch(()=>({}));
-    for(const x of (r.articles||[]).slice(0,2)){const s=sentences(spoken(x.text||'')); bits.push(`${x.title}: ${s.join(' ').slice(0,900)}`); if(!first) first=s.slice(0,s[0]?.length+(s[1]?.length||0)<280?2:1).join(' ');}
+    const all=[]; for(const x of (r.articles||[]).slice(0,3)){const s=sentences(spoken(x.text||'')); if(onTopic(x.title,t)) all.push(...s); bits.push(`${x.title}: ${s.join(' ').slice(0,900)}`); if(!first&&/^(?:tell me|what(?:'s| is| was| were| are) |who(?:'s| is| was) |explain|do you know)/.test(t)&&onTopic(x.title,t,true)) plain=true;      // "tell me about Pigpen", and the article is Pigpen's: read it, no thinking needed
+      if(plain&&!first) first=s.slice(0,s[0]?.length+(s[1]?.length||0)<240?2:1).join(' ');}
+    if(!plain){const l=bestLine(t,all); if(l){first=l;plain=true;}}
   }
-  return {facts:bits.join('\n'),first};
+  return {facts:bits.join('\n'),first,plain};
 }
+// Real facts first, in the words of the site's own data. The model is for what those can't cover: a small one guesses.
 // Gives sentences one at a time, as soon as each is finished. Falls back to the plain facts when there is no model, or it is slow or busy.
 export async function *answer(q,{about,talk=[]}={}){
   const f=await factsFor(q,about); let sent=0;
-  if(LLM&&busy<(+process.env.DAD_LLM_CALLS||2)) try{
+  if(LLM&&!f.plain&&busy<(+process.env.DAD_LLM_CALLS||2)) try{
     busy++; const stop=new AbortController(), t=setTimeout(()=>stop.abort(),14000);
     try{
       const r=await fetch(LLM+'/v1/chat/completions',{method:'POST',headers:{'Content-Type':'application/json'},signal:stop.signal,body:JSON.stringify({model:MODEL,stream:true,temperature:.4,max_tokens:80,
         messages:[{role:'system',content:`${SYSTEM}\n\nFACTS\n${f.facts||'None.'}`},...talk.slice(-4),{role:'user',content:q.slice(0,400)}]})});
       if(!r.ok) throw new Error('model '+r.status);
       // A number the facts don't hold is a guess, and a sentence with a guess in it is not said.
-      const known=new Set((f.facts+' '+q+' '+tidyWords(q)).match(/\d+/g)||[]), safe=s=>(s.match(/\d+/g)||[]).every(n=>known.has(n)||known.has('19'+n))&&!/\bas an ai language|i(?:'m| am) jerry/i.test(s);
+      const known=new Set((f.facts+' '+q+' '+tidyWords(q)).match(/\d+/g)||[]), safe=s=>(s.match(/\d+/g)||[]).every(n=>known.has(n)||known.has('19'+n))&&!/\bas an ai language|i(?:'m| am) jerry|real jerry/i.test(s);
       let buf='',text='';const dec=new TextDecoder();
       out:for await(const b of r.body){buf+=dec.decode(b,{stream:true});let i;while((i=buf.indexOf('\n'))>=0){const l=buf.slice(0,i).trim();buf=buf.slice(i+1);if(!l.startsWith('data:')||l.includes('[DONE]')) continue;
         text+=JSON.parse(l.slice(5)).choices?.[0]?.delta?.content||''; const m=text.match(/^\s*(.{12,}?[.!?])\s/s); if(m){text=text.slice(m[0].length);const s=spoken(m[1]);if(s&&safe(s)){yield s;if(++sent===2) break out;}}}}
       const s=spoken(text); if(sent<2&&/[.!?]$/.test(s)&&safe(s)){sent++;yield s;}
     }finally{clearTimeout(t);stop.abort();}
   }catch(e){if(e.name!=='AbortError') console.error('model',e.message);}finally{busy--;}
-  if(!sent&&f.first) for(const s of sentences(f.first).slice(0,2)) yield s;
+  if(!sent&&f.first) for(const s of sentences(f.first).slice(0,3)) yield s;
 }

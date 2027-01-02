@@ -68,6 +68,7 @@ repo root.
 | `server.json`    | Listing file for the official MCP Registry. Merging a change to it into `main` publishes it (`.github/workflows/publish-mcp.yml`, signed in as the repo by GitHub, no secrets). Bump `version` each time, with `INFO` in `functions/mcp.js`; a published version can't be changed. |
 | `build_agents.py` | Run by `build_pages.py`. Writes the discovery files from `server.json`: `mcp/server-card`, `.well-known/mcp/`, `.well-known/agent-card.json`, `.well-known/ai-catalog.json`, `.well-known/agent-skills/index.json`. The skill itself (`SKILL.md`) is hand-written. |
 | `build_plugin.py` | Packs the ChatGPT plugin ZIP (listing text, test cases, one skill). Not part of the served site. Directory listings use our own dial icon, because the skull is the band's trademark. |
+| `phone/` | The phone line: call a number, talk to Bertha, hear a show. Runs on a machine at home, not on the site (`_redirects` hides it). Start with `phone/README.md`. It runs `functions/mcp.js`, `_ask.js` and `_names.js` as they are, so after changing those run `node phone/test/understand.mjs` with the show service on. |
 | `README.md`      | Public-facing blurb. |
 
 ## Architecture / how it works

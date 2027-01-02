@@ -1,7 +1,7 @@
 // The player: answers a call from Asterisk, talks with the caller, plays the night, and listens the whole time, to voice and to keys.
 // Every call is its own Call object, so any number can run side by side.
 // It has no way to place a call. Logs hold the time, the length, the show and errors, never who called.
-import {readdirSync,existsSync} from 'node:fs';
+import {readdirSync,existsSync,readFileSync,writeFileSync} from 'node:fs';
 import net from 'node:net';
 import {randomUUID} from 'node:crypto';
 import {join} from 'node:path';
@@ -52,6 +52,11 @@ const sayDate=d=>{const [y,m,x]=d.split('-').map(Number),o=y%10;return `${MONTHS
 const show=async(d,at)=>showClip(d)||await voice.speak(`${sayDate(d)}.${at?` ${at.venue}. ${at.city.replace(/,.*$/,'')}.`:''}`);
 const songs=async t=>{const c=songClips(t);return c.length?c:[await voice.speak(t.split('>').map(x=>x.trim()).slice(0,3).join(', into ')+'.')];};
 
+// Calls from outside cost money by the minute, so they share a daily allowance. Phones in the house don't count.
+const CAP=+process.env.DAD_DAILY_MINUTES||600, TALLY=join(process.env.DAD_DATA||'/var/lib/dialadead','minutes.json'), today=()=>new Date().toISOString().slice(0,10);
+const used=()=>{try{const t=JSON.parse(readFileSync(TALLY,'utf8'));return t.day===today()?t.minutes:0;}catch{return 0;}};
+const outside=()=>used()+[...calls.values()].filter(c=>c.paid).reduce((a,c)=>a+(Date.now()-c.began)/6e4,0);
+
 const calls=new Map(), plays=new Map(), byEar=new Map(), started=new Map();
 class Gone extends Error{}
 class Call{
@@ -89,6 +94,7 @@ class Call{
     this.wait=setTimeout(()=>{if(turn!==this.turn) return; this.act(async on=>{if(first&&!this.ended){await this.play([say('quiet')]);on();this.listen(false);}else await this.bye();});},QUIET);
   }
   async start(){
+    if(this.paid&&outside()>=CAP){await this.play([join(VOICE,'trouble_2')]).catch(()=>{});return ari('DELETE','/channels/'+this.id).catch(()=>{});}
     const ears=await this.hearing(); this.ear('talk');
     await this.act(async on=>{await this.play([say(ears?'greet':'key_greet')]);on();this.listen();});
   }
@@ -109,7 +115,7 @@ class Call{
   deaf(){const e=this.ears; if(!e) return; this.ears=null; byEar.delete(e); this.said?.('');
     voice.send({call:e,mode:'off'}); for(const c of ['ear-'+e,'tap-'+e]) ari('DELETE','/channels/'+c).catch(()=>{}); if(this.bridge) ari('DELETE','/bridges/'+this.bridge).catch(()=>{}); this.bridge=null;}
   heard_(o){
-    if(this.over) return;
+    if(this.over||this.grave) return;
     if(o.ev==='spot'){if(this.mode!=='music') return; return o.text==='skip'?this.skip(1):o.text==='back'?this.skip(-1):o.text==='what'?this.what():o.text==='bye'?this.bye():this.pause();}
     if(this.mode==='music'||this.keys) return;
     // The caller started talking: stop and listen. What they say is written down a moment after they finish.
@@ -125,7 +131,8 @@ class Call{
     switch(u.do){
       case 'unclear': if(!text&&this.starting&&this.show) return this.music(on,this.pos);      // a cough while the tape was starting
         if(!text&&!this.cut) return this.listen(); if(++this.missed>=2){this.missed=0;await this.play([join(VOICE,'unclear_4')]);}else await this.play([join(VOICE,'unclear_'+(1+Math.floor(Math.random()*3)))]); on(); return this.listen();
-      case 'crisis': this.offer=null;this.list=[];this.show=null; await this.play([say('crisis')]); on(); return this.listen();   // and no music until they ask
+      case 'crisis': this.offer=null;this.list=[];this.show=null; this.grave=true;this.ear('off');               // said in full: nothing cuts it short
+        try{await this.play([say('crisis')]);}finally{this.grave=false;this.ear('talk');} on(); return this.listen();   // and no music until they ask
       case 'yes': if(this.offer) return this.begin(this.offer,on); if(this.show) return this.goOn(on); return say1('ask');
       case 'no': if(this.offer||this.list.length){if(this.offer) this.passed.add(this.offer.date);return this.next(on,'another');} return say1('ask');
       case 'again': return this.offer?this.propose(on):say1('ask');
@@ -167,7 +174,9 @@ class Call{
     this.offer=null; this.show=o.date; this.heard.push(o.date); this.pos=0; this.starting=true;
     const ready=svc('GET',`/calls/${this.id}/current`); ready.catch(()=>{});
     await this.play([r.fallback?say('home_tape'):null,r.partial&&!o.song?say('partial'):null,this.told?null:say('tip'),say('play')]); on(); this.told=true;
-    const c=await this.cover(ready,on); on(); if(!c.ok) return this.stuck(on); await this.music(on);
+    const c=await this.cover(ready,on); on(); if(!c.ok) return this.stuck(on);
+    if(c.fallback&&!r.fallback){await this.play([say('home_tape')]);on();}                     // the Archive went quiet in between
+    await this.music(on);
   }
   // Open conversation: each sentence is spoken as soon as it is ready.
   async chat(text,on,about){
@@ -183,6 +192,7 @@ class Call{
 
   // ── Keys ──
   key(k){
+    if(this.grave) return;
     clearTimeout(this.keyWait);
     if(this.mode==='music'&&!this.keys){
       if(k==='#') return this.skip(1);
@@ -211,7 +221,7 @@ class Call{
     const q=await svc('POST',`/calls/${this.id}/queue`,{date}); on(); if(!q.ok) return this.stuck(on);
     const ready=svc('GET',`/calls/${this.id}/current`); ready.catch(()=>{}); this.show=date; this.heard.push(date);
     await this.play([o.fallback?say('home_tape'):null,o.partial?say('partial'):null,this.told?null:say('key_help'),say('play')]); on(); this.told=true;
-    const c=await this.cover(ready,on); on(); if(!c.ok) return this.stuck(on);
+    const c=await this.cover(ready,on); on(); if(!c.ok) return this.stuck(on); if(c.fallback&&!o.fallback){await this.play([say('home_tape')]);on();}
     await this.music(on);
   });}
   async stuck(on){this.show=null;this.menu();await this.play([say('archive_down')]);on();this.listen();}
@@ -249,13 +259,14 @@ class Call{
   async close(){
     if(this.over) return; this.over=true; this.turn++; [this.wait,this.keyWait,...this.timers].forEach(clearTimeout); this.playing?.done('stopped'); this.deaf();
     await svc('POST',`/calls/${this.id}/end`).catch(()=>{});
+    if(this.paid) try{writeFileSync(TALLY,JSON.stringify({day:today(),minutes:Math.round((used()+(Date.now()-this.began)/6e4)*10)/10}));}catch(e){console.error('minutes',e.message);}
     console.log(JSON.stringify({call:new Date(this.began).toISOString(),minutes:Math.round((Date.now()-this.began)/6e3)/10,shows:this.heard}));
   }
 }
 
 const ON={
   StasisStart(e){const ok=started.get(e.channel.id);if(/^(ear|tap)-/.test(e.channel.id)){started.delete(e.channel.id);return ok?.();}
-    const c=new Call(e.channel.id);calls.set(c.id,c);c.start();},
+    const c=new Call(e.channel.id);c.paid=/^PJSIP\/voipms/.test(e.channel.name);calls.set(c.id,c);c.start();},
   StasisEnd(e){const c=calls.get(e.channel.id);calls.delete(e.channel.id);c?.close();},
   ChannelDtmfReceived(e){calls.get(e.channel.id)?.key(e.digit);},
   PlaybackStarted(e){const p=plays.get(e.playback.id);if(p&&!p.t0) p.t0=Date.now();},

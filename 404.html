@@ -39,6 +39,12 @@ html.purist .logo{filter:none;}
 html.purist .home{background:#CC0000;box-shadow:none;text-shadow:none;}
 html.purist .led.p,html.purist .led.b{background:#CC0000;box-shadow:none;}
 html.purist .led.g{background:#003087;box-shadow:none;}
+html.read,html.read body{background:#1a1a1c;}
+html.read :is(.code,.msg,.home){color:#efece5;text-shadow:none;font-family:'Outfit',sans-serif;}
+html.read .sub{color:#a8a59e;text-shadow:none;}
+html.read .logo{filter:none;}
+html.read .home{background:#323237;box-shadow:none;}
+html.read .led{background:#3a3a3d;box-shadow:none;animation:none;}
 </style>
 </head>
 <body>
@@ -56,6 +62,6 @@ html.purist .led.g{background:#003087;box-shadow:none;}
     </div>
     <a class="home" href="/">◀ BACK TO THE DIAL</a>
   </div>
-<script>if(localStorage.getItem('puristMode'))document.documentElement.classList.add('purist');</script>
+<script>{const L=localStorage,k=L.getItem('readMode')?'read':L.getItem('puristMode')?'purist':'';if(k)document.documentElement.classList.add(k);}</script>
 </body>
 </html>

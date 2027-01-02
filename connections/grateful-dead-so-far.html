@@ -21,14 +21,15 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Grateful Dead: So Far and the Grateful Dead", "url": "https://dialadead.com/connections/grateful-dead-so-far", "isBasedOn": "https://en.wikipedia.org/wiki/Grateful_Dead:_So_Far", "license": "https://creativecommons.org/licenses/by-sa/4.0/", "publisher": {"@type": "Organization", "name": "NeonDeadhead", "url": "https://neondeadhead.com"}}</script>
 <link rel="preload" href="/fonts/outfit-v15.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/unbounded-v12.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/pages.css?v=12">
-<script>try{const h=document.documentElement,L=localStorage;if(L.puristMode){h.className='purist';document.querySelector('meta[name=color-scheme]').content='only light'}if(L.readMode)h.classList.add('read')}catch(e){}
-function easyRead(b){const on=b?document.documentElement.classList.toggle('read'):document.documentElement.classList.contains('read');document.querySelector('.easy').setAttribute('aria-pressed',on);if(b)try{localStorage.readMode=on?'1':''}catch(e){}}
-addEventListener('DOMContentLoaded',()=>easyRead())</script>
+<link rel="stylesheet" href="/pages.css?v=13">
+<script>/* one look everywhere: neon, purist or read, from the same two settings as the homepage's theme button */
+function look(){let k='';try{k=localStorage.readMode?'read':localStorage.puristMode?'purist':''}catch(e){}const c=document.documentElement.classList,b=document.querySelector('.easy');c.remove('read','purist');if(k)c.add(k);document.querySelector('meta[name=color-scheme]').content=k==='purist'?'only light':'only dark';if(b)b.setAttribute('aria-pressed',k==='read')}
+function easyRead(){try{localStorage.readMode=localStorage.readMode?'':'1'}catch(e){}look()}
+look();for(const e of ['DOMContentLoaded','pageshow','storage'])addEventListener(e,look)</script>
 </head>
 <body>
 <main class="machine">
-<a class="brand" href="/"><img src="https://res.cloudinary.com/dmbeoutyi/image/upload/w_72,h_72,c_fill,f_auto,q_auto/v1774666557/Untitled_design_16_v575qu.png" alt="" width="36" height="36">DIAL·A·DEAD</a><button class="easy" type="button" aria-pressed="false" onclick="easyRead(1)">Easy read</button>
+<a class="brand" href="/"><img src="https://res.cloudinary.com/dmbeoutyi/image/upload/w_72,h_72,c_fill,f_auto,q_auto/v1774666557/Untitled_design_16_v575qu.png" alt="" width="36" height="36">DIAL·A·DEAD</a><button class="easy" type="button" aria-pressed="false" onclick="easyRead()">Easy read</button>
 <div class="crumbs"><a href="/">Home</a> › <a href="/connections">Connections</a> › <a href="/connections#media">Films, books and magazines</a></div>
 <h1>Grateful Dead: So Far</h1>
 <div class="lead"><p>So Far is a music documentary video by the <a href="/connections/grateful-dead">Grateful Dead</a>. Directed by <a href="/connections/jerry-garcia">Jerry Garcia</a> and Len Dell&#x27;Amico, it is intended to give a subjective view of the Grateful Dead experience. The soundtrack includes Dead song performances largely from 1985 (both from a concert on <a href="/show/1985-12-31">December 31, 1985</a> and in a rehearsal setting). The visuals combine scenes of the band playing the songs, other Dead related material, computer animation, and found footage that has been altered and edited in various ways.</p><p>So Far was released on VHS and laserdisc in 1987, and on DVD in 2012 in the All the Years Combine compilation box set. It has a running time of 55 minutes.</p></div>

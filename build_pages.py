@@ -76,15 +76,16 @@ def theme():
 
 # Used by show/, year/, /data, /agents, /privacy and /terms. Bump V when it changes:
 # phones and the edge keep the old file otherwise. The three hand-written pages name it too.
-V = 12
+V = 13
 HEAD = f"""<link rel="preload" href="/fonts/outfit-v15.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/unbounded-v12.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/pages.css?v={V}">
-<script>try{{const h=document.documentElement,L=localStorage;if(L.puristMode){{h.className='purist';document.querySelector('meta[name=color-scheme]').content='only light'}}if(L.readMode)h.classList.add('read')}}catch(e){{}}
-function easyRead(b){{const on=b?document.documentElement.classList.toggle('read'):document.documentElement.classList.contains('read');document.querySelector('.easy').setAttribute('aria-pressed',on);if(b)try{{localStorage.readMode=on?'1':''}}catch(e){{}}}}
-addEventListener('DOMContentLoaded',()=>easyRead())</script>"""
+<script>/* one look everywhere: neon, purist or read, from the same two settings as the homepage's theme button */
+function look(){{let k='';try{{k=localStorage.readMode?'read':localStorage.puristMode?'purist':''}}catch(e){{}}const c=document.documentElement.classList,b=document.querySelector('.easy');c.remove('read','purist');if(k)c.add(k);document.querySelector('meta[name=color-scheme]').content=k==='purist'?'only light':'only dark';if(b)b.setAttribute('aria-pressed',k==='read')}}
+function easyRead(){{try{{localStorage.readMode=localStorage.readMode?'':'1'}}catch(e){{}}look()}}
+look();for(const e of ['DOMContentLoaded','pageshow','storage'])addEventListener(e,look)</script>"""
 # The switch at the top of every page but the homepage: plain colours and roomier text.
-EASY = '<button class="easy" type="button" aria-pressed="false" onclick="easyRead(1)">Easy read</button>'
+EASY = '<button class="easy" type="button" aria-pressed="false" onclick="easyRead()">Easy read</button>'
 
 CSS = """*{margin:0;padding:0;box-sizing:border-box}
 :root{color-scheme:only dark;--bg:#0a0a0c;--txt:#e4e4e4;--l1:#FF149370;--l2:#00BFFF66;--l3:#39FF143d;--line:rgba(255,255,255,.13);--h2:#ff6dbc;--h1:linear-gradient(180deg,#ffb3dc,#ff45aa)}
@@ -141,10 +142,9 @@ code{border-radius:7px;padding:2px 7px;font-size:.9em;overflow-wrap:anywhere}
 pre{border-radius:16px;box-shadow:var(--well-sh);padding:15px 17px;overflow-x:auto;margin-bottom:14px;font-size:14px;line-height:1.5}
 .addr{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:18px 0}.addr code{font-size:17px;padding:12px 17px;border-radius:18px;box-shadow:var(--well-sh)}
 dt{color:var(--b);font-weight:700}dd{margin:0 0 11px}
-/* Easy read: every colour goes quiet, the text gets bigger. Dark or paper, following the theme. Logo and pictures stay. */
+/* Easy read: every colour goes quiet, the text gets bigger. One gray-black look, the same as on the homepage (the owner's choice; the cream paper one is gone). Logo and pictures stay. */
 .machine{position:relative}.easy{position:absolute;top:24px;right:18px;padding:7px 12px;border-radius:14px;font:700 13px/1.4 var(--fb);background:var(--key);color:var(--ink);box-shadow:var(--key-sh)}
 html.read{--bg:#1a1a1c;--txt:#d8d5ce;--ink:#efece5;--dim:#a8a59e;--a:#d8d5ce;--b:#d8d5ce;--c:#a9c6e0;--h2:#efece5;--on:#1a1a1c;--line:#3a3a3d;--well:#232326;--key:#2b2b2f;--card:#232326;--pop:#2b2b2f;--panel:none;--gloss:linear-gradient(transparent,transparent);--panel-sh:none;--well-sh:none;--key-sh:none;--pri-sh:none;--card-sh:none}
-html.read.purist{--bg:#faf7f0;--txt:#2c2a26;--ink:#1b1a17;--dim:#66625a;--a:#3a3732;--b:#3a3732;--c:#22527d;--h2:#1b1a17;--on:#faf7f0;--line:#ddd7c9;--well:#f2eee3;--key:#ebe6d8;--card:#f2eee3;--pop:#fff}
 html.read body{font-size:18px;line-height:1.75}html.read body::before{display:none}
 html.read :is(.doc,.story,.lead p:first-child){font-size:18px}html.read :is(.shows,.songs,.where,.meta,.in,details){font-size:17px}
 html.read :is(h1,h2,h3,.brand,.play,button,.feature b,.tiles b){font-family:var(--fb)}
@@ -152,6 +152,7 @@ html.read h1{background:none;-webkit-text-fill-color:currentcolor;color:var(--in
 html.read h2{font-size:21px;color:var(--h2);margin-top:34px}html.read h3{font-size:18px}
 html.read .tiles a{line-height:1.4}html.read .brand{color:var(--ink)}html.read .bars b{background:var(--dim)}
 html.read :is(.crumbs,.src,.foot,.ax,.facts span,.tiles span,.v){font-size:15px}html.read p{margin-top:16px}
+html.read .feature{background:var(--card);color:var(--ink)}html.read .play{background:#ff6db5;color:#1a1a1c}
 html.read .easy[aria-pressed=true]{background:var(--a);color:var(--on)}
 @media(max-width:420px){.songs,.cols{columns:1}}"""
 

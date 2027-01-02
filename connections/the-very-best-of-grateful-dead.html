@@ -21,14 +21,15 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "The Very Best of Grateful Dead and the Grateful Dead", "url": "https://dialadead.com/connections/the-very-best-of-grateful-dead", "isBasedOn": "https://en.wikipedia.org/wiki/The_Very_Best_of_Grateful_Dead", "license": "https://creativecommons.org/licenses/by-sa/4.0/", "publisher": {"@type": "Organization", "name": "NeonDeadhead", "url": "https://neondeadhead.com"}}</script>
 <link rel="preload" href="/fonts/outfit-v15.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/unbounded-v12.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/pages.css?v=12">
-<script>try{const h=document.documentElement,L=localStorage;if(L.puristMode){h.className='purist';document.querySelector('meta[name=color-scheme]').content='only light'}if(L.readMode)h.classList.add('read')}catch(e){}
-function easyRead(b){const on=b?document.documentElement.classList.toggle('read'):document.documentElement.classList.contains('read');document.querySelector('.easy').setAttribute('aria-pressed',on);if(b)try{localStorage.readMode=on?'1':''}catch(e){}}
-addEventListener('DOMContentLoaded',()=>easyRead())</script>
+<link rel="stylesheet" href="/pages.css?v=13">
+<script>/* one look everywhere: neon, purist or read, from the same two settings as the homepage's theme button */
+function look(){let k='';try{k=localStorage.readMode?'read':localStorage.puristMode?'purist':''}catch(e){}const c=document.documentElement.classList,b=document.querySelector('.easy');c.remove('read','purist');if(k)c.add(k);document.querySelector('meta[name=color-scheme]').content=k==='purist'?'only light':'only dark';if(b)b.setAttribute('aria-pressed',k==='read')}
+function easyRead(){try{localStorage.readMode=localStorage.readMode?'':'1'}catch(e){}look()}
+look();for(const e of ['DOMContentLoaded','pageshow','storage'])addEventListener(e,look)</script>
 </head>
 <body>
 <main class="machine">
-<a class="brand" href="/"><img src="https://res.cloudinary.com/dmbeoutyi/image/upload/w_72,h_72,c_fill,f_auto,q_auto/v1774666557/Untitled_design_16_v575qu.png" alt="" width="36" height="36">DIAL·A·DEAD</a><button class="easy" type="button" aria-pressed="false" onclick="easyRead(1)">Easy read</button>
+<a class="brand" href="/"><img src="https://res.cloudinary.com/dmbeoutyi/image/upload/w_72,h_72,c_fill,f_auto,q_auto/v1774666557/Untitled_design_16_v575qu.png" alt="" width="36" height="36">DIAL·A·DEAD</a><button class="easy" type="button" aria-pressed="false" onclick="easyRead()">Easy read</button>
 <div class="crumbs"><a href="/">Home</a> › <a href="/connections">Connections</a> › <a href="/connections#records">Records</a></div>
 <h1>The Very Best of Grateful Dead</h1>
 <div class="lead"><p>The Very Best of <a href="/connections/grateful-dead">Grateful Dead</a> is a single-CD compilation album chronicling all the years of the San Francisco psychedelic band the Grateful Dead. It is the first release to document every label the band recorded on: Warner Bros. Records, <a href="/connections/grateful-dead-records">Grateful Dead Records</a>/United Artists Records and Arista Records. It was released on September 16, 2003.</p><p>A songbook under the same name was released alongside this album which provides lyrics and musical tablature.</p></div>

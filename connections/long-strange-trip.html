@@ -21,14 +21,15 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Long Strange Trip and the Grateful Dead", "url": "https://dialadead.com/connections/long-strange-trip", "isBasedOn": "https://en.wikipedia.org/wiki/Long_Strange_Trip", "license": "https://creativecommons.org/licenses/by-sa/4.0/", "publisher": {"@type": "Organization", "name": "NeonDeadhead", "url": "https://neondeadhead.com"}}</script>
 <link rel="preload" href="/fonts/outfit-v15.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/unbounded-v12.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/pages.css?v=12">
-<script>try{const h=document.documentElement,L=localStorage;if(L.puristMode){h.className='purist';document.querySelector('meta[name=color-scheme]').content='only light'}if(L.readMode)h.classList.add('read')}catch(e){}
-function easyRead(b){const on=b?document.documentElement.classList.toggle('read'):document.documentElement.classList.contains('read');document.querySelector('.easy').setAttribute('aria-pressed',on);if(b)try{localStorage.readMode=on?'1':''}catch(e){}}
-addEventListener('DOMContentLoaded',()=>easyRead())</script>
+<link rel="stylesheet" href="/pages.css?v=13">
+<script>/* one look everywhere: neon, purist or read, from the same two settings as the homepage's theme button */
+function look(){let k='';try{k=localStorage.readMode?'read':localStorage.puristMode?'purist':''}catch(e){}const c=document.documentElement.classList,b=document.querySelector('.easy');c.remove('read','purist');if(k)c.add(k);document.querySelector('meta[name=color-scheme]').content=k==='purist'?'only light':'only dark';if(b)b.setAttribute('aria-pressed',k==='read')}
+function easyRead(){try{localStorage.readMode=localStorage.readMode?'':'1'}catch(e){}look()}
+look();for(const e of ['DOMContentLoaded','pageshow','storage'])addEventListener(e,look)</script>
 </head>
 <body>
 <main class="machine">
-<a class="brand" href="/"><img src="https://res.cloudinary.com/dmbeoutyi/image/upload/w_72,h_72,c_fill,f_auto,q_auto/v1774666557/Untitled_design_16_v575qu.png" alt="" width="36" height="36">DIAL·A·DEAD</a><button class="easy" type="button" aria-pressed="false" onclick="easyRead(1)">Easy read</button>
+<a class="brand" href="/"><img src="https://res.cloudinary.com/dmbeoutyi/image/upload/w_72,h_72,c_fill,f_auto,q_auto/v1774666557/Untitled_design_16_v575qu.png" alt="" width="36" height="36">DIAL·A·DEAD</a><button class="easy" type="button" aria-pressed="false" onclick="easyRead()">Easy read</button>
 <div class="crumbs"><a href="/">Home</a> › <a href="/connections">Connections</a> › <a href="/connections#media">Films, books and magazines</a></div>
 <h1>Long Strange Trip</h1>
 <div class="lead"><p>Long Strange Trip is a 2017 American documentary film about the rock band the <a href="/connections/grateful-dead">Grateful Dead</a>. It premiered on January 23, 2017, at the Sundance Film Festival. It had a one-night only nationwide screening on May 25, 2017, and a week-long limited theatrical release in New York and Los Angeles starting on May 26. The film was split into a six-part miniseries, which became available on Amazon Prime Video on June 2, 2017.</p><p>Long Strange Trip was directed by Amir Bar-Lev, and has a running time of almost four hours. Martin Scorsese was one of the executive producers. Justin Kreutzmann, the son of Grateful Dead drummer <a href="/connections/bill-kreutzmann">Bill Kreutzmann</a>, was one of the producers.</p><p>The film features newly conducted interviews with living band members (at the time of production) and friends including <a href="/connections/bob-weir">Bob Weir</a> and his wife Natascha, <a href="/connections/mickey-hart">Mickey Hart</a>, Bill Kreutzmann, <a href="/connections/phil-lesh">Phil Lesh</a>, <a href="/connections/john-perry-barlow">John Perry Barlow</a>, Donna Godchaux, Dennis McNally, Barbara &quot;Brigid&quot; Meier, Nick Paumgarten, Steve Silberman, and Alan Trist.</p><p>A soundtrack album was released on May 26, 2017.</p><p>Long Strange Trip was nominated for a Grammy Award for Best Music Film.</p></div>

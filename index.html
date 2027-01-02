@@ -3328,6 +3328,13 @@ renderMix();
     },{untrustedContentHint:true},['action']);
   add('now_playing','What is loaded on this page now: song, show, position, and the full track list.',{},()=>
     state()+(tracks.length?`\nTracks: ${tracks.slice(0,60).map((t,i)=>`${i+1}. ${t.name}`).join('; ')}`:''),{readOnlyHint:true,untrustedContentHint:true});
+  add('feel_show','Open the orb of the show loaded on this page, over the player, and say how that night measured: length, minutes a song, how much ran together, the biggest comeback, Jerry or Bobby. The music keeps playing.',{},async(a,s)=>{
+    if(!currentShow) return 'Nothing is loaded.';
+    const b=document.getElementById('show-orb'); await until(()=>!b.hidden&&b.dataset.k===currentShow.date,s,6000);
+    if(b.hidden||b.dataset.k!==currentShow.date) return 'This show has no orb.';
+    if(!document.getElementById('orb-box').open) openOrb();
+    return `${currentShow.date}. ${b.o[1]} ${b.o[2].join('; ')}.`;
+  });
 })();
 
 init().then(()=>{

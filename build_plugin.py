@@ -17,6 +17,7 @@ What you can do:
 - Play a concert by date or in everyday words, such as "Cornell 77" or "Europe 72".
 - Hear every version of a song in order, or its longest versions on tape.
 - Build a mix of songs from different nights and share it as one link.
+- See how a night felt as a colored orb you can push, and find nights like it.
 - See setlists, shows on this day, and nights at a venue.
 - Read band history, and see what ties a person, song, room or night to another.
 
@@ -54,7 +55,8 @@ description: Find, play and explain Grateful Dead concerts from 1965 to 1995. Us
 2. When several nights could fit, list them with `find_show` and let the person choose.
 3. For one song across the years, use `every_version`, or `longest_versions` for the longest.
 4. For songs from different nights in one player, use `make_mix`.
-5. For background, use `dead_history` and name the source it gives. For links between two things, use `dead_connections`.
+5. For how a night felt, use `feel_show`. For nights by feel, or nights like a favorite, use `match_show`.
+6. For background, use `dead_history` and name the source it gives. For links between two things, use `dead_connections`.
 
 Counts are nights that survive on tape, not every time a song was played. There are no lyrics, tickets or new tours.
 If a player does not appear or audio is slow, give the play link from the result.
@@ -74,7 +76,7 @@ MANIFEST = {
             'defaultPrompt': ['Play Cornell 77', 'What are the longest Dark Stars on tape?', 'What Grateful Dead shows happened on this day?'],
             'brandColor': '#FF1493', 'brandColorDark': '#FF1493', 'composerIcon': './assets/icon.png', 'logo': './assets/icon.png'},
         'review': {'test_cases': {'positive': YES, 'negative': NO}, 'commerce': False},
-        'publication': {'release_notes': 'First release: play shows, songs and mixes in the chat, look up setlists, and explore band history.'}}}}
+        'publication': {'release_notes': 'First release: play shows, songs and mixes in the chat, look up setlists, see how a night felt, find nights like it, and explore band history.'}}}}
 MCP = {'mcpServers': {'dial-a-dead': {'type': 'streamable-http', 'url': SITE + '/mcp', 'extensions': {'com.openai': {'auth': {'type': 'none'}}}}}}
 
 if __name__ == '__main__':

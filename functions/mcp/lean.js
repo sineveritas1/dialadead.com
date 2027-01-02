@@ -11,7 +11,7 @@ const LEAN={
   instructions:'Grateful Dead concerts, 1965-1995: play_dead for music, ask_dead for facts. Both take plain words. Give the person the links that come back, and name the source of any history.',
   tools:[
     tool('ask_dead','Ask about the Grateful Dead',
-      'Look up the Grateful Dead\'s live years, 1965-1995, in plain words: shows by date, venue or tour, a night\'s setlist, every or the longest performances of a song, band history, or what connects two people, songs or rooms. Returns short text with links and sources; long lists are cut and give the full count. It matches patterns, so make one request at a time and name the song, place or date. If nothing fits, it says what works. To hear music, use play_dead.',
+      'Look up the Grateful Dead\'s live years, 1965-1995, in plain words: shows by date, venue or tour, a night\'s setlist, every or the longest performances of a song, band history, what connects two people, songs or rooms, or how a night felt and which nights felt like it. Returns short text with links and sources; long lists are cut and give the full count. It matches patterns, so make one request at a time and name the song, place or date. If nothing fits, it says what works. To hear music, use play_dead.',
       'e.g. "setlist for 5/8/77", "every Dark Star at Winterland", "who was Pigpen?"',['request']),
     tool('play_dead','Play the Grateful Dead',
       'Get a link that plays live Grateful Dead music free in the browser: a night, a song from a tour, or every version of a song in a row. If several nights match, it picks one at random; with no request, any show. For facts or a list to choose from, use ask_dead.',

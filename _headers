@@ -105,6 +105,9 @@ https://:branch.gratefuldead.pages.dev/*
 /mcp-player
   X-Robots-Tag: noindex
   Cache-Control: public, max-age=300
+/mcp-orb
+  X-Robots-Tag: noindex
+  Cache-Control: public, max-age=300
 
 # Open data, and the list agents look for at a fixed address (RFC 9727).
 /shape/:p.md

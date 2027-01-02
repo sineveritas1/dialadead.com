@@ -42,11 +42,13 @@ Story from [“The Bonnie Lass o' Fyvie” on Wikipedia](https://en.wikipedia.or
 
 ## LONGEST VERSIONS ON TAPE
 
-- 12:07[October 30, 1977](https://dialadead.com/show/1977-10-30) — Assembly Hall - Indiana University, Bloomington, IN
 - 11:25[April 30, 1977](https://dialadead.com/show/1977-04-30) — The Palladium, New York, NY
 - 10:47[August 31, 1978](https://dialadead.com/show/1978-08-31) — Red Rocks Amphitheatre, Morrison, CO
 - 10:35[June 17, 1975](https://dialadead.com/show/1975-06-17) — Winterland Arena, San Francisco, CA
 - 10:29[October 22, 1978](https://dialadead.com/show/1978-10-22) — Winterland Arena, San Francisco, CA
+- 10:27[June 7, 1977](https://dialadead.com/show/1977-06-07) — Winterland Arena, San Francisco, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -72,7 +74,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 19, 1974](https://dialadead.com/show/1974-05-19) — Portland Memorial Coliseum, Portland, OR
 - [June 30, 1974](https://dialadead.com/show/1974-06-30) — Springfield Civic Center Arena, Springfield, MA
 - [July 29, 1974](https://dialadead.com/show/1974-07-29) — Capital Centre, Landover, MD
-- [August 4, 1974](https://dialadead.com/show/1974-08-04) — Philadelphia Civic Arena, Philadelphia, PA
+- [August 4, 1974](https://dialadead.com/show/1974-08-04) — Philadelphia Civic Center, Philadelphia, PA
 - [September 10, 1974](https://dialadead.com/show/1974-09-10) — Alexandra Palace, London, England
 - [September 18, 1974](https://dialadead.com/show/1974-09-18) — Parc des Expositions, Dijon, France
 - [September 21, 1974](https://dialadead.com/show/1974-09-21) — Palais Des Sports, Paris, France
@@ -95,7 +97,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1977 · 26 nights
 
-- [February 27, 1977](https://dialadead.com/show/1977-02-27) — Robertson Gym, U.C.S.B., Santa Barbara, CA
+- [February 27, 1977](https://dialadead.com/show/1977-02-27) — Robertson Gym, UC Santa Barbara, Santa Barbara, CA
 - [March 18, 1977](https://dialadead.com/show/1977-03-18) — Winterland Arena, San Francisco, CA
 - [March 20, 1977](https://dialadead.com/show/1977-03-20) — Winterland Arena, San Francisco, CA
 - [April 22, 1977](https://dialadead.com/show/1977-04-22) — The Spectrum, Philadelphia, PA

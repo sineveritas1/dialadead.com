@@ -18,9 +18,11 @@ The Grateful Dead played If I Had the World to Give on 4 nights that survive on 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:19[August 30, 1978](https://dialadead.com/show/1978-08-30) — Red Rocks Amphitheatre, Morrison, CO
+- 10:17[August 30, 1978](https://dialadead.com/show/1978-08-30) — Red Rocks Amphitheatre, Morrison, CO
 - 7:27[November 20, 1978](https://dialadead.com/show/1978-11-20) — Cleveland Music Hall, Cleveland, OH
 - 7:07[October 17, 1978](https://dialadead.com/show/1978-10-17) — Winterland Arena, San Francisco, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (4)
 

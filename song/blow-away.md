@@ -18,11 +18,13 @@ The Grateful Dead played Blow Away on 24 nights that survive on tape, from June 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 12:36[July 7, 1989](https://dialadead.com/show/1989-07-07) — John F. Kennedy Stadium, Philadelphia, PA
+- 12:26[July 7, 1989](https://dialadead.com/show/1989-07-07) — John F. Kennedy Stadium, Philadelphia, PA
 - 12:14[March 16, 1990](https://dialadead.com/show/1990-03-16) — Capital Centre, Landover, MD
 - 11:51[December 8, 1989](https://dialadead.com/show/1989-12-08) — Great Western LA Forum, Inglewood, CA
 - 11:40[September 29, 1989](https://dialadead.com/show/1989-09-29) — Shoreline Amphitheatre, Mountain View, CA
 - 11:34[March 26, 1990](https://dialadead.com/show/1990-03-26) — Knickerbocker Arena, Albany, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (24)
 
@@ -32,7 +34,7 @@ The Grateful Dead played Blow Away on 24 nights that survive on tape, from June 
 - [June 20, 1988](https://dialadead.com/show/1988-06-20) — Alpine Valley Music Theatre, East Troy, WI
 - [June 25, 1988](https://dialadead.com/show/1988-06-25) — Buckeye Lake Music Center, Hebron, OH
 - [July 2, 1988](https://dialadead.com/show/1988-07-02) — Oxford Plains Speedway, Oxford, ME
-- [July 29, 1988](https://dialadead.com/show/1988-07-29) — Laguna Seca Recreation Area, Monterey, CA
+- [July 29, 1988](https://dialadead.com/show/1988-07-29) — Laguna Seca Raceway, Monterey, CA
 - [October 15, 1988](https://dialadead.com/show/1988-10-15) — Bayfront Center Arena, St. Petersburg, FL
 
 ### 1989 · 13 nights

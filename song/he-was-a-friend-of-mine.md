@@ -18,11 +18,13 @@ The Grateful Dead played He Was a Friend of Mine on 18 nights that survive on ta
 
 ## LONGEST VERSIONS ON TAPE
 
-- 14:36[May 31, 1969](https://dialadead.com/show/1969-05-31) — McArthur Court, University of Oregon, Eugene, OR
-- 14:34[November 1, 1969](https://dialadead.com/show/1969-11-01) — Family Dog at the Great Highway, San Francisco, CA
+- 14:10[May 31, 1969](https://dialadead.com/show/1969-05-31) — McArthur Court, University of Oregon, Eugene, OR
 - 13:45[July 3, 1969](https://dialadead.com/show/1969-07-03) — Reed's Ranch, Colorado Springs, CO
+- 13:13[November 1, 1969](https://dialadead.com/show/1969-11-01) — Family Dog at the Great Highway, San Francisco, CA
 - 13:04[September 6, 1969](https://dialadead.com/show/1969-09-06) — Family Dog at the Great Highway, San Francisco, CA
 - 12:32[April 12, 1969](https://dialadead.com/show/1969-04-12) — Student Union Ballroom, U. Utah, Salt Lake City, UT
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

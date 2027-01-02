@@ -36,6 +36,8 @@ Story from [“Wang Dang Doodle” on Wikipedia](https://en.wikipedia.org/wiki/W
 - 9:21[July 29, 1994](https://dialadead.com/show/1994-07-29) — Buckeye Lake Music Center, Hebron, OH
 - 9:11[December 30, 1991](https://dialadead.com/show/1991-12-30) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## WHAT CAME NEXT
 
 The songs that most often followed Wang Dang Doodle in the same set, out of 95 times in the setlists we have.

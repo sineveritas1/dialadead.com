@@ -18,8 +18,10 @@ The Grateful Dead played Kansas City on 2 nights that survive on tape, from Octo
 
 ## LONGEST VERSIONS ON TAPE
 
-- 6:54[October 28, 1985](https://dialadead.com/show/1985-10-28) — Fox Theatre, Atlanta, GA
 - 6:37[November 5, 1985](https://dialadead.com/show/1985-11-05) — The Centrum, Worcester, MA
+- 6:16[October 28, 1985](https://dialadead.com/show/1985-10-28) — Fox Theatre, Atlanta, GA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (2)
 

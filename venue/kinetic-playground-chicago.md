@@ -1,6 +1,6 @@
-[Home](https://dialadead.com/) › [Connections](https://dialadead.com/connections) › [Venues](https://dialadead.com/venues) › Electric Theater (Kinetic Playground)
+[Home](https://dialadead.com/) › [Connections](https://dialadead.com/connections) › [Venues](https://dialadead.com/venues) › Kinetic Playground
 
-# Electric Theater (Kinetic Playground)
+# Kinetic Playground
 
 Chicago, IL
 
@@ -25,6 +25,7 @@ The club became a driving force in the music business, hosting famous rock bands
 
 ## READ MORE ELSEWHERE
 
+- [November 28, 1968: Kinetic Playground, Chicago](https://deadsources.blogspot.com/2024/10/november-28-1968-kinetic-playground.html) — Grateful Dead Sources
 - [July 4, 1969: Kinetic Playground, Chicago](https://deadsources.blogspot.com/2017/10/july-4-1969-kinetic-playground-chicago.html) — Grateful Dead Sources
 
 ## CONNECTED
@@ -36,4 +37,4 @@ Story from [“Kinetic Playground” on Wikipedia](https://en.wikipedia.org/wiki
 Counted from tapes on Archive.org. The band played here more often than survives on tape in some years.
 
 ---
-Source: https://dialadead.com/venue/electric-theatre-chicago · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt
+Source: https://dialadead.com/venue/kinetic-playground-chicago · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt

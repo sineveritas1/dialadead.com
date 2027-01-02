@@ -30,11 +30,13 @@ Story from [“Silver Threads and Golden Needles” on Wikipedia](https://en.wik
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:17[June 4, 1970](https://dialadead.com/show/1970-06-04) — Fillmore West, San Francisco, CA
-- 4:20[July 4, 1969](https://dialadead.com/show/1969-07-04) — Electric Theater, Chicago, IL
 - 4:03[June 5, 1970](https://dialadead.com/show/1970-06-05) — Fillmore West, San Francisco, CA
-- 3:57[April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
+- 3:57[April 26, 1969](https://dialadead.com/show/1969-04-26) — Kinetic Playground, Chicago, IL
 - 3:54[June 28, 1969](https://dialadead.com/show/1969-06-28) — Veterans Auditorium, Santa Rosa, CA
+- 3:53[May 9, 1970](https://dialadead.com/show/1970-05-09) — Worcester Polytechnic Institute, Worcester, MA
+- 3:50[June 4, 1970](https://dialadead.com/show/1970-06-04) — Fillmore West, San Francisco, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -52,10 +54,10 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1969 · 6 nights
 
-- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
+- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Kinetic Playground, Chicago, IL
 - [June 22, 1969](https://dialadead.com/show/1969-06-22) — Central Park, New York, NY
 - [June 28, 1969](https://dialadead.com/show/1969-06-28) — Veterans Auditorium, Santa Rosa, CA
-- [July 4, 1969](https://dialadead.com/show/1969-07-04) — Electric Theater, Chicago, IL
+- [July 4, 1969](https://dialadead.com/show/1969-07-04) — Kinetic Playground, Chicago, IL
 - [July 11, 1969](https://dialadead.com/show/1969-07-11) — NY State Pavilion, Flushing Meadows Park, Queens, NY
 - [December 31, 1969](https://dialadead.com/show/1969-12-31) — Boston Tea Party, Boston, MA
 

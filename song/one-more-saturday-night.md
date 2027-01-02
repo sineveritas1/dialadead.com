@@ -50,6 +50,8 @@ Story from [“One More Saturday Night (song)” on Wikipedia](https://en.wikipe
 - 8:22[March 26, 1988](https://dialadead.com/show/1988-03-26) — Hampton Coliseum, Hampton, VA
 - 8:20[February 10, 1979](https://dialadead.com/show/1979-02-10) — Soldiers and Sailors Memorial Hall, Kansas City, KS
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## WHAT CAME NEXT
 
 The songs that most often followed One More Saturday Night in the same set, out of 33 times in the setlists we have.
@@ -71,7 +73,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 24, 1971](https://dialadead.com/show/1971-10-24) — Eastown Theater, Detroit, MI
 - [October 26, 1971](https://dialadead.com/show/1971-10-26) — The Palestra, U. of Rochester, Rochester, NY
 - [October 27, 1971](https://dialadead.com/show/1971-10-27) — Onondaga County War Memorial, Syracuse, NY
-- [October 29, 1971](https://dialadead.com/show/1971-10-29) — Allan Theater, Cleveland, OH
+- [October 29, 1971](https://dialadead.com/show/1971-10-29) — Allen Theatre, Cleveland, OH
 - [October 30, 1971](https://dialadead.com/show/1971-10-30) — Taft Auditorium, Cincinnati, OH
 - [October 31, 1971](https://dialadead.com/show/1971-10-31) — Ohio Theatre, Columbus, OH
 - [November 6, 1971](https://dialadead.com/show/1971-11-06) — Harding Theater, San Francisco, CA
@@ -136,7 +138,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 23, 1972](https://dialadead.com/show/1972-10-23) — Milwaukee Performing Arts Center, Milwaukee, WI
 - [October 26, 1972](https://dialadead.com/show/1972-10-26) — Music Hall, Cincinnati, OH
 - [October 27, 1972](https://dialadead.com/show/1972-10-27) — Veterans' Memorial Hall, Columbus, OH
-- [November 14, 1972](https://dialadead.com/show/1972-11-14) — Oklahoma City Music Hall, Oklahoma City, OK
+- [November 14, 1972](https://dialadead.com/show/1972-11-14) — Civic Center Music Hall, Oklahoma City, OK
 - [November 18, 1972](https://dialadead.com/show/1972-11-18) — Hofheinz Pavilion, Houston, TX
 - [November 22, 1972](https://dialadead.com/show/1972-11-22) — Austin Municipal Auditorium, Austin, TX
 - [November 26, 1972](https://dialadead.com/show/1972-11-26) — San Antonio Civic Auditorium, San Antonio, TX
@@ -177,17 +179,17 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 23, 1974](https://dialadead.com/show/1974-03-23) — Cow Palace, Daly City, CA
 - [May 14, 1974](https://dialadead.com/show/1974-05-14) — Adams Field House, U of Montana, Missoula, MT
 - [May 19, 1974](https://dialadead.com/show/1974-05-19) — Portland Memorial Coliseum, Portland, OR
-- [May 25, 1974](https://dialadead.com/show/1974-05-25) — Campus Stadium, UC Santa Barbara, Goleta, CA
+- [May 25, 1974](https://dialadead.com/show/1974-05-25) — Harder Stadium, UC Santa Barbara, Santa Barbara, CA
 - [June 8, 1974](https://dialadead.com/show/1974-06-08) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
-- [June 20, 1974](https://dialadead.com/show/1974-06-20) — Atlanta Municipal Auditorium, Atlanta, GA
+- [June 20, 1974](https://dialadead.com/show/1974-06-20) — The Omni, Atlanta, GA
 - [June 23, 1974](https://dialadead.com/show/1974-06-23) — Jai-Alai Fronton, Miami, FL
 - [June 30, 1974](https://dialadead.com/show/1974-06-30) — Springfield Civic Center Arena, Springfield, MA
 - [July 19, 1974](https://dialadead.com/show/1974-07-19) — Selland Arena, Fresno, CA
 - [July 25, 1974](https://dialadead.com/show/1974-07-25) — International Amphitheatre, Chicago, IL
 - [July 31, 1974](https://dialadead.com/show/1974-07-31) — Dillon Stadium, Hartford, CT
-- [August 5, 1974](https://dialadead.com/show/1974-08-05) — Philadelphia Civic Arena, Philadelphia, PA
+- [August 5, 1974](https://dialadead.com/show/1974-08-05) — Philadelphia Civic Center, Philadelphia, PA
 - [September 9, 1974](https://dialadead.com/show/1974-09-09) — Alexandra Palace, London, England
-- [September 14, 1974](https://dialadead.com/show/1974-09-14) — Olympia Halle, Munich, Germany
+- [September 14, 1974](https://dialadead.com/show/1974-09-14) — Olympiahalle, Munich, Germany
 - [September 20, 1974](https://dialadead.com/show/1974-09-20) — Palais Des Sports, Paris, France
 - [October 18, 1974](https://dialadead.com/show/1974-10-18) — Winterland Arena, San Francisco, CA
 - [October 19, 1974](https://dialadead.com/show/1974-10-19) — Winterland Arena, San Francisco, CA
@@ -280,7 +282,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 7, 1981](https://dialadead.com/show/1981-03-07) — Cole Field House, U of Maryland, College Park, MD
 - [March 14, 1981](https://dialadead.com/show/1981-03-14) — Hartford Civic Center, Hartford, CT
 - [March 21, 1981](https://dialadead.com/show/1981-03-21) — Rainbow Theater, London, England
-- [March 28, 1981](https://dialadead.com/show/1981-03-28) — Gruga Halle, Essen, Germany
+- [March 28, 1981](https://dialadead.com/show/1981-03-28) — Grugahalle, Essen, Germany
 - [May 2, 1981](https://dialadead.com/show/1981-05-02) — The Spectrum, Philadelphia, PA
 - [May 9, 1981](https://dialadead.com/show/1981-05-09) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [May 16, 1981](https://dialadead.com/show/1981-05-16) — Barton Hall, Cornell University, Ithaca, NY
@@ -379,7 +381,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 9, 1988](https://dialadead.com/show/1988-04-09) — The Centrum, Worcester, MA
 - [April 30, 1988](https://dialadead.com/show/1988-04-30) — Frost Amphitheatre, Stanford University, Palo Alto, CA
 - [July 16, 1988](https://dialadead.com/show/1988-07-16) — Greek Theatre, University of California, Berkeley, CA
-- [July 30, 1988](https://dialadead.com/show/1988-07-30) — Laguna Seca Recreation Area, Monterey, CA
+- [July 30, 1988](https://dialadead.com/show/1988-07-30) — Laguna Seca Raceway, Monterey, CA
 - [September 3, 1988](https://dialadead.com/show/1988-09-03) — Capital Centre, Landover, MD
 - [October 1, 1988](https://dialadead.com/show/1988-10-01) — Shoreline Amphitheatre, Mountain View, CA
 - [October 15, 1988](https://dialadead.com/show/1988-10-15) — Bayfront Center Arena, St. Petersburg, FL

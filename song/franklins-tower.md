@@ -58,11 +58,13 @@ Story from [“Franklin's Tower (song)” on Wikipedia](https://en.wikipedia.org
 
 ## LONGEST VERSIONS ON TAPE
 
-- 21:27[April 29, 1977](https://dialadead.com/show/1977-04-29) — The Palladium, New York, NY
 - 21:25[November 2, 1979](https://dialadead.com/show/1979-11-02) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - 19:28[December 31, 1979](https://dialadead.com/show/1979-12-31) — Oakland Auditorium Arena, Oakland, CA
 - 19:11[June 24, 1991](https://dialadead.com/show/1991-06-24) — Sandstone Amphitheatre, Bonner Springs, KS
 - 18:33[June 22, 1995](https://dialadead.com/show/1995-06-22) — Knickerbocker Arena, Albany, NY
+- 18:12[October 28, 1979](https://dialadead.com/show/1979-10-28) — Cape Cod Coliseum, South Yarmouth, MA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -349,7 +351,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [March 6, 1994](https://dialadead.com/show/1994-03-06) — Blockbuster Desert Sky Pavilion, Phoenix, AZ
 - [March 25, 1994](https://dialadead.com/show/1994-03-25) — Nassau Veterans Memorial Coliseum, Uniondale, NY
-- [April 4, 1994](https://dialadead.com/show/1994-04-04) — Sports Arena, Orlando, FL
+- [April 4, 1994](https://dialadead.com/show/1994-04-04) — Orlando Arena, Orlando, FL
 - [July 2, 1994](https://dialadead.com/show/1994-07-02) — Shoreline Amphitheatre, Mountain View, CA
 - [July 21, 1994](https://dialadead.com/show/1994-07-21) — Deer Creek Music Center, Noblesville, IN
 - [October 1, 1994](https://dialadead.com/show/1994-10-01) — Boston Garden, Boston, MA

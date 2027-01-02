@@ -21,6 +21,8 @@ The Grateful Dead played Stir It Up Jam on 2 nights that survive on tape, from M
 - 7:09[March 21, 1991](https://dialadead.com/show/1991-03-21) — Capital Centre, Landover, MD
 - 5:43[April 5, 1991](https://dialadead.com/show/1991-04-05) — The Omni, Atlanta, GA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (2)
 
 ### 1991 · 2 nights

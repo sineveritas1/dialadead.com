@@ -23,6 +23,8 @@ The Grateful Dead played The Frozen Logger on 6 nights that survive on tape, fro
 - 1:39[December 26, 1970](https://dialadead.com/show/1970-12-26) — Legion Stadium, El Monte, CA
 - 1:26[November 16, 1970](https://dialadead.com/show/1970-11-16) — Fillmore East, New York, NY
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (6)
 
 ### 1970 · 3 nights

@@ -18,11 +18,13 @@ The Grateful Dead played Liberty on 54 nights that survive on tape, from Februar
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:17[March 21, 1994](https://dialadead.com/show/1994-03-21) — Richfield Coliseum, Richfield, OH
+- 9:15[March 21, 1994](https://dialadead.com/show/1994-03-21) — Richfield Coliseum, Richfield, OH
 - 7:54[October 1, 1994](https://dialadead.com/show/1994-10-01) — Boston Garden, Boston, MA
 - 7:39[March 6, 1994](https://dialadead.com/show/1994-03-06) — Blockbuster Desert Sky Pavilion, Phoenix, AZ
 - 7:24[May 26, 1995](https://dialadead.com/show/1995-05-26) — Memorial Stadium, Seattle, WA
 - 7:23[February 26, 1994](https://dialadead.com/show/1994-02-26) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (54)
 

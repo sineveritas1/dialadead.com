@@ -18,8 +18,10 @@ The Grateful Dead played Mindbender on 3 nights that survive on tape, from Novem
 
 ## LONGEST VERSIONS ON TAPE
 
-- 3:05[May 19, 1966](https://dialadead.com/show/1966-05-19) — Avalon Ballroom, San Francisco, CA
-- 3:00[November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
+- 3:03[May 19, 1966](https://dialadead.com/show/1966-05-19) — Avalon Ballroom, San Francisco, CA
+- 2:56[November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (3)
 

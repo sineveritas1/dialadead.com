@@ -18,11 +18,13 @@ The Grateful Dead played It's a Sin on 15 nights that survive on tape, from Marc
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:01[October 10, 1968](https://dialadead.com/show/1968-10-10) — The Matrix, San Francisco, CA
-- 7:40[August 28, 1969](https://dialadead.com/show/1969-08-28) — Family Dog at the Great Highway, San Francisco, CA
+- 7:37[August 28, 1969](https://dialadead.com/show/1969-08-28) — Family Dog at the Great Highway, San Francisco, CA
 - 6:56[April 11, 1969](https://dialadead.com/show/1969-04-11) — University Auditorium, U. Arizona, Tucson, AZ
-- 5:25[April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
+- 5:25[April 26, 1969](https://dialadead.com/show/1969-04-26) — Kinetic Playground, Chicago, IL
 - 5:23[April 5, 1969](https://dialadead.com/show/1969-04-05) — Avalon Ballroom, San Francisco, CA
+- 5:21[October 10, 1968](https://dialadead.com/show/1968-10-10) — The Matrix, San Francisco, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (15)
 
@@ -44,7 +46,7 @@ The Grateful Dead played It's a Sin on 15 nights that survive on tape, from Marc
 - [April 15, 1969](https://dialadead.com/show/1969-04-15) — The Music Box, Omaha, NE
 - [April 17, 1969](https://dialadead.com/show/1969-04-17) — Washington University, St. Louis, MO
 - [April 23, 1969](https://dialadead.com/show/1969-04-23) — The Ark, Boston, MA
-- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
+- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Kinetic Playground, Chicago, IL
 - [June 22, 1969](https://dialadead.com/show/1969-06-22) — Central Park, New York, NY
 - [August 28, 1969](https://dialadead.com/show/1969-08-28) — Family Dog at the Great Highway, San Francisco, CA
 

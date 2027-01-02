@@ -41,7 +41,7 @@ Story from [“Who Do You Love? (Bo Diddley song)” on Wikipedia](https://en.wi
 ### 1972 · 2 nights
 
 - [April 14, 1972](https://dialadead.com/show/1972-04-14) — Tivoli Theater, Copenhagen, Denmark
-- [May 11, 1972](https://dialadead.com/show/1972-05-11) — Rotterdam Civic Hall, Rotterdam, Netherlands
+- [May 11, 1972](https://dialadead.com/show/1972-05-11) — De Doelen, Rotterdam, Netherlands
 
 ## CONNECTED
 

@@ -63,11 +63,13 @@ Story from [“Touch of Grey” on Wikipedia](https://en.wikipedia.org/wiki/Touc
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:38[April 27, 1991](https://dialadead.com/show/1991-04-27) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - 9:14[March 18, 1991](https://dialadead.com/show/1991-03-18) — Capital Centre, Landover, MD
 - 9:04[August 16, 1987](https://dialadead.com/show/1987-08-16) — Town Park, Telluride, CO
 - 8:55[November 1, 1990](https://dialadead.com/show/1990-11-01) — Wembley Arena, London, England
 - 8:53[June 16, 1990](https://dialadead.com/show/1990-06-16) — Shoreline Amphitheatre, Mountain View, CA
+- 8:36[June 13, 1993](https://dialadead.com/show/1993-06-13) — Rich Stadium, Orchard Park, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -99,7 +101,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [March 26, 1983](https://dialadead.com/show/1983-03-26) — Aladdin Theater, Las Vegas, NV
 - [March 30, 1983](https://dialadead.com/show/1983-03-30) — Warfield Theatre, San Francisco, CA
-- [April 10, 1983](https://dialadead.com/show/1983-04-10) — Morgantown Civic Center, Morgantown, WV
+- [April 10, 1983](https://dialadead.com/show/1983-04-10) — West Virginia University Coliseum, Morgantown, WV
 - [April 13, 1983](https://dialadead.com/show/1983-04-13) — Patrick Gymnasium, University of Vermont, Burlington, VT
 - [April 16, 1983](https://dialadead.com/show/1983-04-16) — Brendan Byrne Arena, East Rutherford, NJ
 - [April 17, 1983](https://dialadead.com/show/1983-04-17) — Meadowlands Arena, East Rutherford, NJ
@@ -218,7 +220,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 1, 1988](https://dialadead.com/show/1988-05-01) — Frost Amphitheatre, Stanford University, Palo Alto, CA
 - [June 26, 1988](https://dialadead.com/show/1988-06-26) — Pittsburgh Civic Arena, Pittsburgh, PA
 - [July 3, 1988](https://dialadead.com/show/1988-07-03) — Oxford Plains Speedway, Oxford, ME
-- [July 30, 1988](https://dialadead.com/show/1988-07-30) — Laguna Seca Recreation Area, Monterey, CA
+- [July 30, 1988](https://dialadead.com/show/1988-07-30) — Laguna Seca Raceway, Monterey, CA
 - [August 26, 1988](https://dialadead.com/show/1988-08-26) — Tacoma Dome, Tacoma, WA
 - [September 6, 1988](https://dialadead.com/show/1988-09-06) — Capital Centre, Landover, MD
 - [September 19, 1988](https://dialadead.com/show/1988-09-19) — Madison Square Garden, New York, NY

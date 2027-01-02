@@ -20,13 +20,15 @@ The Grateful Dead played Let Me In on 3 nights that survive on tape, from July 4
 
 - 4:44[June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theatre, Port Chester, NY
 - 4:17[August 17, 1970](https://dialadead.com/show/1970-08-17) — Fillmore West, San Francisco, CA
-- 3:50[July 4, 1969](https://dialadead.com/show/1969-07-04) — Electric Theater, Chicago, IL
+- 3:50[July 4, 1969](https://dialadead.com/show/1969-07-04) — Kinetic Playground, Chicago, IL
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (3)
 
 ### 1969 · 1 night
 
-- [July 4, 1969](https://dialadead.com/show/1969-07-04) — Electric Theater, Chicago, IL
+- [July 4, 1969](https://dialadead.com/show/1969-07-04) — Kinetic Playground, Chicago, IL
 
 ### 1970 · 2 nights
 

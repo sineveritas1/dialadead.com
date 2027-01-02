@@ -18,9 +18,11 @@ The Grateful Dead played Man of Peace on 3 nights that survive on tape, from Jul
 
 ## LONGEST VERSIONS ON TAPE
 
-- 4:58[July 24, 1987](https://dialadead.com/show/1987-07-24) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
 - 4:56[July 4, 1987](https://dialadead.com/show/1987-07-04) — Sullivan Stadium, Foxboro, MA
 - 4:50[July 10, 1987](https://dialadead.com/show/1987-07-10) — John F. Kennedy Stadium, Philadelphia, PA
+- 4:31[July 24, 1987](https://dialadead.com/show/1987-07-24) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (3)
 

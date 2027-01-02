@@ -36,11 +36,13 @@ Story from [“Attics of My Life” on Wikipedia](https://en.wikipedia.org/wiki/
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:40[December 27, 1970](https://dialadead.com/show/1970-12-27) — Legion Stadium, El Monte, CA
 - 7:39[June 5, 1970](https://dialadead.com/show/1970-06-05) — Fillmore West, San Francisco, CA
 - 7:27[July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York, NY
 - 7:10[August 18, 1970](https://dialadead.com/show/1970-08-18) — Fillmore West, San Francisco, CA
+- 7:01[December 27, 1970](https://dialadead.com/show/1970-12-27) — Legion Stadium, El Monte, CA
 - 6:46[November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theatre, Port Chester, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

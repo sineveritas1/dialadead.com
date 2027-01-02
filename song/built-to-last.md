@@ -40,6 +40,8 @@ Story from [“Built to Last (Grateful Dead song)” on Wikipedia](https://en.wi
 - 6:26[October 1, 1989](https://dialadead.com/show/1989-10-01) — Shoreline Amphitheatre, Mountain View, CA
 - 6:20[October 20, 1988](https://dialadead.com/show/1988-10-20) — The Summit, Houston, TX
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## WHAT CAME NEXT
 
 The songs that most often followed Built to Last in the same set, out of 18 times in the setlists we have.

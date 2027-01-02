@@ -24,6 +24,8 @@ The Grateful Dead played Oh Babe It Ain't No Lie on 17 nights that survive on ta
 - 6:34[October 9, 1980](https://dialadead.com/show/1980-10-09) — Warfield Theatre, San Francisco, CA
 - 6:25[September 30, 1980](https://dialadead.com/show/1980-09-30) — Warfield Theatre, San Francisco, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## WHAT CAME NEXT
 
 The songs that most often followed Oh Babe It Ain't No Lie in the same set, out of 13 times in the setlists we have.

@@ -36,6 +36,8 @@ Story from [“Mama Tried (song)” on Wikipedia](https://en.wikipedia.org/wiki/
 - 4:36[June 21, 1976](https://dialadead.com/show/1976-06-21) — Tower Theatre, Upper Darby, PA
 - 4:29[June 18, 1976](https://dialadead.com/show/1976-06-18) — Capitol Theatre, Passaic, NJ
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## WHAT CAME NEXT
 
 The songs that most often followed Mama Tried in the same set, out of 303 times in the setlists we have.
@@ -55,8 +57,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 21, 1969](https://dialadead.com/show/1969-06-21) — Fillmore East, New York, NY
 - [June 27, 1969](https://dialadead.com/show/1969-06-27) — Veterans Auditorium, Santa Rosa, CA
 - [June 28, 1969](https://dialadead.com/show/1969-06-28) — Veterans Auditorium, Santa Rosa, CA
-- [July 4, 1969](https://dialadead.com/show/1969-07-04) — Electric Theater, Chicago, IL
-- [July 5, 1969](https://dialadead.com/show/1969-07-05) — Electric Theater, Chicago, IL
+- [July 4, 1969](https://dialadead.com/show/1969-07-04) — Kinetic Playground, Chicago, IL
+- [July 5, 1969](https://dialadead.com/show/1969-07-05) — Kinetic Playground, Chicago, IL
 - [July 7, 1969](https://dialadead.com/show/1969-07-07) — Piedmont Park, Atlanta, GA
 - [July 11, 1969](https://dialadead.com/show/1969-07-11) — NY State Pavilion, Flushing Meadows Park, Queens, NY
 - [July 12, 1969](https://dialadead.com/show/1969-07-12) — NY State Pavilion, Flushing Meadows Park, Queens, NY
@@ -284,7 +286,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 11, 1981](https://dialadead.com/show/1981-09-11) — Greek Theatre, University of California, Berkeley, CA
 - [October 2, 1981](https://dialadead.com/show/1981-10-02) — Rainbow Theater, London, England
 - [October 8, 1981](https://dialadead.com/show/1981-10-08) — Forum Theater, Copenhagen, Denmark
-- [October 12, 1981](https://dialadead.com/show/1981-10-12) — Olympia Halle, Munich, Germany
+- [October 12, 1981](https://dialadead.com/show/1981-10-12) — Olympiahalle, Munich, Germany
 - [October 19, 1981](https://dialadead.com/show/1981-10-19) — Sports Palace, Barcelona, Spain
 - [December 2, 1981](https://dialadead.com/show/1981-12-02) — Assembly Hall, University of Illinois, Champaign, IL
 - [December 6, 1981](https://dialadead.com/show/1981-12-06) — Rosemont Horizon, Rosemont, IL

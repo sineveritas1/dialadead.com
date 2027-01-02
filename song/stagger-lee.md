@@ -30,11 +30,13 @@ Story from [“Stagger Lee” on Wikipedia](https://en.wikipedia.org/wiki/Stagge
 
 ## LONGEST VERSIONS ON TAPE
 
-- 11:38[November 8, 1979](https://dialadead.com/show/1979-11-08) — Capital Centre, Landover, MD
 - 10:28[May 9, 1979](https://dialadead.com/show/1979-05-09) — Broome County Arena, Binghamton, NY
 - 9:43[June 28, 1979](https://dialadead.com/show/1979-06-28) — Sacramento Memorial Auditorium, Sacramento, CA
 - 9:40[December 8, 1993](https://dialadead.com/show/1993-12-08) — Los Angeles Sports Arena, Los Angeles, CA
 - 9:26[January 15, 1979](https://dialadead.com/show/1979-01-15) — Springfield Civic Center Arena, Springfield, MA
+- 9:23[May 7, 1979](https://dialadead.com/show/1979-05-07) — Allan Kirby Field House, Lafayette College, Easton, PA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

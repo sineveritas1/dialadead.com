@@ -18,11 +18,13 @@ The Grateful Dead played Little Red Rooster on 272 nights that survive on tape, 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 12:37[December 14, 1980](https://dialadead.com/show/1980-12-14) — Long Beach Arena, Long Beach, CA
 - 12:15[March 23, 1994](https://dialadead.com/show/1994-03-23) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - 12:12[September 16, 1990](https://dialadead.com/show/1990-09-16) — Madison Square Garden, New York, NY
 - 11:45[September 24, 1988](https://dialadead.com/show/1988-09-24) — Madison Square Garden, New York, NY
 - 11:42[September 13, 1983](https://dialadead.com/show/1983-09-13) — Manor Downs, Austin, TX
+- 11:38[June 20, 1983](https://dialadead.com/show/1983-06-20) — Merriweather Post Pavilion, Columbia, MD
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -74,7 +76,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 13, 1981](https://dialadead.com/show/1981-03-13) — Utica Memorial Auditorium, Utica, NY
 - [March 21, 1981](https://dialadead.com/show/1981-03-21) — Rainbow Theater, London, England
 - [March 24, 1981](https://dialadead.com/show/1981-03-24) — Rainbow Theater, London, England
-- [March 28, 1981](https://dialadead.com/show/1981-03-28) — Gruga Halle, Essen, Germany
+- [March 28, 1981](https://dialadead.com/show/1981-03-28) — Grugahalle, Essen, Germany
 - [May 1, 1981](https://dialadead.com/show/1981-05-01) — Hampton Coliseum, Hampton, VA
 - [May 4, 1981](https://dialadead.com/show/1981-05-04) — The Spectrum, Philadelphia, PA
 - [May 6, 1981](https://dialadead.com/show/1981-05-06) — Nassau Veterans Memorial Coliseum, Uniondale, NY
@@ -97,7 +99,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 30, 1981](https://dialadead.com/show/1981-09-30) — Playhouse Theater, Edinburgh, Scotland
 - [October 3, 1981](https://dialadead.com/show/1981-10-03) — Rainbow Theater, London, England
 - [October 6, 1981](https://dialadead.com/show/1981-10-06) — Rainbow Theater, London, England
-- [October 12, 1981](https://dialadead.com/show/1981-10-12) — Olympia Halle, Munich, Germany
+- [October 12, 1981](https://dialadead.com/show/1981-10-12) — Olympiahalle, Munich, Germany
 - [October 15, 1981](https://dialadead.com/show/1981-10-15) — Club Melk Weg, Amsterdam, Netherlands
 - [October 17, 1981](https://dialadead.com/show/1981-10-17) — The Hippodrome, Paris, France
 - [November 30, 1981](https://dialadead.com/show/1981-11-30) — Hara Arena, Dayton, OH
@@ -140,7 +142,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 26, 1983](https://dialadead.com/show/1983-03-26) — Aladdin Theater, Las Vegas, NV
 - [March 29, 1983](https://dialadead.com/show/1983-03-29) — Warfield Theatre, San Francisco, CA
 - [March 31, 1983](https://dialadead.com/show/1983-03-31) — Warfield Theatre, San Francisco, CA
-- [April 10, 1983](https://dialadead.com/show/1983-04-10) — Morgantown Civic Center, Morgantown, WV
+- [April 10, 1983](https://dialadead.com/show/1983-04-10) — West Virginia University Coliseum, Morgantown, WV
 - [April 15, 1983](https://dialadead.com/show/1983-04-15) — Rochester Community War Memorial Auditorium, Rochester, NY
 - [April 17, 1983](https://dialadead.com/show/1983-04-17) — Meadowlands Arena, East Rutherford, NJ
 - [April 25, 1983](https://dialadead.com/show/1983-04-25) — The Spectrum, Philadelphia, PA
@@ -249,7 +251,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 19, 1988](https://dialadead.com/show/1988-06-19) — Alpine Valley Music Theatre, East Troy, WI
 - [June 26, 1988](https://dialadead.com/show/1988-06-26) — Pittsburgh Civic Arena, Pittsburgh, PA
 - [July 16, 1988](https://dialadead.com/show/1988-07-16) — Greek Theatre, University of California, Berkeley, CA
-- [July 31, 1988](https://dialadead.com/show/1988-07-31) — Laguna Seca Recreation Area, Monterey, CA
+- [July 31, 1988](https://dialadead.com/show/1988-07-31) — Laguna Seca Raceway, Monterey, CA
 - [August 28, 1988](https://dialadead.com/show/1988-08-28) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [September 3, 1988](https://dialadead.com/show/1988-09-03) — Capital Centre, Landover, MD
 - [September 11, 1988](https://dialadead.com/show/1988-09-11) — The Spectrum, Philadelphia, PA
@@ -337,7 +339,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [March 4, 1994](https://dialadead.com/show/1994-03-04) — Blockbuster Desert Sky Pavilion, Phoenix, AZ
 - [March 23, 1994](https://dialadead.com/show/1994-03-23) — Nassau Veterans Memorial Coliseum, Uniondale, NY
-- [April 4, 1994](https://dialadead.com/show/1994-04-04) — Sports Arena, Orlando, FL
+- [April 4, 1994](https://dialadead.com/show/1994-04-04) — Orlando Arena, Orlando, FL
 - [June 14, 1994](https://dialadead.com/show/1994-06-14) — Memorial Stadium, Seattle, WA
 - [June 25, 1994](https://dialadead.com/show/1994-06-25) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - [July 26, 1994](https://dialadead.com/show/1994-07-26) — Riverport Amphitheatre, Maryland Heights, MO

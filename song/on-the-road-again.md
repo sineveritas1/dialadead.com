@@ -18,11 +18,13 @@ The Grateful Dead played On the Road Again on 41 nights that survive on tape, fr
 
 ## LONGEST VERSIONS ON TAPE
 
-- 4:58[February 17, 1982](https://dialadead.com/show/1982-02-17) — Warfield Theatre, San Francisco, CA
-- 4:56[September 29, 1980](https://dialadead.com/show/1980-09-29) — Warfield Theatre, San Francisco, CA
 - 4:28[April 19, 1982](https://dialadead.com/show/1982-04-19) — Baltimore Civic Center, Baltimore, MD
 - 4:27[October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
 - 4:24[October 29, 1980](https://dialadead.com/show/1980-10-29) — Radio City Music Hall, New York, NY
+- 4:21[September 27, 1980](https://dialadead.com/show/1980-09-27) — Warfield Theatre, San Francisco, CA
+- 4:20[July 27, 1982](https://dialadead.com/show/1982-07-27) — Red Rocks Amphitheatre, Morrison, CO
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

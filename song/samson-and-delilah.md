@@ -30,11 +30,13 @@ Story from [“Samson and Delilah (traditional song)” on Wikipedia](https://en
 
 ## LONGEST VERSIONS ON TAPE
 
-- 12:21[December 31, 1976](https://dialadead.com/show/1976-12-31) — Cow Palace, Daly City, CA
 - 11:46[July 1, 1979](https://dialadead.com/show/1979-07-01) — Seattle Center Coliseum, Seattle, WA
 - 11:32[April 22, 1977](https://dialadead.com/show/1977-04-22) — The Spectrum, Philadelphia, PA
 - 11:26[February 5, 1978](https://dialadead.com/show/1978-02-05) — Uni Dome, U of Northern Iowa, Cedar Falls, IA
 - 11:14[December 11, 1994](https://dialadead.com/show/1994-12-11) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 11:10[October 28, 1977](https://dialadead.com/show/1977-10-28) — Soldiers and Sailors Memorial Hall, Kansas City, KS
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -96,7 +98,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [February 17, 1977](https://dialadead.com/show/1977-02-17) — Sound City, Van Nuys, CA
 - [February 26, 1977](https://dialadead.com/show/1977-02-26) — Swing Auditorium, San Bernardino, CA
-- [February 27, 1977](https://dialadead.com/show/1977-02-27) — Robertson Gym, U.C.S.B., Santa Barbara, CA
+- [February 27, 1977](https://dialadead.com/show/1977-02-27) — Robertson Gym, UC Santa Barbara, Santa Barbara, CA
 - [March 18, 1977](https://dialadead.com/show/1977-03-18) — Winterland Arena, San Francisco, CA
 - [March 19, 1977](https://dialadead.com/show/1977-03-19) — Winterland Arena, San Francisco, CA
 - [March 20, 1977](https://dialadead.com/show/1977-03-20) — Winterland Arena, San Francisco, CA
@@ -160,7 +162,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 9, 1978](https://dialadead.com/show/1978-05-09) — Onondaga County War Memorial, Syracuse, NY
 - [May 14, 1978](https://dialadead.com/show/1978-05-14) — Providence Civic Center, Providence, RI
 - [May 17, 1978](https://dialadead.com/show/1978-05-17) — Uptown Theatre, Chicago, IL
-- [June 4, 1978](https://dialadead.com/show/1978-06-04) — Campus Stadium - University Of California, Santa Barbara, CA
+- [June 4, 1978](https://dialadead.com/show/1978-06-04) — Harder Stadium, UC Santa Barbara, Santa Barbara, CA
 - [June 25, 1978](https://dialadead.com/show/1978-06-25) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [July 5, 1978](https://dialadead.com/show/1978-07-05) — Omaha Civic Auditorium, Omaha, NE
 - [July 8, 1978](https://dialadead.com/show/1978-07-08) — Red Rocks Amphitheatre, Morrison, CO
@@ -236,7 +238,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 9, 1981](https://dialadead.com/show/1981-03-09) — Madison Square Garden, New York, NY
 - [March 13, 1981](https://dialadead.com/show/1981-03-13) — Utica Memorial Auditorium, Utica, NY
 - [March 23, 1981](https://dialadead.com/show/1981-03-23) — Rainbow Theater, London, England
-- [March 28, 1981](https://dialadead.com/show/1981-03-28) — Gruga Halle, Essen, Germany
+- [March 28, 1981](https://dialadead.com/show/1981-03-28) — Grugahalle, Essen, Germany
 - [April 30, 1981](https://dialadead.com/show/1981-04-30) — Greensboro Coliseum, Greensboro, NC
 - [May 4, 1981](https://dialadead.com/show/1981-05-04) — The Spectrum, Philadelphia, PA
 - [May 8, 1981](https://dialadead.com/show/1981-05-08) — Nassau Veterans Memorial Coliseum, Uniondale, NY
@@ -252,7 +254,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 25, 1981](https://dialadead.com/show/1981-09-25) — Stabler Arena, Lehigh U, Bethlehem, PA
 - [September 30, 1981](https://dialadead.com/show/1981-09-30) — Playhouse Theater, Edinburgh, Scotland
 - [October 4, 1981](https://dialadead.com/show/1981-10-04) — Rainbow Theater, London, England
-- [October 12, 1981](https://dialadead.com/show/1981-10-12) — Olympia Halle, Munich, Germany
+- [October 12, 1981](https://dialadead.com/show/1981-10-12) — Olympiahalle, Munich, Germany
 - [October 16, 1981](https://dialadead.com/show/1981-10-16) — Club Melk Weg, Amsterdam, Netherlands
 - [November 29, 1981](https://dialadead.com/show/1981-11-29) — Pittsburgh Civic Arena, Pittsburgh, PA
 - [December 6, 1981](https://dialadead.com/show/1981-12-06) — Rosemont Horizon, Rosemont, IL
@@ -285,7 +287,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1983 · 17 nights
 
 - [March 27, 1983](https://dialadead.com/show/1983-03-27) — Irvine Meadows Amphitheatre, Irvine, CA
-- [April 10, 1983](https://dialadead.com/show/1983-04-10) — Morgantown Civic Center, Morgantown, WV
+- [April 10, 1983](https://dialadead.com/show/1983-04-10) — West Virginia University Coliseum, Morgantown, WV
 - [April 15, 1983](https://dialadead.com/show/1983-04-15) — Rochester Community War Memorial Auditorium, Rochester, NY
 - [April 19, 1983](https://dialadead.com/show/1983-04-19) — Alfond Arena, U of Maine, Orono, ME
 - [April 22, 1983](https://dialadead.com/show/1983-04-22) — Veterans Memorial Coliseum, New Haven, CT
@@ -329,7 +331,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 4, 1985](https://dialadead.com/show/1985-04-04) — Providence Civic Center, Providence, RI
 - [April 7, 1985](https://dialadead.com/show/1985-04-07) — The Spectrum, Philadelphia, PA
 - [June 16, 1985](https://dialadead.com/show/1985-06-16) — Greek Theatre, University of California, Berkeley, CA
-- [June 24, 1985](https://dialadead.com/show/1985-06-24) — River Bend Music Center, Cincinnati, OH
+- [June 24, 1985](https://dialadead.com/show/1985-06-24) — Riverbend Music Center, Cincinnati, OH
 - [June 30, 1985](https://dialadead.com/show/1985-06-30) — Merriweather Post Pavilion, Columbia, MD
 - [July 14, 1985](https://dialadead.com/show/1985-07-14) — Ventura County Fairgrounds, Ventura, CA
 - [August 30, 1985](https://dialadead.com/show/1985-08-30) — Southern Star Amphitheater, Houston, TX

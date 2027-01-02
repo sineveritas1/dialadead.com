@@ -24,6 +24,8 @@ The Grateful Dead played That Would Be Something on 17 nights that survive on ta
 - 6:15[June 2, 1995](https://dialadead.com/show/1995-06-02) — Shoreline Amphitheatre, Mountain View, CA
 - 5:57[June 14, 1994](https://dialadead.com/show/1994-06-14) — Memorial Stadium, Seattle, WA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 * Probably includes the jam that followed: the tape keeps both on one track.
 
 ## WHAT CAME NEXT

@@ -24,6 +24,8 @@ The Grateful Dead played Mason's Children on 17 nights that survive on tape, fro
 - 8:18[December 31, 1969](https://dialadead.com/show/1969-12-31) — Boston Tea Party, Boston, MA
 - 7:29[December 20, 1969](https://dialadead.com/show/1969-12-20) — Fillmore Auditorium, San Francisco, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## WHAT CAME NEXT
 
 The songs that most often followed Mason's Children in the same set, out of 17 times in the setlists we have.

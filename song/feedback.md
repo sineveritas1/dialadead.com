@@ -24,6 +24,8 @@ The Grateful Dead played Feedback on 45 nights that survive on tape, from Septem
 - 7:54[March 2, 1969](https://dialadead.com/show/1969-03-02) — Fillmore West, San Francisco, CA
 - 7:23[February 15, 1969](https://dialadead.com/show/1969-02-15) — Electric Factory, Philadelphia, PA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## WHAT CAME NEXT
 
 The songs that most often followed Feedback in the same set, out of 46 times in the setlists we have.
@@ -76,7 +78,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 12, 1969](https://dialadead.com/show/1969-04-12) — Student Union Ballroom, U. Utah, Salt Lake City, UT
 - [April 21, 1969](https://dialadead.com/show/1969-04-21) — The Ark, Boston, MA
 - [April 23, 1969](https://dialadead.com/show/1969-04-23) — The Ark, Boston, MA
-- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
+- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Kinetic Playground, Chicago, IL
 - [May 24, 1969](https://dialadead.com/show/1969-05-24) — Seminole Indian Village, Hollywood, FL
 - [June 11, 1969](https://dialadead.com/show/1969-06-11) — California Hall, San Francisco, CA
 - [November 8, 1969](https://dialadead.com/show/1969-11-08) — Fillmore Auditorium, San Francisco, CA

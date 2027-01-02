@@ -38,11 +38,13 @@ Story from [“Wharf Rat (song)” on Wikipedia](https://en.wikipedia.org/wiki/W
 
 ## LONGEST VERSIONS ON TAPE
 
-- 16:45[October 16, 1974](https://dialadead.com/show/1974-10-16) — Winterland Arena, San Francisco, CA
 - 16:29[April 25, 1977](https://dialadead.com/show/1977-04-25) — Capitol Theatre, Passaic, NJ
 - 15:51[July 18, 1976](https://dialadead.com/show/1976-07-18) — Orpheum Theatre, San Francisco, CA
+- 15:28[October 16, 1974](https://dialadead.com/show/1974-10-16) — Winterland Arena, San Francisco, CA
 - 14:22[May 7, 1977](https://dialadead.com/show/1977-05-07) — Boston Garden, Boston, MA
 - 13:53[October 14, 1977](https://dialadead.com/show/1977-10-14) — Hofheinz Pavilion, Houston, TX
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -129,7 +131,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 23, 1974](https://dialadead.com/show/1974-03-23) — Cow Palace, Daly City, CA
 - [May 19, 1974](https://dialadead.com/show/1974-05-19) — Portland Memorial Coliseum, Portland, OR
 - [May 21, 1974](https://dialadead.com/show/1974-05-21) — Edmundson Pavilion, U of Washington, Seattle, WA
-- [May 25, 1974](https://dialadead.com/show/1974-05-25) — Campus Stadium, UC Santa Barbara, Goleta, CA
+- [May 25, 1974](https://dialadead.com/show/1974-05-25) — Harder Stadium, UC Santa Barbara, Santa Barbara, CA
 - [June 8, 1974](https://dialadead.com/show/1974-06-08) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
 - [June 16, 1974](https://dialadead.com/show/1974-06-16) — Des Moines State Fair Grandstand, Des Moines, IA
 - [June 22, 1974](https://dialadead.com/show/1974-06-22) — Jai-Alai Fronton, Miami, FL
@@ -137,10 +139,10 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 21, 1974](https://dialadead.com/show/1974-07-21) — Hollywood Bowl, Hollywood, CA
 - [July 29, 1974](https://dialadead.com/show/1974-07-29) — Capital Centre, Landover, MD
 - [July 31, 1974](https://dialadead.com/show/1974-07-31) — Dillon Stadium, Hartford, CT
-- [August 4, 1974](https://dialadead.com/show/1974-08-04) — Philadelphia Civic Arena, Philadelphia, PA
+- [August 4, 1974](https://dialadead.com/show/1974-08-04) — Philadelphia Civic Center, Philadelphia, PA
 - [September 9, 1974](https://dialadead.com/show/1974-09-09) — Alexandra Palace, London, England
 - [September 11, 1974](https://dialadead.com/show/1974-09-11) — Alexandra Palace, London, England
-- [September 14, 1974](https://dialadead.com/show/1974-09-14) — Olympia Halle, Munich, Germany
+- [September 14, 1974](https://dialadead.com/show/1974-09-14) — Olympiahalle, Munich, Germany
 - [October 16, 1974](https://dialadead.com/show/1974-10-16) — Winterland Arena, San Francisco, CA
 - [October 20, 1974](https://dialadead.com/show/1974-10-20) — Winterland Arena, San Francisco, CA
 
@@ -276,7 +278,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 13, 1981](https://dialadead.com/show/1981-03-13) — Utica Memorial Auditorium, Utica, NY
 - [March 20, 1981](https://dialadead.com/show/1981-03-20) — Rainbow Theater, London, England
 - [March 24, 1981](https://dialadead.com/show/1981-03-24) — Rainbow Theater, London, England
-- [March 28, 1981](https://dialadead.com/show/1981-03-28) — Gruga Halle, Essen, Germany
+- [March 28, 1981](https://dialadead.com/show/1981-03-28) — Grugahalle, Essen, Germany
 - [May 1, 1981](https://dialadead.com/show/1981-05-01) — Hampton Coliseum, Hampton, VA
 - [May 6, 1981](https://dialadead.com/show/1981-05-06) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [May 12, 1981](https://dialadead.com/show/1981-05-12) — New Haven Coliseum, New Haven, CT
@@ -355,7 +357,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 14, 1985](https://dialadead.com/show/1985-04-14) — Irvine Meadows Amphitheatre, Irvine, CA
 - [April 28, 1985](https://dialadead.com/show/1985-04-28) — Frost Amphitheatre, Stanford University, Palo Alto, CA
 - [June 16, 1985](https://dialadead.com/show/1985-06-16) — Greek Theatre, University of California, Berkeley, CA
-- [June 24, 1985](https://dialadead.com/show/1985-06-24) — River Bend Music Center, Cincinnati, OH
+- [June 24, 1985](https://dialadead.com/show/1985-06-24) — Riverbend Music Center, Cincinnati, OH
 - [July 2, 1985](https://dialadead.com/show/1985-07-02) — Pittsburgh Civic Arena, Pittsburgh, PA
 - [September 5, 1985](https://dialadead.com/show/1985-09-05) — Red Rocks Amphitheatre, Morrison, CO
 - [October 29, 1985](https://dialadead.com/show/1985-10-29) — Fox Theatre, Atlanta, GA
@@ -411,7 +413,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 20, 1988](https://dialadead.com/show/1988-06-20) — Alpine Valley Music Theatre, East Troy, WI
 - [June 25, 1988](https://dialadead.com/show/1988-06-25) — Buckeye Lake Music Center, Hebron, OH
 - [June 30, 1988](https://dialadead.com/show/1988-06-30) — Silver Stadium, Rochester, NY
-- [July 30, 1988](https://dialadead.com/show/1988-07-30) — Laguna Seca Recreation Area, Monterey, CA
+- [July 30, 1988](https://dialadead.com/show/1988-07-30) — Laguna Seca Raceway, Monterey, CA
 - [August 28, 1988](https://dialadead.com/show/1988-08-28) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [September 6, 1988](https://dialadead.com/show/1988-09-06) — Capital Centre, Landover, MD
 - [September 12, 1988](https://dialadead.com/show/1988-09-12) — The Spectrum, Philadelphia, PA

@@ -18,9 +18,11 @@ The Grateful Dead played Stander on the Mountain on 3 nights that survive on tap
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:18[October 28, 1990](https://dialadead.com/show/1990-10-28) — The Zenith, Paris, France
+- 7:10[October 28, 1990](https://dialadead.com/show/1990-10-28) — The Zenith, Paris, France
 - 7:06[November 1, 1990](https://dialadead.com/show/1990-11-01) — Wembley Arena, London, England
 - 6:49[December 3, 1990](https://dialadead.com/show/1990-12-03) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (3)
 

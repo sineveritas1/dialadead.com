@@ -44,6 +44,8 @@ Story from [“Lost Sailor” on Wikipedia](https://en.wikipedia.org/wiki/Lost_S
 - 8:23[October 27, 1979](https://dialadead.com/show/1979-10-27) — Cape Cod Coliseum, South Yarmouth, MA
 - 8:10[March 31, 1983](https://dialadead.com/show/1983-03-31) — Warfield Theatre, San Francisco, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## WHAT CAME NEXT
 
 The songs that most often followed Lost Sailor in the same set, out of 146 times in the setlists we have.

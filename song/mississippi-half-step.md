@@ -36,11 +36,13 @@ Story from [“Mississippi Half-Step Uptown Toodeloo” on Wikipedia](https://en
 
 ## LONGEST VERSIONS ON TAPE
 
-- 14:10[April 22, 1977](https://dialadead.com/show/1977-04-22) — The Spectrum, Philadelphia, PA
 - 13:33[October 28, 1979](https://dialadead.com/show/1979-10-28) — Cape Cod Coliseum, South Yarmouth, MA
 - 13:20[September 3, 1977](https://dialadead.com/show/1977-09-03) — Raceway Park, Englishtown, NJ
 - 13:18[April 27, 1977](https://dialadead.com/show/1977-04-27) — Capitol Theatre, Passaic, NJ
 - 13:03[March 21, 1991](https://dialadead.com/show/1991-03-21) — Capital Centre, Landover, MD
+- 12:53[May 14, 1978](https://dialadead.com/show/1978-05-14) — Providence Civic Center, Providence, RI
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -132,9 +134,9 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 21, 1974](https://dialadead.com/show/1974-07-21) — Hollywood Bowl, Hollywood, CA
 - [July 27, 1974](https://dialadead.com/show/1974-07-27) — Roanoke Civic Center, Roanoke, VA
 - [July 31, 1974](https://dialadead.com/show/1974-07-31) — Dillon Stadium, Hartford, CT
-- [August 5, 1974](https://dialadead.com/show/1974-08-05) — Philadelphia Civic Arena, Philadelphia, PA
+- [August 5, 1974](https://dialadead.com/show/1974-08-05) — Philadelphia Civic Center, Philadelphia, PA
 - [September 10, 1974](https://dialadead.com/show/1974-09-10) — Alexandra Palace, London, England
-- [September 14, 1974](https://dialadead.com/show/1974-09-14) — Olympia Halle, Munich, Germany
+- [September 14, 1974](https://dialadead.com/show/1974-09-14) — Olympiahalle, Munich, Germany
 - [October 17, 1974](https://dialadead.com/show/1974-10-17) — Winterland Arena, San Francisco, CA
 - [October 19, 1974](https://dialadead.com/show/1974-10-19) — Winterland Arena, San Francisco, CA
 - [October 20, 1974](https://dialadead.com/show/1974-10-20) — Winterland Arena, San Francisco, CA
@@ -152,7 +154,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1977 · 18 nights
 
-- [February 27, 1977](https://dialadead.com/show/1977-02-27) — Robertson Gym, U.C.S.B., Santa Barbara, CA
+- [February 27, 1977](https://dialadead.com/show/1977-02-27) — Robertson Gym, UC Santa Barbara, Santa Barbara, CA
 - [March 18, 1977](https://dialadead.com/show/1977-03-18) — Winterland Arena, San Francisco, CA
 - [April 22, 1977](https://dialadead.com/show/1977-04-22) — The Spectrum, Philadelphia, PA
 - [April 26, 1977](https://dialadead.com/show/1977-04-26) — Capitol Theatre, Passaic, NJ
@@ -262,7 +264,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 3, 1987](https://dialadead.com/show/1987-03-03) — Henry J. Kaiser Convention Center, Oakland, CA
 - [March 29, 1987](https://dialadead.com/show/1987-03-29) — The Spectrum, Philadelphia, PA
 - [April 19, 1987](https://dialadead.com/show/1987-04-19) — Irvine Meadows Amphitheatre, Irvine, CA
-- [May 10, 1987](https://dialadead.com/show/1987-05-10) — Laguna Seca Recreation Area, Monterey, CA
+- [May 10, 1987](https://dialadead.com/show/1987-05-10) — Laguna Seca Raceway, Monterey, CA
 - [June 13, 1987](https://dialadead.com/show/1987-06-13) — Ventura County Fairgrounds, Ventura, CA
 - [June 28, 1987](https://dialadead.com/show/1987-06-28) — Alpine Valley Music Theatre, East Troy, WI
 - [July 7, 1987](https://dialadead.com/show/1987-07-07) — Roanoke Civic Center, Roanoke, VA
@@ -278,7 +280,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 22, 1988](https://dialadead.com/show/1988-04-22) — Irvine Meadows Amphitheatre, Irvine, CA
 - [June 19, 1988](https://dialadead.com/show/1988-06-19) — Alpine Valley Music Theatre, East Troy, WI
 - [June 26, 1988](https://dialadead.com/show/1988-06-26) — Pittsburgh Civic Arena, Pittsburgh, PA
-- [July 31, 1988](https://dialadead.com/show/1988-07-31) — Laguna Seca Recreation Area, Monterey, CA
+- [July 31, 1988](https://dialadead.com/show/1988-07-31) — Laguna Seca Raceway, Monterey, CA
 - [August 28, 1988](https://dialadead.com/show/1988-08-28) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [September 16, 1988](https://dialadead.com/show/1988-09-16) — Madison Square Garden, New York, NY
 - [October 16, 1988](https://dialadead.com/show/1988-10-16) — Bayfront Center Arena, St. Petersburg, FL

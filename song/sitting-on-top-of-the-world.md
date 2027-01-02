@@ -30,11 +30,13 @@ Story from [“Sitting on Top of the World” on Wikipedia](https://en.wikipedia
 
 ## LONGEST VERSIONS ON TAPE
 
-- 4:51[April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
-- 4:46[December 11, 1969](https://dialadead.com/show/1969-12-11) — Thelma Theater, Los Angeles, CA
 - 4:38[June 28, 1969](https://dialadead.com/show/1969-06-28) — Veterans Auditorium, Santa Rosa, CA
 - 4:36[November 5, 1970](https://dialadead.com/show/1970-11-05) — Capitol Theatre, Port Chester, NY
 - 4:32[August 23, 1969](https://dialadead.com/show/1969-08-23) — Pelletier Farm, St. Helens, OR
+- 4:32[December 5, 1971](https://dialadead.com/show/1971-12-05) — Felt Forum, Madison Square Garden, New York, NY
+- 4:28[May 31, 1969](https://dialadead.com/show/1969-05-31) — McArthur Court, University of Oregon, Eugene, OR
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -68,19 +70,19 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 21, 1969](https://dialadead.com/show/1969-04-21) — The Ark, Boston, MA
 - [April 22, 1969](https://dialadead.com/show/1969-04-22) — The Ark, Boston, MA
 - [April 23, 1969](https://dialadead.com/show/1969-04-23) — The Ark, Boston, MA
-- [April 25, 1969](https://dialadead.com/show/1969-04-25) — Electric Theater, Chicago, IL
-- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
+- [April 25, 1969](https://dialadead.com/show/1969-04-25) — Kinetic Playground, Chicago, IL
+- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Kinetic Playground, Chicago, IL
 - [April 27, 1969](https://dialadead.com/show/1969-04-27) — Labor Temple, Minneapolis, MN
 - [May 31, 1969](https://dialadead.com/show/1969-05-31) — McArthur Court, University of Oregon, Eugene, OR
 - [June 5, 1969](https://dialadead.com/show/1969-06-05) — Fillmore West, San Francisco, CA
 - [June 7, 1969](https://dialadead.com/show/1969-06-07) — Fillmore West, San Francisco, CA
-- [June 13, 1969](https://dialadead.com/show/1969-06-13) — Fresno Convention Center, Fresno, CA
+- [June 13, 1969](https://dialadead.com/show/1969-06-13) — Selland Arena, Fresno, CA
 - [June 21, 1969](https://dialadead.com/show/1969-06-21) — Fillmore East, New York, NY
 - [June 22, 1969](https://dialadead.com/show/1969-06-22) — Central Park, New York, NY
 - [June 27, 1969](https://dialadead.com/show/1969-06-27) — Veterans Auditorium, Santa Rosa, CA
 - [June 28, 1969](https://dialadead.com/show/1969-06-28) — Veterans Auditorium, Santa Rosa, CA
 - [July 3, 1969](https://dialadead.com/show/1969-07-03) — Reed's Ranch, Colorado Springs, CO
-- [July 4, 1969](https://dialadead.com/show/1969-07-04) — Electric Theater, Chicago, IL
+- [July 4, 1969](https://dialadead.com/show/1969-07-04) — Kinetic Playground, Chicago, IL
 - [July 11, 1969](https://dialadead.com/show/1969-07-11) — NY State Pavilion, Flushing Meadows Park, Queens, NY
 - [August 21, 1969](https://dialadead.com/show/1969-08-21) — Green Lake Aqua Theater, Seattle, WA
 - [August 23, 1969](https://dialadead.com/show/1969-08-23) — Pelletier Farm, St. Helens, OR

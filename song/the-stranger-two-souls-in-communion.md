@@ -21,8 +21,10 @@ The Grateful Dead played The Stranger (Two Souls in Communion) on 12 nights that
 - 9:19[March 27, 1972](https://dialadead.com/show/1972-03-27) — Academy of Music, New York, NY
 - 8:58[March 23, 1972](https://dialadead.com/show/1972-03-23) — Academy of Music, New York, NY
 - 8:50[March 22, 1972](https://dialadead.com/show/1972-03-22) — Academy of Music, New York, NY
+- 8:47[March 28, 1972](https://dialadead.com/show/1972-03-28) — Academy of Music, New York, NY
 - 8:33[May 26, 1972](https://dialadead.com/show/1972-05-26) — The Strand Lyceum, London, England
-- 8:23[March 26, 1972](https://dialadead.com/show/1972-03-26) — Academy of Music, New York, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (12)
 
@@ -37,7 +39,7 @@ The Grateful Dead played The Stranger (Two Souls in Communion) on 12 nights that
 - [April 26, 1972](https://dialadead.com/show/1972-04-26) — Jahrhunderthalle, Frankfurt, Germany
 - [May 4, 1972](https://dialadead.com/show/1972-05-04) — L'Olympia, Paris, France
 - [May 10, 1972](https://dialadead.com/show/1972-05-10) — Concertgebouw, Amsterdam, Netherlands
-- [May 11, 1972](https://dialadead.com/show/1972-05-11) — Rotterdam Civic Hall, Rotterdam, Netherlands
+- [May 11, 1972](https://dialadead.com/show/1972-05-11) — De Doelen, Rotterdam, Netherlands
 - [May 23, 1972](https://dialadead.com/show/1972-05-23) — The Strand Lyceum, London, England
 - [May 26, 1972](https://dialadead.com/show/1972-05-26) — The Strand Lyceum, London, England
 

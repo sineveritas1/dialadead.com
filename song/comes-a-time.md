@@ -24,6 +24,8 @@ The Grateful Dead played Comes a Time on 69 nights that survive on tape, from Oc
 - 11:32[May 9, 1977](https://dialadead.com/show/1977-05-09) — Buffalo Memorial Auditorium, Buffalo, NY
 - 11:27[May 4, 1977](https://dialadead.com/show/1977-05-04) — The Palladium, New York, NY
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 * Probably includes the jam that followed: the tape keeps both on one track.
 
 ## WHAT CAME NEXT
@@ -111,7 +113,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [April 21, 1985](https://dialadead.com/show/1985-04-21) — Marin Veterans Memorial Auditorium, San Rafael, CA
 - [June 14, 1985](https://dialadead.com/show/1985-06-14) — Greek Theatre, University of California, Berkeley, CA
-- [June 24, 1985](https://dialadead.com/show/1985-06-24) — River Bend Music Center, Cincinnati, OH
+- [June 24, 1985](https://dialadead.com/show/1985-06-24) — Riverbend Music Center, Cincinnati, OH
 - [June 28, 1985](https://dialadead.com/show/1985-06-28) — Hershey Park Stadium, Hershey, PA
 - [July 13, 1985](https://dialadead.com/show/1985-07-13) — Ventura County Fairgrounds, Ventura, CA
 - [September 3, 1985](https://dialadead.com/show/1985-09-03) — Starlight Theatre, Kansas City, MO

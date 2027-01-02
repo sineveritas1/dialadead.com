@@ -42,6 +42,8 @@ Story from [“Going Down the Road Feeling Bad” on Wikipedia](https://en.wikip
 - 10:10[January 12, 1979](https://dialadead.com/show/1979-01-12) — The Spectrum, Philadelphia, PA
 - 9:56[October 30, 1971](https://dialadead.com/show/1971-10-30) — Taft Auditorium, Cincinnati, OH
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## WHAT CAME NEXT
 
 The songs that most often followed Goin' Down the Road Feeling Bad in the same set, out of 292 times in the setlists we have.
@@ -113,7 +115,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 19, 1971](https://dialadead.com/show/1971-10-19) — Northrop Auditorium, U. of Minn., Minneapolis, MN
 - [October 23, 1971](https://dialadead.com/show/1971-10-23) — Eastown Theater, Detroit, MI
 - [October 27, 1971](https://dialadead.com/show/1971-10-27) — Onondaga County War Memorial, Syracuse, NY
-- [October 29, 1971](https://dialadead.com/show/1971-10-29) — Allan Theater, Cleveland, OH
+- [October 29, 1971](https://dialadead.com/show/1971-10-29) — Allen Theatre, Cleveland, OH
 - [October 30, 1971](https://dialadead.com/show/1971-10-30) — Taft Auditorium, Cincinnati, OH
 - [October 31, 1971](https://dialadead.com/show/1971-10-31) — Ohio Theatre, Columbus, OH
 - [November 6, 1971](https://dialadead.com/show/1971-11-06) — Harding Theater, San Francisco, CA
@@ -199,7 +201,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [February 24, 1974](https://dialadead.com/show/1974-02-24) — Winterland Arena, San Francisco, CA
 - [May 14, 1974](https://dialadead.com/show/1974-05-14) — Adams Field House, U of Montana, Missoula, MT
 - [May 19, 1974](https://dialadead.com/show/1974-05-19) — Portland Memorial Coliseum, Portland, OR
-- [May 25, 1974](https://dialadead.com/show/1974-05-25) — Campus Stadium, UC Santa Barbara, Goleta, CA
+- [May 25, 1974](https://dialadead.com/show/1974-05-25) — Harder Stadium, UC Santa Barbara, Santa Barbara, CA
 - [June 16, 1974](https://dialadead.com/show/1974-06-16) — Des Moines State Fair Grandstand, Des Moines, IA
 - [June 28, 1974](https://dialadead.com/show/1974-06-28) — Boston Garden, Boston, MA
 - [June 30, 1974](https://dialadead.com/show/1974-06-30) — Springfield Civic Center Arena, Springfield, MA
@@ -237,7 +239,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1978 · 7 nights
 
 - [May 14, 1978](https://dialadead.com/show/1978-05-14) — Providence Civic Center, Providence, RI
-- [June 4, 1978](https://dialadead.com/show/1978-06-04) — Campus Stadium - University Of California, Santa Barbara, CA
+- [June 4, 1978](https://dialadead.com/show/1978-06-04) — Harder Stadium, UC Santa Barbara, Santa Barbara, CA
 - [June 25, 1978](https://dialadead.com/show/1978-06-25) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [October 22, 1978](https://dialadead.com/show/1978-10-22) — Winterland Arena, San Francisco, CA
 - [November 14, 1978](https://dialadead.com/show/1978-11-14) — Boston Music Hall, Boston, MA
@@ -274,7 +276,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [August 30, 1981](https://dialadead.com/show/1981-08-30) — Compton Terrace Amphitheatre, Tempe, AZ
 - [September 13, 1981](https://dialadead.com/show/1981-09-13) — Greek Theater, UC Berkeley, Berkeley, CA
 - [September 26, 1981](https://dialadead.com/show/1981-09-26) — Buffalo Memorial Auditorium, Buffalo, NY
-- [October 12, 1981](https://dialadead.com/show/1981-10-12) — Olympia Halle, Munich, Germany
+- [October 12, 1981](https://dialadead.com/show/1981-10-12) — Olympiahalle, Munich, Germany
 - [October 16, 1981](https://dialadead.com/show/1981-10-16) — Club Melk Weg, Amsterdam, Netherlands
 - [December 31, 1981](https://dialadead.com/show/1981-12-31) — Oakland Auditorium Arena, Oakland, CA
 
@@ -369,7 +371,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 28, 1988](https://dialadead.com/show/1988-06-28) — Saratoga Performing Arts Center, Saratoga Springs, NY
 - [July 3, 1988](https://dialadead.com/show/1988-07-03) — Oxford Plains Speedway, Oxford, ME
 - [July 17, 1988](https://dialadead.com/show/1988-07-17) — Greek Theatre, University of California, Berkeley, CA
-- [July 30, 1988](https://dialadead.com/show/1988-07-30) — Laguna Seca Recreation Area, Monterey, CA
+- [July 30, 1988](https://dialadead.com/show/1988-07-30) — Laguna Seca Raceway, Monterey, CA
 - [September 3, 1988](https://dialadead.com/show/1988-09-03) — Capital Centre, Landover, MD
 - [September 15, 1988](https://dialadead.com/show/1988-09-15) — Madison Square Garden, New York, NY
 - [September 20, 1988](https://dialadead.com/show/1988-09-20) — Madison Square Garden, New York, NY

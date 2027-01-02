@@ -30,11 +30,13 @@ Story from [“Johnny B. Goode” on Wikipedia](https://en.wikipedia.org/wiki/Jo
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:23[October 9, 1984](https://dialadead.com/show/1984-10-09) — The Centrum, Worcester, MA
 - 7:20[December 31, 1990](https://dialadead.com/show/1990-12-31) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - 7:15[September 18, 1974](https://dialadead.com/show/1974-09-18) — Parc des Expositions, Dijon, France
 - 6:54[April 6, 1971](https://dialadead.com/show/1971-04-06) — Manhattan Center, New York, NY
 - 6:48[October 13, 1994](https://dialadead.com/show/1994-10-13) — Madison Square Garden, New York, NY
+- 6:35[February 19, 1982](https://dialadead.com/show/1982-02-19) — Golden Hall, San Diego Community Concourse, San Diego, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -125,7 +127,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 24, 1973](https://dialadead.com/show/1973-03-24) — The Spectrum, Philadelphia, PA
 - [March 28, 1973](https://dialadead.com/show/1973-03-28) — Springfield Civic Center Arena, Springfield, MA
 - [April 2, 1973](https://dialadead.com/show/1973-04-02) — Boston Garden, Boston, MA
-- [May 20, 1973](https://dialadead.com/show/1973-05-20) — Stadium, U.C Santa Barbara, Santa Barbara, CA
+- [May 20, 1973](https://dialadead.com/show/1973-05-20) — Harder Stadium, UC Santa Barbara, Santa Barbara, CA
 - [June 10, 1973](https://dialadead.com/show/1973-06-10) — Robert F. Kennedy Stadium, Washington, DC
 - [June 22, 1973](https://dialadead.com/show/1973-06-22) — P.N.E. Coliseum, Vancouver, BC, Canada
 - [June 26, 1973](https://dialadead.com/show/1973-06-26) — Seattle Center Arena, Seattle, WA
@@ -172,7 +174,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1977 · 12 nights
 
-- [February 27, 1977](https://dialadead.com/show/1977-02-27) — Robertson Gym, U.C.S.B., Santa Barbara, CA
+- [February 27, 1977](https://dialadead.com/show/1977-02-27) — Robertson Gym, UC Santa Barbara, Santa Barbara, CA
 - [April 27, 1977](https://dialadead.com/show/1977-04-27) — Capitol Theatre, Passaic, NJ
 - [May 5, 1977](https://dialadead.com/show/1977-05-05) — Veterans Memorial Coliseum, New Haven, CT
 - [May 12, 1977](https://dialadead.com/show/1977-05-12) — Auditorium Theatre, Chicago, IL

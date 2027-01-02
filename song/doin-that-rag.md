@@ -18,11 +18,13 @@ The Grateful Dead played Doin' That Rag on 40 nights that survive on tape, from 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 8:56[May 16, 1969](https://dialadead.com/show/1969-05-16) — Campolindo High School, Moraga, CA
+- 8:41[May 16, 1969](https://dialadead.com/show/1969-05-16) — Campolindo High School, Moraga, CA
 - 8:39[April 22, 1969](https://dialadead.com/show/1969-04-22) — The Ark, Boston, MA
 - 8:24[August 30, 1969](https://dialadead.com/show/1969-08-30) — Family Dog at the Great Highway, San Francisco, CA
 - 8:14[May 30, 1969](https://dialadead.com/show/1969-05-30) — Springer's Inn, Portland, OR
 - 8:14[July 12, 1969](https://dialadead.com/show/1969-07-12) — NY State Pavilion, Flushing Meadows Park, Queens, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -60,8 +62,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 21, 1969](https://dialadead.com/show/1969-04-21) — The Ark, Boston, MA
 - [April 22, 1969](https://dialadead.com/show/1969-04-22) — The Ark, Boston, MA
 - [April 23, 1969](https://dialadead.com/show/1969-04-23) — The Ark, Boston, MA
-- [April 25, 1969](https://dialadead.com/show/1969-04-25) — Electric Theater, Chicago, IL
-- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
+- [April 25, 1969](https://dialadead.com/show/1969-04-25) — Kinetic Playground, Chicago, IL
+- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Kinetic Playground, Chicago, IL
 - [May 3, 1969](https://dialadead.com/show/1969-05-03) — Winterland Arena, San Francisco, CA
 - [May 10, 1969](https://dialadead.com/show/1969-05-10) — Rose Palace, Pasadena, CA
 - [May 16, 1969](https://dialadead.com/show/1969-05-16) — Campolindo High School, Moraga, CA
@@ -74,7 +76,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 14, 1969](https://dialadead.com/show/1969-06-14) — Monterey Performing Arts Center, Monterey, CA
 - [June 20, 1969](https://dialadead.com/show/1969-06-20) — Pacific Recording Studios, San Mateo, CA
 - [June 28, 1969](https://dialadead.com/show/1969-06-28) — Veterans Auditorium, Santa Rosa, CA
-- [July 4, 1969](https://dialadead.com/show/1969-07-04) — Electric Theater, Chicago, IL
+- [July 4, 1969](https://dialadead.com/show/1969-07-04) — Kinetic Playground, Chicago, IL
 - [July 12, 1969](https://dialadead.com/show/1969-07-12) — NY State Pavilion, Flushing Meadows Park, Queens, NY
 - [August 21, 1969](https://dialadead.com/show/1969-08-21) — Green Lake Aqua Theater, Seattle, WA
 - [August 30, 1969](https://dialadead.com/show/1969-08-30) — Family Dog at the Great Highway, San Francisco, CA

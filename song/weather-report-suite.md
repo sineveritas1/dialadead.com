@@ -42,11 +42,13 @@ Story from [“Weather Report Suite” on Wikipedia](https://en.wikipedia.org/wi
 
 ## LONGEST VERSIONS ON TAPE
 
-- 19:40[July 29, 1974](https://dialadead.com/show/1974-07-29) — Capital Centre, Landover, MD
+- 18:07[July 29, 1974](https://dialadead.com/show/1974-07-29) — Capital Centre, Landover, MD
 - 16:48[December 8, 1973](https://dialadead.com/show/1973-12-08) — Cameron Indoor Stadium, Duke U, Durham, NC
 - 16:43[June 26, 1974](https://dialadead.com/show/1974-06-26) — Providence Civic Center, Providence, RI
 - 16:40[October 23, 1973](https://dialadead.com/show/1973-10-23) — Metropolitan Sports Center, Bloomington, MN
 - 16:18[December 18, 1973](https://dialadead.com/show/1973-12-18) — Curtis Hixon Convention Hall, Tampa, FL
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (20)
 
@@ -74,7 +76,7 @@ Story from [“Weather Report Suite” on Wikipedia](https://en.wikipedia.org/wi
 - [June 28, 1974](https://dialadead.com/show/1974-06-28) — Boston Garden, Boston, MA
 - [July 29, 1974](https://dialadead.com/show/1974-07-29) — Capital Centre, Landover, MD
 - [July 31, 1974](https://dialadead.com/show/1974-07-31) — Dillon Stadium, Hartford, CT
-- [September 14, 1974](https://dialadead.com/show/1974-09-14) — Olympia Halle, Munich, Germany
+- [September 14, 1974](https://dialadead.com/show/1974-09-14) — Olympiahalle, Munich, Germany
 
 ## CONNECTED
 

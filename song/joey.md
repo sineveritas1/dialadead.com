@@ -34,9 +34,11 @@ Story from [“Joey (Bob Dylan song)” on Wikipedia](https://en.wikipedia.org/w
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:14[July 4, 1987](https://dialadead.com/show/1987-07-04) — Sullivan Stadium, Foxboro, MA
 - 9:37[July 12, 1987](https://dialadead.com/show/1987-07-12) — Giants Stadium, East Rutherford, NJ
 - 9:35[July 10, 1987](https://dialadead.com/show/1987-07-10) — John F. Kennedy Stadium, Philadelphia, PA
+- 9:12[July 4, 1987](https://dialadead.com/show/1987-07-04) — Sullivan Stadium, Foxboro, MA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (3)
 

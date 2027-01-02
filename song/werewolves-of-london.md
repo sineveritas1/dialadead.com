@@ -18,11 +18,13 @@ The Grateful Dead played Werewolves of London on 12 nights that survive on tape,
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:44[April 19, 1978](https://dialadead.com/show/1978-04-19) — Veterans Memorial Auditorium, Columbus, OH
+- 10:17[April 19, 1978](https://dialadead.com/show/1978-04-19) — Veterans Memorial Auditorium, Columbus, OH
 - 8:26[May 5, 1978](https://dialadead.com/show/1978-05-05) — Thompson Arena, Dartmouth College, Hanover, NH
 - 7:48[April 24, 1978](https://dialadead.com/show/1978-04-24) — Horton Field House, Illinois State U., Normal, IL
 - 7:34[May 17, 1978](https://dialadead.com/show/1978-05-17) — Uptown Theatre, Chicago, IL
 - 7:33[May 11, 1978](https://dialadead.com/show/1978-05-11) — Springfield Civic Center Arena, Springfield, MA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (12)
 

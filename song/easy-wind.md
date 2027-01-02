@@ -24,6 +24,8 @@ The Grateful Dead played Easy Wind on 41 nights that survive on tape, from Augus
 - 10:50[August 23, 1969](https://dialadead.com/show/1969-08-23) — Pelletier Farm, St. Helens, OR
 - 10:33[January 30, 1970](https://dialadead.com/show/1970-01-30) — The Warehouse, New Orleans, LA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## WHAT CAME NEXT
 
 The songs that most often followed Easy Wind in the same set, out of 45 times in the setlists we have.
@@ -69,7 +71,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 7, 1970](https://dialadead.com/show/1970-05-07) — Dupont Gymnasium M.I.T., Cambridge, MA
 - [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
 - [June 5, 1970](https://dialadead.com/show/1970-06-05) — Fillmore West, San Francisco, CA
-- [June 13, 1970](https://dialadead.com/show/1970-06-13) — Red Vest, Oahu, HI
+- [June 13, 1970](https://dialadead.com/show/1970-06-13) — Honolulu Civic Auditorium, Honolulu, HI
 - [June 21, 1970](https://dialadead.com/show/1970-06-21) — Pauley Ballroom, U. of California, Berkeley, CA
 - [June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theatre, Port Chester, NY
 - [July 1, 1970](https://dialadead.com/show/1970-07-01) — Winnipeg Fairgrounds, Winnipeg, Manitoba, Canada

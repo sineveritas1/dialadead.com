@@ -30,11 +30,13 @@ Story from [“Quinn the Eskimo (Mighty Quinn)” on Wikipedia](https://en.wikip
 
 ## LONGEST VERSIONS ON TAPE
 
-- 6:21[July 2, 1989](https://dialadead.com/show/1989-07-02) — Sullivan Stadium, Foxboro, MA
 - 5:57[March 22, 1995](https://dialadead.com/show/1995-03-22) — Charlotte Coliseum, Charlotte, NC
 - 5:43[December 29, 1988](https://dialadead.com/show/1988-12-29) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - 5:42[March 8, 1992](https://dialadead.com/show/1992-03-08) — Capital Centre, Landover, MD
 - 5:37[July 18, 1989](https://dialadead.com/show/1989-07-18) — Alpine Valley Music Theatre, East Troy, WI
+- 5:28[December 27, 1986](https://dialadead.com/show/1986-12-27) — Henry J. Kaiser Convention Center, Oakland, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (58)
 

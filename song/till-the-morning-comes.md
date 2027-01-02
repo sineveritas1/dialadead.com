@@ -24,6 +24,8 @@ The Grateful Dead played Till the Morning Comes on 6 nights that survive on tape
 - 3:43[September 18, 1970](https://dialadead.com/show/1970-09-18) — Fillmore East, New York, NY
 - 3:30[December 26, 1970](https://dialadead.com/show/1970-12-26) — Legion Stadium, El Monte, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (6)
 
 ### 1970 · 6 nights

@@ -30,11 +30,13 @@ Story from [“The Race Is On” on Wikipedia](https://en.wikipedia.org/wiki/The
 
 ## LONGEST VERSIONS ON TAPE
 
-- 4:54[November 26, 1980](https://dialadead.com/show/1980-11-26) — The Sportatorium, Pembroke Pines, FL
 - 4:43[October 29, 1980](https://dialadead.com/show/1980-10-29) — Radio City Music Hall, New York, NY
 - 4:16[July 1, 1973](https://dialadead.com/show/1973-07-01) — Universal Amphitheatre, Universal City, CA
 - 4:08[November 9, 1973](https://dialadead.com/show/1973-11-09) — Winterland Arena, San Francisco, CA
 - 4:02[June 16, 1974](https://dialadead.com/show/1974-06-16) — Des Moines State Fair Grandstand, Des Moines, IA
+- 4:00[May 5, 1990](https://dialadead.com/show/1990-05-05) — Cal State Dominguez Hills, Carson, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -72,7 +74,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 26, 1973](https://dialadead.com/show/1973-03-26) — Baltimore Civic Center, Baltimore, MD
 - [March 28, 1973](https://dialadead.com/show/1973-03-28) — Springfield Civic Center Arena, Springfield, MA
 - [March 31, 1973](https://dialadead.com/show/1973-03-31) — Buffalo Memorial Auditorium, Buffalo, NY
-- [May 20, 1973](https://dialadead.com/show/1973-05-20) — Stadium, U.C Santa Barbara, Santa Barbara, CA
+- [May 20, 1973](https://dialadead.com/show/1973-05-20) — Harder Stadium, UC Santa Barbara, Santa Barbara, CA
 - [May 26, 1973](https://dialadead.com/show/1973-05-26) — Kezar Stadium, San Francisco, CA
 - [June 10, 1973](https://dialadead.com/show/1973-06-10) — Robert F. Kennedy Stadium, Washington, DC
 - [June 22, 1973](https://dialadead.com/show/1973-06-22) — P.N.E. Coliseum, Vancouver, BC, Canada

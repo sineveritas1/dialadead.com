@@ -50,11 +50,13 @@ Story from [“Crazy Fingers” on Wikipedia](https://en.wikipedia.org/wiki/Craz
 
 ## LONGEST VERSIONS ON TAPE
 
-- 15:36[September 30, 1976](https://dialadead.com/show/1976-09-30) — Mershon Auditorium, OSU, Columbus, OH
+- 15:30[September 30, 1976](https://dialadead.com/show/1976-09-30) — Mershon Auditorium, OSU, Columbus, OH
 - 14:38[June 9, 1976](https://dialadead.com/show/1976-06-09) — Boston Music Hall, Boston, MA
 - 14:22[July 13, 1976](https://dialadead.com/show/1976-07-13) — Orpheum Theatre, San Francisco, CA
 - 14:14[September 23, 1976](https://dialadead.com/show/1976-09-23) — Cameron Indoor Stadium, Duke U, Durham, NC
 - 13:47[June 18, 1976](https://dialadead.com/show/1976-06-18) — Capitol Theatre, Passaic, NJ
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -141,7 +143,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 28, 1988](https://dialadead.com/show/1988-06-28) — Saratoga Performing Arts Center, Saratoga Springs, NY
 - [July 2, 1988](https://dialadead.com/show/1988-07-02) — Oxford Plains Speedway, Oxford, ME
 - [July 17, 1988](https://dialadead.com/show/1988-07-17) — Greek Theatre, University of California, Berkeley, CA
-- [July 29, 1988](https://dialadead.com/show/1988-07-29) — Laguna Seca Recreation Area, Monterey, CA
+- [July 29, 1988](https://dialadead.com/show/1988-07-29) — Laguna Seca Raceway, Monterey, CA
 - [September 8, 1988](https://dialadead.com/show/1988-09-08) — The Spectrum, Philadelphia, PA
 - [September 15, 1988](https://dialadead.com/show/1988-09-15) — Madison Square Garden, New York, NY
 - [September 24, 1988](https://dialadead.com/show/1988-09-24) — Madison Square Garden, New York, NY

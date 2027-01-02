@@ -42,6 +42,8 @@ Story from [“I Need a Miracle (Grateful Dead song)” on Wikipedia](https://en
 - 9:39[August 30, 1978](https://dialadead.com/show/1978-08-30) — Red Rocks Amphitheatre, Morrison, CO
 - 8:05[January 14, 1979](https://dialadead.com/show/1979-01-14) — Utica Memorial Coliseum, Utica, NY
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 * Probably includes the jam that followed: the tape keeps both on one track.
 
 ## WHAT CAME NEXT
@@ -234,7 +236,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 28, 1988](https://dialadead.com/show/1988-06-28) — Saratoga Performing Arts Center, Saratoga Springs, NY
 - [July 3, 1988](https://dialadead.com/show/1988-07-03) — Oxford Plains Speedway, Oxford, ME
 - [July 15, 1988](https://dialadead.com/show/1988-07-15) — Greek Theatre, University of California, Berkeley, CA
-- [July 31, 1988](https://dialadead.com/show/1988-07-31) — Laguna Seca Recreation Area, Monterey, CA
+- [July 31, 1988](https://dialadead.com/show/1988-07-31) — Laguna Seca Raceway, Monterey, CA
 - [August 26, 1988](https://dialadead.com/show/1988-08-26) — Tacoma Dome, Tacoma, WA
 - [September 3, 1988](https://dialadead.com/show/1988-09-03) — Capital Centre, Landover, MD
 - [September 8, 1988](https://dialadead.com/show/1988-09-08) — The Spectrum, Philadelphia, PA
@@ -285,7 +287,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 7, 1990](https://dialadead.com/show/1990-09-07) — Richfield Coliseum, Richfield, OH
 - [September 11, 1990](https://dialadead.com/show/1990-09-11) — The Spectrum, Philadelphia, PA
 - [September 16, 1990](https://dialadead.com/show/1990-09-16) — Madison Square Garden, New York, NY
-- [October 17, 1990](https://dialadead.com/show/1990-10-17) — Gruga Halle, Essen, Germany
+- [October 17, 1990](https://dialadead.com/show/1990-10-17) — Grugahalle, Essen, Germany
 - [October 24, 1990](https://dialadead.com/show/1990-10-24) — Sporthalle, Hamburg, Germany
 - [October 30, 1990](https://dialadead.com/show/1990-10-30) — Wembley Arena, London, England
 - [December 3, 1990](https://dialadead.com/show/1990-12-03) — Oakland-Alameda County Coliseum Arena, Oakland, CA

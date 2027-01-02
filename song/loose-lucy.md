@@ -18,11 +18,13 @@ The Grateful Dead played Loose Lucy on 95 nights that survive on tape, from Febr
 
 ## LONGEST VERSIONS ON TAPE
 
-- 11:19[December 12, 1990](https://dialadead.com/show/1990-12-12) — McNichols Sports Arena, Denver, CO
 - 10:44[December 27, 1990](https://dialadead.com/show/1990-12-27) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - 10:35[May 5, 1990](https://dialadead.com/show/1990-05-05) — Cal State Dominguez Hills, Carson, CA
 - 10:14[March 27, 1991](https://dialadead.com/show/1991-03-27) — Nassau Veterans Memorial Coliseum, Uniondale, NY
+- 10:07[December 12, 1990](https://dialadead.com/show/1990-12-12) — McNichols Sports Arena, Denver, CO
 - 9:48[June 9, 1990](https://dialadead.com/show/1990-06-09) — Cal Expo Amphitheatre, Sacramento, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -69,7 +71,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 22, 1974](https://dialadead.com/show/1974-06-22) — Jai-Alai Fronton, Miami, FL
 - [June 28, 1974](https://dialadead.com/show/1974-06-28) — Boston Garden, Boston, MA
 - [July 25, 1974](https://dialadead.com/show/1974-07-25) — International Amphitheatre, Chicago, IL
-- [August 4, 1974](https://dialadead.com/show/1974-08-04) — Philadelphia Civic Arena, Philadelphia, PA
+- [August 4, 1974](https://dialadead.com/show/1974-08-04) — Philadelphia Civic Center, Philadelphia, PA
 - [August 6, 1974](https://dialadead.com/show/1974-08-06) — Roosevelt Stadium, Jersey City, NJ
 - [September 18, 1974](https://dialadead.com/show/1974-09-18) — Parc des Expositions, Dijon, France
 - [September 21, 1974](https://dialadead.com/show/1974-09-21) — Palais Des Sports, Paris, France
@@ -132,7 +134,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [February 26, 1994](https://dialadead.com/show/1994-02-26) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [March 5, 1994](https://dialadead.com/show/1994-03-05) — Blockbuster Desert Sky Pavilion, Phoenix, AZ
 - [March 24, 1994](https://dialadead.com/show/1994-03-24) — Nassau Veterans Memorial Coliseum, Uniondale, NY
-- [April 4, 1994](https://dialadead.com/show/1994-04-04) — Sports Arena, Orlando, FL
+- [April 4, 1994](https://dialadead.com/show/1994-04-04) — Orlando Arena, Orlando, FL
 - [June 14, 1994](https://dialadead.com/show/1994-06-14) — Memorial Stadium, Seattle, WA
 - [June 25, 1994](https://dialadead.com/show/1994-06-25) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - [July 16, 1994](https://dialadead.com/show/1994-07-16) — Robert F. Kennedy Stadium, Washington, DC

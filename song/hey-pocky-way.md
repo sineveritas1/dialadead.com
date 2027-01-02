@@ -18,11 +18,13 @@ The Grateful Dead played Hey Pocky Way on 25 nights that survive on tape, from S
 
 ## LONGEST VERSIONS ON TAPE
 
-- 8:32[October 12, 1989](https://dialadead.com/show/1989-10-12) — Meadowlands Arena, East Rutherford, NJ
 - 8:26[June 18, 1989](https://dialadead.com/show/1989-06-18) — Shoreline Amphitheatre, Mountain View, CA
 - 7:49[April 30, 1988](https://dialadead.com/show/1988-04-30) — Frost Amphitheatre, Stanford University, Palo Alto, CA
 - 7:00[March 28, 1990](https://dialadead.com/show/1990-03-28) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - 7:00[July 22, 1990](https://dialadead.com/show/1990-07-22) — World Music Theater, Tinley Park, IL
+- 6:56[March 30, 1988](https://dialadead.com/show/1988-03-30) — Meadowlands Arena, East Rutherford, NJ
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

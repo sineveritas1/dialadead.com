@@ -18,10 +18,12 @@ The Grateful Dead played Long Black Limousine on 4 nights that survive on tape, 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:46[January 31, 1970](https://dialadead.com/show/1970-01-31) — The Warehouse, New Orleans, LA
 - 5:10[May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
 - 5:05[December 26, 1969](https://dialadead.com/show/1969-12-26) — McFarlin Auditorium, S.M.U., Dallas, TX
+- 5:01[January 31, 1970](https://dialadead.com/show/1970-01-31) — The Warehouse, New Orleans, LA
 - 4:25[December 19, 1969](https://dialadead.com/show/1969-12-19) — Fillmore Auditorium, San Francisco, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (4)
 

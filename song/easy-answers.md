@@ -24,6 +24,8 @@ The Grateful Dead played Easy Answers on 44 nights that survive on tape, from Ju
 - 8:05[March 30, 1995](https://dialadead.com/show/1995-03-30) — The Omni, Atlanta, GA
 - 7:59[March 23, 1995](https://dialadead.com/show/1995-03-23) — Charlotte Coliseum, Charlotte, NC
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## WHAT CAME NEXT
 
 The songs that most often followed Easy Answers in the same set, out of 38 times in the setlists we have.

@@ -55,11 +55,13 @@ Story from [“Let Me Sing Your Blues Away” on Wikipedia](https://en.wikipedia
 
 ## LONGEST VERSIONS ON TAPE
 
-- 6:11[September 12, 1973](https://dialadead.com/show/1973-09-12) — William and Mary College Hall, Williamsburg, VA
 - 5:54[September 17, 1973](https://dialadead.com/show/1973-09-17) — Onondaga County War Memorial, Syracuse, NY
 - 5:29[September 11, 1973](https://dialadead.com/show/1973-09-11) — William and Mary College Hall, Williamsburg, VA
 - 5:26[September 21, 1973](https://dialadead.com/show/1973-09-21) — The Spectrum, Philadelphia, PA
+- 5:24[September 12, 1973](https://dialadead.com/show/1973-09-12) — William and Mary College Hall, Williamsburg, VA
 - 5:18[September 15, 1973](https://dialadead.com/show/1973-09-15) — Providence Civic Center, Providence, RI
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (6)
 

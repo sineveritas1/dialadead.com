@@ -26,11 +26,13 @@ Story from [“Walkin' Blues” on Wikipedia](https://en.wikipedia.org/wiki/Walk
 
 ## LONGEST VERSIONS ON TAPE
 
+- 11:29[August 12, 1991](https://dialadead.com/show/1991-08-12) — Cal Expo Amphitheatre, Sacramento, CA
 - 9:37[June 22, 1985](https://dialadead.com/show/1985-06-22) — Alpine Valley Music Theatre, East Troy, WI
 - 9:19[March 27, 1989](https://dialadead.com/show/1989-03-27) — The Omni, Atlanta, GA
 - 9:17[May 29, 1992](https://dialadead.com/show/1992-05-29) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - 9:07[May 10, 1991](https://dialadead.com/show/1991-05-10) — Shoreline Amphitheatre, Mountain View, CA
-- 9:03[March 24, 1990](https://dialadead.com/show/1990-03-24) — Knickerbocker Arena, Albany, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -88,7 +90,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 28, 1988](https://dialadead.com/show/1988-06-28) — Saratoga Performing Arts Center, Saratoga Springs, NY
 - [July 3, 1988](https://dialadead.com/show/1988-07-03) — Oxford Plains Speedway, Oxford, ME
 - [July 15, 1988](https://dialadead.com/show/1988-07-15) — Greek Theatre, University of California, Berkeley, CA
-- [July 29, 1988](https://dialadead.com/show/1988-07-29) — Laguna Seca Recreation Area, Monterey, CA
+- [July 29, 1988](https://dialadead.com/show/1988-07-29) — Laguna Seca Raceway, Monterey, CA
 - [August 26, 1988](https://dialadead.com/show/1988-08-26) — Tacoma Dome, Tacoma, WA
 - [September 5, 1988](https://dialadead.com/show/1988-09-05) — Capital Centre, Landover, MD
 - [September 8, 1988](https://dialadead.com/show/1988-09-08) — The Spectrum, Philadelphia, PA

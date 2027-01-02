@@ -18,11 +18,13 @@ The Grateful Dead played Bird Song on 303 nights that survive on tape, from Febr
 
 ## LONGEST VERSIONS ON TAPE
 
-- 18:35[May 11, 1991](https://dialadead.com/show/1991-05-11) — Shoreline Amphitheatre, Mountain View, CA
+- 18:31[May 11, 1991](https://dialadead.com/show/1991-05-11) — Shoreline Amphitheatre, Mountain View, CA
 - 18:07[March 21, 1991](https://dialadead.com/show/1991-03-21) — Capital Centre, Landover, MD
 - 17:50[April 28, 1991](https://dialadead.com/show/1991-04-28) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - 17:38[March 7, 1981](https://dialadead.com/show/1981-03-07) — Cole Field House, U of Maryland, College Park, MD
 - 16:43[December 12, 1994](https://dialadead.com/show/1994-12-12) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -281,7 +283,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 23, 1988](https://dialadead.com/show/1988-06-23) — Alpine Valley Music Theatre, East Troy, WI
 - [July 3, 1988](https://dialadead.com/show/1988-07-03) — Oxford Plains Speedway, Oxford, ME
 - [July 16, 1988](https://dialadead.com/show/1988-07-16) — Greek Theatre, University of California, Berkeley, CA
-- [July 31, 1988](https://dialadead.com/show/1988-07-31) — Laguna Seca Recreation Area, Monterey, CA
+- [July 31, 1988](https://dialadead.com/show/1988-07-31) — Laguna Seca Raceway, Monterey, CA
 - [September 3, 1988](https://dialadead.com/show/1988-09-03) — Capital Centre, Landover, MD
 - [September 16, 1988](https://dialadead.com/show/1988-09-16) — Madison Square Garden, New York, NY
 - [October 14, 1988](https://dialadead.com/show/1988-10-14) — Miami Arena, Miami, FL

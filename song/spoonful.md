@@ -24,6 +24,8 @@ The Grateful Dead played Spoonful on 51 nights that survive on tape, from Octobe
 - 6:55[October 31, 1991](https://dialadead.com/show/1991-10-31) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - 6:55[July 31, 1994](https://dialadead.com/show/1994-07-31) — The Palace, Auburn Hills, MI
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## WHAT CAME NEXT
 
 The songs that most often followed Spoonful in the same set, out of 53 times in the setlists we have.

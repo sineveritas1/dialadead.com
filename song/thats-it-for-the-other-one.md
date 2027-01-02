@@ -50,11 +50,13 @@ Story from [“That's It for the Other One” on Wikipedia](https://en.wikipedia
 
 ## LONGEST VERSIONS ON TAPE
 
-- 29:57[February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
+- 29:32[February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
 - 28:04[October 22, 1971](https://dialadead.com/show/1971-10-22) — Auditorium Theatre, Chicago, IL
 - 22:53[October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, SUNY Stony Brook, Stony Brook, NY
 - 21:27[April 17, 1969](https://dialadead.com/show/1969-04-17) — Washington University, St. Louis, MO
 - 19:55[February 22, 1969](https://dialadead.com/show/1969-02-22) — Dream Bowl, Vallejo, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (32)
 
@@ -77,7 +79,7 @@ Story from [“That's It for the Other One” on Wikipedia](https://en.wikipedia
 
 ### 1969 · 10 nights
 
-- [January 17, 1969](https://dialadead.com/show/1969-01-17) — Civic Auditorium, Santa Barbara, CA
+- [January 17, 1969](https://dialadead.com/show/1969-01-17) — Robertson Gym, UC Santa Barbara, Santa Barbara, CA
 - [January 24, 1969](https://dialadead.com/show/1969-01-24) — Avalon Ballroom, San Francisco, CA
 - [January 26, 1969](https://dialadead.com/show/1969-01-26) — Avalon Ballroom, San Francisco, CA
 - [February 22, 1969](https://dialadead.com/show/1969-02-22) — Dream Bowl, Vallejo, CA

@@ -24,6 +24,8 @@ The Grateful Dead played Heaven Help the Fool on 17 nights that survive on tape,
 - 7:27[October 7, 1980](https://dialadead.com/show/1980-10-07) — Warfield Theatre, San Francisco, CA
 - 7:11[October 14, 1980](https://dialadead.com/show/1980-10-14) — Warfield Theatre, San Francisco, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## WHAT CAME NEXT
 
 The songs that most often followed Heaven Help the Fool in the same set, out of 17 times in the setlists we have.

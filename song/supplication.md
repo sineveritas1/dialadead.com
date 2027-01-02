@@ -24,6 +24,8 @@ The Grateful Dead played Supplication on 117 nights that survive on tape, from M
 - 8:50[September 6, 1983](https://dialadead.com/show/1983-09-06) — Red Rocks Amphitheatre, Morrison, CO
 - 8:45[August 30, 1983](https://dialadead.com/show/1983-08-30) — Silva Hall, Hult Center, Eugene, OR
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## WHAT CAME NEXT
 
 The songs that most often followed Supplication in the same set, out of 99 times in the setlists we have.

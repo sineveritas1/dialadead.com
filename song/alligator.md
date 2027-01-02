@@ -18,11 +18,13 @@ The Grateful Dead played Alligator on 53 nights that survive on tape, from Janua
 
 ## LONGEST VERSIONS ON TAPE
 
-- 15:54[January 22, 1968](https://dialadead.com/show/1968-01-22) — Eagles Auditorium, Seattle, WA
-- 14:40[September 3, 1967](https://dialadead.com/show/1967-09-03) — Dance Hall, Rio Nido, CA
+- 15:43[January 22, 1968](https://dialadead.com/show/1968-01-22) — Eagles Auditorium, Seattle, WA
+- 14:33[September 3, 1967](https://dialadead.com/show/1967-09-03) — Dance Hall, Rio Nido, CA
 - 13:40[March 16, 1968](https://dialadead.com/show/1968-03-16) — Carousel Ballroom, San Francisco, CA
 - 13:19[February 15, 1969](https://dialadead.com/show/1969-02-15) — Electric Factory, Philadelphia, PA
 - 12:17[November 11, 1967](https://dialadead.com/show/1967-11-11) — Shrine Auditorium, Los Angeles, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -81,7 +83,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 23, 1969](https://dialadead.com/show/1969-04-23) — The Ark, Boston, MA
 - [May 11, 1969](https://dialadead.com/show/1969-05-11) — Aztec Bowl, San Diego State U., San Diego, CA
 - [May 24, 1969](https://dialadead.com/show/1969-05-24) — Seminole Indian Village, Hollywood, FL
-- [May 29, 1969](https://dialadead.com/show/1969-05-29) — Robertson Gym, U.C.S.B., Santa Barbara, CA
+- [May 29, 1969](https://dialadead.com/show/1969-05-29) — Robertson Gym, UC Santa Barbara, Santa Barbara, CA
 - [June 11, 1969](https://dialadead.com/show/1969-06-11) — California Hall, San Francisco, CA
 - [August 3, 1969](https://dialadead.com/show/1969-08-03) — Family Dog at the Great Highway, San Francisco, CA
 - [September 30, 1969](https://dialadead.com/show/1969-09-30) — Cafe au Go-Go, New York, NY

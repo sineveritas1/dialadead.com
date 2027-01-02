@@ -24,6 +24,8 @@ The Grateful Dead played Run Rudolph Run on 7 nights that survive on tape, from 
 - 3:28[December 9, 1971](https://dialadead.com/show/1971-12-09) — The Fabulous Fox Theatre, St. Louis, MO
 - 3:27[December 14, 1971](https://dialadead.com/show/1971-12-14) — Hill Auditorium, Ann Arbor, MI
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (7)
 
 ### 1971 · 7 nights

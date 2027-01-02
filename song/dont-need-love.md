@@ -24,6 +24,8 @@ The Grateful Dead played Don't Need Love on 16 nights that survive on tape, from
 - 6:46[November 20, 1985](https://dialadead.com/show/1985-11-20) — Henry J. Kaiser Convention Center, Oakland, CA
 - 6:41[July 3, 1984](https://dialadead.com/show/1984-07-03) — Starlight Theatre, Kansas City, MO
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## WHAT CAME NEXT
 
 The songs that most often followed Don't Need Love in the same set, out of 16 times in the setlists we have.

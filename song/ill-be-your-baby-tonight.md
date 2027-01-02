@@ -18,9 +18,11 @@ The Grateful Dead played I'll Be Your Baby Tonight on 4 nights that survive on t
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:09[July 10, 1987](https://dialadead.com/show/1987-07-10) — John F. Kennedy Stadium, Philadelphia, PA
 - 5:09[July 24, 1987](https://dialadead.com/show/1987-07-24) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
 - 5:05[July 4, 1987](https://dialadead.com/show/1987-07-04) — Sullivan Stadium, Foxboro, MA
+- 4:26[July 10, 1987](https://dialadead.com/show/1987-07-10) — John F. Kennedy Stadium, Philadelphia, PA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (4)
 

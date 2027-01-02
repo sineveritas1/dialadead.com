@@ -47,11 +47,13 @@ Story from [“Shakedown Street (song)” on Wikipedia](https://en.wikipedia.org
 
 ## LONGEST VERSIONS ON TAPE
 
-- 18:41[October 31, 1979](https://dialadead.com/show/1979-10-31) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - 18:18[October 25, 1979](https://dialadead.com/show/1979-10-25) — Veterans Memorial Coliseum, New Haven, CT
 - 17:47[December 5, 1979](https://dialadead.com/show/1979-12-05) — Uptown Theatre, Chicago, IL
 - 17:43[May 29, 1995](https://dialadead.com/show/1995-05-29) — Portland Meadows, Portland, OR
+- 17:18[October 31, 1979](https://dialadead.com/show/1979-10-31) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - 17:08[October 18, 1989](https://dialadead.com/show/1989-10-18) — The Spectrum, Philadelphia, PA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -127,7 +129,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 2, 1981](https://dialadead.com/show/1981-03-02) — Cleveland Music Hall, Cleveland, OH
 - [March 13, 1981](https://dialadead.com/show/1981-03-13) — Utica Memorial Auditorium, Utica, NY
 - [March 24, 1981](https://dialadead.com/show/1981-03-24) — Rainbow Theater, London, England
-- [March 28, 1981](https://dialadead.com/show/1981-03-28) — Gruga Halle, Essen, Germany
+- [March 28, 1981](https://dialadead.com/show/1981-03-28) — Grugahalle, Essen, Germany
 - [April 30, 1981](https://dialadead.com/show/1981-04-30) — Greensboro Coliseum, Greensboro, NC
 - [May 8, 1981](https://dialadead.com/show/1981-05-08) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [May 12, 1981](https://dialadead.com/show/1981-05-12) — New Haven Coliseum, New Haven, CT

@@ -18,11 +18,13 @@ The Grateful Dead played They Love Each Other on 226 nights that survive on tape
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:48[May 4, 1977](https://dialadead.com/show/1977-05-04) — The Palladium, New York, NY
 - 10:47[October 28, 1977](https://dialadead.com/show/1977-10-28) — Soldiers and Sailors Memorial Hall, Kansas City, KS
 - 10:41[April 3, 1982](https://dialadead.com/show/1982-04-03) — The Scope, Norfolk, VA
 - 10:38[October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
 - 10:31[September 3, 1985](https://dialadead.com/show/1985-09-03) — Starlight Theatre, Kansas City, MO
+- 10:27[April 29, 1977](https://dialadead.com/show/1977-04-29) — The Palladium, New York, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -56,7 +58,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 30, 1973](https://dialadead.com/show/1973-03-30) — Rochester Community War Memorial Auditorium, Rochester, NY
 - [March 31, 1973](https://dialadead.com/show/1973-03-31) — Buffalo Memorial Auditorium, Buffalo, NY
 - [May 13, 1973](https://dialadead.com/show/1973-05-13) — Des Moines State Fairgrounds, Des Moines, IA
-- [May 20, 1973](https://dialadead.com/show/1973-05-20) — Stadium, U.C Santa Barbara, Santa Barbara, CA
+- [May 20, 1973](https://dialadead.com/show/1973-05-20) — Harder Stadium, UC Santa Barbara, Santa Barbara, CA
 - [May 26, 1973](https://dialadead.com/show/1973-05-26) — Kezar Stadium, San Francisco, CA
 - [June 9, 1973](https://dialadead.com/show/1973-06-09) — Robert F. Kennedy Stadium, Washington, DC
 - [June 10, 1973](https://dialadead.com/show/1973-06-10) — Robert F. Kennedy Stadium, Washington, DC
@@ -272,7 +274,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [March 21, 1985](https://dialadead.com/show/1985-03-21) — Hampton Coliseum, Hampton, VA
 - [April 6, 1985](https://dialadead.com/show/1985-04-06) — The Spectrum, Philadelphia, PA
-- [June 24, 1985](https://dialadead.com/show/1985-06-24) — River Bend Music Center, Cincinnati, OH
+- [June 24, 1985](https://dialadead.com/show/1985-06-24) — Riverbend Music Center, Cincinnati, OH
 - [July 14, 1985](https://dialadead.com/show/1985-07-14) — Ventura County Fairgrounds, Ventura, CA
 - [September 3, 1985](https://dialadead.com/show/1985-09-03) — Starlight Theatre, Kansas City, MO
 - [November 5, 1985](https://dialadead.com/show/1985-11-05) — The Centrum, Worcester, MA

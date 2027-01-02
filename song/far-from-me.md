@@ -18,11 +18,13 @@ The Grateful Dead played Far from Me on 73 nights that survive on tape, from Mar
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:46[May 10, 1980](https://dialadead.com/show/1980-05-10) — Hartford Civic Center, Hartford, CT
 - 7:10[March 21, 1990](https://dialadead.com/show/1990-03-21) — Copps Coliseum, Hamilton, Ontario, Canada
 - 6:47[March 24, 1988](https://dialadead.com/show/1988-03-24) — The Omni, Atlanta, GA
 - 6:11[September 19, 1988](https://dialadead.com/show/1988-09-19) — Madison Square Garden, New York, NY
 - 6:08[July 6, 1987](https://dialadead.com/show/1987-07-06) — Pittsburgh Civic Arena, Pittsburgh, PA
+- 6:03[June 23, 1990](https://dialadead.com/show/1990-06-23) — Autzen Stadium, U. of Oregon, Eugene, OR
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

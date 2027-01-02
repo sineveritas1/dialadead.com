@@ -57,11 +57,13 @@ Story from [“Brokedown Palace (song)” on Wikipedia](https://en.wikipedia.org
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:23[March 22, 1972](https://dialadead.com/show/1972-03-22) — Academy of Music, New York, NY
 - 9:15[August 4, 1994](https://dialadead.com/show/1994-08-04) — Giants Stadium, East Rutherford, NJ
 - 8:48[August 16, 1987](https://dialadead.com/show/1987-08-16) — Town Park, Telluride, CO
 - 8:36[March 28, 1972](https://dialadead.com/show/1972-03-28) — Academy of Music, New York, NY
 - 8:11[September 22, 1988](https://dialadead.com/show/1988-09-22) — Madison Square Garden, New York, NY
+- 8:06[December 9, 1990](https://dialadead.com/show/1990-12-09) — Compton Terrace Amphitheatre, Tempe, AZ
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -103,7 +105,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 28, 1971](https://dialadead.com/show/1971-09-28) — Rehearsal
 - [October 19, 1971](https://dialadead.com/show/1971-10-19) — Northrop Auditorium, U. of Minn., Minneapolis, MN
 - [October 23, 1971](https://dialadead.com/show/1971-10-23) — Eastown Theater, Detroit, MI
-- [October 29, 1971](https://dialadead.com/show/1971-10-29) — Allan Theater, Cleveland, OH
+- [October 29, 1971](https://dialadead.com/show/1971-10-29) — Allen Theatre, Cleveland, OH
 - [November 7, 1971](https://dialadead.com/show/1971-11-07) — Harding Theater, San Francisco, CA
 - [November 15, 1971](https://dialadead.com/show/1971-11-15) — Austin Municipal Auditorium, Austin, TX
 - [December 2, 1971](https://dialadead.com/show/1971-12-02) — Boston Music Hall, Boston, MA

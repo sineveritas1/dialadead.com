@@ -23,6 +23,8 @@ The Grateful Dead played New Orleans on 5 nights that survive on tape, from Augu
 - 3:31[August 29, 1969](https://dialadead.com/show/1969-08-29) — Family Dog at the Great Highway, San Francisco, CA
 - 3:09[June 21, 1984](https://dialadead.com/show/1984-06-21) — Kingswood Music Theatre, Maple, Ontario, Canada
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (5)
 
 ### 1969 · 1 night

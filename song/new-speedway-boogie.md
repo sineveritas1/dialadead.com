@@ -42,6 +42,8 @@ Story from [“New Speedway Boogie” on Wikipedia](https://en.wikipedia.org/wik
 - 10:56[June 24, 1995](https://dialadead.com/show/1995-06-24) — Robert F. Kennedy Stadium, Washington, DC
 - 10:55[May 3, 1970](https://dialadead.com/show/1970-05-03) — Field House, Wesleyan University, Middletown, CT
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 * Probably includes the jam that followed: the tape keeps both on one track.
 
 ## WHAT CAME NEXT
@@ -75,7 +77,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 16, 1970](https://dialadead.com/show/1970-05-16) — Temple University, Philadelphia, PA
 - [June 5, 1970](https://dialadead.com/show/1970-06-05) — Fillmore West, San Francisco, CA
 - [June 7, 1970](https://dialadead.com/show/1970-06-07) — Fillmore West, San Francisco, CA
-- [June 13, 1970](https://dialadead.com/show/1970-06-13) — Red Vest, Oahu, HI
+- [June 13, 1970](https://dialadead.com/show/1970-06-13) — Honolulu Civic Auditorium, Honolulu, HI
 - [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York, NY
 - [July 14, 1970](https://dialadead.com/show/1970-07-14) — Euphoria Ballroom, San Rafael, CA
 - [August 18, 1970](https://dialadead.com/show/1970-08-18) — Fillmore West, San Francisco, CA

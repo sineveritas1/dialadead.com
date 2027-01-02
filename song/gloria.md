@@ -24,6 +24,8 @@ The Grateful Dead played Gloria on 15 nights that survive on tape, from April 16
 - 7:50[January 26, 1993](https://dialadead.com/show/1993-01-26) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - 7:37[October 16, 1981](https://dialadead.com/show/1981-10-16) — Club Melk Weg, Amsterdam, Netherlands
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (15)
 
 ### 1979 · 1 night

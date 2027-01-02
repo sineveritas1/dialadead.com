@@ -21,6 +21,8 @@ The Grateful Dead played Sick and Tired on 2 nights that survive on tape, from M
 - 3:36[May 19, 1966](https://dialadead.com/show/1966-05-19) — Avalon Ballroom, San Francisco, CA
 - 3:35[November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (2)
 
 ### 1966 · 2 nights

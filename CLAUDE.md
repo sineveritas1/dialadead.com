@@ -51,7 +51,7 @@ repo root.
 | `auth.md` | Hand-written: tells agents there is no login, key or sign-up. Keep it true. |
 | `openapi.json`, `.well-known/api-catalog` | Lists of the open APIs, for agents and catalogs. |
 | `privacy.html`, `terms.html` | Required by app directories. Linked from `/agents`, not the homepage. Keep them true if storage changes. |
-| `longest.json`, `build_lengths.py` | **Generated** top 10 longest versions per song. Lengths that stand out are checked against other tapes of the night (two songs on one track is common); `REAL` lists true ones that check would drop. ~30 min, polite pacing; `--offline` rewrites from `.tracks_cache.json`. Run `build_data.py` after. |
+| `longest.json`, `build_lengths.py` | **Generated** top 10 longest versions per song. Lengths that stand out are checked against other tapes of the night (two songs on one track is common); `REAL` lists true ones that check would drop. Lengths are minutes of **music**: `music()` reads Archive.org's waveform picture of each track near the top of a list and leaves out the quiet tuning before and after (`.wave_cache.json`; keep it, a full refetch is about 4,500 pictures and two hours). ~30 min, polite pacing; `--offline` rewrites from `.tracks_cache.json`. Run `build_data.py` after. |
 | `fonts/` | Outfit and Unbounded, served by us (SIL Open Font License: keep the `OFL-*.txt` files). Cached for a year, so a new version needs a new file name. The homepage uses the smaller `outfit-600`; every other page gets `FONTS` from `build_pages.py`. |
 | `build_icons.py` | **Regenerates** the small `DadIcons` font embedded in `index.html`, which draws every symbol (▶ ★ ♥ ⤴ …). Not part of the served site. |
 | `functions/`     | Cloudflare Pages Functions: `/mcp`, `/a2a`, `/api/play`, `/api/charts`, `/api/history`, `/api/connections`, `/api/shows`, `/api/setlist`, `/api/song`, `/api/feel`, `/api/match`, `/api/data` (the MCP lookups over HTTP, `_rest.js`), `/api/embed`, `/api/oembed`, `/api/usage`, `/api/tip`, `/.well-known/x402`, `/feed.xml`, `/feed.json`. See "AI agents and the play counter". |
@@ -261,6 +261,7 @@ changed dates against the current file.
 The cause of the second: a partial soundboard still outscored a complete audience tape. Where nothing fuller exists, the partial tape stays, marked `partial`.
 **The second pass (the owner's eight choices):** 27 fuller tapes, even where an audience tape replaced a soundboard; encores play last; one name per room, with `fold()` in `index.html` and `functions/mcp.js` making "Theatre" find "Theater" (change both); and a third value of 1 in `longest.json` where the length probably includes the jam after the song (pages and tools say so).
 A venue page whose name changes needs a line in `_redirects`.
+**Rooms** were checked against gdshowsdb and JerryBase, which reads newspaper ads; `PLACE` lists what was wrong and what was checked and left alone. Its third part is the tape's old label, kept for search.
 
 ## AI agents and the play counter — `functions/`
 

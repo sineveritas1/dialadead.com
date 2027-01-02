@@ -4,9 +4,9 @@
 
 San Francisco, CA
 
-**52** nights on tape
+**50** nights on tape
 
-**[1966](https://dialadead.com/show/1966-10-07)** first on tape
+**[1967](https://dialadead.com/show/1967-03-18)** first on tape
 
 **[1978](https://dialadead.com/show/1978-12-31)** last on tape
 
@@ -45,12 +45,7 @@ Grateful Dead – [Steal Your Face](https://dialadead.com/connections/steal-your
 - [Big River](https://dialadead.com/song/big-river) 19
 - [Truckin'](https://dialadead.com/song/truckin) 18
 
-## EVERY NIGHT (52)
-
-### 1966 · 2 nights
-
-- [October 7, 1966](https://dialadead.com/show/1966-10-07)
-- [October 31, 1966](https://dialadead.com/show/1966-10-31)
+## EVERY NIGHT (50)
 
 ### 1967 · 3 nights
 
@@ -134,7 +129,6 @@ Grateful Dead – [Steal Your Face](https://dialadead.com/connections/steal-your
 
 ## READ MORE ELSEWHERE
 
-- [October 31, 1966: California Hall, SF](https://deadsources.blogspot.com/2013/03/october-31-1966-california-hall-sf.html) — Grateful Dead Sources
 - [April 15, 1970 Winterland, San Francisco Jefferson Airplane/Grateful Dead/Quicksilver Messenger Service--guest performers](https://lostlivedead.blogspot.com/2010/05/april-15-1970-winterland-san-francisco_13.html) — Lost Live Dead
 - [April 15, 1970 Winterland, San Francisco Jefferson Airplane/Grateful Dead/Quicksilver Messenger Service](https://lostlivedead.blogspot.com/2010/05/april-15-1970-winterland-san-francisco.html) — Lost Live Dead
 - [drive-by: GD 4/15/70 jam: hottest six minutes of the decade?](https://jgmf.blogspot.com/2022/12/drive-by-gd-41570-jam-hottest-six.html) — Jerry Garcia's Middle Finger
@@ -142,6 +136,7 @@ Grateful Dead – [Steal Your Face](https://dialadead.com/connections/steal-your
 - [October 4, 1970: Winterland Ballroom](https://deadsources.blogspot.com/2018/03/october-4-1970-winterland-ballroom.html) — Grateful Dead Sources
 - [October 4-5, 1970: Winterland, SF](https://deadsources.blogspot.com/2013/06/october-4-5-1970-winterland-sf.html) — Grateful Dead Sources
 - [December 23, 1970: Winterland: Grateful Dead/Hot Tuna ("Acoustic Dead" Benefit)](https://lostlivedead.blogspot.com/2012/03/december-23-1970-winterland-grateful.html) — Lost Live Dead
+- [December 31, 1970: Winterland](https://deadsources.blogspot.com/2019/06/december-31-1970-winterland.html) — Grateful Dead Sources
 
 ## CONNECTED
 

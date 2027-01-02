@@ -22,6 +22,8 @@ The Grateful Dead played Operator on 4 nights that survive on tape, from August 
 - 4:28[November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theatre, Port Chester, NY
 - 2:56[August 18, 1970](https://dialadead.com/show/1970-08-18) — Fillmore West, San Francisco, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (4)
 
 ### 1970 · 4 nights

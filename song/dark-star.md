@@ -92,11 +92,13 @@ Story from [“Dark Star (song)” on Wikipedia](https://en.wikipedia.org/wiki/D
 
 ## LONGEST VERSIONS ON TAPE
 
-- 47:11[May 11, 1972](https://dialadead.com/show/1972-05-11) — Rotterdam Civic Hall, Rotterdam, Netherlands
-- 43:27[December 6, 1973](https://dialadead.com/show/1973-12-06) — Cleveland Public Hall, Cleveland, OH
+- 47:11[May 11, 1972](https://dialadead.com/show/1972-05-11) — De Doelen, Rotterdam, Netherlands
+- 41:23[December 6, 1973](https://dialadead.com/show/1973-12-06) — Cleveland Public Hall, Cleveland, OH
 - 37:21*[September 21, 1972](https://dialadead.com/show/1972-09-21) — The Spectrum, Philadelphia, PA
 - 35:46*[November 11, 1973](https://dialadead.com/show/1973-11-11) — Winterland Arena, San Francisco, CA
 - 34:30[May 25, 1972](https://dialadead.com/show/1972-05-25) — The Strand Lyceum, London, England
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 * Probably includes the jam that followed: the tape keeps both on one track.
 
@@ -145,7 +147,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1969 · 65 nights
 
-- [January 17, 1969](https://dialadead.com/show/1969-01-17) — Civic Auditorium, Santa Barbara, CA
+- [January 17, 1969](https://dialadead.com/show/1969-01-17) — Robertson Gym, UC Santa Barbara, Santa Barbara, CA
 - [January 24, 1969](https://dialadead.com/show/1969-01-24) — Avalon Ballroom, San Francisco, CA
 - [January 25, 1969](https://dialadead.com/show/1969-01-25) — Avalon Ballroom, San Francisco, CA
 - [January 26, 1969](https://dialadead.com/show/1969-01-26) — Avalon Ballroom, San Francisco, CA
@@ -191,7 +193,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 21, 1969](https://dialadead.com/show/1969-06-21) — Fillmore East, New York, NY
 - [June 22, 1969](https://dialadead.com/show/1969-06-22) — Central Park, New York, NY
 - [June 27, 1969](https://dialadead.com/show/1969-06-27) — Veterans Auditorium, Santa Rosa, CA
-- [July 5, 1969](https://dialadead.com/show/1969-07-05) — Electric Theater, Chicago, IL
+- [July 5, 1969](https://dialadead.com/show/1969-07-05) — Kinetic Playground, Chicago, IL
 - [July 7, 1969](https://dialadead.com/show/1969-07-07) — Piedmont Park, Atlanta, GA
 - [July 12, 1969](https://dialadead.com/show/1969-07-12) — NY State Pavilion, Flushing Meadows Park, Queens, NY
 - [August 3, 1969](https://dialadead.com/show/1969-08-03) — Family Dog at the Great Highway, San Francisco, CA
@@ -260,7 +262,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 29, 1972](https://dialadead.com/show/1972-04-29) — Musikhalle, Hamburg, Germany
 - [May 4, 1972](https://dialadead.com/show/1972-05-04) — L'Olympia, Paris, France
 - [May 7, 1972](https://dialadead.com/show/1972-05-07) — Bickershaw Festival, Wigan, England
-- [May 11, 1972](https://dialadead.com/show/1972-05-11) — Rotterdam Civic Hall, Rotterdam, Netherlands
+- [May 11, 1972](https://dialadead.com/show/1972-05-11) — De Doelen, Rotterdam, Netherlands
 - [May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, Germany
 - [May 23, 1972](https://dialadead.com/show/1972-05-23) — The Strand Lyceum, London, England
 - [May 25, 1972](https://dialadead.com/show/1972-05-25) — The Strand Lyceum, London, England

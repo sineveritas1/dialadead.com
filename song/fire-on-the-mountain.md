@@ -48,11 +48,13 @@ Story from [“Fire on the Mountain (Grateful Dead song)” on Wikipedia](https:
 
 ## LONGEST VERSIONS ON TAPE
 
-- 22:59[June 19, 1994](https://dialadead.com/show/1994-06-19) — Autzen Stadium, U. of Oregon, Eugene, OR
+- 22:42[June 19, 1994](https://dialadead.com/show/1994-06-19) — Autzen Stadium, U. of Oregon, Eugene, OR
 - 21:21[October 14, 1994](https://dialadead.com/show/1994-10-14) — Madison Square Garden, New York, NY
 - 20:50[November 1, 1979](https://dialadead.com/show/1979-11-01) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - 20:32[September 1, 1979](https://dialadead.com/show/1979-09-01) — Holleder Memorial Stadium, Rochester, NY
 - 20:18[March 30, 1994](https://dialadead.com/show/1994-03-30) — The Omni, Atlanta, GA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -267,7 +269,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 22, 1987](https://dialadead.com/show/1987-03-22) — Hampton Coliseum, Hampton, VA
 - [April 2, 1987](https://dialadead.com/show/1987-04-02) — The Centrum, Worcester, MA
 - [April 9, 1987](https://dialadead.com/show/1987-04-09) — UIC Pavilion, University of Illinois, Chicago, IL
-- [May 10, 1987](https://dialadead.com/show/1987-05-10) — Laguna Seca Recreation Area, Monterey, CA
+- [May 10, 1987](https://dialadead.com/show/1987-05-10) — Laguna Seca Raceway, Monterey, CA
 - [June 14, 1987](https://dialadead.com/show/1987-06-14) — Ventura County Fairgrounds, Ventura, CA
 - [June 30, 1987](https://dialadead.com/show/1987-06-30) — Kingswood Music Theatre, Maple, Ontario, Canada
 - [July 8, 1987](https://dialadead.com/show/1987-07-08) — Roanoke Civic Center, Roanoke, VA

@@ -18,11 +18,13 @@ The Grateful Dead played Knockin' on Heaven's Door on 72 nights that survive on 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 11:04[July 26, 1987](https://dialadead.com/show/1987-07-26) — Anaheim Stadium, Anaheim, CA
 - 10:17[November 7, 1987](https://dialadead.com/show/1987-11-07) — Henry J. Kaiser Convention Center, Oakland, CA
 - 10:10[December 9, 1989](https://dialadead.com/show/1989-12-09) — Great Western LA Forum, Inglewood, CA
 - 9:56[September 6, 1991](https://dialadead.com/show/1991-09-06) — Richfield Coliseum, Richfield, OH
 - 9:29[August 28, 1988](https://dialadead.com/show/1988-08-28) — Autzen Stadium, U. of Oregon, Eugene, OR
+- 9:22[March 31, 1988](https://dialadead.com/show/1988-03-31) — Meadowlands Arena, East Rutherford, NJ
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (72)
 
@@ -57,7 +59,7 @@ The Grateful Dead played Knockin' on Heaven's Door on 72 nights that survive on 
 - [June 25, 1988](https://dialadead.com/show/1988-06-25) — Buckeye Lake Music Center, Hebron, OH
 - [June 28, 1988](https://dialadead.com/show/1988-06-28) — Saratoga Performing Arts Center, Saratoga Springs, NY
 - [July 16, 1988](https://dialadead.com/show/1988-07-16) — Greek Theatre, University of California, Berkeley, CA
-- [July 30, 1988](https://dialadead.com/show/1988-07-30) — Laguna Seca Recreation Area, Monterey, CA
+- [July 30, 1988](https://dialadead.com/show/1988-07-30) — Laguna Seca Raceway, Monterey, CA
 - [August 28, 1988](https://dialadead.com/show/1988-08-28) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [September 12, 1988](https://dialadead.com/show/1988-09-12) — The Spectrum, Philadelphia, PA
 - [September 24, 1988](https://dialadead.com/show/1988-09-24) — Madison Square Garden, New York, NY
@@ -87,7 +89,7 @@ The Grateful Dead played Knockin' on Heaven's Door on 72 nights that survive on 
 - [September 7, 1990](https://dialadead.com/show/1990-09-07) — Richfield Coliseum, Richfield, OH
 - [September 11, 1990](https://dialadead.com/show/1990-09-11) — The Spectrum, Philadelphia, PA
 - [September 18, 1990](https://dialadead.com/show/1990-09-18) — Madison Square Garden, New York, NY
-- [October 17, 1990](https://dialadead.com/show/1990-10-17) — Gruga Halle, Essen, Germany
+- [October 17, 1990](https://dialadead.com/show/1990-10-17) — Grugahalle, Essen, Germany
 - [October 28, 1990](https://dialadead.com/show/1990-10-28) — The Zenith, Paris, France
 - [December 14, 1990](https://dialadead.com/show/1990-12-14) — McNichols Sports Arena, Denver, CO
 

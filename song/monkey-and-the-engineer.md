@@ -24,6 +24,8 @@ The Grateful Dead played Monkey and the Engineer on 41 nights that survive on ta
 - 3:41[May 22, 1981](https://dialadead.com/show/1981-05-22) — Warfield Theatre, San Francisco, CA
 - 3:40[December 31, 1980](https://dialadead.com/show/1980-12-31) — Oakland Auditorium Arena, Oakland, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## WHAT CAME NEXT
 
 The songs that most often followed Monkey and the Engineer in the same set, out of 37 times in the setlists we have.

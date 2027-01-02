@@ -18,11 +18,13 @@ The Grateful Dead played Days Between on 41 nights that survive on tape, from Fe
 
 ## LONGEST VERSIONS ON TAPE
 
-- 14:20[July 27, 1994](https://dialadead.com/show/1994-07-27) — Riverport Amphitheatre, Maryland Heights, MO
 - 14:17[April 8, 1994](https://dialadead.com/show/1994-04-08) — Miami Arena, Miami, FL
 - 14:15[December 1, 1994](https://dialadead.com/show/1994-12-01) — McNichols Sports Arena, Denver, CO
 - 14:10[June 18, 1994](https://dialadead.com/show/1994-06-18) — Autzen Stadium, U. of Oregon, Eugene, OR
 - 13:59[June 24, 1995](https://dialadead.com/show/1995-06-24) — Robert F. Kennedy Stadium, Washington, DC
+- 13:35[July 27, 1994](https://dialadead.com/show/1994-07-27) — Riverport Amphitheatre, Maryland Heights, MO
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -62,7 +64,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1994 · 15 nights
 
 - [March 28, 1994](https://dialadead.com/show/1994-03-28) — Nassau Veterans Memorial Coliseum, Uniondale, NY
-- [April 4, 1994](https://dialadead.com/show/1994-04-04) — Sports Arena, Orlando, FL
+- [April 4, 1994](https://dialadead.com/show/1994-04-04) — Orlando Arena, Orlando, FL
 - [April 8, 1994](https://dialadead.com/show/1994-04-08) — Miami Arena, Miami, FL
 - [June 18, 1994](https://dialadead.com/show/1994-06-18) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [July 3, 1994](https://dialadead.com/show/1994-07-03) — Shoreline Amphitheatre, Mountain View, CA

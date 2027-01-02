@@ -45,11 +45,13 @@ Story from [“Dancing in the Street” on Wikipedia](https://en.wikipedia.org/w
 
 ## LONGEST VERSIONS ON TAPE
 
-- 25:15*[January 12, 1979](https://dialadead.com/show/1979-01-12) — The Spectrum, Philadelphia, PA
 - 23:45[January 7, 1978](https://dialadead.com/show/1978-01-07) — Golden Hall, San Diego Community Concourse, San Diego, CA
+- 23:38*[January 12, 1979](https://dialadead.com/show/1979-01-12) — The Spectrum, Philadelphia, PA
 - 19:55[October 20, 1978](https://dialadead.com/show/1978-10-20) — Winterland Arena, San Francisco, CA
 - 19:04[May 15, 1977](https://dialadead.com/show/1977-05-15) — St. Louis Arena, St. Louis, MO
 - 19:00[May 4, 1977](https://dialadead.com/show/1977-05-04) — The Palladium, New York, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 * Probably includes the jam that followed: the tape keeps both on one track.
 

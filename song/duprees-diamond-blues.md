@@ -52,11 +52,13 @@ Story from [“Dupree's Diamond Blues” on Wikipedia](https://en.wikipedia.org/
 
 ## LONGEST VERSIONS ON TAPE
 
-- 8:40[July 8, 1987](https://dialadead.com/show/1987-07-08) — Roanoke Civic Center, Roanoke, VA
 - 8:37[August 31, 1985](https://dialadead.com/show/1985-08-31) — Manor Downs, Austin, TX
 - 8:16[November 7, 1987](https://dialadead.com/show/1987-11-07) — Henry J. Kaiser Convention Center, Oakland, CA
 - 7:54[April 6, 1985](https://dialadead.com/show/1985-04-06) — The Spectrum, Philadelphia, PA
 - 7:50[December 28, 1984](https://dialadead.com/show/1984-12-28) — San Francisco Civic Auditorium, San Francisco, CA
+- 7:49[June 15, 1985](https://dialadead.com/show/1985-06-15) — Greek Theatre, University of California, Berkeley, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -83,7 +85,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 5, 1969](https://dialadead.com/show/1969-04-05) — Avalon Ballroom, San Francisco, CA
 - [April 20, 1969](https://dialadead.com/show/1969-04-20) — Clark University, Worcester, MA
 - [April 22, 1969](https://dialadead.com/show/1969-04-22) — The Ark, Boston, MA
-- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
+- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Kinetic Playground, Chicago, IL
 - [June 1, 1969](https://dialadead.com/show/1969-06-01) — Avalon Ballroom, San Francisco, CA
 - [June 7, 1969](https://dialadead.com/show/1969-06-07) — Fillmore West, San Francisco, CA
 - [June 20, 1969](https://dialadead.com/show/1969-06-20) — Pacific Recording Studios, San Mateo, CA

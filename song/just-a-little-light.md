@@ -24,6 +24,8 @@ The Grateful Dead played Just a Little Light on 21 nights that survive on tape, 
 - 7:10[December 6, 1989](https://dialadead.com/show/1989-12-06) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - 7:05[June 15, 1990](https://dialadead.com/show/1990-06-15) — Shoreline Amphitheatre, Mountain View, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## WHAT CAME NEXT
 
 The songs that most often followed Just a Little Light in the same set, out of 21 times in the setlists we have.

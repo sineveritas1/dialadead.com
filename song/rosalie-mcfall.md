@@ -18,11 +18,13 @@ The Grateful Dead played Rosalie McFall on 19 nights that survive on tape, from 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:36[July 30, 1970](https://dialadead.com/show/1970-07-30) — The Matrix, San Francisco, CA
 - 5:30[October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
 - 4:42[October 11, 1980](https://dialadead.com/show/1980-10-11) — Warfield Theatre, San Francisco, CA
 - 4:15[October 7, 1980](https://dialadead.com/show/1980-10-07) — Warfield Theatre, San Francisco, CA
 - 4:02[November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theatre, Port Chester, NY
+- 3:48[July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (19)
 
@@ -30,7 +32,7 @@ The Grateful Dead played Rosalie McFall on 19 nights that survive on tape, from 
 
 - [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York, NY
 - [July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York, NY
-- [July 30, 1970](https://dialadead.com/show/1970-07-30) — The Matrix, San Francisco, CA
+- [July 30, 1970](https://dialadead.com/show/1970-07-30) — Lion's Share, San Anselmo, CA
 - [August 5, 1970](https://dialadead.com/show/1970-08-05) — Golden Hall, San Diego Community Concourse, San Diego, CA
 - [August 18, 1970](https://dialadead.com/show/1970-08-18) — Fillmore West, San Francisco, CA
 - [August 19, 1970](https://dialadead.com/show/1970-08-19) — Fillmore West, San Francisco, CA

@@ -22,6 +22,8 @@ The Grateful Dead played Blue Suede Shoes on 3 nights that survive on tape, from
 - 2:20[December 12, 1973](https://dialadead.com/show/1973-12-12) — The Omni, Atlanta, GA
 - 2:20[November 4, 1977](https://dialadead.com/show/1977-11-04) — Cotterrell Gym, Colgate U, Hamilton, NY
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (3)
 
 ### 1973 · 2 nights

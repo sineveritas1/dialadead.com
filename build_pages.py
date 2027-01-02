@@ -257,6 +257,7 @@ def song_page(n, ds, shows, longest, prev, nxt, story=('', ''), after=''):
     if len(top5) > 1:
         body.append('<h2>LONGEST VERSIONS ON TAPE</h2><ul class="shows">' + ''.join(
             f'<li><span class="t">{s // 60}:{s % 60:02d}{"*" if jam else ""}</span>{link(d)}{v(d)}</li>' for d, s, *jam in top5) + '</ul>'
+            + '<p>Quiet tuning before and after the song is left out, so the track itself can run longer.</p>'
             + ('<p>* Probably includes the jam that followed: the tape keeps both on one track.</p>' if any(len(x) > 2 for x in top5) else ''))
     body.append(after)
     body.append(f'<h2>EVERY NIGHT ({len(ds)})</h2>' + ''.join(

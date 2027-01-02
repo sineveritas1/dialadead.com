@@ -21,6 +21,8 @@ The Grateful Dead played Got My Mojo Workin on 2 nights that survive on tape, fr
 - 10:31[October 21, 1978](https://dialadead.com/show/1978-10-21) — Winterland Arena, San Francisco, CA
 - 4:39[April 22, 1977](https://dialadead.com/show/1977-04-22) — The Spectrum, Philadelphia, PA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (2)
 
 ### 1977 · 1 night

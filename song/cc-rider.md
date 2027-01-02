@@ -30,11 +30,13 @@ Story from [“See See Rider” on Wikipedia](https://en.wikipedia.org/wiki/See_
 
 ## LONGEST VERSIONS ON TAPE
 
-- 11:59[September 5, 1985](https://dialadead.com/show/1985-09-05) — Red Rocks Amphitheatre, Morrison, CO
 - 10:22[December 7, 1981](https://dialadead.com/show/1981-12-07) — Des Moines Civic Center, Des Moines, IA
 - 10:16[April 30, 1981](https://dialadead.com/show/1981-04-30) — Greensboro Coliseum, Greensboro, NC
 - 10:12[April 3, 1982](https://dialadead.com/show/1982-04-03) — The Scope, Norfolk, VA
 - 10:07[June 13, 1984](https://dialadead.com/show/1984-06-13) — Red Rocks Amphitheatre, Morrison, CO
+- 10:06[April 6, 1982](https://dialadead.com/show/1982-04-06) — The Spectrum, Philadelphia, PA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

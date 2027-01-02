@@ -18,10 +18,13 @@ The Grateful Dead played Green, Green Grass of Home on 5 nights that survive on 
 
 ## LONGEST VERSIONS ON TAPE
 
+- 5:40[June 27, 1969](https://dialadead.com/show/1969-06-27) — Veterans Auditorium, Santa Rosa, CA
 - 5:12[July 3, 1969](https://dialadead.com/show/1969-07-03) — Reed's Ranch, Colorado Springs, CO
 - 4:25[June 6, 1969](https://dialadead.com/show/1969-06-06) — Fillmore West, San Francisco, CA
 - 4:13[February 7, 1970](https://dialadead.com/show/1970-02-07) — Fillmore West, San Francisco, CA
 - 3:44[July 12, 1969](https://dialadead.com/show/1969-07-12) — NY State Pavilion, Flushing Meadows Park, Queens, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (5)
 

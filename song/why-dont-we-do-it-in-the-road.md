@@ -24,6 +24,8 @@ The Grateful Dead played Why Don't We Do It in the Road on 7 nights that survive
 - 3:55[July 6, 1984](https://dialadead.com/show/1984-07-06) — Alpine Valley Music Theatre, East Troy, WI
 - 3:54[April 7, 1985](https://dialadead.com/show/1985-04-07) — The Spectrum, Philadelphia, PA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (7)
 
 ### 1984 · 4 nights

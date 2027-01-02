@@ -18,11 +18,13 @@ The Grateful Dead played Keep Your Day Job on 54 nights that survive on tape, fr
 
 ## LONGEST VERSIONS ON TAPE
 
+- 7:19[October 28, 1985](https://dialadead.com/show/1985-10-28) — Fox Theatre, Atlanta, GA
 - 6:19[October 8, 1983](https://dialadead.com/show/1983-10-08) — Richmond Coliseum, Richmond, VA
 - 5:53[October 14, 1983](https://dialadead.com/show/1983-10-14) — Hartford Civic Center, Hartford, CT
 - 5:50[August 28, 1982](https://dialadead.com/show/1982-08-28) — Oregon County Fair, Veneta, OR
 - 5:25[August 29, 1982](https://dialadead.com/show/1982-08-29) — Seattle Center Coliseum, Seattle, WA
-- 5:21[December 31, 1982](https://dialadead.com/show/1982-12-31) — Oakland Auditorium Arena, Oakland, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (54)
 

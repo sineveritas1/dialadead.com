@@ -16,6 +16,13 @@ The Grateful Dead played Turn On Your Love Light Jam on 2 nights that survive on
 
 1968: 2
 
+## LONGEST VERSIONS ON TAPE
+
+- 12:03[October 10, 1968](https://dialadead.com/show/1968-10-10) — The Matrix, San Francisco, CA
+- 9:23[October 30, 1968](https://dialadead.com/show/1968-10-30) — The Matrix, San Francisco, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (2)
 
 ### 1968 · 2 nights

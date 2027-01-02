@@ -18,11 +18,13 @@ The Grateful Dead played The Rub on 10 nights that survive on tape, from May 15,
 
 ## LONGEST VERSIONS ON TAPE
 
-- 6:14[May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
 - 6:11[April 28, 1971](https://dialadead.com/show/1971-04-28) — Fillmore East, New York, NY
 - 5:32[April 25, 1971](https://dialadead.com/show/1971-04-25) — Fillmore East, New York, NY
 - 5:05[April 5, 1971](https://dialadead.com/show/1971-04-05) — Manhattan Center, New York, NY
 - 5:03[March 18, 1971](https://dialadead.com/show/1971-03-18) — The Fabulous Fox Theatre, St. Louis, MO
+- 4:17[July 2, 1971](https://dialadead.com/show/1971-07-02) — Fillmore West, San Francisco, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (10)
 

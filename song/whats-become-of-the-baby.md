@@ -20,7 +20,7 @@ The Grateful Dead played What's Become of the Baby on 2 nights that survive on t
 
 ### 1969 · 2 nights
 
-- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
+- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Kinetic Playground, Chicago, IL
 - [June 20, 1969](https://dialadead.com/show/1969-06-20) — Pacific Recording Studios, San Mateo, CA
 
 ## READ MORE ELSEWHERE

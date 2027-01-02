@@ -54,6 +54,8 @@ Story from [“Willie and the Hand Jive” on Wikipedia](https://en.wikipedia.or
 - 6:20[April 12, 1986](https://dialadead.com/show/1986-04-12) — Irvine Meadows Amphitheatre, Irvine, CA
 - 6:08[April 4, 1987](https://dialadead.com/show/1987-04-04) — The Centrum, Worcester, MA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (7)
 
 ### 1972 · 1 night

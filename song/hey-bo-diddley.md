@@ -35,6 +35,8 @@ Story from [“Hey! Bo Diddley” on Wikipedia](https://en.wikipedia.org/wiki/He
 - 4:14[May 23, 1972](https://dialadead.com/show/1972-05-23) — The Strand Lyceum, London, England
 - 3:47[August 22, 1972](https://dialadead.com/show/1972-08-22) — Berkeley Community Theatre, Berkeley, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (5)
 
 ### 1972 · 4 nights

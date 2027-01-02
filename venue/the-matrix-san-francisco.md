@@ -4,7 +4,7 @@
 
 San Francisco, CA
 
-**8** nights on tape
+**7** nights on tape
 
 **[1966](https://dialadead.com/show/1966-11-29)** first on tape
 
@@ -21,7 +21,7 @@ San Francisco, CA
 - [Viola Lee Blues](https://dialadead.com/song/viola-lee-blues) 2
 - [It's a Sin](https://dialadead.com/song/its-a-sin) 2
 
-## EVERY NIGHT (8)
+## EVERY NIGHT (7)
 
 - [November 29, 1966](https://dialadead.com/show/1966-11-29)
 - [December 1, 1966](https://dialadead.com/show/1966-12-01)
@@ -29,7 +29,6 @@ San Francisco, CA
 - [October 10, 1968](https://dialadead.com/show/1968-10-10)
 - [October 30, 1968](https://dialadead.com/show/1968-10-30)
 - [December 16, 1968](https://dialadead.com/show/1968-12-16)
-- [July 30, 1970](https://dialadead.com/show/1970-07-30)
 - [December 17, 1970](https://dialadead.com/show/1970-12-17)
 
 ## READ MORE ELSEWHERE

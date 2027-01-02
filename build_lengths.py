@@ -10,6 +10,10 @@ pace as build_songs.py (4 workers, 0.25s apart, ~10 min). Don't speed it up.
 Tapes sometimes put two songs on one track ("Comes a Time", 36 minutes). So a length that
 stands out is compared with other recordings of the same night, and dropped if they disagree.
 
+A tape often keeps rolling after a song: on April 29, 1977 a quarter of the "Franklin's Tower" track is tuning. So the longest tracks are
+measured on Archive.org's own waveform pictures (one small request each, kept in .wave_cache.json) and the quiet minutes before and after the
+music don't count: music() below. Loud crowd noise does still count, and so does everything quiet in the middle.
+
 Output: {"Dark Star": [["1972-08-27", 1889], ...]}, up to 10 per song, longest first. A third value, 1, means the track probably holds the jam
 that followed the song as well (the owner's choice, January 2027: keep these and say so).
 """
@@ -19,7 +23,7 @@ from concurrent.futures import ThreadPoolExecutor
 import build_songs as B
 from show_fixes import concert
 
-CACHE, OTHERS, OUT, KEEP, MAX = '.tracks_cache.json', '.tracks_cache.json.others', 'longest.json', 10, 60 * 60
+CACHE, OTHERS, WAVES, OUT, KEEP, MAX = '.tracks_cache.json', '.tracks_cache.json.others', '.wave_cache.json', 'longest.json', 10, 60 * 60
 B.UA = 'song-length-index/1.0 (4 workers, rate-limited)'
 
 def secs(v):
@@ -58,14 +62,77 @@ def fetch(shows, cache=CACHE):
     save(); print(f'fetched {n[0]}, failed {len(bad)}', flush=True)
     return c
 
+def music(h, s):
+    """(start, end) of the music in seconds. h is the height of the waveform picture in each of its columns, s the track's length. Checked by eye on 200 tracks, January 2027."""
+    n = len(h); k = max(4, round(n * 8 / s)); ps = [0]                        # 8-second windows
+    for x in h: ps.append(ps[-1] + x)
+    roll = [ps[i + k] - ps[i] for i in range(n - k + 1)]; lim = .3 * sorted(roll)[int(len(roll) * .7)]
+    on = [i for i, x in enumerate(roll) if x > lim]; runs = []; a = p = on[0]
+    for i in on[1:] + [n * 2]:
+        if i > p + 1: runs.append((a, p)); a = i
+        p = i
+    big = [r for r in runs if r[1] - r[0] >= n * 20 / s] or [max(runs, key=lambda r: r[1] - r[0])]      # a shout or a loud string being tuned is no song
+    short, far = lambda r: (r[1] - r[0] + k) * s / n < 45, lambda a, b: (b[0] - a[1]) * s / n > 90      # nor is a burst of noise minutes away from it
+    while len(big) > 1 and short(big[-1]) and far(big[-2], big[-1]): big.pop()
+    while len(big) > 1 and short(big[0]) and far(big[0], big[1]): big.pop(0)
+    return big[0][0] / n * s, min(n, big[-1][1] + k) / n * s
+
+def measured(c, waves):
+    """date -> {track length: seconds of it that are music}, for every track we have a picture of"""
+    out = defaultdict(dict); day = {v[0]: d for d, v in c.items()}; secs_ = {v[0]: {f[0]: f[4] for f in v[2]} for v in c.values()}
+    for key, h in waves.items():
+        i, f = key.split('/', 1); s = secs_.get(i, {}).get(f)
+        if h and s: a, b = music(bytes.fromhex(h), s); out[day[i]][s] = round(b - a)
+    return out
+
+def look(c, todo, waves):
+    """Fetch the waveform pictures of todo, [(id, file), ...], at the usual pace. Archive.org answers 503 for a picture it doesn't have, so there is one retry and no more."""
+    import build_shape as H, time, urllib.parse, urllib.request
+    lock, n, bad = threading.Lock(), [0], []
+    def save():
+        with open(WAVES + '.tmp', 'w') as f: json.dump(waves, f)
+        os.replace(WAVES + '.tmp', WAVES)
+    def work(x):
+        u = f'https://archive.org/download/{x[0]}/' + urllib.parse.quote(x[1].rsplit('.', 1)[0] + '.png'); h = None
+        for t in range(2):
+            B._wait()
+            try: h = bytes(H.heights(urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': B.UA}), timeout=25).read())[0]).hex(); break
+            except Exception as e:
+                if getattr(e, 'code', 0) in (401, 403, 404): h = ''; break
+                time.sleep(4)
+        with lock:
+            n[0] += 1
+            if h is None: bad.append(x)
+            else: waves['/'.join(x)] = h
+            if n[0] % 50 == 0: save(); print(f'  {n[0]}/{len(todo)} pictures', flush=True)
+    with ThreadPoolExecutor(B.WORKERS) as ex: list(ex.map(work, todo))
+    save(); return bad
+
+def measure(c, fetch_=True):
+    """Measure the top of every song's list, and each night's longest song (build_orbs.py shows it), until both stop changing."""
+    import build_tapes as T
+    waves, gone = load(WAVES), set(); names = {d: [(f, s) for f, _, s in T.tracks(v[2], T.FIX.get(v[0]))] for d, v in c.items()}
+    while fetch_:
+        m = measured(c, waves); best = lengths(c, m); want = {(d, s) for v in best.values() for d, s in sorted(v.items(), key=lambda x: -x[1])[:KEEP + 2]}
+        night = {}
+        for v in best.values():
+            for d, s in v.items(): night[d] = max(s, night.get(d, 0))
+        back = {d: {b: a for a, b in x.items()} for d, x in m.items()}; todo = []
+        for d, s in want | set(night.items()):
+            f = next((f for f, x in names[d] if x == back.get(d, {}).get(s, s)), None); key = (c[d][0], f)
+            if f and '/'.join(key) not in waves and key not in gone: todo.append(key)
+        if not todo: break
+        print(len(todo), 'pictures to fetch', flush=True); gone |= set(look(c, sorted(todo), waves))
+    return measured(c, waves)
+
 NOT_SONGS = {'Drums', 'Space', 'Drumz', 'Drums/Space', 'Announcements', 'Stage Banter', 'Crowd/tuning', 'Yellow Dog Story'}
 
 # Real, though the other tapes split them around the drums, are cut, or leave them out.
 REAL = {('Dark Star', '1972-05-11'), ('The Other One', '1972-09-17'), ('The Other One', '1972-09-03'),
         ('Caution Jam', '1969-03-02'), ('Turn On Your Love Light', '1970-01-23'), ('In the Midnight Hour', '1967-09-03')}
 
-def lengths(c):
-    """song -> {key: longest single-song track, in seconds}"""
+def lengths(c, m={}):
+    """song -> {key: longest single-song track, in seconds of music where it was measured}"""
     songs = json.load(open('songs.json')); known = {B._norm(k): k for k in songs['s']}
     best = defaultdict(dict)
     for d, (_, rows, *_f) in c.items():
@@ -74,7 +141,7 @@ def lengths(c):
             # One song per track only: "Dark Star > St. Stephen" says nothing about either.
             k = known.get(B._norm(n))
             if '>' in n or not k or B.not_theirs(k, d[:10]) or not 60 < s < MAX or k in NOT_SONGS: continue
-            best[k][d] = max(s, best[k].get(d, 0))
+            s = m.get(d, {}).get(s, s); best[k][d] = max(s, best[k].get(d, 0))
     return best
 
 def totals(c):
@@ -114,8 +181,8 @@ def with_jam(song, d, s, best, c, raw={}):
     have = {B._norm(x) for t, _ in c[d][1] for x in B.titles([t], d) + [p for p in B.clean_name(t).split(' > ')]}; q = [L.bare(x) for v in raw.get(d, []) for t in v['sets'] for x in t['songs']]
     return any(a == song and b in q[i + 1:i + 2] and B._norm(b) not in have and ('Jam' in b or b.startswith('Caution')) for i, a in enumerate(q) for b in q[i + 1:i + 2])
 
-def write(c, others):
-    best = lengths(c); sus = suspects(best); oth = totals(others); dropped = []
+def write(c, others, m):
+    best = lengths(c, m); sus = suspects(best); oth = totals(others); dropped = []
     for k, d in sorted(sus - REAL):
         s = best[k][d]; seen = [x for q, x in oth.get(k, {}).items() if q.startswith(d) and q != f'{d}/{c[d][0]}']
         # Most other tapes have it much shorter (one may be a copy with the same mistake). With none to ask, drop only a wild outlier.
@@ -133,6 +200,7 @@ if __name__ == '__main__':
     S = json.load(open('shows.json')); off = '--offline' in sys.argv
     C = {d: v for d, v in (load(CACHE) if off else fetch(S)).items() if d in S and concert(d, S[d])}
     if '--fetch' in sys.argv: sys.exit()
+    M = measure(C, not off)
     if off: O = load(OTHERS)
-    else: O = fetch(other_tapes({d for _, d in suspects(lengths(C))}, S), OTHERS)
-    write(C, O)
+    else: O = fetch(other_tapes({d for _, d in suspects(lengths(C, M))}, S), OTHERS)
+    write(C, O, M)

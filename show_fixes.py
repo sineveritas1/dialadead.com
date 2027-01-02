@@ -17,6 +17,13 @@ PLACE = {
     '1976-05-18': ('Studio session', ''), '1977-03-01': ('Fan mix, spring 1977 tour', ''), '1978-01-02': ('Studio demo', ''), '1978-08-18': ('Studio session', ''),
     '1980-10-01': ('Dead Set album mixes', ''), '1988-06-01': ('Demo tape, spring 1988', ''), '1993-01-01': ('Fan compilation, 1993-1995', ''), '1995-01-01': ('Studio recordings, date uncertain', ''),
     '1970-11-13': ('46th Street Rock Palace', 'Brooklyn, NY'), '1970-11-14': ('46th Street Rock Palace', 'Brooklyn, NY'),
+    # Rooms the tape labels had wrong (January 2027). Two sources or more each: JerryBase (ads and newspapers), gdshowsdb, jerrygarcia.com, other tapes of the night.
+    '1966-01-29': ('Sound City Recording Studios', 'San Francisco, CA'), '1966-02-25': ('Empire Studios, Sunset Acid Test', 'Los Angeles, CA', 'Ivar Theater'),
+    '1966-10-07': ('Fillmore Auditorium', 'San Francisco, CA', 'Winterland Arena'),      # moved from Winterland at the last minute
+    '1966-10-31': ('Acid Test film soundtrack', 'San Francisco, CA'),      # they played California Hall that night, and no tape of it is known
+    '1969-01-17': ('Robertson Gym, UC Santa Barbara', 'Santa Barbara, CA', 'Civic Auditorium'), '1970-06-13': ('Honolulu Civic Auditorium', 'Honolulu, HI', 'Red Vest, Oahu'),
+    '1970-07-30': ("Lion's Share", 'San Anselmo, CA', 'The Matrix, San Francisco'), '1974-06-20': ('The Omni', 'Atlanta, GA', 'Atlanta Municipal Auditorium'), '1983-04-10': ('West Virginia University Coliseum', 'Morgantown, WV', 'Morgantown Civic Center'),
+    # The third part is what the tape is labeled, so a search for it still finds the night. Checked and left alone: 1969-05-03 (two shows that day, this tape is Winterland), 1969-07-03 (a promoter and the poster say Colorado Springs), 1969-01-18, 1971-03-03, 1982-11-26.
     '1978-09-13': ('Gizah Sound and Light Theater, soundcheck', 'Giza, Egypt'), '1979-04-16': ('Club Front', 'San Rafael, CA'), '1981-05-07': ('The Tomorrow Show with Tom Snyder, NBC Studios', 'New York, NY'), '1978-11-25': ('Veterans Coliseum, canceled show', 'New Haven, CT'),
     '1966-12-05': ('Studio session', 'San Francisco, CA'), '1988-06-25': ('Buckeye Lake Music Center', 'Hebron, OH'), '1982-11-26': ('Bob Marley Performing Arts Center', 'Montego Bay, Jamaica'),
 }
@@ -183,6 +190,12 @@ TAPE = {
 # One name per room, checked by hand against the setlist database (January 2027). Names that differ because they are different rooms stay apart: the Oakland arena and stadium, the Felt Forum
 # and Madison Square Garden, and Oakland Auditorium, which became Henry J. Kaiser in 1985. Old spellings can still be searched (`aka`, with fold() in index.html and functions/mcp.js).
 SAME_ROOM = {
+    ('Chicago, IL', 'Kinetic Playground'): ['Electric Theater'], ('Philadelphia, PA', 'Philadelphia Civic Center'): ['Philadelphia Civic Arena'],
+    ('Santa Barbara, CA', 'Robertson Gym, UC Santa Barbara'): ['Robertson Gym, U.C.S.B.'], ('Cleveland, OH', 'Allen Theatre'): ['Allan Theater'],
+    ('Santa Barbara, CA', 'Harder Stadium, UC Santa Barbara'): ['Stadium, U.C Santa Barbara', 'Campus Stadium - University Of California', 'Campus Stadium, UC Santa Barbara'],
+    ('Monterey, CA', 'Laguna Seca Raceway'): ['Laguna Seca Recreation Area'], ('Munich, Germany', 'Olympiahalle'): ['Olympia Halle'], ('Essen, Germany', 'Grugahalle'): ['Gruga Halle'],
+    ('Cincinnati, OH', 'Riverbend Music Center'): ['River Bend Music Center'], ('Rotterdam, Netherlands', 'De Doelen'): ['Rotterdam Civic Hall'], ('Orlando, FL', 'Orlando Arena'): ['Sports Arena'],
+    ('Fresno, CA', 'Selland Arena'): ['Fresno Convention Center'], ('Oklahoma City, OK', 'Civic Center Music Hall'): ['Oklahoma City Music Hall'],
     ('Amsterdam, Netherlands', 'Club Melk Weg'): ['Melk Weg'],
     ('Ann Arbor, MI', 'Crisler Arena, University of Michigan'): ['Crisler Arena', 'Crisler Arena - University of Michigan'],
     ('Atlanta, GA', 'Fox Theatre'): ['Fox Theater'],
@@ -262,7 +275,7 @@ ROOM = {(c, old): new for (c, new), olds in SAME_ROOM.items() for old in olds}
 # The plain "Oakland-Alameda County Coliseum" was the arena except on these five nights; December 16 and 17, 1986 and December 31, 1991 were marked as the stadium and were in the arena.
 OAKLAND = {'1974-06-08', '1989-05-27', '1987-07-24', '1976-10-09', '1976-10-10'}
 # The room's own city, where the tape names the one next door, and single typos.
-ROOM_CITY = {'Irvine Meadows': 'Irvine, CA', 'Irvine Meadows Amphitheatre': 'Irvine, CA', 'Rosemont Horizon': 'Rosemont, IL', 'Rich Stadium': 'Orchard Park, NY', 'Metropolitan Sports Center': 'Bloomington, MN', 'Hollywood Bowl': 'Hollywood, CA',
+ROOM_CITY = {'Campus Stadium, UC Santa Barbara': 'Santa Barbara, CA', 'Irvine Meadows': 'Irvine, CA', 'Irvine Meadows Amphitheatre': 'Irvine, CA', 'Rosemont Horizon': 'Rosemont, IL', 'Rich Stadium': 'Orchard Park, NY', 'Metropolitan Sports Center': 'Bloomington, MN', 'Hollywood Bowl': 'Hollywood, CA',
              'American Studios': 'North Hollywood, CA', 'Soldiers and Sailors Memorial Hall': 'Kansas City, KS', "Soldiers' and Sailors' Memorial Hall": 'Kansas City, KS', "Soldier's And Sailors Memorial Hall": 'Kansas City, KS', 'Assembly Hall, U. of Il.': 'Champaign, IL'}
 TYPO = {'Civiv': 'Civic', 'Covoc': 'Civic', 'Upltown': 'Uptown', 'Onongada': 'Onondaga', 'Pavillion': 'Pavilion', 'Ampitheatre': 'Amphitheatre', 'Ampitheater': 'Amphitheater', 'Concorse': 'Concourse', 'Arean': 'Arena', 'Rehersal': 'Rehearsal', 'Warfiled': 'Warfield'}
 # Soundboard and audience tape on one recording, each for part of the night.
@@ -277,8 +290,8 @@ PARTIAL = dict.fromkeys('''
 
 # Tapes that are not a concert: studio, rehearsal, demo, soundcheck, compilation. They stay on the list (people look for them), the page says what they are, and no "longest version" comes from one.
 NOT_A_CONCERT = re.compile(r"studio|session|rehear?s|practice|club front|\bdemo\b|mixes|fan (mix|compilation)|recordings?\b|record plant|sound city|^ace's|pacific high|mickey's", re.I)
-NOT_CONCERTS = {'1966-02-05', '1978-09-13', '1978-11-25', '1990-09-28', '1973-11-28', '1995-03-28'}     # short takes of two songs at a house, soundcheck, a cancellation announcement, rehearsal, Seastones tapes, an ear-monitor test
-PLAYED_LIVE = {'1966-03-19', '1967-04-08', '1969-01-18', '1970-08-30', '1980-04-05', '1981-05-07'}     # in a TV or film studio, but a performance
+NOT_CONCERTS = {'1966-02-05', '1966-10-31', '1978-09-13', '1978-11-25', '1990-09-28', '1973-11-28', '1995-03-28'}     # short takes of two songs at a house, a film soundtrack, soundcheck, a cancellation announcement, rehearsal, Seastones tapes, an ear-monitor test
+PLAYED_LIVE = {'1966-02-25', '1966-03-19', '1967-04-08', '1969-01-18', '1970-08-30', '1980-04-05', '1981-05-07'}     # in a TV or film studio, but a performance
 def words(t):      # the same folding the two searches use (fold() in index.html and functions/mcp.js)
     t = re.sub(r"['’.]", '', t.lower().replace('&', ' and ')); t = re.sub(r'amph?ith?eat(er|re)', 'amphitheater', t).replace('theatre', 'theater').replace('centre', 'center')
     return {'university' if w in ('u', 'univ') else w for w in re.findall(r'[^\W_]+', t)}
@@ -292,8 +305,10 @@ def apply(shows):
         if real in shows: shows.pop(d, None)
     for d, (i, k) in TAPE.items():
         shows.setdefault(d, {'id': i, 'venue': '', 'city': ''}).update(id=i, type=k); shows[d].pop('partial', None)
-    for d, (v, c) in PLACE.items():
-        if d in shows: shows[d].update(venue=v, city=c)
+    for d, (v, c, *label) in PLACE.items():
+        if d in shows:
+            shows[d].update(venue=v, city=c); shows[d].pop('aka', None)
+            if label: shows[d]['aka'] = label[0]
     for d, s in shows.items():
         v = re.sub(r'\s+', ' ', s.get('venue') or '').strip()
         for a, b in TYPO.items(): v = v.replace(a, b)

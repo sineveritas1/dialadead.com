@@ -24,6 +24,8 @@ The Grateful Dead played Weather Report Suite Part 1 on 20 nights that survive o
 - 4:47[September 15, 1973](https://dialadead.com/show/1973-09-15) — Providence Civic Center, Providence, RI
 - 4:45[September 10, 1974](https://dialadead.com/show/1974-09-10) — Alexandra Palace, London, England
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## WHAT CAME NEXT
 
 The songs that most often followed Weather Report Suite Part 1 in the same set, out of 47 times in the setlists we have.

@@ -18,8 +18,10 @@ The Grateful Dead played Simple Twist of Fate on 2 nights that survive on tape, 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 6:16[July 26, 1987](https://dialadead.com/show/1987-07-26) — Anaheim Stadium, Anaheim, CA
+- 6:05[July 26, 1987](https://dialadead.com/show/1987-07-26) — Anaheim Stadium, Anaheim, CA
 - 5:58[July 10, 1987](https://dialadead.com/show/1987-07-10) — John F. Kennedy Stadium, Philadelphia, PA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (2)
 

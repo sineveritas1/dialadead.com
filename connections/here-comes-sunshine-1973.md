@@ -7,7 +7,7 @@ Here Comes Sunshine 1973 is a live album by the rock band the [Grateful Dead](ht
 Here Comes Sunshine 1973 contains recordings of these concerts:
 
 - [May 13, 1973](https://dialadead.com/show/1973-05-13) – Iowa State Fairgrounds, Des Moines, Iowa
-- [May 20, 1973](https://dialadead.com/show/1973-05-20) – [Campus Stadium](https://dialadead.com/venue/uc-santa-barbara-stadium-santa-barbara), Santa Barbara, California
+- [May 20, 1973](https://dialadead.com/show/1973-05-20) – [Campus Stadium](https://dialadead.com/venue/harder-stadium-uc-santa-barbara-santa-barbara), Santa Barbara, California
 - [May 26, 1973](https://dialadead.com/show/1973-05-26) – Kezar Stadium, San Francisco, California
 
 [June 9, 1973](https://dialadead.com/show/1973-06-09) – [Robert F. Kennedy Stadium](https://dialadead.com/venue/rfk-stadium-washington), Washington, D.C.
@@ -23,7 +23,7 @@ The June 10 concert was also produced as a separate album called RFK Stadium, Wa
 ## HEAR THE NIGHTS IT NAMES
 
 - [May 13, 1973](https://dialadead.com/show/1973-05-13) — Des Moines State Fairgrounds, Des Moines, IA
-- [May 20, 1973](https://dialadead.com/show/1973-05-20) — Stadium, U.C Santa Barbara, Santa Barbara, CA
+- [May 20, 1973](https://dialadead.com/show/1973-05-20) — Harder Stadium, UC Santa Barbara, Santa Barbara, CA
 - [May 26, 1973](https://dialadead.com/show/1973-05-26) — Kezar Stadium, San Francisco, CA
 - [June 9, 1973](https://dialadead.com/show/1973-06-09) — Robert F. Kennedy Stadium, Washington, DC
 - [June 10, 1973](https://dialadead.com/show/1973-06-10) — Robert F. Kennedy Stadium, Washington, DC
@@ -291,7 +291,7 @@ The June 10 concert was also produced as a separate album called RFK Stadium, Wa
 
 ## CONNECTED
 
-[RFK Stadium, Washington, D.C. 6/10/73](https://dialadead.com/connections/rfk-stadium-washington-d-c-6-10-73) · [The Race Is On](https://dialadead.com/song/the-race-is-on) · [Harder Stadium](https://dialadead.com/venue/uc-santa-barbara-stadium-santa-barbara) · [Robert F. Kennedy Memorial Stadium](https://dialadead.com/venue/rfk-stadium-washington) · [Grateful Dead discography](https://dialadead.com/connections/grateful-dead-discography) · [Postcards of the Hanging](https://dialadead.com/connections/postcards-of-the-hanging) · [Box of Rain](https://dialadead.com/song/box-of-rain) · [Mississippi Half-Step Uptown Toodeloo](https://dialadead.com/song/mississippi-half-step) · [Around and Around](https://dialadead.com/song/around-and-around) · [Big River](https://dialadead.com/song/big-river) · [Mexicali Blues](https://dialadead.com/song/mexicali-blues) · [Stella Blue](https://dialadead.com/song/stella-blue) · [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) · [That's It for the Other One](https://dialadead.com/song/thats-it-for-the-other-one)
+[RFK Stadium, Washington, D.C. 6/10/73](https://dialadead.com/connections/rfk-stadium-washington-d-c-6-10-73) · [The Race Is On](https://dialadead.com/song/the-race-is-on) · [Harder Stadium](https://dialadead.com/venue/harder-stadium-uc-santa-barbara-santa-barbara) · [Robert F. Kennedy Memorial Stadium](https://dialadead.com/venue/rfk-stadium-washington) · [Grateful Dead discography](https://dialadead.com/connections/grateful-dead-discography) · [Postcards of the Hanging](https://dialadead.com/connections/postcards-of-the-hanging) · [Box of Rain](https://dialadead.com/song/box-of-rain) · [Mississippi Half-Step Uptown Toodeloo](https://dialadead.com/song/mississippi-half-step) · [Around and Around](https://dialadead.com/song/around-and-around) · [Big River](https://dialadead.com/song/big-river) · [Mexicali Blues](https://dialadead.com/song/mexicali-blues) · [Stella Blue](https://dialadead.com/song/stella-blue) · [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) · [That's It for the Other One](https://dialadead.com/song/thats-it-for-the-other-one)
 
 Story from [“Here Comes Sunshine 1973” on Wikipedia](https://en.wikipedia.org/wiki/Here_Comes_Sunshine_1973), by its contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). We turned it into plain text, left out tables and references, and added the links.
 

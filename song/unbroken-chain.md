@@ -18,11 +18,13 @@ The Grateful Dead played Unbroken Chain on 11 nights that survive on tape, from 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 8:15[June 19, 1995](https://dialadead.com/show/1995-06-19) — Giants Stadium, East Rutherford, NJ
 - 7:30[July 6, 1995](https://dialadead.com/show/1995-07-06) — Riverport Amphitheatre, Maryland Heights, MO
+- 7:23[June 19, 1995](https://dialadead.com/show/1995-06-19) — Giants Stadium, East Rutherford, NJ
 - 7:13[March 29, 1995](https://dialadead.com/show/1995-03-29) — The Omni, Atlanta, GA
 - 6:57[July 9, 1995](https://dialadead.com/show/1995-07-09) — Soldier Field, Chicago, IL
 - 6:53[March 23, 1995](https://dialadead.com/show/1995-03-23) — Charlotte Coliseum, Charlotte, NC
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (11)
 

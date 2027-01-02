@@ -24,6 +24,8 @@ The Grateful Dead played Sunrise on 29 nights that survive on tape, from May 10,
 - 4:26[November 6, 1977](https://dialadead.com/show/1977-11-06) — Broome County Arena, Binghamton, NY
 - 4:25[November 2, 1977](https://dialadead.com/show/1977-11-02) — Field House, Seneca College, Toronto, Ontario, Canada
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## WHAT CAME NEXT
 
 The songs that most often followed Sunrise in the same set, out of 30 times in the setlists we have.

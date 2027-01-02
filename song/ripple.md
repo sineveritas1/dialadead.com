@@ -50,11 +50,13 @@ Story from [“Ripple (song)” on Wikipedia](https://en.wikipedia.org/wiki/Ripp
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:52[April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York, NY
+- 7:51[April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York, NY
 - 7:43[February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theatre, Port Chester, NY
 - 6:06[April 28, 1971](https://dialadead.com/show/1971-04-28) — Fillmore East, New York, NY
 - 5:55[September 17, 1970](https://dialadead.com/show/1970-09-17) — Fillmore East, New York, NY
 - 5:39[February 20, 1971](https://dialadead.com/show/1971-02-20) — Capitol Theatre, Port Chester, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

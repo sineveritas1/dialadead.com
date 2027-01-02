@@ -24,6 +24,8 @@ The Grateful Dead played Nobody's Fault But Mine on 16 nights that survive on ta
 - 5:14[May 17, 1974](https://dialadead.com/show/1974-05-17) — P.N.E. Coliseum, Vancouver, BC, Canada
 - 4:48[September 3, 1985](https://dialadead.com/show/1985-09-03) — Starlight Theatre, Kansas City, MO
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## WHAT CAME NEXT
 
 The songs that most often followed Nobody's Fault But Mine in the same set, out of 44 times in the setlists we have.

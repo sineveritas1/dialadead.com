@@ -42,6 +42,8 @@ Story from [“Standing on the Moon” on Wikipedia](https://en.wikipedia.org/wi
 - 11:38[April 6, 1994](https://dialadead.com/show/1994-04-06) — Miami Arena, Miami, FL
 - 10:39[December 6, 1989](https://dialadead.com/show/1989-12-06) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## WHAT CAME NEXT
 
 The songs that most often followed Standing on the Moon in the same set, out of 67 times in the setlists we have.

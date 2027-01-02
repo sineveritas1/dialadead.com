@@ -18,11 +18,13 @@ The Grateful Dead played The Eleven Jam on 8 nights that survive on tape, from O
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:50[October 30, 1968](https://dialadead.com/show/1968-10-30) — The Matrix, San Francisco, CA
 - 9:47[August 28, 1969](https://dialadead.com/show/1969-08-28) — Family Dog at the Great Highway, San Francisco, CA
+- 9:45[October 30, 1968](https://dialadead.com/show/1968-10-30) — The Matrix, San Francisco, CA
 - 8:19[January 16, 1970](https://dialadead.com/show/1970-01-16) — Springer's Inn, Portland, OR
 - 7:24[October 8, 1968](https://dialadead.com/show/1968-10-08) — The Matrix, San Francisco, CA
 - 5:56[October 10, 1968](https://dialadead.com/show/1968-10-10) — The Matrix, San Francisco, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (8)
 
@@ -34,7 +36,7 @@ The Grateful Dead played The Eleven Jam on 8 nights that survive on tape, from O
 
 ### 1969 · 3 nights
 
-- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
+- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Kinetic Playground, Chicago, IL
 - [June 27, 1969](https://dialadead.com/show/1969-06-27) — Veterans Auditorium, Santa Rosa, CA
 - [August 28, 1969](https://dialadead.com/show/1969-08-28) — Family Dog at the Great Highway, San Francisco, CA
 

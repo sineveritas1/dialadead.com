@@ -18,8 +18,10 @@ The Grateful Dead played Black Queen on 2 nights that survive on tape, from Dece
 
 ## LONGEST VERSIONS ON TAPE
 
-- 11:45[December 10, 1969](https://dialadead.com/show/1969-12-10) — Thelma Theater, Los Angeles, CA
+- 11:07[December 10, 1969](https://dialadead.com/show/1969-12-10) — Thelma Theater, Los Angeles, CA
 - 7:54[April 16, 1983](https://dialadead.com/show/1983-04-16) — Brendan Byrne Arena, East Rutherford, NJ
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (2)
 

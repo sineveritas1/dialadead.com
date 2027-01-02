@@ -18,11 +18,13 @@ The Grateful Dead played Workingman's Blues on 9 nights that survive on tape, fr
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:41[December 1, 1973](https://dialadead.com/show/1973-12-01) — Boston Music Hall, Boston, MA
+- 10:40[December 1, 1973](https://dialadead.com/show/1973-12-01) — Boston Music Hall, Boston, MA
 - 5:16[November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theatre, Port Chester, NY
 - 5:06[May 7, 1970](https://dialadead.com/show/1970-05-07) — Dupont Gymnasium M.I.T., Cambridge, MA
 - 4:45[June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theatre, Port Chester, NY
 - 4:15[May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (9)
 

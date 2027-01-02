@@ -24,6 +24,8 @@ The Grateful Dead played Supplication Jam on 9 nights that survive on tape, from
 - 4:49[September 4, 1980](https://dialadead.com/show/1980-09-04) — Providence Civic Center, Providence, RI
 - 4:42[April 13, 1986](https://dialadead.com/show/1986-04-13) — Irvine Meadows Amphitheatre, Irvine, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (9)
 
 ### 1980 · 1 night

@@ -38,6 +38,8 @@ Story from [“It's All Too Much” on Wikipedia](https://en.wikipedia.org/wiki/
 - 6:01[June 21, 1995](https://dialadead.com/show/1995-06-21) — Knickerbocker Arena, Albany, NY
 - 5:51[July 2, 1995](https://dialadead.com/show/1995-07-02) — Deer Creek Music Center, Noblesville, IN
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (6)
 
 ### 1995 · 6 nights

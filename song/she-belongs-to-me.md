@@ -24,6 +24,8 @@ The Grateful Dead played She Belongs to Me on 9 nights that survive on tape, fro
 - 7:40[November 1, 1985](https://dialadead.com/show/1985-11-01) — Richmond Coliseum, Richmond, VA
 - 7:38[November 21, 1985](https://dialadead.com/show/1985-11-21) — Henry J. Kaiser Convention Center, Oakland, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (9)
 
 ### 1985 · 9 nights

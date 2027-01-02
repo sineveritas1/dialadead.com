@@ -35,6 +35,8 @@ Story from [“Matilda (calypso song)” on Wikipedia](https://en.wikipedia.org/
 - 5:57[March 29, 1995](https://dialadead.com/show/1995-03-29) — The Omni, Atlanta, GA
 - 4:18[March 19, 1995](https://dialadead.com/show/1995-03-19) — The Spectrum, Philadelphia, PA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (5)
 
 ### 1994 · 1 night

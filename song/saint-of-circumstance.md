@@ -24,6 +24,8 @@ The Grateful Dead played Saint of Circumstance on 223 nights that survive on tap
 - 12:01*[February 19, 1982](https://dialadead.com/show/1982-02-19) — Golden Hall, San Diego Community Concourse, San Diego, CA
 - 10:47[October 9, 1994](https://dialadead.com/show/1994-10-09) — USAir Arena, Landover, MD
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 * Probably includes the jam that followed: the tape keeps both on one track.
 
 ## WHAT CAME NEXT

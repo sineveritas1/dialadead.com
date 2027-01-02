@@ -24,6 +24,8 @@ The Grateful Dead played Hey Jude Reprise on 13 nights that survive on tape, fro
 - 2:23[September 22, 1988](https://dialadead.com/show/1988-09-22) — Madison Square Garden, New York, NY
 - 2:22[September 16, 1988](https://dialadead.com/show/1988-09-16) — Madison Square Garden, New York, NY
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## WHAT CAME NEXT
 
 The songs that most often followed Hey Jude Reprise in the same set, out of 24 times in the setlists we have.

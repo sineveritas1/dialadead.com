@@ -18,11 +18,13 @@ The Grateful Dead played Dark Star Jam on 14 nights that survive on tape, from O
 
 ## LONGEST VERSIONS ON TAPE
 
-- 19:47[October 30, 1968](https://dialadead.com/show/1968-10-30) — The Matrix, San Francisco, CA
+- 18:52[October 30, 1968](https://dialadead.com/show/1968-10-30) — The Matrix, San Francisco, CA
 - 12:24[December 5, 1971](https://dialadead.com/show/1971-12-05) — Felt Forum, Madison Square Garden, New York, NY
 - 12:01[October 8, 1968](https://dialadead.com/show/1968-10-08) — The Matrix, San Francisco, CA
 - 9:16[November 30, 1973](https://dialadead.com/show/1973-11-30) — Boston Music Hall, Boston, MA
 - 9:05[September 8, 1991](https://dialadead.com/show/1991-09-08) — Madison Square Garden, New York, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (14)
 

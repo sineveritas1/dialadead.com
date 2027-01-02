@@ -30,8 +30,10 @@ Story from [“Gotta Serve Somebody” on Wikipedia](https://en.wikipedia.org/wi
 
 ## LONGEST VERSIONS ON TAPE
 
-- 6:03[July 26, 1987](https://dialadead.com/show/1987-07-26) — Anaheim Stadium, Anaheim, CA
+- 5:30[July 26, 1987](https://dialadead.com/show/1987-07-26) — Anaheim Stadium, Anaheim, CA
 - 4:20[July 10, 1987](https://dialadead.com/show/1987-07-10) — John F. Kennedy Stadium, Philadelphia, PA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (2)
 

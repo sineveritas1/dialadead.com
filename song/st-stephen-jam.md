@@ -18,9 +18,11 @@ The Grateful Dead played St. Stephen Jam on 4 nights that survive on tape, from 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 1:36[October 30, 1968](https://dialadead.com/show/1968-10-30) — The Matrix, San Francisco, CA
+- 1:33[October 30, 1968](https://dialadead.com/show/1968-10-30) — The Matrix, San Francisco, CA
 - 1:26[May 7, 1970](https://dialadead.com/show/1970-05-07) — Dupont Gymnasium M.I.T., Cambridge, MA
 - 1:22[December 12, 1970](https://dialadead.com/show/1970-12-12) — Santa Rosa Fairgrounds, Santa Rosa, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (4)
 

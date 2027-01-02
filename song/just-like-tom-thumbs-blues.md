@@ -64,6 +64,8 @@ Story from [“Just Like Tom Thumb's Blues” on Wikipedia](https://en.wikipedia
 - 6:57[March 15, 1990](https://dialadead.com/show/1990-03-15) — Capital Centre, Landover, MD
 - 6:47[June 16, 1993](https://dialadead.com/show/1993-06-16) — Freedom Hall, Louisville, KY
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## WHAT CAME NEXT
 
 The songs that most often followed Just Like Tom Thumb's Blues in the same set, out of 58 times in the setlists we have.

@@ -24,6 +24,8 @@ The Grateful Dead played Corrina on 77 nights that survive on tape, from Februar
 - 15:23*[September 25, 1993](https://dialadead.com/show/1993-09-25) — Boston Garden, Boston, MA
 - 14:54[December 8, 1994](https://dialadead.com/show/1994-12-08) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 * Probably includes the jam that followed: the tape keeps both on one track.
 
 ## WHAT CAME NEXT

@@ -23,6 +23,8 @@ The Grateful Dead played China Cat Sunflower Jam on 5 nights that survive on tap
 - 1:23[September 19, 1970](https://dialadead.com/show/1970-09-19) — Fillmore East, New York, NY
 - 1:19[February 7, 1969](https://dialadead.com/show/1969-02-07) — Stanley Theatre, Pittsburgh, PA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (5)
 
 ### 1969 · 1 night

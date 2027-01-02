@@ -30,11 +30,13 @@ Story from [“It Hurts Me Too” on Wikipedia](https://en.wikipedia.org/wiki/It
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:37[April 26, 1971](https://dialadead.com/show/1971-04-26) — Fillmore East, New York, NY
-- 10:28[March 28, 1972](https://dialadead.com/show/1972-03-28) — Academy of Music, New York, NY
 - 9:49[March 27, 1972](https://dialadead.com/show/1972-03-27) — Academy of Music, New York, NY
 - 9:26[March 22, 1972](https://dialadead.com/show/1972-03-22) — Academy of Music, New York, NY
+- 9:13[April 26, 1971](https://dialadead.com/show/1971-04-26) — Fillmore East, New York, NY
 - 8:49[December 15, 1971](https://dialadead.com/show/1971-12-15) — Hill Auditorium, Ann Arbor, MI
+- 8:46[March 28, 1972](https://dialadead.com/show/1972-03-28) — Academy of Music, New York, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -77,7 +79,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1969 · 6 nights
 
 - [April 15, 1969](https://dialadead.com/show/1969-04-15) — The Music Box, Omaha, NE
-- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
+- [April 26, 1969](https://dialadead.com/show/1969-04-26) — Kinetic Playground, Chicago, IL
 - [May 31, 1969](https://dialadead.com/show/1969-05-31) — McArthur Court, University of Oregon, Eugene, OR
 - [October 31, 1969](https://dialadead.com/show/1969-10-31) — San Jose State University, San Jose, CA
 - [December 5, 1969](https://dialadead.com/show/1969-12-05) — Fillmore West, San Francisco, CA
@@ -121,7 +123,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 24, 1972](https://dialadead.com/show/1972-04-24) — Rheinhalle, Düsseldorf, Germany
 - [May 3, 1972](https://dialadead.com/show/1972-05-03) — Olympia Theater, Paris, France
 - [May 4, 1972](https://dialadead.com/show/1972-05-04) — L'Olympia, Paris, France
-- [May 11, 1972](https://dialadead.com/show/1972-05-11) — Rotterdam Civic Hall, Rotterdam, Netherlands
+- [May 11, 1972](https://dialadead.com/show/1972-05-11) — De Doelen, Rotterdam, Netherlands
 - [May 13, 1972](https://dialadead.com/show/1972-05-13) — Lille Fairgrounds, Lille, France
 - [May 16, 1972](https://dialadead.com/show/1972-05-16) — Radio Luxembourg, Luxembourg, Luxembourg
 - [May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, Germany

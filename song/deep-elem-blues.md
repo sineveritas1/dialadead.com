@@ -18,11 +18,13 @@ The Grateful Dead played Deep Elem Blues on 46 nights that survive on tape, from
 
 ## LONGEST VERSIONS ON TAPE
 
-- 8:56[December 23, 1970](https://dialadead.com/show/1970-12-23) — Winterland Arena, San Francisco, CA
-- 7:38[May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
 - 7:37[December 27, 1970](https://dialadead.com/show/1970-12-27) — Legion Stadium, El Monte, CA
 - 7:02[August 27, 1983](https://dialadead.com/show/1983-08-27) — Seattle Center Coliseum, Seattle, WA
 - 6:56[December 3, 1981](https://dialadead.com/show/1981-12-03) — Dane County Coliseum, Madison, WI
+- 6:54[November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theatre, Port Chester, NY
+- 6:53[May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

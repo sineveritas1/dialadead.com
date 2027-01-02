@@ -21,6 +21,8 @@ The Grateful Dead played Something On Your Mind on 2 nights that survive on tape
 - 4:57[December 1, 1966](https://dialadead.com/show/1966-12-01) — The Matrix, San Francisco, CA
 - 4:51[November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (2)
 
 ### 1966 · 2 nights

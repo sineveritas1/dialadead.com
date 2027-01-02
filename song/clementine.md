@@ -18,10 +18,12 @@ The Grateful Dead played Clementine on 4 nights that survive on tape, from Janua
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:56[January 26, 1969](https://dialadead.com/show/1969-01-26) — Avalon Ballroom, San Francisco, CA
-- 8:32[January 23, 1968](https://dialadead.com/show/1968-01-23) — Eagles Auditorium, Seattle, WA
+- 10:45[January 26, 1969](https://dialadead.com/show/1969-01-26) — Avalon Ballroom, San Francisco, CA
+- 8:13[January 23, 1968](https://dialadead.com/show/1968-01-23) — Eagles Auditorium, Seattle, WA
 - 7:46[February 2, 1968](https://dialadead.com/show/1968-02-02) — The Crystal Ballroom, Portland, OR
 - 6:11[January 20, 1968](https://dialadead.com/show/1968-01-20) — The Eureka Municipal Auditorium, Eureka, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (4)
 

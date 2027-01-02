@@ -18,11 +18,13 @@ The Grateful Dead played Lucy in the Sky with Diamonds on 19 nights that survive
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:48[March 17, 1995](https://dialadead.com/show/1995-03-17) — The Spectrum, Philadelphia, PA
+- 7:46[March 17, 1995](https://dialadead.com/show/1995-03-17) — The Spectrum, Philadelphia, PA
 - 5:07[December 13, 1993](https://dialadead.com/show/1993-12-13) — San Diego Sports Arena, San Diego, CA
 - 5:06[March 17, 1993](https://dialadead.com/show/1993-03-17) — Capital Centre, Landover, MD
 - 5:03[August 25, 1993](https://dialadead.com/show/1993-08-25) — Shoreline Amphitheatre, Mountain View, CA
 - 4:49[July 23, 1994](https://dialadead.com/show/1994-07-23) — Soldier Field, Chicago, IL
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (19)
 

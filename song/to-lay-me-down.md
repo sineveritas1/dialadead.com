@@ -18,11 +18,13 @@ The Grateful Dead played To Lay Me Down on 65 nights that survive on tape, from 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 11:53[March 23, 1981](https://dialadead.com/show/1981-03-23) — Rainbow Theater, London, England
 - 11:33[May 4, 1981](https://dialadead.com/show/1981-05-04) — The Spectrum, Philadelphia, PA
 - 11:01[July 2, 1989](https://dialadead.com/show/1989-07-02) — Sullivan Stadium, Foxboro, MA
+- 10:35[March 23, 1981](https://dialadead.com/show/1981-03-23) — Rainbow Theater, London, England
 - 10:28[April 9, 1982](https://dialadead.com/show/1982-04-09) — Rochester Community War Memorial Auditorium, Rochester, NY
 - 9:56[February 10, 1989](https://dialadead.com/show/1989-02-10) — Great Western LA Forum, Inglewood, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 
@@ -40,7 +42,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1970 · 3 nights
 
-- [July 30, 1970](https://dialadead.com/show/1970-07-30) — The Matrix, San Francisco, CA
+- [July 30, 1970](https://dialadead.com/show/1970-07-30) — Lion's Share, San Anselmo, CA
 - [August 5, 1970](https://dialadead.com/show/1970-08-05) — Golden Hall, San Diego Community Concourse, San Diego, CA
 - [September 20, 1970](https://dialadead.com/show/1970-09-20) — Fillmore East, New York, NY
 
@@ -52,7 +54,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1974 · 7 nights
 
-- [June 20, 1974](https://dialadead.com/show/1974-06-20) — Atlanta Municipal Auditorium, Atlanta, GA
+- [June 20, 1974](https://dialadead.com/show/1974-06-20) — The Omni, Atlanta, GA
 - [June 23, 1974](https://dialadead.com/show/1974-06-23) — Jai-Alai Fronton, Miami, FL
 - [June 28, 1974](https://dialadead.com/show/1974-06-28) — Boston Garden, Boston, MA
 - [July 29, 1974](https://dialadead.com/show/1974-07-29) — Capital Centre, Landover, MD

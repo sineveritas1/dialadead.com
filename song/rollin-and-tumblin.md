@@ -18,8 +18,10 @@ The Grateful Dead played Rollin' & Tumblin' on 2 nights that survive on tape, fr
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:14[June 25, 1995](https://dialadead.com/show/1995-06-25) — Robert F. Kennedy Stadium, Washington, DC
+- 7:12[June 25, 1995](https://dialadead.com/show/1995-06-25) — Robert F. Kennedy Stadium, Washington, DC
 - 3:54[June 15, 1995](https://dialadead.com/show/1995-06-15) — Franklin County Airport, Highgate, VT
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (2)
 

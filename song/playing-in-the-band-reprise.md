@@ -24,6 +24,8 @@ The Grateful Dead played Playing in the Band Reprise on 53 nights that survive o
 - 8:36[March 21, 1986](https://dialadead.com/show/1986-03-21) — Hampton Coliseum, Hampton, VA
 - 8:28[March 12, 1992](https://dialadead.com/show/1992-03-12) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## WHAT CAME NEXT
 
 The songs that most often followed Playing in the Band Reprise in the same set, out of 18 times in the setlists we have.

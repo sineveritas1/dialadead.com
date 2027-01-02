@@ -24,6 +24,8 @@ The Grateful Dead played Funiculi Funicula on 18 nights that survive on tape, fr
 - 2:42[October 2, 1977](https://dialadead.com/show/1977-10-02) — Paramount Theatre, Portland, OR
 - 2:22[June 7, 1977](https://dialadead.com/show/1977-06-07) — Winterland Arena, San Francisco, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (18)
 
 ### 1977 · 6 nights

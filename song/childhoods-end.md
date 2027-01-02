@@ -18,11 +18,13 @@ The Grateful Dead played Childhood's End on 11 nights that survive on tape, from
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:12[July 9, 1995](https://dialadead.com/show/1995-07-09) — Soldier Field, Chicago, IL
 - 5:00[December 16, 1994](https://dialadead.com/show/1994-12-16) — Los Angeles Sports Arena, Los Angeles, CA
 - 4:50[July 5, 1995](https://dialadead.com/show/1995-07-05) — Riverport Amphitheatre, Maryland Heights, MO
 - 4:44[August 1, 1994](https://dialadead.com/show/1994-08-01) — The Palace, Auburn Hills, MI
 - 4:40[October 3, 1994](https://dialadead.com/show/1994-10-03) — Boston Garden, Boston, MA
+- 4:36[July 26, 1994](https://dialadead.com/show/1994-07-26) — Riverport Amphitheatre, Maryland Heights, MO
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## EVERY NIGHT (11)
 

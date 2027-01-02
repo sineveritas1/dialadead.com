@@ -24,6 +24,8 @@ The Grateful Dead played All Along the Watchtower on 122 nights that survive on 
 - 8:48[August 13, 1991](https://dialadead.com/show/1991-08-13) — Cal Expo Amphitheatre, Sacramento, CA
 - 8:47[October 28, 1991](https://dialadead.com/show/1991-10-28) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## WHAT CAME NEXT
 
 The songs that most often followed All Along the Watchtower in the same set, out of 111 times in the setlists we have.

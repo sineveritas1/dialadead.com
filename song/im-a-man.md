@@ -21,6 +21,8 @@ The Grateful Dead played I'm a Man on 2 nights that survive on tape, from March 
 - 5:59[March 25, 1972](https://dialadead.com/show/1972-03-25) — Academy of Music, New York, NY
 - 5:05[December 10, 1989](https://dialadead.com/show/1989-12-10) — Great Western LA Forum, Inglewood, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (2)
 
 ### 1972 · 1 night

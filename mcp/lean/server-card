@@ -3,7 +3,7 @@
   "name": "io.github.sineveritas1/dial-a-dead-lean",
   "title": "Dial-A-Dead Lean",
   "description": "Lean MCP: Grateful Dead shows, setlists and history in two tools. Under 500 tokens to connect.",
-  "version": "1.13.0",
+  "version": "1.13.1",
   "websiteUrl": "https://dialadead.com/agents#lean",
   "icons": [
     {

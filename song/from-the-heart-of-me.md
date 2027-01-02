@@ -18,11 +18,13 @@ The Grateful Dead played From the Heart of Me on 26 nights that survive on tape,
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:15[February 3, 1979](https://dialadead.com/show/1979-02-03) — Market Square Arena, Indianapolis, IN
 - 6:21[December 28, 1978](https://dialadead.com/show/1978-12-28) — Golden Hall, San Diego Community Concourse, San Diego, CA
+- 6:19[February 3, 1979](https://dialadead.com/show/1979-02-03) — Market Square Arena, Indianapolis, IN
 - 5:49[January 7, 1979](https://dialadead.com/show/1979-01-07) — Madison Square Garden, New York, NY
 - 5:33[February 6, 1979](https://dialadead.com/show/1979-02-06) — Tulsa Fairgrounds Pavilion, Tulsa, OK
 - 5:16[December 21, 1978](https://dialadead.com/show/1978-12-21) — The Summit, Houston, TX
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

@@ -18,11 +18,13 @@ The Grateful Dead played We Can Run on 22 nights that survive on tape, from Febr
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:57[April 3, 1990](https://dialadead.com/show/1990-04-03) — The Omni, Atlanta, GA
 - 7:50[March 19, 1990](https://dialadead.com/show/1990-03-19) — Hartford Civic Center, Hartford, CT
 - 7:42[December 10, 1989](https://dialadead.com/show/1989-12-10) — Great Western LA Forum, Inglewood, CA
 - 7:23[August 19, 1989](https://dialadead.com/show/1989-08-19) — Greek Theatre, University of California, Berkeley, CA
 - 7:21[July 10, 1990](https://dialadead.com/show/1990-07-10) — Carter-Finley Stadium, Raleigh, NC
+- 7:04[October 14, 1989](https://dialadead.com/show/1989-10-14) — Meadowlands Arena, East Rutherford, NJ
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

@@ -72,7 +72,7 @@ def mix(k):   # link format: parseMix() in index.html
 
 SETS = [('shows.csv', 'Shows', f'{len(shows):,} concerts: date, venue, city, recording type, Archive.org ID and play link', 'text/csv'),
         ('songs.csv', 'Songs', f'{len(songs):,} songs: shows on tape, first and last date, longest gap', 'text/csv'),
-        ('longest_versions.csv', 'Longest versions', f'Up to 10 longest tracks for each of {len(longest)} songs', 'text/csv'),
+        ('longest_versions.csv', 'Longest versions', f'Up to 10 longest versions for each of {len(longest)} songs, quiet tuning left out', 'text/csv'),
         ('performances.csv', 'Performances', f'{perf:,} rows: every song on every indexed night', 'text/csv'),
         ('feel.csv', 'How each night felt', f'{len(orbs):,} nights: the five numbers behind each orb, and where each ranks against the shows around it. “part” in the column known means we only have a piece of that night', 'text/csv'),
         ('closest_nights.csv', 'Closest nights', f'{len(pairs):,} pairs: each full night and the one that measured most like it, closest first', 'text/csv'),
@@ -166,6 +166,7 @@ details table{{width:200px;margin:4px 16px 14px}}
 
 <div id="lg"><h2>Longest versions</h2>
 <p><a id="lm" href="{E(mix('Dark Star'))}">Play them in a row</a></p>
+<p class="dim">Minutes of music: quiet tuning before and after the song is left out, so the track itself can run longer.</p>
 <table id="lt"><tr><th>Night</th><th>Length</th></tr>
 {''.join(f'<tr><td><a href="/?date={d}">{nice(d)}</a></td><td>{clock(s)}{"*" if jam else ""}</td></tr>' for d, s, *jam in longest['Dark Star'][:5])}
 </table><p id="lj" class="dim"{"" if any(len(x) > 2 for x in longest['Dark Star'][:5]) else " hidden"}>* Probably includes the jam that followed: the tape keeps both on one track.</p></div>

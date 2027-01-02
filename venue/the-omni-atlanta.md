@@ -4,7 +4,7 @@
 
 Atlanta, GA
 
-**24** nights on tape
+**25** nights on tape
 
 **[1973](https://dialadead.com/show/1973-12-12)** first on tape
 
@@ -22,20 +22,24 @@ The [Grateful Dead](https://dialadead.com/connections/grateful-dead) played at T
 
 ## PLAYED HERE MOST
 
+- [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) 7
 - [Queen Jane Approximately](https://dialadead.com/song/queen-jane-approximately) 7
+- [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 6
 - [Don't Ease Me In](https://dialadead.com/song/dont-ease-me-in) 6
+- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 6
 - [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 6
 - [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 6
-- [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) 6
 - [I Need a Miracle](https://dialadead.com/song/i-need-a-miracle) 6
-- [Walkin' Blues](https://dialadead.com/song/walkin-blues) 6
-- [Touch of Grey](https://dialadead.com/song/touch-of-grey) 6
 
-## EVERY NIGHT (24)
+## EVERY NIGHT (25)
 
 ### 1973 · 1 night
 
 - [December 12, 1973](https://dialadead.com/show/1973-12-12)
+
+### 1974 · 1 night
+
+- [June 20, 1974](https://dialadead.com/show/1974-06-20)
 
 ### 1988 · 1 night
 
@@ -86,6 +90,7 @@ The [Grateful Dead](https://dialadead.com/connections/grateful-dead) played at T
 
 ## READ MORE ELSEWHERE
 
+- [Reading Notes: “Dead Awaken: New Albums, Label, Tour,” Rolling Stone 163 (June 20, 1974), p. 28.](https://jgmf.blogspot.com/2010/11/reading-notes-dead-awaken-new-albums.html) — Jerry Garcia's Middle Finger
 - [Brennand Donnellan Interview, 3/31/94, Atlanta Art Gallery, Atlanta, GA](https://jerrygarciasbrokendownpalaces.blogspot.com/2012/06/atlanta-art-gallery-atlanta-ga-1994-04.html) — Jerry Garcia's Brokendown Palaces
 
 ## CONNECTED

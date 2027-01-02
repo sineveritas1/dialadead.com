@@ -26,11 +26,13 @@ Story from [“Broken Arrow (Robbie Robertson song)” on Wikipedia](https://en.
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:21[April 6, 1994](https://dialadead.com/show/1994-04-06) — Miami Arena, Miami, FL
 - 7:13[October 2, 1994](https://dialadead.com/show/1994-10-02) — Boston Garden, Boston, MA
 - 7:01[March 9, 1993](https://dialadead.com/show/1993-03-09) — Rosemont Horizon, Rosemont, IL
 - 6:46[February 21, 1995](https://dialadead.com/show/1995-02-21) — Delta Center, Salt Lake City, UT
 - 6:40[May 26, 1993](https://dialadead.com/show/1993-05-26) — Cal Expo Amphitheatre, Sacramento, CA
+- 6:40[December 19, 1994](https://dialadead.com/show/1994-12-19) — Los Angeles Sports Arena, Los Angeles, CA
+
+Quiet tuning before and after the song is left out, so the track itself can run longer.
 
 ## WHAT CAME NEXT
 

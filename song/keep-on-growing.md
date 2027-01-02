@@ -23,6 +23,8 @@ The Grateful Dead played Keep On Growing on 4 nights that survive on tape, from 
 - 4:37[June 30, 1985](https://dialadead.com/show/1985-06-30) — Merriweather Post Pavilion, Columbia, MD
 - 4:35[February 14, 1986](https://dialadead.com/show/1986-02-14) — Henry J. Kaiser Convention Center, Oakland, CA
 
+Quiet tuning before and after the song is left out, so the track itself can run longer.
+
 ## EVERY NIGHT (4)
 
 ### 1985 · 3 nights

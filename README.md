@@ -17,7 +17,7 @@ Looking for tools your AI can use? See [Grateful Dead agentic resources](https:/
 | | |
 |---|---|
 | **Shows** | 2,025 nights, 1965–1995, each with one best tape picked from 18,000+ recordings. Every other tape of the night is a tap away |
-| **Songs** | [386 songs](https://dialadead.com/songs) and 37,000+ performances: every date, by year, the longest versions |
+| **Songs** | [388 songs](https://dialadead.com/songs) and 37,000+ performances: every date, by year, the longest versions |
 | **Rooms** | [Every venue](https://dialadead.com/venues) with a surviving tape, by state and country |
 | **History** | [Dead Connections](https://dialadead.com/connections): 594 Wikipedia articles on the people, records, gear and culture, joined to the nights they mention |
 | **Essays** | [2,980 articles](https://dialadead.com/connections/essays) by independent researchers, sorted by year and linked to their own sites |

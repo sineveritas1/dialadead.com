@@ -2,9 +2,9 @@
 
 # It Hurts Me Too
 
-The Grateful Dead played It Hurts Me Too on 55 nights that survive on tape, from May 19, 1966 to May 24, 1972. The most on tape from one year is 14, in 1972.
+The Grateful Dead played It Hurts Me Too on 56 nights that survive on tape, from May 19, 1966 to May 24, 1972. The most on tape from one year is 14, in 1972.
 
-**55** nights on tape
+**56** nights on tape
 
 **[May 19, 1966](https://dialadead.com/show/1966-05-19)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played It Hurts Me Too on 55 nights that survive on tape, from
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1966: 4, 1967: 5, 1968: 5, 1969: 6, 1970: 9, 1971: 12, 1972: 14
+1966: 4, 1967: 5, 1968: 6, 1969: 6, 1970: 9, 1971: 12, 1972: 14
 
 ## THE STORY
 
@@ -48,7 +48,7 @@ The songs that most often followed It Hurts Me Too in the same set, out of 60 ti
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (55)
+## EVERY NIGHT (56)
 
 ### 1966 · 4 nights
 
@@ -65,8 +65,9 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 22, 1967](https://dialadead.com/show/1967-10-22) — Winterland Arena, San Francisco, CA
 - [November 10, 1967](https://dialadead.com/show/1967-11-10) — Shrine Auditorium, Los Angeles, CA
 
-### 1968 · 5 nights
+### 1968 · 6 nights
 
+- [February 3, 1968](https://dialadead.com/show/1968-02-03) — The Crystal Ballroom, Portland, OR
 - [March 3, 1968](https://dialadead.com/show/1968-03-03) — Haight Street, San Francisco, CA
 - [March 16, 1968](https://dialadead.com/show/1968-03-16) — Carousel Ballroom, San Francisco, CA
 - [June 8, 1968](https://dialadead.com/show/1968-06-08) — Carousel Ballroom, San Francisco, CA
@@ -88,8 +89,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 11, 1970](https://dialadead.com/show/1970-10-11) — Marion Shea Auditorium, Paterson State College, Wayne, NJ
 - [October 17, 1970](https://dialadead.com/show/1970-10-17) — Cleveland Music Hall, Cleveland, OH
 - [October 24, 1970](https://dialadead.com/show/1970-10-24) — Kiel Opera House, St. Louis, MO
-- [October 30, 1970](https://dialadead.com/show/1970-10-30) — Gym, SUNY (Early and Late Shows), Stony Brook, NY
-- [November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theater, Port Chester, NY
+- [October 30, 1970](https://dialadead.com/show/1970-10-30) — Gym, SUNY Stony Brook, Stony Brook, NY
+- [November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theatre, Port Chester, NY
 - [November 11, 1970](https://dialadead.com/show/1970-11-11) — 46th Street Rock Palace, Brooklyn, NY
 - [December 27, 1970](https://dialadead.com/show/1970-12-27) — Legion Stadium, El Monte, CA
 - [December 28, 1970](https://dialadead.com/show/1970-12-28) — Legion Stadium, El Monte, CA
@@ -98,7 +99,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [January 22, 1971](https://dialadead.com/show/1971-01-22) — Lane Community College, Eugene, OR
 - [January 24, 1971](https://dialadead.com/show/1971-01-24) — Seattle Center Arena, Seattle, WA
-- [February 18, 1971](https://dialadead.com/show/1971-02-18) — Capitol Theater, Port Chester, NY
+- [February 18, 1971](https://dialadead.com/show/1971-02-18) — Capitol Theatre, Port Chester, NY
 - [February 19, 1971](https://dialadead.com/show/1971-02-19) — Capitol Theatre, Port Chester, NY
 - [March 14, 1971](https://dialadead.com/show/1971-03-14) — Camp Randall Field House, University of Wisconsin, Madison, WI
 - [April 6, 1971](https://dialadead.com/show/1971-04-06) — Manhattan Center, New York, NY
@@ -106,7 +107,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 29, 1971](https://dialadead.com/show/1971-04-29) — Fillmore East, New York, NY
 - [May 29, 1971](https://dialadead.com/show/1971-05-29) — Winterland Arena, San Francisco, CA
 - [December 5, 1971](https://dialadead.com/show/1971-12-05) — Felt Forum, Madison Square Garden, New York, NY
-- [December 9, 1971](https://dialadead.com/show/1971-12-09) — Fox Theatre, St. Louis, MO
+- [December 9, 1971](https://dialadead.com/show/1971-12-09) — The Fabulous Fox Theatre, St. Louis, MO
 - [December 15, 1971](https://dialadead.com/show/1971-12-15) — Hill Auditorium, Ann Arbor, MI
 
 ### 1972 · 14 nights
@@ -124,7 +125,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 13, 1972](https://dialadead.com/show/1972-05-13) — Lille Fairgrounds, Lille, France
 - [May 16, 1972](https://dialadead.com/show/1972-05-16) — Radio Luxembourg, Luxembourg, Luxembourg
 - [May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, Germany
-- [May 24, 1972](https://dialadead.com/show/1972-05-24) — Strand Lyceum, London, England
+- [May 24, 1972](https://dialadead.com/show/1972-05-24) — The Strand Lyceum, London, England
 
 ## CONNECTED
 

@@ -2,9 +2,9 @@
 
 # It's All Too Much
 
-The Grateful Dead played It's All Too Much on 5 nights that survive on tape, from March 18, 1995 to July 8, 1995.
+The Grateful Dead played It's All Too Much on 6 nights that survive on tape, from March 18, 1995 to July 8, 1995.
 
-**5** nights on tape
+**6** nights on tape
 
 **[Mar 18, 1995](https://dialadead.com/show/1995-03-18)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played It's All Too Much on 5 nights that survive on tape, fro
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1995: 5
+1995: 6
 
 ## THE STORY
 
@@ -36,15 +36,17 @@ Story from [“It's All Too Much” on Wikipedia](https://en.wikipedia.org/wiki/
 - 6:47[March 18, 1995](https://dialadead.com/show/1995-03-18) — The Spectrum, Philadelphia, PA
 - 6:08[March 26, 1995](https://dialadead.com/show/1995-03-26) — The Omni, Atlanta, GA
 - 6:01[June 21, 1995](https://dialadead.com/show/1995-06-21) — Knickerbocker Arena, Albany, NY
+- 5:51[July 2, 1995](https://dialadead.com/show/1995-07-02) — Deer Creek Music Center, Noblesville, IN
 
-## EVERY NIGHT (5)
+## EVERY NIGHT (6)
 
-### 1995 · 5 nights
+### 1995 · 6 nights
 
 - [March 18, 1995](https://dialadead.com/show/1995-03-18) — The Spectrum, Philadelphia, PA
 - [March 26, 1995](https://dialadead.com/show/1995-03-26) — The Omni, Atlanta, GA
 - [June 21, 1995](https://dialadead.com/show/1995-06-21) — Knickerbocker Arena, Albany, NY
 - [June 27, 1995](https://dialadead.com/show/1995-06-27) — The Palace, Auburn Hills, MI
+- [July 2, 1995](https://dialadead.com/show/1995-07-02) — Deer Creek Music Center, Noblesville, IN
 - [July 8, 1995](https://dialadead.com/show/1995-07-08) — Soldier Field, Chicago, IL
 
 ## CONNECTED

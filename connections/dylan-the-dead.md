@@ -12,7 +12,7 @@ In 1992, a bootleg of the first concert of the tour was released under the title
 
 ## HEAR ITS SONGS LIVE
 
-- [Knockin' on Heaven's Door](https://dialadead.com/song/knockin-on-heavens-door) 71
+- [Knockin' on Heaven's Door](https://dialadead.com/song/knockin-on-heavens-door) 72
 - [All Along the Watchtower](https://dialadead.com/song/all-along-the-watchtower) 122
 - [I Want You](https://dialadead.com/song/i-want-you) 2
 - [Joey](https://dialadead.com/song/joey) 3

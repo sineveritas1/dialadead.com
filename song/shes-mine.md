@@ -20,7 +20,7 @@ The Grateful Dead played She's Mine on 2 nights that survive on tape, from May 1
 
 ### 1970 · 2 nights
 
-- [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East (Late Show), New York, NY
+- [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
 - [July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York, NY
 
 ## ASK YOUR AI

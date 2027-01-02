@@ -32,7 +32,7 @@ A scheduled concert with Leonard Cohen on October 22 was moved to the [Tower The
 
 - [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 20
 - [Truckin'](https://dialadead.com/song/truckin) 17
-- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 16
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 17
 - [El Paso](https://dialadead.com/song/el-paso) 14
 - [Jack Straw](https://dialadead.com/song/jack-straw) 14
 - [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 13

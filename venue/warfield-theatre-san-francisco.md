@@ -33,9 +33,9 @@ The final show with [Bill Graham Presents](https://dialadead.com/connections/bil
 - [On the Road Again](https://dialadead.com/song/on-the-road-again) 13
 - [Dark Hollow](https://dialadead.com/song/dark-hollow) 13
 - [Monkey and the Engineer](https://dialadead.com/song/monkey-and-the-engineer) 11
+- [Little Red Rooster](https://dialadead.com/song/little-red-rooster) 10
 - [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 9
 - [To Lay Me Down](https://dialadead.com/song/to-lay-me-down) 9
-- [Cassidy](https://dialadead.com/song/cassidy) 9
 
 ## EVERY NIGHT (21)
 

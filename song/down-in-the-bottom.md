@@ -2,38 +2,41 @@
 
 # Down in the Bottom
 
-The Grateful Dead played Down in the Bottom on 6 nights that survive on tape, from November 3, 1984 to April 14, 1985.
+The Grateful Dead played Down in the Bottom on 8 nights that survive on tape, from November 3, 1984 to June 21, 1985.
 
-**6** nights on tape
+**8** nights on tape
 
 **[Nov 3, 1984](https://dialadead.com/show/1984-11-03)** first on tape
 
-**[Apr 14, 1985](https://dialadead.com/show/1985-04-14)** last on tape
+**[Jun 21, 1985](https://dialadead.com/show/1985-06-21)** last on tape
 
 [▶ PLAY EVERY VERSION](https://dialadead.com/?song=Down+in+the+Bottom)
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1984: 1, 1985: 5
+1984: 2, 1985: 6
 
 ## LONGEST VERSIONS ON TAPE
 
-- 8:34[November 3, 1984](https://dialadead.com/show/1984-11-03) — Berkeley Community Theater, Berkeley, CA
+- 8:34[November 3, 1984](https://dialadead.com/show/1984-11-03) — Berkeley Community Theatre, Berkeley, CA
+- 5:16[June 21, 1985](https://dialadead.com/show/1985-06-21) — Alpine Valley Music Theatre, East Troy, WI
 - 1:37[April 8, 1985](https://dialadead.com/show/1985-04-08) — The Spectrum, Philadelphia, PA
 
-## EVERY NIGHT (6)
+## EVERY NIGHT (8)
 
-### 1984 · 1 night
+### 1984 · 2 nights
 
-- [November 3, 1984](https://dialadead.com/show/1984-11-03) — Berkeley Community Theater, Berkeley, CA
+- [November 3, 1984](https://dialadead.com/show/1984-11-03) — Berkeley Community Theatre, Berkeley, CA
+- [December 28, 1984](https://dialadead.com/show/1984-12-28) — San Francisco Civic Auditorium, San Francisco, CA
 
-### 1985 · 5 nights
+### 1985 · 6 nights
 
 - [March 21, 1985](https://dialadead.com/show/1985-03-21) — Hampton Coliseum, Hampton, VA
-- [March 29, 1985](https://dialadead.com/show/1985-03-29) — Nassau Coliseum, Uniondale, NY
+- [March 29, 1985](https://dialadead.com/show/1985-03-29) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [April 3, 1985](https://dialadead.com/show/1985-04-03) — Providence Civic Center, Providence, RI
 - [April 8, 1985](https://dialadead.com/show/1985-04-08) — The Spectrum, Philadelphia, PA
-- [April 14, 1985](https://dialadead.com/show/1985-04-14) — Irvine Meadows, Irvine, CA
+- [April 14, 1985](https://dialadead.com/show/1985-04-14) — Irvine Meadows Amphitheatre, Irvine, CA
+- [June 21, 1985](https://dialadead.com/show/1985-06-21) — Alpine Valley Music Theatre, East Troy, WI
 
 ## ASK YOUR AI
 

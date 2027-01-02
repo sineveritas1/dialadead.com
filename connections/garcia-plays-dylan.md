@@ -8,7 +8,7 @@ Another collection, [Postcards of the Hanging](https://dialadead.com/connections
 
 ## HEAR THE NIGHTS IT NAMES
 
-- [April 28, 1985](https://dialadead.com/show/1985-04-28) — Frost Amphitheatre, Palo Alto, CA
+- [April 28, 1985](https://dialadead.com/show/1985-04-28) — Frost Amphitheatre, Stanford University, Palo Alto, CA
 - [July 2, 1989](https://dialadead.com/show/1989-07-02) — Sullivan Stadium, Foxboro, MA
 - [March 22, 1990](https://dialadead.com/show/1990-03-22) — Copps Coliseum, Hamilton, Ontario, Canada
 - [July 8, 1995](https://dialadead.com/show/1995-07-08) — Soldier Field, Chicago, IL

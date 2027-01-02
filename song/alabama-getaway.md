@@ -2,9 +2,9 @@
 
 # Alabama Getaway
 
-The Grateful Dead played Alabama Getaway on 139 nights that survive on tape, from November 4, 1979 to June 2, 1995. The most on tape from one year is 50, in 1980. The longest gap between tapes is 5.7 years, from June 18, 1989 to February 19, 1995.
+The Grateful Dead played Alabama Getaway on 140 nights that survive on tape, from November 4, 1979 to June 2, 1995. The most on tape from one year is 50, in 1980. The longest gap between tapes is 5.7 years, from June 18, 1989 to February 19, 1995.
 
-**139** nights on tape
+**140** nights on tape
 
 **[Nov 4, 1979](https://dialadead.com/show/1979-11-04)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Alabama Getaway on 139 nights that survive on tape, fro
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1979: 14, 1980: 50, 1981: 23, 1982: 11, 1983: 10, 1984: 8, 1985: 6, 1986: 5, 1987: 3, 1988: 3, 1989: 2, 1995: 4
+1979: 15, 1980: 50, 1981: 23, 1982: 11, 1983: 10, 1984: 8, 1985: 6, 1986: 5, 1987: 3, 1988: 3, 1989: 2, 1995: 4
 
 ## THE STORY
 
@@ -54,10 +54,10 @@ Story from [“Alabama Getaway” on Wikipedia](https://en.wikipedia.org/wiki/Al
 ## LONGEST VERSIONS ON TAPE
 
 - 8:54[June 18, 1989](https://dialadead.com/show/1989-06-18) — Shoreline Amphitheatre, Mountain View, CA
-- 8:43[November 30, 1979](https://dialadead.com/show/1979-11-30) — Stanley Theater, Pittsburgh, PA
+- 8:43[November 30, 1979](https://dialadead.com/show/1979-11-30) — Stanley Theatre, Pittsburgh, PA
 - 8:26[March 30, 1995](https://dialadead.com/show/1995-03-30) — The Omni, Atlanta, GA
 - 8:03[October 14, 1984](https://dialadead.com/show/1984-10-14) — Hartford Civic Center, Hartford, CT
-- 7:41[August 19, 1980](https://dialadead.com/show/1980-08-19) — Upltown Theater, Chicago, IL
+- 7:41[August 19, 1980](https://dialadead.com/show/1980-08-19) — Uptown Theatre, Chicago, IL
 
 ## WHAT CAME NEXT
 
@@ -69,22 +69,23 @@ The songs that most often followed Alabama Getaway in the same set, out of 132 t
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (139)
+## EVERY NIGHT (140)
 
-### 1979 · 14 nights
+### 1979 · 15 nights
 
 - [November 4, 1979](https://dialadead.com/show/1979-11-04) — Providence Civic Center, Providence, RI
 - [November 6, 1979](https://dialadead.com/show/1979-11-06) — The Spectrum, Philadelphia, PA
-- [November 9, 1979](https://dialadead.com/show/1979-11-09) — Community War Memorial Auditorium, Buffalo, NY
-- [November 10, 1979](https://dialadead.com/show/1979-11-10) — Crisler Arena, Ann Arbor, MI
-- [November 24, 1979](https://dialadead.com/show/1979-11-24) — Golden Hall, Community Concourse, San Diego, CA
+- [November 9, 1979](https://dialadead.com/show/1979-11-09) — Buffalo Memorial Auditorium, Buffalo, NY
+- [November 10, 1979](https://dialadead.com/show/1979-11-10) — Crisler Arena, University of Michigan, Ann Arbor, MI
+- [November 23, 1979](https://dialadead.com/show/1979-11-23) — Golden Hall, San Diego Community Concourse, San Diego, CA
+- [November 24, 1979](https://dialadead.com/show/1979-11-24) — Golden Hall, San Diego Community Concourse, San Diego, CA
 - [November 29, 1979](https://dialadead.com/show/1979-11-29) — Cleveland Public Auditorium, Cleveland, OH
-- [November 30, 1979](https://dialadead.com/show/1979-11-30) — Stanley Theater, Pittsburgh, PA
-- [December 3, 1979](https://dialadead.com/show/1979-12-03) — Uptown Theater, Chicago, IL
-- [December 5, 1979](https://dialadead.com/show/1979-12-05) — Uptown Theater, Chicago, IL
+- [November 30, 1979](https://dialadead.com/show/1979-11-30) — Stanley Theatre, Pittsburgh, PA
+- [December 3, 1979](https://dialadead.com/show/1979-12-03) — Uptown Theatre, Chicago, IL
+- [December 5, 1979](https://dialadead.com/show/1979-12-05) — Uptown Theatre, Chicago, IL
 - [December 9, 1979](https://dialadead.com/show/1979-12-09) — Kiel Auditorium, St. Louis, MO
-- [December 11, 1979](https://dialadead.com/show/1979-12-11) — Soldiers' and Sailors' Memorial Hall, Kansas City, KS
-- [December 26, 1979](https://dialadead.com/show/1979-12-26) — Oakland Auditorium, Oakland, CA
+- [December 11, 1979](https://dialadead.com/show/1979-12-11) — Soldiers and Sailors Memorial Hall, Kansas City, KS
+- [December 26, 1979](https://dialadead.com/show/1979-12-26) — Oakland Auditorium Arena, Oakland, CA
 - [December 28, 1979](https://dialadead.com/show/1979-12-28) — Oakland Auditorium Arena, Oakland, CA
 - [December 31, 1979](https://dialadead.com/show/1979-12-31) — Oakland Auditorium Arena, Oakland, CA
 
@@ -96,20 +97,20 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 1, 1980](https://dialadead.com/show/1980-05-01) — Greensboro Coliseum, Greensboro, NC
 - [May 2, 1980](https://dialadead.com/show/1980-05-02) — Hampton Coliseum, Hampton, VA
 - [May 6, 1980](https://dialadead.com/show/1980-05-06) — Rec Hall, Penn State U, State College, PA
-- [May 7, 1980](https://dialadead.com/show/1980-05-07) — Barton Hall, Cornell U, Ithaca, NY
+- [May 7, 1980](https://dialadead.com/show/1980-05-07) — Barton Hall, Cornell University, Ithaca, NY
 - [May 8, 1980](https://dialadead.com/show/1980-05-08) — Glens Falls Civic Center, Glens Falls, NY
 - [May 10, 1980](https://dialadead.com/show/1980-05-10) — Hartford Civic Center, Hartford, CT
 - [May 11, 1980](https://dialadead.com/show/1980-05-11) — Cumberland County Civic Center, Portland, ME
 - [May 12, 1980](https://dialadead.com/show/1980-05-12) — Boston Garden, Boston, MA
-- [May 14, 1980](https://dialadead.com/show/1980-05-14) — Nassau Coliseum, Uniondale, NY
-- [May 15, 1980](https://dialadead.com/show/1980-05-15) — Nassau Coliseum, Uniondale, NY
-- [May 16, 1980](https://dialadead.com/show/1980-05-16) — Nassau Coliseum, Uniondale, NY
+- [May 14, 1980](https://dialadead.com/show/1980-05-14) — Nassau Veterans Memorial Coliseum, Uniondale, NY
+- [May 15, 1980](https://dialadead.com/show/1980-05-15) — Nassau Veterans Memorial Coliseum, Uniondale, NY
+- [May 16, 1980](https://dialadead.com/show/1980-05-16) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [May 29, 1980](https://dialadead.com/show/1980-05-29) — Des Moines Civic Center, Des Moines, IA
 - [May 30, 1980](https://dialadead.com/show/1980-05-30) — Milwaukee Auditorium, Milwaukee, WI
 - [May 31, 1980](https://dialadead.com/show/1980-05-31) — Metropolitan Sports Center, Bloomington, MN
 - [June 5, 1980](https://dialadead.com/show/1980-06-05) — Compton Terrace Amphitheatre, Tempe, AZ
-- [June 7, 1980](https://dialadead.com/show/1980-06-07) — Folsom Field, Boulder, CO
-- [June 8, 1980](https://dialadead.com/show/1980-06-08) — Folsom Field, U. of Colorado, Boulder, CO
+- [June 7, 1980](https://dialadead.com/show/1980-06-07) — Folsom Field, University of Colorado, Boulder, CO
+- [June 8, 1980](https://dialadead.com/show/1980-06-08) — Folsom Field, University of Colorado, Boulder, CO
 - [June 12, 1980](https://dialadead.com/show/1980-06-12) — Portland Memorial Coliseum, Portland, OR
 - [June 13, 1980](https://dialadead.com/show/1980-06-13) — Seattle Center Coliseum, Seattle, WA
 - [June 14, 1980](https://dialadead.com/show/1980-06-14) — Spokane Coliseum, Spokane, WA
@@ -117,20 +118,20 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 20, 1980](https://dialadead.com/show/1980-06-20) — West High Auditorium, Anchorage, AK
 - [July 1, 1980](https://dialadead.com/show/1980-07-01) — San Diego Sports Arena, San Diego, CA
 - [August 16, 1980](https://dialadead.com/show/1980-08-16) — Mississippi River Festival, Edwardsville, IL
-- [August 19, 1980](https://dialadead.com/show/1980-08-19) — Upltown Theater, Chicago, IL
+- [August 19, 1980](https://dialadead.com/show/1980-08-19) — Uptown Theatre, Chicago, IL
 - [August 21, 1980](https://dialadead.com/show/1980-08-21) — Uptown Theatre, Chicago, IL
 - [August 23, 1980](https://dialadead.com/show/1980-08-23) — Alpine Valley Music Theatre, East Troy, WI
 - [August 29, 1980](https://dialadead.com/show/1980-08-29) — The Spectrum, Philadelphia, PA
 - [August 31, 1980](https://dialadead.com/show/1980-08-31) — Capital Centre, Landover, MD
-- [September 2, 1980](https://dialadead.com/show/1980-09-02) — Community War Memorial Auditorium, Rochester, NY
+- [September 2, 1980](https://dialadead.com/show/1980-09-02) — Rochester Community War Memorial Auditorium, Rochester, NY
 - [September 6, 1980](https://dialadead.com/show/1980-09-06) — State Fairgrounds, Lewiston, ME
-- [September 25, 1980](https://dialadead.com/show/1980-09-25) — Warfield Theater, San Francisco, CA
-- [September 30, 1980](https://dialadead.com/show/1980-09-30) — Warfield Theater, San Francisco, CA
-- [October 2, 1980](https://dialadead.com/show/1980-10-02) — Warfield Theater, San Francisco, CA
-- [October 4, 1980](https://dialadead.com/show/1980-10-04) — Warfield Theater, San Francisco, CA
-- [October 7, 1980](https://dialadead.com/show/1980-10-07) — Warfield Theater, San Francisco, CA
-- [October 9, 1980](https://dialadead.com/show/1980-10-09) — Warfield Theater, San Francisco, CA
-- [October 14, 1980](https://dialadead.com/show/1980-10-14) — Warfield Theater, San Francisco, CA
+- [September 25, 1980](https://dialadead.com/show/1980-09-25) — Warfield Theatre, San Francisco, CA
+- [September 30, 1980](https://dialadead.com/show/1980-09-30) — Warfield Theatre, San Francisco, CA
+- [October 2, 1980](https://dialadead.com/show/1980-10-02) — Warfield Theatre, San Francisco, CA
+- [October 4, 1980](https://dialadead.com/show/1980-10-04) — Warfield Theatre, San Francisco, CA
+- [October 7, 1980](https://dialadead.com/show/1980-10-07) — Warfield Theatre, San Francisco, CA
+- [October 9, 1980](https://dialadead.com/show/1980-10-09) — Warfield Theatre, San Francisco, CA
+- [October 14, 1980](https://dialadead.com/show/1980-10-14) — Warfield Theatre, San Francisco, CA
 - [October 18, 1980](https://dialadead.com/show/1980-10-18) — Saenger Performing Arts Center, New Orleans, LA
 - [October 22, 1980](https://dialadead.com/show/1980-10-22) — Radio City Music Hall, New York, NY
 - [October 27, 1980](https://dialadead.com/show/1980-10-27) — Radio City Music Hall, New York, NY
@@ -143,8 +144,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1981 · 23 nights
 
-- [February 27, 1981](https://dialadead.com/show/1981-02-27) — Uptown Theater, Chicago, IL
-- [March 5, 1981](https://dialadead.com/show/1981-03-05) — Stanley Theater, Pittsburgh, PA
+- [February 27, 1981](https://dialadead.com/show/1981-02-27) — Uptown Theatre, Chicago, IL
+- [March 5, 1981](https://dialadead.com/show/1981-03-05) — Stanley Theatre, Pittsburgh, PA
 - [March 7, 1981](https://dialadead.com/show/1981-03-07) — Cole Field House, U of Maryland, College Park, MD
 - [March 14, 1981](https://dialadead.com/show/1981-03-14) — Hartford Civic Center, Hartford, CT
 - [March 21, 1981](https://dialadead.com/show/1981-03-21) — Rainbow Theater, London, England
@@ -152,7 +153,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 30, 1981](https://dialadead.com/show/1981-04-30) — Greensboro Coliseum, Greensboro, NC
 - [May 1, 1981](https://dialadead.com/show/1981-05-01) — Hampton Coliseum, Hampton, VA
 - [May 5, 1981](https://dialadead.com/show/1981-05-05) — Glens Falls Civic Center, Glens Falls, NY
-- [May 6, 1981](https://dialadead.com/show/1981-05-06) — Nassau Coliseum, Uniondale, NY
+- [May 6, 1981](https://dialadead.com/show/1981-05-06) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [May 12, 1981](https://dialadead.com/show/1981-05-12) — New Haven Coliseum, New Haven, CT
 - [May 17, 1981](https://dialadead.com/show/1981-05-17) — Onondaga County War Memorial, Syracuse, NY
 - [July 2, 1981](https://dialadead.com/show/1981-07-02) — The Summit, Houston, TX
@@ -165,45 +166,45 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 13, 1981](https://dialadead.com/show/1981-10-13) — Walter Koebel Halle, Rüsselsheim, Germany
 - [October 15, 1981](https://dialadead.com/show/1981-10-15) — Club Melk Weg, Amsterdam, Netherlands
 - [December 5, 1981](https://dialadead.com/show/1981-12-05) — Market Square Arena, Indianapolis, IN
-- [December 26, 1981](https://dialadead.com/show/1981-12-26) — Oakland Auditorium, Oakland, CA
+- [December 26, 1981](https://dialadead.com/show/1981-12-26) — Oakland Auditorium Arena, Oakland, CA
 
 ### 1982 · 11 nights
 
-- [February 19, 1982](https://dialadead.com/show/1982-02-19) — Golden Hall - San Diego Community Concourse, San Diego, CA
+- [February 19, 1982](https://dialadead.com/show/1982-02-19) — Golden Hall, San Diego Community Concourse, San Diego, CA
 - [March 13, 1982](https://dialadead.com/show/1982-03-13) — Reno Centennial Coliseum, Reno, NV
 - [April 3, 1982](https://dialadead.com/show/1982-04-03) — The Scope, Norfolk, VA
-- [April 9, 1982](https://dialadead.com/show/1982-04-09) — War Memorial Auditorium, Rochester, NY
+- [April 9, 1982](https://dialadead.com/show/1982-04-09) — Rochester Community War Memorial Auditorium, Rochester, NY
 - [May 28, 1982](https://dialadead.com/show/1982-05-28) — Moscone Convention Center, San Francisco, CA
 - [July 31, 1982](https://dialadead.com/show/1982-07-31) — Manor Downs, Austin, TX
 - [August 8, 1982](https://dialadead.com/show/1982-08-08) — Alpine Valley Music Theatre, East Troy, WI
 - [September 12, 1982](https://dialadead.com/show/1982-09-12) — Lakeland Civic Center, Lakeland, FL
-- [September 23, 1982](https://dialadead.com/show/1982-09-23) — Veterans' Memorial Coliseum, New Haven, CT
-- [October 9, 1982](https://dialadead.com/show/1982-10-09) — Frost Amphitheatre, Palo Alto, CA
+- [September 23, 1982](https://dialadead.com/show/1982-09-23) — Veterans Memorial Coliseum, New Haven, CT
+- [October 9, 1982](https://dialadead.com/show/1982-10-09) — Frost Amphitheatre, Stanford University, Palo Alto, CA
 - [December 30, 1982](https://dialadead.com/show/1982-12-30) — Oakland Auditorium Arena, Oakland, CA
 
 ### 1983 · 10 nights
 
 - [April 12, 1983](https://dialadead.com/show/1983-04-12) — Broome County Arena, Binghamton, NY
-- [April 23, 1983](https://dialadead.com/show/1983-04-23) — Veterans' Memorial Coliseum, New Haven, CT
+- [April 23, 1983](https://dialadead.com/show/1983-04-23) — Veterans Memorial Coliseum, New Haven, CT
 - [June 21, 1983](https://dialadead.com/show/1983-06-21) — Merriweather Post Pavilion, Columbia, MD
-- [August 20, 1983](https://dialadead.com/show/1983-08-20) — Frost Amphitheatre - Stanford University, Palo Alto, CA
+- [August 20, 1983](https://dialadead.com/show/1983-08-20) — Frost Amphitheatre, Stanford University, Palo Alto, CA
 - [August 31, 1983](https://dialadead.com/show/1983-08-31) — Silva Hall, Hult Center, Eugene, OR
 - [September 6, 1983](https://dialadead.com/show/1983-09-06) — Red Rocks Amphitheatre, Morrison, CO
 - [September 11, 1983](https://dialadead.com/show/1983-09-11) — Santa Fe Downs, Santa Fe, NM
 - [September 24, 1983](https://dialadead.com/show/1983-09-24) — Santa Cruz County Fairgrounds, Watsonville, CA
 - [October 14, 1983](https://dialadead.com/show/1983-10-14) — Hartford Civic Center, Hartford, CT
-- [October 30, 1983](https://dialadead.com/show/1983-10-30) — Marin County Veterans Auditorium, San Rafael, CA
+- [October 30, 1983](https://dialadead.com/show/1983-10-30) — Marin Veterans Memorial Auditorium, San Rafael, CA
 
 ### 1984 · 8 nights
 
-- [March 31, 1984](https://dialadead.com/show/1984-03-31) — Marin County Veterans Auditorium, San Rafael, CA
+- [March 31, 1984](https://dialadead.com/show/1984-03-31) — Marin Veterans Memorial Auditorium, San Rafael, CA
 - [April 21, 1984](https://dialadead.com/show/1984-04-21) — Philadelphia Civic Center, Philadelphia, PA
 - [April 27, 1984](https://dialadead.com/show/1984-04-27) — Providence Civic Center, Providence, RI
-- [June 12, 1984](https://dialadead.com/show/1984-06-12) — Red Rocks Amphitheater, Morrison, CO
+- [June 12, 1984](https://dialadead.com/show/1984-06-12) — Red Rocks Amphitheatre, Morrison, CO
 - [June 23, 1984](https://dialadead.com/show/1984-06-23) — City Island, Harrisburg, PA
-- [July 3, 1984](https://dialadead.com/show/1984-07-03) — Starlight Theater, Kansas City, MO
+- [July 3, 1984](https://dialadead.com/show/1984-07-03) — Starlight Theatre, Kansas City, MO
 - [October 14, 1984](https://dialadead.com/show/1984-10-14) — Hartford Civic Center, Hartford, CT
-- [November 3, 1984](https://dialadead.com/show/1984-11-03) — Berkeley Community Theater, Berkeley, CA
+- [November 3, 1984](https://dialadead.com/show/1984-11-03) — Berkeley Community Theatre, Berkeley, CA
 
 ### 1985 · 6 nights
 
@@ -218,25 +219,25 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [March 24, 1986](https://dialadead.com/show/1986-03-24) — The Spectrum, Philadelphia, PA
 - [April 18, 1986](https://dialadead.com/show/1986-04-18) — Berkeley Community Theatre, Berkeley, CA
-- [June 21, 1986](https://dialadead.com/show/1986-06-21) — Greek Theatre, U. Of California, Berkeley, CA
+- [June 21, 1986](https://dialadead.com/show/1986-06-21) — Greek Theatre, University of California, Berkeley, CA
 - [July 2, 1986](https://dialadead.com/show/1986-07-02) — Rubber Bowl, University of Akron, Akron, OH
-- [December 17, 1986](https://dialadead.com/show/1986-12-17) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
+- [December 17, 1986](https://dialadead.com/show/1986-12-17) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1987 · 3 nights
 
 - [March 27, 1987](https://dialadead.com/show/1987-03-27) — Hartford Civic Center, Hartford, CT
-- [April 19, 1987](https://dialadead.com/show/1987-04-19) — Irvine Meadows, Irvine, CA
-- [June 21, 1987](https://dialadead.com/show/1987-06-21) — Greek Theatre - University of California, Berkeley, CA
+- [April 19, 1987](https://dialadead.com/show/1987-04-19) — Irvine Meadows Amphitheatre, Irvine, CA
+- [June 21, 1987](https://dialadead.com/show/1987-06-21) — Greek Theatre, University of California, Berkeley, CA
 
 ### 1988 · 3 nights
 
-- [March 16, 1988](https://dialadead.com/show/1988-03-16) — Henry J Kaiser Convention Center, Oakland, CA
-- [April 4, 1988](https://dialadead.com/show/1988-04-04) — Civic Center, Hartford, CT
+- [March 16, 1988](https://dialadead.com/show/1988-03-16) — Henry J. Kaiser Convention Center, Oakland, CA
+- [April 4, 1988](https://dialadead.com/show/1988-04-04) — Hartford Civic Center, Hartford, CT
 - [September 14, 1988](https://dialadead.com/show/1988-09-14) — Madison Square Garden, New York, NY
 
 ### 1989 · 2 nights
 
-- [February 12, 1989](https://dialadead.com/show/1989-02-12) — Great Western Forum, Inglewood, CA
+- [February 12, 1989](https://dialadead.com/show/1989-02-12) — Great Western LA Forum, Inglewood, CA
 - [June 18, 1989](https://dialadead.com/show/1989-06-18) — Shoreline Amphitheatre, Mountain View, CA
 
 ### 1995 · 4 nights

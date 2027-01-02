@@ -2,7 +2,7 @@ song,date,venue,city,seconds,bpm,quietest_at_seconds,shape
 Morning Dew,1967-01-14,"Polo Field, Golden Gate Park","San Francisco, CA",551,,285,▂▆▇▇█▇▇▇▇▇▇▇▇▇▇█▇▇▇▇▇▇▆▇█▇▇▇▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇█▇▇▇██▇▇█▇█████▇▆
 Morning Dew,1967-01-27,Avalon Ballroom,"San Francisco, CA",384,,227,▃▅▆▆▆▇▆▆▆▆▇▇▇▆▇▇▇▇█▇▇▇▇▇▇▇▇▇▇▇▇█▇▇▆▆▇▇▇▇▇▇▇▇█▇▇▇▇▇▇▇▇▇▇▇▇▇▇▃
 Morning Dew,1967-03-18,Winterland Arena,"San Francisco, CA",315,,257,▁▂▄▄▄▄▄▃▂▃▂▃▂▄▃▅▃▆▄▄▄▅▃▅▅▄▆▅▅▅▆▅▅▅▅▆▆▆▅▆▆▆▆▆▆▅▅▄▂▄▅▇▇▇▇▇▇▇█▃
-Morning Dew,1967-08-05,O'Keefe Center,"Toronto, Ontario, Canada",337,,250,▁▆▇▆▄▃▁▂▃▂▂▂▄▄▄▃▂▂▄▃▅▄▅▆▅▄▅▄▄▅▅▄▅▅▅▅▆▇▆▆▆▆▃▁▂▂▅▄▆▆▆▆▆▅▄▁▁▁▁▁
+Morning Dew,1967-08-05,O'Keefe Center,"Toronto, Ontario, Canada",344,,249,▆▇▅▅▄▂▂▃▂▂▂▃▄▃▅▂▂▃▃▅▅▅▅▅▅▅▄▄▅▆▅▅▅▅▅▅▅▆▆▆▅▃▁▂▂▅▅▆▅▆▆▆▆▃▁▁▁▁▁▁
 Morning Dew,1967-09-15,Hollywood Bowl,"Hollywood, CA",360,94,135,▄▆▆▅▄▅▅▅▅▆▅▆▆▆▅▅▆▆▆▇▇▆▄▆▇▇▆▇▆▇▆▆▅▇▇▇▆▆▆▅▆▆▆▇▆▇▇▇▇▆▇▇▇▇▆▇▇▆▅▆
 Morning Dew,1967-10-22,Winterland Arena,"San Francisco, CA",441,,272,▁▂▅▃▂▂▁▁▁▁▁▁▁▁▁▂▂▂▂▃▂▂▃▂▂▃▂▂▂▂▂▂▂▂▂▁▁▁▂▂▃▃▃▃▄▃▂▂▂▂▂▂▄▅▅▅▅▅▇▃
 Morning Dew,1967-11-10,Shrine Auditorium,"Los Angeles, CA",396,,257,▅▅▅▄▂▂▂▂▃▃▄▅▅▄▄▄▅▆▆▅▅▅▅▅▆▇▇▇▇▇▆▇▇▇▇▇▆▆▅▅▅▆▇▇▇█▇▇▇▇▇▇▇▇▇▇▇▇▇▁
@@ -41,13 +41,13 @@ Morning Dew,1969-05-29,"Robertson Gym, U.C.S.B.","Santa Barbara, CA",613,,332,�
 Morning Dew,1969-05-30,Springer's Inn,"Portland, OR",585,78,351,▁▃▅▅▄▃▄▂▂▄▃▄▄▃▅▆▅▅▂▃▄▅▅▄▂▅▅▅▅▅▆▃▂▃▁▁▂▁▃▃▃▃▄▄▅▅▆▆▆▆▆▆▇▇▆▆▇▇▁▁
 Morning Dew,1969-06-05,Fillmore West,"San Francisco, CA",581,77,353,▃▆▅▅▄▅▄▃▆▆▆▅▅▆▇▇▆▅▅▆▅▅▅▄▇▆▇▇▇▇▇▃▃▃▂▂▂▂▅▅▄▆▆▆▆▇▇▇▆▅▅▅▅▆▆▆▆▅▁▁
 Morning Dew,1969-06-13,Fresno Convention Center,"Fresno, CA",561,,337,▃▄▅▃▂▃▂▂▄▃▃▃▂▃▅▆▆▅▃▅▆▆▅▃▅▅▇▇▆▇▇▄▂▃▁▁▁▁▃▂▃▃▄▅▅▅▆▇▆▆▆▆▇▇▇▇▇█▂▁
-Morning Dew,1969-07-03,Reed's Ranch,"Colorado Springs, CO",620,76,367,▃▅▆▅▃▄▃▂▃▅▄▄▂▄▆▇▇▆▅▄▅▅▄▂▅▇▇▇▇▇▆▂▂▄▂▂▂▄▄▅▄▅▅▆▆▇▇▇▆▆▆▇▇▇▇▇▇▇█▄
+Morning Dew,1969-07-03,Reed's Ranch,"Colorado Springs, CO",620,76,362,▃▅▆▅▃▄▃▂▃▅▄▄▂▄▆▇▇▆▅▄▅▅▅▂▅▆▇▇▇▇▆▂▂▄▂▂▂▄▄▄▅▅▅▆▆▇▇▇▆▆▆▇▇▇▇▇▇▇█▄
 Morning Dew,1969-07-05,Electric Theater,"Chicago, IL",615,,338,▃▄▄▂▃▁▁▂▂▂▂▂▄▄▄▃▂▄▄▅▂▃▅▆▆▅▆▄▁▂▁▁▁▁▁▁▁▁▁▂▃▄▂▄▅▅▅▆▅▅▆▆▆▆▇▆▆▆▆▁
 Morning Dew,1969-07-07,Piedmont Park,"Atlanta, GA",626,,365,▃▅▅▅▅▅▅▇▆▅▄▇▇▆▄▄▄▅▆▅▃▃▆▇▇▇█▅▃▄▃▂▂▁▂▂▁▃▃▃▅▆▆▇▇▇▆▇▇▇▆▇▇▇▇▇▆▇▃▁
 Morning Dew,1969-08-21,Green Lake Aqua Theater,"Seattle, WA",615,,359,▄▅▅▃▂▃▁▂▃▂▃▂▁▂▅▅▄▃▄▆▆▆▃▃▅▇▇▇▇▅▁▂▁▁▁▁▁▁▁▁▁▂▃▃▄▄▅▆▆▆▇▆▆▆█▆▇▇▇▆
 Morning Dew,1969-08-30,Family Dog at the Great Highway,"San Francisco, CA",659,,395,▂▅▅▄▃▃▁▁▂▄▃▃▃▄▅▆▆▄▃▃▅▆▃▂▄▅▅▅▅▅▃▁▃▂▁▁▁▁▁▁▁▁▂▂▃▃▄▅▅▅▅▆▇▆▆▇▆▆▇▂
 Morning Dew,1969-09-01,Baton Rouge Int. Speedway,"Prairieville, LA",640,,373,▂▄▄▄▂▂▁▁▂▃▂▃▁▃▄▆▅▄▄▃▄▄▃▂▅▆▆▇▇▇▃▂▄▁▁▁▁▂▁▃▃▄▅▆▆▇▇▇▇▇▇▇▇█▇█▇▆▇▅
-Morning Dew,1969-09-27,Fillmore East (Early show),"New York, NY",635,73,392,▅▆▆▄▅▄▅▅▆▅▅▄▄▇▇▆▆▄▂▅▆▆▅▄▇▇▆▆▇▆▃▂▄▃▂▂▁▁▂▃▅▅▆▇▇▆▆▆▆▆▇▆▆▆▆▆▃▂▂▂
+Morning Dew,1969-09-27,Fillmore East,"New York, NY",635,73,392,▅▆▆▄▅▄▅▅▆▅▅▄▄▇▇▆▆▄▂▅▆▆▅▄▇▇▆▆▇▆▃▂▄▃▂▂▁▁▂▃▅▅▆▇▇▆▆▆▆▆▇▆▆▆▆▆▃▂▂▂
 Morning Dew,1969-11-01,Family Dog at the Great Highway,"San Francisco, CA",682,,415,▁▅▄▅▃▃▂▂▃▂▂▂▂▃▆▇▅▃▅▄▆▄▄▅▆▆▆▆▆▃▁▂▁▁▁▁▁▁▂▃▃▂▃▄▅▅▆▆▆▆▆▆▆▇▇▇▆█▅▁
 Morning Dew,1969-11-07,Fillmore Auditorium,"San Francisco, CA",724,,380,▃▃▃▃▃▂▁▄▅▂▂▃▅▆▆▃▂▆▅▃▃▆▆▅▅▅▄▂▂▃▁▁▁▁▁▁▁▂▃▄▄▄▅▅▅▅▅▅▅▆▆▅▆▆▁▁▁▁▁▁
 Morning Dew,1969-12-10,Thelma Theater,"Los Angeles, CA",754,,496,▁▁▁▁▁▁▁▁▁▁▁▁▅▄▃▃▂▂▄▄▂▂▅▅▄▂▃▅▄▂▅▆▆▇▅▂▃▁▁▁▁▁▂▂▃▄▅▇▇█▇▇▇▇▇▆▇▇▇▁
@@ -59,16 +59,16 @@ Morning Dew,1970-03-01,Family Dog at the Great Highway,"San Francisco, CA",592,7
 Morning Dew,1970-03-24,Pirates World,"Dania, FL",310,78,253,▄▅▆▅▆▅▆▆▅▅▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▆▅▅▅▆▇▇▇▇▇▆▆▅▆▅▅▅▅▅▆▃▁▁▁▁▁▁▁▁▁▂
 Morning Dew,1970-05-02,Harpur College,"Binghamton, NY",771,66,418,▂▄▄▃▂▃▂▃▄▃▄▃▂▅▆▆▄▄▅▅▄▁▃▆▆▆▇▆▂▂▂▁▁▁▁▁▁▃▂▄▅▅▆▇▆▇▇▇▇▇▇▇▇▇█▁▁▁▁▁
 Morning Dew,1970-05-06,"Kresge Plaza, Massachusetts Institute of Technology","Cambridge, MA",675,76,394,▁▇▇▇▄▃▄▂▂▅▄▄▄▃▆▆▅▅▄▆▆▅▃▆▇▇▇▇▇▄▄▄▂▂▂▁▂▂▃▆▇▇▇▇▇▇▇▇▆██▇▇▇█▇▇█▇▅
-Morning Dew,1970-05-15,Fillmore East (Late Show),"New York, NY",657,,378,▁▃▂▃▂▂▁▁▂▃▂▁▂▃▄▄▂▁▂▃▄▃▂▂▃▃▄▃▄▃▁▂▁▁▁▁▁▁▁▁▂▂▃▄▄▄▄▄▄▄▄▄▄▄▄▄▇▃▁▁
+Morning Dew,1970-05-15,Fillmore East,"New York, NY",657,,378,▁▃▂▃▂▂▁▁▂▃▂▁▂▃▄▄▂▁▂▃▄▃▂▂▃▃▄▃▄▃▁▂▁▁▁▁▁▁▁▁▂▂▃▄▄▄▄▄▄▄▄▄▄▄▄▄▇▃▁▁
 Morning Dew,1970-06-06,Fillmore West,"San Francisco, CA",515,77,296,▄▅▅▄▃▃▂▂▂▃▃▃▄▃▃▄▇▆▅▆▄▄▅▆▆▇▇▇▇▅▃▂▂▂▁▁▂▂▃▃▄▅▅▆▆▇▇▇▇▇▇▇▇▇▇▇▆▇▇▁
 Morning Dew,1970-07-11,Fillmore East,"New York, NY",609,,365,█▅▄▄▃▄▃▃▄▄▄▃▃▄▆▅▅▄▄▅▅▅▅▄▅▅▆▆▆▆▆▄▃▂▂▁▂▂▂▂▂▃▄▅▅▅▆▆▇▇▇▇▇▇▇▇▇▇▆▃
 Morning Dew,1970-10-11,"Marion Shea Auditorium, Paterson State College","Wayne, NJ",505,,316,▆▇▇▇▅▅▅▅▅▅▆▅▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇▆▆▇▇██▇▇▅▅▅▅▅▅▅▆▅▆▅▆▆▆▆▆▇▇▇▇▇▇█▃
-Morning Dew,1970-11-08,Capitol Theater,"Port Chester, NY",758,77,322,▄▅▅▃▄▃▅▄▄▄▄▅▅▄▄▆▆▄▅▅▆▆▆▆▂▄▄▃▄▄▃▃▃▄▄▅▅▅▅▆▆▇▇▇█████▇▇▇██▅▄▅▄▄▄
+Morning Dew,1970-11-08,Capitol Theatre,"Port Chester, NY",758,77,322,▄▅▅▃▄▃▅▄▄▄▄▅▅▄▄▆▆▄▅▅▆▆▆▆▂▄▄▃▄▄▃▃▃▄▄▅▅▅▅▆▆▇▇▇█████▇▇▇██▅▄▅▄▄▄
 Morning Dew,1970-11-09,Action House,"Island Park, NY",566,,368,▄▅▅▃▃▃▃▃▄▄▅▅▄▄▅▆▆▆▆▆▆▆▆▇▇▆▆▇██▇▇▄▄▃▃▄▃▂▃▃▃▄▄▅▄▆▆▆▅▄▄▅▅▅▅▄▄▄▂
 Morning Dew,1970-11-29,Club Agora,"Columbus, OH",631,,326,▆▇▆▃▅▅▅▅▅▅▅▅▆▇▆▆▅▆▆▆▆▅▅▇▇▆▆▆▆▄▃▄▄▅▅▅▄▄▄▅▅▄▅▄▅▇▆▆▇▇▇▇▇▇▇█▇▇▆▃
 Morning Dew,1970-12-26,Legion Stadium,"El Monte, CA",759,74,430,▁▁▂▄▄▂▂▂▂▃▃▃▂▄▅▅▄▃▄▅▄▃▃▄▅▅▅▃▂▂▁▂▁▁▁▁▂▃▃▃▄▅▆▆▆▆▆▆▆▆▆▇▇▆▇▄▁▁▁▁
 Morning Dew,1970-12-28,Legion Stadium,"El Monte, CA",593,71,395,▂▃▃▃▁▂▁▁▂▂▃▂▂▃▃▅▄▅▅▆▃▄▆▄▂▂▂▃▃▃▃▃▁▂▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▃▃▃▃▃▄▃▄▆▆▁
-Morning Dew,1971-02-23,Capitol Theater,"Port Chester, NY",825,60,474,▅▅▄▂▂▂▂▃▂▂▂▂▅▆▅▆▆▅▇█▆▅▅▇▇▆▇▇▂▂▁▁▁▁▁▁▁▂▃▄▅▆▆▆▆▇▇█▇▂▁▁▁▁▁▁▁▁▁▁
+Morning Dew,1971-02-23,Capitol Theatre,"Port Chester, NY",825,60,474,▅▅▄▂▂▂▂▃▂▂▂▂▅▆▅▆▆▅▇█▆▅▅▇▇▆▇▇▂▂▁▁▁▁▁▁▁▂▃▄▅▆▆▆▆▇▇█▇▂▁▁▁▁▁▁▁▁▁▁
 Morning Dew,1971-04-04,Manhattan Center,"New York, NY",642,76,369,▄▄▄▄▃▃▂▂▄▄▄▄▅▇▇▇▆▆▆▆▆▄▄▃▅▆▆▆▆▄▃▂▂▂▂▂▂▄▅▅▅▆▆▆▆▆▇▆▆▇▃▁▁▁▁▁▁▁▁▁
 Morning Dew,1971-04-28,Fillmore East,"New York, NY",759,76,367,▆▆▆▄▄▃▄▄▅▄▄▆▆▆▅▆▇▅▄▅▇▇▆▇▄▃▃▃▂▂▂▃▂▃▂▃▂▃▄▅▆▆▇▇▇▆▇▇▇▇▇▇█▃▁▁▁▁▁▁
 Morning Dew,1971-04-29,Fillmore East,"New York, NY",661,68,397,▂▆▅▅▃▂▂▂▃▃▃▂▁▂▄▄▄▄▃▂▃▃▃▃▄▄▅▅▅▆▃▁▁▁▁▁▁▁▁▁▂▂▃▃▄▅▆▆▆▆▆▇▇▇▆▂▁▁▁▁
@@ -79,19 +79,19 @@ Morning Dew,1972-05-11,Rotterdam Civic Hall,"Rotterdam, Netherlands",715,,447,�
 Morning Dew,1972-05-18,Kongressaal - Deutsches Museum,"Munich, Germany",681,56,431,▂▄▅▄▃▃▃▃▄▄▄▅▄▃▅▅▆▅▆▅▃▃▅▆▆▆▄▄▄▅▆▇▆▇▆▄▂▁▂▂▁▁▂▁▂▃▃▄▄▅▅▆▆▇▇▇██▆▂
 Morning Dew,1972-05-23,The Strand Lyceum,"London, England",687,59,464,▂▃▃▄▂▃▂▂▂▃▃▄▃▂▄▄▅▅▅▅▅▅▅▆▆▄▄▄▅▆▆▆▇▆▃▁▂▂▂▂▁▂▂▃▃▃▃▅▆▆▆▆▆▆▇▇▇▆▇▃
 Morning Dew,1972-05-26,The Strand Lyceum,"London, England",709,54,514,▃▄▅▄▃▄▄▃▅▄▄▄▄▃▄▅█▆▆▆▃▄▄▆▇▆▄▄▃▅▇▇▆▅▆▆▃▂▁▂▃▂▁▁▁▂▂▃▅▆▆▆▆▆▆▇▇▇▇▅
-Morning Dew,1972-07-22,Paramount Northwest Theater,"Seattle, WA",727,61,430,▁▃▂▃▃▂▃▂▃▃▃▃▃▂▄▄▃▃▃▃▄▄▅▃▃▄▅▅▅▅▅▃▁▁▁▁▁▁▂▂▂▂▄▄▅▅▅▅▅▅▅▆▆▆▆▆█▃▁▁
-Morning Dew,1972-08-24,Berkeley Community Theater,"Berkeley, CA",823,,466,▁▁▂▂▁▁▁▁▃▃▃▂▃▄▃▆▅▅▅▅▆▃▂▃▅▅▅▅▄▁▂▁▁▁▁▁▁▁▁▁▂▂▄▅▅▅▅▅▅▆▆▅▆▆▆▇▅▁▁▁
+Morning Dew,1972-07-22,Paramount Northwest Theater,"Seattle, WA",722,61,427,▂▃▃▃▄▂▃▂▃▅▃▄▃▄▄▅▃▄▄▄▅▅▆▄▃▅▆▆▆▅▆▄▂▂▁▁▁▂▂▂▂▃▄▄▅▅▅▆▆▆▆▆▆▆▇▆▇▅▁▁
+Morning Dew,1972-08-24,Berkeley Community Theatre,"Berkeley, CA",823,,466,▁▁▂▂▁▁▁▁▃▃▃▂▃▄▃▆▅▅▅▅▆▃▂▃▅▅▅▅▄▁▂▁▁▁▁▁▁▁▁▁▂▂▄▅▅▅▅▅▅▆▆▅▆▆▆▇▅▁▁▁
 Morning Dew,1972-09-16,Boston Music Hall,"Boston, MA",725,60,465,▃▃▃▃▃▃▂▃▃▃▃▄▃▃▄▅▅▆▃▃▃▇█▇▆▇▆▇▇▅▃▃▂▁▂▂▁▁▁▁▂▂▃▃▃▄▄▄▅▅▅▅▆▃▁▁▁▁▁▁
 Morning Dew,1972-09-21,The Spectrum,"Philadelphia, PA",708,,442,▃▄▃▂▂▂▁▂▃▂▃▂▂▃▄▄▅▄▃▃▄▄▅▄▃▄▅▅▅▅▅▄▂▁▁▂▁▁▁▂▂▂▃▂▃▄▅▅▅▅▆▅▆▆▆▇█▄▁▁
 Morning Dew,1972-09-27,Stanley Theatre,"Jersey City, NJ",717,,424,▃▄▄▄▄▄▃▄▄▄▅▄▄▅▆▆▆▄▄▆▆▆▄▄▆▇██▇▇▄▂▂▂▂▁▂▂▃▂▂▂▁▂▃▅▆▅▅▆▅▆▅▅▆▆▆▅▁▁
-Morning Dew,1972-10-02,Springfield Civic Center,"Springfield, MA",815,,509,▂▅▄▃▃▃▃▃▄▄▄▄▃▅▆▆▇▅▄▅▇▇▆▄▄▇▇█▇▇▄▂▂▂▂▂▁▁▂▂▃▃▄▅▅▅▆▇▇▇▇█▇▂▁▁▁▁▁▁
-Morning Dew,1972-10-18,Fox Theatre,"St. Louis, MO",666,59,455,▂▄▄▄▂▂▂▁▂▃▂▂▂▂▂▃▄▅▅▃▄▄▃▃▃▂▂▅▆▆▆▆▆▇▅▂▂▂▂▁▁▁▁▁▂▂▁▂▃▃▄▅▅▆▆▇▇█▇▇
+Morning Dew,1972-10-02,Springfield Civic Center Arena,"Springfield, MA",815,,509,▂▅▄▃▃▃▃▃▄▄▄▄▃▅▆▆▇▅▄▅▇▇▆▄▄▇▇█▇▇▄▂▂▂▂▂▁▁▂▂▃▃▄▅▅▅▆▇▇▇▇█▇▂▁▁▁▁▁▁
+Morning Dew,1972-10-18,The Fabulous Fox Theatre,"St. Louis, MO",666,59,455,▂▄▄▄▂▂▂▁▂▃▂▂▂▂▂▃▄▅▅▃▄▄▃▃▃▂▂▅▆▆▆▆▆▇▅▂▂▂▂▁▁▁▁▁▂▂▁▂▃▃▄▅▅▆▆▇▇█▇▇
 Morning Dew,1972-10-21,Vanderbilt University,"Nashville, TN",724,56,440,▂▃▄▄▂▂▂▁▁▃▂▃▂▁▂▂▅▄▄▃▃▄▅▅▄▂▂▆▆▇▇▆▆▄▃▁▁▁▁▁▂▁▁▃▂▁▂▄▅▆▅▅▅▅▅▆▆▇▄▁
 Morning Dew,1972-10-27,Veterans' Memorial Hall,"Columbus, OH",712,,487,▁▃▄▃▂▂▃▃▂▅▃▄▄▃▄▅▆▆▇▃▃▆▆█▇▅▅██▇▇▆▇▅▂▂▂▁▂▁▁▁▁▁▁▂▃▄▅▅▅▆▇▆▇▆▇▄▄▃
 Morning Dew,1972-11-13,Soldiers and Sailors Memorial Hall,"Kansas City, KS",693,60,456,▃▃▃▂▂▂▂▁▂▃▁▂▂▁▃▄▅▆▆▅▅▅▇▆▅▄▅▆▇█▇▇█▄▁▁▂▂▁▁▁▁▁▂▁▁▄▅▅▇▇▇▇▇▇▇▇▆▃▁
 Morning Dew,1972-12-15,Long Beach Arena,"Long Beach, CA",784,,470,▁▂▂▂▂▃▂▁▂▂▂▂▁▃▄▄▄▄▂▃▄▄▅▄▄▅▆▆▆▆▆▃▂▁▁▁▁▁▁▂▁▁▁▁▁▂▂▄▅▅▆▆▇▆▇▆▇▇▆▁
 Morning Dew,1972-12-31,Winterland Arena,"San Francisco, CA",818,,464,▁▂▃▂▂▁▁▂▂▂▂▂▂▃▄▄▄▄▃▄▅▄▅▅▇▇▇▇▆▃▂▁▁▁▁▁▁▁▁▂▃▃▂▂▂▃▄▄▅▆▆▆▇▇▇█▇▆▁▁
-Morning Dew,1973-03-16,Nassau Coliseum,"Uniondale, NY",701,59,432,▁▁▂▁▂▁▁▁▂▁▂▁▁▃▄▃▄▃▄▄▆▆▇▄▄▅▇▇▆▇▇▅▂▂▂▁▁▁▁▁▂▂▁▁▁▂▃▃▅▆▇▆▇▇▇▇▇▇▅▁
+Morning Dew,1973-03-16,Nassau Veterans Memorial Coliseum,"Uniondale, NY",701,59,432,▁▁▂▁▂▁▁▁▂▁▂▁▁▃▄▃▄▃▄▄▆▆▇▄▄▅▇▇▆▇▇▅▂▂▂▁▁▁▁▁▂▂▁▁▁▂▃▃▅▆▇▆▇▇▇▇▇▇▅▁
 Morning Dew,1973-03-26,Baltimore Civic Center,"Baltimore, MD",748,53,468,▃▃▃▃▁▂▁▁▁▃▂▂▂▂▂▄▄▆▅▃▄▄▄▄▄▆▇▆▆▆▆▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▃▄▅▆▇▇█▇▇█▅▁
 Morning Dew,1973-06-10,Robert F. Kennedy Stadium,"Washington, DC",678,60,458,▄▅▆▇▇▅▄▄▅▅▅▅▄▄▅▇▆▇▅▃▄▇▆▃▃▅▇▆▆▅▆▆▅▃▂▂▂▂▂▂▂▂▃▃▃▃▄▅▅▆▆▆▇▇▇▇▇▇▂▁
 Morning Dew,1973-06-29,Universal Amphitheatre,"Universal City, CA",735,,423,▅▅▃▃▂▂▂▂▂▂▂▃▂▃▄▅▄▄▃▂▃▄▅▅▂▂▅▆▆▆▆▅▅▂▁▃▃▃▃▃▄▅▄▄▆▆█▆▅▅▆▆▆▆▆▇▅▁▁▁
@@ -103,7 +103,7 @@ Morning Dew,1973-11-10,Winterland Arena,"San Francisco, CA",718,,455,▆▆▆�
 Morning Dew,1973-11-17,"Pauley Pavilion, UCLA","Los Angeles, CA",814,57,509,▅▅▅▃▂▃▂▁▃▂▂▃▂▃▅▅▆▅▃▄▆▆▅▄▅▇▇▆▇▇▄▁▂▁▁▁▁▁▁▁▁▁▂▂▂▃▃▅▆▆▆▆▆▇▇▇▆█▇▇
 Morning Dew,1973-11-21,Denver Coliseum,"Denver, CO",753,58,477,▂▂▃▂▁▁▁▁▂▂▁▁▁▁▂▅▄▅▃▅▆▅▄▅▂▂▄▇▇▇▇▇▄▁▁▁▁▁▁▁▁▂▁▁▂▃▅▅▅▅▇▆▆▆▇▇██▂▁
 Morning Dew,1973-11-30,Boston Music Hall,"Boston, MA",869,,478,▁▆▇▄▂▂▂▃▆▆▄▄▇▆▆▅▄▆▅▇▅▄▆▅▃▃▃▂▂▂▄▂▂▂▂▂▂▄▃▃▄▅▇▇▇▇█▇▆▅▅▆▆▆▆▅▂▁▁▁
-Morning Dew,1973-12-02,Music Hall,"Boston, MA",861,,517,▅▄▃▂▂▂▂▂▃▃▄▃▃▇▅▆▇▃▃▇▅▆▆▄▆▇▇▇▇▇▄▂▂▂▂▁▁▂▂▁▁▂▂▂▃▃▄▅▆▇▇▆▇▇▇▇▇█▇▃
+Morning Dew,1973-12-02,Boston Music Hall,"Boston, MA",861,,517,▅▄▃▂▂▂▂▂▃▃▄▃▃▇▅▆▇▃▃▇▅▆▆▄▆▇▇▇▇▇▄▂▂▂▂▁▁▂▂▁▁▂▂▂▃▃▄▅▆▇▇▆▇▇▇▇▇█▇▃
 Morning Dew,1973-12-12,The Omni,"Atlanta, GA",831,59,547,▂▂▂▂▂▁▂▂▅▂▃▃▂▅▆▃▃▅▂▃▅▆▄▄▅▇▇▇▆▆▂▂▂▁▂▁▁▁▁▁▁▁▂▁▁▂▁▂▃▃▅▅▆▆▆▆▇▆▇▂
 Morning Dew,1974-02-24,Winterland Arena,"San Francisco, CA",819,54,573,▃▄▄▂▂▂▁▁▃▂▂▁▁▄▅▅▆▄▄▅▆▇▇▇▅▇█▇██▆▂▁▁▁▁▁▁▁▁▁▁▁▁▁▂▃▄▆▆▆▆▇▇▇█▇▇▇▄
 Morning Dew,1974-03-23,Cow Palace,"Daly City, CA",751,61,457,▆▄▄▂▃▂▂▃▅▄▅▃▃▄▆▆▇▅▅▆▆▆▅▆▇▇██▇▆▆▃▂▂▃▂▁▂▂▂▂▂▁▂▃▃▄▄▅▆▆▇▇▇▇▇▇█▇▇
@@ -112,22 +112,23 @@ Morning Dew,1974-09-10,Alexandra Palace,"London, England",795,,510,▃▄▃▂�
 Morning Dew,1974-09-21,Palais Des Sports,"Paris, France",1029,,557,▁▁▄▃▃▂▃▂▃▃▂▂▂▃▃▅▆▆▅▅▆▆▃▃▄▇██▇▆▂▁▁▁▁▁▁▁▁▁▁▁▁▁▂▃▃▅▆▇▆▇▆▆▇▇▇▇▅▁
 Morning Dew,1974-10-18,Winterland Arena,"San Francisco, CA",798,,525,▄▃▃▂▂▂▁▂▃▂▃▂▁▂▅▆▆▅▂▃▆▆▆▅▄▅▇█▇▇▇▅▃▂▂▁▁▁▁▁▁▁▂▂▃▃▄▅▆▆▆▇▇▇█▇██▇▄
 Morning Dew,1976-09-23,"Cameron Indoor Stadium, Duke U","Durham, NC",803,,482,▄▃▃▃▃▄▄▅▄▄▅▅▅▆▅▆▅▆▆▆▆▆▅▄▅▆▅▅▆▄▃▃▃▂▂▁▂▃▂▃▄▅▅▅▆▇▆▇▇▇▇▇▇█▇▇▇▇▆▅
+Morning Dew,1976-09-30,"Mershon Auditorium, OSU","Columbus, OH",874,,546,▁▂▃▂▂▂▂▃▄▄▅▄▃▄▅▆▅▄▅▅▆▆▅▄▆▆▅▆▅▃▁▂▁▁▁▁▁▁▁▂▂▂▃▄▆▅▆▆▆▇▇▇▇▇▆▇▆▇▇▆
 Morning Dew,1976-12-31,Cow Palace,"Daly City, CA",1023,,477,▄▅▆▆▅▆▆▆▆▆▇▇▇▇█▇█████▇▇▄▂▂▂▁▁▂▁▂▂▅▅▅▆▇▇▇▇▇████▇▇██▇█▅▁▂▃▄▃▃▁
 Morning Dew,1977-02-27,"Robertson Gym, U.C.S.B.","Santa Barbara, CA",812,,467,▄▃▃▂▂▂▃▂▃▂▂▅▅▅▄▄▅▆▆▅▅▆▆▆▆▆▃▃▂▂▁▁▂▁▁▁▁▁▁▂▂▂▂▂▃▄▅▆▆▆▆▆▆▆▇▇▇▇▆▄
-Morning Dew,1977-04-27,Capitol Theater,"Passaic, NJ",880,60,469,▇▆▆▆▆▃▅▆▆▆▆▇▇▇▆▅▇▆▇▆▇▇▇▇▇▆▆▃▄▃▃▂▃▄▄▅▅▆▆▆▇▆▇▇▇▇▇▇▇▇▇▇▆▆▇▇███▄
+Morning Dew,1977-04-27,Capitol Theatre,"Passaic, NJ",880,60,469,▇▆▆▆▆▃▅▆▆▆▆▇▇▇▆▅▇▆▇▆▇▇▇▇▇▆▆▃▄▃▃▂▃▄▄▅▅▆▆▆▇▆▇▇▇▇▇▇▇▇▇▇▆▆▇▇███▄
 Morning Dew,1977-05-08,"Barton Hall, Cornell University","Ithaca, NY",830,63,443,▃▅▃▃▃▃▃▃▃▄▂▃▆▄▄▄▆▆▇▆▆▇▇▇▇▇▆▃▃▃▂▂▂▂▃▃▃▂▄▄▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇█▄▁
 Morning Dew,1977-05-22,The Sportatorium,"Pembroke Pines, FL",861,,466,▅▃▂▂▂▂▁▂▂▂▁▂▅▃▂▂▂▂▅▆▅▅▅▆▆▆▆▅▂▁▁▁▁▁▁▁▁▁▂▁▂▂▂▄▅▅▆▆▅▆▆▇▇▇███▇▄▁
 Morning Dew,1977-06-07,Winterland Arena,"San Francisco, CA",794,62,443,▂▂▂▂▂▁▂▂▂▂▂▂▃▄▃▅▃▃▅▆▆▆▆▅▆▇▇▇▅▂▂▂▁▁▁▂▂▃▃▃▄▄▄▅▅▆▆▆▆▆▆▇▇▇▇▇▇▇▇▄
 Morning Dew,1978-04-15,William and Mary College Hall,"Williamsburg, VA",652,68,413,▄▄▅▃▄▃▂▂▃▃▂▂▃▅▆▅▅▃▅▆▅▆▅▆▇▇▇▇▇▇█▆▅▄▃▂▂▁▂▂▂▂▁▃▃▂▃▂▃▅▆▆▇▇▇▇▇▇▅▁
 Morning Dew,1979-11-08,Capital Centre,"Landover, MD",649,60,254,▄▅▄▄▄▃▃▂▂▃▃▃▂▃▂▂▂▄▅▄▆▅▂▂▃▆▇▇▄▅▅▆▆▇▅▆▇▆▃▄▄▃▄▆▇▇▇▆▆▆▆▇▆█▆▃▁▁▁▁
-Morning Dew,1980-05-16,Nassau Coliseum,"Uniondale, NY",605,59,444,▅▅▄▄▅▃▂▃▂▃▃▃▄▃▃▃▃▆▅▇▄▂▃▅▆▇█▅▄▆▅▆▆▇▆▆▃▃▃▂▂▂▂▁▁▁▁▃▃▂▄▄▄▃▅▆▇▇▇▇
-Morning Dew,1980-08-20,Uptown Theater,"Chicago, IL",690,,477,▆▇▆▄▅▃▂▂▄▄▄▅▂▄▅▆▅▇▅▅▆▆▇▇▃▄▆▆▇▇▆▅▇▆▂▂▁▂▂▂▁▁▁▁▂▃▃▃▄▆▅▆▇▇██▇▇▆▆
-Morning Dew,1980-09-02,Community War Memorial Auditorium,"Rochester, NY",666,66,400,▄▄▃▃▃▂▂▂▃▃▃▂▃▄▅▄▄▃▅▆▇▆▇▇▇▇▇▇▆▇▄▂▂▁▁▁▁▂▃▃▄▂▃▄▃▃▄▆▇▆▆▆▇▇▇▇███▆
-Morning Dew,1980-10-14,Warfield Theater,"San Francisco, CA",609,66,421,▃▂▂▂▁▁▁▁▁▁▁▁▁▁▂▃▄▄▅▃▅▅▆▇▅▄▅▄▅▆▆▅▆▅▁▁▁▁▁▁▁▁▁▁▁▁▁▂▃▄▄▅▅▇▇▇██▇▇
+Morning Dew,1980-05-16,Nassau Veterans Memorial Coliseum,"Uniondale, NY",605,59,444,▅▅▄▄▅▃▂▃▂▃▃▃▄▃▃▃▃▆▅▇▄▂▃▅▆▇█▅▄▆▅▆▆▇▆▆▃▃▃▂▂▂▂▁▁▁▁▃▃▂▄▄▄▃▅▆▇▇▇▇
+Morning Dew,1980-08-20,Uptown Theatre,"Chicago, IL",690,,477,▆▇▆▄▅▃▂▂▄▄▄▅▂▄▅▆▅▇▅▅▆▆▇▇▃▄▆▆▇▇▆▅▇▆▂▂▁▂▂▂▁▁▁▁▂▃▃▃▄▆▅▆▇▇██▇▇▆▆
+Morning Dew,1980-09-02,Rochester Community War Memorial Auditorium,"Rochester, NY",666,66,400,▄▄▃▃▃▂▂▂▃▃▃▂▃▄▅▄▄▃▅▆▇▆▇▇▇▇▇▇▆▇▄▂▂▁▁▁▁▂▃▃▄▂▃▄▃▃▄▆▇▆▆▆▇▇▇▇███▆
+Morning Dew,1980-10-14,Warfield Theatre,"San Francisco, CA",609,66,421,▃▂▂▂▁▁▁▁▁▁▁▁▁▁▂▃▄▄▅▃▅▅▆▇▅▄▅▄▅▆▆▅▆▅▁▁▁▁▁▁▁▁▁▁▁▁▁▂▃▄▄▅▅▇▇▇██▇▇
 Morning Dew,1981-08-12,Salt Palace,"Salt Lake City, UT",692,62,456,▃▄▄▃▃▂▂▂▃▃▄▂▃▄▅▄▅▄▄▅▅▆▆▅▅▆▆██▇▇▇▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▂▂▄▅▅▅▅▆▅▅▅▄
 Morning Dew,1981-08-31,Aladdin Theater,"Las Vegas, NV",701,63,438,▆▆▆▆▄▅▅▄▅▆▆▇▄▃▅▆▅▅▅▄▄▅▆▇▅▅▆▇▇▇▇▇▃▂▁▂▁▁▁▁▁▂▂▂▃▃▃▄▄▅▅▅▅▅▆▇▇▇▆▄
-Morning Dew,1981-09-11,"Greek Theatre, U. Of California","Berkeley, CA",655,65,398,▃▄▃▃▃▃▂▂▄▄▅▃▃▄▅▄▅▄▄▄▅▅▅▄▆▅▆▆▇▇█▆▂▁▁▁▁▁▁▁▁▁▂▂▂▂▄▅▅▅▆▆▆█▇▇██▆▅
-Morning Dew,1981-09-26,Community War Memorial Auditorium,"Buffalo, NY",608,70,436,▃▄▄▃▄▄▃▃▄▅▅▅▄▅▅▇▆▆▅▅▆▆▇▅▆▆▇▇▇▇█▅▄▂▃▂▂▂▃▄▃▂▂▂▃▃▃▃▃▄▃▃▄▄▆▆▇▇▇▆
+Morning Dew,1981-09-11,"Greek Theatre, University of California","Berkeley, CA",655,65,398,▃▄▃▃▃▃▂▂▄▄▅▃▃▄▅▄▅▄▄▄▅▅▅▄▆▅▆▆▇▇█▆▂▁▁▁▁▁▁▁▁▁▂▂▂▂▄▅▅▅▆▆▆█▇▇██▆▅
+Morning Dew,1981-09-26,Buffalo Memorial Auditorium,"Buffalo, NY",608,70,436,▃▄▄▃▄▄▃▃▄▅▅▅▄▅▅▇▆▆▅▅▆▆▇▅▆▆▇▇▇▇█▅▄▂▃▂▂▂▃▄▃▂▂▂▃▃▃▃▃▄▃▃▄▄▆▆▇▇▇▆
 Morning Dew,1981-10-03,Rainbow Theater,"London, England",664,64,454,▂▃▄▄▄▄▃▄▄▅▆▅▅▅▅▇▇▆▅▅▆▆▆▄▅▆█▇▆▇▇▄▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▃▅▅▅▆▆▆▇▁
 Morning Dew,1981-10-17,The Hippodrome,"Paris, France",710,65,491,▃▃▄▃▂▃▃▃▄▃▄▂▄▆▆▆▅▄▆▅▅▅▃▆▇▇▇▆▇▄▃▃▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▃▄▅▄▅▅▅▆▆▇
 Morning Dew,1981-12-31,Oakland Auditorium Arena,"Oakland, CA",633,78,364,▃▅▄▄▅▄▄▅▅▅▃▄▅▆▆▆▆▇▇▆▇▇▇▇▇▆▅▂▂▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▂▂▃▅▆▇▆▆▇▆▆▇▇▇▆▂
@@ -137,70 +138,72 @@ Morning Dew,1982-07-31,Manor Downs,"Austin, TX",656,73,426,▄▅▅▅▅▄▄
 Morning Dew,1982-08-07,Alpine Valley Music Theatre,"East Troy, WI",605,76,413,▆▇▆▅▆▅▄▅▆▆▅▅▆▇▆▆▆▆▆▆▆▆▆▇▇▆▆▆▅▄▄▄▃▂▂▃▂▂▃▂▂▂▂▃▃▃▃▄▄▄▅▆▆▆▆▆▆▆▇▆
 Morning Dew,1982-09-12,Lakeland Civic Center,"Lakeland, FL",626,74,459,▇▇▆▆▅▅▄▆▆▅▆▅▅▇▇▇▇▇█▇▇▇▇██▇▇▇▇▅▃▄▃▃▃▂▅▃▂▂▃▄▂▁▃▃▅▇▆▇▇▇▇▇▇▇▇██▇
 Morning Dew,1982-09-17,Cumberland County Civic Center,"Portland, ME",531,74,420,▃▂▃▂▃▃▂▂▃▃▅▅▅▃▂▃▅▆▆▆▅▆▆▇▇▇▆▇▇▆▆▆▆▅▄▃▂▃▂▂▂▁▂▂▂▁▁▁▁▁▁▁▁▃▆▆▆▅▇▅
+Morning Dew,1982-10-09,"Frost Amphitheatre, Stanford University","Palo Alto, CA",592,70,449,▄▆▇▆▅▆▅▄▅▇▆▆▃▄▆▇▇▇▇▆▆▇▇▇▆▆▇█▇▇▇▇▇▆▄▄▃▃▂▂▂▂▂▂▂▁▁▄▆▇▇▇▇▇▇▇▇▇▇▃
 Morning Dew,1982-12-28,Oakland Auditorium Arena,"Oakland, CA",731,76,451,▂▂▃▃▃▃▂▃▅▄▃▄▄▅▆▅▆▅▇▆▆▇▇▆▅▅▅▂▂▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▃▃▃▄▅▅▅▅▆▆▆▆▂▁▁▁
-Morning Dew,1983-04-13,"Patrick Gymnasium, U of Vermont","Burlington, VT",671,72,436,▃▄▃▃▃▄▃▃▅▅▅▅▄▄▅▄▄▅▅▆▃▄▄▅▅▄▅▄▂▂▂▂▂▂▂▁▁▁▁▁▁▁▂▁▂▂▂▂▃▃▄▄▄▆▆▆▇▅▇▄
+Morning Dew,1983-04-13,"Patrick Gymnasium, University of Vermont","Burlington, VT",671,72,436,▃▄▃▃▃▄▃▃▅▅▅▅▄▄▅▄▄▅▅▆▃▄▄▅▅▄▅▄▂▂▂▂▂▂▂▁▁▁▁▁▁▁▂▁▂▂▂▂▃▃▄▄▄▆▆▆▇▅▇▄
 Morning Dew,1983-04-20,Providence Civic Center,"Providence, RI",582,82,344,▄▄▄▃▃▃▃▃▄▄▃▄▃▃▅▆▆▅▄▅▅▆▄▄▆▇▇▇▆▆▄▃▃▂▂▂▂▃▄▄▂▂▃▄▄▅▅▆▅▅▆▆▇▆▆▆▆▅▇▄
 Morning Dew,1983-04-26,The Spectrum,"Philadelphia, PA",631,,400,▄▄▅▄▄▄▄▄▅▅▄▄▅▇▆▆▆▆▆▆▇▆▆▇▇▆▅▅▆▄▃▃▂▂▂▃▂▂▂▂▂▂▃▃▃▃▃▄▄▄▇▇▇▇▇▇▆▆▆▄
-Morning Dew,1983-05-14,Greek Theatre - University of California,"Berkeley, CA",604,76,372,▄▄▄▃▃▃▃▄▄▄▃▂▄▅▆▇▅▄▅▆▇▆▄▅▇▇▆▆▆▅▃▂▂▁▁▂▁▁▂▁▂▂▃▅▃▂▃▃▄▆▆▆▆▇▇▇▇▇█▇
+Morning Dew,1983-05-14,"Greek Theatre, University of California","Berkeley, CA",604,76,372,▄▄▄▃▃▃▃▄▄▄▃▂▄▅▆▇▅▄▅▆▇▆▄▅▇▇▆▆▆▅▃▂▂▁▁▂▁▁▂▁▂▂▃▅▃▂▃▃▄▆▆▆▆▇▇▇▇▇█▇
 Morning Dew,1983-06-18,Saratoga Performing Arts Center,"Saratoga Springs, NY",716,66,471,▄▅▄▄▄▃▄▃▄▅▅▅▅▇▇▆▆▅▇▇▆▇▇██▇▇▆▆▄▃▂▂▂▂▂▃▂▂▂▂▂▂▃▂▂▃▄▅▅▆▆▇▇▇▇▄▂▁▂
 Morning Dew,1983-06-24,Dane County Coliseum,"Madison, WI",816,60,428,▁▃▂▃▂▃▂▃▄▄▃▃▄▅▆▆▄▄▆▆▄▄▅▇▇▆▇▅▃▁▁▁▁▁▁▂▁▁▂▂▂▂▁▂▃▄▅▆▆▆▆▇▇▇▇▇▇▇▇▅
 Morning Dew,1983-09-11,Santa Fe Downs,"Santa Fe, NM",610,75,376,▃▃▅▅▄▄▄▄▄▄▅▄▅▆▇▇▇▆▆▇▇█▆▇▇▆█▇▇▆▅▃▃▂▂▁▁▁▂▁▂▂▂▂▂▂▃▃▃▄▅▅▆▆▆▆▆▇█▅
-Morning Dew,1984-04-01,Marin County Veterans Auditorium,"San Rafael, CA",751,62,451,▂▃▃▄▄▄▄▅▅▅▅▅▄▆▆▆▅▅▅▆▆▅▆▆▆▆▅▆▆▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▂▃▃▅▆▆▆▆▇▆▆▆▇▅▁
+Morning Dew,1984-04-01,Marin Veterans Memorial Auditorium,"San Rafael, CA",751,62,451,▂▃▃▄▄▄▄▅▅▅▅▅▄▆▆▆▅▅▅▆▆▅▆▆▆▆▅▆▆▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▂▃▃▅▆▆▆▆▇▆▆▆▇▅▁
 Morning Dew,1984-04-14,Hampton Coliseum,"Hampton, VA",704,70,446,▄▄▅▅▅▅▆▆▆▆▆▆▇▇▇▇▆▇█▆▇█▇▇▇█▆▅▄▅▅▄▅▄▄▄▃▃▃▃▄▄▄▅▆▆▆▆▆▆▇▇▇▇▇▇▇█▆▂
 Morning Dew,1984-04-20,Philadelphia Civic Center,"Philadelphia, PA",631,74,400,▅▆▅▆▅▅▄▅▅▅▅▅▅▇▇▇▇▇▆▇▇▇▇▇▆▇▇▇▇▆▅▄▃▃▄▄▄▃▂▃▃▄▄▅▅▅▆▇▇▇▇▇▇▇▇█▇██▇
+Morning Dew,1984-04-26,Providence Civic Center,"Providence, RI",715,69,435,▄▄▄▄▅▅▄▅▅▅▅▅▅▅▆▇▇▆▇▇▇▅▄▆▆▆▆▇▆▅▄▃▄▄▂▂▃▂▃▃▃▄▃▃▄▅▅▅▆▆▆▆▆▆▇▆▆▇▇▅
 Morning Dew,1984-05-08,"Silva Hall, Hult Center","Eugene, OR",708,69,384,▃▃▃▃▄▃▄▅▅▅▄▄▄▅▆▅▄▆▇▇▃▃▅▇▇▄▅▃▂▂▂▁▁▁▁▁▁▁▁▂▁▁▂▂▃▃▃▄▅▆▆▆▆▆▆▆▆█▆▁
 Morning Dew,1984-06-27,Merriweather Post Pavilion,"Columbia, MD",718,68,443,▃▃▅▅▅▅▆▅▅▅▆▆▆▄▅▇▇▇▆▆▆▇▇▆▅▆▇▇▇▆▆▄▄▃▄▃▃▃▃▄▄▃▄▃▄▄▅▅▅▆▆▆▇▇▇▇▇▇▇█
 Morning Dew,1984-07-22,Ventura County Fairgrounds,"Ventura, CA",640,72,411,▆▄▄▄▄▃▃▄▅▅▄▄▅▅▅▆▅▅▆▇▇▆▅▆▆▆▆▆▆▄▃▃▃▂▂▂▂▁▁▂▂▂▂▃▃▄▃▃▄▄▅▄▅▅▆▆▆▆▇▅
 Morning Dew,1984-10-12,Augusta Civic Center,"Augusta, ME",729,65,419,▄▅▄▃▄▃▃▃▄▅▄▃▄▄▄▅▄▄▅▆▆▆▆▇█▇▇▆▆▄▂▂▂▂▂▁▂▂▂▂▃▃▃▂▃▂▃▃▄▄▄▅▅▅▆▆▆▆▆▃
-Morning Dew,1984-10-31,Berkeley Community Theater,"Berkeley, CA",625,,453,▃▄▃▂▃▄▄▃▅▅▆▆▄▅▆▇▇▅▄▅▇▇▇▇▇▇▇█▇▇▇▄▃▃▃▂▂▂▂▂▂▂▂▂▁▃▂▃▄▅▅▅▆▆▆▇▇▇▇▅
+Morning Dew,1984-10-31,Berkeley Community Theatre,"Berkeley, CA",625,,453,▃▄▃▂▃▄▄▃▅▅▆▆▄▅▆▇▇▅▄▅▇▇▇▇▇▇▇█▇▇▇▄▃▃▃▂▂▂▂▂▂▂▂▂▁▃▂▃▄▅▅▅▆▆▆▇▇▇▇▅
 Morning Dew,1985-04-07,The Spectrum,"Philadelphia, PA",547,72,351,▇▆▆▇▇▆▆▆▆▇▇▆▆▆▆▇▇▇▆▆▆▇▇▇▇▆▆▇▇▇▇▇▇▇▆▆▇▅▆▆▇▅▇▇▇▇▇▆▇▇▇▇▇▇▇▇▇▇▇▅
-Morning Dew,1985-06-14,"Greek Theatre, U. Of California","Berkeley, CA",676,72,400,▃▅▄▄▄▄▄▄▄▅▄▅▅▆▆▅▅▆▇▇▆▇▆▇▇▆▆▄▄▅▄▃▃▃▂▂▂▃▂▃▃▃▄▄▄▄▄▄▅▆▆▇▆▅▇▇▇▇█▄
+Morning Dew,1985-06-14,"Greek Theatre, University of California","Berkeley, CA",676,72,400,▃▅▄▄▄▄▄▄▄▅▄▅▅▆▆▅▅▆▇▇▆▇▆▇▇▆▆▄▄▅▄▃▃▃▂▂▂▃▂▃▃▃▄▄▄▄▄▄▅▆▆▇▆▅▇▇▇▇█▄
 Morning Dew,1985-06-28,Hershey Park Stadium,"Hershey, PA",663,63,448,▄▄▃▃▄▃▃▃▃▄▄▅▄▃▃▄▅▆▆▄▅▄▆▅▆▄▄▄▅▅▆▅▅▅▂▂▂▂▂▁▁▁▂▂▂▂▂▂▂▂▂▃▄▄▅▅▅▅▇▄
 Morning Dew,1985-08-30,Southern Star Amphitheater,"Houston, TX",693,63,433,▃▃▄▃▄▃▃▃▃▄▅▃▄▅▅▅▅▄▅▅▅▅▄▄▅▆▆▅▅▆▄▃▂▂▂▁▁▁▁▁▁▂▂▁▁▂▃▃▄▅▅▅▆▆▆▆▇█▆▁
-Morning Dew,1985-10-25,Sportatorium,"Pembroke Pines, FL",683,70,427,▃▅▆▅▅▅▆▆▅▆▅▆▅▅▅▇▆▆▅▅▅▆▇▆▆▆▆▆▆▅▆▄▅▄▄▄▄▃▄▄▄▄▄▄▄▄▅▅▅▅▅▅▅▅▆▇▇▇▆▂
+Morning Dew,1985-10-25,The Sportatorium,"Pembroke Pines, FL",683,70,427,▃▅▆▅▅▅▆▆▅▆▅▆▅▅▅▇▆▆▅▅▅▆▇▆▆▆▆▆▆▅▆▄▅▄▄▄▄▃▄▄▄▄▄▄▄▄▅▅▅▅▅▅▅▅▆▇▇▇▆▂
 Morning Dew,1985-11-02,Richmond Coliseum,"Richmond, VA",662,62,469,▇▇▆▆▆▆▄▆▆▆▆▆▆▇▇▇████████████████▆▅▆▅▅▅▃▄▄▃▃▄▄▅▄▄▅▇▇▆████████
 Morning Dew,1985-11-22,Henry J. Kaiser Convention Center,"Oakland, CA",636,67,440,▃▄▃▃▂▃▂▃▃▃▃▄▃▃▃▄▄▅▄▃▄▅▆▇▅▃▅▇▆▆▄▅▄▃▂▂▂▂▂▂▂▂▁▂▃▂▂▃▅▆▆▆▆▆▇▆▆▇▆▆
-Morning Dew,1986-04-21,Berkeley Community Theater,"Berkeley, CA",570,74,385,▃▃▃▃▂▃▃▃▄▅▅▅▅▄▆▆▆▇▅▆▇▇▇▇▆▅▅▅▆▅▅▆▄▃▂▃▃▃▃▂▂▂▃▃▃▃▃▅▅▅▆▆▆▇▆▆▆▆▇▆
+Morning Dew,1986-04-21,Berkeley Community Theatre,"Berkeley, CA",570,74,385,▃▃▃▃▂▃▃▃▄▅▅▅▅▄▆▆▆▇▅▆▇▇▇▇▆▅▅▅▆▅▅▆▄▃▂▃▃▃▃▂▂▂▃▃▃▃▃▅▅▅▆▆▆▇▆▆▆▆▇▆
 Morning Dew,1987-03-02,Henry J. Kaiser Convention Center,"Oakland, CA",660,62,473,▃▄▄▄▄▅▄▄▅▄▃▄▄▃▄▅▅▄▆▄▃▄▆▇▆▄▆▅▆▇▆▇▇▅▄▃▅▅▃▃▃▃▃▃▃▃▄▄▆▆▆▇▇▂▁▁▁▁▁▂
 Morning Dew,1987-03-27,Hartford Civic Center,"Hartford, CT",659,61,434,▅▆▅▅▅▅▅▅▅▅▄▅▄▃▄▅▇▆▆▄▄▆▇▇▇▆▆▇▇▇█▇▇▇▆▄▄▄▂▂▃▂▃▃▃▃▄▄▄▅▅▆▆▇▇█▇▆▃▂
 Morning Dew,1987-04-04,The Centrum,"Worcester, MA",546,72,387,▆▆▆▅▆▆▆▆▅▆▆▅▆▅▅▄▇▇▇▇▆▅▅▇██▇▇▇▇▇▇█▇▇▇▆▅▅▅▅▄▄▄▄▅▆▆▆▆▆▆▇▇▇▇██▇▆
 Morning Dew,1987-04-07,Meadowlands Arena,"East Rutherford, NJ",642,68,455,▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▇▇▇█▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▆▆▆▆▇▇▇▇▇▇▇▇▇█▇█▇█▇▇
-Morning Dew,1987-04-18,Irvine Meadows Amphitheatre,"Laguna Hills, CA",584,60,472,▃▄▅▄▄▅▃▃▄▅▄▄▄▅▄▄▆▆▆▆█▆▆▆▅▇▇▆▄▄▅▆▆▇█▆▆▇▇▅▃▄▄▄▃▃▃▃▃▂▄▃▄▃▃▂▃▂▃▃
-Morning Dew,1987-05-02,Frost Amphitheatre - Stanford University,"Palo Alto, CA",677,62,502,▄▄▄▄▃▃▃▄▄▅▃▄▃▃▃▄▇▆▇▅▇▆██▆▇▇▇▇▆▆▇▆▃▃▄▃▂▃▂▂▂▂▁▂▂▃▄▃▅▅▅▆▆▇▇▇▇▇▅
+Morning Dew,1987-04-18,Irvine Meadows Amphitheatre,"Irvine, CA",584,60,472,▃▄▅▄▄▅▃▃▄▅▄▄▄▅▄▄▆▆▆▆█▆▆▆▅▇▇▆▄▄▅▆▆▇█▆▆▇▇▅▃▄▄▄▃▃▃▃▃▂▄▃▄▃▃▂▃▂▃▃
+Morning Dew,1987-05-02,"Frost Amphitheatre, Stanford University","Palo Alto, CA",677,62,502,▄▄▄▄▃▃▃▄▄▅▃▄▃▃▃▄▇▆▇▅▇▆██▆▇▇▇▇▆▆▇▆▃▃▄▃▂▃▂▂▂▂▁▂▂▃▄▃▅▅▅▆▆▇▇▇▇▇▅
 Morning Dew,1987-06-13,Ventura County Fairgrounds,"Ventura, CA",578,68,395,▃▅▄▄▅▅▅▅▅▅▅▆▅▆▇▆▇▇█▆▇▇▇▇█▇▇▆▆▇▇▇▇▅▄▃▄▄▂▁▁▁▁▂▂▂▄▄▅▆▇▆▆▆▆▇▇▇▇▆
-Morning Dew,1987-06-28,Alpine Valley Music Theatre,"East Troy, WI",561,70,374,▅▇▆▇▆▆▆▆▆▅▅▅▆▅▆▆▇▇▇▇▇▆▇▇█▇▇▇▇█▇▇▇▇▆▆▄▅▄▄▄▄▄▄▄▅▅▅▅▅▇▇▇▆▇▇▇▇█▅
+Morning Dew,1987-06-28,Alpine Valley Music Theatre,"East Troy, WI",575,70,383,▅▆▆▆▅▆▅▅▅▅▅▅▅▅▅▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇█▇▇▆▅▄▅▄▃▄▄▄▄▄▄▅▅▅▅▆▇▆▆▇▆▇▇█▅
 Morning Dew,1987-07-07,Roanoke Civic Center,"Roanoke, VA",659,61,505,▄▆▅▄▄▅▄▅▄▅▃▄▄▄▄▄▅▆▆▅▆▆▅▆▇▇▆▇▆█▇▇▆▆▄▃▂▃▄▂▂▂▁▂▂▁▁▂▁▂▂▂▃▄▅▅▆▇▇▅
 Morning Dew,1987-07-12,Giants Stadium,"East Rutherford, NJ",553,74,415,▃▄▄▃▄▄▄▄▄▄▄▄▅▄▄▄▄▅▅▆▅▅▅▅▆▆▅▅▅▅▅▅▅▅▅▄▄▄▄▄▄▄▄▃▃▂▃▃▃▄▄▅▅▅▆▆▅▆▇▅
 Morning Dew,1987-08-15,Town Park,"Telluride, CO",668,60,468,▅▆▆▇▆▆▅▆▅▅▅▆▅▆▇▆▄▆▇▆▆▆▇▇▇▇█▇▇▇█▇██▆▅▄▄▃▃▂▂▂▂▃▂▃▄▅▄▄▄▆▆▇▇███▅
 Morning Dew,1987-08-23,Calaveras Co. Fairgrounds,"Angel's Camp, CA",746,65,423,▄▅▄▄▄▄▄▅▄▆▅▇███▇▄▆██▇▇▆██▇▇▆▅▃▃▃▂▁▂▂▂▃▄▄▄▅▆█▇██▇█▅▂▂▂▂▂▂▂▂▂▂
 Morning Dew,1987-09-12,Capital Centre,"Landover, MD",689,59,517,▅▅▆▄▄▄▅▄▄▆▄▃▄▄▅▅▇▇▇▇▇▇▇▇▇▇▇▇▆█▇█▇▇▆▄▃▃▃▃▃▂▃▃▃▃▃▃▃▃▅▆▇▇███▇█▇
 Morning Dew,1987-09-18,Madison Square Garden,"New York, NY",669,61,479,▄▄▄▄▃▄▄▄▄▄▄▆▅▄▄▆▆▅▇▅▄▅▆▇▆▇▅▆▆▇▇▇▆▆▆▄▃▃▄▃▃▃▂▂▂▄▅▅▆▇▇██▇▇█▇██▅
-Morning Dew,1987-11-06,Henry J Kaiser Convention Center,"Oakland, CA",673,56,527,▅▅▅▄▄▄▄▃▃▄▅▃▄▃▃▃▄▅▆▆▅▄▅▆▇▇▆▅▆▅▆▅▆▅▅▄▃▃▄▂▃▃▂▃▂▂▂▂▂▂▂▂▂▂▃▃▄▅▆▄
+Morning Dew,1987-11-06,Henry J. Kaiser Convention Center,"Oakland, CA",673,56,527,▅▅▅▄▄▄▄▃▃▄▅▃▄▃▃▃▄▅▆▆▅▄▅▆▇▇▆▅▆▅▆▅▆▅▅▄▃▃▄▂▃▃▂▃▂▂▂▂▂▂▂▂▂▂▃▃▄▅▆▄
 Morning Dew,1987-11-15,Long Beach Arena,"Long Beach, CA",655,63,458,▄▆▅▅▆▅▅▅▆▆▅▆▅▄▆▇▇▇▇▆▆▇▇▇▇▇▇▆▇▇▇▇▇▆▅▄▄▃▂▂▂▂▂▂▂▃▃▃▄▄▄▃▃▃▆▇▇▇▇▇
-Morning Dew,1987-12-30,Oakland Coliseum Arena,"Oakland, CA",656,59,497,▄▆▆▅▅▅▄▃▃▄▅▅▇▅▄▆▆▆▅▇▅▆▅▆▇█▆▆▆▆▇▆▆▆▆▄▄▃▃▃▂▃▂▂▂▂▂▂▂▂▃▆▆▆▆▆▆▇▇▇
-Morning Dew,1988-03-16,Henry J Kaiser Convention Center,"Oakland, CA",579,68,400,▂▂▃▄▃▄▂▂▃▃▃▃▅▄▄▄▄▄▅▇▅▅▅▄▇▇▆▆▆▅▅▅▅▅▅▅▅▄▃▃▂▁▂▂▂▃▃▃▃▄▄▅▅▅▅▆▆▆▇▄
+Morning Dew,1987-12-30,Oakland-Alameda County Coliseum Arena,"Oakland, CA",656,59,497,▄▆▆▅▅▅▄▃▃▄▅▅▇▅▄▆▆▆▅▇▅▆▅▆▇█▆▆▆▆▇▆▆▆▆▄▄▃▃▃▂▃▂▂▂▂▂▂▂▂▃▆▆▆▆▆▆▇▇▇
+Morning Dew,1988-03-16,Henry J. Kaiser Convention Center,"Oakland, CA",579,68,400,▂▂▃▄▃▄▂▂▃▃▃▃▅▄▄▄▄▄▅▇▅▅▅▄▇▇▆▆▆▅▅▅▅▅▅▅▅▄▃▃▂▁▂▂▂▃▃▃▃▄▄▅▅▅▅▆▆▆▇▄
 Morning Dew,1988-03-30,Meadowlands Arena,"East Rutherford, NJ",640,62,480,▄▄▄▄▅▅▄▄▄▄▄▄▅▅▄▅▅▇▆▅▆▆▅▆▇█▆▆▆▅▆▆▆▆▅▆▄▄▃▄▄▃▂▃▂▂▃▃▃▃▄▄▄▄▆▅▆▇█▅
-Morning Dew,1988-04-13,Rosemont Horizon,"Chicago, IL",572,68,429,▅▅▆▅▆▇▅▅▅▄▅▅▇▆▆▆▆▆▇▇▆▆▇▆▇▇█▇▇▇▆█▇█▇▇▇▆▅▄▄▄▃▄▃▃▄▅▆▆▇▇▇▇▇▇█▇█▆
+Morning Dew,1988-04-13,Rosemont Horizon,"Rosemont, IL",572,68,429,▅▅▆▅▆▇▅▅▅▄▅▅▇▆▆▆▆▆▇▇▆▆▇▆▇▇█▇▇▇▆█▇█▇▇▇▆▅▄▄▄▃▄▃▃▄▅▆▆▇▇▇▇▇▇█▇█▆
 Morning Dew,1988-06-23,Alpine Valley Music Theatre,"East Troy, WI",644,65,451,▃▃▃▂▂▃▂▂▂▃▃▄▂▂▂▃▃▂▅▅▃▄▄▆▇▆▆▆▆▆▆▆▅▅▅▄▂▃▂▂▂▁▁▂▂▃▄▄▄▄▅▅▇▆█▅▁▁▁▁
 Morning Dew,1988-07-02,Oxford Plains Speedway,"Oxford, ME",674,63,449,▂▂▂▃▂▃▃▃▂▃▂▃▃▂▃▄▃▃▄▄▄▄▇▆▆▅▅▇█▆▆▅▆▆▄▃▂▂▂▂▁▂▂▂▁▂▂▂▂▂▂▂▂▂▃▅▆▆▅▄
-Morning Dew,1988-07-15,"Greek Theatre, U. Of California","Berkeley, CA",703,63,539,▄▄▄▄▃▃▃▃▄▄▄▅▄▄▅▆▆▅▅▆▅▅▆▆▅▄▇▇▆▅▆▅▅▃▃▃▃▂▃▂▂▂▂▂▂▂▂▂▃▃▃▄▅▅▅▅▅▅▆▅
+Morning Dew,1988-07-15,"Greek Theatre, University of California","Berkeley, CA",703,63,539,▄▄▄▄▃▃▃▃▄▄▄▅▄▄▅▆▆▅▅▆▅▅▆▆▅▄▇▇▆▅▆▅▅▃▃▃▃▂▃▂▂▂▂▂▂▂▂▂▃▃▃▄▅▅▅▅▅▅▆▅
 Morning Dew,1988-07-31,Laguna Seca Recreation Area,"Monterey, CA",685,66,497,▃▃▃▃▄▃▃▃▅▄▄▄▄▅▅▅▅▄▅▅▆▆▇▅▅▅▅▅▄▄▅▅▃▂▃▁▂▂▂▂▂▂▁▁▂▂▁▁▄▆▅▆▆▆▆▆▆▇▅▁
 Morning Dew,1988-09-03,Capital Centre,"Landover, MD",690,62,477,▂▃▄▅▃▃▄▅▄▅▅▅▅▄▆▆▆▆▇▅▄▅▅▆▆▅▇▆▇█▆▆▅▄▃▃▄▂▂▁▁▁▁▁▁▂▂▃▃▄▆▆▆▆▆▄▁▁▁▁
 Morning Dew,1988-09-14,Madison Square Garden,"New York, NY",726,63,454,▅▄▆▄▄▃▄▄▅▄▆▆▅▆▆▆▅▄▄▆▇▇▆▆▆▇▆▆▅▅▅▄▂▂▂▂▂▁▁▂▂▃▂▃▄▅▄▅▅▅▆▇▇▄▁▁▁▁▁▁
 Morning Dew,1988-09-20,Madison Square Garden,"New York, NY",627,68,507,▃▃▃▃▃▃▃▃▂▃▃▄▃▃▃▄▅▅▆▆▄▄▅▇▇▇▃▄▆▆▆▆▇▇▆▂▂▂▃▂▂▁▂▂▂▂▂▂▁▁▄▄▅▇▇▇▇▇▇▄
 Morning Dew,1988-10-01,Shoreline Amphitheatre,"Mountain View, CA",674,68,455,▄▄▃▅▅▄▄▅▅▅▇▅▆▆▆▇▇▇▆▆▆▆▇▇▆▆▇▇▇▇▆▅▃▄▄▃▂▃▃▂▂▂▂▂▄▄▅▄▅▅▅▆▆▆▆▇▇▆▂▂
-Morning Dew,1988-10-16,Bayfront Center,"St. Petersburg, FL",634,63,439,▄▅▅▅▅▄▃▄▄▅▄▅▄▅▅▅▆▆▇▆▆▆▇▇█▆▆▆▇█▆▆▇▆▅▄▄▃▃▃▂▃▃▃▃▃▄▄▄▄▃▃▄▅▅▅▇▇▇▄
-Morning Dew,1988-12-31,Oakland Coliseum Arena,"Oakland, CA",654,64,469,▃▃▅▄▅▄▃▄▄▄▅▄▃▃▄▅▅▅▄▅▅▆█▇▅▅▅▆▇▇▇▆▆▄▂▃▂▂▁▂▂▂▁▁▂▂▂▂▂▂▂▃▄▃▄▄▃▂▂▂
-Morning Dew,1989-02-05,Henry J Kaiser Convention Center,"Oakland, CA",723,63,524,▄▄▄▄▃▄▃▃▄▄▅▅▅▆▆▆▆▇▅▆▆▇▇▆▆▅▆▆▅▅▅▆▆▆▅▆▄▃▄▃▃▂▂▂▂▂▂▃▃▃▄▄▆▆▆▇▇▆▃▃
+Morning Dew,1988-10-16,Bayfront Center Arena,"St. Petersburg, FL",634,63,439,▄▅▅▅▅▄▃▄▄▅▄▅▄▅▅▅▆▆▇▆▆▆▇▇█▆▆▆▇█▆▆▇▆▅▄▄▃▃▃▂▃▃▃▃▃▄▄▄▄▃▃▄▅▅▅▇▇▇▄
+Morning Dew,1988-12-31,Oakland-Alameda County Coliseum Arena,"Oakland, CA",654,64,469,▃▃▅▄▅▄▃▄▄▄▅▄▃▃▄▅▅▅▄▅▅▆█▇▅▅▅▆▇▇▇▆▆▄▂▃▂▂▁▂▂▂▁▁▂▂▂▂▂▂▂▃▄▃▄▄▃▂▂▂
+Morning Dew,1989-02-05,Henry J. Kaiser Convention Center,"Oakland, CA",723,63,524,▄▄▄▄▃▄▃▃▄▄▅▅▅▆▆▆▆▇▅▆▆▇▇▆▆▅▆▆▅▅▅▆▆▆▅▆▄▃▄▃▃▂▂▂▂▂▂▃▃▃▄▄▆▆▆▇▇▆▃▃
 Morning Dew,1989-03-31,Greensboro Coliseum,"Greensboro, NC",695,63,475,▄▅▅▅▅▅▄▅▅▅▆▅▅▅▅▆▅▇▅▅▅▇▇▇▅▅▆▇█▇▇▆▆▅▄▃▄▃▄▄▃▃▃▄▄▄▄▄▅▅▆▆▇▇█▇▇█▆▅
-Morning Dew,1989-04-15,Mecca,"Milwaukee, WI",246,76,123,▃▃▃▂▃▂▄▅▄█▅▅▅▄▃▅▃▃▃▄▄▃▄▄▄▄▃▃▂▂▂▄▄▃▄▄▄▂▄▂▄▄▃▅▅▅▆▅▄▃▃▆▃▅▃▃▄▃▃▂
+Morning Dew,1989-04-15,The Mecca,"Milwaukee, WI",246,76,123,▃▃▃▂▃▂▄▅▄█▅▅▅▄▃▅▃▃▃▄▄▃▄▄▄▄▃▃▂▂▂▄▄▃▄▄▄▂▄▂▄▄▃▅▅▅▆▅▄▃▃▆▃▅▃▃▄▃▃▂
 Morning Dew,1989-06-21,Shoreline Amphitheatre,"Mountain View, CA",709,60,502,▆▆▆▆▆▆▅▆▆▇▆▆▇▆▇▇▇▇▇▇▆▇▇▇▇▇▇▇▇▇▇▇▇▆▆▆▆▆▅▅▅▅▅▅▆▆▆▇▇▇▇▇▇█▇████▇
 Morning Dew,1989-07-04,Rich Stadium,"Orchard Park, NY",674,61,449,▃▆▅▄▄▄▄▄▄▄▄▅▃▄▅▅▅▇▆▅▄▆▇▇▇▆▆▆▇█▇▇▇▇▄▄▄▆▄▃▄▄▃▄▄▃▄▄▅▄▄▅▅▅▆▆▇▇▇▆
 Morning Dew,1989-07-10,Giants Stadium,"East Rutherford, NJ",634,59,465,▃▅▃▃▄▄▄▄▅▆▅▄▄▄▄▆▆▆▆▄▄▅▇▇▇▄▅▆▅▆▆▅▆▆▄▃▃▄▃▃▃▂▃▂▂▃▄▄▃▄▃▄▆▅▆▆▆▆▆▄
 Morning Dew,1989-07-19,Alpine Valley Music Theatre,"East Troy, WI",727,63,485,▂▄▄▅▄▄▄▄▄▄▅▄▃▄▅▆▆▆▅▆▆▇█▅▄▅▇▆▅▆▇▆▄▃▄▃▂▂▂▂▂▂▂▃▂▂▂▃▄▄▃▅▆▅▆▇▇▇▇▆
 Morning Dew,1989-10-08,Hampton Coliseum,"Hampton, VA",697,64,482,▄▄▄▄▃▃▅▄▅▃▄▃▅▆▅▄▃▅▇▆▄▄▆▆▆▅▅▆▆▄▃▃▂▃▂▂▂▁▁▂▂▁▁▃▃▃▂▂▃▂▃▄▄▅▆▆▇▆▅▁
-Morning Dew,1989-12-27,Oakland-Alameda County Coliseum,"Oakland, CA",794,65,569,▄▅▅▅▅▅▄▄▅▅▅▄▄▄▆▅▆▅▆▆▆▇▆▆▇▇▇▆▅▆▇▆▆▆▇▅▄▅▄▃▃▃▂▃▃▃▃▄▄▃▄▆▇▆▆▅▃▂▂▂
-Morning Dew,1990-02-27,Oakland-Alameda County Coliseum,"Oakland, CA",663,68,448,▅▅▄▄▄▃▃▄▃▄▄▄▃▅▆▆▇▅▅▆▇▇▅▅▇█▇▇▇▅▅▄▂▃▃▂▂▂▁▁▁▁▁▁▁▁▂▂▂▄▄▅▄▅▅▅▆▆▆▆
+Morning Dew,1989-12-27,Oakland-Alameda County Coliseum Arena,"Oakland, CA",794,65,569,▄▅▅▅▅▅▄▄▅▅▅▄▄▄▆▅▆▅▆▆▆▇▆▆▇▇▇▆▅▆▇▆▆▆▇▅▄▅▄▃▃▃▂▃▃▃▃▄▄▃▄▆▇▆▆▅▃▂▂▂
+Morning Dew,1990-02-27,Oakland-Alameda County Coliseum Arena,"Oakland, CA",663,68,448,▅▅▄▄▄▃▃▄▃▄▄▄▃▅▆▆▇▅▅▆▇▇▅▅▇█▇▇▇▅▅▄▂▃▃▂▂▂▁▁▁▁▁▁▁▁▂▂▂▄▄▅▄▅▅▅▆▆▆▆
 Morning Dew,1990-03-18,Hartford Civic Center,"Hartford, CT",716,68,453,▅▆▄▅▅▆▅▅▅▆▆▆▅▆▇▆▇▄▆▆▇▇▇▇█▇▇▇▇▆▄▅▄▂▃▃▂▂▂▂▃▃▃▄▄▅▅▆▇▇▇▇▇▇▅▁▁▁▁▁
 Morning Dew,1990-03-26,Knickerbocker Arena,"Albany, NY",689,68,436,▄▅▅▅▃▃▃▄▃▄▂▃▃▂▃▆▆▆▅▆▅▇▇▆▆▆▅▇▇▆▆▃▃▂▂▁▂▁▁▂▂▂▂▃▂▂▂▂▃▅▅▆▇▇▇▇█▇▃▁
 Morning Dew,1990-06-23,"Autzen Stadium, U. of Oregon","Eugene, OR",818,68,395,▄▅▄▄▄▃▄▃▅▄▄▄▄▅▅▄▄▅▅▅█▇▅▅▄▂▂▁▁▁▁▁▁▂▂▂▃▃▃▄▄▄▅▆▆▆▇▄▁▁▁▁▁▁▁▁▁▁▁▁
@@ -212,11 +215,11 @@ Morning Dew,1991-03-23,Knickerbocker Arena,"Albany, NY",737,74,454,▃▄▄▃�
 Morning Dew,1991-04-08,Orlando Arena,"Orlando, FL",818,63,457,▄▅▅▄▄▄▄▄▄▄▄▃▄▆▆▆▅▅▆▇▇▇▇▇▇▇▇▇▆▃▃▂▂▁▂▂▂▃▃▄▃▃▃▃▃▃▄▅▆▆▇▇▇▇██▇▅▁▁
 Morning Dew,1991-05-11,Shoreline Amphitheatre,"Mountain View, CA",728,,485,▆▆▆▆▆▆▅▆▆▆▆▆▆▆▆▆▇▆▆▇▇▇▇▇▇▇██▇▇▇▇▅▄▄▃▃▃▂▂▂▂▃▄▅▅▅▆▇▇▇▇▇▇█▇███▆
 Morning Dew,1991-06-12,Charlotte Coliseum,"Charlotte, NC",721,68,433,▄▄▄▃▄▄▄▄▄▃▄▄▄▅▅▆▆▅▅▅▆▆▆▆▇▇▇▇▇▅▄▃▃▂▂▂▂▂▂▃▃▃▃▃▃▄▃▃▄▅▆▅▆▇▇███▇▁
-Morning Dew,1991-06-24,Sandstone Ampitheatre,"Bonner Springs, KS",785,66,478,▅▆▆▅▅▅▅▅▅▆▅▆▆▇▇▇▆▆▇▇▇▇▇▇▇██▇▆▅▃▃▃▃▃▂▁▁▃▄▂▃▂▄▃▄▃▄▅▅▆▆▇▇▇▇██▆▁
+Morning Dew,1991-06-24,Sandstone Amphitheatre,"Bonner Springs, KS",785,66,478,▅▆▆▅▅▅▅▅▅▆▅▆▆▇▇▇▆▆▇▇▇▇▇▇▇██▇▆▅▃▃▃▃▃▂▁▁▃▄▂▃▂▄▃▄▃▄▅▅▆▆▇▇▇▇██▆▁
 Morning Dew,1991-08-17,Shoreline Amphitheatre,"Mountain View, CA",702,68,421,▅▆▄▄▄▅▄▄▅▅▆▅▅▅▆▇█▅▅▅▇█▅▆▇█▇▇▇▇▄▃▃▂▂▁▂▁▂▂▁▁▂▂▃▃▃▄▅▅▆▆▆▅▇▇▇▇▇▇
 Morning Dew,1991-09-09,Madison Square Garden,"New York, NY",814,72,421,▃▃▄▃▃▃▃▃▃▃▃▄▃▂▂▂▃▄▆▄▆▇▇▆▇▇▄▂▂▂▁▁▂▂▁▂▃▂▂▃▂▂▃▂▃▄▆▇█▇▃▁▁▁▁▁▁▁▁▁
 Morning Dew,1991-09-20,Boston Garden,"Boston, MA",705,70,441,▂▂▂▃▃▂▂▃▃▃▄▄▃▃▃▅▄▄▄▆▅▄▄▅▄▅▄▅▄▃▂▃▂▂▂▂▁▁▁▂▁▂▃▂▂▂▃▃▄▄▄▅▆▆▆▆▆█▆▂
-Morning Dew,1992-03-09,Capitol Centre,"Landover, MD",560,,322,▄▅▅▅▄▄▅▄▄▄▅▄▅▄▄▄▇▆▇▆▆▅▆▆▆▇▇▅▆▇▆▆▅▃▃▃▃▄▃▃▃▃▄▄▄▄▅▅▅▅▅▅▅▆▆▆▇▆█▆
+Morning Dew,1992-03-09,Capital Centre,"Landover, MD",560,,322,▄▅▅▅▄▄▅▄▄▄▅▄▅▄▄▄▇▆▇▆▆▅▆▆▆▇▇▅▆▇▆▆▅▃▃▃▃▄▃▃▃▃▄▄▄▄▅▅▅▅▅▅▅▆▆▆▇▆█▆
 Morning Dew,1992-03-16,The Spectrum,"Philadelphia, PA",669,62,457,▂▃▃▃▂▃▃▂▃▃▃▄▂▃▄▅▄▄▄▅▄▄▅▄▆▅▅▅▅▅▅▅▅▅▃▃▂▂▂▂▂▁▁▂▂▂▂▂▃▃▄▄▄▅▅▆▅▆▇▄
 Morning Dew,1992-03-23,The Palace,"Auburn Hills, MI",720,,456,▃▅▄▅▄▄▃▄▃▃▄▅▄▄▄▆▅▅▄▄▆▆▆▇▇▇▇▇▇▆▆▆▄▃▃▃▂▂▂▂▂▂▂▂▁▃▄▅▆▆▆▆▇▇▆███▇▂
 Morning Dew,1992-05-24,Shoreline Amphitheatre,"Mountain View, CA",750,72,400,▂▂▂▁▂▁▂▂▂▃▂▂▃▃▄▃▃▄▅▅▄▅▅▆▆▇▅▃▁▁▁▁▁▁▁▃▄▃▄▅▅▆▅▆▆▆▆▇▆▆▆▁▁▁▁▁▁▁▁▁
@@ -224,23 +227,23 @@ Morning Dew,1992-05-31,"Sam Boyd Silver Bowl, U.N.L.V.","Las Vegas, NV",685,66,4
 Morning Dew,1992-06-14,Giants Stadium,"East Rutherford, NJ",626,72,381,▃▃▃▃▃▃▂▂▄▃▃▃▄▃▅▅▅▄▄▄▆▆▇▄▄▄▇▇▇▆▇▃▃▄▄▂▃▃▃▅▅▆▇▇▆▇▇▆▇▇▇█▇▇▂▁▁▁▁▁
 Morning Dew,1992-06-18,Charlotte Coliseum,"Charlotte, NC",618,74,474,▂▃▄▄▂▃▃▃▃▃▃▃▃▂▃▄▆▅▄▄▅▆▇▆▅▅▅▆▆▇▇▇▅▂▂▂▂▁▂▂▁▂▂▁▂▁▁▂▂▁▁▃▃▄▅▆▆▆▄▃
 Morning Dew,1992-12-03,McNichols Sports Arena,"Denver, CO",793,62,449,▄▃▃▃▃▂▂▁▂▂▃▁▂▃▃▄▃▃▃▂▃▄▄▃▄▄▄▄▄▂▁▁▁▁▁▁▁▂▁▁▁▁▁▂▂▃▃▄▅▆▇▇▆▂▂▁▂▁▂▁
-Morning Dew,1992-12-13,Oakland Coliseum Arena,"Oakland, CA",685,82,514,▃▃▄▄▄▄▅▆▅▆▅▆▆▇▄▂▁▂▁▁▁▁▁▁▁▁▁▁▂▂▃▄▅▆▅▅▆▅▇▇▇▇▇▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
-Morning Dew,1993-02-21,Oakland-Alameda County Coliseum,"Oakland, CA",635,76,392,▅▃▄▃▃▂▂▂▃▂▂▂▂▃▅▃▃▂▂▂▃▃▄▄▅▄▆▇▇█▅▂▂▂▂▂▁▂▁▂▁▂▂▃▂▂▂▂▃▄▆▅▄▅▆▆▇▇█▇
+Morning Dew,1992-12-13,Oakland-Alameda County Coliseum Arena,"Oakland, CA",685,82,514,▃▃▄▄▄▄▅▆▅▆▅▆▆▇▄▂▁▂▁▁▁▁▁▁▁▁▁▁▂▂▃▄▅▆▅▅▆▅▇▇▇▇▇▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+Morning Dew,1993-02-21,Oakland-Alameda County Coliseum Arena,"Oakland, CA",635,76,392,▅▃▄▃▃▂▂▂▃▂▂▂▂▃▅▃▃▂▂▂▃▃▄▄▅▄▆▇▇█▅▂▂▂▂▂▁▂▁▂▁▂▂▃▂▂▂▂▃▄▆▅▄▅▆▆▇▇█▇
 Morning Dew,1993-03-16,Capital Centre,"Landover, MD",680,66,482,▄▃▄▂▂▃▄▃▃▃▂▄▃▂▃▄▄▄▅▄▄▆▆█▆▆▆▇▇▇▆▆▃▂▂▂▂▂▄▂▃▂▁▁▂▂▂▁▂▁▁▁▂▂▃▃▄▃▄▄
 Morning Dew,1993-03-25,Dean Smith Center,"Chapel Hill, NC",879,64,483,▄▂▂▂▂▁▂▂▃▂▂▄▄▄▄▄▆▅▆▆▆▇▇▇▆▄▁▂▁▁▁▁▁▁▁▂▁▁▁▂▂▃▄▅▆▇▆▆▆▇▇▆▁▁▁▁▁▁▁▁
 Morning Dew,1993-05-21,Shoreline Amphitheatre,"Mountain View, CA",756,74,435,▄▄▃▄▄▃▃▃▄▄▃▄▆▅▆▅▄▆▇█▇▇████▆▃▅▃▃▃▂▂▂▂▃▂▃▃▃▄▂▃▄▄▅▅▆▆▇▇▇▇▇▇▇▇▇▄
 Morning Dew,1993-06-15,Freedom Hall,"Louisville, KY",794,77,384,▃▃▄▄▄▃▄▄▅▅▅▅▅▄▃▅▆▆▆▅▆▆▆▆▃▃▂▂▂▂▂▂▃▃▃▃▄▄▄▃▂▂▂▃▃▄▄▅▆▆▆▆▇▆▁▁▁▁▂▁
 Morning Dew,1993-09-09,Richfield Coliseum,"Richfield, OH",631,76,394,▃▃▃▂▃▄▃▂▃▃▃▃▃▃▃▄▄▄▄▅▅▅▆▆▅▆▆▆▇▇▅▄▂▃▃▄▃▂▂▃▃▃▃▃▄▃▃▃▄▅▅▆▅▆▆▇▇▇▆▃
 Morning Dew,1993-09-20,Madison Square Garden,"New York, NY",657,71,411,▂▄▄▄▄▄▃▂▃▄▄▅▅▅▅▆▆▆▅▅▆▇▇▇▇▆▆▇▆▆▄▄▃▂▂▂▂▂▂▃▂▂▃▃▃▃▄▅▅▆▆▆▆▆▇▇▇█▄▁
-Morning Dew,1993-12-08,Sports Arena,"Los Angeles, CA",577,76,452,▃▃▄▃▂▃▄▃▂▄▃▃▄▄▅▅▅▅▆▄▄▄▆▇▇▅▅▅▆▆▇▆▆▆▂▃▂▂▁▁▂▂▂▂▁▂▁▁▁▂▂▂▃▃▃▄▅▅▅▄
+Morning Dew,1993-12-08,Los Angeles Sports Arena,"Los Angeles, CA",577,76,452,▃▃▄▃▂▃▄▃▂▄▃▃▄▄▅▅▅▅▆▄▄▄▆▇▇▅▅▅▆▆▇▆▆▆▂▃▂▂▁▁▂▂▂▂▁▂▁▁▁▂▂▂▃▃▃▄▅▅▅▄
 Morning Dew,1994-03-17,Rosemont Horizon,"Rosemont, IL",752,,495,▂▃▃▂▂▂▂▂▃▃▃▃▃▃▂▂▄▄▃▃▄▆▆▆▄▂▂▂▁▁▁▁▁▂▂▂▁▁▁▁▁▁▁▁▂▂▄▅▅▅▆▆▇▇▇▆▇▇█▄
-Morning Dew,1994-03-27,Nassau Coliseum,"Uniondale, NY",848,,452,▁▃▂▃▃▂▂▂▂▂▃▄▄▆▃▅▅▇▅▅▅▅▅▅▄▂▂▂▂▁▁▁▁▁▁▁▁▂▂▁▁▁▂▂▃▃▄▅▅▆▇▇▆▆▇▇▇▇▇▂
+Morning Dew,1994-03-27,Nassau Veterans Memorial Coliseum,"Uniondale, NY",848,,452,▁▃▂▃▃▂▂▂▂▂▃▄▄▆▃▅▅▇▅▅▅▅▅▅▄▂▂▂▂▁▁▁▁▁▁▁▁▂▂▁▁▁▂▂▃▃▄▅▅▆▇▇▆▆▇▇▇▇▇▂
 Morning Dew,1994-06-13,Memorial Stadium,"Seattle, WA",827,,427,▃▂▂▃▂▂▃▄▄▄▅▄▄▄▄▅▆▄▄▅▆▅▆▃▂▃▁▁▁▂▁▁▂▁▃▁▂▂▂▃▄▅▅▅▆██▇▇▆▆▆▃▂▂▁▂▂▁▁
 Morning Dew,1994-06-26,"Sam Boyd Silver Bowl, U.N.L.V.","Las Vegas, NV",670,,402,▂▂▂▂▃▂▂▂▂▂▃▂▃▄▄▄▄▄▅▆▇▇▄▇▅▆▆▆▆▄▃▂▂▂▁▁▁▁▁▂▃▃▅▆▇▆▆▆▆▆▇▇▆▇▆▇▇▇▆▆
 Morning Dew,1994-07-20,Deer Creek Music Center,"Noblesville, IN",792,76,442,▂▂▂▂▂▂▁▂▂▂▂▂▃▃▄▃▄▅▆▆▅▅▆▅▆▆▂▂▂▁▁▁▁▁▁▂▂▁▁▁▁▂▂▂▂▃▄▆▆▆▇▆▆▆▇█▇▅▁▁
 Morning Dew,1994-10-07,The Spectrum,"Philadelphia, PA",804,82,529,▃▂▃▄▃▃▂▃▃▄▄▅▆▄▄▆▆▆▆▇▇▇▅▃▃▂▃▃▃▂▂▂▃▃▃▂▂▃▂▂▂▃▅▅▆▇▇▇▇▇██▇▂▂▁▁▁▂▁
 Morning Dew,1994-10-17,Madison Square Garden,"New York, NY",711,71,438,▃▃▃▄▄▃▄▃▄▃▄▃▄▆▆▆▅▅▆▇▇▆▇▆▇▇▆▇▄▄▄▃▃▃▂▃▂▂▃▃▂▂▃▄▄▃▄▄▅▆▆▆▆▆▇█▇█▇▃
-Morning Dew,1994-12-15,Sports Arena,"Los Angeles, CA",748,,411,▃▄▄▃▂▂▂▃▃▃▂▂▄▄▅▄▂▃▆▇▅▆▇▇▇▇▇▃▁▂▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▂▃▄▅▅▇▆▆▆▇▇▇▃
+Morning Dew,1994-12-15,Los Angeles Sports Arena,"Los Angeles, CA",748,,411,▃▄▄▃▂▂▂▃▃▃▂▂▄▄▅▄▂▃▆▇▅▆▇▇▇▇▇▃▁▂▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▂▃▄▅▅▇▆▆▆▇▇▇▃
 Morning Dew,1995-03-26,The Omni,"Atlanta, GA",639,,410,▅▆▆▇▆▇▆▆▇▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▆▅▇▅▄▄▅▅▆▆▅▆▇▇█▇▇▇▇▇▇▇▇█▇▅▃
 Morning Dew,1995-04-05,Jefferson Civic Center Coliseum,"Birmingham, AL",761,77,393,▃▄▄▃▃▃▃▄▄▃▃▅▆▆▄▃▆▇▇▆▆▇█▇▆▄▃▃▃▃▂▃▃▄▅▇▇███▇▅▅▅▅▅▅▆▅▅▄▃▂▂▂▂▂▁▁▁
 Morning Dew,1995-05-20,"Sam Boyd Silver Bowl, U.N.L.V.","Las Vegas, NV",692,,479,▃▃▃▃▄▃▄▅▅▅▄▄▅▆▇▆▅▄▇▇▆▄▅▆▇▇▇█▇▇▇▇▆▃▃▃▃▂▂▁▁▁▁▂▃▃▄▃▄▄▆▇▇▇███▇▇▆
@@ -248,35 +251,35 @@ Morning Dew,1995-06-21,Knickerbocker Arena,"Albany, NY",839,77,426,▁▁▂▂�
 Eyes of the World,1973-02-09,"Roscoe Maples Pavilion, Stanford U.","Palo Alto, CA",1133,108,651,▆▆▆▇▆▇▇▇█▇▇▇▇▇▇██▇▇▇▇▇▇▇▇▇█▆▆▇▆▆▆▆▆▆▆▆▆▇▇▇▆▆▆▆▇▆▆▇▇▇▇▆▆▆▇▆▇▆
 Eyes of the World,1973-02-15,Dane County Coliseum,"Madison, WI",1110,109,574,▃▄▄▅▅▄▅▆▇█▇▅▇▇▇▆▆▇▇▅▅▅▆▆▄▅▇▇▆▄▃▄▃▃▃▃▄▄▄▄▄▄▄▄▄▄▄▅▅▃▃▃▅▅▅▅▄▄▃▃
 Eyes of the World,1973-02-19,International Amphitheatre,"Chicago, IL",1228,104,952,▂▆▆▆▆█▇▇▇▇▇▅▅▅▆▅▆▆▆▅▆▆▆▅▅▅▅▅▅▅▅▆▆▆▅▅▅▅▆▆▅▆▆▅▆▅▅▃▆▆▇▇▇▆▄▅▄▃▃▃
-Eyes of the World,1973-02-21,"Assembly Hall, University Of Illinois","Champaign, IL",1007,,462,▂▃▅▆▇▇▆▆▇█▇▇▆▇█▇▅▅▆▆▇▆▅▆▇▆▄▂▄▆▅▅▅▅▄▄▄▅▄▄▄▄▄▄▄▄▄▅▅▅▄▄▂▁▂▂▂▃▁▂
-Eyes of the World,1973-02-22,"Assembly Hall, U. of Il.","Champaign-Urbana, IL",965,,756,▃▅▆▆▇▇▇▇███▇▆▇▇▇▇█▇▇▇▆▆▆▇▇▆▆▆▆▆▆▆▅▅▆▇▇▆▆▇▇▆▇▆▄▃▄▅▅▅▅▅▄▅▅▆▆▃▄
+Eyes of the World,1973-02-21,"Assembly Hall, University of Illinois","Champaign, IL",1007,,462,▂▃▅▆▇▇▆▆▇█▇▇▆▇█▇▅▅▆▆▇▆▅▆▇▆▄▂▄▆▅▅▅▅▄▄▄▅▄▄▄▄▄▄▄▄▄▅▅▅▄▄▂▁▂▂▂▃▁▂
+Eyes of the World,1973-02-22,"Assembly Hall, University of Illinois","Champaign, IL",965,,756,▃▅▆▆▇▇▇▇███▇▆▇▇▇▇█▇▇▇▆▆▆▇▇▆▆▆▆▆▆▆▅▅▆▇▇▆▆▇▇▆▇▆▄▃▄▅▅▅▅▅▄▅▅▆▆▃▄
 Eyes of the World,1973-02-26,Pershing Municipal Auditorium,"Lincoln, NE",1072,,759,▃▃▃▃▄▅▅▆▅▄▅▆▇▇▆▆▅▅▆▄▅▆▆▆▃▃▄▄▄▅▄▅▄▅▄▄▄▄▄▄▄▃▄▃▅▅▆▆▅▅▄▄▆▆▅▇▅▃▂▂
-Eyes of the World,1973-02-28,Salt Palace,"Salt Lake City, UT",776,,459,▃▅▆███████████████████████████████████████████████▇█████▇▇█▆
-Eyes of the World,1973-03-15,Nassau Coliseum,"Uniondale, NY",1266,,1034,▂▄▅▄▅▅▆▆▆▆▆▇▆▅▇▇▅▄▅▇▆▅▅▆▇▆▇▆▇▇▇▄▆▅▄▆▇▄▅▃▅▄▅▇▇▄▄▄▄▄▃▂▄▅▄▄▅▅▄▂
+Eyes of the World,1973-02-28,Salt Palace,"Salt Lake City, UT",1035,,845,▁▃▄▆▇██▆▇▇▆███▆▇█▇▇▇▇▇▆▆▅▆▅▅▆▆▇▆▅▆▆▆▆▆▅▅▆▆▅▄▅▇▆▇▃▄▆▇▇▇▇▇▆▅▃▂
+Eyes of the World,1973-03-15,Nassau Veterans Memorial Coliseum,"Uniondale, NY",1266,,1034,▂▄▅▄▅▅▆▆▆▆▆▇▆▅▇▇▅▄▅▇▆▅▅▆▇▆▇▆▇▇▇▄▆▅▄▆▇▄▅▃▅▄▅▇▇▄▄▄▄▄▃▂▄▅▄▄▅▅▄▂
 Eyes of the World,1973-03-19,Nassau Veterans Memorial Coliseum,"Uniondale, NY",1009,111,420,▂▅▅▆▆▇▇▆▇▇▆▆▇▆▆▆▇▇▆▅▆▇▇▆▄▅▆▆▇▆▇▆▇▇▇▇▆▆▇▆▇▆▆▆▆▇▆█▇▇▇███▇▇▆▅▅▅
 Eyes of the World,1973-03-21,Utica Memorial Auditorium,"Utica, NY",958,110,431,▂▄▅▆▇▇▇▆▆▆▇▆▇█▆▅▇██▅▄▅▅▅▅▄▃▄▄▄▄▄▄▄▄▄▆▅▆▆▆▄▆▆▅▆▆▆▆▆▇▇▅▅▆▇▇▆▅▄
 Eyes of the World,1973-03-22,Utica Memorial Auditorium,"Utica, NY",907,,454,▃▂▃▄▄▄▅▅▄▄▅▅▅▄▅▅▆▇▆▆▇▆▇▅▅▆▆▇▆▄▆▇▇▇▇▇▆▆▆▆▇▆▆▇▇▇▇▇▇▇▇▇▇▇█▇█▆▃▃
 Eyes of the World,1973-03-26,Baltimore Civic Center,"Baltimore, MD",860,110,674,▁▁▂▃▃▆▆▆▇▇▅▅▆▆▆▅▆▇▇▆▆▆▇▇▆▅▅▅▇▇▆▆▆▆▇▇█▇▇▇▇▆▇▇▇▆▄▅▆▇▆▅▇▇▆▆▆▄▆▅
 Eyes of the World,1973-03-28,Springfield Civic Center Arena,"Springfield, MA",775,109,316,▁▂▂▄▄▄▅▄▅▅▄▄▄▅▄▄▆▆▆▆▅▅▆▄▄▄▆▆▆▅▄▄▆▅▅▆▆▆▇▇▅▇▇▇▅▅▄▆▇▇▇▆▆▇▇▇█▆▄▂
-Eyes of the World,1973-03-30,Rochester Community War Memorial,"Rochester, NY",861,,423,▁▁▁▂▃▃▄▄▃▂▂▃▂▃▄▄▄▄▃▄▄▃▄▄▄▄▅▄▃▃▃▄▄▅▃▅▅▄▅▆▆▅▄▆▃▄▆▇▆▇▇█▆▆▆▅▂▃▄▄
+Eyes of the World,1973-03-30,Rochester Community War Memorial Auditorium,"Rochester, NY",861,,416,▁▂▃▄▄▆▆▆▅▅▅▅▅▆▆▇▇▆▆▆▆▆▆▇▇█▇▆▅▄▅▅▆▆▄▆▅▄▆▆▆▆▆▆▄▅▆▇▇▇▇▇▇▇▆▆▄▄▅▃
 Eyes of the World,1973-04-02,Boston Garden,"Boston, MA",968,,363,▁▂▂▂▃▄▅▅▅▅▅▅▄▄▅▆▅▃▄▅▄▄▅▅▅▅▅▄▅▅▄▅▅▅▅▆▆▆▆▅▅▅▆▅▆▇▇▇▆▇▇▆▇▇▇▇▇▆▄▃
 Eyes of the World,1973-05-13,Des Moines State Fairgrounds,"Des Moines, IA",927,107,672,▅▄▅▇▇▇▆▇▇▇▆▆▆▇▆▇▇▇▇▇▇▇▇▆▇▇▇▇▆██▇▇▇▇▇▇▇▇▇▇▇▇▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇
 Eyes of the World,1973-05-20,"Stadium, U.C Santa Barbara","Santa Barbara, CA",732,109,549,▂▂▃▄▅▅▆▆▇▆▆▇▇▆▅▇▇▆▆▇▆▆▆▇▇▅▆▆▇▇▅▄▄▅▅▅▆▅▅▅▆▇▆▅▄▅▄▅▅▆▆▆▅▅▅▆▅▄▄▃
 Eyes of the World,1973-05-26,Kezar Stadium,"San Francisco, CA",819,111,328,▁▂▃▃▃▄▄▄▄▅▅▅▅▄▅▅▆▇▆▆▆▆▄▄▅▄█▇▅▄▄▆▅▆▆▆▅▅▅▅▆▅▆▅▅▅▅▆▆▅▅▅▅▃▃▅▆▆▄▃
 Eyes of the World,1973-06-09,Robert F. Kennedy Stadium,"Washington, DC",682,112,296,▁▃▃▃▄▅▅▅▅▆▆▆▄▅▅▄▅▅▅▅▅▅▄▅▅▅▄▄▅▅▅▅▅▄▄▄▅▆▅▇▆▅▆▆▆▆▆▆▆▇▇▇▆▇▇▇▇▇▄▃
 Eyes of the World,1973-06-10,Robert F. Kennedy Stadium,"Washington, DC",1305,108,805,▃▃▄▄▅▅▄▆▆▅▅▅▆▆▇▇▇▆▇▄▆▇▇▅▆▇▆▆▇▆▆▆▇▆▆▆▆▅▇█▇▇▇▇▆▆▅▅▇▆▅▆▅▆▅▄▄▅▆▄
-Eyes of the World,1973-06-24,Memorial Coliseum,"Portland, OR",902,111,391,▁▂▂▃▃▃▄▆▅▄▅▄▅▆▆▄▄▆▅▄▅▄▄▆▅▄▅▅▅▄▅▅▅▅▅▆▅▆▆▅▆▆▆▇▇▆▆▅▇▅▅▅▇█▅▅▅▆▄▁
+Eyes of the World,1973-06-24,Portland Memorial Coliseum,"Portland, OR",902,111,391,▁▂▂▃▃▃▄▆▅▄▅▄▅▆▆▄▄▆▅▄▅▄▄▆▅▄▅▅▅▄▅▅▅▅▅▆▅▆▆▅▆▆▆▇▇▆▆▅▇▅▅▅▇█▅▅▅▆▄▁
 Eyes of the World,1973-06-30,Universal Amphitheatre,"Universal City, CA",1162,109,658,▂▄▄▆▅▆▆▅▆▆▅▆▆▆▆▆▆▆▄▅▆▅▄▅▆▅▅▅▆▅▆▅▄▅▄▄▆▆▆▇▆▇▇▆▆▇▄▇▅▄▇▃▅▇▅▇▇▇█▄
 Eyes of the World,1973-07-28,Grand Prix Racecourse,"Watkins Glen, NY",1195,,697,▂▃▃▄▆▆▆▆▃▅▄▅▃▆▇▇▅▃▄▅▅▅▄▅▆▆▃▃▃▄▄▄▄▃▃▃▄▄▄▂▄▄▄▄▅▄▃▃▅▄▃▃▄▅▄▅▃▃▄▂
 Eyes of the World,1973-08-01,Roosevelt Stadium,"Jersey City, NJ",1205,107,813,▃▅▆▆▇▇▇███▇▇█▇▆▆█▆▆▆▆▇▇▅▄▅▅▅▅▅▅▅▄▆▅▅▅▆▅▄▂▄▅▅▄▄▄▄▅▆▅▆▅▅▄▃▄▅▄▃
-Eyes of the World,1973-09-07,Nassau Coliseum,"Uniondale, NY",1137,,559,▂▄▅▄▅▅▆▅▆▆▆▆▆▆▇▇▆▆▇▇▆▆▇▇▆▆▆▆▆▆▅▆▆▇▆▇▇▇▇█▆▆▆▆▅▇▇▇▇▇▇▇▇██▇▆▆▅▂
-Eyes of the World,1973-09-08,Nassau Coliseum,"Uniondale, NY",923,111,431,▁▃▄▅▅▅▅▅▅▆▆▆▅▅▅▆▆▆▅▆▆▆▅▅▆▆▆▅▅▅▆▆▆▆▆▆▅▆▆▆▆▆▇▇▇▇▇▇▆▇▇▅▇▆▇█▇▇▆▃
+Eyes of the World,1973-09-07,Nassau Veterans Memorial Coliseum,"Uniondale, NY",1137,,559,▂▄▅▄▅▅▆▅▆▆▆▆▆▆▇▇▆▆▇▇▆▆▇▇▆▆▆▆▆▆▅▆▆▇▆▇▇▇▇█▆▆▆▆▅▇▇▇▇▇▇▇▇██▇▆▆▅▂
+Eyes of the World,1973-09-08,Nassau Veterans Memorial Coliseum,"Uniondale, NY",923,111,431,▁▃▄▅▅▅▅▅▅▆▆▆▅▅▅▆▆▆▅▆▆▆▅▅▆▆▆▅▅▅▆▆▆▆▆▆▅▆▆▆▆▆▇▇▇▇▇▇▆▇▇▅▇▆▇█▇▇▆▃
 Eyes of the World,1973-09-12,William and Mary College Hall,"Williamsburg, VA",886,,679,▅▅▅▆▆▆▆▆▇▇▆▆▆▆▆▇▆▇▇▆▅▇▇▇▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇█▇▇▆▆▇▆▆▆▇▇▇▇▇▇▇▇▇▇▅▃
 Eyes of the World,1973-09-15,Providence Civic Center,"Providence, RI",1006,,738,▃▆▅▅▅▆▆▅▆▆▇▆▆▅▆▆▆▆▇▅▅▅▆▆▇▆▆▇▇▇█▆▆▇▇▄▅▇▇▇█▆▆▄▄▆▆▆▆▇▆▇▇▇▆▇▇▅▄▂
 Eyes of the World,1973-09-17,Onondaga County War Memorial,"Syracuse, NY",877,,336,▂▃▂▂▃▄▅▅▄▄▄▅▅▅▅▄▄▄▄▄▄▅▄▄▅▄▄▄▅▅▆▆▅▅▅▄▅▆▆▅▅▄▅▆▆▅▆▆▇▇▆▆▇▇▇▅▅▅▅▂
 Eyes of the World,1973-09-20,The Spectrum,"Philadelphia, PA",1086,,751,▂▂▃▃▄▃▄▄▄▃▃▃▃▃▄▅▅▄▄▅▄▄▄▄▅▄▅▆▆▆▅▄▅▄▃▄▄▄▄▄▄▃▄▆▅▄▅▅▄▅▄▅▅▅▄▅▆▇█▆
 Eyes of the World,1973-09-24,Pittsburgh Civic Arena,"Pittsburgh, PA",802,107,602,▂▄▅▆▆▆▆▇▇▇▇▇▇█▇▇▇▇█▇▇█▆▆▆▆▇▇▇▇▆▆▇▆▆▆▆▆▇▆▆▆▆▆▅▆▅▇▆▆▆▇▆▆▆▆▆▅▂▂
-Eyes of the World,1973-09-26,War Memorial,"Buffalo, NY",955,108,597,▁▃▃▄▆▅▆▆▄▄▆▆▇▆▆▇▆▆▆▆▆▆▇▇▆▇▆▆▆▆▅▄▆▆▅▆▃▃▅▅▄▆▆▆▆▇█▆▅▆▆▆▅▆▆▄▆▆▄▄
+Eyes of the World,1973-09-26,Buffalo Memorial Auditorium,"Buffalo, NY",955,108,597,▁▃▃▄▆▅▆▆▄▄▆▆▇▆▆▇▆▆▆▆▆▆▇▇▆▇▆▆▆▆▅▄▆▆▅▆▃▃▅▅▄▆▆▆▆▇█▆▅▆▆▆▅▆▆▄▆▆▄▄
 Eyes of the World,1973-10-19,Oklahoma City Fairgrounds Arena,"Oklahoma City, OK",889,,652,▁▃▄▄▅▆▆▆▆▅▅▅▅▅▅▆▆▆▆▅▆▆▆▆▆▆▆▆▇▇▆▆▆▆▆▆▅▅▆▅▆▆▅▄▅▆▇▇▇▇▇█▆▆▇██▇▇▅
 Eyes of the World,1973-10-25,Dane County Coliseum,"Madison, WI",961,104,673,▄▄▅▅▅▅▄▅▅▆▇█▇▆▆▅▆▆▅▆▆▄▄▅▅▆▆▇▇▇▇▇▇▆▅▆▅▅▅▆▅▃▃▆▆▇█▇▆▆▅▇▅▄▄▄▅▄▃▂
 Eyes of the World,1973-10-29,Kiel Auditorium,"St. Louis, MO",896,114,373,▂▄▄▄▄▄▅▅▄▄▅▅▅▄▅▅▅▅▆▆▇▇▆▅▄▄▅▅▅▆▆▆▆▅▅▅▅▆▆▆▅▆▇▇▆▆▇▇██▇▆▅▆▆▇█▇▇▆
@@ -289,20 +292,20 @@ Eyes of the World,1973-11-23,County Coliseum,"El Paso, TX",887,,517,▁▁▃▃
 Eyes of the World,1973-11-25,Feyline Field,"Tempe, AZ",928,,394,▁▄▄▅▅▅▄▅▅▄▅▅▅▅▅▅▅▄▅▅▄▅▆▆▅▄▅▅▆▆▆▆▅▆▆▅▅▆▅▅▆▆▆▅▆▆▆▆▆█▇▇▇▆▆▆▄▇▆▄
 Eyes of the World,1973-11-30,Boston Music Hall,"Boston, MA",1159,,802,▂▃▄▃▄▅▅▅▅▆▆▅▅▅▅▅▆▄▅▆▅▆▆▆▆▆▄▄▆▆▅▅▅▆▄▆▅▅▆▆▅▄▅▆▆▆▆▆▇▇▇▇▅▄▅▆▆▅▃▂
 Eyes of the World,1973-12-04,Cincinnati Gardens,"Cincinnati, OH",1437,103,970,▁▆▆▇▅▆▅▆▇▆▆▆▇▆▇▇▅▅▅▆▅▅▅▅▅▅▄▅▆▆▇▅▆▅▃▃▄▂▂▂▂▂▂▂▄▅▅▃▂▃▄▃▄▅▅▇▆▆▅▃
-Eyes of the World,1973-12-06,Public Hall,"Cleveland, OH",837,110,551,▂▄▆▅▅▅▆▆▆▆▆▇▆▇▅▇▇▇▆▇▇▇█▇▇▅▇▆▆▇▇▆▆▇▇▇▇▇▅▃▆▆▆▇▆▆▇▆▆▇▇█▇▇▅▆▇▇▄▁
+Eyes of the World,1973-12-06,Cleveland Public Hall,"Cleveland, OH",837,110,551,▂▄▆▅▅▅▆▆▆▆▆▇▆▇▅▇▇▇▆▇▇▇█▇▇▅▇▆▆▇▇▆▆▇▇▇▇▇▅▃▆▆▆▇▆▆▇▆▆▇▇█▇▇▅▆▇▇▄▁
 Eyes of the World,1973-12-12,The Omni,"Atlanta, GA",726,107,357,▁▃▄▅▄▆▆▇▇▇▇▇▇▇▇█▅▆▆▆▆▆▇▆▇███▅▆▆▇▆▇▆▆▆▇▇▇▇▅▆▆▇▇▆▆█▇▆▇▇▇▅▆▆▅▆▃
 Eyes of the World,1973-12-18,Curtis Hixon Convention Hall,"Tampa, FL",842,108,337,▃▅▅▅▅▅▅▆▆▆▆▅▆▆▆▅▅▆▆▇▆▇▆▅▆▆▆▅▆▆▅▆▆▅▆▆▆▆▆▇▆▇▇▇▆▇▆▇▆▆▆▇█▇▆▆▆▇▇▄
 Eyes of the World,1974-02-22,Winterland Arena,"San Francisco, CA",768,,358,▁▁▁▃▄▅▅▄▅▅▅▆▆▇▆▄▆▆▇▆▆▆▇▇▇▇▆▅▅▇▆▇▇▆▆▇▆▆▇▇▆▆▇▇▇▇▇▇▇▆▆▆▇▇▇▇▇▇▇▆
 Eyes of the World,1974-02-23,Winterland Arena,"San Francisco, CA",861,,402,▃▃▄▅▅▆▆▆▇▇▇▇██▇▇▇▇▇▇▇▇▇▇█▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▇▇▇▇▇▇▇▇█▇▇▇▇▆▅▃
 Eyes of the World,1974-05-17,P.N.E. Coliseum,"Vancouver, BC, Canada",797,,379,▃▅▅▄▅▆▇▇▆▇▇▇▇▇▇▆▇▆▆▇▇▇▇▇▇▇▇▅▆▆▆▇█▇▇▇▇▇▇▇▇█▇▇▇▆▆▇▆▇▇▆▇██▇██▇▅
 Eyes of the World,1974-05-21,"Edmundson Pavilion, U of Washington","Seattle, WA",829,106,663,▃▄▆▆▆▆▇▇▇▇▇▇▇▆▆▇▆▇▇▇▇▇▇▇▆▇▇▇▆▆▆▇▇▆▅▇▇▆▇▇▆▆▆▆▆▇▆▅▆▆▆▆▇▇▇██▆▅▄
-Eyes of the World,1974-06-08,Coliseum Stadium,"Oakland, CA",1009,108,824,▂▅▅▆▅▆▆▆▆█▆▆▆▆▇▆▇▇▇█▆▆▆▇▇▆▅▅▅▆▆▇▇▇▆▆▆▅▆▆▆▆▇█▇█▇▆▅▂▂▁▅▄▅▆▅▆▄▄
+Eyes of the World,1974-06-08,Oakland-Alameda County Coliseum Stadium,"Oakland, CA",1009,108,824,▂▅▅▆▅▆▆▆▆█▆▆▆▆▇▆▇▇▇█▆▆▆▇▇▆▅▅▅▆▆▇▇▇▆▆▆▅▆▆▆▆▇█▇█▇▆▅▂▂▁▅▄▅▆▅▆▄▄
 Eyes of the World,1974-06-16,Des Moines State Fair Grandstand,"Des Moines, IA",1126,,516,▂▆▇▇▇▆▇▇▇▇▇▇▆▆▆▆▆▆▆▇▆▇▇▆▆▆▆▆▆▇▆▇▆▆▇▆▆▆▆▇▇▇▇▆▆▇█▇▇▆▆▆▆▆▇▆▇▇▇▇
 Eyes of the World,1974-06-18,Freedom Hall,"Louisville, KY",875,111,357,▄▆▅▆▆▆▅▆▆▆▅▆▆▆▆▆▇▇▇▇▆▇▇▅▅▅▆▅▅▇▇▇▆▇▆▆▆▆▇▇█▇█▇▇▇▇▇▇▇█▇▇▇▇▆▆▄▅▄
 Eyes of the World,1974-06-20,Atlanta Municipal Auditorium,"Atlanta, GA",982,112,475,▆▇▆█▇▆▆▆▆▆▆▅▆▆▇▆▆▇▆▇▇▇▇▆▆▆▆▆▅▅▆▅▆▇▆▇▇▇▆▆▆▆▇▇▇▆▆▆▆▇▇▇▆▇▆▆▆▆▆▆
 Eyes of the World,1974-06-22,Jai-Alai Fronton,"Miami, FL",903,114,346,▃▃▄▄▆▅▅▆▅▆▆▆▆▅▆▇▇▆▇▇▇▅▅▅▆▆▇▆▇▇▇▇▇▆▇▆▆▇▆▇▇▇▇▆▇▇▇▇█▇▆▃▂▂▁▁▁▂▁▁
 Eyes of the World,1974-06-26,Providence Civic Center,"Providence, RI",697,107,337,▃▅▅▅▅▆▆▆▆▆▆▆▆▆▆▄▅▅▆▅▆▆▆▆▆▇▆▄▅▄▅▇▆▆▆▆▆▆▆▆▇▇▇▇▇▆▆▆▇▇▅▇▇▇▅▆▇▇▇▂
-Eyes of the World,1974-06-30,Springfield Civic Center,"Springfield, MA",1389,107,1134,▂▅▆▅▅▄▃▅▅▆▆▆▆▅▆▆▆▆▆▄▅▆▇▅▅▅▆▆▆▇█▇▇█▇▇▆▅▅▅▅▃▂▂▂▂▂▂▂▂▂▃▂▃▃▄▄▂▁▁
+Eyes of the World,1974-06-30,Springfield Civic Center Arena,"Springfield, MA",1389,107,1134,▂▅▆▅▅▄▃▅▅▆▆▆▆▅▆▆▆▆▆▄▅▆▇▅▅▅▆▆▆▇█▇▇█▇▇▆▅▅▅▅▃▂▂▂▂▂▂▂▂▂▃▂▃▃▄▄▂▁▁
 Eyes of the World,1974-07-19,Selland Arena,"Fresno, CA",1000,108,658,▃▃▄▄▄▅▄▄▄▅▅▅▅▅▅▆▅▅▅▅▅▆▆▆▇▇▆▅▆▇▇▇▇▇▇▇▆▇▅▆▆▇▅▆▆▅▆▇▇▆▆▇▆▇▇▇▇▆▅▆
 Eyes of the World,1974-07-31,Dillon Stadium,"Hartford, CT",1104,112,846,▃▆▇▆▆▇▇▆▆▆▇▇▇▇▆▇▇▇▇▇▆▆▇▇▆▆▆▇▆▆▇▇▆▇▆▅▆▆▆▇▇▇▆▆▆▆▆▆▇▇▆▄▄▆█▇█▇▆▅
 Eyes of the World,1974-08-06,Roosevelt Stadium,"Jersey City, NJ",1138,110,436,▁▃▄▄▄▅▅▅▅▆▆▆▅▅▅▆▆▆▆▆▆▅▅▅▅▅▅▅▆▆▆▆▆▅▅▅▇▆▆▇▇▆▅▇▇▇▆▇▆▆█▇▇▇▇▇▅▆▆▅
@@ -316,37 +319,37 @@ Eyes of the World,1974-10-19,Winterland Arena,"San Francisco, CA",1109,,508,▁�
 Eyes of the World,1974-10-20,Winterland Arena,"San Francisco, CA",887,108,384,▅▆▆▆▆▅▅▆▆▆▆▇▇▇▇▆▆▆▆▇▇▇▇▇▇▆▇▇▆▇▇▇▇▇▇▇▇█▇███▇█▇▇██████████▇▇▇▇
 Eyes of the World,1976-06-09,Boston Music Hall,"Boston, MA",1054,123,395,▄▄▆▆▆▅▅▆▆▆▆▆▇▆▆▅▅▄▅▅▄▃▄▅▇▆▅▃▆▇▇▇▇▇▆▆▇▇▇▇▆▅▆▆▅▇▆▇▅▅▅▅▂▂▂▂▃▂▁▃
 Eyes of the World,1976-06-11,Boston Music Hall,"Boston, MA",789,,362,▂▃▃▃▃▃▃▄▅▄▃▃▄▄▅▅▅▆▄▄▄▃▄▄▄▅▃▂▄▄▅▅▅▅▅▅▅▄▅▅▅▆▅▅▆▅▇▄▃▄▆▇▆▅▄▅▅▆▆▂
-Eyes of the World,1976-06-18,Capitol Theater,"Passaic, NJ",800,,353,▆▄▄▄▄▅▄▃▂▃▃▄▅▄▄▄▅▅▅▆▆▇▇▄▄▄▄▃▆▅▅▅▅▅▅▆▆▅▅▄▅▄▆▇▅▄▅▆▇▅▄▆▇▇▆▇▆▆▇▅
-Eyes of the World,1976-06-22,The Tower Theatre,"Upper Darby, PA",731,128,323,▃▄▅▆▅▅▅▆▇▆▅▅▆▆▅▅▅▆▆▆▆▅▃▅▅▄▃▃▅▆▇▇▇▆▆▇▆▆▆▇▇▇▇▆▆▄▄▆▆▇▆▅▆▆▇▇▇▇▅▄
+Eyes of the World,1976-06-18,Capitol Theatre,"Passaic, NJ",800,,353,▆▄▄▄▄▅▄▃▂▃▃▄▅▄▄▄▅▅▅▆▆▇▇▄▄▄▄▃▆▅▅▅▅▅▅▆▆▅▅▄▅▄▆▇▅▄▅▆▇▅▄▆▇▇▆▇▆▆▇▅
+Eyes of the World,1976-06-22,Tower Theatre,"Upper Darby, PA",731,128,323,▃▄▅▆▅▅▅▆▇▆▅▅▆▆▅▅▅▆▆▆▆▅▃▅▅▄▃▃▅▆▇▇▇▆▆▇▆▆▆▇▇▇▇▆▆▄▄▆▆▇▆▅▆▆▇▇▇▇▅▄
 Eyes of the World,1976-06-28,Auditorium Theatre,"Chicago, IL",949,,356,▃▄▄▄▃▃▄▃▄▃▄▄▅▄▄▆▅▄▆▆▆▅▃▃▅▆▆▇▆▆▆▇▇▇██▇▆▅▆▆▆▅▅▇▇▅▄▆▅▆▆▅▂▃▃▁▂▁▁
 Eyes of the World,1976-07-14,Orpheum Theatre,"San Francisco, CA",753,,615,▁▃▃▃▂▂▃▃▃▃▄▄▄▄▅▅▅▆▆▅▆▆▇▇█▆▆▆▅▄▄▅▅▅▅▆▅▅▄▄▄▃▄▄▅▅▅▃▃▃▂▂▁▁▁▂▂▃▃▃
 Eyes of the World,1976-07-17,Orpheum Theatre,"San Francisco, CA",907,118,559,▂▃▃▃▂▂▄▅▄▅▅▆▆▆▅▄▄▄▅▆▇▇▇▇▇▇▄▄▃▅▅▄▃▄▃▁▁▁▁▁▂▂▂▂▃▃▂▂▃▄▄▃▂▃▂▃▃▄▃▂
 Eyes of the World,1976-09-23,"Cameron Indoor Stadium, Duke U","Durham, NC",732,,555,▁▅▆▆▇▇▇▇█▇▇▇▆▇▇▇▇▇▇█▇██▇▇███▇▇▇▇▇▇▇▇██▇██▇▇▇▇▆▆▇▇▇▆▅▅▅▄▄▄▄▄▃
-Eyes of the World,1976-09-28,Onongada County War Memorial,"Syracuse, NY",499,135,408,▅▅▅▅▅▆▅▅▆▇▇▇▆▇▇▇▆▇▇▇▇▇▇▇█▇▇▇▇▇▇▇▇▇█▇▇▇▆▆▇▇▆▇▇▇▄▄▃▄▄▄▄▅▄▅▄▄▄▄
+Eyes of the World,1976-09-28,Onondaga County War Memorial,"Syracuse, NY",499,135,408,▅▅▅▅▅▆▅▅▆▇▇▇▆▇▇▇▆▇▇▇▇▇▇▇█▇▇▇▇▇▇▇▇▇█▇▇▇▆▆▇▇▆▇▇▇▄▄▃▄▄▄▄▅▄▅▄▄▄▄
 Eyes of the World,1976-10-15,Shrine Auditorium,"Los Angeles, CA",621,121,300,▂▃▄▄▄▄▄▄▄▄▄▄▅▅▄▄▅▅▅▆▅▅▅▅▅▆▅▆▄▅▅▅▆▆▆▆▆▆▅▇▇▇▆▆▆▅▇▇▇▆▅▄▅▄▃▂▂▂▂▁
 Eyes of the World,1976-12-31,Cow Palace,"Daly City, CA",753,,615,▄▅▆▅▆▆▅▅▆▆▆▅▆▇▇▆▇▆▇▇▅▆▇▇▆▇▆▆▆▇▆▇▇▇▇▆▇▇▆▆▇▇▇▇▆▅▅▄▃▃▄▃▃▃▃▄▂▂▂▂
 Eyes of the World,1977-02-26,Swing Auditorium,"San Bernardino, CA",705,112,535,▁▁▃▃▃▄▃▃▃▃▄▅▅▅▅▅▆▆▆▅▅▄▅▆▆▅▅▅▆▆▆▆▆▇▇▇▆▆▆▆▅▆▅▄▃▂▂▃▄▅▅▃▅▇▄▄▇█▅▃
 Eyes of the World,1977-03-19,Winterland Arena,"San Francisco, CA",909,126,720,▂▅▄▅▄▃▃▅▅▆▄▅▆▆▆▇▆▅▅▆▆▅▇▇▇▇▆▆▆▆▆▆▆▇▇▆▇▆▅▄▄▃▃▃▃▂▂▁▁▂▁▁▁▂▂▂▃▃▄▃
-Eyes of the World,1977-04-26,Capitol Theater,"Passaic, NJ",747,,305,▇█▇▇▇▇▆▆▆▇▆▆▇▇▇▆▆▇▇▇▆▇▇▆▇▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▆▇▇▇▆▆
+Eyes of the World,1977-04-26,Capitol Theatre,"Passaic, NJ",747,,305,▇█▇▇▇▇▆▆▆▇▆▆▇▇▇▆▆▇▇▇▆▇▇▆▇▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▆▇▇▇▆▆
 Eyes of the World,1977-05-03,The Palladium,"New York, NY",710,118,527,▁▁▅▆▅▆▆▆▆▆▆▆▆▆▇▇▆▇▇▇▇▇▇▇▇▇▇▇▇▆▇▇▇▇▇▇▇▇▆▆▇▇▇▅▆▆▇▇▇▅▅▄▄▃▃▂▃▃▂▂
 Eyes of the World,1977-05-07,Boston Garden,"Boston, MA",685,120,331,▁▃▃▄▄▅▅▆▆▆▆▅▄▄▄▅▅▅▅▅▅▅▆▆▆▆▆▆▅▅▆▇▆▆▆▆▇▇█▆█▇▇▆▆▇▇▇▇▅▄▅▆▄▄▄▃▃▂▂
 Eyes of the World,1977-05-15,St. Louis Arena,"St. Louis, MO",770,123,584,▄▅▅▅▅▆▆▆▅▆▅▆▅▆▅▅▆▆▆▆▆▆▇▇▆▆▆▇▇▆▆▇▆▆▇▆▇▇▇▇▇▇▇█▆▅▆▇▇▆▆▅▄▆▆▆▇▇▆▄
 Eyes of the World,1977-05-18,Fox Theatre,"Atlanta, GA",773,120,316,▃▅▅▅▅▅▅▇▆▆▅▆▆▅▅▆▅▅▆▆▆▆▆▅▆▅▆▇▆▆▇▇▇▆▇█▇▆▅▇▆▅▅▆▆▆▇▆▆▆▇██▇▆▆▆▇▆▅
 Eyes of the World,1977-05-22,The Sportatorium,"Pembroke Pines, FL",818,,627,▃▅▅▅▅▆▆▆▄▄▅▆▆▅▅▆▆▅▆▇▆▆▇█▇▆▇▆▅▆▆▇▆██▇▅▅▅▅▆▅▄▄▅▃▂▅▄▂▂▂▂▂▂▁▁▂▂▃
 Eyes of the World,1977-05-26,Baltimore Civic Center,"Baltimore, MD",747,117,610,▂▄▅▆▅▆▆▆▆▆▅▅▆▅▆▆▅▆▆▇▇▇▆▆▇▇█▇▇▆▆▆▆▅▆▇▇▇▇▇▆▇▇▇▆▅▆▅▆▅▅▅▄▄▄▄▃▂▂▂
-Eyes of the World,1977-06-04,The Forum,"Inglewood, CA",623,126,478,▃▄▄▄▆▆▆▅▅▅▇▆▄▄▅▅▆▅▆▆▇▇▇▇█▇▆▇▇▆▇▇▇▆▇▇▆▇▇▇▇▆▇▆▅▅▅▆▅▅▆▅▅▄▄▄▅▄▄▃
+Eyes of the World,1977-06-04,Great Western LA Forum,"Inglewood, CA",623,126,478,▃▄▄▄▆▆▆▅▅▅▇▆▄▄▅▅▆▅▆▆▇▇▇▇█▇▆▇▇▆▇▇▇▆▇▇▆▇▇▇▇▆▇▆▅▅▅▆▅▅▆▅▅▄▄▄▅▄▄▃
 Eyes of the World,1977-06-08,Winterland Arena,"San Francisco, CA",1164,113,815,▇▇▇▇▆▇▇▇▆▇▇▆▆▇▇▇▆▇▇▇█▇██▇█▇▇▇▇▇▇▇▇▇▇▇▇██▇▇▆▇▇▇▇▇▇▇▇▇▇▇▇▆▆▇█▆
 Eyes of the World,1977-09-03,Raceway Park,"Englishtown, NJ",771,114,553,▄▆█▇▇▆▆▇▆▇▇▇▆▇▇▇▇▇▇▆▆▇▆▆▆▆▆▆▆▆▆▆▆▇▆▇▆▆▆▆▆▆▅▅▆▆▆▆▅▅▅▆▆▅▅▃▄▅▄▁
-Eyes of the World,1977-09-28,Paramount Northwest Theater,"Seattle, WA",741,,605,▂▅▅▆▆▆▆▆▅▅▆▆▆▆▆▆▆▆▆▇▇▆██▇▇▅▆▅▆▆▆▆▆▆▇▇▇▇▇▇▅▅▆▅▅▅▅▅▅▄▅▆▆▅▅▅▅▄▃
+Eyes of the World,1977-09-28,Paramount Northwest Theater,"Seattle, WA",817,,626,▃▄▄▅▅▅▅▆▅▃▄▅▅▅▆▅▆▅▆▅▆▆▇▇▇▆▆▅▆▅▆▆▆▆▇████▅▆▇▆▅▅▄▄▄▆▅▆▅▅▅▄▂▂▃▃▂
 Eyes of the World,1977-10-01,Paramount Theatre,"Portland, OR",707,122,577,▄▆▆▅▅▅▅▅▅▅▅▅▄▅▅▅▇▆▆▆▆▆▇▇▆▇▇▆▆▇▆▆▆▆▇▇▇▇▇▇█▆▆▆▆▆▆▆▅▅▄▅▆▅▄▅▆▆█▆
 Eyes of the World,1977-10-06,Activity Center. Arizona State U,"Tempe, AZ",737,,319,▃▄▅▅▆▄▄▅▅▅▃▄▅▅▅▆▅▆▆▆▇▆▆▆▅▆▆▅▆▆▆▆▆▆▇▆▇▇▇▇▇█▇▇██▆▅▆▆▇▆▆▇▆▆▆▄▅▂
 Eyes of the World,1977-10-11,"Lloyd Noble Center, U of Oklahoma","Norman, OK",866,116,585,▅▇▆▅▆▆▆▆▆▆▅▆▆▆▇▇▆▆▇▇▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▅▆▇▇▇▇▆▆▆▇▇▆▆▆▆▅▅▅▄▂
 Eyes of the World,1977-10-29,Evans Field House - Northern Illinois University,"DeKalb, IL",827,,351,▂▃▄▅▅▅▄▄▅▅▃▅▅▅▅▅▅▆▆▇▇▆▆▆▄▂▂▇▅▅▅▆▆▆▆▅▆▆▆▇▇▇▇▇▇▆█▇▅▅▅▆▆▆▆▅▆▅▄▂
 Eyes of the World,1977-11-04,"Cotterrell Gym, Colgate U","Hamilton, NY",770,135,629,▆▆▆▇▆▆▇▇▆▆▅▄▄▃▃▄▅▃▄▅▅▅▅▆▆▇▇▇▇▇▆▅▆▆▆▇▇▆▇█▇▇▇▇▇██▇▅▅▅▆▆▆▆▆▅▄▃▃
-Eyes of the World,1977-11-05,Community War Memorial Auditorium,"Rochester, NY",891,117,416,▅▅▆▆▆▆▆▆▆▆▅▅▅▆▆▅▆▆▆▆▆▇▇▇▇▇▆▅▆▅▆▆▇▇▇▇▆▇▇▇▆▅▆▆▆▇▆▇▆▅▇▅▆▆▆▆▆▄▅▆
+Eyes of the World,1977-11-05,Rochester Community War Memorial Auditorium,"Rochester, NY",891,117,416,▅▅▆▆▆▆▆▆▆▆▅▅▅▆▆▅▆▆▆▆▆▇▇▇▇▇▆▅▆▅▆▆▇▇▇▇▆▇▇▇▆▅▆▆▆▇▆▇▆▅▇▅▆▆▆▆▆▄▅▆
 Eyes of the World,1977-12-30,Winterland Arena,"San Francisco, CA",926,118,586,▂▅▄▄▄▅▆▅▆▆▇▆▇▇▇▆▆▆▆▇▆▆▇▇▆█▇█▆▅▆▇▇▆▅▃▂▂▃▂▃▃▃▃▃▄▄▄▅▄▄▅▆▅▆▅▆▅▄▂
 Eyes of the World,1978-01-14,Bakersfield Memorial Auditorium,"Bakersfield, CA",852,122,625,▇▇▇█▇▇█▇▇▇▇█▇▇█▇▇▇▇▇▇▇▇▇▇█▇▇██▇█▇█▇▇▇█▇█▇▇▇▆▇▇▇▇▇▇▇▇▇▇▆▆▆▇▇▇
-Eyes of the World,1978-01-30,Uptown Theater,"Chicago, IL",1048,123,760,▂▃▄▃▄▄▄▄▄▄▅▄▄▅▆▆▆▇█▅▅▅▅▆▆▆▆▇▆▇▇▄▅▆▅▅▅▄▃▂▃▄▂▂▂▄▃▄▅▄▄▄▂▄▄▅▆▆▃▃
+Eyes of the World,1978-01-30,Uptown Theatre,"Chicago, IL",1048,123,760,▂▃▄▃▄▄▄▄▄▄▅▄▄▅▆▆▆▇█▅▅▅▅▆▆▆▆▇▆▇▇▄▅▆▅▅▅▄▃▂▃▄▂▂▂▄▃▄▅▄▄▄▂▄▄▅▆▆▃▃
 Eyes of the World,1978-02-03,Dane County Coliseum,"Madison, WI",900,113,345,▄▄▅▅▆▆▆▆▆▆▅▅▄▄▅▅▆▆▇▅▅▅▅▅▅▅▆▆▅▆▆▇▆▆▆▅▇▅▅▅▄▅▆▆▆▆▇█▇▇██▆▅▅▅▅▅▄▁
 Eyes of the World,1978-04-08,Veterans Memorial Coliseum,"Jacksonville, FL",721,117,577,▄▄▄▄▄▄▄▃▃▄▄▄▄▄▅▅▅▅▄▅▆▆▇▅▆▇█▆▆▆▃▅▄▅▅▅▆▅▅▆▆▆▇▇▆▅▄▂▃▃▂▂▅█▆▆▅▃▂▃
 Eyes of the World,1978-04-12,"Cameron Indoor Stadium, Duke U","Durham, NC",720,126,282,▂▄▅▅▅▆▆▅▆▆▆▆▆▇▆▆▆▆▆▆▆▇▄▅▅▆▆▇▆▆▆▆▇▇▇▇▇▇▆▅▅▅▆▆▆▅▅▅▆▇█▇▆▄▅▄▆▆▇▆
@@ -364,18 +367,18 @@ Eyes of the World,1978-09-02,Giants Stadium,"East Rutherford, NJ",956,107,629,�
 Eyes of the World,1978-09-15,Gizah Sound and Light Theater,"Cairo, Egypt",794,,576,▄▄▅▄▅▅▆▅▄▄▅▆▆▆▅▆▇▇▆▇▇▇▇▅▆▆▇▇▇▅▆▆▇▇▆▅▆▇▇▇▇█▄▅▆▆▆▇▆▅▅▅▅▄▃▆▄▁▄▄
 Eyes of the World,1978-10-17,Winterland Arena,"San Francisco, CA",935,108,709,▆▆▆▆▆▅▅▅▆▆▅▅▆▆▆▆▆▆▇▇█▆▆▆▇▇▅▄▄▄▄▅▅▅▆▆▆▆▆▆▇▇▆▆▄▃▄▅▄▅▆▅▅▄▄▃▄▄▃▃
 Eyes of the World,1978-11-14,Boston Music Hall,"Boston, MA",630,114,462,▇▆▇▆▆▆▅▄▅▅▆▅▆▅▆▆▆▆▆▇▇▆▇▆▇▇▆▆▆▆▆▇▇▇▇▇▇▇▆▆▇▇▆▅▆▆▇▇▇▅▅▅▆▆▅▅▄▄▄▃
-Eyes of the World,1978-11-21,Community War Memorial Auditorium,"Rochester, NY",818,122,634,▇▆▆▆▆▇▇▆▇▇▆▇▆▇▇▆▆▇▇▇▆▇▆▇▇▆▆▆▇▇▇▇▇▇██▇▇▇█▆▆▇▇▇▆▅▅▇▆▆▅▅▅▄▅▄▅▅▄
+Eyes of the World,1978-11-21,Rochester Community War Memorial Auditorium,"Rochester, NY",818,122,634,▇▆▆▆▆▇▇▆▇▇▆▇▆▇▇▆▆▇▇▇▆▇▆▇▇▆▆▆▇▇▇▇▇▇██▇▇▇█▆▆▇▇▇▆▅▅▇▆▆▅▅▅▄▅▄▅▅▄
 Eyes of the World,1978-12-12,Jai-Alai Fronton,"Miami, FL",665,,543,▆▇▇▇▇▆▇▇▇▇▇▇▆▇▇▇▅▆▆▆▇▇▇▇▇▇▇▇▇▆▅▄▅▅▆▇▇▆▅▆▅▄▄▅▄▅▅▅▄▃▄▄▅▆▇▆▇▅▃▂
-Eyes of the World,1978-12-17,Fox Theater,"Atlanta, GA",688,124,470,▆▆▆▆▆▆▇▇▆▆▇▇▇▆▇▇▇▇▇▇▇▇▆▇▆▇▇▆▇▇▇▇█▇█▇▆▆▅▃▄▅▄▆▇▇▇▇▆▇▆▇▇▆▇▇▇▆▄▃
+Eyes of the World,1978-12-17,Fox Theatre,"Atlanta, GA",688,124,470,▆▆▆▆▆▆▇▇▆▆▇▇▇▆▇▇▇▇▇▇▇▇▆▇▆▇▇▆▇▇▇▇█▇█▇▆▆▅▃▄▅▄▆▇▇▇▇▆▇▆▇▇▆▇▇▇▆▄▃
 Eyes of the World,1978-12-22,Dallas County Convention Center Arena,"Dallas, TX",504,,202,▆▇▆▇▆▇▇▆▆▇▆▆▆▆▆▇▆▇▆▇▇▇▆▇▆▆▇▇▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▇▇▇▆▆▆▇
-Eyes of the World,1978-12-28,"Golden Hall, Community Concorse","San Diego, CA",569,129,408,▇█▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▆▇▇▇▇▆▇▆▇▇▇▆▆▆▆▆▅
+Eyes of the World,1978-12-28,"Golden Hall, San Diego Community Concourse","San Diego, CA",569,129,408,▇█▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▆▇▇▇▇▆▇▆▇▇▇▆▆▆▆▆▅
 Eyes of the World,1979-01-05,The Spectrum,"Philadelphia, PA",982,,426,▇▇▇▇▇▇▇██▇▇█▇█▇█▇█▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇█▇█▇▇▇▇▇▇▇▇▇▇▇██▇▇▇▇▇██▆
 Eyes of the World,1979-01-07,Madison Square Garden,"New York, NY",576,124,326,▇▇▇▆▇▆▇▇▇▇▇▇█▆▇▆▇▇▇▇▇▆▇▆▇▇▇▇▇▇▇▆▅▆▆▆▇▇▇▇▆▅▆▆▆▆▇▇▇▆▆▅▇█▆▅▅▅▅▃
 Eyes of the World,1979-01-14,Utica Memorial Coliseum,"Utica, NY",676,,541,▆▅▅▅▅▄▅▅▅▆▆▆▅▅▆▅▅▆▆▆▆▅▄▅▅▆▅▅▆▇▆▇▆▆▆▇▇▇██▇▅▆▅▆▆▄▄▄▅▄▅▄▄▄▅▆▅▄▄
-Eyes of the World,1979-01-17,Veterans' Memorial Coliseum,"New Haven, CT",698,126,553,▇▆▅▆▇▆▇▇▆█▇▇█▇▇██▇▇▇███▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▇▇▇▇▇▅▅▆▆▆▆▆▆▄▄▅▅▃▇
+Eyes of the World,1979-01-17,Veterans Memorial Coliseum,"New Haven, CT",698,126,553,▇▆▅▆▇▆▇▇▆█▇▇█▇▇██▇▇▇███▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▇▇▇▇▇▅▅▆▆▆▆▆▆▄▄▅▅▃▇
 Eyes of the World,1979-02-03,Market Square Arena,"Indianapolis, IN",635,,386,▅▅▄▅▄▅▆▆▆▆▆▆▇▇▆▅▅▅▆▆▆▇▆▆▆▇▆▇▇▇▆▆▆▆▅▅▄▄▆▆▆▆▆▅▅▆▆▅▅▆▄▅▅▆▇█▇▇▅▄
 Eyes of the World,1979-02-06,Tulsa Fairgrounds Pavilion,"Tulsa, OK",693,,266,▄▄▅▄▄▅▅▅▄▅▄▅▄▅▅▅▅▄▅▅▆▅▄▅▅▅▅▆▆▆▆▆▆▆▆▆▇▇▇▇▆▅▅▆▆▅▅▅▅▄▅▅▅▆▅▄▄▅▆▄
-Eyes of the World,1979-02-10,Soldier's And Sailors Memorial Hall,"Kansas City, KS",778,137,571,▆▇▇▆▇█▇█▇▇███▇▆▆▇▇▇█▇▇▇▇▇▇▇▇▆▇▇▇▅▆▆▅▅▄▅▅▄▅▄▃▄▄▅▄▄▅▅▄▃▅▄▄▄▅▄▃
+Eyes of the World,1979-02-10,Soldiers and Sailors Memorial Hall,"Kansas City, KS",778,137,571,▆▇▇▆▇█▇█▇▇███▇▆▆▇▇▇█▇▇▇▇▇▇▇▇▆▇▇▇▅▆▆▅▅▄▅▅▄▅▄▃▄▄▅▄▄▅▅▄▃▅▄▄▄▅▄▃
 Eyes of the World,1979-05-04,Hampton Coliseum,"Hampton, VA",879,129,623,▆▆▅▅▅▅▆▆▆▇▇▇▇▇▇▇▇▇▇▆▅▇▇▇▇█▇███▇▇▇▇▇▆▆▅▆▆▇▅▅▅▆▆▅▅▆▆▆▇██▅▄▃▅▆▇
 Eyes of the World,1979-05-07,"Allan Kirby Field House, Lafayette College","Easton, PA",750,,456,▅▅▆▆▅▇▇▆▆▆▇▇▇▇▇▆▆▇▇█▇▆▆▇▇▇▇▇█▅▅▆▇▇▆▅▅▅▆▆▆▆▆▆▅█▇▇▆▄▅▅▄▅▄▄▅▄▄▃
 Eyes of the World,1979-05-11,Billerica Forum,"Billerica, MA",757,139,517,▆▅▆▆▆█▇▆▆▆▆▆▆▆▆▇▆▅▅▇▇▇▅▆▆▅▅▆▆▆▆▆▆▆▅▆▅▇▇▅▄▄▅▅▅▄▄▆▅▆▆▆▅▃▄▃▃▃▄▃
@@ -384,31 +387,31 @@ Eyes of the World,1979-08-05,Oakland Auditorium Arena,"Oakland, CA",693,133,543,
 Eyes of the World,1979-08-12,Red Rocks Amphitheatre,"Morrison, CO",1163,133,707,▄▃▃▅▅▅▄▅▅▅▅▄▄▅▅▅▅▅▅▄▄▄▅▅▅▅▅▅▄▄▄▄▄▄▆▃▄▄▄▄▄▄▄▄▄▅▄▅▆▅▅▄▃▇▆▆▆▆▆▆
 Eyes of the World,1979-08-31,Glens Falls Civic Center,"Glens Falls, NY",820,139,670,▇▆▅▆▅▆▆▇▇▆▅▆▅▆▆▆▆▆▆▆▅▅▅▆▆▅▅▆▆▆▅▅▅▆▆▇▇▆█▇▆▇▇▆▅▅▆▆▅▄▅▅▄▅▆▇▆▆▅▅
 Eyes of the World,1979-09-05,Madison Square Garden,"New York, NY",717,136,580,▃▃▄▄▄▄▅▅▅▅▆▄▄▄▄▅▅▄▄▅▄▄▅▅▆▇▅▅▅▅▆▆▅▆▆▄▄▃▃▅▅▇▇▅▃▃▄▃▃▃▄▄▄▃▃▃▃▃▅▃
-Eyes of the World,1979-10-25,Veterans' Memorial Coliseum,"New Haven, CT",770,130,629,▇▆▆▅▆▆▅▇▆▆▇▇▆▇▇▆▇▆▇▆▇▇▇▇▇▇▇▇▇▇█▇▇▇████▇▇▇▆▇▇▇▆▆▅▄▄▄▄▅▄▄▄▅▅▅▅
-Eyes of the World,1979-10-31,Nassau Coliseum,"Uniondale, NY",1159,132,927,▅▅▆▆▆▆▆▆▇█▆▆▆▇▇▇▇▆▇▆▅▆▇▇▇▇▆▆▇▇▆▆▆▇▆▆▇█▇▆▆▆▇▇▅▅▅▄▄▆▆▇▇▆▅▆▆▄▄▅
+Eyes of the World,1979-10-25,Veterans Memorial Coliseum,"New Haven, CT",770,130,629,▇▆▆▅▆▆▅▇▆▆▇▇▆▇▇▆▇▆▇▆▇▇▇▇▇▇▇▇▇▇█▇▇▇████▇▇▇▆▇▇▇▆▆▅▄▄▄▄▅▄▄▄▅▅▅▅
+Eyes of the World,1979-10-31,Nassau Veterans Memorial Coliseum,"Uniondale, NY",1159,132,927,▅▅▆▆▆▆▆▆▇█▆▆▆▇▇▇▇▆▇▆▅▆▇▇▇▇▆▆▇▇▆▆▆▇▆▆▇█▇▆▆▆▇▇▅▅▅▄▄▆▆▇▇▆▅▆▆▄▄▅
 Eyes of the World,1979-11-05,The Spectrum,"Philadelphia, PA",1391,124,1101,▂▄▅▅▅▅▅▅▅▅▅▄▅▆▆▆▆▇▇▆▆▆▆▆▇▅▆▇▇▇▅▅▆▇▆▆▆▆▆▇▆▅▅▆▇▇▄▅▆▆▆▄▄▄▅▅▅▄▃▄
-Eyes of the World,1979-11-23,"Golden Hall, Community Concourse","San Diego, CA",763,129,617,▄▃▅▆▆▇▆▆▆▅▆▆▇▅▅▇▇▅▅▄▆▆▆▆▅▆▆▇▇▇▆▅▄▅▇▆▆▆▆▆▇▆▇▆▆▆▅▄▄▃▃▃▄▄▄▄▄▆▇▃
+Eyes of the World,1979-11-23,"Golden Hall, San Diego Community Concourse","San Diego, CA",763,129,617,▄▃▅▆▆▇▆▆▆▅▆▆▇▅▅▇▇▅▅▄▆▆▆▆▅▆▆▇▇▇▆▅▄▅▇▆▆▆▆▆▇▆▇▆▆▆▅▄▄▃▃▃▄▄▄▄▄▆▇▃
 Eyes of the World,1979-11-29,Cleveland Public Auditorium,"Cleveland, OH",1291,136,710,▅▅▅▅▅▅▅▆▆▅▆▅▅▆▆▆▆▅▆▆▆▆▆▆▆▆▅▅▅▅▃▃▃▃▃▅▅▅▃▄▃▄▄▄▆▄▅▅▄▅▆▇▆▆▅▄▄▅▇▆
 Eyes of the World,1979-12-07,Indiana Convention Center,"Indianapolis, IN",746,,591,▁▁▃▃▄▄▄▅▆▆▆▇▆▆▅▅▅▅▆▅▆▅▅▄▅▆▆▅▅▅▅▆▆▆▆▇▇█▇▅▄▆▅▇▆▅▄▄▅▅▅▄▃▄▃▅▇▇▃▃
 Eyes of the World,1979-12-27,Oakland Auditorium Arena,"Oakland, CA",719,117,270,▁▃▃▃▄▄▃▅▅▅▅▆▅▆▆▅▅▆▆▇▆▅▆▅▅▆▆▅▇▆▇▇▆▇▆▆▇▆▅▆▅▇▆▆▆▅▆▆▇▆▅▅▅▆▆▅▆▅▅▄
 Eyes of the World,1980-03-30,Capitol Theatre,"Passaic, NJ",911,132,660,▃▃▅▅▅▆▆▇█▇▅▅▆▆▆▅▅▅▆▆▇▆▅▅▅▆▅▆▆▆▆▆▇▇▄▅▅▄▃▄▄▅▃▄▃▄▄▃▃▄▂▂▂▄▄▄▅▄▃▃
 Eyes of the World,1980-05-02,Hampton Coliseum,"Hampton, VA",436,128,171,▄▄▅▄▅▅▄▄▃▅▅▅▅▅▅▅▅▅▆▅▆▆▄▄▅▅▄▆▆▅▅▆▆▆▆▆▇▆▆▆█▆▅▅▅▇▇▆▆▇▇▄▄▅▅▆▅▅▄▃
 Eyes of the World,1980-05-08,Glens Falls Civic Center,"Glens Falls, NY",664,136,542,▄▅▅▅▆▆▆▇▆▆▅▅▆▆▆▆▆▆▅▆▆▆▇▆▆▆▅▆▅▅▅▆▅▆▅▅▅▄▆▅▆▇▆▄▅▅▅▅▄▄▄▄▄▃▄▄▄▄▃▃
-Eyes of the World,1980-05-16,Nassau Coliseum,"Uniondale, NY",613,120,501,▃▃▅▅▅▆▆▆▆▆▆▆▆▆▅▆▆▆▅▆▅▆▆▇▆▆▆▆▇▆▆▇▇▇▅▆▇▆▆▅▄▅▄▅▅▅▅▅▄▃▃▃▃▄▄▄▃▄▂▂
+Eyes of the World,1980-05-16,Nassau Veterans Memorial Coliseum,"Uniondale, NY",613,120,501,▃▃▅▅▅▆▆▆▆▆▆▆▆▆▅▆▆▆▅▆▅▆▆▇▆▆▆▆▇▆▆▇▇▇▅▆▇▆▆▅▄▅▄▅▅▅▅▅▄▃▃▃▃▄▄▄▃▄▂▂
 Eyes of the World,1980-05-29,Des Moines Civic Center,"Des Moines, IA",888,,725,▄▆▅▆▅▆▆▆▆▆▇▆▆▆▆▇▆▆▆▇▇▇▇█▇▆▆▇▇▆▆▅▅▅▆▇▇▆▆▆▅▄▄▄▄▅▃▆▄▃▃▄▃▂▄▃▅▅▃▄
 Eyes of the World,1980-06-14,Spokane Coliseum,"Spokane, WA",698,138,512,▄▄▅▄▅▅▅▅▄▅▆▆▆▇▆▅▆▆▆▇▆▆▇▇▆▇▇▇▇▆▆▆▇▇▇█▆▇▆▆▇▇▆▅▅▆▇█▆▄▅▅▅▄▄▅▃▃▄▄
-Eyes of the World,1980-08-19,Upltown Theater,"Chicago, IL",803,124,555,▅▅▅▅▅▅▆▇▇▆▆▆▆▅▆▇▇▇▆▆▇▆▆▅▅▆▇▆▅▄▄▅▄▅▅▅▃▄▄▅▄▃▃▅▅▅▅▃▄▆▅▄▅▆▆▄▅▇▇▆
+Eyes of the World,1980-08-19,Uptown Theatre,"Chicago, IL",803,124,555,▅▅▅▅▅▅▆▇▇▆▆▆▆▅▆▇▇▇▆▆▇▆▆▅▅▆▇▆▅▄▄▅▄▅▅▅▃▄▄▅▄▃▃▅▅▅▅▃▄▆▅▄▅▆▆▄▅▇▇▆
 Eyes of the World,1980-08-27,Pine Knob Music Theatre,"Clarkston, MI",519,130,337,▆▇▆▇▇▇▇▇▇▇▇▆▇▇▇▇▇▇█▇█▇▆▆▆▇█▇▆▆▆▆▆▆▆▆▆▅▅▅▅▆▆█▇▇▅▆▆▅▄▇▇▇▅▅▆▆▆▅
 Eyes of the World,1980-08-30,The Spectrum,"Philadelphia, PA",730,129,590,▅▆▆▆▅▆▆▆▆▆▆▆▅▅▅▆▆▇▆▅▅▅▅▅▅▆▇▆▅▅▅▆▇▇▇▇█▆▆▅▅▆▆▇▆▆▅▄▄▄▅▅▄▄▄▄▄▃▃▂
 Eyes of the World,1980-09-04,Providence Civic Center,"Providence, RI",475,136,372,▅▇▇█▇▆▇▆▆▆▆▇▇▇▇▇█▇▇▇▇▇▆▆▆▆▆▆▆▆▇▇█▇▇▇▇▇█▇▇▇█▅▇▆▆▆▆▆▇▆▆▇▇▇▇▆▅▅
-Eyes of the World,1980-09-26,Warfield Theater,"San Francisco, CA",483,133,314,▄▅▅▅▅▅▅▅▆▆▆▆▇▆▆▆▇▇▇██▆▅▆▆▇▅▇▆▇▇▇▇▇▇▇▇▆▅▅▆▇▇▆▇▇▆▆▅▆▆▇▆▅▅▅▆▇▅▃
-Eyes of the World,1980-10-04,Warfield Theater,"San Francisco, CA",443,,273,▂▃▃▄▄▄▅▅▅▅▅▅▆▅▄▅▅▆▆▄▅▅▅▅▅▆▆▇▆▅▅▆▆▅▆▅▄▄▅▅▅▆▆▇▆▅▅▅▅▅▄▄▄▃▂▃▃▄▄▄
-Eyes of the World,1980-10-10,Warfield Theater,"San Francisco, CA",597,133,418,▄▆▆▇▇▆▇▆▇▆▇▆▆▆▆▅▆▆▆▆▇▆▆▅▆▅▅▅▆▆▆▆▆▅▆▆▅▇▇▇▅▅▅▅▆▇▅▆▆▇▆▆▅▇▇▅▆▆▄▃
+Eyes of the World,1980-09-26,Warfield Theatre,"San Francisco, CA",483,133,314,▄▅▅▅▅▅▅▅▆▆▆▆▇▆▆▆▇▇▇██▆▅▆▆▇▅▇▆▇▇▇▇▇▇▇▇▆▅▅▆▇▇▆▇▇▆▆▅▆▆▇▆▅▅▅▆▇▅▃
+Eyes of the World,1980-10-04,Warfield Theatre,"San Francisco, CA",443,,273,▂▃▃▄▄▄▅▅▅▅▅▅▆▅▄▅▅▆▆▄▅▅▅▅▅▆▆▇▆▅▅▆▆▅▆▅▄▄▅▅▅▆▆▇▆▅▅▅▅▅▄▄▄▃▂▃▃▄▄▄
+Eyes of the World,1980-10-10,Warfield Theatre,"San Francisco, CA",597,133,418,▄▆▆▇▇▆▇▆▇▆▇▆▆▆▆▅▆▆▆▆▇▆▆▅▆▅▅▅▆▆▆▆▆▅▆▆▅▇▇▇▅▅▅▅▆▇▅▆▆▇▆▆▅▇▇▅▆▆▄▃
 Eyes of the World,1980-10-18,Saenger Performing Arts Center,"New Orleans, LA",504,123,407,▄▃▃▄▅▅▅▆▅▆▆▅▆▅▅▅▆▆▆▅▇▆▆▆▇▆▆▅▆▅▅▆▅▅▅▅▅▆▆▇▆▄▄▄▄▄▅▄▄▄▅▅▆▅▅▅▅▄▃▄
 Eyes of the World,1980-11-26,The Sportatorium,"Pembroke Pines, FL",495,123,404,▄▅▅▆▄▄▄▄▄▅▅▅▅▆▆▆▆▅▆▆▆▆▆▅▅▆▅▆▆▆▆▇▇▆▆▇█▇▇▇▇▇▇▇▅▅▆▅▅▅▅▅▅▅▆▅▅▄▅▄
 Eyes of the World,1980-12-12,Swing Auditorium,"San Bernardino, CA",603,135,462,▅▆▆▆▆▆▆▆▇▆▆▆▇▇▇▇█▇▇▇▇▇▇▇▇▇██▇▇▇▇▇▆▆▇▇▇▇▇▆▆▆▆▆▆▅▆▇█▆▆▅▆▇▆▇▅▅▄
 Eyes of the World,1980-12-27,Oakland Auditorium Arena,"Oakland, CA",947,126,734,▃▅▅▆▆▇▇▇▆▇▇▆▆▇▆▆▆▇▇▇▆▆▆▆▆▆▆▆▆▇▆▅▄▄▃▄▄▆▅▅▅▅▄▄▃▃▂▁▃▄▆▆▆▆▃█▇▆▅▇
-Eyes of the World,1981-02-27,Uptown Theater,"Chicago, IL",590,138,482,▄▄▅▅▄▅▅▆▅▅▆▆▅▆▅▆▇▆▅▅▅▅▅▆▆▆▆▇▇▇▆▇█▇▆▅▅▆▇▆▆▅▅▄▆▅▅▅▄▄▄▅▆▅▄▁▁▁▁▁
+Eyes of the World,1981-02-27,Uptown Theatre,"Chicago, IL",590,138,482,▄▄▅▅▄▅▅▆▅▅▆▆▅▆▅▆▇▆▅▅▅▅▅▆▆▆▆▇▇▇▆▇█▇▆▅▅▆▇▆▆▅▅▄▆▅▅▅▄▄▄▅▆▅▄▁▁▁▁▁
 Eyes of the World,1981-03-13,Utica Memorial Auditorium,"Utica, NY",739,112,567,▇▇▇▇▆▆▆▆▆▇▆▇▇▇▇█▇▆▆▆▆▆▇▇▆▇▇▇▇▆▆▇▆▆▆▅▆▆▇▆▆▆▆▇▆▆▆▆▇▆▄▄▅▆▇▅▅▇▇▆
 Eyes of the World,1981-03-21,Rainbow Theater,"London, England",742,126,544,▆▆▆▇▇▇▇█▇▇▇▇▇▇▇████▇▆▆▅▆▇▇▇▇▇██▇▇▇█▇▇▆▇▆▆▄▅▄▄▄▅▅▅▅▅▄▅▆▆▇▇▇▇▆
 Eyes of the World,1981-04-30,Greensboro Coliseum,"Greensboro, NC",467,136,358,▃▄▇▇▇▆▅▅▆▆▆▅▆▆▆▆▅▆▆▆▆▆▇▆▆▇▆▆▆▆▅▆▇▇▆▇▆▅▄▅▅▆▆▅▅▄▄▅▄▅▆▆▅▅▅▄▃▃▃▃
@@ -416,101 +419,102 @@ Eyes of the World,1981-05-05,Glens Falls Civic Center,"Glens Falls, NY",611,128,
 Eyes of the World,1981-05-09,Nassau Veterans Memorial Coliseum,"Uniondale, NY",860,123,645,▄▅▄▄▅▅▅▇▇▆▇▇▅▅▅▅▆▅█▆▆▇▆▇▆▆▇▅▇▆▇▆▇▅▄▄▄▄▅▄▅▅▅▄▃▃▄▅▅▅▅▄▆▅▆▅▅▅▅▄
 Eyes of the World,1981-05-15,Rutgers Athletic Center,"New Brunswick, NJ",604,123,493,▅▄▄▆▆▆▆▅▇▇▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇▆▇▇▆▆▇▇▇▇▇▇▆▇▆▇▇▆▆▇▇▆▇▆▅▅▆▆▆▆▆▇▆▆▅▅
 Eyes of the World,1981-07-02,The Summit,"Houston, TX",569,133,460,▃▂▃▃▃▄▄▄▅▅▅▅▅▆▅▄▆▅▅▇▇▇▆▆▅▅▆▆▆▅▆▇▇▆▆▆▆▅▆▆▆▆▆▅▄▅▅▄▂▃▄▃▄▅▆▅▅▃▂▂
-Eyes of the World,1981-07-07,Kansas City Municipal Auditorium Arena,"Kansas City, MO",608,144,497,▄▅▅▅▅▅▆▅▆▇▆▇▆▅▅▆▆▆▇▇█▇▇▆▅▆▆▆▆▆▅▆▅▆▆▆▅▅▅▅▅▆▆▆▆▆▆▃▃▃▃▃▄▃▃▄▃▄▄▂
+Eyes of the World,1981-07-07,Kansas City Municipal Auditorium,"Kansas City, MO",608,144,497,▄▅▅▅▅▅▆▅▆▇▆▇▆▅▅▆▆▆▇▇█▇▇▆▅▆▆▆▆▆▅▆▅▆▆▆▅▅▅▅▅▆▆▆▆▆▆▃▃▃▃▃▄▃▃▄▃▄▄▂
 Eyes of the World,1981-07-10,St. Paul Civic Center,"St. Paul, MN",899,129,712,▃▃▄▄▄▄▅▄▅▆▆▇▇▇▇▆▆▆▆▇▇▇██▇▇▇▆▆▆▆▆▇█▇▇▇▇█▇▆▆▇▅▅▅▄▄▄▆▇██▇▇▇▇▅▄▄
 Eyes of the World,1981-07-14,McNichols Sports Arena,"Denver, CO",862,,575,▄▅▇▆▇█▇▇▇▇▇▇█▇▆▆▇▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▅▅▆▅▅▄▅▅▅▆▆▅▅▆▆▇▆▆▆▆▆▆▅▅▄▄
 Eyes of the World,1981-08-12,Salt Palace,"Salt Lake City, UT",494,129,338,▄▆▆▆▇▆▇▇▇█▇▇█▇▆▄▅▅▅▆▆▆▆▆▇▆▆▆▆▆▅▅▅▅▅▆▆▆▅▅▄▄▅▅▅▅▅▅▅▅▆▆▆▆▆▆▄▄▄▄
 Eyes of the World,1981-08-16,"MacArthur Court, U of Oregon","Eugene, OR",389,147,162,▄▄▅▄▅▄▅▆▆▆▆▆▆▆▇▇▆▆▆▆▆▇▇▆▅▆▆▆▆▆▇▆▇▆▆▇▆▇▆▇▆▆▆▇▇▇▇▇▆▆▆▆▅▅▆▅▆▆▄▄
 Eyes of the World,1981-08-27,Long Beach Arena,"Long Beach, CA",609,,320,▅▅▆▆▇▆▇█▇▄▆▆▇▇▇▇▆▇▇▇▆▇▇▇▇▇▇▇▇▇▇▆▆▇▆▇▇█▇▇▇▇▇▆▇▇▇▇█▇▇▇▇▇▆▆▇▆▅▄
-Eyes of the World,1981-09-12,"Greek Theatre, U. Of California","Berkeley, CA",1154,130,942,▄▄▅▅▅▅▅▅▆▆▅▆▆▇▆▆▇▇▆▅▆▆▆▇▇█▇▇▆▆▆▆▆▅▅▅▅▅▅▅▄▅▆▆▅▅▃▄▅▂▃▂▄▄▄▃▃▂▃▃
+Eyes of the World,1981-09-12,"Greek Theatre, University of California","Berkeley, CA",1154,130,942,▄▄▅▅▅▅▅▅▆▆▅▆▆▇▆▆▇▇▆▅▆▆▆▇▇█▇▇▆▆▆▆▆▅▅▅▅▅▅▅▄▅▆▆▅▅▃▄▅▂▃▂▄▄▄▃▃▂▃▃
 Eyes of the World,1981-10-10,StadtHalle,"Bremen, Germany",463,,286,▃▃▄▄▄▄▅▄▅▅▆▆▅▆▅▅▅▅▆▆▆▅▆▅▆▆▆▇▆▆▆▅▅▅▆▅▅▅▅▆▆▅▅▅▆▅▅▅▆▆▆▆▇▅▄▃▄▄▃▃
 Eyes of the World,1981-10-17,The Hippodrome,"Paris, France",517,108,401,▃▅▅▅▅▅▅▆▆▆▆▆▇▇▆▅▅▅▆▅▅▆▆▅▇▆▇▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▇▇▅▅▅▅▆▆▆▆▇▆▅▅▄▄▃
 Eyes of the World,1981-11-30,Hara Arena,"Dayton, OH",829,125,649,▄▆▅▆▆▇▆▇▇▇▆▇▆▇▇▇▇▇▇▇▇█▇▇▇▇▇▇▆▇▇█▇▆▅▅▆▆▆▆▆▆▇▇▆▅▄▄▅▆▆▇▆▇▆▇▅▅▆▆
 Eyes of the World,1981-12-06,Rosemont Horizon,"Rosemont, IL",543,137,425,▇▇▇▇▇▇▇▇▇▇█▇▇▇▇▇▇▇▇▇▇▇▇▇▇██▇▇▇▇▇▇▇█▇▇▇▇▇▇▇▇▇▇▇▆▇▇▇▇▇▆▆▆▆▅▄▃▂
 Eyes of the World,1981-12-28,Oakland Auditorium Arena,"Oakland, CA",567,121,213,▁▁▂▂▃▃▄▅▅▅▆▅▆▅▄▄▄▅▅▅▅▆▆▆▆▇▇▇▅▆▆▅▆▇▆▅▆▆▇▆▆▇▇▆▆▆▆▇▇▇▇▇▅▄▄▃▂▃▂▁
-Eyes of the World,1982-02-17,Warfield Theater,"San Francisco, CA",563,123,436,▂▃▃▃▅▄▆▇▇▇▇▆▇▇▅▆▇▇▇██▇▇▇▇▇▇▇▆▇▆▇▇▇▇▇▇▅▆▆▇▇▇██▅▆▆▆▆▆▆▆▇▆▄▃▂▃▂
+Eyes of the World,1982-02-17,Warfield Theatre,"San Francisco, CA",563,123,436,▂▃▃▃▅▄▆▇▇▇▇▆▇▇▆▆▇▇▇█▇▇▇▇▇▇▇▇▆▇▆▇▇▇▇▇▇▅▆▆▇▇▇██▅▆▆▆▆▆▆▆▇▆▄▃▂▃▂
 Eyes of the World,1982-02-21,"Pauley Pavilion, UCLA","Los Angeles, CA",400,,150,▃▄▆▇▇▇▆▆▇▇▇▇▇▆▆▆▆▇▇▆▆▇▇▆█▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▆▇▇▆▇▇█▇▇▆▆▅▆▅▄▅▄▄
 Eyes of the World,1982-03-13,Reno Centennial Coliseum,"Reno, NV",519,107,424,▁▂▂▃▄▄▄▄▄▅▄▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▅▆▅▅▅▆▅▆▅▄▄▄▄▄▄▅▅▄▄▄▄▄▃▃▃▃▃▃▃▄▃▃▃▃
 Eyes of the World,1982-04-03,The Scope,"Norfolk, VA",564,,244,▃▅▅▅▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▇▇▇▇▇▇▇▇▇▇▇▇▇██▇▇▇▇▇▇▇▇▇██▆▆▇▇▆▄▂▃
-Eyes of the World,1982-04-08,Onongada County War Memorial,"Syracuse, NY",438,139,358,▄▅▅▆▅▆▆▆▆▆▅▅▅▆▆▆▆▅▆▆▆▆▆▅▆▇▆▇▆▆▆▇▇▇▆▆▆▆▆▇▆▆▅▆▅▅▅▅▅▄▄▄▅▅▅▅▃▃▂▃
+Eyes of the World,1982-04-08,Onondaga County War Memorial,"Syracuse, NY",438,139,358,▄▅▅▆▅▆▆▆▆▆▅▅▅▆▆▆▆▅▆▆▆▆▆▅▆▇▆▇▆▆▆▇▇▇▆▆▆▆▆▇▆▆▅▆▅▅▅▅▅▄▄▄▅▅▅▅▃▃▂▃
 Eyes of the World,1982-04-18,Hartford Civic Center,"Hartford, CT",638,126,494,▁▂▃▃▄▅▅▄▅▆▅▄▄▄▄▄▄▅▆▆▆▇▆▄▄▅▅▅▅▅▅▅▆▆▆▆▆▆▇▇▄▄▅▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▃▃
 Eyes of the World,1982-07-31,Manor Downs,"Austin, TX",718,129,574,▆▆▆▇▇▆▇▇▇▇▇▇▇█▇▇▇▇▇▇▇▇▇▇▇▇▇▆▇▇▇▇▇▇▇▇▇▇▇▇▆▇▇▇▇▇▆▆▇▆▇▇▇▇▆▆▆▆▅▅
 Eyes of the World,1982-08-10,University of Iowa,"Iowa City, IA",738,130,443,▆▇▇▇█▇██▇▇▇▇▇▇▇▇▇▇▇▇▇▇█▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇██▇▇▇▇▆▆▆▆▆▆▇▆▆
 Eyes of the World,1982-09-09,Saenger Performing Arts Center,"New Orleans, LA",518,114,384,▇▆▆▇█▇█▇▇▇████▇▇█▇███▇▇████▇▇▇▇▇▇▇▇▇▇█▇████▆▆▆▇▇▇▆▆▅▃▄▅▅▅▅▅▄
 Eyes of the World,1982-09-17,Cumberland County Civic Center,"Portland, ME",545,104,441,▃▃▄▇▇▇▇▆▇▇▇▇▆▆▇▇▇▇▆▇▇▆▇▇▇▇▆▆▆▇▇▇▇▇▇▇▇▇▇█▇█▇▇▇▇▇▅▅▄▆▇▆▅▄▃▄▅▃▄
-Eyes of the World,1982-10-09,Frost Amphitheatre,"Palo Alto, CA",597,113,224,▅▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆█▇▇▇▇▇▇█▇▇█▇███▇▇▇▇▇▇▇▇▇▇▇▇▇▇██▇█▇▇█▇▇
+Eyes of the World,1982-10-09,"Frost Amphitheatre, Stanford University","Palo Alto, CA",597,113,224,▅▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆█▇▇▇▇▇▇█▇▇█▇███▇▇▇▇▇▇▇▇▇▇▇▇▇▇██▇█▇▇█▇▇
 Eyes of the World,1982-12-26,Oakland Auditorium Arena,"Oakland, CA",544,,422,▄▄▃▄▅▅▄▄▄▅▅▆▅▅▅▅▆▅▅▅▅▆▇▆▆▆▇▇▆▅▆▆▆▆▆▅▅▆▆▇▇▆▆▇▆▅▅▅▆▆▅▅▄▄▄▃▂▃▃▃
 Eyes of the World,1983-03-26,Aladdin Theater,"Las Vegas, NV",497,118,369,▆▅▆▇▇▇▇▆▇▇▇▇▆▆▇▇▇▆▇▇▆█▇█▇▆▇▇▇▇▇▇▇▇▆▆▇▆▇▆▆▆▇▆▆▆▇▇▇▇▇▆▆▆▆▇▆▆▆▅
-Eyes of the World,1983-04-13,"Patrick Gymnasium, U of Vermont","Burlington, VT",586,136,308,▁▃▃▃▄▅▆▆▆▆▇▆▇▆▅▆▅▆▆▇▆▆▆▆▆▆▆▆▇▆▅▆▆▆▇▆▆▇▇▆▆▇▇▇▆▆▆▆▆▇▆▄▅▅▅▅▄▄▃▂
+Eyes of the World,1983-04-13,"Patrick Gymnasium, University of Vermont","Burlington, VT",586,136,308,▁▃▃▃▄▅▆▆▆▆▇▆▇▆▅▆▅▆▆▇▆▆▆▆▆▆▆▆▇▆▅▆▆▆▇▆▆▇▇▆▆▇▇▇▆▆▆▆▆▇▆▄▅▅▅▅▄▄▃▂
 Eyes of the World,1983-04-20,Providence Civic Center,"Providence, RI",756,125,592,▄▃▄▅▆▅▅▆▅▅▅▆▅▅▅▅▅▆▅▅▅▆▆▅▅▅▅▅▆▆▆▆▆▅▆▅▅▅▅▅▅▅▅▆▆▅▄▅▅▅▅▅▅▅▆▆█▇▅▅
-Eyes of the World,1983-05-13,Greek Theatre - University of California,"Berkeley, CA",1197,112,888,▅▇▇▇▇█▇▇▇▇▆▆▆▇▇▆▅▆▇▇▇▇▇▇▇▇▇█▇▇▇██▇▇█▇▇▇▆▆▆▆▆▅▅▆▆▇▇▅▅▇▇▆▆▃▃▂▄
+Eyes of the World,1983-05-13,"Greek Theatre, University of California","Berkeley, CA",1197,112,888,▅▇▇▇▇█▇▇▇▇▆▆▆▇▇▆▅▆▇▇▇▇▇▇▇▇▇█▇▇▇██▇▇█▇▇▇▆▆▆▆▆▅▅▆▆▇▇▅▅▇▇▆▆▃▃▂▄
 Eyes of the World,1983-06-21,Merriweather Post Pavilion,"Columbia, MD",754,120,616,▃▄▃▄▄▄▃▄▄▄▃▄▄▄▄▄▆▆▇▆▆▆▇▇▆▆▆▆▆▆▆▆▆▆▅▅▆▆▆▆█▇▆▇▆▆▆▆▄▃▅▆▅▆▄▄▂▃▂▂
-Eyes of the World,1983-08-20,Frost Amphitheatre - Stanford University,"Palo Alto, CA",597,133,224,▃▅▆▆▆▆▅▅▅▆▆▆▅▆▆▆▇▆▆▆▅▆▆▆▆▇▆▆▆▇▇▇▇█▇▇▇▇▇▆██▇▇▇▇▇▇▇▅▆▇█▄▄▅▅▇▆▄
+Eyes of the World,1983-08-20,"Frost Amphitheatre, Stanford University","Palo Alto, CA",597,133,224,▃▅▆▆▆▆▅▅▅▆▆▆▅▆▆▆▇▆▆▆▅▆▆▆▆▇▆▆▆▇▇▇▇█▇▇▇▇▇▆██▇▇▇▇▇▇▇▅▆▇█▄▄▅▅▇▆▄
 Eyes of the World,1983-08-29,"Silva Hall, Hult Center","Eugene, OR",604,147,307,▄▆▆▇▆▇▆▆▆▆▇██▇▇▇▇▆▆▆▇▇▆▇▇▇▇▇▇▆▆▇▇▇▆▆▆▇▇▇▇▇▇▆▆▇▇▆██▆▆▇▅▅▆▆▅▆▅
-Eyes of the World,1983-09-02,Boise Pavillion Boise State University,"Boise, ID",826,129,626,▃▄▃▅▄▅▅▅▄▅▆▆▆▇▅▅▅▅▆▅▆▆▇█▆▅▅▅▅▆▅▅▅▅▅▅▅▆▆▇▆▄▄▄▄▄▄▆▅▄▄▄▅▆▆▅▆▆▅▂
+Eyes of the World,1983-09-02,Boise Pavilion Boise State University,"Boise, ID",826,129,626,▃▄▃▅▄▅▅▅▄▅▆▆▆▇▅▅▅▅▆▅▆▆▇█▆▅▅▅▅▆▅▅▅▅▅▅▅▆▆▇▆▄▄▄▄▄▄▆▅▄▄▄▅▆▆▅▆▆▅▂
 Eyes of the World,1983-10-09,Greensboro Coliseum,"Greensboro, NC",482,133,337,▄▃▄▅▆▆▆▅▆▆▇▇▇▆▇▇▇▆▆▅▅▆▇▇▇▇▇▇▇▇▇█▇▇▆▇▇▇▇▇▇▆▆▇▇▆▇▇▇▆▆▆▆▆▆▄▄▃▄▅
 Eyes of the World,1983-10-14,Hartford Civic Center,"Hartford, CT",1073,123,778,▄▄▅▅▆▆▆▆▆▆▅▆▆▆▆▇▆▆▆▆▆▅▇▇▆▇▇▇▇▇▆▆▆▆▆▇▇▆▇▇▆▄▃▃▃▄▃▄▃▂▃▃▄▅▅▄▄▅▃▂
 Eyes of the World,1983-10-20,The Centrum,"Worcester, MA",439,129,293,▁▃▃▃▃▄▃▄▄▅▄▅▅▅▆▅▅▅▅▅▅▆▅▅▅▅▅▅▆▆▆▆▆▇▇▆▅▇▅▄▄▅▅▆▅▄▆▆▆▇▇▆▆▇▇█▇▆▆▂
-Eyes of the World,1983-10-31,Marin County Veterans Auditorium,"San Rafael, CA",794,,596,▅▆▆▇▇▆▇▇▆▇▆▇▇▇▆▆▆▇▇▇▆█▇▆▇▆▅▆▆▆▆▆▆▆▆▆█▇▆▇▆▇▇▆▅▅▆▆▆▆▆▆▆▅▅▅▄▄▃▁
-Eyes of the World,1983-12-31,Civic Auditorium,"San Francisco, CA",694,101,561,▂▃▄▅▅▆▅▆▇▆▅▆▆▇▇▆▇▆▇▆▇▆█▇▆▇▆▇▆▇▇▇▇▇▇▇▇▇▇▆▅▆▆▇▇▅▅▅▅▅▅▅▅▆▄▃▃▂▃▂
-Eyes of the World,1984-03-29,Marin County Veterans Auditorium,"San Rafael, CA",634,136,518,▆▇▇▇▇▆▇▇▇▇▆▆▆▆▆▇▇▇▇▇▇█▆▆▇▅▆▇▇▆▅▆▆▆▆▆▆▆▇▆▆▆▇▇▇▅▇▆▅▅▅▅▅▆▆▅▅▅▄▄
+Eyes of the World,1983-10-31,Marin Veterans Memorial Auditorium,"San Rafael, CA",794,,596,▅▆▆▇▇▆▇▇▆▇▆▇▇▇▆▆▆▇▇▇▆█▇▆▇▆▅▆▆▆▆▆▆▆▆▆█▇▆▇▆▇▇▆▅▅▆▆▆▆▆▆▆▅▅▅▄▄▃▁
+Eyes of the World,1983-12-31,San Francisco Civic Auditorium,"San Francisco, CA",694,101,561,▂▃▄▅▅▆▅▆▇▆▅▆▆▇▇▆▇▆▇▆▇▆█▇▆▇▆▇▆▇▇▇▇▇▇▇▇▇▇▆▅▆▆▇▇▅▅▅▅▅▅▅▅▆▄▃▃▂▃▂
+Eyes of the World,1984-03-29,Marin Veterans Memorial Auditorium,"San Rafael, CA",634,136,518,▆▇▇▇▇▆▇▇▇▇▆▆▆▆▆▇▇▇▇▇▇█▆▆▇▅▆▇▇▆▅▆▆▆▆▆▆▆▇▆▆▆▇▇▇▅▇▆▅▅▅▅▅▆▆▅▅▅▄▄
 Eyes of the World,1984-04-06,Aladdin Theater,"Las Vegas, NV",521,139,287,▂▃▄▆▅▅▅▆▆▆▅▆▆▇▇▆▆▆▇▆▆▅▅▆▆▇▇▆▆▇█▆▅▅▆▆▆▆▆▅▇▇▆▇▆▇▆▇▇▅▅▆▄▄▅▅▄▃▁▁
 Eyes of the World,1984-04-17,Niagara Falls Convention Center,"Niagara Falls, NY",650,133,358,▃▅▆▆▆▆▆▆▆▅▅▅▅▅▅▅▅▅▆█▇▇▆▇▆▆▆▆▇▆▆▆▅▆▆▆▆▅▅▆▆▅▆▆▆▆▆▇▇▄▄▅▅▄▄▄▃▄▅▅
 Eyes of the World,1984-04-26,Providence Civic Center,"Providence, RI",704,140,575,▃▅▄▄▅▆▇▆▇▇▅▅▆▆▅▅▇▆▆▆▇▆▆▆▆▆▆▇▇▆▇▆▇▇▆▅▅▅▅▃▃▄▃▄▃▂▂▂▂▂▁▃▂▂▂▂▂▂▁▂
 Eyes of the World,1984-05-07,"Silva Hall, Hult Center","Eugene, OR",870,144,624,▃▃▄▅▆▆▇▆▇▆▆▇█▇▆▆▆▆▇▇▇▇▇▇▇▅▆▆▇▇▆▆▅▆▅▆▅▇▇▇▆▃▃▃▄▃▃▃▃▄▄▃▂▄▃▃▂▂▂▄
-Eyes of the World,1984-06-12,Red Rocks Amphitheater,"Morrison, CO",649,140,254,▄▃▃▄▃▄▅▅▄▅▅▆▅▆▆▆▆█▆▆▅▆▅▅▅▅▆▅▇▆▆▆▆▆▇▆▆▆▆▇▆▆▆▆▅▅▅▆▆▆▅▆▆▄▄▃▄▅▆▆
+Eyes of the World,1984-06-12,Red Rocks Amphitheatre,"Morrison, CO",649,140,254,▄▃▃▄▃▄▅▅▄▅▅▆▅▆▆▆▆█▆▆▅▆▅▅▅▅▆▅▇▆▆▆▆▆▇▆▆▆▆▇▆▆▆▆▅▅▅▆▆▆▅▆▆▄▄▃▄▅▆▆
 Eyes of the World,1984-06-27,Merriweather Post Pavilion,"Columbia, MD",670,117,363,▅▅▅▆▅▅▆▆▅▅▆▆▆▆▆▆▆▆▆▇▇▆▆▆▆▆▆▆▆▅▆▅▅▅▆▆▆▆▅▆▆█▇▆▇▇▆▇▆▆▅▃▃▃▃▄▃▃▃▂
-Eyes of the World,1984-07-14,"Greek Theatre, U. Of California","Berkeley, CA",681,130,397,▂▃▆▅▅▅▅▆▅▅▅▅▅▅▆▆▇▆▇▆▅▅▅▆▆▆▆▅▅▆▆▆▆▅▄▄▅▄▅▅▅▅▆▅▅▅▅▅▅▅▆▆▆▆▇▆▄▂▃▁
+Eyes of the World,1984-07-14,"Greek Theatre, University of California","Berkeley, CA",681,130,397,▂▃▆▅▅▅▅▆▅▅▅▅▅▅▆▆▇▆▇▆▅▅▅▆▆▆▆▅▅▆▆▆▆▅▄▄▅▄▅▅▅▅▆▅▅▅▅▅▅▅▆▆▆▆▇▆▄▂▃▁
 Eyes of the World,1984-07-21,Ventura County Fairgrounds,"Ventura, CA",737,105,602,▆▅▇▆▆▆▆▇▇▇█▇█▇▇▇▇▇▇▇▇▇▇▇▇▇▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▆▆▆▅▆▇▇▅▅▅▅▇▇▅▆▆▃▂▂
 Eyes of the World,1984-10-05,Charlotte Coliseum,"Charlotte, NC",764,139,624,▄▅▆▅▆▆▆▆▆▇▇▆▇▇▆▇▇▇▇▆▆▆▅▆▇▇▇▇▇▇▇▇█▇▇▇▇▆▆▆▆▆▄▅▅▆▆▅▅▄▄▄▅▅▄▃▂▃▃▃
 Eyes of the World,1984-10-14,Hartford Civic Center,"Hartford, CT",561,140,449,▇▆▆▅▅▅▅▆▆▆▆▆▆▆▆▅▇▇▅▆▇▇▆▆▇▆▆▆▇▆▇▆▆▆▆▆▅▆▆▆▆▆▆▇▇▄▄▄▄▅▅▆▃▂▃▂▂▅▅▃
-Eyes of the World,1984-10-30,Berkeley Community Theater,"Berkeley, CA",461,140,376,▅▆▇▇▆▅▆▆▆▅▅▆▆▇▆▇▆▆▆▅▆▅▇▆▆▆▆▇▆▇▇▇▇██▇▇▆▆▆▆▇▅▅▅▅▅▅▄▄▃▄▃▃▃▄▃▃▂▂
+Eyes of the World,1984-10-30,Berkeley Community Theatre,"Berkeley, CA",461,140,376,▅▆▇▇▆▅▆▆▆▅▅▆▆▇▆▇▆▆▆▅▆▅▇▆▆▆▆▇▆▇▇▇▇██▇▇▆▆▆▆▇▅▅▅▅▅▅▄▄▃▄▃▃▃▄▃▃▂▂
 Eyes of the World,1985-02-18,Henry J. Kaiser Convention Center,"Oakland, CA",685,101,537,▄▇▇▇▇▇▇▇▇▇▇▇▇█▇▇▇▇▇▇█▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▇▇▇▇▇▇▇▆▆▇█▇▇▇▇▇▇▆▆▆▆
-Eyes of the World,1985-03-09,Berkeley Community Theater,"Berkeley, CA",690,108,529,█▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▇▆▇▇▇▇▇▆▆▆▇▇▇▇▇▇▇▇▇▇▇▆▇
+Eyes of the World,1985-03-09,Berkeley Community Theatre,"Berkeley, CA",690,108,529,█▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▇▆▇▇▇▇▇▆▆▆▇▇▇▇▇▇▇▇▇▇▇▆▇
 Eyes of the World,1985-03-25,Springfield Civic Center Arena,"Springfield, MA",612,133,454,▅▆▇▇▆▆█▇▇█▇▇▇▇▇▇▇▆▇▇▇▇▇▇▇▇██▇▇▇▇▆▇▆▇▇▇▆▆▆▆▆▅▅▅▅▆▇▅▅▇▅▅▄▅▄▅▆▆
 Eyes of the World,1985-04-01,Cumberland County Civic Center,"Portland, ME",572,144,458,▅▆▆▇▇▇▆▆▆▇▆▆▆▆▆▆█▇▆▇▇█▇▆▆▇▇▇▇▇▇▆▆▇▆▇▇▇▆▆▇▆▇▆▅▅▃▃▃▃▅▅▄▃▃▁▂▅▃▂
 Eyes of the World,1985-04-08,The Spectrum,"Philadelphia, PA",579,143,362,▅▇▆▇▆▆▆▆▅▆▆▆▇▆▇▆▆▇▇▄▇▆▆▆▅▆▅▅▆▆▆▆▆▆▆▅▅▄▄▆▆▆▇▆▆▇▆▅▆▆▄▃▂▃▃▄▃▄▃▄
-Eyes of the World,1985-04-27,Frost Amphitheatre,"Palo Alto, CA",541,121,410,▇▇▇▇▇▇▇▇▇▇▇▆▇▇▇▇▇▇▇▇▇▇▇▇▇█▇▇▇▇▇▇█▇▇▇▇▇▇▇▇▇▇█▆▇▆▇▇▆▇▆▇▇▇▇▇▇▆▆
+Eyes of the World,1985-04-27,"Frost Amphitheatre, Stanford University","Palo Alto, CA",541,121,410,▇▇▇▇▇▇▇▇▇▇▇▆▇▇▇▇▇▇▇▇▇▇▇▇▇█▇▇▇▇▇▇█▇▇▇▇▇▇▇▇▇▇█▆▇▆▇▇▆▇▆▇▇▇▇▇▇▆▆
 Eyes of the World,1985-06-21,Alpine Valley Music Theatre,"East Troy, WI",609,108,487,▇▇▇▇▇█▇▇▇▇▇█▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▇▇▇▇▆▇▇▇▇▇▇▇▆▆▆▇
 Eyes of the World,1985-06-27,Saratoga Performing Arts Center,"Saratoga Springs, NY",548,117,361,▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇██▇█▇▇█▇▇██▇▇██▇▇▇█▇▇█▇▇▇▇█▇▇▇▇▇▇▇▇▇▇
 Eyes of the World,1985-07-14,Ventura County Fairgrounds,"Ventura, CA",553,120,221,▃▄▅▆▆▆▆▆▆▆▆▆▆▆▇▇▇▇▆▆▆▆▆▆▆▆▆▆▇▆▆▆▇▆▆▆▇▇▇█▇▇█▇▇▇▆▆▆▇▆▅▅▅▄▄▅▅▅▂
 Eyes of the World,1985-09-03,Starlight Theatre,"Kansas City, MO",636,117,519,▃▅▇▇▇▇▆▇▇▆▆▆▆▇▇▆▇▆▇▇▇▇▇█▇▇█▇▇▇▇▆▆▇▇▇▇▇█▇▆▇▇▆▆▆▆▅▅▅▅▅▅▅▅▄▄▄▅▄
 Eyes of the World,1985-09-05,Red Rocks Amphitheatre,"Morrison, CO",679,104,543,▄▅▇▆▆▆▆▆▆▆▇▇▆▆▆███▇▆▆▇▅▇▇▆▇▆▆▇▇▇▇▆▆▇▆▆▆▆▇▆█▇▆▅▆▅▄▅▅▅▅▅▄▃▃▃▂▁
 Eyes of the World,1985-09-10,Henry J. Kaiser Convention Center,"Oakland, CA",586,144,479,▄▆▆▆▆▆▆▇▅▆▆▆▇▆▇▆▆▇▇▆▆▆▇▆▆▆▇▆▇▆▆▆▅▅▇▇▇▇▇▇▅▅▄▄▄▅▄▄▅▃▃▄▄▄▅▅▅▃▄▄
-Eyes of the World,1985-10-25,Sportatorium,"Pembroke Pines, FL",616,137,477,▅▆▆▆▇▇▇▅▆▆▆▆▆▅▅▆▆▇▆▇▇▆▆▆▆▆▆▆▆▆▅▆▆▆▆▇▇▆▅▅▅▅▆▅▅▄▅▅▅▆▄▅▄▄▃▄▃▄▄▄
-Eyes of the World,1985-11-08,Community War Memorial Auditorium,"Rochester, NY",568,136,412,▅▆▇▇▇▇▆▆▇▆▆▇▇▆▇▇▇▇▆▇▆▇▆▇▇▇█▇▇▇█▇▇▇▇▇▆▆▅▆▆▅▃▃▄▅▄▄▄▅▄▄▃▄▂▂▂▄▃▃
+Eyes of the World,1985-10-25,The Sportatorium,"Pembroke Pines, FL",616,137,477,▅▆▆▆▇▇▇▅▆▆▆▆▆▅▅▆▆▇▆▇▇▆▆▆▆▆▆▆▆▆▅▆▆▆▆▇▇▆▅▅▅▅▆▅▅▄▅▅▅▆▄▅▄▄▃▄▃▄▄▄
+Eyes of the World,1985-11-08,Rochester Community War Memorial Auditorium,"Rochester, NY",568,136,412,▅▆▇▇▇▇▆▆▇▆▆▇▇▆▇▇▇▇▆▇▆▇▆▇▇▇█▇▇▇█▇▇▇▇▇▆▆▅▆▆▅▃▃▄▅▄▄▄▅▄▄▃▄▂▂▂▄▃▃
 Eyes of the World,1985-11-11,Meadowlands Arena,"East Rutherford, NJ",564,101,446,▆▇▇▇▇▇▇▇▇▇█▇▇▇▇▇▇▇▇▇▇▇▆▇▆▇▇▇▇▇▇█▆▇▇█▆▇▇▇▇▇▇▇▇▇▆▇▆▇▇▆▆▆▇▇▇▆▇▅
 Eyes of the World,1985-11-22,Henry J. Kaiser Convention Center,"Oakland, CA",682,140,449,▅▆▇▇▇▇▇▇▆▆▇▇▇▇▇▇▇▆▇▇▇▇█▇▇▆▇▇▇▇▇█▆▅▆▆▆▅▄▅▅▅▅▆▆▇▆▆▆▅▆▅▃▆▅▃▄▅▆▄
 Eyes of the World,1986-02-11,Henry J. Kaiser Convention Center,"Oakland, CA",455,132,235,▃▄▄▄▄▅▅▅▅▅▆▅▅▅▆▆▆▆▆▇▇▆▇▆▇▆▆▆▇▆▅▆▆▇▆▆▆▆▆▆▇▇█▇▇▆▆▆▆▇▆▆▆▇▆▆▇▇▇▆
 Eyes of the World,1986-03-20,Hampton Coliseum,"Hampton, VA",986,111,624,▄▆▇▆▆▇▆▆▆▆▆▆▇▆▆▆▆▆▆▇█▆▅▆▅▅▆▇▅▅▅▇▅▅▄▅▅▄▄▅▆▆▆▆▇▆▆▆▇▇▆▆▇▆▆▆▆▅▄▂
 Eyes of the World,1986-03-27,Cumberland County Civic Center,"Portland, ME",908,142,726,▆▆▇▇▇▇▇▇▇▇▇▇██▇██▇▇▇▇▇▇▇▇▇▇█▆▇▆▇▆▆▆▆▇▇▆▇▆▅▆▆▆▆▅▅▅▅▇▆▆▆▆▇▆▆▅▅
 Eyes of the World,1986-04-01,Providence Civic Center,"Providence, RI",762,139,597,▅▅▆▆▆▇▇▇▇▇▆▇▇▇▆▇▇▆▇▇▇█▇▇▇▆▆▇▆▆▆▆▆▇▇▇▆▅▆▆▇▆▇▇▆▆▅▅▆▆█▆▆▆▆▅▄▄▄▃
-Eyes of the World,1986-04-12,Irvine Meadows,"Irvine, CA",644,148,402,▅▅▅▅▅▅▅▅▆▆▇▆▅▆▇▆▅▆▅▅▆▆▆▅▆▆▆▆▆▆▅▅▆▅▅▆▄▄▄▅▆▅▄▅▄▅▅▆▅▄▄▅▅▅▅▄▆▆▅▄
-Eyes of the World,1986-04-21,Berkeley Community Theater,"Berkeley, CA",538,140,395,▃▄▅▅▇▇▇▅▆▇▆▇▇▇▇▇▆▇▇▇▇▇▇▇▇▇▆▇▇▇▇▇▆▆▇▇▇▇▅▆▅▅▅▅▄▅▅▅▅▅▅▅▆▅▅▅▄▅▆▄
-Eyes of the World,1986-05-10,Frost Amphitheatre - Stanford University,"Palo Alto, CA",669,144,546,▅▅▅▅▆▆▆▇▆▆▅▅▆▆▅▆▆▆▆▇▆▆▆▇▆▆▆▅▆▆▆▆▅▇▇▆▅▅▆▆▆▆▅▅▆▅▅▆▆▄▅▄▅▅▆▅▅▄▅▅
+Eyes of the World,1986-04-12,Irvine Meadows Amphitheatre,"Irvine, CA",644,148,402,▅▅▅▅▅▅▅▅▆▆▇▆▅▆▇▆▅▆▅▅▆▆▆▅▆▆▆▆▆▆▅▅▆▅▅▆▄▄▄▅▆▅▄▅▄▅▅▆▅▄▄▅▅▅▅▄▆▆▅▄
+Eyes of the World,1986-04-21,Berkeley Community Theatre,"Berkeley, CA",538,140,395,▃▄▅▅▇▇▇▅▆▇▆▇▇▇▇▇▆▇▇▇▇▇▇▇▇▇▆▇▇▇▇▇▆▆▇▇▇▇▅▆▅▅▅▅▄▅▅▅▅▅▅▅▆▅▅▅▄▅▆▄
+Eyes of the World,1986-05-10,"Frost Amphitheatre, Stanford University","Palo Alto, CA",669,144,546,▅▅▅▅▆▆▆▇▆▆▅▅▆▆▅▆▆▆▆▇▆▆▆▇▆▆▆▅▆▆▆▆▅▇▇▆▅▅▆▆▆▆▅▅▆▅▅▆▆▄▅▄▅▅▆▅▅▄▅▅
 Eyes of the World,1986-06-29,Alpine Valley Music Theatre,"East Troy, WI",347,124,188,▂▄▄▅▅▄▅▅▆▄▆▆▆▅▄▃▄▄▄▄▄▅▅▄▅▅▅▅▇▅▅▃▄▄▄▄▄▄▄▅▆▆▅▆▆▅▆▇▇▅▄▄▄▄▃▂▃▃▄▃
-Eyes of the World,1986-12-16,Oakland-Alameda County Coliseum Stadium,"Oakland, CA",395,136,300,▅▅▇▆▆▇▇▇▇▇█▆▇▇▆▅▆▆▇▇▆▇▆▆▇▇▇▇▆▇▇█▇▇▆▆▇▆▇▇▆▇▇▇▆▆▆▆▆▆▆▆▅▅▅▆▄▄▄▅
+Eyes of the World,1986-12-16,Oakland-Alameda County Coliseum Arena,"Oakland, CA",395,136,300,▅▅▇▆▆▇▇▇▇▇█▆▇▇▆▅▆▆▇▇▆▇▆▆▇▇▇▇▆▇▇█▇▇▆▆▇▆▇▇▆▇▇▇▆▆▆▆▆▆▆▆▅▅▅▆▄▄▄▅
 Eyes of the World,1986-12-30,Henry J. Kaiser Convention Center,"Oakland, CA",496,130,355,▄▆▆▆▅▆▇▇▇▇▇▇▇▇▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▆▆▇▇▆▇▆▆▇▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▅▅
-Eyes of the World,1987-01-28,San Francisco Civic Center,"San Francisco, CA",438,129,292,▅▅▅▅▆▆▆▆▆▆▆▆▆▆▅▇▆▆▆▇▇▇▇▆▆▆▆▆▆▆▆▆▆▇▆▇▆▇▆▆▅▆▆▆▆▇▆▆▆▆▅▅▅▅▅▅▅▄▃▃
+Eyes of the World,1987-01-28,San Francisco Civic Auditorium,"San Francisco, CA",438,129,292,▅▅▅▅▆▆▆▆▆▆▆▆▆▆▅▇▆▆▆▇▇▇▇▆▆▆▆▆▆▆▆▆▆▇▆▇▆▇▆▆▅▆▆▆▆▇▆▆▆▆▅▅▅▅▅▅▅▄▃▃
 Eyes of the World,1987-03-02,Henry J. Kaiser Convention Center,"Oakland, CA",591,102,478,▃▅▅▆▆▆▆▆▇▆▆▆▇▆▆▆▆▆▆▇▆▇▇▆▆▆▆▇▆▆▆▆▆▆▅▆▇▇▇▇▇▆▇▆▆▇▆▆▆▆▆▆▅▄▄▃▄▄▃▄
 Eyes of the World,1987-03-27,Hartford Civic Center,"Hartford, CT",510,120,378,▆▇▇▇▇█▇▇▇▇▇▇█▇▇▇▇▇▆▇▆▆▆▇▇▇▇▇█▇▇▇▇▇█▇▇▆▇▇▇▇█▆▆▇▇▆▆▇▇▇▇▆▅▇█▇▅▅
 Eyes of the World,1987-04-02,The Centrum,"Worcester, MA",598,,429,▆▆▆▆▆▆▆▆▅▆▆▇▇▇▇▇▆▆▇▇▇▇▆▆▇▆▇▇▇▇▇▆▆▇▆▆▇▆▆▆▆▆▅▅▆▆▆▇█▆▆▆▇▆▇▆▆▆▆▅
-Eyes of the World,1987-04-17,Irvine Meadows Amphitheatre,"Laguna Hills, CA",469,139,309,▅▆▆▅▆▆▆▆▆▆▇▆▆▆▆▆▆▇▇▆▆▆▇▇▆▆▆▆▆▆▆▆▆▆▆▇▇▆▄▅▅▆▅▅▅▆▇▇▆█▇▆▆▇▇▆▆▄▄▇
+Eyes of the World,1987-04-17,Irvine Meadows Amphitheatre,"Irvine, CA",469,139,309,▅▆▆▅▆▆▆▆▆▆▇▆▆▆▆▆▆▇▇▆▆▆▇▇▆▆▆▆▆▆▆▆▆▆▆▇▇▆▄▅▅▆▅▅▅▆▇▇▆█▇▆▆▇▇▆▆▄▄▇
 Eyes of the World,1987-06-13,Ventura County Fairgrounds,"Ventura, CA",445,123,363,▄▆▆▇▇▇▆▇▇▇█▆▇▇▇▇▇▇▇▇▇▆▆▇▇▇▇▆▇▇▇▆▇▆▆▅▆▇▇▆▆▆▆▇▆▇▇▆▆▅▅▅▅▆▅▆▅▅▄▄
 Eyes of the World,1987-06-26,Alpine Valley Music Theatre,"East Troy, WI",581,,465,▃▅▆▅▅▆▆▆▅▇▆▆▆▆▆▆▅▆▆▇▆▆▆▇▇▇▆▆▆▅▆▆▆▆▆▆▆▆▇▅▄▄▄▅▄▄▄▄▄▄▄▄▅▅▆▆▇▇▆▃
-Eyes of the World,1987-06-30,Kingswood Music Theater,"Maple, Ontario, Canada",394,,312,▃▃▅▅▅▅▅▅▅▅▅▅▅▅▅▆▆▅▅▆▆▆▆▇▇▇▆▅▅▅▅▅▅▆▆▆▆▆▆▆▆▅▆▆▇▄▄▄▄▅▅▄▅▄▄▄▄▄▄▄
+Eyes of the World,1987-06-30,Kingswood Music Theatre,"Maple, Ontario, Canada",394,,312,▃▃▅▅▅▅▅▅▅▅▅▅▅▅▅▆▆▅▅▆▆▆▆▇▇▇▆▅▅▅▅▅▅▆▆▆▆▆▆▆▆▅▆▆▇▄▄▄▄▅▅▄▅▄▄▄▄▄▄▄
 Eyes of the World,1987-08-15,Town Park,"Telluride, CO",509,105,407,▁▃▅▆▇▇▆▇▇▇██▇▇▇▇▇▇▇▇▇▇█▇▇▇▇▆▇▇▇▇▇██▇▇▇▇▇▇▇▇▇█▇▇▆▇▇██▆▆▆▆▇▇▆▆
 Eyes of the World,1987-08-22,Calaveras Co. Fairgrounds,"Angel's Camp, CA",555,111,393,▃▄▄▄▅▄▅▅▅▅▅▆▅▆▅▅▆▆▅▆▆▆▅▆▆▆▆▆▆▆▆▆▆▅▆▆▆▆▆▆▆▅▄▄▆▅▄▅▄▄▅▄▄▅▄▆▅▆▇▆
 Eyes of the World,1987-09-11,Capital Centre,"Landover, MD",729,105,474,▂▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▄▃▃▃▃▄▃▃▄▃▄▄▃▃▃▄▃▃▄▃▃▃▃▃▃▃▇▄▃▄▃▄▅▄▄▄▃▄▃▂▃▃▁
 Eyes of the World,1987-09-15,Madison Square Garden,"New York, NY",561,104,439,▃▄▅▆▆▇▇▇▆▇▇▆▆▆▇▆▆▆▆▇▆▆▆▆▆▆▆▆▅▅▆▅▅▅▅▅▅▅▆▅▅▅▅▅▅▅▃▄▅▅▅▅▅▄▃▂▂▂▁▂
 Eyes of the World,1987-10-04,Shoreline Amphitheatre,"Mountain View, CA",369,114,255,▃▃▅▆▆▇▆▆▆▇▇▆▇▇▇▆▇▆▇▇▇▆▆▇▆▇▆▆▆▇▇▇▇▇▇▇▇▆▆▆▆▆▆▆▇▆▆▇▆▆▆▆▇▇▆▅▅▆▆▅
-Eyes of the World,1987-12-27,Oakland-Alameda County Coliseum,"Oakland, CA",506,105,396,▄▅▆▆▅▅▅▅▅▆▆▄▄▄▅▅▅▅▅▆▆▅▅▆▇▇▅▅▅▅▅▅▅▅▄▅▆▆▅▆▆▆▇▇▅▃▃▃▄▄▄▄▄▄▃▄▄▃▃▂
+Eyes of the World,1987-12-27,Oakland-Alameda County Coliseum Arena,"Oakland, CA",506,105,396,▄▅▆▆▅▅▅▅▅▆▆▄▄▄▅▅▅▅▅▆▆▅▅▆▇▇▅▅▅▅▅▅▅▅▄▅▆▆▅▆▆▆▇▇▅▃▃▃▄▄▄▄▄▄▃▄▄▃▃▂
 Eyes of the World,1988-02-16,Henry J. Kaiser Convention Center,"Oakland, CA",519,112,376,▃▄▆▆▅▆▆▆▆▆▆▅▆▇▆▇▇▇▆▆▆▆▆▇▇▇▅▆▆▇▇▇▆▆▆▆▆▆▇▆▆▅▅▅▄▅▅▆▅▆▆▆▇▆▅▅▅▄▄▂
-Eyes of the World,1988-03-17,Henry J Kaiser Convention Center,"Oakland, CA",528,112,431,▄▄▅▆▅▆▆▆▆▆▆▆▆▆▇▇▆▇▇█▅▆▆▇▇▆▆▇▇▆▆▆▇▇▇▇▇▇▆▇▇▆▇▆▆▅▆▆▆▄▅▅▆▆▇▆▆▄▄▅
+Eyes of the World,1988-03-17,Henry J. Kaiser Convention Center,"Oakland, CA",528,112,431,▄▄▅▆▅▆▆▆▆▆▆▆▆▆▇▇▆▇▇█▅▆▆▇▇▆▆▇▇▆▆▆▇▇▇▇▇▇▆▇▇▆▇▆▆▅▆▆▆▄▅▅▆▆▇▆▆▄▄▅
+Eyes of the World,1988-03-27,Hampton Coliseum,"Hampton, VA",502,104,397,▄▅▇▆▇▇█▇▇█▇▇▇▆▇▆▇▇▇▆▆▆▇▇▇█▇▇▇▇▇▆▆▆▇▇▇▆▆▇▇▇▇▆▆▇▅▆▅▆▅▄▅▄▅▆▅▄▃▃
 Eyes of the World,1988-04-01,Meadowlands Arena,"East Rutherford, NJ",540,115,266,▇▇▇▇█▇▇▇██▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▆▇▇█▇▇▆▇
 Eyes of the World,1988-04-07,The Centrum,"Worcester, MA",537,104,228,▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▇▇▇▇▇▇▇▇▇▇█▇███▇▇▇▆▇▇▇▇▇▇▆▆▆▆▇▆▅▅▅
 Eyes of the World,1988-04-14,Rosemont Horizon,"Rosemont, IL",473,105,300,▃▅▆▆▆▆▆▆▆▆▇▆▅▅▅▆▅▅▅▆▅▅▆▆▆▆▆▆▇▆▆▆▆▆▅▆▆▅▅▅▆▅▆▆▆▆▇▇▇▇▇▆▅▄▅▅▅▄▅▃
-Eyes of the World,1988-05-01,Frost Amphitheatre,"Palo Alto, CA",514,,415,▄▅▆█▇▇▇▇▇▇▇▅▇▇▇▆▆▇▆▇▇▇▇▇█▆▇▇▇▇▇▆▇▇▇▇▇▇▇▇▇▆▇▆▇▇▆▅▆▅▆▇▇▆▆▆▆▅▅▄
+Eyes of the World,1988-05-01,"Frost Amphitheatre, Stanford University","Palo Alto, CA",514,,415,▄▅▆█▇▇▇▇▇▇▇▅▇▇▇▆▆▇▆▇▇▇▇▇█▆▇▇▇▇▇▆▇▇▇▇▇▇▇▇▇▆▇▆▇▇▆▅▆▅▆▇▇▆▆▆▆▅▅▄
 Eyes of the World,1988-06-17,Metropolitan Sports Center,"Bloomington, MN",640,,523,▅▇█▇▇▇▇▇▇▇▇▇▇█▇▇▇▆▇▇▇▇▇▇▇▇▇▇▇▆▇▇▇▇▇▇▇▇█▇▇▇▇▇▇█▇▅▆▆▆▅▄▅▆▅▅▄▅▄
 Eyes of the World,1988-07-03,Oxford Plains Speedway,"Oxford, ME",493,112,403,▃▂▄▅▆▅▄▅▄▅▅▅▅▅▅▅▅▅▅▆▅▅▆▆▆▅▅▅▄▅▅▅▅▆▆▇▇▇██▇▇▅▅▅▄▄▅▅▃▄▅▅▄▄▄▃▄▃▂
 Eyes of the World,1988-07-30,Laguna Seca Recreation Area,"Monterey, CA",569,110,431,▅▅▅▅▆▅▆▆▆▆▅▆▅▆▆▅▆▅▆▆▆▆▆▇▆▆▆▆▆▆▇▇▇▇▇▇▆▆▇▆▆▅▆▅▃▄▄▅▄▄▃▄▃▃▃▃▃▃▂▂
@@ -520,55 +524,56 @@ Eyes of the World,1988-09-22,Madison Square Garden,"New York, NY",471,101,188,�
 Eyes of the World,1988-10-02,Shoreline Amphitheatre,"Mountain View, CA",474,104,383,▄▅▅▆▇▆▇▅▆█▇██▆▆▆▆▇▇▇▆▇▇▇▆▇▇▇▆▅▆▆▆▆▆▆▆▅▆▇▆▆▆▆▇▆▆▅▄▅▆▅▅▅▅▅▄▃▂▂
 Eyes of the World,1988-10-18,Keifer Lakefront Arena,"New Orleans, LA",491,,385,▄▆▇▇█████████▇▇█████▆▇██▇▇▇▇▇▇▇▇█▇▇▇█▇█▇▇▇▇▇▇▇▆▆▇▇▇▇▇▇▇▆▆▇▇▇
 Eyes of the World,1988-12-09,Long Beach Arena,"Long Beach, CA",534,,392,▃▃▄▄▅▅▆▅▅▆▅▄▅▅▅▅▅▆▄▅▅▅▅▆▆▇▅▅▆▆▅▅▆▅▄▆▅▆▆▆▆▇▅▅▅▆▆▇▆▆▇█▇▇▇▅▄▃▃▅
-Eyes of the World,1988-12-29,Oakland-Alameda County Coliseum,"Oakland, CA",506,123,413,▃▄▅▆▆▅▆▆▆▇▆▆▆▅▆▆▅▅▆▆▆▆▇▆▆▆▇▆▆▆▆▆▆▆▆▆▆▆▇▆▅▆▅▇▆▅▅▅▆▄▄▄▅▄▃▂▂▂▃▄
+Eyes of the World,1988-12-29,Oakland-Alameda County Coliseum Arena,"Oakland, CA",506,123,413,▃▄▅▆▆▅▆▆▆▇▆▆▆▅▆▆▅▅▆▆▆▆▇▆▆▆▇▆▆▆▆▆▆▆▆▆▆▆▇▆▅▆▅▇▆▅▅▅▆▄▄▄▅▄▃▂▂▂▃▄
 Eyes of the World,1989-02-11,Great Western LA Forum,"Inglewood, CA",563,118,291,▂▄▄▄▆▅▆▆▅▆▆▅▆▆▅▅▇▆▅▆▆▆▆▇█▇▆▆▇▇▇▅▆▇▇▇▆▆▇▇▆▆▇▆▇▇▇▇▇▇█▇▆▇▇▇▆▇▆▃
 Eyes of the World,1989-03-27,The Omni,"Atlanta, GA",533,110,426,▄▆▇▇▆▆▆▆▆▆▅▅▄▅▅▅▅▅▅▆▇▆▆▆▇▇▄▅▅▅▅▅▅▅▅▅▆▇▇▆▇▆▆▇▆▄▄▃▄▄▄▃▃▃▂▂▂▂▂▂
 Eyes of the World,1989-04-08,Riverfront Arena,"Cincinnati, OH",669,126,546,▃▄▅▆▆▇▆▇▇▇█▇▆▆▆▆▆▆▇▇▆▆▇▆▅▆▅▅▆▆▆▆▆▆▆▅▆▆▅▅▆▆▆▇▆▅▆▆▄▄▄▄▄▄▃▃▃▅▅▅
 Eyes of the World,1989-04-13,Rosemont Horizon,"Rosemont, IL",685,118,537,▃▄▆▆▆▆▆▆▆▅▆▆▆▇▅▆▆▅▆▆▇▆▆▆▆▇▆▆▇█▇▆▆▆▇▄▅▅▄▄▅▅▅▆▅▅▃▄▅▆▅▅▅▆▆▆▅▄▄▃
-Eyes of the World,1989-04-17,Metropolitan Sports Center,"Minneapolis, MN",524,,419,▃▄▄▅▆▆▆▆▆▆▇▆▆▆▆▆▆▅▆▆█▇▆▇▇▇▇▅▆▆▆▆▆▆▅▆▄▅▇▆▇▆▆▅▇▆▄▄▄▄▃▄▃▅▅▅▃▃▃▂
-Eyes of the World,1989-04-30,Irvine Meadows,"Irvine, CA",822,126,596,▃▅▆▆▆▆▆▆▅▇▇▆▆▆▅▅▅▆▆▇▇▇▆▆▆▆▆▇▆▆▇▆▆▆▆▇▆▆▅▅▅▄▃▃▄▄▄▅▄▄▄▃▃▄▃▄▄▄▅▃
-Eyes of the World,1989-05-06,Frost Amphitheatre,"Palo Alto, CA",485,,396,▅▆▅▆▆▇▇▆▆▆▆▇▇▆▇▇█▇▇▇▇▇▇▆▇▇▆▆▆▇▇▇▇▇▇▇██▇▆▇▆▆▆▆▆▇▆▅▅▆▆▅▅▄▃▃▁▃▃
+Eyes of the World,1989-04-17,Metropolitan Sports Center,"Bloomington, MN",524,,419,▃▄▄▅▆▆▆▆▆▆▇▆▆▆▆▆▆▅▆▆█▇▆▇▇▇▇▅▆▆▆▆▆▆▅▆▄▅▇▆▇▆▆▅▇▆▄▄▄▄▃▄▃▅▅▅▃▃▃▂
+Eyes of the World,1989-04-30,Irvine Meadows Amphitheatre,"Irvine, CA",822,126,596,▃▅▆▆▆▆▆▆▅▇▇▆▆▆▅▅▅▆▆▇▇▇▆▆▆▆▆▇▆▆▇▆▆▆▆▇▆▆▅▅▅▄▃▃▄▄▄▅▄▄▄▃▃▄▃▄▄▄▅▃
+Eyes of the World,1989-05-06,"Frost Amphitheatre, Stanford University","Palo Alto, CA",485,,396,▅▆▅▆▆▇▇▆▆▆▆▇▇▆▇▇█▇▇▇▇▇▇▆▇▇▆▆▆▇▇▇▇▇▇▇██▇▆▇▆▆▆▆▆▇▆▅▅▆▆▅▅▄▃▃▁▃▃
 Eyes of the World,1989-06-21,Shoreline Amphitheatre,"Mountain View, CA",773,123,599,▆▆▆▆▆▇▇▇▇▇▇█▇▇▇▇█▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇██▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▆▆▆▆▆
 Eyes of the World,1989-07-02,Sullivan Stadium,"Foxboro, MA",646,108,501,▄▆▇▇▇▇▆▇▇▇▇▇█▇▇▇▆██▇▇▇▇▇▇█▇▇▇█▇██▇▇▇▆▆▆▇▇▇▇▆▅▅▅▅▅▅▅▄▅▅▅▅▄▃▄▅
 Eyes of the World,1989-07-12,Robert F. Kennedy Stadium,"Washington, DC",619,123,506,▄▅▆▅▅▅▅▅▆▅▇▅▆▅▅▆▆▆▆▆▅▅▆▆▆▇▆▆▆▇▆▆▇█▇▇▇▆▆▆▇▆▆▅▅▄▄▄▄▃▄▃▃▃▃▄▄▃▂▂
 Eyes of the World,1989-07-18,Alpine Valley Music Theatre,"East Troy, WI",602,118,381,▁▅▅▅▆▆▅▅▆▆▅▅▆▅▆▇▆▆▆▆▅▆▆▆▆▆▆▆▆▆▆▆▆▇▇▅▆▅▅▅▆▆▅▅▅▆▆▆▆▆▆▆▅▅▅▄▅▃▃▃
-Eyes of the World,1989-08-04,Cal Expo,"Sacramento, CA",574,123,421,▄▆▇▇▇▇▇▇▆▇▇▆▇▇▇▇▇▇▇▆▇▇▇▇█▇▇▇▇▇▇▇█▇█▇▇▇▇▇▇█▇▆▇▇▇▇▇▆▇▆▅▅▄▄▄▄▄▄
-Eyes of the World,1989-08-17,"Greek Theatre, U. Of California","Berkeley, CA",626,124,501,▅▆▇▆▇▆▇▇▇▇▇▇▇▇▇▇▆▆▇▆▇▆▇▇▆▆▇▇▇▇▇▇▇▇▇▆▆▆▆▆▇▆▆▇▆▅▅▆▅▅▆▆▆▆▅▄▅▄▅▆
+Eyes of the World,1989-08-04,Cal Expo Amphitheatre,"Sacramento, CA",574,123,421,▄▆▇▇▇▇▇▇▆▇▇▆▇▇▇▇▇▇▇▆▇▇▇▇█▇▇▇▇▇▇▇█▇█▇▇▇▇▇▇█▇▆▇▇▇▇▇▆▇▆▅▅▄▄▄▄▄▄
+Eyes of the World,1989-08-17,"Greek Theatre, University of California","Berkeley, CA",626,124,501,▅▆▇▆▇▆▇▇▇▇▇▇▇▇▇▇▆▆▇▆▇▆▇▇▆▆▇▇▇▇▇▇▇▇▇▆▆▆▆▆▇▆▆▇▆▅▅▆▅▅▆▆▆▆▅▄▅▄▅▆
 Eyes of the World,1989-10-08,Hampton Coliseum,"Hampton, VA",558,118,451,▃▄▆▇▆▆▅▅▅▆▆▅▅▄▄▅▄▆▅▆▅▅▆▆▅▆▆▄▅▅▅▅▅▅▆▅▆▆▆▆▅▄▄▅▄▅▃▂▃▃▄▅▅▆▆▃▃▃▃▂
 Eyes of the World,1989-10-15,Brendan Byrne Arena,"East Rutherford, NJ",684,118,559,▅▅▅▆▆▆▆▆▇▆▆▆▆▅▅▆▅▇▇▆▇▆▆█▆▆▆▇▆▆▆▆▆▆▇▇▇▆▇█▅▅▄▅▄▄▅▅▃▅▄▃▃▃▄▄▄▄▅▅
 Eyes of the World,1989-10-19,The Spectrum,"Philadelphia, PA",590,143,428,▆▇▇▇▇▇▆█▇▆▄▆▆▇▆▅▅▆▇▆▇▇▆▆▅▅▅▆▇▅▅▅▅▅▄▆▆▆▆▅▇▆▄▄▄▄▄▄▄▃▄▄▃▃▄▄▄▃▃▂
-Eyes of the World,1989-12-28,Coliseum Arean,"Oakland, CA",678,112,260,▃▄▅▇▇▇▇▅▆▆▅▆▅▆▅▆▆▅▅▆▅▅▅▅▅▅▆▆▇███▇▇▇▇▆▇▆▇▆▆▆▅▅▆▆▇▇▇▅▆▅▄▄▂▂▃▃▇
+Eyes of the World,1989-12-28,Oakland-Alameda County Coliseum Arena,"Oakland, CA",678,112,260,▃▄▅▇▇▇▇▅▆▆▅▆▅▆▅▆▆▅▅▆▅▅▅▅▅▅▆▆▇███▇▇▇▇▆▇▆▇▆▆▆▅▅▆▆▇▇▇▅▆▅▄▄▂▂▃▃▇
 Eyes of the World,1990-02-25,Oakland-Alameda County Coliseum Arena,"Oakland, CA",569,125,465,▄▄▅▅▄▅▆▇▇▇▇▇▇▇▆▆▇▆▆▇▇▇▇▆▇▇▇▇▇▇▇▆▆▅▆▆▆▆▆▇▇▇▇▇▇▆▅▄▄▃▄▄▃▃▄▄▄▄▄▅
 Eyes of the World,1990-03-19,Hartford Civic Center,"Hartford, CT",883,128,596,▅▆▆▇▇▇▇▇▇▇▇▇█▇▇▇▇▇▇▇▇▇▇█▇▇█▇▇▇▇█▇▇▆▇▅▅▆▆▆▅▇▆▇▇▇▇▆▆▆▇▇▇▇▇▇▇▅▅
 Eyes of the World,1990-03-25,Knickerbocker Arena,"Albany, NY",785,101,347,▁▂▄▄▅▅▅▅▅▅▆▅▆▇▆▇▆▆▆▆▇▇▆▆▆▆▅▆▆▇█▇▇▇▇▆▇▆▇▇▇██▇█▇▇▇▇▇▇▆▇▇▆▇▆▇▅▄
-Eyes of the World,1990-03-29,Nassau Coliseum,"Uniondale, NY",985,102,394,▂▆▆▅▅▅▅▅▆▆▆▆▆▆▆▆▆▆▆▆▆▇▆▆▆▆▆▇▆▆▇█▇▆▇▇▇██▇▇▇▇▇▇▆▆▇▇▆▇▆▆▆▇▇▇▆▆▃
-Eyes of the World,1990-06-10,Cal Expo,"Sacramento, CA",889,102,726,▂▅▅▅▅▅▅▆▆▅▅▆▆▆▆▅▆▆▇▆▆▆▅▇▇▇▆▆▅▆▇▆▇▆▇▇▆▆▆▆▆▆▇▇▇▆▅▆▆▅▅▅▅▅▅▆▆▅▃▂
+Eyes of the World,1990-03-29,Nassau Veterans Memorial Coliseum,"Uniondale, NY",985,102,394,▂▆▆▅▅▅▅▅▆▆▆▆▆▆▆▆▆▆▆▆▆▇▆▆▆▆▆▇▆▆▇█▇▆▇▇▇██▇▇▇▇▇▇▆▆▇▇▆▇▆▆▆▇▇▇▆▆▃
+Eyes of the World,1990-06-10,Cal Expo Amphitheatre,"Sacramento, CA",889,102,726,▂▅▅▅▅▅▅▆▆▅▅▆▆▆▆▅▆▆▇▆▆▆▅▇▇▇▆▆▅▆▇▆▇▆▇▇▆▆▆▆▆▆▇▇▇▆▅▆▆▅▅▅▅▅▅▆▆▅▃▂
 Eyes of the World,1990-06-17,Shoreline Amphitheatre,"Mountain View, CA",962,108,786,▃▄▅▅▅▆▇▆▆▆▅▅▅▅▆▅▇▆▅▆▅▅▅▆▅▅▅▅▅▅▅▆▅▅▅▆▅▅▅▆▇▆▇▅▄▅▅▄▄▄▃▃▄▄▃▃▄▄▅▄
 Eyes of the World,1990-06-23,"Autzen Stadium, U. of Oregon","Eugene, OR",920,111,376,▂▄▄▄▄▅▄▅▅▅▆▅▅▅▅▅▆▆▆▆▅▆▇▆▆▆▆▆▇▆▆▆▇▇▇▆▇▇▆▇▆▇▆▆▇▆▇▇▆▇█▇▇▇▆▆▆▆▅▄
 Eyes of the World,1990-07-08,Three Rivers Stadium,"Pittsburgh, PA",824,114,673,▅▆▆▆▆▆▆▅▆▇▆▇▇▆▆▆▇▇▇▇▇▇▇▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇██▇▇▆▆▆▆▆▆▅▅▅▄▆▅▃
+Eyes of the World,1990-07-14,Foxboro Stadium,"Foxboro, MA",849,99,368,▃▄▄▅▄▅▅▅▅▅▅▅▅▅▆▅▅▆▆▆▅▆▆▆▆▆▅▅▆▆▅▆▅▆▇▆▇▇▇▇▇▇▇▇▇▆▇▇▆▆▆▆▆▆▆▆▆▆▅▄
 Eyes of the World,1990-07-22,World Music Theater,"Tinley Park, IL",784,97,640,▄▅▅▆▆▆▆▆▆▆▆▆▆▆▆▇▇▆▆▆▇▆▆▆▆▆▅▅▆▇▇▇█▆▆▆▆▅▆▆▆▆▆▅▄▄▄▃▄▃▂▂▄▄▃▄▄▄▃▂
-Eyes of the World,1990-09-08,Coliseum,"Richfield, OH",1055,104,809,▄▅▅▅▅▆▆▆▇▇▇▇▇▇█▇▇▆▇▇▇▇█▇▆▆▆▇▇▆▆▆▆▅▆▅▆▆▆▆▆▇█▇▇▅▅▆▇▇▅▅▅▅▅▆▅▄▅▄
+Eyes of the World,1990-09-08,Richfield Coliseum,"Richfield, OH",1055,104,809,▄▅▅▅▅▆▆▆▇▇▇▇▇▇█▇▇▆▇▇▇▇█▇▆▆▆▇▇▆▆▆▆▅▆▅▆▆▆▆▆▇█▇▇▅▅▆▇▇▅▅▅▅▅▆▅▄▅▄
 Eyes of the World,1990-09-18,Madison Square Garden,"New York, NY",1048,108,856,▁▄▄▄▅▅▅▆▆▆▆▆▇▆▆▇▇▇▇▇▇▇▇▇▆▇█▇▇▇▇▇▆▆▇▇▇█▇▆▆▆▇▇▇█▇▆▆▆▆▆▅▆▆▇▇▆▄▂
 Eyes of the World,1990-10-20,Internationales Congress Centrum,"Berlin, Germany",678,107,441,▂▁▂▃▃▃▄▃▄▅▄▄▄▅▅▅▅▅▆▆▆▆▄▄▆▇▇▇▅▆▅▆▅▅▆▆▆▅▅▅▅▆▇▅▆▅▆▆▆▆▅▅▅▅▃▃▃▄▅▆
 Eyes of the World,1990-10-28,The Zenith,"Paris, France",642,111,444,▄▅▅▅▆▆▆▆▆▆▅▇▇▅▅▆▆▆▇▅▅▅▅▆▅▆▆▇▅▅▇▆▇▇▆▆▇▇▇▆▅▄▄▆▆▇▅▆▇▄▄▃▄▄▄▄▂▂▂▂
-Eyes of the World,1990-12-04,Oakland-Alameda County Coliseum,"Oakland, CA",780,102,526,▂▂▃▂▄▄▅▅▄▅▆▅▅▅▅▅▅▆▆▆▆▆▅▆▆▆▅▆▆▇▅▆▆▆▅▆▇▇▆▅▆▅▆▅▆▆▇▇▆▅▅▆▆▅▄▄▅▇▆▄
+Eyes of the World,1990-12-04,Oakland-Alameda County Coliseum Arena,"Oakland, CA",780,102,526,▂▂▃▂▄▄▅▅▄▅▆▅▅▅▅▅▅▆▆▆▆▆▅▆▆▆▅▆▆▇▅▆▆▆▅▆▇▇▆▅▆▅▆▅▆▆▇▇▆▅▅▆▆▅▄▄▅▇▆▄
 Eyes of the World,1990-12-13,McNichols Sports Arena,"Denver, CO",736,115,601,▃▄▄▄▄▅▅▅▅▅▆▆▆▆▆▆▆▆▇▇▇▇▇▆▆▅▆▆▆▆▅▆▅▅▅▄▄▅▆▆▆▅▅▅▆▆▅▅▄▄▄▅▄▄▄▄▂▃▃▃
-Eyes of the World,1990-12-31,Oakland-Alameda County Coliseum,"Oakland, CA",954,,747,▄▅▅▅▅▅▅▅▅▆▆▆▆▆▇▇▆▇▇▇▆▇▆▇▇▆▆▆▆▇▆▇▇█▇▆▆▆▇▆▆▇▆▆▆▆▆▅▆▆▆▇▆▅▅▄▄▄▄▃
-Eyes of the World,1991-02-21,Oakland-Alameda County Coliseum,"Oakland, CA",859,,580,▆▆▆▆▆▅▆▇▇▇██▇▆▇▇▇▇▇▇▆▆▇▇▇█▇▇▇▇▆▇▇▇▇▇▇▇▇▆▆▆▇▆▇▇██▇▇▇▆▆▆▆▅▄▄▃▅
+Eyes of the World,1990-12-31,Oakland-Alameda County Coliseum Arena,"Oakland, CA",954,,747,▄▅▅▅▅▅▅▅▅▆▆▆▆▆▇▇▆▇▇▇▆▇▆▇▇▆▆▆▆▇▆▇▇█▇▆▆▆▇▆▆▇▆▆▆▆▆▅▆▆▆▇▆▅▅▄▄▄▄▃
+Eyes of the World,1991-02-21,Oakland-Alameda County Coliseum Arena,"Oakland, CA",859,,580,▆▆▆▆▆▅▆▇▇▇██▇▆▇▇▇▇▇▇▆▆▇▇▇█▇▇▇▇▆▇▇▇▇▇▇▇▇▆▆▆▇▆▇▇██▇▇▇▆▆▆▆▅▄▄▃▅
 Eyes of the World,1991-03-20,Capital Centre,"Landover, MD",1206,104,925,▃▄▅▅▅▅▅▅▆▇▇▇▇▇▆▆▆▆▇▇▇▇▇█▇▇▇▇▇▆▇▇▆▆▇▇▇▆▆▆▇▇▇▇▆▅▆▆▅▆▇▇▆▄▄▄▄▄▅▄
 Eyes of the World,1991-03-31,Greensboro Coliseum,"Greensboro, NC",1376,110,986,▃▆▆▆▆▆▆▇▇▇▇▇▇▆▇▇▆▆▇▇█▇▇▇▆▆▇▇▇▆▇▇▇▇▆▇▇▆▆▆▇▆▅▆▆▆▆▆▆▅▆▇▇▇▆▇▅▅▆▆
 Eyes of the World,1991-04-08,Orlando Arena,"Orlando, FL",1060,107,848,▂▂▁▂▃▅▅▅▅▅▆▆▆▆▆▆▆▆▆▇▆▇▇▇▇▇▇▇▇▆▆▆▇▆▆▇▇▇▇█▇▇▇▆▆▆▆▅▆▆▆▆▆▇▇▇▅▅▅▄
-Eyes of the World,1991-05-05,Cal Expo,"Sacramento, CA",884,,442,▁▁▄▆▅▆▆▆▇▇▇▆▇▇▇▇▇▇█▇▇▇▇▇▇███▇▇▇█▇██▇▇▇█▇▇▇▇█▇▇▇▇▇▇▇▇▇▇▇▇▆▆▅▄
+Eyes of the World,1991-05-05,Cal Expo Amphitheatre,"Sacramento, CA",884,,442,▁▁▄▆▅▆▆▆▇▇▇▆▇▇▇▇▇▇█▇▇▇▇▇▇███▇▇▇█▇██▇▇▇█▇▇▇▇█▇▇▇▇▇▇▇▇▇▇▇▇▆▆▅▄
 Eyes of the World,1991-06-11,Charlotte Coliseum,"Charlotte, NC",914,110,640,▄▆▅▆▆▅▆▇▇▇██▇▆▇▆▇▆▆▇▇▆▇▆▆▇▇▇▇▇█▆▆▆▆▆▆▆▇▇▇▆▅▆▇▇▇▇▇▇▆▅▆▆▆▆▆▆▅▃
 Eyes of the World,1991-06-17,Giants Stadium,"East Rutherford, NJ",858,110,586,▆▆▆▆▆▆▇▆▇▆▆▇▆▆▆▆▆▇▇▇▇▇▆▇▇▇▇▇▇█▇▇▇▇▇▇▆▆▆▇▆▆▆▆▆▇▇▆▆▆▇▇▆▅▆▆▆▇▇▅
 Eyes of the World,1991-06-28,Mile High Stadium,"Denver, CO",882,108,544,▁▁▂▃▄▃▅▅▅▆▅▆▅▅▅▆▆▆▇▆▇▆▆▆▆▆▆▆▇▇▆▅▅▆▅▆▅▅▅▆▆▆▆▆▆▆▆▆▆▅▄▄▄▄▅▅▃▃▃▃
-Eyes of the World,1991-08-13,Cal Expo,"Sacramento, CA",822,108,603,▃▄▅▅▅▅▆▆▅▅▅▅▅▅▅▆▆▆▆▆▆▆▅▇▆▆▆▆▆▆▆▆▆▆▆▆█▆▇▆▆▆▆▄▅▅▆▅▆▅▆▅▆▆▆▆▆▇▆▆
+Eyes of the World,1991-08-13,Cal Expo Amphitheatre,"Sacramento, CA",822,108,603,▃▄▅▅▅▅▆▆▅▅▅▅▅▅▅▆▆▆▆▆▆▆▅▇▆▆▆▆▆▆▆▆▆▆▆▆█▆▇▆▆▆▆▄▅▅▆▅▆▅▆▅▆▆▆▆▆▇▆▆
 Eyes of the World,1991-09-08,Madison Square Garden,"New York, NY",861,108,703,▂▄▅▅▆▇▆▆▆▆▇▆▆▆▆▆▆▆▆▇▆▇▆▆▆▆▇▆▆▆▇▇▇▆▇▇▇▇█▇▆▆▆▅▆▆▆▆▅▅▅▅▄▄▄▃▃▅▅▂
 Eyes of the World,1991-09-17,Madison Square Garden,"New York, NY",845,110,690,▂▃▄▅▆▆█▇▇▇▇▆▆▅▅▆▆▅▆▆▅▆▆▇▆▆▆▇▆▆▆▅▆▇▇▆▇▆▆▆▆▆▆▆▇▇▇▅▃▃▃▄▃▃▄▄▂▄▃▃
 Eyes of the World,1991-09-21,Boston Garden,"Boston, MA",855,110,591,▃▄▅▅▅▅▆▆▆▅▆▆▅▅▅▅▅▆▆▆▆▆▇▆▇▅▅▅▅▇▇▆█▇▇▆▅▆▆▇▄▄▅▅▅▅▆▅▅▅▆▆▅▄▆▅▄▄▃▃
 Eyes of the World,1991-09-26,Boston Garden,"Boston, MA",773,108,593,▄▅▅▅▅▆▅▆▆▆▆▇▇▆▆▆▇▇▆▇▇▆▇▆▆▆▇▆▆▇▇▅▆▆▆▆▆▆▆▆▆▆▆▇▆▆▅▆▆▆▄▄▄▄▃▃▃▄▄▄
-Eyes of the World,1991-10-30,Oakland-Alameda County Coliseum,"Oakland, CA",848,108,664,▄▄▅▄▆▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇██▇▇████▇▇▆▇█▇▆▆▆▆▇▆▆▆▆▅▆▇█▇▆▆▄▄▆▇▆▄
-Eyes of the World,1991-12-31,Oakland-Alameda County Coliseum Stadium,"Oakland, CA",713,105,582,▆▅▅▅▆▆▅▆▆▆▆▆▆▆▆▆▇▆▇▆▆▇▆▆▇▇▆▇▆▇▇▇▆▇▇▆▆▇▇▇▆▆▆▆▆▆▅▅▅▄▅▅▄▄▅▅▄▃▃▃
+Eyes of the World,1991-10-30,Oakland-Alameda County Coliseum Arena,"Oakland, CA",848,108,664,▄▄▅▄▆▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇██▇▇████▇▇▆▇█▇▆▆▆▆▇▆▆▆▆▅▆▇█▇▆▆▄▄▆▇▆▄
+Eyes of the World,1991-12-31,Oakland-Alameda County Coliseum Arena,"Oakland, CA",713,105,582,▆▅▅▅▆▆▅▆▆▆▆▆▆▆▆▆▇▆▇▆▆▇▆▆▇▇▆▇▆▇▇▇▆▇▇▆▆▇▇▇▆▆▆▆▆▆▅▅▅▄▅▅▄▄▅▅▄▃▃▃
 Eyes of the World,1992-03-05,Hampton Coliseum,"Hampton, VA",866,104,577,▁▄▄▅▅▆▆▆▆▇▆▆▅▅▆▆▆▅▅▆▆▇▆▆▆▆▇▆▅▅▆▇▇▇▇▇▇▇▅▆▅▅▇▆▆▆▇▆▇▇▅▃▂▃▃▃▄▂▂▁
 Eyes of the World,1992-03-18,The Spectrum,"Philadelphia, PA",829,102,325,▁▃▄▄▅▅▆▅▆▆▇▆▆▇▅▆▆▆▅▅▆▆▅▅▆▆▆▆▆▆▇▇▅▆▆▆▆▇▆▆▇▇▇█▇▇▇▇▇▆▅▅▅▅▆▆▅▅▅▅
 Eyes of the World,1992-05-24,Shoreline Amphitheatre,"Mountain View, CA",960,105,776,▁▁▂▂▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▅▅▅▆▆▇▇▅▇▆▆▇▆▅▆▇█▆▆▅▅▅▆▇▅▅▅▆▇▅▅▅▆▆▆▆▅
@@ -576,21 +581,21 @@ Eyes of the World,1992-05-30,"Sam Boyd Silver Bowl, U.N.L.V.","Las Vegas, NV",69
 Eyes of the World,1992-06-09,Richfield Coliseum,"Richfield, OH",833,112,680,▃▅▆▇▆▆▇▆▆▆▇▆▇▇▆▇▇█▇▇▇▇▇▆▆▇▇▇██▇▇▇▇▆▇▆▆▅▆▆▆▇▆▇▆▅▆▅▄▄▄▅▄▄▄▄▄▃▃
 Eyes of the World,1992-06-18,Charlotte Coliseum,"Charlotte, NC",753,104,333,▂▃▃▃▃▃▃▄▅▅▄▅▆▆▆▆▆▆▆▆▆▅▅▆▆▅▅▅▆▅▅▆▇▇█▆▆▆▆▆▆▆▇▇▇█▇█▆▆▅▆▆▇▆▅▄▄▂▁
 Eyes of the World,1992-12-03,McNichols Sports Arena,"Denver, CO",585,106,478,▃▄▄▅▄▅▅▅▅▅▄▅▅▅▅▆▅▇▆▇▇█▆▆▇▇▅▅▅▅▅▆▆▆▆▇▆▆▆▅▆▅▆▄▅▄▄▄▄▄▅▄▄▃▄▅▃▃▃▃
-Eyes of the World,1992-12-11,Oakland Coliseum Arena,"Oakland, CA",641,107,491,▄▅▄▄▄▅▅▅▆▆▅▆▆▅▆▇▇▇▆▆▆▆▆▆█▆▇▆▆▅▆▇▆▇▆▇▇▆▆▇▇▆▆▅▆▄▅▆▅▅▄▄▃▃▂▂▂▂▂▁
-Eyes of the World,1993-01-26,Oakland-Alameda County Coliseum,"Oakland, CA",749,109,612,▂▄▄▃▄▄▄▅▅▆▅▆▆▆▅▆▆▆▆▆▆▇▆▇▇▇▆▆▆▆▅▆▆▆▆▇▆▇▆▆▇▇▇▇▇█▆▆▅▆▆▇▅▆▅▄▄▄▂▂
+Eyes of the World,1992-12-11,Oakland-Alameda County Coliseum Arena,"Oakland, CA",641,107,491,▄▅▄▄▄▅▅▅▆▆▅▆▆▅▆▇▇▇▆▆▆▆▆▆█▆▇▆▆▅▆▇▆▇▆▇▇▆▆▇▇▆▆▅▆▄▅▆▅▅▄▄▃▃▂▂▂▂▂▁
+Eyes of the World,1993-01-26,Oakland-Alameda County Coliseum Arena,"Oakland, CA",749,109,612,▂▄▄▃▄▄▄▅▅▆▅▆▆▆▅▆▆▆▆▆▆▇▆▇▇▇▆▆▆▆▅▆▆▆▆▇▆▇▆▆▇▇▇▇▇█▆▆▅▆▆▇▅▆▅▄▄▄▂▂
 Eyes of the World,1993-03-10,Rosemont Horizon,"Rosemont, IL",650,105,520,▁▁▂▂▃▅▅▅▅▆▆▆▇▆▇▆▆▇▆▇▇▇▇▇█▆▆▇▇▆▇▇▇▇▇▇▆▆▇▇▇▆▇▇▇▆▆▅▆▆▇▇▆▅▅▄▄▃▄▂
 Eyes of the World,1993-03-20,The Omni,"Atlanta, GA",776,104,576,▃▅▅▅▅▆▆▆▇▇▇▆▆▆▆▆▆▇▆█▇▇█▇▇▇▇▇▇▇▇▆▇▇▇▇▇▇▇▇▇▇▇▅▆▇▆▆▇▇▇▇▇▆▄▄▄▄▄▄
 Eyes of the World,1993-03-27,Knickerbocker Arena,"Albany, NY",721,108,589,▂▂▃▃▃▄▄▅▅▆▅▅▆▆▆▆▇▇▇▆▇▆▆▆▇▆▆▇█▇▇▇█▇▇▇▇█▇▇▇▇▇▆▇▆▆▆▆▅▅▆▆▅▅▆▆▄▃▂
-Eyes of the World,1993-04-04,Nassau Coliseum,"Uniondale, NY",557,111,441,▁▂▃▃▃▄▃▄▅▄▅▅▆▆▆▅▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▇▇▇▆▆▆▇▆▆▆▆▆▆▅▆▆▇▆▅▄▄▅▅▄▄▃▂
-Eyes of the World,1993-05-25,Cal Expo,"Sacramento, CA",976,103,634,▁▂▃▃▃▄▄▅▆▅▆▆▆▅▆▆▆▆▇▇▇▆▇▇▇▆▆▆▆▆▆▇▇▇▇▆▅▅▅▄▆▆▇█▇▆▅▆▅▆▆▆▅▅▅▃▃▃▂▂
+Eyes of the World,1993-04-04,Nassau Veterans Memorial Coliseum,"Uniondale, NY",557,111,441,▁▂▃▃▃▄▃▄▅▄▅▅▆▆▆▅▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▇▇▇▆▆▆▇▆▆▆▆▆▆▅▆▆▇▆▅▄▄▅▅▄▄▃▂
+Eyes of the World,1993-05-25,Cal Expo Amphitheatre,"Sacramento, CA",976,103,634,▁▂▃▃▃▄▄▅▆▅▆▆▆▅▆▆▆▆▇▇▇▆▇▇▇▆▆▆▆▆▆▇▇▇▇▆▅▅▅▄▆▆▇█▇▆▅▆▅▆▆▆▅▅▅▃▃▃▂▂
 Eyes of the World,1993-06-11,Buckeye Lake Music Center,"Hebron, OH",715,,268,▂▃▅▆▅▆▆▅▆▆▇▇▆▆▆▇▆▆▆▆▆▆▆▆▇▇▇▇▇▆▇▆▇▇▆▇▇▆▆▇▆▇▇▇▇▇▇▆▇▇▆▆▆▆▆▆▆▆▅▂
 Eyes of the World,1993-09-08,Richfield Coliseum,"Richfield, OH",749,112,300,▄▅▅▅▅▅▅▅▅▅▆▇▆▇▆▇█▆▅▆▆▆▆▅▅▆▆▅▇▇▇▇█▇▆▆▆▅▆▆▆▆▇▇▇▆▆▆▆▆▆▇▄▄▄▄▄▅▅▅
 Eyes of the World,1993-09-16,Madison Square Garden,"New York, NY",612,112,500,▃▄▅▅▆▆▅▆▆▆▆▆▆▆▇▆▆▆▇▆▇▆▇▇▇▆▇█▇▆▇▆▆▆▆▆▆▆▇▇▇▆▆▇▆▆▅▆▅▃▄▅▇▅▅▅▅▅▆▅
 Eyes of the World,1993-09-29,Boston Garden,"Boston, MA",1066,118,773,▂▄▅▅▅▆▅▅▆▆▅▆▆▆▇▇▇▇▇▇▇▇▆▇▇▇▆▇▇▆▇▆▇▆▇▇▆▆▇▆▇▆▆▆▆▆▆▆▇▇▆▆▆▆▆▇▅▅▅▃
-Eyes of the World,1993-12-13,San Diego International Sports Arena,"San Diego, CA",1011,111,784,▂▃▄▅▅▅▆▆▅▆▆▇▆▇▇▅▆▆▇▆▆▆▇█▇▇▆▆▆▆▇▇▆▆▆▇▇▆▆▇██▇▇▆▅▆▆▅▆▅▅▅▄▃▄▄▄▄▃
-Eyes of the World,1994-02-26,Oakland-Alameda County Coliseum,"Oakland, CA",1011,,716,▁▁▁▂▃▄▄▅▅▅▆▆▆▇▆▆▆▄▅▄▄▄▅▅▅▃▄▃▅▄▄▅▃▄▄▃▃▄▃▄▄▃▃▃▃▄▃▄▄▃▃▃▃▄▃▃▃▂▂▂
-Eyes of the World,1994-03-06,Desert Sky Pavilion,"Phoenix, AZ",652,120,511,▂▃▄▄▅▅▅▆▆▆▆▅▅▅▅▅▅▆▆▆▅▅▅▅▆▇▇▆▆▅▅▆▅▆▆▆▅▅▅▆▇▇▅▅▅▅▅▄▅▅▅▅▄▄▅▅▅▄▄▅
-Eyes of the World,1994-03-24,Nassau Coliseum,"Uniondale, NY",1015,,550,▂▃▅▅▆▆▆▇▇▆▆▇▇▇▇▇▇▇▇▇█▇▇▇▆▆▆▅▅▅▅▄▅▅▆▆▅▆▆▆▆▆▄▆▅▆▆▅▅▅▄▅▅▅▅▆▅▃▂▂
+Eyes of the World,1993-12-13,San Diego Sports Arena,"San Diego, CA",1011,111,784,▂▃▄▅▅▅▆▆▅▆▆▇▆▇▇▅▆▆▇▆▆▆▇█▇▇▆▆▆▆▇▇▆▆▆▇▇▆▆▇██▇▇▆▅▆▆▅▆▅▅▅▄▃▄▄▄▄▃
+Eyes of the World,1994-02-26,Oakland-Alameda County Coliseum Arena,"Oakland, CA",1011,,716,▁▁▁▂▃▄▄▅▅▅▆▆▆▇▆▆▆▄▅▄▄▄▅▅▅▃▄▃▅▄▄▅▃▄▄▃▃▄▃▄▄▃▃▃▃▄▃▄▄▃▃▃▃▄▃▃▃▂▂▂
+Eyes of the World,1994-03-06,Blockbuster Desert Sky Pavilion,"Phoenix, AZ",652,120,511,▂▃▄▄▅▅▅▆▆▆▆▅▅▅▅▅▅▆▆▆▅▅▅▅▆▇▇▆▆▅▅▆▅▆▆▆▅▅▅▆▇▇▅▅▅▅▅▄▅▅▅▅▄▄▅▅▅▄▄▅
+Eyes of the World,1994-03-24,Nassau Veterans Memorial Coliseum,"Uniondale, NY",1015,,550,▂▃▅▅▆▆▆▇▇▆▆▇▇▇▇▇▇▇▇▇█▇▇▇▆▆▆▅▅▅▅▄▅▅▆▆▅▆▆▆▆▆▄▆▅▆▆▅▅▅▄▅▅▅▅▆▅▃▂▂
 Eyes of the World,1994-03-31,The Omni,"Atlanta, GA",1143,112,933,▁▁▄▅▅▆▅▅▅▅▅▆▆▆▇▆▆▆▅▇▇██▇██▆▇▅▆▆▆▆▆▆▅▆▅▅▇▆▆▆▆▅▆▇▅▆▄▅▅▅▆▇▆▇▆▆▃
 Eyes of the World,1994-04-07,Miami Arena,"Miami, FL",1323,,1014,▁▁▂▃▄▅▅▆▆▆▆▅▆▆▆▇▆▆▇▇▇▇▇▇██▇▇▆▆▇▆▇▇▇▆▇▇▇▅▅▆▆▆▆▅▆▅▆▇▇▇▇▆▇▅▅▅▃▃
 Eyes of the World,1994-06-17,"Autzen Stadium, U. of Oregon","Eugene, OR",914,,716,▂▄▅▆▆▆▅▆▆▅▆▆▇▆▆▆▇▇█▇▇▆▆▆▆▅▅▅▆▇▇▇▆▆▇▇▇▆▇▇▆▆▆▆▆▅▄▅▅▄▄▄▄▅▅▃▂▃▃▂
@@ -603,10 +608,10 @@ Eyes of the World,1994-09-29,Boston Garden,"Boston, MA",972,97,559,▂▄▅▅�
 Eyes of the World,1994-10-11,USAir Arena,"Landover, MD",1297,126,930,▁▃▅▆▆▇▆▇▇▆▆▇▆▇▇▆▇▇▆▇▇▇█▇▇▇▇▇▇▇▇▇▇▅▅▆▅▅▅▅▅▆▅▄▅▆▅▅▅▅▅▅▅▄▅▅▄▅▄▂
 Eyes of the World,1994-10-17,Madison Square Garden,"New York, NY",1511,129,1221,▅▇▇▇▆▆▇▆▆▆▆▇▆▆▇█▇▇▇▇▇▇▇▇▇▇▇▇▇▇█▇▇▇▇▇▇▇█▇█▇█▇▆▇▇▆▆▆▇█▇██▆▆▆▅▃
 Eyes of the World,1994-12-01,McNichols Sports Arena,"Denver, CO",873,,662,▃▃▄▅▅▅▆▅▅▅▅▅▆▅▅▆▆▆▆▆▆▅▅▆▅▅▆▅▆▆▆▅▆▆▆▇▇▇▆▆▆▅▅▆▅▅▅▆▅▄▅▄▅▄▄▅▅▇▆▆
-Eyes of the World,1994-12-11,Oakland-Alameda County Coliseum,"Oakland, CA",861,,689,▂▃▄▄▅▅▅▅▆▆▆▅▅▆▆▆▇▆▇▆▆▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇▆▆▆▆▆▆▇▇▆▆▅▆▆▆▆▄▆▇▇▄▆▇
-Eyes of the World,1994-12-16,Sports Arena,"Los Angeles, CA",1216,112,567,▁▃▄▄▅▄▅▅▅▆▅▅▆▇▇▇▇▆▆▇▇▇▆▆▆▆▅▄▄▄▅▅▅▅▅▅▆▆▆▆▆▇▇▆▇▆▇▇█▆▅▅▆▅▄▄▃▂▂▁
+Eyes of the World,1994-12-11,Oakland-Alameda County Coliseum Arena,"Oakland, CA",861,,689,▂▃▄▄▅▅▅▅▆▆▆▅▅▆▆▆▇▆▇▆▆▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇▆▆▆▆▆▆▇▇▆▆▅▆▆▆▆▄▆▇▇▄▆▇
+Eyes of the World,1994-12-16,Los Angeles Sports Arena,"Los Angeles, CA",1216,112,567,▁▃▄▄▅▄▅▅▅▆▅▅▆▇▇▇▇▆▆▇▇▇▆▆▆▆▅▄▄▄▅▅▅▅▅▅▆▆▆▆▆▇▇▆▇▆▇▇█▆▅▅▆▅▄▄▃▂▂▁
 Eyes of the World,1995-02-20,Delta Center,"Salt Lake City, UT",651,,271,▃▄▆▇▆▆▇▆▆▆▆▆▇▆▆▆▆▆▆▆▆▇▆▆▆▆▆▆▆▆▆▇▇▆▇▇▇▆▆▆▇▆▇▆▇█▇▇▇▆▆▇▆▇▇▇▇▆▆▅
-Eyes of the World,1995-02-26,Oakland-Alameda County Coliseum,"Oakland, CA",960,109,648,▂▂▄▅▆▆▆▆▅▆▆▆▆▆▆▆▇▇▆▇▇▆▆▇█▇▇▇▆▇▆▆▅▅▆▅▅▅▆▅▅▅▆▆▆▆▅▆▆▆▇▆▅▄▅▅▃▂▃▃
+Eyes of the World,1995-02-26,Oakland-Alameda County Coliseum Arena,"Oakland, CA",960,109,648,▂▂▄▅▆▆▆▆▅▆▆▆▆▆▆▆▇▇▆▇▇▆▆▇█▇▇▇▆▇▆▆▅▅▆▅▅▅▆▅▅▅▆▆▆▆▅▆▆▆▇▆▅▄▅▅▃▂▃▃
 Eyes of the World,1995-03-24,Charlotte Coliseum,"Charlotte, NC",762,117,610,▃▅▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇█▇▇██▇▇▇▆▆▆▆▇▇▇▆▆▇▇▆▅▇▇▇▆▅▅▆▅▅▆▇▇▆▆▆▆▇
 Eyes of the World,1995-04-01,Pyramid Arena,"Memphis, TN",659,117,538,▂▃▅▆▆▆▆▇▇▆▆▆▆▇▆▆▆▇▆▇▆▅▅▆▆▆▇▆▇▇█▇▇▇▇▆▆▇▆▆▅▆▆▇▆▆▆▆▄▄▄▅▅▅▅▆▆▆▆▅
 Eyes of the World,1995-04-07,Tampa Stadium,"Tampa, FL",980,111,800,▁▂▃▃▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▇▇▆▆▆▇▆▆▆▇▆▇▅▅▆▇▅▆▅▆▇▆▅▆▆▅▅▆▆▅▅▅▆▆▄▅▄▄▃▂▂

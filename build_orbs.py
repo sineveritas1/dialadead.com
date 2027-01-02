@@ -132,7 +132,7 @@ def standouts():
         if n.get('back', 0) >= 50 and not o.get('from'): add(d, 2, -n['back'], f'{n["song"]} came back after {n["back"]:,} shows')
     for s, v in json.load(open('longest.json', encoding='utf-8')).items():
         if ok(s) and len(on.get(s, [])) >= 30:
-            for i, (d, t) in enumerate(v[:10]): add(d, 4, (i, -len(on[s])), f'{NTH[i]} {s} on tape, {clock(t)}')
+            for i, (d, t, *jam) in enumerate(v[:10]): add(d, 4, (i, -len(on[s])), f'{NTH[i]} {s} on tape, {clock(t)}' + (' (probably with the jam after it)' if jam else ''))
     for s, v in on.items():
         if ok(s) and len(v) >= 10: add(v[0], 1, -len(v), f'First {s} on tape'); add(v[-1], 1, -len(v), f'Last {s} on tape')
     for y in sorted({d[:4] for d in O}):

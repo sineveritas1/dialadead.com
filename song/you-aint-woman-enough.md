@@ -20,7 +20,7 @@ The Grateful Dead played You Ain't Woman Enough on 14 nights that survive on tap
 
 - 4:42[October 21, 1973](https://dialadead.com/show/1973-10-21) — Omaha Civic Auditorium, Omaha, NE
 - 3:54[May 26, 1973](https://dialadead.com/show/1973-05-26) — Kezar Stadium, San Francisco, CA
-- 3:48[June 24, 1973](https://dialadead.com/show/1973-06-24) — Memorial Coliseum, Portland, OR
+- 3:48[June 24, 1973](https://dialadead.com/show/1973-06-24) — Portland Memorial Coliseum, Portland, OR
 - 3:46[March 21, 1973](https://dialadead.com/show/1973-03-21) — Utica Memorial Auditorium, Utica, NY
 - 3:34[September 17, 1973](https://dialadead.com/show/1973-09-17) — Onondaga County War Memorial, Syracuse, NY
 
@@ -30,14 +30,14 @@ The Grateful Dead played You Ain't Woman Enough on 14 nights that survive on tap
 
 - [February 15, 1973](https://dialadead.com/show/1973-02-15) — Dane County Coliseum, Madison, WI
 - [February 17, 1973](https://dialadead.com/show/1973-02-17) — St. Paul Auditorium, St. Paul, MN
-- [February 21, 1973](https://dialadead.com/show/1973-02-21) — Assembly Hall, University Of Illinois, Champaign, IL
-- [March 15, 1973](https://dialadead.com/show/1973-03-15) — Nassau Coliseum, Uniondale, NY
+- [February 21, 1973](https://dialadead.com/show/1973-02-21) — Assembly Hall, University of Illinois, Champaign, IL
+- [March 15, 1973](https://dialadead.com/show/1973-03-15) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [March 21, 1973](https://dialadead.com/show/1973-03-21) — Utica Memorial Auditorium, Utica, NY
 - [March 22, 1973](https://dialadead.com/show/1973-03-22) — Utica Memorial Auditorium, Utica, NY
 - [March 28, 1973](https://dialadead.com/show/1973-03-28) — Springfield Civic Center Arena, Springfield, MA
 - [April 2, 1973](https://dialadead.com/show/1973-04-02) — Boston Garden, Boston, MA
 - [May 26, 1973](https://dialadead.com/show/1973-05-26) — Kezar Stadium, San Francisco, CA
-- [June 24, 1973](https://dialadead.com/show/1973-06-24) — Memorial Coliseum, Portland, OR
+- [June 24, 1973](https://dialadead.com/show/1973-06-24) — Portland Memorial Coliseum, Portland, OR
 - [June 26, 1973](https://dialadead.com/show/1973-06-26) — Seattle Center Arena, Seattle, WA
 - [August 1, 1973](https://dialadead.com/show/1973-08-01) — Roosevelt Stadium, Jersey City, NJ
 - [September 17, 1973](https://dialadead.com/show/1973-09-17) — Onondaga County War Memorial, Syracuse, NY

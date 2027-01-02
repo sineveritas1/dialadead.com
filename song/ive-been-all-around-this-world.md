@@ -19,9 +19,9 @@ The Grateful Dead played I've Been All Around This World on 23 nights that survi
 ## LONGEST VERSIONS ON TAPE
 
 - 6:26[December 31, 1980](https://dialadead.com/show/1980-12-31) — Oakland Auditorium Arena, Oakland, CA
-- 5:52[September 25, 1980](https://dialadead.com/show/1980-09-25) — Warfield Theater, San Francisco, CA
+- 5:52[September 25, 1980](https://dialadead.com/show/1980-09-25) — Warfield Theatre, San Francisco, CA
 - 5:45[October 27, 1980](https://dialadead.com/show/1980-10-27) — Radio City Music Hall, New York, NY
-- 5:28[September 29, 1980](https://dialadead.com/show/1980-09-29) — Warfield Theater, San Francisco, CA
+- 5:28[September 29, 1980](https://dialadead.com/show/1980-09-29) — Warfield Theatre, San Francisco, CA
 - 5:21[October 18, 1980](https://dialadead.com/show/1980-10-18) — Saenger Performing Arts Center, New Orleans, LA
 
 ## WHAT CAME NEXT
@@ -50,13 +50,13 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1980 · 14 nights
 
-- [September 25, 1980](https://dialadead.com/show/1980-09-25) — Warfield Theater, San Francisco, CA
-- [September 26, 1980](https://dialadead.com/show/1980-09-26) — Warfield Theater, San Francisco, CA
-- [September 29, 1980](https://dialadead.com/show/1980-09-29) — Warfield Theater, San Francisco, CA
+- [September 25, 1980](https://dialadead.com/show/1980-09-25) — Warfield Theatre, San Francisco, CA
+- [September 26, 1980](https://dialadead.com/show/1980-09-26) — Warfield Theatre, San Francisco, CA
+- [September 29, 1980](https://dialadead.com/show/1980-09-29) — Warfield Theatre, San Francisco, CA
 - [October 3, 1980](https://dialadead.com/show/1980-10-03) — Warfield Theatre, San Francisco, CA
-- [October 6, 1980](https://dialadead.com/show/1980-10-06) — Warfield Theater, San Francisco, CA
-- [October 9, 1980](https://dialadead.com/show/1980-10-09) — Warfield Theater, San Francisco, CA
-- [October 14, 1980](https://dialadead.com/show/1980-10-14) — Warfield Theater, San Francisco, CA
+- [October 6, 1980](https://dialadead.com/show/1980-10-06) — Warfield Theatre, San Francisco, CA
+- [October 9, 1980](https://dialadead.com/show/1980-10-09) — Warfield Theatre, San Francisco, CA
+- [October 14, 1980](https://dialadead.com/show/1980-10-14) — Warfield Theatre, San Francisco, CA
 - [October 18, 1980](https://dialadead.com/show/1980-10-18) — Saenger Performing Arts Center, New Orleans, LA
 - [October 22, 1980](https://dialadead.com/show/1980-10-22) — Radio City Music Hall, New York, NY
 - [October 25, 1980](https://dialadead.com/show/1980-10-25) — Radio City Music Hall, New York, NY
@@ -67,9 +67,9 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1981 · 3 nights
 
-- [February 17, 1981](https://dialadead.com/show/1981-02-17) — Club Front, San Rafael, CA
-- [March 4, 1981](https://dialadead.com/show/1981-03-04) — Club Front, San Rafael, CA
-- [October 11, 1981](https://dialadead.com/show/1981-10-11) — Melk Weg, Amsterdam, Netherlands
+- [February 17, 1981](https://dialadead.com/show/1981-02-17) — Club Front Studio, San Rafael, CA
+- [March 4, 1981](https://dialadead.com/show/1981-03-04) — Club Front Studio, San Rafael, CA
+- [October 11, 1981](https://dialadead.com/show/1981-10-11) — Club Melk Weg, Amsterdam, Netherlands
 
 ## ASK YOUR AI
 

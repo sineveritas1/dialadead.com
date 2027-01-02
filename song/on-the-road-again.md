@@ -18,8 +18,8 @@ The Grateful Dead played On the Road Again on 41 nights that survive on tape, fr
 
 ## LONGEST VERSIONS ON TAPE
 
-- 4:58[February 17, 1982](https://dialadead.com/show/1982-02-17) — Warfield Theater, San Francisco, CA
-- 4:56[September 29, 1980](https://dialadead.com/show/1980-09-29) — Warfield Theater, San Francisco, CA
+- 4:58[February 17, 1982](https://dialadead.com/show/1982-02-17) — Warfield Theatre, San Francisco, CA
+- 4:56[September 29, 1980](https://dialadead.com/show/1980-09-29) — Warfield Theatre, San Francisco, CA
 - 4:28[April 19, 1982](https://dialadead.com/show/1982-04-19) — Baltimore Civic Center, Baltimore, MD
 - 4:27[October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
 - 4:24[October 29, 1980](https://dialadead.com/show/1980-10-29) — Radio City Music Hall, New York, NY
@@ -44,17 +44,17 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1980 · 21 nights
 
-- [September 26, 1980](https://dialadead.com/show/1980-09-26) — Warfield Theater, San Francisco, CA
+- [September 26, 1980](https://dialadead.com/show/1980-09-26) — Warfield Theatre, San Francisco, CA
 - [September 27, 1980](https://dialadead.com/show/1980-09-27) — Warfield Theatre, San Francisco, CA
-- [September 29, 1980](https://dialadead.com/show/1980-09-29) — Warfield Theater, San Francisco, CA
-- [September 30, 1980](https://dialadead.com/show/1980-09-30) — Warfield Theater, San Francisco, CA
-- [October 2, 1980](https://dialadead.com/show/1980-10-02) — Warfield Theater, San Francisco, CA
+- [September 29, 1980](https://dialadead.com/show/1980-09-29) — Warfield Theatre, San Francisco, CA
+- [September 30, 1980](https://dialadead.com/show/1980-09-30) — Warfield Theatre, San Francisco, CA
+- [October 2, 1980](https://dialadead.com/show/1980-10-02) — Warfield Theatre, San Francisco, CA
 - [October 3, 1980](https://dialadead.com/show/1980-10-03) — Warfield Theatre, San Francisco, CA
-- [October 4, 1980](https://dialadead.com/show/1980-10-04) — Warfield Theater, San Francisco, CA
-- [October 6, 1980](https://dialadead.com/show/1980-10-06) — Warfield Theater, San Francisco, CA
-- [October 9, 1980](https://dialadead.com/show/1980-10-09) — Warfield Theater, San Francisco, CA
-- [October 10, 1980](https://dialadead.com/show/1980-10-10) — Warfield Theater, San Francisco, CA
-- [October 13, 1980](https://dialadead.com/show/1980-10-13) — Warfield Theater, San Francisco, CA
+- [October 4, 1980](https://dialadead.com/show/1980-10-04) — Warfield Theatre, San Francisco, CA
+- [October 6, 1980](https://dialadead.com/show/1980-10-06) — Warfield Theatre, San Francisco, CA
+- [October 9, 1980](https://dialadead.com/show/1980-10-09) — Warfield Theatre, San Francisco, CA
+- [October 10, 1980](https://dialadead.com/show/1980-10-10) — Warfield Theatre, San Francisco, CA
+- [October 13, 1980](https://dialadead.com/show/1980-10-13) — Warfield Theatre, San Francisco, CA
 - [October 18, 1980](https://dialadead.com/show/1980-10-18) — Saenger Performing Arts Center, New Orleans, LA
 - [October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
 - [October 22, 1980](https://dialadead.com/show/1980-10-22) — Radio City Music Hall, New York, NY
@@ -68,25 +68,25 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1981 · 10 nights
 
-- [February 17, 1981](https://dialadead.com/show/1981-02-17) — Club Front, San Rafael, CA
-- [March 4, 1981](https://dialadead.com/show/1981-03-04) — Club Front, San Rafael, CA
+- [February 17, 1981](https://dialadead.com/show/1981-02-17) — Club Front Studio, San Rafael, CA
+- [March 4, 1981](https://dialadead.com/show/1981-03-04) — Club Front Studio, San Rafael, CA
 - [April 25, 1981](https://dialadead.com/show/1981-04-25) — The Stone, San Francisco, CA
 - [May 7, 1981](https://dialadead.com/show/1981-05-07) — The Tomorrow Show with Tom Snyder, NBC Studios, New York, NY
-- [May 22, 1981](https://dialadead.com/show/1981-05-22) — Warfield Theater, San Francisco, CA
+- [May 22, 1981](https://dialadead.com/show/1981-05-22) — Warfield Theatre, San Francisco, CA
 - [August 14, 1981](https://dialadead.com/show/1981-08-14) — Seattle Center Coliseum, Seattle, WA
-- [September 26, 1981](https://dialadead.com/show/1981-09-26) — Community War Memorial Auditorium, Buffalo, NY
-- [October 11, 1981](https://dialadead.com/show/1981-10-11) — Melk Weg, Amsterdam, Netherlands
+- [September 26, 1981](https://dialadead.com/show/1981-09-26) — Buffalo Memorial Auditorium, Buffalo, NY
+- [October 11, 1981](https://dialadead.com/show/1981-10-11) — Club Melk Weg, Amsterdam, Netherlands
 - [October 16, 1981](https://dialadead.com/show/1981-10-16) — Club Melk Weg, Amsterdam, Netherlands
 - [December 30, 1981](https://dialadead.com/show/1981-12-30) — Oakland Auditorium Arena, Oakland, CA
 
 ### 1982 · 7 nights
 
-- [February 17, 1982](https://dialadead.com/show/1982-02-17) — Warfield Theater, San Francisco, CA
+- [February 17, 1982](https://dialadead.com/show/1982-02-17) — Warfield Theatre, San Francisco, CA
 - [April 19, 1982](https://dialadead.com/show/1982-04-19) — Baltimore Civic Center, Baltimore, MD
 - [July 27, 1982](https://dialadead.com/show/1982-07-27) — Red Rocks Amphitheatre, Morrison, CO
 - [August 7, 1982](https://dialadead.com/show/1982-08-07) — Alpine Valley Music Theatre, East Troy, WI
 - [August 10, 1982](https://dialadead.com/show/1982-08-10) — University of Iowa, Iowa City, IA
-- [October 9, 1982](https://dialadead.com/show/1982-10-09) — Frost Amphitheatre, Palo Alto, CA
+- [October 9, 1982](https://dialadead.com/show/1982-10-09) — Frost Amphitheatre, Stanford University, Palo Alto, CA
 - [December 28, 1982](https://dialadead.com/show/1982-12-28) — Oakland Auditorium Arena, Oakland, CA
 
 ### 1983 · 1 night

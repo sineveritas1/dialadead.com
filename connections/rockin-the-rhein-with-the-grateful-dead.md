@@ -13,7 +13,7 @@ The [April 24, 1972](https://dialadead.com/show/1972-04-24) show was later relea
 - [March 22, 1972](https://dialadead.com/show/1972-03-22) — Academy of Music, New York, NY
 - [March 23, 1972](https://dialadead.com/show/1972-03-23) — Academy of Music, New York, NY
 - [April 24, 1972](https://dialadead.com/show/1972-04-24) — Rheinhalle, Düsseldorf, Germany
-- [May 24, 1972](https://dialadead.com/show/1972-05-24) — Strand Lyceum, London, England
+- [May 24, 1972](https://dialadead.com/show/1972-05-24) — The Strand Lyceum, London, England
 
 ## THE FULL STORY
 

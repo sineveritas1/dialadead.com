@@ -20,7 +20,7 @@ The Grateful Dead played Mind Left Body Jam on 14 nights that survive on tape, f
 
 - 9:25[October 19, 1973](https://dialadead.com/show/1973-10-19) — Oklahoma City Fairgrounds Arena, Oklahoma City, OK
 - 8:01[March 24, 1990](https://dialadead.com/show/1990-03-24) — Knickerbocker Arena, Albany, NY
-- 7:16[December 2, 1973](https://dialadead.com/show/1973-12-02) — Music Hall, Boston, MA
+- 7:16[December 2, 1973](https://dialadead.com/show/1973-12-02) — Boston Music Hall, Boston, MA
 - 6:12[March 10, 1993](https://dialadead.com/show/1993-03-10) — Rosemont Horizon, Rosemont, IL
 - 3:27[December 30, 1983](https://dialadead.com/show/1983-12-30) — San Francisco Civic Auditorium, San Francisco, CA
 
@@ -43,7 +43,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 25, 1973](https://dialadead.com/show/1973-10-25) — Dane County Coliseum, Madison, WI
 - [October 30, 1973](https://dialadead.com/show/1973-10-30) — Kiel Auditorium, St. Louis, MO
 - [November 20, 1973](https://dialadead.com/show/1973-11-20) — Denver Coliseum, Denver, CO
-- [December 2, 1973](https://dialadead.com/show/1973-12-02) — Music Hall, Boston, MA
+- [December 2, 1973](https://dialadead.com/show/1973-12-02) — Boston Music Hall, Boston, MA
 
 ### 1974 · 5 nights
 
@@ -59,7 +59,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1984 · 1 night
 
-- [October 31, 1984](https://dialadead.com/show/1984-10-31) — Berkeley Community Theater, Berkeley, CA
+- [October 31, 1984](https://dialadead.com/show/1984-10-31) — Berkeley Community Theatre, Berkeley, CA
 
 ### 1990 · 1 night
 

@@ -2,11 +2,11 @@
 
 # Reuben and Cherise
 
-The Grateful Dead played Reuben and Cherise on 3 nights that survive on tape, from March 27, 1991 to June 9, 1991.
+The Grateful Dead played Reuben and Cherise on 4 nights that survive on tape, from March 17, 1991 to June 9, 1991.
 
-**3** nights on tape
+**4** nights on tape
 
-**[Mar 27, 1991](https://dialadead.com/show/1991-03-27)** first on tape
+**[Mar 17, 1991](https://dialadead.com/show/1991-03-17)** first on tape
 
 **[Jun 9, 1991](https://dialadead.com/show/1991-06-09)** last on tape
 
@@ -14,19 +14,21 @@ The Grateful Dead played Reuben and Cherise on 3 nights that survive on tape, fr
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1991: 3
+1991: 4
 
 ## LONGEST VERSIONS ON TAPE
 
+- 10:32[March 17, 1991](https://dialadead.com/show/1991-03-17) — Capital Centre, Landover, MD
 - 8:20[June 9, 1991](https://dialadead.com/show/1991-06-09) — Buckeye Lake Music Center, Hebron, OH
 - 8:16[April 7, 1991](https://dialadead.com/show/1991-04-07) — Orlando Arena, Orlando, FL
-- 7:34[March 27, 1991](https://dialadead.com/show/1991-03-27) — Nassau Coliseum, Uniondale, NY
+- 7:34[March 27, 1991](https://dialadead.com/show/1991-03-27) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 
-## EVERY NIGHT (3)
+## EVERY NIGHT (4)
 
-### 1991 · 3 nights
+### 1991 · 4 nights
 
-- [March 27, 1991](https://dialadead.com/show/1991-03-27) — Nassau Coliseum, Uniondale, NY
+- [March 17, 1991](https://dialadead.com/show/1991-03-17) — Capital Centre, Landover, MD
+- [March 27, 1991](https://dialadead.com/show/1991-03-27) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [April 7, 1991](https://dialadead.com/show/1991-04-07) — Orlando Arena, Orlando, FL
 - [June 9, 1991](https://dialadead.com/show/1991-06-09) — Buckeye Lake Music Center, Hebron, OH
 

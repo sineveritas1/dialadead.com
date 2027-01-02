@@ -2,9 +2,9 @@
 
 # Spanish Jam
 
-The Grateful Dead played Spanish Jam on 45 nights that survive on tape, from January 17, 1968 to June 18, 1995. The most on tape from one year is 7, in 1968. The longest gap between tapes is 4.8 years, from July 16, 1976 to May 6, 1981.
+The Grateful Dead played Spanish Jam on 47 nights that survive on tape, from January 17, 1968 to June 18, 1995. The most on tape from one year is 8, in 1981. The longest gap between tapes is 4.8 years, from July 16, 1976 to May 6, 1981.
 
-**45** nights on tape
+**47** nights on tape
 
 **[Jan 17, 1968](https://dialadead.com/show/1968-01-17)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Spanish Jam on 45 nights that survive on tape, from Jan
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1968: 7, 1970: 1, 1974: 6, 1976: 1, 1981: 7, 1982: 4, 1983: 5, 1984: 4, 1985: 1, 1986: 1, 1987: 1, 1992: 2, 1993: 1, 1994: 2, 1995: 2
+1968: 7, 1970: 1, 1974: 7, 1976: 1, 1981: 8, 1982: 4, 1983: 5, 1984: 4, 1985: 1, 1986: 1, 1987: 1, 1992: 2, 1993: 1, 1994: 2, 1995: 2
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -36,7 +36,7 @@ The songs that most often followed Spanish Jam in the same set, out of 52 times 
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (45)
+## EVERY NIGHT (47)
 
 ### 1968 · 7 nights
 
@@ -52,9 +52,10 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [February 11, 1970](https://dialadead.com/show/1970-02-11) — Fillmore East, New York, NY
 
-### 1974 · 6 nights
+### 1974 · 7 nights
 
 - [June 23, 1974](https://dialadead.com/show/1974-06-23) — Jai-Alai Fronton, Miami, FL
+- [June 26, 1974](https://dialadead.com/show/1974-06-26) — Providence Civic Center, Providence, RI
 - [July 19, 1974](https://dialadead.com/show/1974-07-19) — Selland Arena, Fresno, CA
 - [July 29, 1974](https://dialadead.com/show/1974-07-29) — Capital Centre, Landover, MD
 - [July 31, 1974](https://dialadead.com/show/1974-07-31) — Dillon Stadium, Hartford, CT
@@ -65,14 +66,15 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [July 16, 1976](https://dialadead.com/show/1976-07-16) — Orpheum Theatre, San Francisco, CA
 
-### 1981 · 7 nights
+### 1981 · 8 nights
 
-- [May 6, 1981](https://dialadead.com/show/1981-05-06) — Nassau Coliseum, Uniondale, NY
+- [May 6, 1981](https://dialadead.com/show/1981-05-06) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [May 16, 1981](https://dialadead.com/show/1981-05-16) — Barton Hall, Cornell University, Ithaca, NY
 - [August 28, 1981](https://dialadead.com/show/1981-08-28) — Long Beach Arena, Long Beach, CA
 - [October 2, 1981](https://dialadead.com/show/1981-10-02) — Rainbow Theater, London, England
 - [October 4, 1981](https://dialadead.com/show/1981-10-04) — Rainbow Theater, London, England
 - [October 13, 1981](https://dialadead.com/show/1981-10-13) — Walter Koebel Halle, Rüsselsheim, Germany
+- [October 19, 1981](https://dialadead.com/show/1981-10-19) — Sports Palace, Barcelona, Spain
 - [December 3, 1981](https://dialadead.com/show/1981-12-03) — Dane County Coliseum, Madison, WI
 
 ### 1982 · 4 nights
@@ -92,9 +94,9 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1984 · 4 nights
 
-- [March 29, 1984](https://dialadead.com/show/1984-03-29) — Marin County Veterans Auditorium, San Rafael, CA
-- [April 7, 1984](https://dialadead.com/show/1984-04-07) — Irvine Meadows, Irvine, CA
-- [April 23, 1984](https://dialadead.com/show/1984-04-23) — Veterans' Memorial Coliseum, New Haven, CT
+- [March 29, 1984](https://dialadead.com/show/1984-03-29) — Marin Veterans Memorial Auditorium, San Rafael, CA
+- [April 7, 1984](https://dialadead.com/show/1984-04-07) — Irvine Meadows Amphitheatre, Irvine, CA
+- [April 23, 1984](https://dialadead.com/show/1984-04-23) — Veterans Memorial Coliseum, New Haven, CT
 - [December 31, 1984](https://dialadead.com/show/1984-12-31) — San Francisco Civic Auditorium, San Francisco, CA
 
 ### 1985 · 1 night
@@ -112,7 +114,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1992 · 2 nights
 
 - [May 30, 1992](https://dialadead.com/show/1992-05-30) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
-- [June 22, 1992](https://dialadead.com/show/1992-06-22) — Star Lake Ampitheater, Burgettstown, PA
+- [June 22, 1992](https://dialadead.com/show/1992-06-22) — Star Lake Amphitheater, Burgettstown, PA
 
 ### 1993 · 1 night
 

@@ -27,9 +27,9 @@ Both Music Hall and Public Hall have served as venues for many rock and roll act
 - [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 4
 - [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 4
 - [Casey Jones](https://dialadead.com/song/casey-jones) 4
+- [Johnny B. Goode](https://dialadead.com/song/johnny-b-goode) 4
 - [El Paso](https://dialadead.com/song/el-paso) 4
 - [Around and Around](https://dialadead.com/song/around-and-around) 4
-- [Johnny B. Goode](https://dialadead.com/song/johnny-b-goode) 4
 
 ## EVERY NIGHT (8)
 

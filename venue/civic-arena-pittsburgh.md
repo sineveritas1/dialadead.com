@@ -31,9 +31,9 @@ The [Grateful Dead](https://dialadead.com/connections/grateful-dead) played at t
 - [Big River](https://dialadead.com/song/big-river) 4
 - [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 3
 - [Truckin'](https://dialadead.com/song/truckin) 3
+- [Johnny B. Goode](https://dialadead.com/song/johnny-b-goode) 3
 - [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 3
 - [El Paso](https://dialadead.com/song/el-paso) 3
-- [Around and Around](https://dialadead.com/song/around-and-around) 3
 
 ## EVERY NIGHT (9)
 

@@ -18,9 +18,9 @@ The Grateful Dead played Why Don't We Do It in the Road on 7 nights that survive
 
 ## LONGEST VERSIONS ON TAPE
 
-- 4:45[April 13, 1985](https://dialadead.com/show/1985-04-13) — Irvine Meadows, Irvine, CA
+- 4:45[April 13, 1985](https://dialadead.com/show/1985-04-13) — Irvine Meadows Amphitheatre, Irvine, CA
 - 4:36[March 30, 1986](https://dialadead.com/show/1986-03-30) — Providence Civic Center, Providence, RI
-- 4:15[July 15, 1984](https://dialadead.com/show/1984-07-15) — Greek Theatre, U. Of California, Berkeley, CA
+- 4:15[July 15, 1984](https://dialadead.com/show/1984-07-15) — Greek Theatre, University of California, Berkeley, CA
 - 3:55[July 6, 1984](https://dialadead.com/show/1984-07-06) — Alpine Valley Music Theatre, East Troy, WI
 - 3:54[April 7, 1985](https://dialadead.com/show/1985-04-07) — The Spectrum, Philadelphia, PA
 
@@ -30,13 +30,13 @@ The Grateful Dead played Why Don't We Do It in the Road on 7 nights that survive
 
 - [June 27, 1984](https://dialadead.com/show/1984-06-27) — Merriweather Post Pavilion, Columbia, MD
 - [July 6, 1984](https://dialadead.com/show/1984-07-06) — Alpine Valley Music Theatre, East Troy, WI
-- [July 15, 1984](https://dialadead.com/show/1984-07-15) — Greek Theatre, U. Of California, Berkeley, CA
-- [November 3, 1984](https://dialadead.com/show/1984-11-03) — Berkeley Community Theater, Berkeley, CA
+- [July 15, 1984](https://dialadead.com/show/1984-07-15) — Greek Theatre, University of California, Berkeley, CA
+- [November 3, 1984](https://dialadead.com/show/1984-11-03) — Berkeley Community Theatre, Berkeley, CA
 
 ### 1985 · 2 nights
 
 - [April 7, 1985](https://dialadead.com/show/1985-04-07) — The Spectrum, Philadelphia, PA
-- [April 13, 1985](https://dialadead.com/show/1985-04-13) — Irvine Meadows, Irvine, CA
+- [April 13, 1985](https://dialadead.com/show/1985-04-13) — Irvine Meadows Amphitheatre, Irvine, CA
 
 ### 1986 · 1 night
 

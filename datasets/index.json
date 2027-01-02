@@ -18,7 +18,7 @@
   {
    "table": "songs",
    "title": "Songs",
-   "about": "386 songs: shows on tape, first and last date, longest gap",
+   "about": "388 songs: shows on tape, first and last date, longest gap",
    "columns": [
     "song",
     "shows_on_tape",
@@ -28,33 +28,34 @@
     "gap_from",
     "gap_to"
    ],
-   "rows": 386,
+   "rows": 388,
    "url": "https://dialadead.com/datasets/songs.csv"
   },
   {
    "table": "longest_versions",
    "title": "Longest versions",
-   "about": "Up to 10 longest tracks for each of 376 songs",
+   "about": "Up to 10 longest tracks for each of 378 songs",
    "columns": [
     "song",
     "rank",
     "date",
     "seconds",
     "venue",
-    "city"
+    "city",
+    "may_include_jam_after"
    ],
-   "rows": 2837,
+   "rows": 2853,
    "url": "https://dialadead.com/datasets/longest_versions.csv"
   },
   {
    "table": "performances",
    "title": "Performances",
-   "about": "37,050 rows: every song on every indexed night",
+   "about": "37,387 rows: every song on every indexed night",
    "columns": [
     "date",
     "song"
    ],
-   "rows": 37050,
+   "rows": 37387,
    "url": "https://dialadead.com/datasets/performances.csv"
   },
   {
@@ -89,7 +90,7 @@
   {
    "table": "closest_nights",
    "title": "Closest nights",
-   "about": "1,288 pairs: each full night and the one that measured most like it, closest first",
+   "about": "1,299 pairs: each full night and the one that measured most like it, closest first",
    "columns": [
     "gap",
     "night",
@@ -101,7 +102,7 @@
     "years_apart",
     "closest_for_both"
    ],
-   "rows": 1288,
+   "rows": 1299,
    "url": "https://dialadead.com/datasets/closest_nights.csv"
   },
   {
@@ -118,7 +119,7 @@
     "quietest_at_seconds",
     "shape"
    ],
-   "rows": 615,
+   "rows": 620,
    "url": "https://dialadead.com/datasets/song_shapes.csv"
   }
  ],

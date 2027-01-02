@@ -2,11 +2,11 @@
 
 # Wave to the Wind
 
-The Grateful Dead played Wave to the Wind on 21 nights that survive on tape, from February 22, 1992 to December 9, 1993. The most on tape from one year is 14, in 1993.
+The Grateful Dead played Wave to the Wind on 22 nights that survive on tape, from February 21, 1992 to December 9, 1993. The most on tape from one year is 14, in 1993.
 
-**21** nights on tape
+**22** nights on tape
 
-**[Feb 22, 1992](https://dialadead.com/show/1992-02-22)** first on tape
+**[Feb 21, 1992](https://dialadead.com/show/1992-02-21)** first on tape
 
 **[Dec 9, 1993](https://dialadead.com/show/1993-12-09)** last on tape
 
@@ -14,14 +14,14 @@ The Grateful Dead played Wave to the Wind on 21 nights that survive on tape, fro
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1992: 7, 1993: 14
+1992: 8, 1993: 14
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:24[April 1, 1993](https://dialadead.com/show/1993-04-01) — Nassau Coliseum, Uniondale, NY
+- 10:24[April 1, 1993](https://dialadead.com/show/1993-04-01) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - 9:38[March 8, 1992](https://dialadead.com/show/1992-03-08) — Capital Centre, Landover, MD
-- 9:23[March 13, 1992](https://dialadead.com/show/1992-03-13) — Nassau Coliseum, Uniondale, NY
-- 9:09[February 22, 1992](https://dialadead.com/show/1992-02-22) — Oakland-Alameda County Coliseum, Oakland, CA
+- 9:23[March 13, 1992](https://dialadead.com/show/1992-03-13) — Nassau Veterans Memorial Coliseum, Uniondale, NY
+- 9:09[February 22, 1992](https://dialadead.com/show/1992-02-22) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - 8:42[March 23, 1992](https://dialadead.com/show/1992-03-23) — The Palace, Auburn Hills, MI
 
 ## WHAT CAME NEXT
@@ -33,29 +33,30 @@ The songs that most often followed Wave to the Wind in the same set, out of 22 t
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (21)
+## EVERY NIGHT (22)
 
-### 1992 · 7 nights
+### 1992 · 8 nights
 
-- [February 22, 1992](https://dialadead.com/show/1992-02-22) — Oakland-Alameda County Coliseum, Oakland, CA
-- [February 24, 1992](https://dialadead.com/show/1992-02-24) — Oakland Coliseum Arena, Oakland, CA
+- [February 21, 1992](https://dialadead.com/show/1992-02-21) — Club Front Studio, San Rafael, CA
+- [February 22, 1992](https://dialadead.com/show/1992-02-22) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- [February 24, 1992](https://dialadead.com/show/1992-02-24) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [March 3, 1992](https://dialadead.com/show/1992-03-03) — The Omni, Atlanta, GA
 - [March 8, 1992](https://dialadead.com/show/1992-03-08) — Capital Centre, Landover, MD
-- [March 13, 1992](https://dialadead.com/show/1992-03-13) — Nassau Coliseum, Uniondale, NY
+- [March 13, 1992](https://dialadead.com/show/1992-03-13) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [March 18, 1992](https://dialadead.com/show/1992-03-18) — The Spectrum, Philadelphia, PA
 - [March 23, 1992](https://dialadead.com/show/1992-03-23) — The Palace, Auburn Hills, MI
 
 ### 1993 · 14 nights
 
-- [February 22, 1993](https://dialadead.com/show/1993-02-22) — Oakland-Alameda County Coliseum, Oakland, CA
+- [February 22, 1993](https://dialadead.com/show/1993-02-22) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [March 11, 1993](https://dialadead.com/show/1993-03-11) — Rosemont Horizon, Rosemont, IL
 - [March 18, 1993](https://dialadead.com/show/1993-03-18) — Capital Centre, Landover, MD
 - [March 22, 1993](https://dialadead.com/show/1993-03-22) — The Omni, Atlanta, GA
 - [March 25, 1993](https://dialadead.com/show/1993-03-25) — Dean Smith Center, Chapel Hill, NC
 - [March 28, 1993](https://dialadead.com/show/1993-03-28) — Knickerbocker Arena, Albany, NY
-- [April 1, 1993](https://dialadead.com/show/1993-04-01) — Nassau Coliseum, Uniondale, NY
+- [April 1, 1993](https://dialadead.com/show/1993-04-01) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [May 23, 1993](https://dialadead.com/show/1993-05-23) — Shoreline Amphitheatre, Mountain View, CA
-- [May 27, 1993](https://dialadead.com/show/1993-05-27) — Cal Expo, Sacramento, CA
+- [May 27, 1993](https://dialadead.com/show/1993-05-27) — Cal Expo Amphitheatre, Sacramento, CA
 - [June 9, 1993](https://dialadead.com/show/1993-06-09) — The Palace, Auburn Hills, MI
 - [June 23, 1993](https://dialadead.com/show/1993-06-23) — Deer Creek Music Center, Noblesville, IN
 - [August 27, 1993](https://dialadead.com/show/1993-08-27) — Shoreline Amphitheatre, Mountain View, CA

@@ -2,9 +2,9 @@
 
 # Dark Star Jam
 
-The Grateful Dead played Dark Star Jam on 13 nights that survive on tape, from October 8, 1968 to June 18, 1992. The most on tape from one year is 4, in 1991. The longest gap between tapes is 12.5 years, from December 31, 1978 to June 22, 1991.
+The Grateful Dead played Dark Star Jam on 14 nights that survive on tape, from October 8, 1968 to June 18, 1992. The most on tape from one year is 4, in 1991. The longest gap between tapes is 12.5 years, from December 31, 1978 to June 22, 1991.
 
-**13** nights on tape
+**14** nights on tape
 
 **[Oct 8, 1968](https://dialadead.com/show/1968-10-08)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Dark Star Jam on 13 nights that survive on tape, from O
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1968: 3, 1971: 1, 1972: 1, 1973: 2, 1978: 1, 1991: 4, 1992: 1
+1968: 3, 1971: 1, 1972: 1, 1973: 3, 1978: 1, 1991: 4, 1992: 1
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -24,7 +24,7 @@ The Grateful Dead played Dark Star Jam on 13 nights that survive on tape, from O
 - 9:16[November 30, 1973](https://dialadead.com/show/1973-11-30) — Boston Music Hall, Boston, MA
 - 9:05[September 8, 1991](https://dialadead.com/show/1991-09-08) — Madison Square Garden, New York, NY
 
-## EVERY NIGHT (13)
+## EVERY NIGHT (14)
 
 ### 1968 · 3 nights
 
@@ -40,8 +40,9 @@ The Grateful Dead played Dark Star Jam on 13 nights that survive on tape, from O
 
 - [September 24, 1972](https://dialadead.com/show/1972-09-24) — Palace Theater, Waterbury, CT
 
-### 1973 · 2 nights
+### 1973 · 3 nights
 
+- [October 25, 1973](https://dialadead.com/show/1973-10-25) — Dane County Coliseum, Madison, WI
 - [November 21, 1973](https://dialadead.com/show/1973-11-21) — Denver Coliseum, Denver, CO
 - [November 30, 1973](https://dialadead.com/show/1973-11-30) — Boston Music Hall, Boston, MA
 

@@ -2,27 +2,28 @@
 
 # New Orleans
 
-The Grateful Dead played New Orleans on 4 nights that survive on tape, from August 29, 1969 to November 14, 1970.
+The Grateful Dead played New Orleans on 5 nights that survive on tape, from August 29, 1969 to June 21, 1984. The longest gap between tapes is 13.6 years, from November 14, 1970 to June 21, 1984.
 
-**4** nights on tape
+**5** nights on tape
 
 **[Aug 29, 1969](https://dialadead.com/show/1969-08-29)** first on tape
 
-**[Nov 14, 1970](https://dialadead.com/show/1970-11-14)** last on tape
+**[Jun 21, 1984](https://dialadead.com/show/1984-06-21)** last on tape
 
 [▶ PLAY EVERY VERSION](https://dialadead.com/?song=New+Orleans)
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1969: 1, 1970: 3
+1969: 1, 1970: 3, 1984: 1
 
 ## LONGEST VERSIONS ON TAPE
 
-- 4:36[November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theater, Port Chester, NY
+- 4:36[November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theatre, Port Chester, NY
 - 4:28[November 14, 1970](https://dialadead.com/show/1970-11-14) — 46th Street Rock Palace, Brooklyn, NY
 - 3:31[August 29, 1969](https://dialadead.com/show/1969-08-29) — Family Dog at the Great Highway, San Francisco, CA
+- 3:09[June 21, 1984](https://dialadead.com/show/1984-06-21) — Kingswood Music Theatre, Maple, Ontario, Canada
 
-## EVERY NIGHT (4)
+## EVERY NIGHT (5)
 
 ### 1969 · 1 night
 
@@ -31,8 +32,12 @@ The Grateful Dead played New Orleans on 4 nights that survive on tape, from Augu
 ### 1970 · 3 nights
 
 - [June 6, 1970](https://dialadead.com/show/1970-06-06) — Fillmore West, San Francisco, CA
-- [November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theater, Port Chester, NY
+- [November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theatre, Port Chester, NY
 - [November 14, 1970](https://dialadead.com/show/1970-11-14) — 46th Street Rock Palace, Brooklyn, NY
+
+### 1984 · 1 night
+
+- [June 21, 1984](https://dialadead.com/show/1984-06-21) — Kingswood Music Theatre, Maple, Ontario, Canada
 
 ## READ MORE ELSEWHERE
 

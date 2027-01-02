@@ -15,9 +15,9 @@ Greensboro, NC
 - [Peggy-O](https://dialadead.com/song/peggy-o) 4
 - [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 3
 - [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 3
+- [Johnny B. Goode](https://dialadead.com/song/johnny-b-goode) 3
 - [Candyman](https://dialadead.com/song/candyman) 3
 - [Around and Around](https://dialadead.com/song/around-and-around) 3
-- [Johnny B. Goode](https://dialadead.com/song/johnny-b-goode) 3
 - [Jack Straw](https://dialadead.com/song/jack-straw) 3
 - [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 3
 

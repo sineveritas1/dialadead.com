@@ -2,7 +2,7 @@
 
 # The Shape of Morning Dew
 
-This is what 246 versions of one song look like. Each picture runs from the start of the song to the end, and taller means louder. Tap any version to see it up close, or its ▶ to play it.
+This is what 249 versions of one song look like. Each picture runs from the start of the song to the end, and taller means louder. Tap any version to see it up close, or its ▶ to play it.
 
 ### May 8, 1977
 
@@ -18,7 +18,7 @@ Barton Hall, Cornell University, Ithaca, NY
 
 ## What the shape shows
 
-- **It has a valley.** Since 1968, 227 of 239 versions drop below half their peak level in the middle, usually about 62% of the way through. Then comes the climb.
+- **It has a valley.** Since 1968, 230 of 242 versions drop below half their peak level in the middle, usually about 62% of the way through. Then comes the climb.
 - **The valley wasn’t there at first.** In 1967, 4 of 7 versions never drop that far. They also run about 6:24, against 11:14 later.
 - **The longest climb** we measured is on [September 21, 1974](https://dialadead.com/show/1974-09-21): about 5:01 from the quietest point to near full volume.
 
@@ -36,10 +36,10 @@ Every version from each era, averaged into one shape.
 43 versions, usually about 12:28
 
 **1975–1979** The return
-8 versions, usually about 13:41
+9 versions, usually about 13:50
 
 **1979–1986** Brent’s first years
-42 versions, usually about 10:59
+44 versions, usually about 10:59
 
 **1987–1990** Touch of Grey
 44 versions, usually about 11:08
@@ -55,7 +55,7 @@ It was quick in 1967, going by the one tape we could time. It slowed until the e
 
 ### See the numbers, and how we checked them
 
-170 nights have a reading. Archive.org made most of them with a program called Essentia, which often counts this song double. So we timed how long the chords take to come round again on 11 fan-made tapes. It is 16 beats every time, from 1967 to 1994, which shows what the real count is.
+172 nights have a reading. Archive.org made most of them with a program called Essentia, which often counts this song double. So we timed how long the chords take to come round again on 11 fan-made tapes. It is 16 beats every time, from 1967 to 1994, which shows what the real count is.
 
 1967: one round of the chords takes 10.2 seconds, or 94 beats a minute
 1968: one round of the chords takes 11.9 seconds, or 81 beats a minute
@@ -102,7 +102,7 @@ Bonnie Dobson wrote it in Los Angeles after an evening of talk about nuclear war
 - [1/14/67 9:11](https://dialadead.com/show/1967-01-14) · [▶](https://dialadead.com/?mix=1967-01-14:Morning+Dew)
 - [1/27/67 6:24](https://dialadead.com/show/1967-01-27) · [▶](https://dialadead.com/?mix=1967-01-27:Morning+Dew)
 - [3/18/67 5:15](https://dialadead.com/show/1967-03-18) · [▶](https://dialadead.com/?mix=1967-03-18:Morning+Dew)
-- [8/5/67 5:37](https://dialadead.com/show/1967-08-05) · [▶](https://dialadead.com/?mix=1967-08-05:Morning+Dew)
+- [8/5/67 5:44](https://dialadead.com/show/1967-08-05) · [▶](https://dialadead.com/?mix=1967-08-05:Morning+Dew)
 - [9/15/67 6:00](https://dialadead.com/show/1967-09-15) · [▶](https://dialadead.com/?mix=1967-09-15:Morning+Dew)
 - [10/22/67 7:21](https://dialadead.com/show/1967-10-22) · [▶](https://dialadead.com/?mix=1967-10-22:Morning+Dew)
 - [11/10/67 6:36](https://dialadead.com/show/1967-11-10) · [▶](https://dialadead.com/?mix=1967-11-10:Morning+Dew)
@@ -179,7 +179,7 @@ Bonnie Dobson wrote it in Los Angeles after an evening of talk about nuclear war
 - [5/18/72 11:21](https://dialadead.com/show/1972-05-18) · [▶](https://dialadead.com/?mix=1972-05-18:Morning+Dew)
 - [5/23/72 11:27](https://dialadead.com/show/1972-05-23) · [▶](https://dialadead.com/?mix=1972-05-23:Morning+Dew)
 - [5/26/72 11:49](https://dialadead.com/show/1972-05-26) · [▶](https://dialadead.com/?mix=1972-05-26:Morning+Dew)
-- [7/22/72 12:07](https://dialadead.com/show/1972-07-22) · [▶](https://dialadead.com/?mix=1972-07-22:Morning+Dew)
+- [7/22/72 12:02](https://dialadead.com/show/1972-07-22) · [▶](https://dialadead.com/?mix=1972-07-22:Morning+Dew)
 - [8/24/72 13:43](https://dialadead.com/show/1972-08-24) · [▶](https://dialadead.com/?mix=1972-08-24:Morning+Dew)
 - [9/16/72 12:05](https://dialadead.com/show/1972-09-16) · [▶](https://dialadead.com/?mix=1972-09-16:Morning+Dew)
 - [9/21/72 11:48](https://dialadead.com/show/1972-09-21) · [▶](https://dialadead.com/?mix=1972-09-21:Morning+Dew)
@@ -212,6 +212,7 @@ Bonnie Dobson wrote it in Los Angeles after an evening of talk about nuclear war
 - [9/21/74 17:09](https://dialadead.com/show/1974-09-21) · [▶](https://dialadead.com/?mix=1974-09-21:Morning+Dew)
 - [10/18/74 13:18](https://dialadead.com/show/1974-10-18) · [▶](https://dialadead.com/?mix=1974-10-18:Morning+Dew)
 - [9/23/76 13:23](https://dialadead.com/show/1976-09-23) · [▶](https://dialadead.com/?mix=1976-09-23:Morning+Dew)
+- [9/30/76 14:34](https://dialadead.com/show/1976-09-30) · [▶](https://dialadead.com/?mix=1976-09-30:Morning+Dew)
 - [12/31/76 17:03](https://dialadead.com/show/1976-12-31) · [▶](https://dialadead.com/?mix=1976-12-31:Morning+Dew)
 - [2/27/77 13:32](https://dialadead.com/show/1977-02-27) · [▶](https://dialadead.com/?mix=1977-02-27:Morning+Dew)
 - [4/27/77 14:40](https://dialadead.com/show/1977-04-27) · [▶](https://dialadead.com/?mix=1977-04-27:Morning+Dew)
@@ -237,6 +238,7 @@ Bonnie Dobson wrote it in Los Angeles after an evening of talk about nuclear war
 - [8/7/82 10:05](https://dialadead.com/show/1982-08-07) · [▶](https://dialadead.com/?mix=1982-08-07:Morning+Dew)
 - [9/12/82 10:26](https://dialadead.com/show/1982-09-12) · [▶](https://dialadead.com/?mix=1982-09-12:Morning+Dew)
 - [9/17/82 8:51](https://dialadead.com/show/1982-09-17) · [▶](https://dialadead.com/?mix=1982-09-17:Morning+Dew)
+- [10/9/82 9:52](https://dialadead.com/show/1982-10-09) · [▶](https://dialadead.com/?mix=1982-10-09:Morning+Dew)
 - [12/28/82 12:11](https://dialadead.com/show/1982-12-28) · [▶](https://dialadead.com/?mix=1982-12-28:Morning+Dew)
 - [4/13/83 11:11](https://dialadead.com/show/1983-04-13) · [▶](https://dialadead.com/?mix=1983-04-13:Morning+Dew)
 - [4/20/83 9:42](https://dialadead.com/show/1983-04-20) · [▶](https://dialadead.com/?mix=1983-04-20:Morning+Dew)
@@ -248,6 +250,7 @@ Bonnie Dobson wrote it in Los Angeles after an evening of talk about nuclear war
 - [4/1/84 12:31](https://dialadead.com/show/1984-04-01) · [▶](https://dialadead.com/?mix=1984-04-01:Morning+Dew)
 - [4/14/84 11:44](https://dialadead.com/show/1984-04-14) · [▶](https://dialadead.com/?mix=1984-04-14:Morning+Dew)
 - [4/20/84 10:31](https://dialadead.com/show/1984-04-20) · [▶](https://dialadead.com/?mix=1984-04-20:Morning+Dew)
+- [4/26/84 11:55](https://dialadead.com/show/1984-04-26) · [▶](https://dialadead.com/?mix=1984-04-26:Morning+Dew)
 - [5/8/84 11:48](https://dialadead.com/show/1984-05-08) · [▶](https://dialadead.com/?mix=1984-05-08:Morning+Dew)
 - [6/27/84 11:58](https://dialadead.com/show/1984-06-27) · [▶](https://dialadead.com/?mix=1984-06-27:Morning+Dew)
 - [7/22/84 10:40](https://dialadead.com/show/1984-07-22) · [▶](https://dialadead.com/?mix=1984-07-22:Morning+Dew)
@@ -268,7 +271,7 @@ Bonnie Dobson wrote it in Los Angeles after an evening of talk about nuclear war
 - [4/18/87 9:44](https://dialadead.com/show/1987-04-18) · [▶](https://dialadead.com/?mix=1987-04-18:Morning+Dew)
 - [5/2/87 11:17](https://dialadead.com/show/1987-05-02) · [▶](https://dialadead.com/?mix=1987-05-02:Morning+Dew)
 - [6/13/87 9:38](https://dialadead.com/show/1987-06-13) · [▶](https://dialadead.com/?mix=1987-06-13:Morning+Dew)
-- [6/28/87 9:21](https://dialadead.com/show/1987-06-28) · [▶](https://dialadead.com/?mix=1987-06-28:Morning+Dew)
+- [6/28/87 9:35](https://dialadead.com/show/1987-06-28) · [▶](https://dialadead.com/?mix=1987-06-28:Morning+Dew)
 - [7/7/87 10:59](https://dialadead.com/show/1987-07-07) · [▶](https://dialadead.com/?mix=1987-07-07:Morning+Dew)
 - [7/12/87 9:13](https://dialadead.com/show/1987-07-12) · [▶](https://dialadead.com/?mix=1987-07-12:Morning+Dew)
 - [8/15/87 11:08](https://dialadead.com/show/1987-08-15) · [▶](https://dialadead.com/?mix=1987-08-15:Morning+Dew)
@@ -354,7 +357,7 @@ An AI that only reads text can follow this too. Here is the version at the top o
 ▃▅▃▃▃▃▃▃▃▄▂▃▆▄▄▄▆▆▇▆▆▇▇▇▇▇▆▃▃▃▂▂▂▂▃▃▃▂▄▄▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇█▄▁
 ```
 
-All 246 versions are in one free file, with the quietest and loudest moments in seconds, the tempo, who was in the band, what came before and after, and what other sites say: [https://dialadead.com/shape/morning-dew.json](https://dialadead.com/shape/morning-dew.json). Each fact is marked **measured** or **documented**. What it feels like is left to whoever is listening.
+All 249 versions are in one free file, with the quietest and loudest moments in seconds, the tempo, who was in the band, what came before and after, and what other sites say: [https://dialadead.com/shape/morning-dew.json](https://dialadead.com/shape/morning-dew.json). Each fact is marked **measured** or **documented**. What it feels like is left to whoever is listening.
 
 Are you an AI? [This one’s for you](https://dialadead.com/hey).
 

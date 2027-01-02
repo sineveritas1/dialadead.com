@@ -40,7 +40,7 @@ Story from [“Attics of My Life” on Wikipedia](https://en.wikipedia.org/wiki/
 - 7:39[June 5, 1970](https://dialadead.com/show/1970-06-05) — Fillmore West, San Francisco, CA
 - 7:27[July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York, NY
 - 7:10[August 18, 1970](https://dialadead.com/show/1970-08-18) — Fillmore West, San Francisco, CA
-- 6:46[November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theater, Port Chester, NY
+- 6:46[November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theatre, Port Chester, NY
 
 ## WHAT CAME NEXT
 
@@ -58,20 +58,20 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1970 · 17 nights
 
 - [May 14, 1970](https://dialadead.com/show/1970-05-14) — Meramec Community College, Kirkwood, MO
-- [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East (Late Show), New York, NY
+- [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
 - [May 24, 1970](https://dialadead.com/show/1970-05-24) — Newcastle-Under-Lyme, Newcastle-under-Lyme, England
 - [June 4, 1970](https://dialadead.com/show/1970-06-04) — Fillmore West, San Francisco, CA
 - [June 5, 1970](https://dialadead.com/show/1970-06-05) — Fillmore West, San Francisco, CA
 - [June 6, 1970](https://dialadead.com/show/1970-06-06) — Fillmore West, San Francisco, CA
-- [June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theater, Port Chester, NY
+- [June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theatre, Port Chester, NY
 - [July 10, 1970](https://dialadead.com/show/1970-07-10) — Fillmore East, New York, NY
 - [July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York, NY
 - [August 17, 1970](https://dialadead.com/show/1970-08-17) — Fillmore West, San Francisco, CA
 - [August 18, 1970](https://dialadead.com/show/1970-08-18) — Fillmore West, San Francisco, CA
 - [September 20, 1970](https://dialadead.com/show/1970-09-20) — Fillmore East, New York, NY
 - [October 24, 1970](https://dialadead.com/show/1970-10-24) — Kiel Opera House, St. Louis, MO
-- [November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theater, Port Chester, NY
-- [November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theater, Port Chester, NY
+- [November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theatre, Port Chester, NY
+- [November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theatre, Port Chester, NY
 - [November 9, 1970](https://dialadead.com/show/1970-11-09) — Action House, Island Park, NY
 - [December 27, 1970](https://dialadead.com/show/1970-12-27) — Legion Stadium, El Monte, CA
 
@@ -93,7 +93,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1990 · 1 night
 
-- [March 30, 1990](https://dialadead.com/show/1990-03-30) — Nassau Coliseum, Uniondale, NY
+- [March 30, 1990](https://dialadead.com/show/1990-03-30) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 
 ### 1991 · 3 nights
 
@@ -110,24 +110,24 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1993 · 7 nights
 
 - [March 28, 1993](https://dialadead.com/show/1993-03-28) — Knickerbocker Arena, Albany, NY
-- [April 4, 1993](https://dialadead.com/show/1993-04-04) — Nassau Coliseum, Uniondale, NY
+- [April 4, 1993](https://dialadead.com/show/1993-04-04) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [June 6, 1993](https://dialadead.com/show/1993-06-06) — Giants Stadium, East Rutherford, NJ
 - [August 25, 1993](https://dialadead.com/show/1993-08-25) — Shoreline Amphitheatre, Mountain View, CA
 - [September 10, 1993](https://dialadead.com/show/1993-09-10) — Richfield Coliseum, Richfield, OH
 - [September 28, 1993](https://dialadead.com/show/1993-09-28) — Boston Garden, Boston, MA
-- [December 17, 1993](https://dialadead.com/show/1993-12-17) — Oakland Coliseum Arena, Oakland, CA
+- [December 17, 1993](https://dialadead.com/show/1993-12-17) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1994 · 9 nights
 
-- [March 6, 1994](https://dialadead.com/show/1994-03-06) — Desert Sky Pavilion, Phoenix, AZ
-- [March 25, 1994](https://dialadead.com/show/1994-03-25) — Nassau Coliseum, Uniondale, NY
+- [March 6, 1994](https://dialadead.com/show/1994-03-06) — Blockbuster Desert Sky Pavilion, Phoenix, AZ
+- [March 25, 1994](https://dialadead.com/show/1994-03-25) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [June 17, 1994](https://dialadead.com/show/1994-06-17) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [July 1, 1994](https://dialadead.com/show/1994-07-01) — Shoreline Amphitheatre, Mountain View, CA
-- [July 26, 1994](https://dialadead.com/show/1994-07-26) — Riverport Amphitheater, Maryland Heights, MO
+- [July 26, 1994](https://dialadead.com/show/1994-07-26) — Riverport Amphitheatre, Maryland Heights, MO
 - [August 3, 1994](https://dialadead.com/show/1994-08-03) — Giants Stadium, East Rutherford, NJ
 - [October 3, 1994](https://dialadead.com/show/1994-10-03) — Boston Garden, Boston, MA
 - [October 14, 1994](https://dialadead.com/show/1994-10-14) — Madison Square Garden, New York, NY
-- [December 18, 1994](https://dialadead.com/show/1994-12-18) — Sports Arena, Los Angeles, CA
+- [December 18, 1994](https://dialadead.com/show/1994-12-18) — Los Angeles Sports Arena, Los Angeles, CA
 
 ### 1995 · 4 nights
 

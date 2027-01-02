@@ -31,8 +31,8 @@ In 1976, Davis revived the Uptown as a major concert venue after more restoratio
 - [Big River](https://dialadead.com/song/big-river) 7
 - [Samson and Delilah](https://dialadead.com/song/samson-and-delilah) 7
 - [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 6
-- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 6
 - [Johnny B. Goode](https://dialadead.com/song/johnny-b-goode) 6
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 6
 - [Jack Straw](https://dialadead.com/song/jack-straw) 6
 - [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 6
 

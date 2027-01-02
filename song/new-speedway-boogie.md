@@ -36,11 +36,13 @@ Story from [“New Speedway Boogie” on Wikipedia](https://en.wikipedia.org/wik
 
 ## LONGEST VERSIONS ON TAPE
 
-- 12:26[March 17, 1995](https://dialadead.com/show/1995-03-17) — The Spectrum, Philadelphia, PA
+- 12:26*[March 17, 1995](https://dialadead.com/show/1995-03-17) — The Spectrum, Philadelphia, PA
 - 11:33[May 7, 1970](https://dialadead.com/show/1970-05-07) — Dupont Gymnasium M.I.T., Cambridge, MA
 - 11:28[May 10, 1991](https://dialadead.com/show/1991-05-10) — Shoreline Amphitheatre, Mountain View, CA
 - 10:56[June 24, 1995](https://dialadead.com/show/1995-06-24) — Robert F. Kennedy Stadium, Washington, DC
 - 10:55[May 3, 1970](https://dialadead.com/show/1970-05-03) — Field House, Wesleyan University, Middletown, CT
+
+* Probably includes the jam that followed: the tape keeps both on one track.
 
 ## WHAT CAME NEXT
 
@@ -69,7 +71,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 3, 1970](https://dialadead.com/show/1970-05-03) — Field House, Wesleyan University, Middletown, CT
 - [May 7, 1970](https://dialadead.com/show/1970-05-07) — Dupont Gymnasium M.I.T., Cambridge, MA
 - [May 14, 1970](https://dialadead.com/show/1970-05-14) — Meramec Community College, Kirkwood, MO
-- [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East (Late Show), New York, NY
+- [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
 - [May 16, 1970](https://dialadead.com/show/1970-05-16) — Temple University, Philadelphia, PA
 - [June 5, 1970](https://dialadead.com/show/1970-06-05) — Fillmore West, San Francisco, CA
 - [June 7, 1970](https://dialadead.com/show/1970-06-07) — Fillmore West, San Francisco, CA
@@ -82,11 +84,11 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1991 · 10 nights
 
-- [February 19, 1991](https://dialadead.com/show/1991-02-19) — Oakland-Alameda County Coliseum, Oakland, CA
-- [March 17, 1991](https://dialadead.com/show/1991-03-17) — Capitol Centre, Landover, MD
+- [February 19, 1991](https://dialadead.com/show/1991-02-19) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- [March 17, 1991](https://dialadead.com/show/1991-03-17) — Capital Centre, Landover, MD
 - [March 23, 1991](https://dialadead.com/show/1991-03-23) — Knickerbocker Arena, Albany, NY
-- [March 29, 1991](https://dialadead.com/show/1991-03-29) — Nassau Coliseum, Uniondale, NY
-- [May 4, 1991](https://dialadead.com/show/1991-05-04) — Cal Expo, Sacramento, CA
+- [March 29, 1991](https://dialadead.com/show/1991-03-29) — Nassau Veterans Memorial Coliseum, Uniondale, NY
+- [May 4, 1991](https://dialadead.com/show/1991-05-04) — Cal Expo Amphitheatre, Sacramento, CA
 - [May 10, 1991](https://dialadead.com/show/1991-05-10) — Shoreline Amphitheatre, Mountain View, CA
 - [June 7, 1991](https://dialadead.com/show/1991-06-07) — Deer Creek Music Center, Noblesville, IN
 - [June 17, 1991](https://dialadead.com/show/1991-06-17) — Giants Stadium, East Rutherford, NJ
@@ -99,7 +101,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 24, 1992](https://dialadead.com/show/1992-03-24) — The Palace, Auburn Hills, MI
 - [May 25, 1992](https://dialadead.com/show/1992-05-25) — Shoreline Amphitheatre, Mountain View, CA
 - [June 12, 1992](https://dialadead.com/show/1992-06-12) — Knickerbocker Arena, Albany, NY
-- [June 23, 1992](https://dialadead.com/show/1992-06-23) — Star Lake Ampitheater, Burgettstown, PA
+- [June 23, 1992](https://dialadead.com/show/1992-06-23) — Star Lake Amphitheater, Burgettstown, PA
 - [June 28, 1992](https://dialadead.com/show/1992-06-28) — Deer Creek Music Center, Noblesville, IN
 
 ### 1993 · 1 night
@@ -114,12 +116,12 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 31, 1994](https://dialadead.com/show/1994-07-31) — The Palace, Auburn Hills, MI
 - [October 6, 1994](https://dialadead.com/show/1994-10-06) — The Spectrum, Philadelphia, PA
 - [October 15, 1994](https://dialadead.com/show/1994-10-15) — Madison Square Garden, New York, NY
-- [December 19, 1994](https://dialadead.com/show/1994-12-19) — Sports Arena, Los Angeles, CA
+- [December 19, 1994](https://dialadead.com/show/1994-12-19) — Los Angeles Sports Arena, Los Angeles, CA
 
 ### 1995 · 6 nights
 
 - [February 19, 1995](https://dialadead.com/show/1995-02-19) — Delta Center, Salt Lake City, UT
-- [February 25, 1995](https://dialadead.com/show/1995-02-25) — Oakland-Alameda County Coliseum, Oakland, CA
+- [February 25, 1995](https://dialadead.com/show/1995-02-25) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [March 17, 1995](https://dialadead.com/show/1995-03-17) — The Spectrum, Philadelphia, PA
 - [June 2, 1995](https://dialadead.com/show/1995-06-02) — Shoreline Amphitheatre, Mountain View, CA
 - [June 24, 1995](https://dialadead.com/show/1995-06-24) — Robert F. Kennedy Stadium, Washington, DC

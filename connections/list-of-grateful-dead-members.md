@@ -7,11 +7,11 @@ The following is a list of all the members of the [Grateful Dead](https://dialad
 ## NIGHTS IN THIS STORY
 
 - [January 30, 1970](https://dialadead.com/show/1970-01-30) — The Warehouse, New Orleans, LA
-- [February 18, 1971](https://dialadead.com/show/1971-02-18) — Capitol Theater, Port Chester, NY
+- [February 18, 1971](https://dialadead.com/show/1971-02-18) — Capitol Theatre, Port Chester, NY
 - [December 31, 1971](https://dialadead.com/show/1971-12-31) — Winterland Arena, San Francisco, CA
 - [June 17, 1972](https://dialadead.com/show/1972-06-17) — Hollywood Bowl, Hollywood, CA
 - [October 20, 1974](https://dialadead.com/show/1974-10-20) — Winterland Arena, San Francisco, CA
-- [February 17, 1979](https://dialadead.com/show/1979-02-17) — Oakland Coliseum Arena, Oakland, CA
+- [February 17, 1979](https://dialadead.com/show/1979-02-17) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [April 22, 1979](https://dialadead.com/show/1979-04-22) — Spartan Stadium, San Jose State U, San Jose, CA
 - [July 23, 1990](https://dialadead.com/show/1990-07-23) — World Music Theater, Tinley Park, IL
 

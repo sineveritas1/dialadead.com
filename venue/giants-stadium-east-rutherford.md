@@ -26,10 +26,10 @@ Giants Stadium (sometimes referred to as Giants Stadium at the Meadowlands) was 
 - [Throwing Stones](https://dialadead.com/song/throwing-stones) 7
 - [The Other One](https://dialadead.com/song/the-other-one) 5
 - [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 5
+- [I Need a Miracle](https://dialadead.com/song/i-need-a-miracle) 5
 - [When I Paint My Masterpiece](https://dialadead.com/song/when-i-paint-my-masterpiece) 5
 - [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 4
 - [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 4
-- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 4
 
 ## EVERY NIGHT (14)
 

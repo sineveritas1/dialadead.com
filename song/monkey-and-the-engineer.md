@@ -2,9 +2,9 @@
 
 # Monkey and the Engineer
 
-The Grateful Dead played Monkey and the Engineer on 40 nights that survive on tape, from December 19, 1969 to February 12, 1989. The most on tape from one year is 18, in 1980. The longest gap between tapes is 9.7 years, from December 31, 1970 to September 25, 1980.
+The Grateful Dead played Monkey and the Engineer on 41 nights that survive on tape, from December 19, 1969 to February 12, 1989. The most on tape from one year is 18, in 1980. The longest gap between tapes is 9.7 years, from December 31, 1970 to September 25, 1980.
 
-**40** nights on tape
+**41** nights on tape
 
 **[Dec 19, 1969](https://dialadead.com/show/1969-12-19)** first on tape
 
@@ -14,14 +14,14 @@ The Grateful Dead played Monkey and the Engineer on 40 nights that survive on ta
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1969: 2, 1970: 13, 1980: 18, 1981: 6, 1989: 1
+1969: 2, 1970: 14, 1980: 18, 1981: 6, 1989: 1
 
 ## LONGEST VERSIONS ON TAPE
 
 - 4:09[October 18, 1980](https://dialadead.com/show/1980-10-18) — Saenger Performing Arts Center, New Orleans, LA
-- 3:46[October 11, 1980](https://dialadead.com/show/1980-10-11) — Warfield Theater, San Francisco, CA
+- 3:46[October 11, 1980](https://dialadead.com/show/1980-10-11) — Warfield Theatre, San Francisco, CA
 - 3:42[October 31, 1980](https://dialadead.com/show/1980-10-31) — Radio City Music Hall, New York, NY
-- 3:41[May 22, 1981](https://dialadead.com/show/1981-05-22) — Warfield Theater, San Francisco, CA
+- 3:41[May 22, 1981](https://dialadead.com/show/1981-05-22) — Warfield Theatre, San Francisco, CA
 - 3:40[December 31, 1980](https://dialadead.com/show/1980-12-31) — Oakland Auditorium Arena, Oakland, CA
 
 ## WHAT CAME NEXT
@@ -36,19 +36,19 @@ The songs that most often followed Monkey and the Engineer in the same set, out 
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (40)
+## EVERY NIGHT (41)
 
 ### 1969 · 2 nights
 
 - [December 19, 1969](https://dialadead.com/show/1969-12-19) — Fillmore Auditorium, San Francisco, CA
 - [December 26, 1969](https://dialadead.com/show/1969-12-26) — McFarlin Auditorium, S.M.U., Dallas, TX
 
-### 1970 · 13 nights
+### 1970 · 14 nights
 
-- [January 2, 1970](https://dialadead.com/show/1970-01-02) — Fillmore East (Early and Late Shows), New York, NY
+- [January 2, 1970](https://dialadead.com/show/1970-01-02) — Fillmore East, New York, NY
 - [February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
 - [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York, NY
-- [February 23, 1970](https://dialadead.com/show/1970-02-23) — The Auditorium, Austin, TX
+- [February 23, 1970](https://dialadead.com/show/1970-02-23) — Austin Municipal Auditorium, Austin, TX
 - [February 28, 1970](https://dialadead.com/show/1970-02-28) — Family Dog at the Great Highway, San Francisco, CA
 - [March 8, 1970](https://dialadead.com/show/1970-03-08) — Star Theatre, Phoenix, AZ
 - [April 24, 1970](https://dialadead.com/show/1970-04-24) — Mammoth Gardens, Denver, CO
@@ -56,21 +56,22 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 4, 1970](https://dialadead.com/show/1970-06-04) — Fillmore West, San Francisco, CA
 - [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York, NY
 - [August 19, 1970](https://dialadead.com/show/1970-08-19) — Fillmore West, San Francisco, CA
-- [November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theater, Port Chester, NY
+- [September 17, 1970](https://dialadead.com/show/1970-09-17) — Fillmore East, New York, NY
+- [November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theatre, Port Chester, NY
 - [December 31, 1970](https://dialadead.com/show/1970-12-31) — Winterland Arena, San Francisco, CA
 
 ### 1980 · 18 nights
 
-- [September 25, 1980](https://dialadead.com/show/1980-09-25) — Warfield Theater, San Francisco, CA
+- [September 25, 1980](https://dialadead.com/show/1980-09-25) — Warfield Theatre, San Francisco, CA
 - [September 27, 1980](https://dialadead.com/show/1980-09-27) — Warfield Theatre, San Francisco, CA
-- [September 30, 1980](https://dialadead.com/show/1980-09-30) — Warfield Theater, San Francisco, CA
+- [September 30, 1980](https://dialadead.com/show/1980-09-30) — Warfield Theatre, San Francisco, CA
 - [October 3, 1980](https://dialadead.com/show/1980-10-03) — Warfield Theatre, San Francisco, CA
-- [October 4, 1980](https://dialadead.com/show/1980-10-04) — Warfield Theater, San Francisco, CA
-- [October 6, 1980](https://dialadead.com/show/1980-10-06) — Warfield Theater, San Francisco, CA
-- [October 7, 1980](https://dialadead.com/show/1980-10-07) — Warfield Theater, San Francisco, CA
-- [October 10, 1980](https://dialadead.com/show/1980-10-10) — Warfield Theater, San Francisco, CA
-- [October 11, 1980](https://dialadead.com/show/1980-10-11) — Warfield Theater, San Francisco, CA
-- [October 14, 1980](https://dialadead.com/show/1980-10-14) — Warfield Theater, San Francisco, CA
+- [October 4, 1980](https://dialadead.com/show/1980-10-04) — Warfield Theatre, San Francisco, CA
+- [October 6, 1980](https://dialadead.com/show/1980-10-06) — Warfield Theatre, San Francisco, CA
+- [October 7, 1980](https://dialadead.com/show/1980-10-07) — Warfield Theatre, San Francisco, CA
+- [October 10, 1980](https://dialadead.com/show/1980-10-10) — Warfield Theatre, San Francisco, CA
+- [October 11, 1980](https://dialadead.com/show/1980-10-11) — Warfield Theatre, San Francisco, CA
+- [October 14, 1980](https://dialadead.com/show/1980-10-14) — Warfield Theatre, San Francisco, CA
 - [October 18, 1980](https://dialadead.com/show/1980-10-18) — Saenger Performing Arts Center, New Orleans, LA
 - [October 22, 1980](https://dialadead.com/show/1980-10-22) — Radio City Music Hall, New York, NY
 - [October 23, 1980](https://dialadead.com/show/1980-10-23) — Radio City Music Hall, New York, NY
@@ -82,16 +83,16 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1981 · 6 nights
 
-- [February 17, 1981](https://dialadead.com/show/1981-02-17) — Club Front, San Rafael, CA
-- [March 4, 1981](https://dialadead.com/show/1981-03-04) — Club Front, San Rafael, CA
+- [February 17, 1981](https://dialadead.com/show/1981-02-17) — Club Front Studio, San Rafael, CA
+- [March 4, 1981](https://dialadead.com/show/1981-03-04) — Club Front Studio, San Rafael, CA
 - [April 25, 1981](https://dialadead.com/show/1981-04-25) — The Stone, San Francisco, CA
-- [May 22, 1981](https://dialadead.com/show/1981-05-22) — Warfield Theater, San Francisco, CA
-- [October 11, 1981](https://dialadead.com/show/1981-10-11) — Melk Weg, Amsterdam, Netherlands
+- [May 22, 1981](https://dialadead.com/show/1981-05-22) — Warfield Theatre, San Francisco, CA
+- [October 11, 1981](https://dialadead.com/show/1981-10-11) — Club Melk Weg, Amsterdam, Netherlands
 - [October 16, 1981](https://dialadead.com/show/1981-10-16) — Club Melk Weg, Amsterdam, Netherlands
 
 ### 1989 · 1 night
 
-- [February 12, 1989](https://dialadead.com/show/1989-02-12) — Great Western Forum, Inglewood, CA
+- [February 12, 1989](https://dialadead.com/show/1989-02-12) — Great Western LA Forum, Inglewood, CA
 
 ## ASK YOUR AI
 

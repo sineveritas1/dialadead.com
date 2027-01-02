@@ -11,34 +11,34 @@ The Best of the Grateful Dead includes songs from all the studio albums in the b
 - [Cream Puff War](https://dialadead.com/song/cream-puff-war) 13
 - [The Golden Road (To Unlimited Devotion)](https://dialadead.com/song/the-golden-road-to-unlimited-devotion) 2
 - [Born Cross-Eyed](https://dialadead.com/song/born-cross-eyed) 10
-- [Dark Star](https://dialadead.com/song/dark-star) 212
-- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 540
-- [St. Stephen](https://dialadead.com/song/st-stephen) 153
-- [Truckin'](https://dialadead.com/song/truckin) 518
-- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 316
-- [Casey Jones](https://dialadead.com/song/casey-jones) 300
+- [Dark Star](https://dialadead.com/song/dark-star) 214
+- [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 541
+- [St. Stephen](https://dialadead.com/song/st-stephen) 157
+- [Truckin'](https://dialadead.com/song/truckin) 521
+- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 318
+- [Casey Jones](https://dialadead.com/song/casey-jones) 301
 - [Easy Wind](https://dialadead.com/song/easy-wind) 41
-- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 298
-- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 583
-- [Ripple](https://dialadead.com/song/ripple) 42
-- [Box of Rain](https://dialadead.com/song/box-of-rain) 156
-- [Eyes of the World](https://dialadead.com/song/eyes-of-the-world) 375
-- [Scarlet Begonias](https://dialadead.com/song/scarlet-begonias) 314
+- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 300
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 590
+- [Ripple](https://dialadead.com/song/ripple) 43
+- [Box of Rain](https://dialadead.com/song/box-of-rain) 159
+- [Eyes of the World](https://dialadead.com/song/eyes-of-the-world) 377
+- [Scarlet Begonias](https://dialadead.com/song/scarlet-begonias) 317
 - [The Music Never Stopped](https://dialadead.com/song/the-music-never-stopped) 233
-- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 385
-- [Fire on the Mountain](https://dialadead.com/song/fire-on-the-mountain) 257
-- [Terrapin Station](https://dialadead.com/song/terrapin-station) 301
+- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 390
+- [Fire on the Mountain](https://dialadead.com/song/fire-on-the-mountain) 258
+- [Terrapin Station](https://dialadead.com/song/terrapin-station) 303
 - [Unbroken Chain](https://dialadead.com/song/unbroken-chain) 11
-- [I Need a Miracle](https://dialadead.com/song/i-need-a-miracle) 272
-- [Shakedown Street](https://dialadead.com/song/shakedown-street) 163
-- [Far from Me](https://dialadead.com/song/far-from-me) 72
-- [Feel Like a Stranger](https://dialadead.com/song/feel-like-a-stranger) 203
-- [Touch of Grey](https://dialadead.com/song/touch-of-grey) 208
-- [Throwing Stones](https://dialadead.com/song/throwing-stones) 261
-- [Hell in a Bucket](https://dialadead.com/song/hell-in-a-bucket) 213
+- [Shakedown Street](https://dialadead.com/song/shakedown-street) 164
+- [I Need a Miracle](https://dialadead.com/song/i-need-a-miracle) 273
+- [Far from Me](https://dialadead.com/song/far-from-me) 73
+- [Feel Like a Stranger](https://dialadead.com/song/feel-like-a-stranger) 207
+- [Touch of Grey](https://dialadead.com/song/touch-of-grey) 212
+- [Throwing Stones](https://dialadead.com/song/throwing-stones) 266
+- [Hell in a Bucket](https://dialadead.com/song/hell-in-a-bucket) 215
 - [Black Muddy River](https://dialadead.com/song/black-muddy-river) 65
-- [Blow Away](https://dialadead.com/song/blow-away) 23
-- [Foolish Heart](https://dialadead.com/song/foolish-heart) 86
+- [Blow Away](https://dialadead.com/song/blow-away) 24
+- [Foolish Heart](https://dialadead.com/song/foolish-heart) 87
 - [Standing on the Moon](https://dialadead.com/song/standing-on-the-moon) 76
 
 ## THE FULL STORY

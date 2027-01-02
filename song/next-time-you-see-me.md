@@ -44,7 +44,7 @@ Story from [“Next Time You See Me” on Wikipedia](https://en.wikipedia.org/wi
 - 6:07[May 4, 1972](https://dialadead.com/show/1972-05-04) — L'Olympia, Paris, France
 - 5:44[December 12, 1969](https://dialadead.com/show/1969-12-12) — Thelma Theater, Los Angeles, CA
 - 5:43[May 6, 1970](https://dialadead.com/show/1970-05-06) — Kresge Plaza, Massachusetts Institute of Technology, Cambridge, MA
-- 5:41[February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theater, Port Chester, NY
+- 5:39[July 2, 1971](https://dialadead.com/show/1971-07-02) — Fillmore West, San Francisco, CA
 
 ## WHAT CAME NEXT
 
@@ -79,7 +79,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1969 · 9 nights
 
-- [September 27, 1969](https://dialadead.com/show/1969-09-27) — Fillmore East (Early show), New York, NY
+- [September 27, 1969](https://dialadead.com/show/1969-09-27) — Fillmore East, New York, NY
 - [October 26, 1969](https://dialadead.com/show/1969-10-26) — Winterland Arena, San Francisco, CA
 - [October 31, 1969](https://dialadead.com/show/1969-10-31) — San Jose State University, San Jose, CA
 - [November 2, 1969](https://dialadead.com/show/1969-11-02) — Family Dog at the Great Highway, San Francisco, CA
@@ -92,21 +92,21 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1970 · 9 nights
 
 - [May 6, 1970](https://dialadead.com/show/1970-05-06) — Kresge Plaza, Massachusetts Institute of Technology, Cambridge, MA
-- [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East (Late Show), New York, NY
+- [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
 - [June 6, 1970](https://dialadead.com/show/1970-06-06) — Fillmore West, San Francisco, CA
 - [August 18, 1970](https://dialadead.com/show/1970-08-18) — Fillmore West, San Francisco, CA
 - [October 4, 1970](https://dialadead.com/show/1970-10-04) — Winterland Arena, San Francisco, CA
-- [October 30, 1970](https://dialadead.com/show/1970-10-30) — Gym, SUNY (Early and Late Shows), Stony Brook, NY
-- [October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, S.U.N.Y., Stony Brook, NY
+- [October 30, 1970](https://dialadead.com/show/1970-10-30) — Gym, SUNY Stony Brook, Stony Brook, NY
+- [October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, SUNY Stony Brook, Stony Brook, NY
 - [November 20, 1970](https://dialadead.com/show/1970-11-20) — The Palestra, U. of Rochester, Rochester, NY
 - [November 29, 1970](https://dialadead.com/show/1970-11-29) — Club Agora, Columbus, OH
 
 ### 1971 · 32 nights
 
-- [February 20, 1971](https://dialadead.com/show/1971-02-20) — Capitol Theater, Port Chester, NY
-- [February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theater, Port Chester, NY
-- [February 23, 1971](https://dialadead.com/show/1971-02-23) — Capitol Theater, Port Chester, NY
-- [February 24, 1971](https://dialadead.com/show/1971-02-24) — Capitol Theater, Port Chester, NY
+- [February 20, 1971](https://dialadead.com/show/1971-02-20) — Capitol Theatre, Port Chester, NY
+- [February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theatre, Port Chester, NY
+- [February 23, 1971](https://dialadead.com/show/1971-02-23) — Capitol Theatre, Port Chester, NY
+- [February 24, 1971](https://dialadead.com/show/1971-02-24) — Capitol Theatre, Port Chester, NY
 - [March 3, 1971](https://dialadead.com/show/1971-03-03) — Fillmore West, San Francisco, CA
 - [March 20, 1971](https://dialadead.com/show/1971-03-20) — University of Iowa, Iowa City, IA
 - [March 24, 1971](https://dialadead.com/show/1971-03-24) — Winterland Arena, San Francisco, CA
@@ -114,7 +114,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 7, 1971](https://dialadead.com/show/1971-04-07) — Boston Music Hall, Boston, MA
 - [April 8, 1971](https://dialadead.com/show/1971-04-08) — Boston Music Hall, Boston, MA
 - [April 10, 1971](https://dialadead.com/show/1971-04-10) — East Hall, Franklin & Marshall College, Lancaster, PA
-- [April 12, 1971](https://dialadead.com/show/1971-04-12) — Civic Arena, Pittsburgh, PA
+- [April 12, 1971](https://dialadead.com/show/1971-04-12) — Pittsburgh Civic Arena, Pittsburgh, PA
 - [April 14, 1971](https://dialadead.com/show/1971-04-14) — Davis Gym, Bucknell University, Lewisburg, PA
 - [April 15, 1971](https://dialadead.com/show/1971-04-15) — Allegheny College, Meadville, PA
 - [April 18, 1971](https://dialadead.com/show/1971-04-18) — Lusk Field House, S.U.C.N.Y, Cortland, NY
@@ -132,7 +132,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [December 5, 1971](https://dialadead.com/show/1971-12-05) — Felt Forum, Madison Square Garden, New York, NY
 - [December 6, 1971](https://dialadead.com/show/1971-12-06) — Felt Forum, Madison Square Garden, New York, NY
 - [December 7, 1971](https://dialadead.com/show/1971-12-07) — Felt Forum, Madison Square Garden, New York, NY
-- [December 10, 1971](https://dialadead.com/show/1971-12-10) — Fox Theatre, St. Louis, MO
+- [December 10, 1971](https://dialadead.com/show/1971-12-10) — The Fabulous Fox Theatre, St. Louis, MO
 - [December 14, 1971](https://dialadead.com/show/1971-12-14) — Hill Auditorium, Ann Arbor, MI
 - [December 31, 1971](https://dialadead.com/show/1971-12-31) — Winterland Arena, San Francisco, CA
 

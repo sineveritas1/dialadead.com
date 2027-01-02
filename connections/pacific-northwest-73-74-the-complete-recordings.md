@@ -11,7 +11,7 @@ Pacific Northwest '73–'74: The Complete Recordings was nominated for a Grammy 
 ## HEAR THE NIGHTS IT NAMES
 
 - [June 22, 1973](https://dialadead.com/show/1973-06-22) — P.N.E. Coliseum, Vancouver, BC, Canada
-- [June 24, 1973](https://dialadead.com/show/1973-06-24) — Memorial Coliseum, Portland, OR
+- [June 24, 1973](https://dialadead.com/show/1973-06-24) — Portland Memorial Coliseum, Portland, OR
 - [June 26, 1973](https://dialadead.com/show/1973-06-26) — Seattle Center Arena, Seattle, WA
 - [May 17, 1974](https://dialadead.com/show/1974-05-17) — P.N.E. Coliseum, Vancouver, BC, Canada
 - [May 19, 1974](https://dialadead.com/show/1974-05-19) — Portland Memorial Coliseum, Portland, OR

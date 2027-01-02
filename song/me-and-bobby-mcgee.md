@@ -31,10 +31,10 @@ Story from [“Me and Bobby McGee” on Wikipedia](https://en.wikipedia.org/wiki
 ## LONGEST VERSIONS ON TAPE
 
 - 10:58[October 24, 1971](https://dialadead.com/show/1971-10-24) — Eastown Theater, Detroit, MI
-- 10:42[June 8, 1974](https://dialadead.com/show/1974-06-08) — Coliseum Stadium, Oakland, CA
+- 10:42[June 8, 1974](https://dialadead.com/show/1974-06-08) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
 - 8:55[April 28, 1971](https://dialadead.com/show/1971-04-28) — Fillmore East, New York, NY
 - 8:21[April 6, 1971](https://dialadead.com/show/1971-04-06) — Manhattan Center, New York, NY
-- 8:17[February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theater, Port Chester, NY
+- 8:19[February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theatre, Port Chester, NY
 
 ## WHAT CAME NEXT
 
@@ -52,7 +52,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1970 · 7 nights
 
-- [November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theater, Port Chester, NY
+- [November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theatre, Port Chester, NY
 - [November 13, 1970](https://dialadead.com/show/1970-11-13) — 46th Street Rock Palace, Brooklyn, NY
 - [November 14, 1970](https://dialadead.com/show/1970-11-14) — 46th Street Rock Palace, Brooklyn, NY
 - [November 29, 1970](https://dialadead.com/show/1970-11-29) — Club Agora, Columbus, OH
@@ -62,13 +62,13 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1971 · 58 nights
 
-- [February 18, 1971](https://dialadead.com/show/1971-02-18) — Capitol Theater, Port Chester, NY
-- [February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theater, Port Chester, NY
-- [February 23, 1971](https://dialadead.com/show/1971-02-23) — Capitol Theater, Port Chester, NY
-- [February 24, 1971](https://dialadead.com/show/1971-02-24) — Capitol Theater, Port Chester, NY
+- [February 18, 1971](https://dialadead.com/show/1971-02-18) — Capitol Theatre, Port Chester, NY
+- [February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theatre, Port Chester, NY
+- [February 23, 1971](https://dialadead.com/show/1971-02-23) — Capitol Theatre, Port Chester, NY
+- [February 24, 1971](https://dialadead.com/show/1971-02-24) — Capitol Theatre, Port Chester, NY
 - [March 3, 1971](https://dialadead.com/show/1971-03-03) — Fillmore West, San Francisco, CA
 - [March 14, 1971](https://dialadead.com/show/1971-03-14) — Camp Randall Field House, University of Wisconsin, Madison, WI
-- [March 18, 1971](https://dialadead.com/show/1971-03-18) — Fox Theatre, St. Louis, MO
+- [March 18, 1971](https://dialadead.com/show/1971-03-18) — The Fabulous Fox Theatre, St. Louis, MO
 - [March 20, 1971](https://dialadead.com/show/1971-03-20) — University of Iowa, Iowa City, IA
 - [March 21, 1971](https://dialadead.com/show/1971-03-21) — Exposition Center, Milwaukee, WI
 - [April 4, 1971](https://dialadead.com/show/1971-04-04) — Manhattan Center, New York, NY
@@ -76,7 +76,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 6, 1971](https://dialadead.com/show/1971-04-06) — Manhattan Center, New York, NY
 - [April 7, 1971](https://dialadead.com/show/1971-04-07) — Boston Music Hall, Boston, MA
 - [April 10, 1971](https://dialadead.com/show/1971-04-10) — East Hall, Franklin & Marshall College, Lancaster, PA
-- [April 12, 1971](https://dialadead.com/show/1971-04-12) — Civic Arena, Pittsburgh, PA
+- [April 12, 1971](https://dialadead.com/show/1971-04-12) — Pittsburgh Civic Arena, Pittsburgh, PA
 - [April 13, 1971](https://dialadead.com/show/1971-04-13) — Catholic Youth Center, Scranton, PA
 - [April 14, 1971](https://dialadead.com/show/1971-04-14) — Davis Gym, Bucknell University, Lewisburg, PA
 - [April 17, 1971](https://dialadead.com/show/1971-04-17) — Dillon Gym, Princeton University, Princeton, NJ
@@ -96,8 +96,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [August 4, 1971](https://dialadead.com/show/1971-08-04) — Terminal Island Correctional Facility, San Pedro, CA
 - [August 5, 1971](https://dialadead.com/show/1971-08-05) — Hollywood Palladium, Hollywood, CA
 - [August 6, 1971](https://dialadead.com/show/1971-08-06) — Hollywood Palladium, Hollywood, CA
-- [August 14, 1971](https://dialadead.com/show/1971-08-14) — Berkeley Community Theater, Berkeley, CA
-- [August 15, 1971](https://dialadead.com/show/1971-08-15) — Berkeley Community Theater, Berkeley, CA
+- [August 14, 1971](https://dialadead.com/show/1971-08-14) — Berkeley Community Theatre, Berkeley, CA
+- [August 15, 1971](https://dialadead.com/show/1971-08-15) — Berkeley Community Theatre, Berkeley, CA
 - [August 23, 1971](https://dialadead.com/show/1971-08-23) — Auditorium Theatre, Chicago, IL
 - [August 26, 1971](https://dialadead.com/show/1971-08-26) — Gaelic Park, Bronx, NY
 - [September 28, 1971](https://dialadead.com/show/1971-09-28) — Rehearsal
@@ -108,7 +108,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 23, 1971](https://dialadead.com/show/1971-10-23) — Eastown Theater, Detroit, MI
 - [October 24, 1971](https://dialadead.com/show/1971-10-24) — Eastown Theater, Detroit, MI
 - [October 26, 1971](https://dialadead.com/show/1971-10-26) — The Palestra, U. of Rochester, Rochester, NY
-- [October 27, 1971](https://dialadead.com/show/1971-10-27) — Onondaga War Memorial, Syracuse, NY
+- [October 27, 1971](https://dialadead.com/show/1971-10-27) — Onondaga County War Memorial, Syracuse, NY
 - [November 6, 1971](https://dialadead.com/show/1971-11-06) — Harding Theater, San Francisco, CA
 - [November 7, 1971](https://dialadead.com/show/1971-11-07) — Harding Theater, San Francisco, CA
 - [November 11, 1971](https://dialadead.com/show/1971-11-11) — Atlanta Municipal Auditorium, Atlanta, GA
@@ -131,18 +131,18 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 24, 1972](https://dialadead.com/show/1972-04-24) — Rheinhalle, Düsseldorf, Germany
 - [May 3, 1972](https://dialadead.com/show/1972-05-03) — Olympia Theater, Paris, France
 - [May 10, 1972](https://dialadead.com/show/1972-05-10) — Concertgebouw, Amsterdam, Netherlands
-- [May 25, 1972](https://dialadead.com/show/1972-05-25) — Strand Lyceum, London, England
+- [May 25, 1972](https://dialadead.com/show/1972-05-25) — The Strand Lyceum, London, England
 - [July 21, 1972](https://dialadead.com/show/1972-07-21) — Paramount Northwest Theater, Seattle, WA
 - [July 22, 1972](https://dialadead.com/show/1972-07-22) — Paramount Northwest Theater, Seattle, WA
 - [August 20, 1972](https://dialadead.com/show/1972-08-20) — San Jose Civic Auditorium, San Jose, CA
 - [September 28, 1972](https://dialadead.com/show/1972-09-28) — Stanley Theatre, Jersey City, NJ
-- [October 2, 1972](https://dialadead.com/show/1972-10-02) — Springfield Civic Center, Springfield, MA
-- [October 17, 1972](https://dialadead.com/show/1972-10-17) — Fox Theatre, St. Louis, MO
-- [October 23, 1972](https://dialadead.com/show/1972-10-23) — Performing Arts Center, Milwaukee, WI
+- [October 2, 1972](https://dialadead.com/show/1972-10-02) — Springfield Civic Center Arena, Springfield, MA
+- [October 17, 1972](https://dialadead.com/show/1972-10-17) — The Fabulous Fox Theatre, St. Louis, MO
+- [October 23, 1972](https://dialadead.com/show/1972-10-23) — Milwaukee Performing Arts Center, Milwaukee, WI
 - [October 26, 1972](https://dialadead.com/show/1972-10-26) — Music Hall, Cincinnati, OH
 - [October 27, 1972](https://dialadead.com/show/1972-10-27) — Veterans' Memorial Hall, Columbus, OH
 - [October 28, 1972](https://dialadead.com/show/1972-10-28) — Cleveland Public Hall, Cleveland, OH
-- [November 12, 1972](https://dialadead.com/show/1972-11-12) — Soldiers' and Sailors' Memorial Hall, Kansas City, KS
+- [November 12, 1972](https://dialadead.com/show/1972-11-12) — Soldiers and Sailors Memorial Hall, Kansas City, KS
 - [November 13, 1972](https://dialadead.com/show/1972-11-13) — Soldiers and Sailors Memorial Hall, Kansas City, KS
 - [November 14, 1972](https://dialadead.com/show/1972-11-14) — Oklahoma City Music Hall, Oklahoma City, OK
 - [November 15, 1972](https://dialadead.com/show/1972-11-15) — Civic Center Music Hall, Oklahoma City, OK
@@ -177,7 +177,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [February 23, 1974](https://dialadead.com/show/1974-02-23) — Winterland Arena, San Francisco, CA
 - [May 12, 1974](https://dialadead.com/show/1974-05-12) — University of Nevada, Reno, NV
 - [May 19, 1974](https://dialadead.com/show/1974-05-19) — Portland Memorial Coliseum, Portland, OR
-- [June 8, 1974](https://dialadead.com/show/1974-06-08) — Coliseum Stadium, Oakland, CA
+- [June 8, 1974](https://dialadead.com/show/1974-06-08) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
 - [June 22, 1974](https://dialadead.com/show/1974-06-22) — Jai-Alai Fronton, Miami, FL
 - [June 28, 1974](https://dialadead.com/show/1974-06-28) — Boston Garden, Boston, MA
 - [July 19, 1974](https://dialadead.com/show/1974-07-19) — Selland Arena, Fresno, CA

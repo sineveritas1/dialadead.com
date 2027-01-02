@@ -26,10 +26,10 @@ The [Grateful Dead](https://dialadead.com/connections/grateful-dead) played at T
 - [Don't Ease Me In](https://dialadead.com/song/dont-ease-me-in) 6
 - [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 6
 - [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 6
+- [Brown-Eyed Women](https://dialadead.com/song/brown-eyed-women) 6
 - [I Need a Miracle](https://dialadead.com/song/i-need-a-miracle) 6
 - [Walkin' Blues](https://dialadead.com/song/walkin-blues) 6
 - [Touch of Grey](https://dialadead.com/song/touch-of-grey) 6
-- [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 5
 
 ## EVERY NIGHT (24)
 

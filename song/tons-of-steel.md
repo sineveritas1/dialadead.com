@@ -40,12 +40,12 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1985 · 6 nights
 
-- [March 27, 1985](https://dialadead.com/show/1985-03-27) — Nassau Coliseum, Uniondale, NY
+- [March 27, 1985](https://dialadead.com/show/1985-03-27) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [April 8, 1985](https://dialadead.com/show/1985-04-08) — The Spectrum, Philadelphia, PA
-- [April 14, 1985](https://dialadead.com/show/1985-04-14) — Irvine Meadows, Irvine, CA
+- [April 14, 1985](https://dialadead.com/show/1985-04-14) — Irvine Meadows Amphitheatre, Irvine, CA
 - [April 21, 1985](https://dialadead.com/show/1985-04-21) — Marin Veterans Memorial Auditorium, San Rafael, CA
-- [April 28, 1985](https://dialadead.com/show/1985-04-28) — Frost Amphitheatre, Palo Alto, CA
-- [December 31, 1985](https://dialadead.com/show/1985-12-31) — Oakland-Alameda County Coliseum, Oakland, CA
+- [April 28, 1985](https://dialadead.com/show/1985-04-28) — Frost Amphitheatre, Stanford University, Palo Alto, CA
+- [December 31, 1985](https://dialadead.com/show/1985-12-31) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1986 · 6 nights
 
@@ -54,7 +54,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 25, 1986](https://dialadead.com/show/1986-03-25) — The Spectrum, Philadelphia, PA
 - [March 30, 1986](https://dialadead.com/show/1986-03-30) — Providence Civic Center, Providence, RI
 - [April 18, 1986](https://dialadead.com/show/1986-04-18) — Berkeley Community Theatre, Berkeley, CA
-- [December 17, 1986](https://dialadead.com/show/1986-12-17) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
+- [December 17, 1986](https://dialadead.com/show/1986-12-17) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1987 · 17 nights
 
@@ -62,8 +62,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 23, 1987](https://dialadead.com/show/1987-03-23) — Hampton Coliseum, Hampton, VA
 - [March 31, 1987](https://dialadead.com/show/1987-03-31) — The Spectrum, Philadelphia, PA
 - [April 6, 1987](https://dialadead.com/show/1987-04-06) — Meadowlands Arena, East Rutherford, NJ
-- [April 11, 1987](https://dialadead.com/show/1987-04-11) — UIC Pavilion - University of Illinois, Chicago, IL
-- [April 19, 1987](https://dialadead.com/show/1987-04-19) — Irvine Meadows, Irvine, CA
+- [April 11, 1987](https://dialadead.com/show/1987-04-11) — UIC Pavilion, University of Illinois, Chicago, IL
+- [April 19, 1987](https://dialadead.com/show/1987-04-19) — Irvine Meadows Amphitheatre, Irvine, CA
 - [May 9, 1987](https://dialadead.com/show/1987-05-09) — Laguna Seca Raceway, Monterey, CA
 - [June 14, 1987](https://dialadead.com/show/1987-06-14) — Ventura County Fairgrounds, Ventura, CA
 - [June 26, 1987](https://dialadead.com/show/1987-06-26) — Alpine Valley Music Theatre, East Troy, WI

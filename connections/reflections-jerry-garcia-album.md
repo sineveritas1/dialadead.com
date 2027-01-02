@@ -10,10 +10,10 @@ A 50th anniversary edition of the album was released in 2026 as a three-disc LP 
 
 ## HEAR ITS SONGS LIVE
 
-- [It Must Have Been the Roses](https://dialadead.com/song/it-must-have-been-the-roses) 159
-- [Comes a Time](https://dialadead.com/song/comes-a-time) 68
-- [You Win Again](https://dialadead.com/song/you-win-again) 24
-- [They Love Each Other](https://dialadead.com/song/they-love-each-other) 224
+- [It Must Have Been the Roses](https://dialadead.com/song/it-must-have-been-the-roses) 161
+- [Comes a Time](https://dialadead.com/song/comes-a-time) 69
+- [You Win Again](https://dialadead.com/song/you-win-again) 25
+- [They Love Each Other](https://dialadead.com/song/they-love-each-other) 226
 - [Mission in the Rain](https://dialadead.com/song/mission-in-the-rain) 5
 
 ## THE FULL STORY

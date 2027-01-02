@@ -18,9 +18,8 @@ The Grateful Dead played Operator on 4 nights that survive on tape, from August 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 4:30[November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theater, Port Chester, NY
-- 4:28[November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theater, Port Chester, NY
-- 4:14[September 18, 1970](https://dialadead.com/show/1970-09-18) — Fillmore East, New York, NY
+- 4:30[November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theatre, Port Chester, NY
+- 4:28[November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theatre, Port Chester, NY
 - 2:56[August 18, 1970](https://dialadead.com/show/1970-08-18) — Fillmore West, San Francisco, CA
 
 ## EVERY NIGHT (4)
@@ -29,8 +28,8 @@ The Grateful Dead played Operator on 4 nights that survive on tape, from August 
 
 - [August 18, 1970](https://dialadead.com/show/1970-08-18) — Fillmore West, San Francisco, CA
 - [September 18, 1970](https://dialadead.com/show/1970-09-18) — Fillmore East, New York, NY
-- [November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theater, Port Chester, NY
-- [November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theater, Port Chester, NY
+- [November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theatre, Port Chester, NY
+- [November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theatre, Port Chester, NY
 
 ## ASK YOUR AI
 

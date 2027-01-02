@@ -18,11 +18,13 @@ The Grateful Dead played That Would Be Something on 17 nights that survive on ta
 
 ## LONGEST VERSIONS ON TAPE
 
-- 8:13[October 2, 1994](https://dialadead.com/show/1994-10-02) — Boston Garden, Boston, MA
+- 8:13*[October 2, 1994](https://dialadead.com/show/1994-10-02) — Boston Garden, Boston, MA
 - 7:21[June 24, 1995](https://dialadead.com/show/1995-06-24) — Robert F. Kennedy Stadium, Washington, DC
-- 6:50[March 28, 1994](https://dialadead.com/show/1994-03-28) — Nassau Coliseum, Uniondale, NY
+- 6:50[March 28, 1994](https://dialadead.com/show/1994-03-28) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - 6:15[June 2, 1995](https://dialadead.com/show/1995-06-02) — Shoreline Amphitheatre, Mountain View, CA
 - 5:57[June 14, 1994](https://dialadead.com/show/1994-06-14) — Memorial Stadium, Seattle, WA
+
+* Probably includes the jam that followed: the tape keeps both on one track.
 
 ## WHAT CAME NEXT
 
@@ -42,16 +44,16 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [June 8, 1993](https://dialadead.com/show/1993-06-08) — The Palace, Auburn Hills, MI
 - [September 17, 1993](https://dialadead.com/show/1993-09-17) — Madison Square Garden, New York, NY
-- [December 12, 1993](https://dialadead.com/show/1993-12-12) — San Diego International Sports Arena, San Diego, CA
+- [December 12, 1993](https://dialadead.com/show/1993-12-12) — San Diego Sports Arena, San Diego, CA
 
 ### 1994 · 6 nights
 
-- [March 28, 1994](https://dialadead.com/show/1994-03-28) — Nassau Coliseum, Uniondale, NY
+- [March 28, 1994](https://dialadead.com/show/1994-03-28) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [April 1, 1994](https://dialadead.com/show/1994-04-01) — The Omni, Atlanta, GA
 - [June 14, 1994](https://dialadead.com/show/1994-06-14) — Memorial Stadium, Seattle, WA
 - [October 2, 1994](https://dialadead.com/show/1994-10-02) — Boston Garden, Boston, MA
 - [October 7, 1994](https://dialadead.com/show/1994-10-07) — The Spectrum, Philadelphia, PA
-- [December 9, 1994](https://dialadead.com/show/1994-12-09) — Oakland-Alameda County Coliseum, Oakland, CA
+- [December 9, 1994](https://dialadead.com/show/1994-12-09) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1995 · 7 nights
 

@@ -21,8 +21,8 @@ The Grateful Dead played Heaven Help the Fool on 17 nights that survive on tape,
 - 8:14[October 31, 1980](https://dialadead.com/show/1980-10-31) — Radio City Music Hall, New York, NY
 - 7:51[October 18, 1980](https://dialadead.com/show/1980-10-18) — Saenger Performing Arts Center, New Orleans, LA
 - 7:40[October 27, 1980](https://dialadead.com/show/1980-10-27) — Radio City Music Hall, New York, NY
-- 7:27[October 7, 1980](https://dialadead.com/show/1980-10-07) — Warfield Theater, San Francisco, CA
-- 7:11[October 14, 1980](https://dialadead.com/show/1980-10-14) — Warfield Theater, San Francisco, CA
+- 7:27[October 7, 1980](https://dialadead.com/show/1980-10-07) — Warfield Theatre, San Francisco, CA
+- 7:11[October 14, 1980](https://dialadead.com/show/1980-10-14) — Warfield Theatre, San Francisco, CA
 
 ## WHAT CAME NEXT
 
@@ -38,15 +38,15 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1980 · 17 nights
 
-- [September 29, 1980](https://dialadead.com/show/1980-09-29) — Warfield Theater, San Francisco, CA
-- [September 30, 1980](https://dialadead.com/show/1980-09-30) — Warfield Theater, San Francisco, CA
+- [September 29, 1980](https://dialadead.com/show/1980-09-29) — Warfield Theatre, San Francisco, CA
+- [September 30, 1980](https://dialadead.com/show/1980-09-30) — Warfield Theatre, San Francisco, CA
 - [October 3, 1980](https://dialadead.com/show/1980-10-03) — Warfield Theatre, San Francisco, CA
-- [October 6, 1980](https://dialadead.com/show/1980-10-06) — Warfield Theater, San Francisco, CA
-- [October 7, 1980](https://dialadead.com/show/1980-10-07) — Warfield Theater, San Francisco, CA
-- [October 10, 1980](https://dialadead.com/show/1980-10-10) — Warfield Theater, San Francisco, CA
-- [October 11, 1980](https://dialadead.com/show/1980-10-11) — Warfield Theater, San Francisco, CA
-- [October 13, 1980](https://dialadead.com/show/1980-10-13) — Warfield Theater, San Francisco, CA
-- [October 14, 1980](https://dialadead.com/show/1980-10-14) — Warfield Theater, San Francisco, CA
+- [October 6, 1980](https://dialadead.com/show/1980-10-06) — Warfield Theatre, San Francisco, CA
+- [October 7, 1980](https://dialadead.com/show/1980-10-07) — Warfield Theatre, San Francisco, CA
+- [October 10, 1980](https://dialadead.com/show/1980-10-10) — Warfield Theatre, San Francisco, CA
+- [October 11, 1980](https://dialadead.com/show/1980-10-11) — Warfield Theatre, San Francisco, CA
+- [October 13, 1980](https://dialadead.com/show/1980-10-13) — Warfield Theatre, San Francisco, CA
+- [October 14, 1980](https://dialadead.com/show/1980-10-14) — Warfield Theatre, San Francisco, CA
 - [October 18, 1980](https://dialadead.com/show/1980-10-18) — Saenger Performing Arts Center, New Orleans, LA
 - [October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
 - [October 22, 1980](https://dialadead.com/show/1980-10-22) — Radio City Music Hall, New York, NY

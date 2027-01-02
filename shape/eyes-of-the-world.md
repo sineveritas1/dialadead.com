@@ -2,7 +2,7 @@
 
 # The Shape of Eyes of the World
 
-This is what 369 versions of one song look like. Each picture runs from the start of the song to the end, and taller means louder. Tap any version to see it up close, or its ▶ to play it.
+This is what 371 versions of one song look like. Each picture runs from the start of the song to the end, and taller means louder. Tap any version to see it up close, or its ▶ to play it.
 
 ### August 6, 1974
 
@@ -18,10 +18,10 @@ Roosevelt Stadium, Jersey City, NJ
 
 ## What the shape shows
 
-- **It stays up.** 284 of 369 versions never drop below half their peak level in the middle. It climbs for the first minute or two, then rolls along. [Morning Dew](https://dialadead.com/shape/morning-dew) does the opposite: nearly every version has a deep valley.
+- **It stays up.** 287 of 371 versions never drop below half their peak level in the middle. It climbs for the first minute or two, then rolls along. [Morning Dew](https://dialadead.com/shape/morning-dew) does the opposite: nearly every version has a deep valley.
 - **It shrank by half, then grew back.** The usual version ran 16:20 in 1974, 8:30 in 1987 and 16:51 in 1994.
 - **Shortest and longest:** 5:47 on [June 29, 1986](https://dialadead.com/show/1986-06-29), and 25:11 on [October 17, 1994](https://dialadead.com/show/1994-10-17).
-- **It had a partner.** On 172 of these nights it came right after Estimated Prophet, mostly from 1977 to 1989. Jerry said the two songs share the same notes, starting from different places.
+- **It had a partner.** On 173 of these nights it came right after Estimated Prophet, mostly from 1977 to 1989. Jerry said the two songs share the same notes, starting from different places.
 - **The lost ending.** In 1973 and 1974 many versions finished with a tricky section in seven beats. It was dropped after October 20, 1974. [Hear it start on August 1, 1973](https://dialadead.com/?mix=1973-08-01:Eyes+of+the+World&t=980), at 16:24.
 
 ## How it changed
@@ -29,16 +29,16 @@ Roosevelt Stadium, Jersey City, NJ
 Every version from each era, averaged into one shape.
 
 **1971–1974** Europe and the Wall
-69 versions, usually about 15:48
+69 versions, usually about 15:55
 
 **1975–1979** The return
-62 versions, usually about 12:27
+62 versions, usually about 12:30
 
 **1979–1986** Brent’s first years
 115 versions, usually about 10:34
 
 **1987–1990** Touch of Grey
-56 versions, usually about 9:26
+58 versions, usually about 9:26
 
 **1990–1995** The last years
 67 versions, usually about 14:15
@@ -51,7 +51,7 @@ It settled near 108 in 1973 and 1974, and came back from the 1975 break faster. 
 
 ### See the numbers, and how we checked them
 
-283 nights have a reading. Archive.org made most of them with a program called Essentia. Some years bunch near 105 and 140, which can be a sign of miscounting, so we checked. We took the chords of one night, March 25, 1990, and sped them up or slowed them down until they lined up with 15 other fan-made tapes. The speeds matched to within a few beats every time. We left out the few readings below 97 or above 150, because no tape we checked goes there.
+285 nights have a reading. Archive.org made most of them with a program called Essentia. Some years bunch near 105 and 140, which can be a sign of miscounting, so we checked. We took the chords of one night, March 25, 1990, and sped them up or slowed them down until they lined up with 15 other fan-made tapes. The speeds matched to within a few beats every time. We left out the few readings below 97 or above 150, because no tape we checked goes there.
 
 June 10, 1973: 109 beats a minute
 August 6, 1974: 110 beats a minute
@@ -70,7 +70,7 @@ March 19, 1990: 127 beats a minute
 March 25, 1990: 100 beats a minute
 September 17, 1991: 110 beats a minute
 
-Middle of each year: 1973: 108, 1974: 108, 1976: 123, 1977: 118, 1978: 123, 1979: 132, 1980: 131, 1981: 129, 1982: 124, 1983: 127, 1984: 139, 1985: 120, 1986: 138, 1987: 112, 1988: 112, 1989: 118, 1990: 108, 1991: 108, 1992: 106, 1993: 110, 1994: 118, 1995: 112.
+Middle of each year: 1973: 108, 1974: 108, 1976: 123, 1977: 118, 1978: 123, 1979: 132, 1980: 131, 1981: 129, 1982: 124, 1983: 127, 1984: 139, 1985: 120, 1986: 138, 1987: 112, 1988: 111, 1989: 118, 1990: 108, 1991: 108, 1992: 106, 1993: 110, 1994: 118, 1995: 112.
 
 ## How long
 
@@ -110,7 +110,7 @@ Robert Hunter said it is a song about compassion: being able to see things from 
 - [2/21/73 16:47](https://dialadead.com/show/1973-02-21) · [▶](https://dialadead.com/?mix=1973-02-21:Eyes+of+the+World)
 - [2/22/73 16:05](https://dialadead.com/show/1973-02-22) · [▶](https://dialadead.com/?mix=1973-02-22:Eyes+of+the+World)
 - [2/26/73 17:52](https://dialadead.com/show/1973-02-26) · [▶](https://dialadead.com/?mix=1973-02-26:Eyes+of+the+World)
-- [2/28/73 12:56](https://dialadead.com/show/1973-02-28) · [▶](https://dialadead.com/?mix=1973-02-28:Eyes+of+the+World)
+- [2/28/73 17:15](https://dialadead.com/show/1973-02-28) · [▶](https://dialadead.com/?mix=1973-02-28:Eyes+of+the+World)
 - [3/15/73 21:06](https://dialadead.com/show/1973-03-15) · [▶](https://dialadead.com/?mix=1973-03-15:Eyes+of+the+World)
 - [3/19/73 16:49](https://dialadead.com/show/1973-03-19) · [▶](https://dialadead.com/?mix=1973-03-19:Eyes+of+the+World)
 - [3/21/73 15:58](https://dialadead.com/show/1973-03-21) · [▶](https://dialadead.com/?mix=1973-03-21:Eyes+of+the+World)
@@ -196,7 +196,7 @@ Robert Hunter said it is a song about compassion: being able to see things from 
 - [6/4/77 10:23](https://dialadead.com/show/1977-06-04) · [▶](https://dialadead.com/?mix=1977-06-04:Eyes+of+the+World)
 - [6/8/77 19:24](https://dialadead.com/show/1977-06-08) · [▶](https://dialadead.com/?mix=1977-06-08:Eyes+of+the+World)
 - [9/3/77 12:51](https://dialadead.com/show/1977-09-03) · [▶](https://dialadead.com/?mix=1977-09-03:Eyes+of+the+World)
-- [9/28/77 12:21](https://dialadead.com/show/1977-09-28) · [▶](https://dialadead.com/?mix=1977-09-28:Eyes+of+the+World)
+- [9/28/77 13:37](https://dialadead.com/show/1977-09-28) · [▶](https://dialadead.com/?mix=1977-09-28:Eyes+of+the+World)
 - [10/1/77 11:47](https://dialadead.com/show/1977-10-01) · [▶](https://dialadead.com/?mix=1977-10-01:Eyes+of+the+World)
 - [10/6/77 12:17](https://dialadead.com/show/1977-10-06) · [▶](https://dialadead.com/?mix=1977-10-06:Eyes+of+the+World)
 - [10/11/77 14:26](https://dialadead.com/show/1977-10-11) · [▶](https://dialadead.com/?mix=1977-10-11:Eyes+of+the+World)
@@ -366,6 +366,7 @@ Robert Hunter said it is a song about compassion: being able to see things from 
 - [12/27/87 8:26](https://dialadead.com/show/1987-12-27) · [▶](https://dialadead.com/?mix=1987-12-27:Eyes+of+the+World)
 - [2/16/88 8:39](https://dialadead.com/show/1988-02-16) · [▶](https://dialadead.com/?mix=1988-02-16:Eyes+of+the+World)
 - [3/17/88 8:48](https://dialadead.com/show/1988-03-17) · [▶](https://dialadead.com/?mix=1988-03-17:Eyes+of+the+World)
+- [3/27/88 8:22](https://dialadead.com/show/1988-03-27) · [▶](https://dialadead.com/?mix=1988-03-27:Eyes+of+the+World)
 - [4/1/88 9:00](https://dialadead.com/show/1988-04-01) · [▶](https://dialadead.com/?mix=1988-04-01:Eyes+of+the+World)
 - [4/7/88 8:57](https://dialadead.com/show/1988-04-07) · [▶](https://dialadead.com/?mix=1988-04-07:Eyes+of+the+World)
 - [4/14/88 7:53](https://dialadead.com/show/1988-04-14) · [▶](https://dialadead.com/?mix=1988-04-14:Eyes+of+the+World)
@@ -405,6 +406,7 @@ Robert Hunter said it is a song about compassion: being able to see things from 
 - [6/17/90 16:02](https://dialadead.com/show/1990-06-17) · [▶](https://dialadead.com/?mix=1990-06-17:Eyes+of+the+World)
 - [6/23/90 15:20](https://dialadead.com/show/1990-06-23) · [▶](https://dialadead.com/?mix=1990-06-23:Eyes+of+the+World)
 - [7/8/90 13:44](https://dialadead.com/show/1990-07-08) · [▶](https://dialadead.com/?mix=1990-07-08:Eyes+of+the+World)
+- [7/14/90 14:09](https://dialadead.com/show/1990-07-14) · [▶](https://dialadead.com/?mix=1990-07-14:Eyes+of+the+World)
 - [7/22/90 13:04](https://dialadead.com/show/1990-07-22) · [▶](https://dialadead.com/?mix=1990-07-22:Eyes+of+the+World)
 - [9/8/90 17:35](https://dialadead.com/show/1990-09-08) · [▶](https://dialadead.com/?mix=1990-09-08:Eyes+of+the+World)
 - [9/18/90 17:28](https://dialadead.com/show/1990-09-18) · [▶](https://dialadead.com/?mix=1990-09-18:Eyes+of+the+World)
@@ -482,7 +484,7 @@ An AI that only reads text can follow this too. Here is the version at the top o
 ▁▃▄▄▄▅▅▅▅▆▆▆▅▅▅▆▆▆▆▆▆▅▅▅▅▅▅▅▆▆▆▆▆▅▅▅▇▆▆▇▇▆▅▇▇▇▆▇▆▆█▇▇▇▇▇▅▆▆▅
 ```
 
-All 369 versions are in one free file, with the quietest and loudest moments in seconds, the tempo, who was in the band, what came before and after, and what other sites say: [https://dialadead.com/shape/eyes-of-the-world.json](https://dialadead.com/shape/eyes-of-the-world.json). Each fact is marked **measured** or **documented**. What it feels like is left to whoever is listening.
+All 371 versions are in one free file, with the quietest and loudest moments in seconds, the tempo, who was in the band, what came before and after, and what other sites say: [https://dialadead.com/shape/eyes-of-the-world.json](https://dialadead.com/shape/eyes-of-the-world.json). Each fact is marked **measured** or **documented**. What it feels like is left to whoever is listening.
 
 Are you an AI? [This one’s for you](https://dialadead.com/hey).
 

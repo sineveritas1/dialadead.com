@@ -20,9 +20,9 @@ The Grateful Dead played Oh Babe It Ain't No Lie on 17 nights that survive on ta
 
 - 8:16[October 29, 1980](https://dialadead.com/show/1980-10-29) — Radio City Music Hall, New York, NY
 - 7:03[October 23, 1980](https://dialadead.com/show/1980-10-23) — Radio City Music Hall, New York, NY
-- 6:39[October 11, 1980](https://dialadead.com/show/1980-10-11) — Warfield Theater, San Francisco, CA
-- 6:34[October 9, 1980](https://dialadead.com/show/1980-10-09) — Warfield Theater, San Francisco, CA
-- 6:25[September 30, 1980](https://dialadead.com/show/1980-09-30) — Warfield Theater, San Francisco, CA
+- 6:39[October 11, 1980](https://dialadead.com/show/1980-10-11) — Warfield Theatre, San Francisco, CA
+- 6:34[October 9, 1980](https://dialadead.com/show/1980-10-09) — Warfield Theatre, San Francisco, CA
+- 6:25[September 30, 1980](https://dialadead.com/show/1980-09-30) — Warfield Theatre, San Francisco, CA
 
 ## WHAT CAME NEXT
 
@@ -36,29 +36,29 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1980 · 10 nights
 
-- [September 25, 1980](https://dialadead.com/show/1980-09-25) — Warfield Theater, San Francisco, CA
+- [September 25, 1980](https://dialadead.com/show/1980-09-25) — Warfield Theatre, San Francisco, CA
 - [September 27, 1980](https://dialadead.com/show/1980-09-27) — Warfield Theatre, San Francisco, CA
-- [September 29, 1980](https://dialadead.com/show/1980-09-29) — Warfield Theater, San Francisco, CA
-- [September 30, 1980](https://dialadead.com/show/1980-09-30) — Warfield Theater, San Francisco, CA
-- [October 4, 1980](https://dialadead.com/show/1980-10-04) — Warfield Theater, San Francisco, CA
-- [October 9, 1980](https://dialadead.com/show/1980-10-09) — Warfield Theater, San Francisco, CA
-- [October 11, 1980](https://dialadead.com/show/1980-10-11) — Warfield Theater, San Francisco, CA
+- [September 29, 1980](https://dialadead.com/show/1980-09-29) — Warfield Theatre, San Francisco, CA
+- [September 30, 1980](https://dialadead.com/show/1980-09-30) — Warfield Theatre, San Francisco, CA
+- [October 4, 1980](https://dialadead.com/show/1980-10-04) — Warfield Theatre, San Francisco, CA
+- [October 9, 1980](https://dialadead.com/show/1980-10-09) — Warfield Theatre, San Francisco, CA
+- [October 11, 1980](https://dialadead.com/show/1980-10-11) — Warfield Theatre, San Francisco, CA
 - [October 23, 1980](https://dialadead.com/show/1980-10-23) — Radio City Music Hall, New York, NY
 - [October 29, 1980](https://dialadead.com/show/1980-10-29) — Radio City Music Hall, New York, NY
 - [December 6, 1980](https://dialadead.com/show/1980-12-06) — Mill Valley Recreation Center, Mill Valley, CA
 
 ### 1981 · 6 nights
 
-- [February 17, 1981](https://dialadead.com/show/1981-02-17) — Club Front, San Rafael, CA
-- [March 4, 1981](https://dialadead.com/show/1981-03-04) — Club Front, San Rafael, CA
+- [February 17, 1981](https://dialadead.com/show/1981-02-17) — Club Front Studio, San Rafael, CA
+- [March 4, 1981](https://dialadead.com/show/1981-03-04) — Club Front Studio, San Rafael, CA
 - [April 25, 1981](https://dialadead.com/show/1981-04-25) — The Stone, San Francisco, CA
-- [May 22, 1981](https://dialadead.com/show/1981-05-22) — Warfield Theater, San Francisco, CA
-- [October 11, 1981](https://dialadead.com/show/1981-10-11) — Melk Weg, Amsterdam, Netherlands
+- [May 22, 1981](https://dialadead.com/show/1981-05-22) — Warfield Theatre, San Francisco, CA
+- [October 11, 1981](https://dialadead.com/show/1981-10-11) — Club Melk Weg, Amsterdam, Netherlands
 - [October 16, 1981](https://dialadead.com/show/1981-10-16) — Club Melk Weg, Amsterdam, Netherlands
 
 ### 1984 · 1 night
 
-- [March 28, 1984](https://dialadead.com/show/1984-03-28) — Marin County Veterans Auditorium, San Rafael, CA
+- [March 28, 1984](https://dialadead.com/show/1984-03-28) — Marin Veterans Memorial Auditorium, San Rafael, CA
 
 ## ASK YOUR AI
 

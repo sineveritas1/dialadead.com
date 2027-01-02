@@ -6,35 +6,35 @@
 
 ## HEAR ITS SONGS LIVE
 
-- [Caution (Do Not Stop on Tracks)](https://dialadead.com/song/caution-do-not-stop-on-tracks) 50
-- [Viola Lee Blues](https://dialadead.com/song/viola-lee-blues) 27
+- [Caution (Do Not Stop on Tracks)](https://dialadead.com/song/caution-do-not-stop-on-tracks) 51
+- [Viola Lee Blues](https://dialadead.com/song/viola-lee-blues) 28
 - [Cream Puff War](https://dialadead.com/song/cream-puff-war) 13
-- [Dancing in the Street](https://dialadead.com/song/dancing-in-the-street) 118
-- [Deep Elem Blues](https://dialadead.com/song/deep-elem-blues) 45
-- [Morning Dew](https://dialadead.com/song/morning-dew) 246
-- [Dark Star](https://dialadead.com/song/dark-star) 212
+- [Dancing in the Street](https://dialadead.com/song/dancing-in-the-street) 120
+- [Deep Elem Blues](https://dialadead.com/song/deep-elem-blues) 46
+- [Morning Dew](https://dialadead.com/song/morning-dew) 249
+- [Dark Star](https://dialadead.com/song/dark-star) 214
 - [Doin' That Rag](https://dialadead.com/song/doin-that-rag) 40
-- [Not Fade Away](https://dialadead.com/song/not-fade-away) 538
-- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 316
-- [High Time](https://dialadead.com/song/high-time) 129
-- [Bird Song](https://dialadead.com/song/bird-song) 299
-- [Ramble On Rose](https://dialadead.com/song/ramble-on-rose) 314
-- [Comes a Time](https://dialadead.com/song/comes-a-time) 68
-- [Tomorrow Is Forever](https://dialadead.com/song/tomorrow-is-forever) 9
-- [Here Comes Sunshine](https://dialadead.com/song/here-comes-sunshine) 63
-- [Let It Grow](https://dialadead.com/song/let-it-grow) 265
-- [Scarlet Begonias](https://dialadead.com/song/scarlet-begonias) 314
-- [Franklin's Tower](https://dialadead.com/song/franklins-tower) 222
-- [Samson and Delilah](https://dialadead.com/song/samson-and-delilah) 363
-- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 385
-- [Shakedown Street](https://dialadead.com/song/shakedown-street) 163
-- [Althea](https://dialadead.com/song/althea) 271
+- [Not Fade Away](https://dialadead.com/song/not-fade-away) 540
+- [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 318
+- [High Time](https://dialadead.com/song/high-time) 130
+- [Bird Song](https://dialadead.com/song/bird-song) 303
+- [Comes a Time](https://dialadead.com/song/comes-a-time) 69
+- [Ramble On Rose](https://dialadead.com/song/ramble-on-rose) 316
+- [Tomorrow Is Forever](https://dialadead.com/song/tomorrow-is-forever) 10
+- [Here Comes Sunshine](https://dialadead.com/song/here-comes-sunshine) 64
+- [Let It Grow](https://dialadead.com/song/let-it-grow) 266
+- [Scarlet Begonias](https://dialadead.com/song/scarlet-begonias) 317
+- [Franklin's Tower](https://dialadead.com/song/franklins-tower) 223
+- [Samson and Delilah](https://dialadead.com/song/samson-and-delilah) 364
+- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 390
+- [Shakedown Street](https://dialadead.com/song/shakedown-street) 164
+- [Althea](https://dialadead.com/song/althea) 273
 - [Lost Sailor](https://dialadead.com/song/lost-sailor) 146
-- [Feel Like a Stranger](https://dialadead.com/song/feel-like-a-stranger) 203
-- [My Brother Esau](https://dialadead.com/song/my-brother-esau) 100
+- [Feel Like a Stranger](https://dialadead.com/song/feel-like-a-stranger) 207
+- [My Brother Esau](https://dialadead.com/song/my-brother-esau) 103
 - [Visions of Johanna](https://dialadead.com/song/visions-of-johanna) 8
-- [Blow Away](https://dialadead.com/song/blow-away) 23
-- [So Many Roads](https://dialadead.com/song/so-many-roads) 54
+- [Blow Away](https://dialadead.com/song/blow-away) 24
+- [So Many Roads](https://dialadead.com/song/so-many-roads) 55
 - [Broken Arrow](https://dialadead.com/song/broken-arrow) 35
 
 ## THE FULL STORY

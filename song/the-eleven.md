@@ -2,9 +2,9 @@
 
 # The Eleven
 
-The Grateful Dead played The Eleven on 82 nights that survive on tape, from January 17, 1968 to April 24, 1970. The most on tape from one year is 57, in 1969.
+The Grateful Dead played The Eleven on 83 nights that survive on tape, from January 17, 1968 to April 24, 1970. The most on tape from one year is 57, in 1969.
 
-**82** nights on tape
+**83** nights on tape
 
 **[Jan 17, 1968](https://dialadead.com/show/1968-01-17)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played The Eleven on 82 nights that survive on tape, from Janu
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1968: 20, 1969: 57, 1970: 5
+1968: 21, 1969: 57, 1970: 5
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -36,12 +36,13 @@ The songs that most often followed The Eleven in the same set, out of 100 times 
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (82)
+## EVERY NIGHT (83)
 
-### 1968 · 20 nights
+### 1968 · 21 nights
 
 - [January 17, 1968](https://dialadead.com/show/1968-01-17) — Carousel Ballroom, San Francisco, CA
 - [January 22, 1968](https://dialadead.com/show/1968-01-22) — Eagles Auditorium, Seattle, WA
+- [February 3, 1968](https://dialadead.com/show/1968-02-03) — The Crystal Ballroom, Portland, OR
 - [February 14, 1968](https://dialadead.com/show/1968-02-14) — Carousel Ballroom, San Francisco, CA
 - [March 16, 1968](https://dialadead.com/show/1968-03-16) — Carousel Ballroom, San Francisco, CA
 - [March 30, 1968](https://dialadead.com/show/1968-03-30) — Carousel Ballroom, San Francisco, CA
@@ -51,10 +52,10 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [August 23, 1968](https://dialadead.com/show/1968-08-23) — Shrine Auditorium, Los Angeles, CA
 - [August 28, 1968](https://dialadead.com/show/1968-08-28) — Avalon Ballroom, San Francisco, CA
 - [September 2, 1968](https://dialadead.com/show/1968-09-02) — Betty Nelson's Organic Raspberry Farm, Sultan, WA
-- [September 20, 1968](https://dialadead.com/show/1968-09-20) — Berkeley Community Theater, Berkeley, CA
+- [September 20, 1968](https://dialadead.com/show/1968-09-20) — Berkeley Community Theatre, Berkeley, CA
 - [October 12, 1968](https://dialadead.com/show/1968-10-12) — Avalon Ballroom, San Francisco, CA
 - [October 13, 1968](https://dialadead.com/show/1968-10-13) — Avalon Ballroom, San Francisco, CA
-- [October 20, 1968](https://dialadead.com/show/1968-10-20) — Greek Theatre, U. Of California, Berkeley, CA
+- [October 20, 1968](https://dialadead.com/show/1968-10-20) — Greek Theatre, University of California, Berkeley, CA
 - [November 6, 1968](https://dialadead.com/show/1968-11-06) — Pacific High Recording, San Mateo, CA
 - [November 22, 1968](https://dialadead.com/show/1968-11-22) — Columbus Veterans Hall, Columbus, OH
 - [December 7, 1968](https://dialadead.com/show/1968-12-07) — Bellarmine College, Louisville, KY
@@ -68,9 +69,9 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [January 26, 1969](https://dialadead.com/show/1969-01-26) — Avalon Ballroom, San Francisco, CA
 - [February 2, 1969](https://dialadead.com/show/1969-02-02) — Labor Temple, Minneapolis, MN
 - [February 4, 1969](https://dialadead.com/show/1969-02-04) — The Music Box, Omaha, NE
-- [February 5, 1969](https://dialadead.com/show/1969-02-05) — Soldiers & Sailors Memorial Auditorium, Kansas City, KS
+- [February 5, 1969](https://dialadead.com/show/1969-02-05) — Soldiers and Sailors Memorial Hall, Kansas City, KS
 - [February 6, 1969](https://dialadead.com/show/1969-02-06) — Kiel Auditorium, St. Louis, MO
-- [February 7, 1969](https://dialadead.com/show/1969-02-07) — Stanley Theater, Pittsburgh, PA
+- [February 7, 1969](https://dialadead.com/show/1969-02-07) — Stanley Theatre, Pittsburgh, PA
 - [February 12, 1969](https://dialadead.com/show/1969-02-12) — Fillmore East, New York, NY
 - [February 14, 1969](https://dialadead.com/show/1969-02-14) — Electric Factory, Philadelphia, PA
 - [February 15, 1969](https://dialadead.com/show/1969-02-15) — Electric Factory, Philadelphia, PA
@@ -123,7 +124,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1970 · 5 nights
 
-- [January 2, 1970](https://dialadead.com/show/1970-01-02) — Fillmore East (Early and Late Shows), New York, NY
+- [January 2, 1970](https://dialadead.com/show/1970-01-02) — Fillmore East, New York, NY
 - [January 17, 1970](https://dialadead.com/show/1970-01-17) — Oregon State University, Corvallis, OR
 - [February 5, 1970](https://dialadead.com/show/1970-02-05) — Fillmore West, San Francisco, CA
 - [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York, NY

@@ -19,7 +19,7 @@ The Grateful Dead played Nobody's Fault But Mine on 16 nights that survive on ta
 ## LONGEST VERSIONS ON TAPE
 
 - 5:54[December 19, 1973](https://dialadead.com/show/1973-12-19) — Curtis Hixon Convention Hall, Tampa, FL
-- 5:31[December 19, 1994](https://dialadead.com/show/1994-12-19) — Sports Arena, Los Angeles, CA
+- 5:31[December 19, 1994](https://dialadead.com/show/1994-12-19) — Los Angeles Sports Arena, Los Angeles, CA
 - 5:14[December 8, 1973](https://dialadead.com/show/1973-12-08) — Cameron Indoor Stadium, Duke U, Durham, NC
 - 5:14[May 17, 1974](https://dialadead.com/show/1974-05-17) — P.N.E. Coliseum, Vancouver, BC, Canada
 - 4:48[September 3, 1985](https://dialadead.com/show/1985-09-03) — Starlight Theatre, Kansas City, MO
@@ -78,11 +78,11 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1993 · 1 night
 
-- [December 12, 1993](https://dialadead.com/show/1993-12-12) — San Diego International Sports Arena, San Diego, CA
+- [December 12, 1993](https://dialadead.com/show/1993-12-12) — San Diego Sports Arena, San Diego, CA
 
 ### 1994 · 1 night
 
-- [December 19, 1994](https://dialadead.com/show/1994-12-19) — Sports Arena, Los Angeles, CA
+- [December 19, 1994](https://dialadead.com/show/1994-12-19) — Los Angeles Sports Arena, Los Angeles, CA
 
 ## ASK YOUR AI
 

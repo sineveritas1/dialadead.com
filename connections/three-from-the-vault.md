@@ -9,7 +9,7 @@ The album was mastered from the 16-track concert soundboard tapes. Although the 
 ## HEAR THE NIGHTS IT NAMES
 
 - [February 19, 1971](https://dialadead.com/show/1971-02-19) — Capitol Theatre, Port Chester, NY
-- [February 23, 1971](https://dialadead.com/show/1971-02-23) — Capitol Theater, Port Chester, NY
+- [February 23, 1971](https://dialadead.com/show/1971-02-23) — Capitol Theatre, Port Chester, NY
 - [October 20, 1974](https://dialadead.com/show/1974-10-20) — Winterland Arena, San Francisco, CA
 
 ## THE FULL STORY

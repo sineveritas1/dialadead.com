@@ -30,11 +30,11 @@ Story from [“I'm a King Bee” on Wikipedia](https://en.wikipedia.org/wiki/I'm
 
 ## LONGEST VERSIONS ON TAPE
 
-- 10:31[November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theater, Port Chester, NY
+- 10:31[November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theatre, Port Chester, NY
 - 10:22[March 24, 1971](https://dialadead.com/show/1971-03-24) — Winterland Arena, San Francisco, CA
+- 9:17[February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theatre, Port Chester, NY
 - 9:13[April 18, 1969](https://dialadead.com/show/1969-04-18) — Purdue University, Lafayette, IN
 - 9:13[July 4, 1969](https://dialadead.com/show/1969-07-04) — Electric Theater, Chicago, IL
-- 9:12[February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theater, Port Chester, NY
 
 ## WHAT CAME NEXT
 
@@ -79,8 +79,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [January 24, 1970](https://dialadead.com/show/1970-01-24) — Honolulu Civic Auditorium, Honolulu, HI
 - [March 1, 1970](https://dialadead.com/show/1970-03-01) — Family Dog at the Great Highway, San Francisco, CA
 - [May 7, 1970](https://dialadead.com/show/1970-05-07) — Dupont Gymnasium M.I.T., Cambridge, MA
-- [November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theater, Port Chester, NY
-- [November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theater, Port Chester, NY
+- [November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theatre, Port Chester, NY
+- [November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theatre, Port Chester, NY
 - [November 16, 1970](https://dialadead.com/show/1970-11-16) — Fillmore East, New York, NY
 - [November 20, 1970](https://dialadead.com/show/1970-11-20) — The Palestra, U. of Rochester, Rochester, NY
 - [November 23, 1970](https://dialadead.com/show/1970-11-23) — Anderson Theatre, New York, NY
@@ -89,8 +89,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1971 · 7 nights
 
-- [February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theater, Port Chester, NY
-- [February 24, 1971](https://dialadead.com/show/1971-02-24) — Capitol Theater, Port Chester, NY
+- [February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theatre, Port Chester, NY
+- [February 24, 1971](https://dialadead.com/show/1971-02-24) — Capitol Theatre, Port Chester, NY
 - [March 3, 1971](https://dialadead.com/show/1971-03-03) — Fillmore West, San Francisco, CA
 - [March 24, 1971](https://dialadead.com/show/1971-03-24) — Winterland Arena, San Francisco, CA
 - [April 5, 1971](https://dialadead.com/show/1971-04-05) — Manhattan Center, New York, NY
@@ -99,7 +99,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1993 · 1 night
 
-- [December 8, 1993](https://dialadead.com/show/1993-12-08) — Sports Arena, Los Angeles, CA
+- [December 8, 1993](https://dialadead.com/show/1993-12-08) — Los Angeles Sports Arena, Los Angeles, CA
 
 ### 1994 · 1 night
 

@@ -2,9 +2,9 @@
 
 # The Mighty Quinn (Quinn the Eskimo)
 
-The Grateful Dead played The Mighty Quinn (Quinn the Eskimo) on 55 nights that survive on tape, from December 30, 1985 to July 2, 1995. The most on tape from one year is 12, in 1987. The longest gap between tapes is 2.1 years, from June 11, 1992 to July 29, 1994.
+The Grateful Dead played The Mighty Quinn (Quinn the Eskimo) on 58 nights that survive on tape, from December 30, 1985 to July 2, 1995. The most on tape from one year is 14, in 1987. The longest gap between tapes is 2.1 years, from June 11, 1992 to July 29, 1994.
 
-**55** nights on tape
+**58** nights on tape
 
 **[Dec 30, 1985](https://dialadead.com/show/1985-12-30)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played The Mighty Quinn (Quinn the Eskimo) on 55 nights that s
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1985: 1, 1986: 9, 1987: 12, 1988: 9, 1989: 5, 1990: 3, 1991: 7, 1992: 3, 1994: 2, 1995: 4
+1985: 1, 1986: 9, 1987: 14, 1988: 9, 1989: 6, 1990: 3, 1991: 7, 1992: 3, 1994: 2, 1995: 4
 
 ## THE STORY
 
@@ -32,61 +32,64 @@ Story from [“Quinn the Eskimo (Mighty Quinn)” on Wikipedia](https://en.wikip
 
 - 6:21[July 2, 1989](https://dialadead.com/show/1989-07-02) — Sullivan Stadium, Foxboro, MA
 - 5:57[March 22, 1995](https://dialadead.com/show/1995-03-22) — Charlotte Coliseum, Charlotte, NC
-- 5:43[December 29, 1988](https://dialadead.com/show/1988-12-29) — Oakland-Alameda County Coliseum, Oakland, CA
+- 5:43[December 29, 1988](https://dialadead.com/show/1988-12-29) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - 5:42[March 8, 1992](https://dialadead.com/show/1992-03-08) — Capital Centre, Landover, MD
 - 5:37[July 18, 1989](https://dialadead.com/show/1989-07-18) — Alpine Valley Music Theatre, East Troy, WI
 
-## EVERY NIGHT (55)
+## EVERY NIGHT (58)
 
 ### 1985 · 1 night
 
-- [December 30, 1985](https://dialadead.com/show/1985-12-30) — Oakland-Alameda County Coliseum, Oakland, CA
+- [December 30, 1985](https://dialadead.com/show/1985-12-30) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1986 · 9 nights
 
 - [February 9, 1986](https://dialadead.com/show/1986-02-09) — Henry J. Kaiser Convention Center, Oakland, CA
 - [March 19, 1986](https://dialadead.com/show/1986-03-19) — Hampton Coliseum, Hampton, VA
 - [March 30, 1986](https://dialadead.com/show/1986-03-30) — Providence Civic Center, Providence, RI
-- [April 12, 1986](https://dialadead.com/show/1986-04-12) — Irvine Meadows, Irvine, CA
-- [April 19, 1986](https://dialadead.com/show/1986-04-19) — Berkeley Community Theater, Berkeley, CA
-- [May 10, 1986](https://dialadead.com/show/1986-05-10) — Frost Amphitheatre - Stanford University, Palo Alto, CA
-- [June 20, 1986](https://dialadead.com/show/1986-06-20) — Greek Theatre, U. Of California, Berkeley, CA
+- [April 12, 1986](https://dialadead.com/show/1986-04-12) — Irvine Meadows Amphitheatre, Irvine, CA
+- [April 19, 1986](https://dialadead.com/show/1986-04-19) — Berkeley Community Theatre, Berkeley, CA
+- [May 10, 1986](https://dialadead.com/show/1986-05-10) — Frost Amphitheatre, Stanford University, Palo Alto, CA
+- [June 20, 1986](https://dialadead.com/show/1986-06-20) — Greek Theatre, University of California, Berkeley, CA
 - [June 30, 1986](https://dialadead.com/show/1986-06-30) — Riverbend Music Center, Cincinnati, OH
 - [December 27, 1986](https://dialadead.com/show/1986-12-27) — Henry J. Kaiser Convention Center, Oakland, CA
 
-### 1987 · 12 nights
+### 1987 · 14 nights
 
 - [March 3, 1987](https://dialadead.com/show/1987-03-03) — Henry J. Kaiser Convention Center, Oakland, CA
 - [March 26, 1987](https://dialadead.com/show/1987-03-26) — Hartford Civic Center, Hartford, CT
 - [March 29, 1987](https://dialadead.com/show/1987-03-29) — The Spectrum, Philadelphia, PA
 - [April 7, 1987](https://dialadead.com/show/1987-04-07) — Meadowlands Arena, East Rutherford, NJ
-- [April 17, 1987](https://dialadead.com/show/1987-04-17) — Irvine Meadows Amphitheatre, Laguna Hills, CA
-- [May 3, 1987](https://dialadead.com/show/1987-05-03) — Frost Amphitheatre - Stanford University, Palo Alto, CA
+- [April 17, 1987](https://dialadead.com/show/1987-04-17) — Irvine Meadows Amphitheatre, Irvine, CA
+- [May 3, 1987](https://dialadead.com/show/1987-05-03) — Frost Amphitheatre, Stanford University, Palo Alto, CA
 - [June 14, 1987](https://dialadead.com/show/1987-06-14) — Ventura County Fairgrounds, Ventura, CA
 - [June 28, 1987](https://dialadead.com/show/1987-06-28) — Alpine Valley Music Theatre, East Troy, WI
+- [August 12, 1987](https://dialadead.com/show/1987-08-12) — Red Rocks Amphitheatre, Morrison, CO
 - [August 20, 1987](https://dialadead.com/show/1987-08-20) — Park West Ski Resort, Park City, UT
 - [September 9, 1987](https://dialadead.com/show/1987-09-09) — Providence Civic Center, Providence, RI
+- [October 3, 1987](https://dialadead.com/show/1987-10-03) — Shoreline Amphitheatre, Mountain View, CA
 - [November 14, 1987](https://dialadead.com/show/1987-11-14) — Long Beach Arena, Long Beach, CA
-- [December 27, 1987](https://dialadead.com/show/1987-12-27) — Oakland-Alameda County Coliseum, Oakland, CA
+- [December 27, 1987](https://dialadead.com/show/1987-12-27) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1988 · 9 nights
 
-- [February 14, 1988](https://dialadead.com/show/1988-02-14) — Henry J Kaiser Convention Center, Oakland, CA
-- [March 28, 1988](https://dialadead.com/show/1988-03-28) — Coliseum, Hampton, VA
+- [February 14, 1988](https://dialadead.com/show/1988-02-14) — Henry J. Kaiser Convention Center, Oakland, CA
+- [March 28, 1988](https://dialadead.com/show/1988-03-28) — Hampton Coliseum, Hampton, VA
 - [June 22, 1988](https://dialadead.com/show/1988-06-22) — Alpine Valley Music Theatre, East Troy, WI
 - [July 2, 1988](https://dialadead.com/show/1988-07-02) — Oxford Plains Speedway, Oxford, ME
 - [September 9, 1988](https://dialadead.com/show/1988-09-09) — The Spectrum, Philadelphia, PA
 - [September 19, 1988](https://dialadead.com/show/1988-09-19) — Madison Square Garden, New York, NY
-- [October 16, 1988](https://dialadead.com/show/1988-10-16) — Bayfront Center, St. Petersburg, FL
+- [October 16, 1988](https://dialadead.com/show/1988-10-16) — Bayfront Center Arena, St. Petersburg, FL
 - [December 11, 1988](https://dialadead.com/show/1988-12-11) — Long Beach Arena, Long Beach, CA
-- [December 29, 1988](https://dialadead.com/show/1988-12-29) — Oakland-Alameda County Coliseum, Oakland, CA
+- [December 29, 1988](https://dialadead.com/show/1988-12-29) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
-### 1989 · 5 nights
+### 1989 · 6 nights
 
-- [April 28, 1989](https://dialadead.com/show/1989-04-28) — Irvine Meadows, Laguna Hills, CA
+- [April 5, 1989](https://dialadead.com/show/1989-04-05) — Crisler Arena, University of Michigan, Ann Arbor, MI
+- [April 28, 1989](https://dialadead.com/show/1989-04-28) — Irvine Meadows Amphitheatre, Irvine, CA
 - [July 2, 1989](https://dialadead.com/show/1989-07-02) — Sullivan Stadium, Foxboro, MA
 - [July 18, 1989](https://dialadead.com/show/1989-07-18) — Alpine Valley Music Theatre, East Troy, WI
-- [August 17, 1989](https://dialadead.com/show/1989-08-17) — Greek Theatre, U. Of California, Berkeley, CA
+- [August 17, 1989](https://dialadead.com/show/1989-08-17) — Greek Theatre, University of California, Berkeley, CA
 - [September 29, 1989](https://dialadead.com/show/1989-09-29) — Shoreline Amphitheatre, Mountain View, CA
 
 ### 1990 · 3 nights
@@ -97,17 +100,17 @@ Story from [“Quinn the Eskimo (Mighty Quinn)” on Wikipedia](https://en.wikip
 
 ### 1991 · 7 nights
 
-- [February 20, 1991](https://dialadead.com/show/1991-02-20) — Oakland-Alameda County Coliseum, Oakland, CA
+- [February 20, 1991](https://dialadead.com/show/1991-02-20) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [April 5, 1991](https://dialadead.com/show/1991-04-05) — The Omni, Atlanta, GA
 - [May 11, 1991](https://dialadead.com/show/1991-05-11) — Shoreline Amphitheatre, Mountain View, CA
-- [June 19, 1991](https://dialadead.com/show/1991-06-19) — Pine Knob Music Theater, Clarkston, MI
+- [June 19, 1991](https://dialadead.com/show/1991-06-19) — Pine Knob Music Theatre, Clarkston, MI
 - [September 9, 1991](https://dialadead.com/show/1991-09-09) — Madison Square Garden, New York, NY
 - [September 25, 1991](https://dialadead.com/show/1991-09-25) — Boston Garden, Boston, MA
-- [October 30, 1991](https://dialadead.com/show/1991-10-30) — Oakland-Alameda County Coliseum, Oakland, CA
+- [October 30, 1991](https://dialadead.com/show/1991-10-30) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1992 · 3 nights
 
-- [February 24, 1992](https://dialadead.com/show/1992-02-24) — Oakland Coliseum Arena, Oakland, CA
+- [February 24, 1992](https://dialadead.com/show/1992-02-24) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [March 8, 1992](https://dialadead.com/show/1992-03-08) — Capital Centre, Landover, MD
 - [June 11, 1992](https://dialadead.com/show/1992-06-11) — Knickerbocker Arena, Albany, NY
 

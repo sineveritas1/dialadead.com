@@ -2,9 +2,9 @@
 
 # If the Shoe Fits
 
-The Grateful Dead played If the Shoe Fits on 16 nights that survive on tape, from June 9, 1994 to March 24, 1995. The most on tape from one year is 14, in 1994.
+The Grateful Dead played If the Shoe Fits on 17 nights that survive on tape, from June 9, 1994 to March 24, 1995. The most on tape from one year is 15, in 1994.
 
-**16** nights on tape
+**17** nights on tape
 
 **[Jun 9, 1994](https://dialadead.com/show/1994-06-09)** first on tape
 
@@ -14,15 +14,15 @@ The Grateful Dead played If the Shoe Fits on 16 nights that survive on tape, fro
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1994: 14, 1995: 2
+1994: 15, 1995: 2
 
 ## LONGEST VERSIONS ON TAPE
 
 - 7:37[March 24, 1995](https://dialadead.com/show/1995-03-24) — Charlotte Coliseum, Charlotte, NC
 - 7:23[October 2, 1994](https://dialadead.com/show/1994-10-02) — Boston Garden, Boston, MA
 - 7:19[October 6, 1994](https://dialadead.com/show/1994-10-06) — The Spectrum, Philadelphia, PA
-- 7:16[December 11, 1994](https://dialadead.com/show/1994-12-11) — Oakland-Alameda County Coliseum, Oakland, CA
-- 6:56[August 3, 1994](https://dialadead.com/show/1994-08-03) — Giants Stadium, East Rutherford, NJ
+- 7:16[December 11, 1994](https://dialadead.com/show/1994-12-11) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 6:53[July 24, 1994](https://dialadead.com/show/1994-07-24) — Soldier Field, Chicago, IL
 
 ## WHAT CAME NEXT
 
@@ -32,14 +32,15 @@ The songs that most often followed If the Shoe Fits in the same set, out of 17 t
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (16)
+## EVERY NIGHT (17)
 
-### 1994 · 14 nights
+### 1994 · 15 nights
 
-- [June 9, 1994](https://dialadead.com/show/1994-06-09) — Cal Expo, Sacramento, CA
+- [June 9, 1994](https://dialadead.com/show/1994-06-09) — Cal Expo Amphitheatre, Sacramento, CA
 - [June 19, 1994](https://dialadead.com/show/1994-06-19) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [June 25, 1994](https://dialadead.com/show/1994-06-25) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - [July 2, 1994](https://dialadead.com/show/1994-07-02) — Shoreline Amphitheatre, Mountain View, CA
+- [July 16, 1994](https://dialadead.com/show/1994-07-16) — Robert F. Kennedy Stadium, Washington, DC
 - [July 21, 1994](https://dialadead.com/show/1994-07-21) — Deer Creek Music Center, Noblesville, IN
 - [July 24, 1994](https://dialadead.com/show/1994-07-24) — Soldier Field, Chicago, IL
 - [August 3, 1994](https://dialadead.com/show/1994-08-03) — Giants Stadium, East Rutherford, NJ
@@ -49,7 +50,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 11, 1994](https://dialadead.com/show/1994-10-11) — USAir Arena, Landover, MD
 - [October 19, 1994](https://dialadead.com/show/1994-10-19) — Madison Square Garden, New York, NY
 - [December 1, 1994](https://dialadead.com/show/1994-12-01) — McNichols Sports Arena, Denver, CO
-- [December 11, 1994](https://dialadead.com/show/1994-12-11) — Oakland-Alameda County Coliseum, Oakland, CA
+- [December 11, 1994](https://dialadead.com/show/1994-12-11) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1995 · 2 nights
 

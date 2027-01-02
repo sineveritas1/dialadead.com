@@ -20,7 +20,7 @@ The Grateful Dead played Clementine on 4 nights that survive on tape, from Janua
 
 - 10:56[January 26, 1969](https://dialadead.com/show/1969-01-26) — Avalon Ballroom, San Francisco, CA
 - 8:32[January 23, 1968](https://dialadead.com/show/1968-01-23) — Eagles Auditorium, Seattle, WA
-- 7:46[February 2, 1968](https://dialadead.com/show/1968-02-02) — Crystal Ballroom, Portland, OR
+- 7:46[February 2, 1968](https://dialadead.com/show/1968-02-02) — The Crystal Ballroom, Portland, OR
 - 6:11[January 20, 1968](https://dialadead.com/show/1968-01-20) — The Eureka Municipal Auditorium, Eureka, CA
 
 ## EVERY NIGHT (4)
@@ -29,7 +29,7 @@ The Grateful Dead played Clementine on 4 nights that survive on tape, from Janua
 
 - [January 20, 1968](https://dialadead.com/show/1968-01-20) — The Eureka Municipal Auditorium, Eureka, CA
 - [January 23, 1968](https://dialadead.com/show/1968-01-23) — Eagles Auditorium, Seattle, WA
-- [February 2, 1968](https://dialadead.com/show/1968-02-02) — Crystal Ballroom, Portland, OR
+- [February 2, 1968](https://dialadead.com/show/1968-02-02) — The Crystal Ballroom, Portland, OR
 
 ### 1969 · 1 night
 

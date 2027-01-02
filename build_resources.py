@@ -11,7 +11,7 @@ TITLE = 'Grateful Dead agentic resources: AI tools, open data and archives'
 DESC = 'Grateful Dead resources your AI agent can use: a free MCP server that plays 2,000+ shows, a setlist API with no key, open data, and the best archives, setlists and essays for people.'
 OURS = [('/agents', 'Dial-A-Dead MCP server', 'The connector for Claude, ChatGPT, Gemini, Grok, Cursor and other AI apps. It streams live music from Archive.org in the chat, builds playlists, looks up setlists and answers history questions. Free, with no key.', 'https://dialadead.com/mcp'),
         ('/.well-known/agent-card.json', 'Dial-A-Dead A2A agent', 'The same lookups for agents that talk to other agents.', 'https://dialadead.com/a2a'),
-        ('/shows', 'Every show, with setlists', 'One page for 2,388 nights: 2,025 to play, 2,036 with the setlist in order, and the free JSON API behind it. No key.', 'https://dialadead.com/api/setlist?date=1977-05-08'),
+        ('/shows', 'Every show, with setlists', 'One page for 2,388 nights: 2,025 to play, 2,035 with the setlist in order, and the free JSON API behind it. No key.', 'https://dialadead.com/api/setlist?date=1977-05-08'),
         ('/openapi.json', 'Open API', 'Shows, setlists, songs, history and connections over plain web requests, described in OpenAPI. No key.', 'https://dialadead.com/openapi.json'),
         ('/data', 'Dead Data', 'CSV files of shows, songs, performances, longest versions, how each night measured and the nights most alike, free to reuse with credit (CC BY 4.0).', None),
         ('/llms.txt', 'llms.txt', 'A short guide to all of this, written for AI models to read.', None),

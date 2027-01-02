@@ -17,9 +17,9 @@ San Diego, CA
 - [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 4
 - [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 4
 - [Dire Wolf](https://dialadead.com/song/dire-wolf) 4
+- [Black Peter](https://dialadead.com/song/black-peter) 4
 - [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 4
 - [Promised Land](https://dialadead.com/song/promised-land) 4
-- [Mexicali Blues](https://dialadead.com/song/mexicali-blues) 4
 
 ## EVERY NIGHT (10)
 

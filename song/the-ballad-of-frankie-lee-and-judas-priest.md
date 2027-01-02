@@ -20,8 +20,8 @@ The Grateful Dead played The Ballad Of Frankie Lee And Judas Priest on 2 nights 
 
 ### 1987 · 2 nights
 
-- [June 1, 1987](https://dialadead.com/show/1987-06-01) — Club Front, San Rafael, CA
-- [July 10, 1987](https://dialadead.com/show/1987-07-10) — John F Kennedy Stadium, Philadelphia, PA
+- [June 1, 1987](https://dialadead.com/show/1987-06-01) — Club Front Studio, San Rafael, CA
+- [July 10, 1987](https://dialadead.com/show/1987-07-10) — John F. Kennedy Stadium, Philadelphia, PA
 
 ## ASK YOUR AI
 

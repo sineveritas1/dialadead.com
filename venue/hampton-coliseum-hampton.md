@@ -39,7 +39,7 @@ Other performers include: The Who, Bon Jovi, Led Zeppelin, Van Halen, Iron Maide
 - [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 6
 - [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 6
 - [Mexicali Blues](https://dialadead.com/song/mexicali-blues) 6
-- [U.S. Blues](https://dialadead.com/song/us-blues) 6
+- [Eyes of the World](https://dialadead.com/song/eyes-of-the-world) 6
 
 ## EVERY NIGHT (21)
 

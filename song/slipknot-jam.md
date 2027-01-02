@@ -25,7 +25,7 @@ The Grateful Dead played Slipknot! Jam on 3 nights that survive on tape, from Fe
 
 ### 1983 · 1 night
 
-- [April 22, 1983](https://dialadead.com/show/1983-04-22) — Veterans' Memorial Coliseum, New Haven, CT
+- [April 22, 1983](https://dialadead.com/show/1983-04-22) — Veterans Memorial Coliseum, New Haven, CT
 
 ## ASK YOUR AI
 

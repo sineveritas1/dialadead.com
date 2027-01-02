@@ -21,7 +21,7 @@ The Grateful Dead played We Can Run on 22 nights that survive on tape, from Febr
 - 7:57[April 3, 1990](https://dialadead.com/show/1990-04-03) — The Omni, Atlanta, GA
 - 7:50[March 19, 1990](https://dialadead.com/show/1990-03-19) — Hartford Civic Center, Hartford, CT
 - 7:42[December 10, 1989](https://dialadead.com/show/1989-12-10) — Great Western LA Forum, Inglewood, CA
-- 7:23[August 19, 1989](https://dialadead.com/show/1989-08-19) — Greek Theatre, U. Of California, Berkeley, CA
+- 7:23[August 19, 1989](https://dialadead.com/show/1989-08-19) — Greek Theatre, University of California, Berkeley, CA
 - 7:21[July 10, 1990](https://dialadead.com/show/1990-07-10) — Carter-Finley Stadium, Raleigh, NC
 
 ## WHAT CAME NEXT
@@ -36,18 +36,18 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1989 · 17 nights
 
-- [February 5, 1989](https://dialadead.com/show/1989-02-05) — Henry J Kaiser Convention Center, Oakland, CA
-- [February 7, 1989](https://dialadead.com/show/1989-02-07) — Henry J Kaiser Convention Center, Oakland, CA
+- [February 5, 1989](https://dialadead.com/show/1989-02-05) — Henry J. Kaiser Convention Center, Oakland, CA
+- [February 7, 1989](https://dialadead.com/show/1989-02-07) — Henry J. Kaiser Convention Center, Oakland, CA
 - [February 11, 1989](https://dialadead.com/show/1989-02-11) — Great Western LA Forum, Inglewood, CA
 - [March 27, 1989](https://dialadead.com/show/1989-03-27) — The Omni, Atlanta, GA
-- [April 2, 1989](https://dialadead.com/show/1989-04-02) — Civic Arena, Pittsburgh, PA
+- [April 2, 1989](https://dialadead.com/show/1989-04-02) — Pittsburgh Civic Arena, Pittsburgh, PA
 - [April 11, 1989](https://dialadead.com/show/1989-04-11) — Rosemont Horizon, Rosemont, IL
-- [April 30, 1989](https://dialadead.com/show/1989-04-30) — Irvine Meadows, Irvine, CA
+- [April 30, 1989](https://dialadead.com/show/1989-04-30) — Irvine Meadows Amphitheatre, Irvine, CA
 - [June 19, 1989](https://dialadead.com/show/1989-06-19) — Shoreline Amphitheatre, Mountain View, CA
 - [July 2, 1989](https://dialadead.com/show/1989-07-02) — Sullivan Stadium, Foxboro, MA
 - [July 15, 1989](https://dialadead.com/show/1989-07-15) — Deer Creek Music Center, Noblesville, IN
 - [August 5, 1989](https://dialadead.com/show/1989-08-05) — Cal Expo Amphitheatre, Sacramento, CA
-- [August 19, 1989](https://dialadead.com/show/1989-08-19) — Greek Theatre, U. Of California, Berkeley, CA
+- [August 19, 1989](https://dialadead.com/show/1989-08-19) — Greek Theatre, University of California, Berkeley, CA
 - [September 29, 1989](https://dialadead.com/show/1989-09-29) — Shoreline Amphitheatre, Mountain View, CA
 - [October 9, 1989](https://dialadead.com/show/1989-10-09) — Hampton Coliseum, Hampton, VA
 - [October 14, 1989](https://dialadead.com/show/1989-10-14) — Meadowlands Arena, East Rutherford, NJ
@@ -57,7 +57,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1990 · 5 nights
 
 - [March 19, 1990](https://dialadead.com/show/1990-03-19) — Hartford Civic Center, Hartford, CT
-- [March 29, 1990](https://dialadead.com/show/1990-03-29) — Nassau Coliseum, Uniondale, NY
+- [March 29, 1990](https://dialadead.com/show/1990-03-29) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [April 3, 1990](https://dialadead.com/show/1990-04-03) — The Omni, Atlanta, GA
 - [June 16, 1990](https://dialadead.com/show/1990-06-16) — Shoreline Amphitheatre, Mountain View, CA
 - [July 10, 1990](https://dialadead.com/show/1990-07-10) — Carter-Finley Stadium, Raleigh, NC

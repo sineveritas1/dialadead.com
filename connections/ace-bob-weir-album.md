@@ -6,11 +6,11 @@ Ace is the debut album by [Grateful Dead](https://dialadead.com/connections/grat
 
 ## HEAR ITS SONGS LIVE
 
-- [Greatest Story Ever Told](https://dialadead.com/song/greatest-story-ever-told) 275
-- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 589
-- [Mexicali Blues](https://dialadead.com/song/mexicali-blues) 432
-- [One More Saturday Night](https://dialadead.com/song/one-more-saturday-night) 330
-- [Cassidy](https://dialadead.com/song/cassidy) 333
+- [Greatest Story Ever Told](https://dialadead.com/song/greatest-story-ever-told) 277
+- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 592
+- [Mexicali Blues](https://dialadead.com/song/mexicali-blues) 437
+- [One More Saturday Night](https://dialadead.com/song/one-more-saturday-night) 334
+- [Cassidy](https://dialadead.com/song/cassidy) 336
 
 ## THE FULL STORY
 

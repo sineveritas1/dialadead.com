@@ -2,11 +2,11 @@
 
 # Funiculi Funicula
 
-The Grateful Dead played Funiculi Funicula on 16 nights that survive on tape, from June 7, 1977 to April 29, 1989. The most on tape from one year is 5, in 1978. The longest gap between tapes is 4.9 years, from April 8, 1982 to March 2, 1987.
+The Grateful Dead played Funiculi Funicula on 18 nights that survive on tape, from May 15, 1977 to April 29, 1989. The most on tape from one year is 6, in 1977. The longest gap between tapes is 4.9 years, from April 8, 1982 to March 2, 1987.
 
-**16** nights on tape
+**18** nights on tape
 
-**[Jun 7, 1977](https://dialadead.com/show/1977-06-07)** first on tape
+**[May 15, 1977](https://dialadead.com/show/1977-05-15)** first on tape
 
 **[Apr 29, 1989](https://dialadead.com/show/1989-04-29)** last on tape
 
@@ -14,32 +14,34 @@ The Grateful Dead played Funiculi Funicula on 16 nights that survive on tape, fr
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1977: 4, 1978: 5, 1981: 1, 1982: 1, 1987: 4, 1989: 1
+1977: 6, 1978: 5, 1981: 1, 1982: 1, 1987: 4, 1989: 1
 
 ## LONGEST VERSIONS ON TAPE
 
 - 3:13[March 2, 1987](https://dialadead.com/show/1987-03-02) — Henry J. Kaiser Convention Center, Oakland, CA
 - 2:46[April 21, 1978](https://dialadead.com/show/1978-04-21) — Rupp Arena, Lexington Center, Lexington, KY
-- 2:43[December 28, 1978](https://dialadead.com/show/1978-12-28) — Golden Hall, Community Concorse, San Diego, CA
-- 2:42[October 2, 1977](https://dialadead.com/show/1977-10-02) — Paramount Theater, Portland, OR
+- 2:43[December 28, 1978](https://dialadead.com/show/1978-12-28) — Golden Hall, San Diego Community Concourse, San Diego, CA
+- 2:42[October 2, 1977](https://dialadead.com/show/1977-10-02) — Paramount Theatre, Portland, OR
 - 2:22[June 7, 1977](https://dialadead.com/show/1977-06-07) — Winterland Arena, San Francisco, CA
 
-## EVERY NIGHT (16)
+## EVERY NIGHT (18)
 
-### 1977 · 4 nights
+### 1977 · 6 nights
 
+- [May 15, 1977](https://dialadead.com/show/1977-05-15) — St. Louis Arena, St. Louis, MO
+- [May 22, 1977](https://dialadead.com/show/1977-05-22) — The Sportatorium, Pembroke Pines, FL
 - [June 7, 1977](https://dialadead.com/show/1977-06-07) — Winterland Arena, San Francisco, CA
 - [June 9, 1977](https://dialadead.com/show/1977-06-09) — Winterland Arena, San Francisco, CA
-- [October 2, 1977](https://dialadead.com/show/1977-10-02) — Paramount Theater, Portland, OR
+- [October 2, 1977](https://dialadead.com/show/1977-10-02) — Paramount Theatre, Portland, OR
 - [December 31, 1977](https://dialadead.com/show/1977-12-31) — Winterland Arena, San Francisco, CA
 
 ### 1978 · 5 nights
 
 - [April 12, 1978](https://dialadead.com/show/1978-04-12) — Cameron Indoor Stadium, Duke U, Durham, NC
 - [April 21, 1978](https://dialadead.com/show/1978-04-21) — Rupp Arena, Lexington Center, Lexington, KY
-- [May 17, 1978](https://dialadead.com/show/1978-05-17) — Uptown Theater, Chicago, IL
-- [November 21, 1978](https://dialadead.com/show/1978-11-21) — Community War Memorial Auditorium, Rochester, NY
-- [December 28, 1978](https://dialadead.com/show/1978-12-28) — Golden Hall, Community Concorse, San Diego, CA
+- [May 17, 1978](https://dialadead.com/show/1978-05-17) — Uptown Theatre, Chicago, IL
+- [November 21, 1978](https://dialadead.com/show/1978-11-21) — Rochester Community War Memorial Auditorium, Rochester, NY
+- [December 28, 1978](https://dialadead.com/show/1978-12-28) — Golden Hall, San Diego Community Concourse, San Diego, CA
 
 ### 1981 · 1 night
 
@@ -47,7 +49,7 @@ The Grateful Dead played Funiculi Funicula on 16 nights that survive on tape, fr
 
 ### 1982 · 1 night
 
-- [April 8, 1982](https://dialadead.com/show/1982-04-08) — Onongada County War Memorial, Syracuse, NY
+- [April 8, 1982](https://dialadead.com/show/1982-04-08) — Onondaga County War Memorial, Syracuse, NY
 
 ### 1987 · 4 nights
 
@@ -58,7 +60,7 @@ The Grateful Dead played Funiculi Funicula on 16 nights that survive on tape, fr
 
 ### 1989 · 1 night
 
-- [April 29, 1989](https://dialadead.com/show/1989-04-29) — Irvine Meadows, Laguna Hills, CA
+- [April 29, 1989](https://dialadead.com/show/1989-04-29) — Irvine Meadows Amphitheatre, Irvine, CA
 
 ## ASK YOUR AI
 

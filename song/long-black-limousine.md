@@ -19,7 +19,7 @@ The Grateful Dead played Long Black Limousine on 4 nights that survive on tape, 
 ## LONGEST VERSIONS ON TAPE
 
 - 5:46[January 31, 1970](https://dialadead.com/show/1970-01-31) — The Warehouse, New Orleans, LA
-- 5:10[May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East (Late Show), New York, NY
+- 5:10[May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
 - 5:05[December 26, 1969](https://dialadead.com/show/1969-12-26) — McFarlin Auditorium, S.M.U., Dallas, TX
 - 4:25[December 19, 1969](https://dialadead.com/show/1969-12-19) — Fillmore Auditorium, San Francisco, CA
 
@@ -33,7 +33,7 @@ The Grateful Dead played Long Black Limousine on 4 nights that survive on tape, 
 ### 1970 · 2 nights
 
 - [January 31, 1970](https://dialadead.com/show/1970-01-31) — The Warehouse, New Orleans, LA
-- [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East (Late Show), New York, NY
+- [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
 
 ## ASK YOUR AI
 

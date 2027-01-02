@@ -26,9 +26,9 @@ The [Grateful Dead](https://dialadead.com/connections/grateful-dead) played the 
 - [Ramble On Rose](https://dialadead.com/song/ramble-on-rose) 5
 - [Peggy-O](https://dialadead.com/song/peggy-o) 5
 - [Good Lovin'](https://dialadead.com/song/good-lovin) 4
+- [Johnny B. Goode](https://dialadead.com/song/johnny-b-goode) 4
 - [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 4
 - [Around and Around](https://dialadead.com/song/around-and-around) 4
-- [Johnny B. Goode](https://dialadead.com/song/johnny-b-goode) 4
 - [Deal](https://dialadead.com/song/deal) 4
 
 ## EVERY NIGHT (9)

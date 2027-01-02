@@ -22,11 +22,11 @@ In addition, there are many significantly extended tracks, including fourteen tr
 ## HEAR THE NIGHTS IT NAMES
 
 - [January 30, 1970](https://dialadead.com/show/1970-01-30) — The Warehouse, New Orleans, LA
-- [February 18, 1971](https://dialadead.com/show/1971-02-18) — Capitol Theater, Port Chester, NY
+- [February 18, 1971](https://dialadead.com/show/1971-02-18) — Capitol Theatre, Port Chester, NY
 - [October 19, 1971](https://dialadead.com/show/1971-10-19) — Northrop Auditorium, U. of Minn., Minneapolis, MN
 - [December 31, 1971](https://dialadead.com/show/1971-12-31) — Winterland Arena, San Francisco, CA
 - [October 20, 1974](https://dialadead.com/show/1974-10-20) — Winterland Arena, San Francisco, CA
-- [February 17, 1979](https://dialadead.com/show/1979-02-17) — Oakland Coliseum Arena, Oakland, CA
+- [February 17, 1979](https://dialadead.com/show/1979-02-17) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [April 22, 1979](https://dialadead.com/show/1979-04-22) — Spartan Stadium, San Jose State U, San Jose, CA
 - [July 23, 1990](https://dialadead.com/show/1990-07-23) — World Music Theater, Tinley Park, IL
 - [September 7, 1990](https://dialadead.com/show/1990-09-07) — Richfield Coliseum, Richfield, OH

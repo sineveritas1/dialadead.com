@@ -6,21 +6,21 @@ Selections from the Arista Years is a compilation album that chronicles the [Gra
 
 ## HEAR ITS SONGS LIVE
 
-- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 385
-- [Fire on the Mountain](https://dialadead.com/song/fire-on-the-mountain) 257
-- [Passenger](https://dialadead.com/song/passenger) 100
-- [I Need a Miracle](https://dialadead.com/song/i-need-a-miracle) 272
-- [Shakedown Street](https://dialadead.com/song/shakedown-street) 163
-- [Alabama Getaway](https://dialadead.com/song/alabama-getaway) 139
-- [West L.A. Fadeaway](https://dialadead.com/song/west-la-fadeaway) 139
-- [Touch of Grey](https://dialadead.com/song/touch-of-grey) 208
-- [Throwing Stones](https://dialadead.com/song/throwing-stones) 261
-- [Hell in a Bucket](https://dialadead.com/song/hell-in-a-bucket) 213
+- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 390
+- [Fire on the Mountain](https://dialadead.com/song/fire-on-the-mountain) 258
+- [Passenger](https://dialadead.com/song/passenger) 101
+- [Shakedown Street](https://dialadead.com/song/shakedown-street) 164
+- [I Need a Miracle](https://dialadead.com/song/i-need-a-miracle) 273
+- [Alabama Getaway](https://dialadead.com/song/alabama-getaway) 140
+- [West L.A. Fadeaway](https://dialadead.com/song/west-la-fadeaway) 140
+- [Touch of Grey](https://dialadead.com/song/touch-of-grey) 212
+- [Throwing Stones](https://dialadead.com/song/throwing-stones) 266
+- [Hell in a Bucket](https://dialadead.com/song/hell-in-a-bucket) 215
 - [Black Muddy River](https://dialadead.com/song/black-muddy-river) 65
 - [Built to Last](https://dialadead.com/song/built-to-last) 19
-- [Foolish Heart](https://dialadead.com/song/foolish-heart) 86
+- [Foolish Heart](https://dialadead.com/song/foolish-heart) 87
 - [Standing on the Moon](https://dialadead.com/song/standing-on-the-moon) 76
-- [Picasso Moon](https://dialadead.com/song/picasso-moon) 76
+- [Picasso Moon](https://dialadead.com/song/picasso-moon) 77
 
 ## THE FULL STORY
 

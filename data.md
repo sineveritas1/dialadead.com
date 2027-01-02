@@ -6,7 +6,7 @@ Pick a song to see the years it was played, when it vanished and when it came ba
 
 Shown here: Dark Star
 
-**212** nights on tape
+**214** nights on tape
 
 **Nov 14, 1967** first on tape
 
@@ -14,7 +14,7 @@ Shown here: Dark Star
 
 Longest gap between tapes: Jul 13, 1984 to Oct 9, 1989.
 
-[Play its last night, Mar 30, 1994](https://dialadead.com/?date=1994-03-30) · [Play all 212 in order](https://dialadead.com/?song=Dark+Star) · [See every date](https://dialadead.com/song/dark-star)
+[Play its last night, Mar 30, 1994](https://dialadead.com/?date=1994-03-30) · [Play all 214 in order](https://dialadead.com/?song=Dark+Star) · [See every date](https://dialadead.com/song/dark-star)
 
 ### See the numbers
 
@@ -24,9 +24,9 @@ Longest gap between tapes: Jul 13, 1984 to Oct 9, 1989.
 | 1966 | 0 |
 | 1967 | 1 |
 | 1968 | 22 |
-| 1969 | 64 |
+| 1969 | 65 |
 | 1970 | 22 |
-| 1971 | 10 |
+| 1971 | 11 |
 | 1972 | 31 |
 | 1973 | 18 |
 | 1974 | 6 |
@@ -60,9 +60,11 @@ Longest gap between tapes: Jul 13, 1984 to Oct 9, 1989.
 | --- | --- |
 | [May 11, 1972](https://dialadead.com/?date=1972-05-11) | 47:11 |
 | [Dec 6, 1973](https://dialadead.com/?date=1973-12-06) | 43:27 |
-| [Sep 21, 1972](https://dialadead.com/?date=1972-09-21) | 37:21 |
-| [Nov 11, 1973](https://dialadead.com/?date=1973-11-11) | 35:46 |
+| [Sep 21, 1972](https://dialadead.com/?date=1972-09-21) | 37:21* |
+| [Nov 11, 1973](https://dialadead.com/?date=1973-11-11) | 35:46* |
 | [May 25, 1972](https://dialadead.com/?date=1972-05-25) | 34:30 |
+
+* Probably includes the jam that followed: the tape keeps both on one track.
 
 ## Gone for years, then back
 
@@ -117,18 +119,18 @@ The longest gaps between two nights on tape, for songs found on 40 or more.
 
 ## Two nights that felt the same
 
-Every full show has five numbers: how long it ran, minutes a song, how much ran together, its biggest comeback, and Jerry or Bobby. We compared all 1,766 nights that have all five. These pairs came out closest.
+Every full show has five numbers: how long it ran, minutes a song, how much ran together, its biggest comeback, and Jerry or Bobby. We compared all 1,778 nights that have all five. These pairs came out closest.
 
 | Nights | Gap |
 | --- | --- |
-| [Apr 30, 1977](https://dialadead.com/show/1977-04-30) and [Feb 24, 1995](https://dialadead.com/show/1995-02-24)The Palladium · Oakland-Alameda County Coliseum | 1.6 |
-| [May 9, 1978](https://dialadead.com/show/1978-05-09) and [Apr 1, 1993](https://dialadead.com/show/1993-04-01)Onongada County War Memorial · Nassau Coliseum | 1.6 |
+| [Apr 30, 1977](https://dialadead.com/show/1977-04-30) and [Feb 24, 1995](https://dialadead.com/show/1995-02-24)The Palladium · Oakland-Alameda County Coliseum Arena | 1.0 |
+| [May 9, 1978](https://dialadead.com/show/1978-05-09) and [Apr 1, 1993](https://dialadead.com/show/1993-04-01)Onondaga County War Memorial · Nassau Veterans Memorial Coliseum | 1.6 |
 | [May 1, 1980](https://dialadead.com/show/1980-05-01) and [Dec 2, 1992](https://dialadead.com/show/1992-12-02)Greensboro Coliseum · McNichols Sports Arena | 1.6 |
-| [Oct 2, 1972](https://dialadead.com/show/1972-10-02) and [Oct 21, 1978](https://dialadead.com/show/1978-10-21)Springfield Civic Center · Winterland Arena | 1.8 |
+| [Aug 22, 1968](https://dialadead.com/show/1968-08-22) and [Sep 22, 1988](https://dialadead.com/show/1988-09-22)Fillmore West · Madison Square Garden | 2.0 |
 | [Mar 1, 1969](https://dialadead.com/show/1969-03-01) and [Apr 19, 1983](https://dialadead.com/show/1983-04-19)Fillmore West · Alfond Arena, U of Maine | 2.0 |
-| [Nov 11, 1971](https://dialadead.com/show/1971-11-11) and [Oct 13, 1990](https://dialadead.com/show/1990-10-13)Atlanta Municipal Auditorium · Ice Stadium | 2.0 |
-| [Jul 21, 1972](https://dialadead.com/show/1972-07-21) and [Jul 17, 1994](https://dialadead.com/show/1994-07-17)Paramount Northwest Theater · RFK Stadium | 2.0 |
-| [May 16, 1980](https://dialadead.com/show/1980-05-16) and [Jul 21, 1984](https://dialadead.com/show/1984-07-21)Nassau Coliseum · Ventura County Fairgrounds | 2.0 |
+| [Dec 19, 1969](https://dialadead.com/show/1969-12-19) and [Dec 8, 1989](https://dialadead.com/show/1989-12-08)Fillmore Auditorium · Great Western LA Forum | 2.0 |
+| [May 16, 1980](https://dialadead.com/show/1980-05-16) and [Jul 21, 1984](https://dialadead.com/show/1984-07-21)Nassau Veterans Memorial Coliseum · Ventura County Fairgrounds | 2.0 |
+| [Jul 14, 1970](https://dialadead.com/show/1970-07-14) and [Dec 29, 1977](https://dialadead.com/show/1977-12-29)Euphoria Ballroom · Winterland Arena | 2.2 |
 
 Each number is ranked from 0 to 100 against the shows around it, so a night from 1977 can match one from 1995. The gap is the average difference between the two nights. Zero would be a perfect match.
 
@@ -136,24 +138,24 @@ Each number is ranked from 0 to 100 against the shows around it, so a night from
 
 | File | Size |
 | --- | --- |
-| [shows.csv](https://dialadead.com/datasets/shows.csv)2,025 concerts: date, venue, city, recording type, Archive.org ID and play link | 283 KB |
-| [songs.csv](https://dialadead.com/datasets/songs.csv)386 songs: shows on tape, first and last date, longest gap | 26 KB |
-| [longest_versions.csv](https://dialadead.com/datasets/longest_versions.csv)Up to 10 longest tracks for each of 376 songs | 201 KB |
-| [performances.csv](https://dialadead.com/datasets/performances.csv)37,050 rows: every song on every indexed night | 964 KB |
-| [feel.csv](https://dialadead.com/datasets/feel.csv)2,084 nights: the five numbers behind each orb, and where each ranks against the shows around it. “part” in the column known means we only have a piece of that night | 264 KB |
-| [closest_nights.csv](https://dialadead.com/datasets/closest_nights.csv)1,288 pairs: each full night and the one that measured most like it, closest first | 138 KB |
-| [song_shapes.csv](https://dialadead.com/datasets/song_shapes.csv)Every version of Morning Dew and Eyes of the World: length, tempo, quietest moment and a line that shows how loud it was from start to end | 157 KB |
+| [shows.csv](https://dialadead.com/datasets/shows.csv)2,025 concerts: date, venue, city, recording type, Archive.org ID and play link | 286 KB |
+| [songs.csv](https://dialadead.com/datasets/songs.csv)388 songs: shows on tape, first and last date, longest gap | 26 KB |
+| [longest_versions.csv](https://dialadead.com/datasets/longest_versions.csv)Up to 10 longest tracks for each of 378 songs | 209 KB |
+| [performances.csv](https://dialadead.com/datasets/performances.csv)37,387 rows: every song on every indexed night | 974 KB |
+| [feel.csv](https://dialadead.com/datasets/feel.csv)2,084 nights: the five numbers behind each orb, and where each ranks against the shows around it. “part” in the column known means we only have a piece of that night | 267 KB |
+| [closest_nights.csv](https://dialadead.com/datasets/closest_nights.csv)1,299 pairs: each full night and the one that measured most like it, closest first | 143 KB |
+| [song_shapes.csv](https://dialadead.com/datasets/song_shapes.csv)Every version of Morning Dew and Eyes of the World: length, tempo, quietest moment and a line that shows how loud it was from start to end | 160 KB |
 
 ### More, as JSON
 
 | File | Size |
 | --- | --- |
 | [Setlists in the order played](https://dialadead.com/setlists/1977.json)One file a year, 1965 to 1995. Source: gdshowsdb, MIT license | 30 KB |
-| [Orbs](https://dialadead.com/orbs.json)Every orb’s numbers, ranks and five colors | 600 KB |
-| [The Shape of Morning Dew](https://dialadead.com/shape/morning-dew.json)Every version in full: loudness, tempo, who was in the band, the songs either side | 360 KB |
-| [The Shape of Eyes of the World](https://dialadead.com/shape/eyes-of-the-world.json)The same for Eyes of the World | 521 KB |
-| [The song remembers](https://dialadead.com/remembers.json)Eyes of the World, one night at a time. The voice is imagined, the facts are real | 275 KB |
-| [Nights and topics](https://dialadead.com/connections/nights.json)Each date with its venue page and the topics tied to it | 132 KB |
+| [Orbs](https://dialadead.com/orbs.json)Every orb’s numbers, ranks and five colors | 601 KB |
+| [The Shape of Morning Dew](https://dialadead.com/shape/morning-dew.json)Every version in full: loudness, tempo, who was in the band, the songs either side | 365 KB |
+| [The Shape of Eyes of the World](https://dialadead.com/shape/eyes-of-the-world.json)The same for Eyes of the World | 525 KB |
+| [The song remembers](https://dialadead.com/remembers.json)Eyes of the World, one night at a time. The voice is imagined, the facts are real | 277 KB |
+| [Nights and topics](https://dialadead.com/connections/nights.json)Each date with its venue page and the topics tied to it | 133 KB |
 
 AI assistants can read every one of the CSV tables in a chat, with sorting and search, through the [Dial-A-Dead connector](https://dialadead.com/agents). Ask: “What two Dead shows were most alike?”
 

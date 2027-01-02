@@ -2,9 +2,9 @@
 
 # Desolation Row
 
-The Grateful Dead played Desolation Row on 57 nights that survive on tape, from March 25, 1986 to July 2, 1995. The most on tape from one year is 13, in 1987.
+The Grateful Dead played Desolation Row on 58 nights that survive on tape, from March 25, 1986 to July 2, 1995. The most on tape from one year is 14, in 1987.
 
-**57** nights on tape
+**58** nights on tape
 
 **[Mar 25, 1986](https://dialadead.com/show/1986-03-25)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Desolation Row on 57 nights that survive on tape, from 
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1986: 10, 1987: 13, 1988: 3, 1989: 3, 1990: 7, 1991: 6, 1992: 5, 1993: 6, 1994: 3, 1995: 1
+1986: 10, 1987: 14, 1988: 3, 1989: 3, 1990: 7, 1991: 6, 1992: 5, 1993: 6, 1994: 3, 1995: 1
 
 ## THE STORY
 
@@ -52,46 +52,47 @@ The songs that most often followed Desolation Row in the same set, out of 57 tim
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (57)
+## EVERY NIGHT (58)
 
 ### 1986 · 10 nights
 
 - [March 25, 1986](https://dialadead.com/show/1986-03-25) — The Spectrum, Philadelphia, PA
 - [March 31, 1986](https://dialadead.com/show/1986-03-31) — Providence Civic Center, Providence, RI
-- [April 13, 1986](https://dialadead.com/show/1986-04-13) — Irvine Meadows Amphitheatre, Laguna Hills, CA
-- [April 21, 1986](https://dialadead.com/show/1986-04-21) — Berkeley Community Theater, Berkeley, CA
-- [May 10, 1986](https://dialadead.com/show/1986-05-10) — Frost Amphitheatre - Stanford University, Palo Alto, CA
-- [June 21, 1986](https://dialadead.com/show/1986-06-21) — Greek Theatre, U. Of California, Berkeley, CA
+- [April 13, 1986](https://dialadead.com/show/1986-04-13) — Irvine Meadows Amphitheatre, Irvine, CA
+- [April 21, 1986](https://dialadead.com/show/1986-04-21) — Berkeley Community Theatre, Berkeley, CA
+- [May 10, 1986](https://dialadead.com/show/1986-05-10) — Frost Amphitheatre, Stanford University, Palo Alto, CA
+- [June 21, 1986](https://dialadead.com/show/1986-06-21) — Greek Theatre, University of California, Berkeley, CA
 - [July 2, 1986](https://dialadead.com/show/1986-07-02) — Rubber Bowl, University of Akron, Akron, OH
 - [July 7, 1986](https://dialadead.com/show/1986-07-07) — Robert F. Kennedy Stadium, Washington, DC
-- [December 17, 1986](https://dialadead.com/show/1986-12-17) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
+- [December 17, 1986](https://dialadead.com/show/1986-12-17) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [December 31, 1986](https://dialadead.com/show/1986-12-31) — Henry J. Kaiser Convention Center, Oakland, CA
 
-### 1987 · 13 nights
+### 1987 · 14 nights
 
 - [March 26, 1987](https://dialadead.com/show/1987-03-26) — Hartford Civic Center, Hartford, CT
 - [March 31, 1987](https://dialadead.com/show/1987-03-31) — The Spectrum, Philadelphia, PA
-- [April 11, 1987](https://dialadead.com/show/1987-04-11) — UIC Pavilion - University of Illinois, Chicago, IL
-- [April 17, 1987](https://dialadead.com/show/1987-04-17) — Irvine Meadows Amphitheatre, Laguna Hills, CA
+- [April 11, 1987](https://dialadead.com/show/1987-04-11) — UIC Pavilion, University of Illinois, Chicago, IL
+- [April 17, 1987](https://dialadead.com/show/1987-04-17) — Irvine Meadows Amphitheatre, Irvine, CA
 - [May 10, 1987](https://dialadead.com/show/1987-05-10) — Laguna Seca Recreation Area, Monterey, CA
 - [June 12, 1987](https://dialadead.com/show/1987-06-12) — Ventura County Fairgrounds, Ventura, CA
-- [June 19, 1987](https://dialadead.com/show/1987-06-19) — Greek Theatre - University of California, Berkeley, CA
-- [July 6, 1987](https://dialadead.com/show/1987-07-06) — Civic Arena, Pittsburgh, PA
+- [June 19, 1987](https://dialadead.com/show/1987-06-19) — Greek Theatre, University of California, Berkeley, CA
+- [July 6, 1987](https://dialadead.com/show/1987-07-06) — Pittsburgh Civic Arena, Pittsburgh, PA
 - [August 15, 1987](https://dialadead.com/show/1987-08-15) — Town Park, Telluride, CO
 - [September 11, 1987](https://dialadead.com/show/1987-09-11) — Capital Centre, Landover, MD
+- [September 20, 1987](https://dialadead.com/show/1987-09-20) — Madison Square Garden, New York, NY
 - [September 23, 1987](https://dialadead.com/show/1987-09-23) — The Spectrum, Philadelphia, PA
 - [October 4, 1987](https://dialadead.com/show/1987-10-04) — Shoreline Amphitheatre, Mountain View, CA
-- [December 27, 1987](https://dialadead.com/show/1987-12-27) — Oakland-Alameda County Coliseum, Oakland, CA
+- [December 27, 1987](https://dialadead.com/show/1987-12-27) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1988 · 3 nights
 
-- [February 17, 1988](https://dialadead.com/show/1988-02-17) — Henry J. Kaiser Auditorium, Oakland, CA
+- [February 17, 1988](https://dialadead.com/show/1988-02-17) — Henry J. Kaiser Convention Center, Oakland, CA
 - [September 6, 1988](https://dialadead.com/show/1988-09-06) — Capital Centre, Landover, MD
 - [September 15, 1988](https://dialadead.com/show/1988-09-15) — Madison Square Garden, New York, NY
 
 ### 1989 · 3 nights
 
-- [February 5, 1989](https://dialadead.com/show/1989-02-05) — Henry J Kaiser Convention Center, Oakland, CA
+- [February 5, 1989](https://dialadead.com/show/1989-02-05) — Henry J. Kaiser Convention Center, Oakland, CA
 - [April 9, 1989](https://dialadead.com/show/1989-04-09) — Freedom Hall, Louisville, KY
 - [July 19, 1989](https://dialadead.com/show/1989-07-19) — Alpine Valley Music Theatre, East Troy, WI
 
@@ -120,16 +121,16 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 20, 1992](https://dialadead.com/show/1992-05-20) — Cal Expo Amphitheatre, Sacramento, CA
 - [June 14, 1992](https://dialadead.com/show/1992-06-14) — Giants Stadium, East Rutherford, NJ
 - [June 29, 1992](https://dialadead.com/show/1992-06-29) — Deer Creek Music Center, Noblesville, IN
-- [December 12, 1992](https://dialadead.com/show/1992-12-12) — Oakland-Alameda County Coliseum, Oakland, CA
+- [December 12, 1992](https://dialadead.com/show/1992-12-12) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1993 · 6 nights
 
-- [January 26, 1993](https://dialadead.com/show/1993-01-26) — Oakland-Alameda County Coliseum, Oakland, CA
+- [January 26, 1993](https://dialadead.com/show/1993-01-26) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [March 17, 1993](https://dialadead.com/show/1993-03-17) — Capital Centre, Landover, MD
-- [April 1, 1993](https://dialadead.com/show/1993-04-01) — Nassau Coliseum, Uniondale, NY
+- [April 1, 1993](https://dialadead.com/show/1993-04-01) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [June 15, 1993](https://dialadead.com/show/1993-06-15) — Freedom Hall, Louisville, KY
 - [September 12, 1993](https://dialadead.com/show/1993-09-12) — The Spectrum, Philadelphia, PA
-- [December 17, 1993](https://dialadead.com/show/1993-12-17) — Oakland Coliseum Arena, Oakland, CA
+- [December 17, 1993](https://dialadead.com/show/1993-12-17) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1994 · 3 nights
 

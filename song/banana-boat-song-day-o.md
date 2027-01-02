@@ -18,15 +18,15 @@ The Grateful Dead played Banana Boat Song (Day-O) on 2 nights that survive on ta
 
 ## LONGEST VERSIONS ON TAPE
 
-- 2:22[July 6, 1987](https://dialadead.com/show/1987-07-06) — Civic Arena, Pittsburgh, PA
-- 2:21[December 31, 1987](https://dialadead.com/show/1987-12-31) — Oakland Coliseum Arena, Oakland, CA
+- 2:22[July 6, 1987](https://dialadead.com/show/1987-07-06) — Pittsburgh Civic Arena, Pittsburgh, PA
+- 2:21[December 31, 1987](https://dialadead.com/show/1987-12-31) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ## EVERY NIGHT (2)
 
 ### 1987 · 2 nights
 
-- [July 6, 1987](https://dialadead.com/show/1987-07-06) — Civic Arena, Pittsburgh, PA
-- [December 31, 1987](https://dialadead.com/show/1987-12-31) — Oakland Coliseum Arena, Oakland, CA
+- [July 6, 1987](https://dialadead.com/show/1987-07-06) — Pittsburgh Civic Arena, Pittsburgh, PA
+- [December 31, 1987](https://dialadead.com/show/1987-12-31) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ## ASK YOUR AI
 

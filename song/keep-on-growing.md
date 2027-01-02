@@ -18,7 +18,7 @@ The Grateful Dead played Keep On Growing on 4 nights that survive on tape, from 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:04[June 14, 1985](https://dialadead.com/show/1985-06-14) — Greek Theatre, U. Of California, Berkeley, CA
+- 5:04[June 14, 1985](https://dialadead.com/show/1985-06-14) — Greek Theatre, University of California, Berkeley, CA
 - 5:01[June 22, 1985](https://dialadead.com/show/1985-06-22) — Alpine Valley Music Theatre, East Troy, WI
 - 4:37[June 30, 1985](https://dialadead.com/show/1985-06-30) — Merriweather Post Pavilion, Columbia, MD
 - 4:35[February 14, 1986](https://dialadead.com/show/1986-02-14) — Henry J. Kaiser Convention Center, Oakland, CA
@@ -27,7 +27,7 @@ The Grateful Dead played Keep On Growing on 4 nights that survive on tape, from 
 
 ### 1985 · 3 nights
 
-- [June 14, 1985](https://dialadead.com/show/1985-06-14) — Greek Theatre, U. Of California, Berkeley, CA
+- [June 14, 1985](https://dialadead.com/show/1985-06-14) — Greek Theatre, University of California, Berkeley, CA
 - [June 22, 1985](https://dialadead.com/show/1985-06-22) — Alpine Valley Music Theatre, East Troy, WI
 - [June 30, 1985](https://dialadead.com/show/1985-06-30) — Merriweather Post Pavilion, Columbia, MD
 

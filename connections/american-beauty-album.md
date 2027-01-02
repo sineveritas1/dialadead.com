@@ -8,7 +8,7 @@ Upon release, American Beauty entered the Billboard 200 chart, ultimately peakin
 
 ## HEAR THE NIGHTS IT NAMES
 
-- [February 18, 1971](https://dialadead.com/show/1971-02-18) — Capitol Theater, Port Chester, NY
+- [February 18, 1971](https://dialadead.com/show/1971-02-18) — Capitol Theatre, Port Chester, NY
 
 ## THE FULL STORY
 

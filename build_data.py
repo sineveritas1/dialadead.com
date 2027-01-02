@@ -28,7 +28,7 @@ def out(name, head, rows):
     with open(f'datasets/{name}', 'w', newline='') as f:
         w = csv.writer(f, lineterminator='\n'); w.writerow(head); w.writerows(rows)
     return os.path.getsize(f'datasets/{name}')
-KIND = {'sbd': 'soundboard', 'mtx': 'matrix', 'aud': 'audience'}
+KIND = {'sbd': 'soundboard', 'mix': 'soundboard + audience', 'mtx': 'matrix', 'aud': 'audience'}
 sizes = {
   'shows.csv': out('shows.csv', ['date', 'venue', 'city', 'recording_type', 'archive_org_id', 'play_url'],
       [[k, s['venue'], s['city'], KIND.get(s['type'], s['type']), s['id'], f'{SITE}/?date={k}'] for k, s in sorted(shows.items())]),
@@ -37,8 +37,8 @@ sizes = {
   'performances.csv': out('performances.csv', ['date', 'song'], sorted((d, k) for k, v in songs.items() for d in v))}
 
 longest = json.load(open('longest.json'))   # build_lengths.py
-sizes['longest_versions.csv'] = out('longest_versions.csv', ['song', 'rank', 'date', 'seconds', 'venue', 'city'],
-      [[k, i + 1, d, s, shows[d]['venue'], shows[d]['city']] for k, v in longest.items() for i, (d, s) in enumerate(v) if d in shows])
+sizes['longest_versions.csv'] = out('longest_versions.csv', ['song', 'rank', 'date', 'seconds', 'venue', 'city', 'may_include_jam_after'],
+      [[k, i + 1, d, s, shows[d]['venue'], shows[d]['city'], 'yes' if jam else ''] for k, v in longest.items() for i, (d, s, *jam) in enumerate(v) if d in shows])
 clock = lambda s: f'{s // 60}:{s % 60:02d}'
 
 # The orb's numbers as a table, and the two nights that measured most alike (build_orbs.py; the same gap as functions/_feel.js).
@@ -68,7 +68,7 @@ sizes['closest_nights.csv'] = out('closest_nights.csv', ['gap', 'night', 'venue'
 sizes['song_shapes.csv'] = out('song_shapes.csv', ['song', 'date', 'venue', 'city', 'seconds', 'bpm', 'quietest_at_seconds', 'shape'],
       [[j['song'], v['date'], v['venue'], v['city'], v['measured'].get('seconds', ''), v['measured'].get('bpm') or '', v['measured'].get('quietest_at', ''), v['measured'].get('shape', '')] for j in (json.load(open(f'shape/{s}.json')) for s in ('morning-dew', 'eyes-of-the-world')) for v in j['versions']])
 def mix(k):   # link format: parseMix() in index.html
-    return '/?mix=' + '~'.join(f'{d}:{urllib.parse.quote_plus(k)}' for d, _ in longest[k]) + '&name=' + urllib.parse.quote_plus('Longest ' + k)
+    return '/?mix=' + '~'.join(f'{d}:{urllib.parse.quote_plus(k)}' for d, *_ in longest[k]) + '&name=' + urllib.parse.quote_plus('Longest ' + k)
 
 SETS = [('shows.csv', 'Shows', f'{len(shows):,} concerts: date, venue, city, recording type, Archive.org ID and play link', 'text/csv'),
         ('songs.csv', 'Songs', f'{len(songs):,} songs: shows on tape, first and last date, longest gap', 'text/csv'),
@@ -167,8 +167,8 @@ details table{{width:200px;margin:4px 16px 14px}}
 <div id="lg"><h2>Longest versions</h2>
 <p><a id="lm" href="{E(mix('Dark Star'))}">Play them in a row</a></p>
 <table id="lt"><tr><th>Night</th><th>Length</th></tr>
-{''.join(f'<tr><td><a href="/?date={d}">{nice(d)}</a></td><td>{clock(s)}</td></tr>' for d, s in longest['Dark Star'][:5])}
-</table></div>
+{''.join(f'<tr><td><a href="/?date={d}">{nice(d)}</a></td><td>{clock(s)}{"*" if jam else ""}</td></tr>' for d, s, *jam in longest['Dark Star'][:5])}
+</table><p id="lj" class="dim"{"" if any(len(x) > 2 for x in longest['Dark Star'][:5]) else " hidden"}>* Probably includes the jam that followed: the tape keeps both on one track.</p></div>
 
 <h2>Gone for years, then back</h2>
 <p>The longest gaps between two nights on tape, for songs found on 40 or more.</p>
@@ -270,7 +270,8 @@ async function pick(k){{
   $('#lg').hidden=!L; if(!L) return;
   $('#lm').href='/?mix='+L.map(([d])=>d+':'+encodeURIComponent(k)).join('~')+'&name='+encodeURIComponent('Longest '+k);
   const T=$('#lt');while(T.rows.length>1) T.deleteRow(1);
-  for(const [d,s] of L.slice(0,5)){{const r=T.insertRow(),a=document.createElement('a');a.href='/?date='+d;a.textContent=fmt(d);r.insertCell().append(a);r.insertCell().textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0');}}
+  $('#lj').hidden=!L.slice(0,5).some(x=>x[2]);
+  for(const [d,s,j] of L.slice(0,5)){{const r=T.insertRow(),a=document.createElement('a');a.href='/?date='+d;a.textContent=fmt(d);r.insertCell().append(a);r.insertCell().textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0')+(j?'*':'');}}
 }}
 </script>
 </body>

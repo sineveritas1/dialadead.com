@@ -19,7 +19,7 @@ The Grateful Dead played Maggie's Farm on 42 nights that survive on tape, from J
 ## LONGEST VERSIONS ON TAPE
 
 - 9:58[May 10, 1991](https://dialadead.com/show/1991-05-10) — Shoreline Amphitheatre, Mountain View, CA
-- 9:30[June 20, 1991](https://dialadead.com/show/1991-06-20) — Pine Knob Music Theater, Clarkston, MI
+- 9:30[June 20, 1991](https://dialadead.com/show/1991-06-20) — Pine Knob Music Theatre, Clarkston, MI
 - 9:20[June 7, 1991](https://dialadead.com/show/1991-06-07) — Deer Creek Music Center, Noblesville, IN
 - 9:13[June 14, 1991](https://dialadead.com/show/1991-06-14) — Robert F. Kennedy Stadium, Washington, DC
 - 9:12[September 8, 1991](https://dialadead.com/show/1991-09-08) — Madison Square Garden, New York, NY
@@ -53,49 +53,49 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [November 1, 1990](https://dialadead.com/show/1990-11-01) — Wembley Arena, London, England
 - [December 9, 1990](https://dialadead.com/show/1990-12-09) — Compton Terrace Amphitheatre, Tempe, AZ
 - [December 12, 1990](https://dialadead.com/show/1990-12-12) — McNichols Sports Arena, Denver, CO
-- [December 30, 1990](https://dialadead.com/show/1990-12-30) — Coliseum Arena, Oakland, CA
+- [December 30, 1990](https://dialadead.com/show/1990-12-30) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1991 · 12 nights
 
 - [March 18, 1991](https://dialadead.com/show/1991-03-18) — Capital Centre, Landover, MD
-- [March 27, 1991](https://dialadead.com/show/1991-03-27) — Nassau Coliseum, Uniondale, NY
+- [March 27, 1991](https://dialadead.com/show/1991-03-27) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [April 8, 1991](https://dialadead.com/show/1991-04-08) — Orlando Arena, Orlando, FL
 - [April 27, 1991](https://dialadead.com/show/1991-04-27) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - [May 10, 1991](https://dialadead.com/show/1991-05-10) — Shoreline Amphitheatre, Mountain View, CA
 - [June 7, 1991](https://dialadead.com/show/1991-06-07) — Deer Creek Music Center, Noblesville, IN
 - [June 14, 1991](https://dialadead.com/show/1991-06-14) — Robert F. Kennedy Stadium, Washington, DC
-- [June 20, 1991](https://dialadead.com/show/1991-06-20) — Pine Knob Music Theater, Clarkston, MI
+- [June 20, 1991](https://dialadead.com/show/1991-06-20) — Pine Knob Music Theatre, Clarkston, MI
 - [September 8, 1991](https://dialadead.com/show/1991-09-08) — Madison Square Garden, New York, NY
 - [September 22, 1991](https://dialadead.com/show/1991-09-22) — Boston Garden, Boston, MA
-- [October 30, 1991](https://dialadead.com/show/1991-10-30) — Oakland-Alameda County Coliseum, Oakland, CA
-- [December 30, 1991](https://dialadead.com/show/1991-12-30) — Oakland Coliseum Arena, Oakland, CA
+- [October 30, 1991](https://dialadead.com/show/1991-10-30) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- [December 30, 1991](https://dialadead.com/show/1991-12-30) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1992 · 9 nights
 
 - [March 6, 1992](https://dialadead.com/show/1992-03-06) — Hampton Coliseum, Hampton, VA
 - [March 20, 1992](https://dialadead.com/show/1992-03-20) — Copps Coliseum, Hamilton, Ontario, Canada
-- [May 21, 1992](https://dialadead.com/show/1992-05-21) — Cal Expo, Sacramento, CA
+- [May 21, 1992](https://dialadead.com/show/1992-05-21) — Cal Expo Amphitheatre, Sacramento, CA
 - [May 30, 1992](https://dialadead.com/show/1992-05-30) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - [June 12, 1992](https://dialadead.com/show/1992-06-12) — Knickerbocker Arena, Albany, NY
 - [June 20, 1992](https://dialadead.com/show/1992-06-20) — Robert F. Kennedy Stadium, Washington, DC
 - [June 26, 1992](https://dialadead.com/show/1992-06-26) — Soldier Field, Chicago, IL
 - [December 6, 1992](https://dialadead.com/show/1992-12-06) — Compton Terrace Amphitheatre, Tempe, AZ
-- [December 13, 1992](https://dialadead.com/show/1992-12-13) — Oakland Coliseum Arena, Oakland, CA
+- [December 13, 1992](https://dialadead.com/show/1992-12-13) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1993 · 4 nights
 
-- [January 25, 1993](https://dialadead.com/show/1993-01-25) — Oakland-Alameda County Coliseum, Oakland, CA
+- [January 25, 1993](https://dialadead.com/show/1993-01-25) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [March 20, 1993](https://dialadead.com/show/1993-03-20) — The Omni, Atlanta, GA
 - [June 19, 1993](https://dialadead.com/show/1993-06-19) — Soldier Field, Chicago, IL
 - [September 26, 1993](https://dialadead.com/show/1993-09-26) — Boston Garden, Boston, MA
 
 ### 1994 · 5 nights
 
-- [March 24, 1994](https://dialadead.com/show/1994-03-24) — Nassau Coliseum, Uniondale, NY
+- [March 24, 1994](https://dialadead.com/show/1994-03-24) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [June 18, 1994](https://dialadead.com/show/1994-06-18) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [July 19, 1994](https://dialadead.com/show/1994-07-19) — Deer Creek Music Center, Noblesville, IN
 - [September 27, 1994](https://dialadead.com/show/1994-09-27) — Boston Garden, Boston, MA
-- [December 12, 1994](https://dialadead.com/show/1994-12-12) — Oakland-Alameda County Coliseum, Oakland, CA
+- [December 12, 1994](https://dialadead.com/show/1994-12-12) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1995 · 1 night
 

@@ -2,9 +2,9 @@
 
 # Big Boss Man
 
-The Grateful Dead played Big Boss Man on 72 nights that survive on tape, from July 16, 1966 to July 6, 1995. The most on tape from one year is 24, in 1971. The longest gap between tapes is 9.6 years, from May 25, 1972 to December 26, 1981.
+The Grateful Dead played Big Boss Man on 74 nights that survive on tape, from July 16, 1966 to July 6, 1995. The most on tape from one year is 25, in 1971. The longest gap between tapes is 9.6 years, from May 25, 1972 to December 26, 1981.
 
-**72** nights on tape
+**74** nights on tape
 
 **[Jul 16, 1966](https://dialadead.com/show/1966-07-16)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Big Boss Man on 72 nights that survive on tape, from Ju
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1966: 5, 1967: 2, 1969: 8, 1970: 7, 1971: 24, 1972: 12, 1981: 2, 1983: 1, 1985: 1, 1987: 5, 1988: 2, 1989: 1, 1990: 1, 1995: 1
+1966: 5, 1967: 2, 1969: 8, 1970: 7, 1971: 25, 1972: 12, 1981: 2, 1983: 1, 1984: 1, 1985: 1, 1987: 5, 1988: 2, 1989: 1, 1990: 1, 1995: 1
 
 ## THE STORY
 
@@ -34,7 +34,7 @@ Story from [“Big Boss Man (song)” on Wikipedia](https://en.wikipedia.org/wik
 - 8:43[September 24, 1987](https://dialadead.com/show/1987-09-24) — The Spectrum, Philadelphia, PA
 - 7:58[March 22, 1972](https://dialadead.com/show/1972-03-22) — Academy of Music, New York, NY
 - 7:56[April 13, 1971](https://dialadead.com/show/1971-04-13) — Catholic Youth Center, Scranton, PA
-- 7:51[May 25, 1972](https://dialadead.com/show/1972-05-25) — Strand Lyceum, London, England
+- 7:51[May 25, 1972](https://dialadead.com/show/1972-05-25) — The Strand Lyceum, London, England
 
 ## WHAT CAME NEXT
 
@@ -48,7 +48,7 @@ The songs that most often followed Big Boss Man in the same set, out of 80 times
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (72)
+## EVERY NIGHT (74)
 
 ### 1966 · 5 nights
 
@@ -66,7 +66,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1969 · 8 nights
 
 - [June 27, 1969](https://dialadead.com/show/1969-06-27) — Veterans Auditorium, Santa Rosa, CA
-- [July 11, 1969](https://dialadead.com/show/1969-07-11) — NY State Pavilion, Flushing Meadow Park, Queens, NY
+- [July 11, 1969](https://dialadead.com/show/1969-07-11) — NY State Pavilion, Flushing Meadows Park, Queens, NY
 - [August 2, 1969](https://dialadead.com/show/1969-08-02) — Family Dog at the Great Highway, San Francisco, CA
 - [August 21, 1969](https://dialadead.com/show/1969-08-21) — Green Lake Aqua Theater, Seattle, WA
 - [November 2, 1969](https://dialadead.com/show/1969-11-02) — Family Dog at the Great Highway, San Francisco, CA
@@ -81,15 +81,15 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [February 5, 1970](https://dialadead.com/show/1970-02-05) — Fillmore West, San Francisco, CA
 - [February 7, 1970](https://dialadead.com/show/1970-02-07) — Fillmore West, San Francisco, CA
 - [February 28, 1970](https://dialadead.com/show/1970-02-28) — Family Dog at the Great Highway, San Francisco, CA
-- [October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, S.U.N.Y., Stony Brook, NY
-- [November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theater, Port Chester, NY
+- [October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, SUNY Stony Brook, Stony Brook, NY
+- [November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theatre, Port Chester, NY
 
-### 1971 · 24 nights
+### 1971 · 25 nights
 
-- [February 18, 1971](https://dialadead.com/show/1971-02-18) — Capitol Theater, Port Chester, NY
-- [February 20, 1971](https://dialadead.com/show/1971-02-20) — Capitol Theater, Port Chester, NY
-- [February 23, 1971](https://dialadead.com/show/1971-02-23) — Capitol Theater, Port Chester, NY
-- [March 18, 1971](https://dialadead.com/show/1971-03-18) — Fox Theatre, St. Louis, MO
+- [February 18, 1971](https://dialadead.com/show/1971-02-18) — Capitol Theatre, Port Chester, NY
+- [February 20, 1971](https://dialadead.com/show/1971-02-20) — Capitol Theatre, Port Chester, NY
+- [February 23, 1971](https://dialadead.com/show/1971-02-23) — Capitol Theatre, Port Chester, NY
+- [March 18, 1971](https://dialadead.com/show/1971-03-18) — The Fabulous Fox Theatre, St. Louis, MO
 - [March 20, 1971](https://dialadead.com/show/1971-03-20) — University of Iowa, Iowa City, IA
 - [April 5, 1971](https://dialadead.com/show/1971-04-05) — Manhattan Center, New York, NY
 - [April 13, 1971](https://dialadead.com/show/1971-04-13) — Catholic Youth Center, Scranton, PA
@@ -101,14 +101,15 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 2, 1971](https://dialadead.com/show/1971-07-02) — Fillmore West, San Francisco, CA
 - [July 31, 1971](https://dialadead.com/show/1971-07-31) — Yale Bowl, Yale University, New Haven, CT
 - [August 4, 1971](https://dialadead.com/show/1971-08-04) — Terminal Island Correctional Facility, San Pedro, CA
-- [August 14, 1971](https://dialadead.com/show/1971-08-14) — Berkeley Community Theater, Berkeley, CA
-- [August 15, 1971](https://dialadead.com/show/1971-08-15) — Berkeley Community Theater, Berkeley, CA
+- [August 5, 1971](https://dialadead.com/show/1971-08-05) — Hollywood Palladium, Hollywood, CA
+- [August 14, 1971](https://dialadead.com/show/1971-08-14) — Berkeley Community Theatre, Berkeley, CA
+- [August 15, 1971](https://dialadead.com/show/1971-08-15) — Berkeley Community Theatre, Berkeley, CA
 - [August 23, 1971](https://dialadead.com/show/1971-08-23) — Auditorium Theatre, Chicago, IL
 - [August 26, 1971](https://dialadead.com/show/1971-08-26) — Gaelic Park, Bronx, NY
 - [December 1, 1971](https://dialadead.com/show/1971-12-01) — Boston Music Hall, Boston, MA
 - [December 5, 1971](https://dialadead.com/show/1971-12-05) — Felt Forum, Madison Square Garden, New York, NY
 - [December 7, 1971](https://dialadead.com/show/1971-12-07) — Felt Forum, Madison Square Garden, New York, NY
-- [December 9, 1971](https://dialadead.com/show/1971-12-09) — Fox Theatre, St. Louis, MO
+- [December 9, 1971](https://dialadead.com/show/1971-12-09) — The Fabulous Fox Theatre, St. Louis, MO
 - [December 14, 1971](https://dialadead.com/show/1971-12-14) — Hill Auditorium, Ann Arbor, MI
 
 ### 1972 · 12 nights
@@ -124,16 +125,20 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 4, 1972](https://dialadead.com/show/1972-05-04) — L'Olympia, Paris, France
 - [May 7, 1972](https://dialadead.com/show/1972-05-07) — Bickershaw Festival, Wigan, England
 - [May 10, 1972](https://dialadead.com/show/1972-05-10) — Concertgebouw, Amsterdam, Netherlands
-- [May 25, 1972](https://dialadead.com/show/1972-05-25) — Strand Lyceum, London, England
+- [May 25, 1972](https://dialadead.com/show/1972-05-25) — The Strand Lyceum, London, England
 
 ### 1981 · 2 nights
 
-- [December 26, 1981](https://dialadead.com/show/1981-12-26) — Oakland Auditorium, Oakland, CA
+- [December 26, 1981](https://dialadead.com/show/1981-12-26) — Oakland Auditorium Arena, Oakland, CA
 - [December 31, 1981](https://dialadead.com/show/1981-12-31) — Oakland Auditorium Arena, Oakland, CA
 
 ### 1983 · 1 night
 
-- [December 31, 1983](https://dialadead.com/show/1983-12-31) — Civic Auditorium, San Francisco, CA
+- [December 31, 1983](https://dialadead.com/show/1983-12-31) — San Francisco Civic Auditorium, San Francisco, CA
+
+### 1984 · 1 night
+
+- [June 21, 1984](https://dialadead.com/show/1984-06-21) — Kingswood Music Theatre, Maple, Ontario, Canada
 
 ### 1985 · 1 night
 
@@ -144,17 +149,17 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [August 13, 1987](https://dialadead.com/show/1987-08-13) — Red Rocks Amphitheatre, Morrison, CO
 - [August 20, 1987](https://dialadead.com/show/1987-08-20) — Park West Ski Resort, Park City, UT
 - [September 24, 1987](https://dialadead.com/show/1987-09-24) — The Spectrum, Philadelphia, PA
-- [November 6, 1987](https://dialadead.com/show/1987-11-06) — Henry J Kaiser Convention Center, Oakland, CA
-- [December 30, 1987](https://dialadead.com/show/1987-12-30) — Oakland Coliseum Arena, Oakland, CA
+- [November 6, 1987](https://dialadead.com/show/1987-11-06) — Henry J. Kaiser Convention Center, Oakland, CA
+- [December 30, 1987](https://dialadead.com/show/1987-12-30) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1988 · 2 nights
 
-- [March 16, 1988](https://dialadead.com/show/1988-03-16) — Henry J Kaiser Convention Center, Oakland, CA
+- [March 16, 1988](https://dialadead.com/show/1988-03-16) — Henry J. Kaiser Convention Center, Oakland, CA
 - [April 9, 1988](https://dialadead.com/show/1988-04-09) — The Centrum, Worcester, MA
 
 ### 1989 · 1 night
 
-- [December 31, 1989](https://dialadead.com/show/1989-12-31) — Oakland Coliseum Arena, Oakland, CA
+- [December 31, 1989](https://dialadead.com/show/1989-12-31) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1990 · 1 night
 

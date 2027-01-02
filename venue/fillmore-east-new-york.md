@@ -45,9 +45,9 @@ Grateful Dead: Dave's Picks Volume 30 – Fillmore East, New York, NY-[1/2/70](h
 - [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 14
 - [Mama Tried](https://dialadead.com/song/mama-tried) 14
 - [Casey Jones](https://dialadead.com/song/casey-jones) 14
+- [St. Stephen](https://dialadead.com/song/st-stephen) 13
 - [Dark Star](https://dialadead.com/song/dark-star) 12
 - [Not Fade Away](https://dialadead.com/song/not-fade-away) 12
-- [St. Stephen](https://dialadead.com/song/st-stephen) 11
 
 ## EVERY NIGHT (24)
 

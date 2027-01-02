@@ -30,7 +30,7 @@ Story from [“Broken Arrow (Robbie Robertson song)” on Wikipedia](https://en.
 - 7:13[October 2, 1994](https://dialadead.com/show/1994-10-02) — Boston Garden, Boston, MA
 - 7:01[March 9, 1993](https://dialadead.com/show/1993-03-09) — Rosemont Horizon, Rosemont, IL
 - 6:46[February 21, 1995](https://dialadead.com/show/1995-02-21) — Delta Center, Salt Lake City, UT
-- 6:40[May 26, 1993](https://dialadead.com/show/1993-05-26) — Cal Expo, Sacramento, CA
+- 6:40[May 26, 1993](https://dialadead.com/show/1993-05-26) — Cal Expo Amphitheatre, Sacramento, CA
 
 ## WHAT CAME NEXT
 
@@ -46,15 +46,15 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1993 · 21 nights
 
-- [February 23, 1993](https://dialadead.com/show/1993-02-23) — Oakland-Alameda County Coliseum, Oakland, CA
+- [February 23, 1993](https://dialadead.com/show/1993-02-23) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [March 9, 1993](https://dialadead.com/show/1993-03-09) — Rosemont Horizon, Rosemont, IL
 - [March 18, 1993](https://dialadead.com/show/1993-03-18) — Capital Centre, Landover, MD
 - [March 21, 1993](https://dialadead.com/show/1993-03-21) — The Omni, Atlanta, GA
 - [March 27, 1993](https://dialadead.com/show/1993-03-27) — Knickerbocker Arena, Albany, NY
-- [April 4, 1993](https://dialadead.com/show/1993-04-04) — Nassau Coliseum, Uniondale, NY
+- [April 4, 1993](https://dialadead.com/show/1993-04-04) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [May 15, 1993](https://dialadead.com/show/1993-05-15) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - [May 22, 1993](https://dialadead.com/show/1993-05-22) — Shoreline Amphitheatre, Mountain View, CA
-- [May 26, 1993](https://dialadead.com/show/1993-05-26) — Cal Expo, Sacramento, CA
+- [May 26, 1993](https://dialadead.com/show/1993-05-26) — Cal Expo Amphitheatre, Sacramento, CA
 - [June 6, 1993](https://dialadead.com/show/1993-06-06) — Giants Stadium, East Rutherford, NJ
 - [June 13, 1993](https://dialadead.com/show/1993-06-13) — Rich Stadium, Orchard Park, NY
 - [June 19, 1993](https://dialadead.com/show/1993-06-19) — Soldier Field, Chicago, IL
@@ -65,20 +65,20 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 21, 1993](https://dialadead.com/show/1993-09-21) — Madison Square Garden, New York, NY
 - [September 30, 1993](https://dialadead.com/show/1993-09-30) — Boston Garden, Boston, MA
 - [December 9, 1993](https://dialadead.com/show/1993-12-09) — Los Angeles Sports Arena, Los Angeles, CA
-- [December 13, 1993](https://dialadead.com/show/1993-12-13) — San Diego International Sports Arena, San Diego, CA
-- [December 17, 1993](https://dialadead.com/show/1993-12-17) — Oakland Coliseum Arena, Oakland, CA
+- [December 13, 1993](https://dialadead.com/show/1993-12-13) — San Diego Sports Arena, San Diego, CA
+- [December 17, 1993](https://dialadead.com/show/1993-12-17) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1994 · 9 nights
 
-- [February 26, 1994](https://dialadead.com/show/1994-02-26) — Oakland-Alameda County Coliseum, Oakland, CA
-- [March 5, 1994](https://dialadead.com/show/1994-03-05) — Desert Sky Pavilion, Phoenix, AZ
+- [February 26, 1994](https://dialadead.com/show/1994-02-26) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- [March 5, 1994](https://dialadead.com/show/1994-03-05) — Blockbuster Desert Sky Pavilion, Phoenix, AZ
 - [April 6, 1994](https://dialadead.com/show/1994-04-06) — Miami Arena, Miami, FL
 - [June 24, 1994](https://dialadead.com/show/1994-06-24) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - [July 19, 1994](https://dialadead.com/show/1994-07-19) — Deer Creek Music Center, Noblesville, IN
 - [October 2, 1994](https://dialadead.com/show/1994-10-02) — Boston Garden, Boston, MA
 - [October 9, 1994](https://dialadead.com/show/1994-10-09) — USAir Arena, Landover, MD
-- [December 9, 1994](https://dialadead.com/show/1994-12-09) — Oakland-Alameda County Coliseum, Oakland, CA
-- [December 19, 1994](https://dialadead.com/show/1994-12-19) — Sports Arena, Los Angeles, CA
+- [December 9, 1994](https://dialadead.com/show/1994-12-09) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- [December 19, 1994](https://dialadead.com/show/1994-12-19) — Los Angeles Sports Arena, Los Angeles, CA
 
 ### 1995 · 5 nights
 

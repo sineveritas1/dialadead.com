@@ -20,7 +20,7 @@ The Grateful Dead played Mountain Jam on 2 nights that survive on tape, from Nov
 
 ### 1970 · 1 night
 
-- [November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theater, Port Chester, NY
+- [November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theatre, Port Chester, NY
 
 ### 1973 · 1 night
 

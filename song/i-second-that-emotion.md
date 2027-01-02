@@ -2,11 +2,11 @@
 
 # I Second That Emotion
 
-The Grateful Dead played I Second That Emotion on 6 nights that survive on tape, from April 13, 1971 to April 29, 1971.
+The Grateful Dead played I Second That Emotion on 7 nights that survive on tape, from April 8, 1971 to April 29, 1971.
 
-**6** nights on tape
+**7** nights on tape
 
-**[Apr 13, 1971](https://dialadead.com/show/1971-04-13)** first on tape
+**[Apr 8, 1971](https://dialadead.com/show/1971-04-08)** first on tape
 
 **[Apr 29, 1971](https://dialadead.com/show/1971-04-29)** last on tape
 
@@ -14,20 +14,21 @@ The Grateful Dead played I Second That Emotion on 6 nights that survive on tape,
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1971: 6
+1971: 7
 
 ## LONGEST VERSIONS ON TAPE
 
+- 7:12[April 8, 1971](https://dialadead.com/show/1971-04-08) — Boston Music Hall, Boston, MA
 - 7:02[April 14, 1971](https://dialadead.com/show/1971-04-14) — Davis Gym, Bucknell University, Lewisburg, PA
 - 5:59[April 13, 1971](https://dialadead.com/show/1971-04-13) — Catholic Youth Center, Scranton, PA
 - 5:54[April 18, 1971](https://dialadead.com/show/1971-04-18) — Lusk Field House, S.U.C.N.Y, Cortland, NY
 - 5:24[April 15, 1971](https://dialadead.com/show/1971-04-15) — Allegheny College, Meadville, PA
-- 5:20[April 25, 1971](https://dialadead.com/show/1971-04-25) — Fillmore East, New York, NY
 
-## EVERY NIGHT (6)
+## EVERY NIGHT (7)
 
-### 1971 · 6 nights
+### 1971 · 7 nights
 
+- [April 8, 1971](https://dialadead.com/show/1971-04-08) — Boston Music Hall, Boston, MA
 - [April 13, 1971](https://dialadead.com/show/1971-04-13) — Catholic Youth Center, Scranton, PA
 - [April 14, 1971](https://dialadead.com/show/1971-04-14) — Davis Gym, Bucknell University, Lewisburg, PA
 - [April 15, 1971](https://dialadead.com/show/1971-04-15) — Allegheny College, Meadville, PA

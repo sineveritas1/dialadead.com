@@ -2,9 +2,9 @@
 
 # Tomorrow Never Knows
 
-The Grateful Dead played Tomorrow Never Knows on 11 nights that survive on tape, from May 19, 1992 to November 29, 1994. The most on tape from one year is 8, in 1992.
+The Grateful Dead played Tomorrow Never Knows on 12 nights that survive on tape, from May 19, 1992 to November 29, 1994. The most on tape from one year is 8, in 1992.
 
-**11** nights on tape
+**12** nights on tape
 
 **[May 19, 1992](https://dialadead.com/show/1992-05-19)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Tomorrow Never Knows on 11 nights that survive on tape,
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1992: 8, 1993: 2, 1994: 1
+1992: 8, 1993: 3, 1994: 1
 
 ## THE STORY
 
@@ -39,12 +39,12 @@ Story from [“Tomorrow Never Knows” on Wikipedia](https://en.wikipedia.org/wi
 ## LONGEST VERSIONS ON TAPE
 
 - 5:38[May 21, 1993](https://dialadead.com/show/1993-05-21) — Shoreline Amphitheatre, Mountain View, CA
-- 4:58[December 17, 1992](https://dialadead.com/show/1992-12-17) — Oakland-Alameda County Coliseum, Oakland, CA
+- 4:58[December 17, 1992](https://dialadead.com/show/1992-12-17) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - 4:37[March 21, 1993](https://dialadead.com/show/1993-03-21) — The Omni, Atlanta, GA
 - 4:16[May 19, 1992](https://dialadead.com/show/1992-05-19) — Cal Expo Amphitheatre, Sacramento, CA
 - 4:09[November 29, 1994](https://dialadead.com/show/1994-11-29) — McNichols Sports Arena, Denver, CO
 
-## EVERY NIGHT (11)
+## EVERY NIGHT (12)
 
 ### 1992 · 8 nights
 
@@ -55,12 +55,13 @@ Story from [“Tomorrow Never Knows” on Wikipedia](https://en.wikipedia.org/wi
 - [June 14, 1992](https://dialadead.com/show/1992-06-14) — Giants Stadium, East Rutherford, NJ
 - [June 20, 1992](https://dialadead.com/show/1992-06-20) — Robert F. Kennedy Stadium, Washington, DC
 - [July 1, 1992](https://dialadead.com/show/1992-07-01) — Buckeye Lake Music Center, Hebron, OH
-- [December 17, 1992](https://dialadead.com/show/1992-12-17) — Oakland-Alameda County Coliseum, Oakland, CA
+- [December 17, 1992](https://dialadead.com/show/1992-12-17) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
-### 1993 · 2 nights
+### 1993 · 3 nights
 
 - [March 21, 1993](https://dialadead.com/show/1993-03-21) — The Omni, Atlanta, GA
 - [May 21, 1993](https://dialadead.com/show/1993-05-21) — Shoreline Amphitheatre, Mountain View, CA
+- [September 20, 1993](https://dialadead.com/show/1993-09-20) — Madison Square Garden, New York, NY
 
 ### 1994 · 1 night
 

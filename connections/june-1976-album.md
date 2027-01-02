@@ -12,7 +12,7 @@ The shows included in the box set were part of the Grateful Dead's first concert
 - [June 11, 1976](https://dialadead.com/show/1976-06-11) — Boston Music Hall, Boston, MA
 - [June 14, 1976](https://dialadead.com/show/1976-06-14) — Beacon Theatre, New York, NY
 - [June 15, 1976](https://dialadead.com/show/1976-06-15) — Beacon Theatre, New York, NY
-- [June 19, 1976](https://dialadead.com/show/1976-06-19) — Capitol Theater, Passaic, NJ
+- [June 19, 1976](https://dialadead.com/show/1976-06-19) — Capitol Theatre, Passaic, NJ
 
 ## THE FULL STORY
 

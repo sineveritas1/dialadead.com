@@ -18,16 +18,16 @@ There is also a 4-CD album that was released September 18, 2015, with one song f
 
 - [July 3, 1966](https://dialadead.com/show/1966-07-03) — Fillmore Auditorium, San Francisco, CA
 - [November 10, 1967](https://dialadead.com/show/1967-11-10) — Shrine Auditorium, Los Angeles, CA
-- [October 20, 1968](https://dialadead.com/show/1968-10-20) — Greek Theatre, U. Of California, Berkeley, CA
+- [October 20, 1968](https://dialadead.com/show/1968-10-20) — Greek Theatre, University of California, Berkeley, CA
 - [February 22, 1969](https://dialadead.com/show/1969-02-22) — Dream Bowl, Vallejo, CA
 - [April 15, 1970](https://dialadead.com/show/1970-04-15) — Winterland Arena, San Francisco, CA
-- [March 18, 1971](https://dialadead.com/show/1971-03-18) — Fox Theatre, St. Louis, MO
+- [March 18, 1971](https://dialadead.com/show/1971-03-18) — The Fabulous Fox Theatre, St. Louis, MO
 - [September 24, 1972](https://dialadead.com/show/1972-09-24) — Palace Theater, Waterbury, CT
 - [November 14, 1973](https://dialadead.com/show/1973-11-14) — San Diego Sports Arena, San Diego, CA
 - [September 18, 1974](https://dialadead.com/show/1974-09-18) — Parc des Expositions, Dijon, France
 - [September 28, 1975](https://dialadead.com/show/1975-09-28) — Lindley Meadows, Golden Gate Park, San Francisco, CA
 - [October 3, 1976](https://dialadead.com/show/1976-10-03) — Cobo Arena, Detroit, MI
-- [April 25, 1977](https://dialadead.com/show/1977-04-25) — Capitol Theater, Passaic, NJ
+- [April 25, 1977](https://dialadead.com/show/1977-04-25) — Capitol Theatre, Passaic, NJ
 
 And 19 more, linked in the text below.
 

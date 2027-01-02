@@ -26,10 +26,10 @@ The [Grateful Dead](https://dialadead.com/connections/grateful-dead) used the st
 - [Wharf Rat](https://dialadead.com/song/wharf-rat) 4
 - [The Wheel](https://dialadead.com/song/the-wheel) 4
 - [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 3
+- [The Other One](https://dialadead.com/song/the-other-one) 3
 - [Truckin'](https://dialadead.com/song/truckin) 3
 - [Candyman](https://dialadead.com/song/candyman) 3
 - [Bertha](https://dialadead.com/song/bertha) 3
-- [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 3
 
 ## EVERY NIGHT (10)
 

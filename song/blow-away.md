@@ -2,9 +2,9 @@
 
 # Blow Away
 
-The Grateful Dead played Blow Away on 23 nights that survive on tape, from June 1, 1988 to July 16, 1990. The most on tape from one year is 12, in 1989.
+The Grateful Dead played Blow Away on 24 nights that survive on tape, from June 1, 1988 to July 16, 1990. The most on tape from one year is 13, in 1989.
 
-**23** nights on tape
+**24** nights on tape
 
 **[Jun 1, 1988](https://dialadead.com/show/1988-06-01)** first on tape
 
@@ -14,17 +14,17 @@ The Grateful Dead played Blow Away on 23 nights that survive on tape, from June 
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1988: 6, 1989: 12, 1990: 5
+1988: 6, 1989: 13, 1990: 5
 
 ## LONGEST VERSIONS ON TAPE
 
 - 12:36[July 7, 1989](https://dialadead.com/show/1989-07-07) — John F. Kennedy Stadium, Philadelphia, PA
 - 12:14[March 16, 1990](https://dialadead.com/show/1990-03-16) — Capital Centre, Landover, MD
-- 11:51[December 8, 1989](https://dialadead.com/show/1989-12-08) — Great Western Forum, Inglewood, CA
+- 11:51[December 8, 1989](https://dialadead.com/show/1989-12-08) — Great Western LA Forum, Inglewood, CA
 - 11:40[September 29, 1989](https://dialadead.com/show/1989-09-29) — Shoreline Amphitheatre, Mountain View, CA
 - 11:34[March 26, 1990](https://dialadead.com/show/1990-03-26) — Knickerbocker Arena, Albany, NY
 
-## EVERY NIGHT (23)
+## EVERY NIGHT (24)
 
 ### 1988 · 6 nights
 
@@ -35,12 +35,13 @@ The Grateful Dead played Blow Away on 23 nights that survive on tape, from June 
 - [July 29, 1988](https://dialadead.com/show/1988-07-29) — Laguna Seca Recreation Area, Monterey, CA
 - [October 15, 1988](https://dialadead.com/show/1988-10-15) — Bayfront Center Arena, St. Petersburg, FL
 
-### 1989 · 12 nights
+### 1989 · 13 nights
 
 - [March 30, 1989](https://dialadead.com/show/1989-03-30) — Greensboro Coliseum, Greensboro, NC
-- [April 3, 1989](https://dialadead.com/show/1989-04-03) — Civic Arena, Pittsburgh, PA
-- [April 15, 1989](https://dialadead.com/show/1989-04-15) — Mecca, Milwaukee, WI
-- [April 29, 1989](https://dialadead.com/show/1989-04-29) — Irvine Meadows, Laguna Hills, CA
+- [April 3, 1989](https://dialadead.com/show/1989-04-03) — Pittsburgh Civic Arena, Pittsburgh, PA
+- [April 8, 1989](https://dialadead.com/show/1989-04-08) — Riverfront Arena, Cincinnati, OH
+- [April 15, 1989](https://dialadead.com/show/1989-04-15) — The Mecca, Milwaukee, WI
+- [April 29, 1989](https://dialadead.com/show/1989-04-29) — Irvine Meadows Amphitheatre, Irvine, CA
 - [May 27, 1989](https://dialadead.com/show/1989-05-27) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
 - [July 7, 1989](https://dialadead.com/show/1989-07-07) — John F. Kennedy Stadium, Philadelphia, PA
 - [September 29, 1989](https://dialadead.com/show/1989-09-29) — Shoreline Amphitheatre, Mountain View, CA
@@ -48,7 +49,7 @@ The Grateful Dead played Blow Away on 23 nights that survive on tape, from June 
 - [October 19, 1989](https://dialadead.com/show/1989-10-19) — The Spectrum, Philadelphia, PA
 - [October 22, 1989](https://dialadead.com/show/1989-10-22) — Charlotte Coliseum, Charlotte, NC
 - [October 26, 1989](https://dialadead.com/show/1989-10-26) — Miami Arena, Miami, FL
-- [December 8, 1989](https://dialadead.com/show/1989-12-08) — Great Western Forum, Inglewood, CA
+- [December 8, 1989](https://dialadead.com/show/1989-12-08) — Great Western LA Forum, Inglewood, CA
 
 ### 1990 · 5 nights
 

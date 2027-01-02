@@ -88,7 +88,7 @@ PLAYS = {'jerry-garcia': ('Jerry Garcia', 'lead guitar, vocals'), 'bob-weir': ('
          'bill-kreutzmann': ('Bill Kreutzmann', 'drums'), 'mickey-hart': ('Mickey Hart', 'drums, percussion'), 'ron-pigpen-mckernan': ('Ron “Pigpen” McKernan', 'organ, harmonica, vocals'),
          'tom-constanten': ('Tom Constanten', 'keyboards'), 'keith-godchaux': ('Keith Godchaux', 'piano, keyboards'), 'donna-jean-godchaux': ('Donna Jean Godchaux', 'vocals'),
          'brent-mydland': ('Brent Mydland', 'keyboards, vocals'), 'vince-welnick': ('Vince Welnick', 'keyboards, vocals')}
-KIND = {'sbd': 'soundboard', 'mtx': 'matrix', 'aud': 'audience'}
+KIND = {'sbd': 'soundboard', 'mix': 'soundboard + audience', 'mtx': 'matrix', 'aud': 'audience'}
 
 def beside(song, nights):
     for x in nights or []:

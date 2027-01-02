@@ -19,10 +19,10 @@ The Grateful Dead played Don't Need Love on 16 nights that survive on tape, from
 ## LONGEST VERSIONS ON TAPE
 
 - 8:08[June 26, 1984](https://dialadead.com/show/1984-06-26) — Merriweather Post Pavilion, Columbia, MD
-- 7:17[July 15, 1984](https://dialadead.com/show/1984-07-15) — Greek Theatre, U. Of California, Berkeley, CA
+- 7:17[July 15, 1984](https://dialadead.com/show/1984-07-15) — Greek Theatre, University of California, Berkeley, CA
 - 7:05[April 3, 1986](https://dialadead.com/show/1986-04-03) — Hartford Civic Center, Hartford, CT
 - 6:46[November 20, 1985](https://dialadead.com/show/1985-11-20) — Henry J. Kaiser Convention Center, Oakland, CA
-- 6:41[July 3, 1984](https://dialadead.com/show/1984-07-03) — Starlight Theater, Kansas City, MO
+- 6:41[July 3, 1984](https://dialadead.com/show/1984-07-03) — Starlight Theatre, Kansas City, MO
 
 ## WHAT CAME NEXT
 
@@ -36,16 +36,16 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1984 · 10 nights
 
-- [March 28, 1984](https://dialadead.com/show/1984-03-28) — Marin County Veterans Auditorium, San Rafael, CA
+- [March 28, 1984](https://dialadead.com/show/1984-03-28) — Marin Veterans Memorial Auditorium, San Rafael, CA
 - [April 14, 1984](https://dialadead.com/show/1984-04-14) — Hampton Coliseum, Hampton, VA
 - [April 21, 1984](https://dialadead.com/show/1984-04-21) — Philadelphia Civic Center, Philadelphia, PA
-- [April 29, 1984](https://dialadead.com/show/1984-04-29) — Nassau Coliseum, Uniondale, NY
-- [June 10, 1984](https://dialadead.com/show/1984-06-10) — Cal Expo, Sacramento, CA
+- [April 29, 1984](https://dialadead.com/show/1984-04-29) — Nassau Veterans Memorial Coliseum, Uniondale, NY
+- [June 10, 1984](https://dialadead.com/show/1984-06-10) — Cal Expo Amphitheatre, Sacramento, CA
 - [June 26, 1984](https://dialadead.com/show/1984-06-26) — Merriweather Post Pavilion, Columbia, MD
-- [July 3, 1984](https://dialadead.com/show/1984-07-03) — Starlight Theater, Kansas City, MO
-- [July 15, 1984](https://dialadead.com/show/1984-07-15) — Greek Theatre, U. Of California, Berkeley, CA
+- [July 3, 1984](https://dialadead.com/show/1984-07-03) — Starlight Theatre, Kansas City, MO
+- [July 15, 1984](https://dialadead.com/show/1984-07-15) — Greek Theatre, University of California, Berkeley, CA
 - [October 12, 1984](https://dialadead.com/show/1984-10-12) — Augusta Civic Center, Augusta, ME
-- [October 27, 1984](https://dialadead.com/show/1984-10-27) — Berkeley Community Theater, Berkeley, CA
+- [October 27, 1984](https://dialadead.com/show/1984-10-27) — Berkeley Community Theatre, Berkeley, CA
 
 ### 1985 · 4 nights
 
@@ -57,7 +57,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1986 · 2 nights
 
 - [April 3, 1986](https://dialadead.com/show/1986-04-03) — Hartford Civic Center, Hartford, CT
-- [April 13, 1986](https://dialadead.com/show/1986-04-13) — Irvine Meadows Amphitheatre, Laguna Hills, CA
+- [April 13, 1986](https://dialadead.com/show/1986-04-13) — Irvine Meadows Amphitheatre, Irvine, CA
 
 ## ASK YOUR AI
 

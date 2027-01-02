@@ -6,16 +6,16 @@ Without a Net is the eighth live album by the [Grateful Dead](https://dialadead.
 
 ## HEAR ITS SONGS LIVE
 
-- [Bird Song](https://dialadead.com/song/bird-song) 299
-- [One More Saturday Night](https://dialadead.com/song/one-more-saturday-night) 330
-- [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 411
-- [Eyes of the World](https://dialadead.com/song/eyes-of-the-world) 375
-- [Let It Grow](https://dialadead.com/song/let-it-grow) 265
-- [Cassidy](https://dialadead.com/song/cassidy) 333
-- [Althea](https://dialadead.com/song/althea) 271
-- [Feel Like a Stranger](https://dialadead.com/song/feel-like-a-stranger) 203
+- [Bird Song](https://dialadead.com/song/bird-song) 303
+- [One More Saturday Night](https://dialadead.com/song/one-more-saturday-night) 334
+- [Looks Like Rain](https://dialadead.com/song/looks-like-rain) 414
+- [Eyes of the World](https://dialadead.com/song/eyes-of-the-world) 377
+- [Let It Grow](https://dialadead.com/song/let-it-grow) 266
+- [Cassidy](https://dialadead.com/song/cassidy) 336
+- [Althea](https://dialadead.com/song/althea) 273
+- [Feel Like a Stranger](https://dialadead.com/song/feel-like-a-stranger) 207
 - [Walkin' Blues](https://dialadead.com/song/walkin-blues) 140
-- [Dear Mr. Fantasy](https://dialadead.com/song/dear-mr-fantasy) 55
+- [Dear Mr. Fantasy](https://dialadead.com/song/dear-mr-fantasy) 58
 - [Victim or the Crime](https://dialadead.com/song/victim-or-the-crime) 98
 
 ## THE FULL STORY

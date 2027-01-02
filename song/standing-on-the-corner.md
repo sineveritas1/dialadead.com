@@ -2,9 +2,9 @@
 
 # Standing on the Corner
 
-The Grateful Dead played Standing on the Corner on 4 nights that survive on tape, from May 19, 1966 to November 29, 1966.
+The Grateful Dead played Standing on the Corner on 5 nights that survive on tape, from May 19, 1966 to November 29, 1966.
 
-**4** nights on tape
+**5** nights on tape
 
 **[May 19, 1966](https://dialadead.com/show/1966-05-19)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Standing on the Corner on 4 nights that survive on tape
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1966: 4
+1966: 5
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -22,13 +22,15 @@ The Grateful Dead played Standing on the Corner on 4 nights that survive on tape
 - 3:46[July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
 - 3:40[May 19, 1966](https://dialadead.com/show/1966-05-19) — Avalon Ballroom, San Francisco, CA
 - 3:40[November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
+- 3:08[July 29, 1966](https://dialadead.com/show/1966-07-29) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
 
-## EVERY NIGHT (4)
+## EVERY NIGHT (5)
 
-### 1966 · 4 nights
+### 1966 · 5 nights
 
 - [May 19, 1966](https://dialadead.com/show/1966-05-19) — Avalon Ballroom, San Francisco, CA
 - [July 16, 1966](https://dialadead.com/show/1966-07-16) — Fillmore Auditorium, San Francisco, CA
+- [July 29, 1966](https://dialadead.com/show/1966-07-29) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
 - [July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
 - [November 29, 1966](https://dialadead.com/show/1966-11-29) — The Matrix, San Francisco, CA
 

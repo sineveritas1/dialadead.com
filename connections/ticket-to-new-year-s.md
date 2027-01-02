@@ -6,7 +6,7 @@ Ticket to New Year's is a concert video by the [Grateful Dead](https://dialadead
 
 ## HEAR THE NIGHTS IT NAMES
 
-- [December 31, 1987](https://dialadead.com/show/1987-12-31) — Oakland Coliseum Arena, Oakland, CA
+- [December 31, 1987](https://dialadead.com/show/1987-12-31) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ## THE FULL STORY
 

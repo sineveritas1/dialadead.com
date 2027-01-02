@@ -2,9 +2,9 @@
 
 # I'm a Hog for You Baby
 
-The Grateful Dead played I'm a Hog for You Baby on 3 nights that survive on tape, from January 8, 1966 to April 6, 1971. The longest gap between tapes is 5.0 years, from March 25, 1966 to April 6, 1971.
+The Grateful Dead played I'm a Hog for You Baby on 4 nights that survive on tape, from January 8, 1966 to April 6, 1971. The longest gap between tapes is 4.8 years, from July 3, 1966 to April 6, 1971.
 
-**3** nights on tape
+**4** nights on tape
 
 **[Jan 8, 1966](https://dialadead.com/show/1966-01-08)** first on tape
 
@@ -14,20 +14,22 @@ The Grateful Dead played I'm a Hog for You Baby on 3 nights that survive on tape
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1966: 2, 1971: 1
+1966: 3, 1971: 1
 
 ## LONGEST VERSIONS ON TAPE
 
 - 6:04[April 6, 1971](https://dialadead.com/show/1971-04-06) — Manhattan Center, New York, NY
 - 3:09[March 25, 1966](https://dialadead.com/show/1966-03-25) — Trouper's Hall, Los Angeles, CA
 - 3:07[January 8, 1966](https://dialadead.com/show/1966-01-08) — Fillmore Auditorium, San Francisco, CA
+- 3:04[July 3, 1966](https://dialadead.com/show/1966-07-03) — Fillmore Auditorium, San Francisco, CA
 
-## EVERY NIGHT (3)
+## EVERY NIGHT (4)
 
-### 1966 · 2 nights
+### 1966 · 3 nights
 
 - [January 8, 1966](https://dialadead.com/show/1966-01-08) — Fillmore Auditorium, San Francisco, CA
 - [March 25, 1966](https://dialadead.com/show/1966-03-25) — Trouper's Hall, Los Angeles, CA
+- [July 3, 1966](https://dialadead.com/show/1966-07-03) — Fillmore Auditorium, San Francisco, CA
 
 ### 1971 · 1 night
 

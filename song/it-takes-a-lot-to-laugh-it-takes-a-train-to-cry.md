@@ -2,9 +2,9 @@
 
 # It Takes a Lot to Laugh, It Takes a Train to Cry
 
-The Grateful Dead played It Takes a Lot to Laugh, It Takes a Train to Cry on 6 nights that survive on tape, from June 10, 1973 to March 16, 1992. The longest gap between tapes is 17.9 years, from June 10, 1973 to May 12, 1991.
+The Grateful Dead played It Takes a Lot to Laugh, It Takes a Train to Cry on 7 nights that survive on tape, from June 10, 1973 to March 16, 1992. The longest gap between tapes is 17.9 years, from June 10, 1973 to May 12, 1991.
 
-**6** nights on tape
+**7** nights on tape
 
 **[Jun 10, 1973](https://dialadead.com/show/1973-06-10)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played It Takes a Lot to Laugh, It Takes a Train to Cry on 6 n
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1973: 1, 1991: 4, 1992: 1
+1973: 1, 1991: 5, 1992: 1
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -22,18 +22,19 @@ The Grateful Dead played It Takes a Lot to Laugh, It Takes a Train to Cry on 6 n
 - 6:56[March 16, 1992](https://dialadead.com/show/1992-03-16) — The Spectrum, Philadelphia, PA
 - 6:44[September 22, 1991](https://dialadead.com/show/1991-09-22) — Boston Garden, Boston, MA
 - 6:24[September 10, 1991](https://dialadead.com/show/1991-09-10) — Madison Square Garden, New York, NY
-- 6:07[June 24, 1991](https://dialadead.com/show/1991-06-24) — Sandstone Ampitheatre, Bonner Springs, KS
+- 6:07[June 24, 1991](https://dialadead.com/show/1991-06-24) — Sandstone Amphitheatre, Bonner Springs, KS
 
-## EVERY NIGHT (6)
+## EVERY NIGHT (7)
 
 ### 1973 · 1 night
 
 - [June 10, 1973](https://dialadead.com/show/1973-06-10) — Robert F. Kennedy Stadium, Washington, DC
 
-### 1991 · 4 nights
+### 1991 · 5 nights
 
 - [May 12, 1991](https://dialadead.com/show/1991-05-12) — Shoreline Amphitheatre, Mountain View, CA
-- [June 24, 1991](https://dialadead.com/show/1991-06-24) — Sandstone Ampitheatre, Bonner Springs, KS
+- [June 24, 1991](https://dialadead.com/show/1991-06-24) — Sandstone Amphitheatre, Bonner Springs, KS
+- [August 18, 1991](https://dialadead.com/show/1991-08-18) — Shoreline Amphitheatre, Mountain View, CA
 - [September 10, 1991](https://dialadead.com/show/1991-09-10) — Madison Square Garden, New York, NY
 - [September 22, 1991](https://dialadead.com/show/1991-09-22) — Boston Garden, Boston, MA
 

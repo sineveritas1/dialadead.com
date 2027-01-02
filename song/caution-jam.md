@@ -56,7 +56,7 @@ The Grateful Dead played Caution Jam on 11 nights that survive on tape, from Aug
 
 ### 1981 · 1 night
 
-- [May 6, 1981](https://dialadead.com/show/1981-05-06) — Nassau Coliseum, Uniondale, NY
+- [May 6, 1981](https://dialadead.com/show/1981-05-06) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 
 ## ASK YOUR AI
 

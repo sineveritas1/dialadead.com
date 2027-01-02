@@ -19,10 +19,12 @@ The Grateful Dead played Seastones on 16 nights that survive on tape, from June 
 ## LONGEST VERSIONS ON TAPE
 
 - 35:03[October 20, 1974](https://dialadead.com/show/1974-10-20) — Winterland Arena, San Francisco, CA
-- 27:01[September 11, 1974](https://dialadead.com/show/1974-09-11) — Alexandra Palace, London, England
+- 27:01*[September 11, 1974](https://dialadead.com/show/1974-09-11) — Alexandra Palace, London, England
 - 26:23[October 18, 1974](https://dialadead.com/show/1974-10-18) — Winterland Arena, San Francisco, CA
 - 24:32[June 28, 1974](https://dialadead.com/show/1974-06-28) — Boston Garden, Boston, MA
 - 23:54[October 16, 1974](https://dialadead.com/show/1974-10-16) — Winterland Arena, San Francisco, CA
+
+* Probably includes the jam that followed: the tape keeps both on one track.
 
 ## WHAT CAME NEXT
 
@@ -40,7 +42,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 23, 1974](https://dialadead.com/show/1974-06-23) — Jai-Alai Fronton, Miami, FL
 - [June 26, 1974](https://dialadead.com/show/1974-06-26) — Providence Civic Center, Providence, RI
 - [June 28, 1974](https://dialadead.com/show/1974-06-28) — Boston Garden, Boston, MA
-- [June 30, 1974](https://dialadead.com/show/1974-06-30) — Springfield Civic Center, Springfield, MA
+- [June 30, 1974](https://dialadead.com/show/1974-06-30) — Springfield Civic Center Arena, Springfield, MA
 - [July 19, 1974](https://dialadead.com/show/1974-07-19) — Selland Arena, Fresno, CA
 - [July 31, 1974](https://dialadead.com/show/1974-07-31) — Dillon Stadium, Hartford, CT
 - [August 4, 1974](https://dialadead.com/show/1974-08-04) — Philadelphia Civic Arena, Philadelphia, PA

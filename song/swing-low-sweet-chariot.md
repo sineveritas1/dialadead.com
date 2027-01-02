@@ -2,40 +2,41 @@
 
 # Swing Low, Sweet Chariot
 
-The Grateful Dead played Swing Low, Sweet Chariot on 8 nights that survive on tape, from June 4, 1970 to August 19, 1970.
+The Grateful Dead played Swing Low, Sweet Chariot on 9 nights that survive on tape, from June 4, 1970 to September 17, 1970.
 
-**8** nights on tape
+**9** nights on tape
 
 **[Jun 4, 1970](https://dialadead.com/show/1970-06-04)** first on tape
 
-**[Aug 19, 1970](https://dialadead.com/show/1970-08-19)** last on tape
+**[Sep 17, 1970](https://dialadead.com/show/1970-09-17)** last on tape
 
 [▶ PLAY EVERY VERSION](https://dialadead.com/?song=Swing+Low%2C+Sweet+Chariot)
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1970: 8
+1970: 9
 
 ## LONGEST VERSIONS ON TAPE
 
 - 3:20[August 18, 1970](https://dialadead.com/show/1970-08-18) — Fillmore West, San Francisco, CA
-- 3:19[June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theater, Port Chester, NY
-- 3:10[August 5, 1970](https://dialadead.com/show/1970-08-05) — Golden Hall Community Concourse, San Diego, CA
+- 3:19[June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theatre, Port Chester, NY
+- 3:10[August 5, 1970](https://dialadead.com/show/1970-08-05) — Golden Hall, San Diego Community Concourse, San Diego, CA
 - 3:08[July 30, 1970](https://dialadead.com/show/1970-07-30) — The Matrix, San Francisco, CA
 - 3:01[June 4, 1970](https://dialadead.com/show/1970-06-04) — Fillmore West, San Francisco, CA
 
-## EVERY NIGHT (8)
+## EVERY NIGHT (9)
 
-### 1970 · 8 nights
+### 1970 · 9 nights
 
 - [June 4, 1970](https://dialadead.com/show/1970-06-04) — Fillmore West, San Francisco, CA
 - [June 7, 1970](https://dialadead.com/show/1970-06-07) — Fillmore West, San Francisco, CA
-- [June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theater, Port Chester, NY
+- [June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theatre, Port Chester, NY
 - [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York, NY
 - [July 30, 1970](https://dialadead.com/show/1970-07-30) — The Matrix, San Francisco, CA
-- [August 5, 1970](https://dialadead.com/show/1970-08-05) — Golden Hall Community Concourse, San Diego, CA
+- [August 5, 1970](https://dialadead.com/show/1970-08-05) — Golden Hall, San Diego Community Concourse, San Diego, CA
 - [August 18, 1970](https://dialadead.com/show/1970-08-18) — Fillmore West, San Francisco, CA
 - [August 19, 1970](https://dialadead.com/show/1970-08-19) — Fillmore West, San Francisco, CA
+- [September 17, 1970](https://dialadead.com/show/1970-09-17) — Fillmore East, New York, NY
 
 ## ASK YOUR AI
 

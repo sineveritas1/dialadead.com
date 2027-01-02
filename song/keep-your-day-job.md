@@ -44,47 +44,47 @@ The Grateful Dead played Keep Your Day Job on 54 nights that survive on tape, fr
 - [October 15, 1983](https://dialadead.com/show/1983-10-15) — Hartford Civic Center, Hartford, CT
 - [October 20, 1983](https://dialadead.com/show/1983-10-20) — The Centrum, Worcester, MA
 - [October 22, 1983](https://dialadead.com/show/1983-10-22) — Carrier Dome, Syracuse U, Syracuse, NY
-- [October 30, 1983](https://dialadead.com/show/1983-10-30) — Marin County Veterans Auditorium, San Rafael, CA
+- [October 30, 1983](https://dialadead.com/show/1983-10-30) — Marin Veterans Memorial Auditorium, San Rafael, CA
 - [December 30, 1983](https://dialadead.com/show/1983-12-30) — San Francisco Civic Auditorium, San Francisco, CA
 
 ### 1984 · 19 nights
 
-- [March 29, 1984](https://dialadead.com/show/1984-03-29) — Marin County Veterans Auditorium, San Rafael, CA
+- [March 29, 1984](https://dialadead.com/show/1984-03-29) — Marin Veterans Memorial Auditorium, San Rafael, CA
 - [April 13, 1984](https://dialadead.com/show/1984-04-13) — Hampton Coliseum, Hampton, VA
-- [April 16, 1984](https://dialadead.com/show/1984-04-16) — Community War Memorial Auditorium, Rochester, NY
+- [April 16, 1984](https://dialadead.com/show/1984-04-16) — Rochester Community War Memorial Auditorium, Rochester, NY
 - [April 20, 1984](https://dialadead.com/show/1984-04-20) — Philadelphia Civic Center, Philadelphia, PA
-- [April 23, 1984](https://dialadead.com/show/1984-04-23) — Veterans' Memorial Coliseum, New Haven, CT
-- [April 29, 1984](https://dialadead.com/show/1984-04-29) — Nassau Coliseum, Uniondale, NY
+- [April 23, 1984](https://dialadead.com/show/1984-04-23) — Veterans Memorial Coliseum, New Haven, CT
+- [April 29, 1984](https://dialadead.com/show/1984-04-29) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [May 6, 1984](https://dialadead.com/show/1984-05-06) — Silva Hall, Hult Center, Eugene, OR
-- [June 9, 1984](https://dialadead.com/show/1984-06-09) — Cal Expo, Sacramento, CA
+- [June 9, 1984](https://dialadead.com/show/1984-06-09) — Cal Expo Amphitheatre, Sacramento, CA
 - [June 14, 1984](https://dialadead.com/show/1984-06-14) — Red Rocks Amphitheatre, Morrison, CO
 - [June 23, 1984](https://dialadead.com/show/1984-06-23) — City Island, Harrisburg, PA
 - [June 26, 1984](https://dialadead.com/show/1984-06-26) — Merriweather Post Pavilion, Columbia, MD
 - [June 30, 1984](https://dialadead.com/show/1984-06-30) — Indianapolis Sports and Music Center, Indianapolis, IN
-- [July 3, 1984](https://dialadead.com/show/1984-07-03) — Starlight Theater, Kansas City, MO
-- [July 14, 1984](https://dialadead.com/show/1984-07-14) — Greek Theatre, U. Of California, Berkeley, CA
+- [July 3, 1984](https://dialadead.com/show/1984-07-03) — Starlight Theatre, Kansas City, MO
+- [July 14, 1984](https://dialadead.com/show/1984-07-14) — Greek Theatre, University of California, Berkeley, CA
 - [July 22, 1984](https://dialadead.com/show/1984-07-22) — Ventura County Fairgrounds, Ventura, CA
 - [October 6, 1984](https://dialadead.com/show/1984-10-06) — Richmond Coliseum, Richmond, VA
 - [October 11, 1984](https://dialadead.com/show/1984-10-11) — Augusta Civic Center, Augusta, ME
 - [October 15, 1984](https://dialadead.com/show/1984-10-15) — Hartford Civic Center, Hartford, CT
-- [October 27, 1984](https://dialadead.com/show/1984-10-27) — Berkeley Community Theater, Berkeley, CA
+- [October 27, 1984](https://dialadead.com/show/1984-10-27) — Berkeley Community Theatre, Berkeley, CA
 
 ### 1985 · 16 nights
 
 - [February 18, 1985](https://dialadead.com/show/1985-02-18) — Henry J. Kaiser Convention Center, Oakland, CA
-- [March 10, 1985](https://dialadead.com/show/1985-03-10) — Berkeley Community Theater, Berkeley, CA
+- [March 10, 1985](https://dialadead.com/show/1985-03-10) — Berkeley Community Theatre, Berkeley, CA
 - [March 25, 1985](https://dialadead.com/show/1985-03-25) — Springfield Civic Center Arena, Springfield, MA
-- [March 28, 1985](https://dialadead.com/show/1985-03-28) — Nassau Coliseum, Uniondale, NY
+- [March 28, 1985](https://dialadead.com/show/1985-03-28) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [April 3, 1985](https://dialadead.com/show/1985-04-03) — Providence Civic Center, Providence, RI
 - [April 7, 1985](https://dialadead.com/show/1985-04-07) — The Spectrum, Philadelphia, PA
-- [April 27, 1985](https://dialadead.com/show/1985-04-27) — Frost Amphitheatre, Palo Alto, CA
-- [June 14, 1985](https://dialadead.com/show/1985-06-14) — Greek Theatre, U. Of California, Berkeley, CA
+- [April 27, 1985](https://dialadead.com/show/1985-04-27) — Frost Amphitheatre, Stanford University, Palo Alto, CA
+- [June 14, 1985](https://dialadead.com/show/1985-06-14) — Greek Theatre, University of California, Berkeley, CA
 - [June 28, 1985](https://dialadead.com/show/1985-06-28) — Hershey Park Stadium, Hershey, PA
 - [July 1, 1985](https://dialadead.com/show/1985-07-01) — Merriweather Post Pavilion, Columbia, MD
 - [July 14, 1985](https://dialadead.com/show/1985-07-14) — Ventura County Fairgrounds, Ventura, CA
 - [September 2, 1985](https://dialadead.com/show/1985-09-02) — Zoo Amphitheater, Oklahoma City, OK
 - [September 10, 1985](https://dialadead.com/show/1985-09-10) — Henry J. Kaiser Convention Center, Oakland, CA
-- [October 28, 1985](https://dialadead.com/show/1985-10-28) — Fox Theater, Atlanta, GA
+- [October 28, 1985](https://dialadead.com/show/1985-10-28) — Fox Theatre, Atlanta, GA
 - [November 1, 1985](https://dialadead.com/show/1985-11-01) — Richmond Coliseum, Richmond, VA
 - [November 16, 1985](https://dialadead.com/show/1985-11-16) — Long Beach Arena, Long Beach, CA
 
@@ -93,7 +93,7 @@ The Grateful Dead played Keep Your Day Job on 54 nights that survive on tape, fr
 - [February 8, 1986](https://dialadead.com/show/1986-02-08) — Henry J. Kaiser Convention Center, Oakland, CA
 - [March 23, 1986](https://dialadead.com/show/1986-03-23) — The Spectrum, Philadelphia, PA
 - [March 27, 1986](https://dialadead.com/show/1986-03-27) — Cumberland County Civic Center, Portland, ME
-- [April 4, 1986](https://dialadead.com/show/1986-04-04) — Hartford Covoc Center, Hartford, CT
+- [April 4, 1986](https://dialadead.com/show/1986-04-04) — Hartford Civic Center, Hartford, CT
 
 ## ASK YOUR AI
 

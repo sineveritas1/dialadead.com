@@ -1,6 +1,6 @@
-[Home](https://dialadead.com/) › [Connections](https://dialadead.com/connections) › [Venues](https://dialadead.com/venues) › Gym, SUNY (Early and Late Shows)
+[Home](https://dialadead.com/) › [Connections](https://dialadead.com/connections) › [Venues](https://dialadead.com/venues) › Gym, SUNY Stony Brook
 
-# Gym, SUNY (Early and Late Shows)
+# Gym, SUNY Stony Brook
 
 Stony Brook, NY
 
@@ -25,4 +25,4 @@ Stony Brook, NY
 Counted from tapes on Archive.org. The band played here more often than survives on tape in some years.
 
 ---
-Source: https://dialadead.com/venue/gym-suny-stony-brook · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt
+Source: https://dialadead.com/venue/gym-suny-stony-brook-stony-brook · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt

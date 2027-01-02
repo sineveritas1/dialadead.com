@@ -2,11 +2,11 @@
 
 # Viola Lee Blues
 
-The Grateful Dead played Viola Lee Blues on 27 nights that survive on tape, from March 12, 1966 to October 31, 1970. The most on tape from one year is 9, in 1966.
+The Grateful Dead played Viola Lee Blues on 28 nights that survive on tape, from February 5, 1966 to October 31, 1970. The most on tape from one year is 10, in 1966.
 
-**27** nights on tape
+**28** nights on tape
 
-**[Mar 12, 1966](https://dialadead.com/show/1966-03-12)** first on tape
+**[Feb 5, 1966](https://dialadead.com/show/1966-02-05)** first on tape
 
 **[Oct 31, 1970](https://dialadead.com/show/1970-10-31)** last on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Viola Lee Blues on 27 nights that survive on tape, from
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1966: 9, 1967: 9, 1968: 1, 1969: 3, 1970: 5
+1966: 10, 1967: 9, 1968: 1, 1969: 3, 1970: 5
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -33,10 +33,11 @@ The songs that most often followed Viola Lee Blues in the same set, out of 35 ti
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (27)
+## EVERY NIGHT (28)
 
-### 1966 · 9 nights
+### 1966 · 10 nights
 
+- [February 5, 1966](https://dialadead.com/show/1966-02-05) — The Questing Beast, Berkeley, CA
 - [March 12, 1966](https://dialadead.com/show/1966-03-12) — Danish Center, Los Angeles, CA
 - [March 19, 1966](https://dialadead.com/show/1966-03-19) — Carthay Studios, Los Angeles, CA
 - [May 19, 1966](https://dialadead.com/show/1966-05-19) — Avalon Ballroom, San Francisco, CA
@@ -71,11 +72,11 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1970 · 5 nights
 
-- [March 20, 1970](https://dialadead.com/show/1970-03-20) — Capitol Theater, Port Chester, NY
+- [March 20, 1970](https://dialadead.com/show/1970-03-20) — Capitol Theatre, Port Chester, NY
 - [April 12, 1970](https://dialadead.com/show/1970-04-12) — Fillmore West, San Francisco, CA
 - [May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
 - [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York, NY
-- [October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, S.U.N.Y., Stony Brook, NY
+- [October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, SUNY Stony Brook, Stony Brook, NY
 
 ## READ MORE ELSEWHERE
 

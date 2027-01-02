@@ -37,7 +37,7 @@ The Grateful Dead played Seasons of My Heart on 8 nights that survive on tape, f
 - [January 31, 1970](https://dialadead.com/show/1970-01-31) — The Warehouse, New Orleans, LA
 - [February 5, 1970](https://dialadead.com/show/1970-02-05) — Fillmore West, San Francisco, CA
 - [February 7, 1970](https://dialadead.com/show/1970-02-07) — Fillmore West, San Francisco, CA
-- [February 23, 1970](https://dialadead.com/show/1970-02-23) — The Auditorium, Austin, TX
+- [February 23, 1970](https://dialadead.com/show/1970-02-23) — Austin Municipal Auditorium, Austin, TX
 - [May 7, 1970](https://dialadead.com/show/1970-05-07) — Dupont Gymnasium M.I.T., Cambridge, MA
 
 ## READ MORE ELSEWHERE

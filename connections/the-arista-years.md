@@ -6,31 +6,31 @@ The Arista Years is a compilation album that chronicles the [Grateful Dead](http
 
 ## HEAR ITS SONGS LIVE
 
-- [Good Lovin'](https://dialadead.com/song/good-lovin) 418
+- [Good Lovin'](https://dialadead.com/song/good-lovin) 422
 - [Dire Wolf](https://dialadead.com/song/dire-wolf) 225
-- [Eyes of the World](https://dialadead.com/song/eyes-of-the-world) 375
-- [Cassidy](https://dialadead.com/song/cassidy) 333
-- [Franklin's Tower](https://dialadead.com/song/franklins-tower) 222
-- [Samson and Delilah](https://dialadead.com/song/samson-and-delilah) 363
-- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 385
-- [Fire on the Mountain](https://dialadead.com/song/fire-on-the-mountain) 257
-- [Passenger](https://dialadead.com/song/passenger) 100
-- [I Need a Miracle](https://dialadead.com/song/i-need-a-miracle) 272
-- [Shakedown Street](https://dialadead.com/song/shakedown-street) 163
-- [Saint of Circumstance](https://dialadead.com/song/saint-of-circumstance) 222
-- [Alabama Getaway](https://dialadead.com/song/alabama-getaway) 139
-- [Far from Me](https://dialadead.com/song/far-from-me) 72
-- [Feel Like a Stranger](https://dialadead.com/song/feel-like-a-stranger) 203
-- [West L.A. Fadeaway](https://dialadead.com/song/west-la-fadeaway) 139
-- [Touch of Grey](https://dialadead.com/song/touch-of-grey) 208
-- [Throwing Stones](https://dialadead.com/song/throwing-stones) 261
-- [Hell in a Bucket](https://dialadead.com/song/hell-in-a-bucket) 213
+- [Eyes of the World](https://dialadead.com/song/eyes-of-the-world) 377
+- [Cassidy](https://dialadead.com/song/cassidy) 336
+- [Franklin's Tower](https://dialadead.com/song/franklins-tower) 223
+- [Samson and Delilah](https://dialadead.com/song/samson-and-delilah) 364
+- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 390
+- [Fire on the Mountain](https://dialadead.com/song/fire-on-the-mountain) 258
+- [Passenger](https://dialadead.com/song/passenger) 101
+- [Shakedown Street](https://dialadead.com/song/shakedown-street) 164
+- [I Need a Miracle](https://dialadead.com/song/i-need-a-miracle) 273
+- [Saint of Circumstance](https://dialadead.com/song/saint-of-circumstance) 223
+- [Alabama Getaway](https://dialadead.com/song/alabama-getaway) 140
+- [Far from Me](https://dialadead.com/song/far-from-me) 73
+- [Feel Like a Stranger](https://dialadead.com/song/feel-like-a-stranger) 207
+- [West L.A. Fadeaway](https://dialadead.com/song/west-la-fadeaway) 140
+- [Touch of Grey](https://dialadead.com/song/touch-of-grey) 212
+- [Throwing Stones](https://dialadead.com/song/throwing-stones) 266
+- [Hell in a Bucket](https://dialadead.com/song/hell-in-a-bucket) 215
 - [Black Muddy River](https://dialadead.com/song/black-muddy-river) 65
 - [Built to Last](https://dialadead.com/song/built-to-last) 19
-- [Foolish Heart](https://dialadead.com/song/foolish-heart) 86
+- [Foolish Heart](https://dialadead.com/song/foolish-heart) 87
 - [Standing on the Moon](https://dialadead.com/song/standing-on-the-moon) 76
-- [Just a Little Light](https://dialadead.com/song/just-a-little-light) 20
-- [Picasso Moon](https://dialadead.com/song/picasso-moon) 76
+- [Just a Little Light](https://dialadead.com/song/just-a-little-light) 21
+- [Picasso Moon](https://dialadead.com/song/picasso-moon) 77
 
 ## THE FULL STORY
 

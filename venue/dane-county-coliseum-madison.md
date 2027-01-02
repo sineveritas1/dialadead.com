@@ -28,8 +28,8 @@ The Dane County Coliseum featured numerous stars including Frank Sinatra, Bob Ho
 - [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 4
 - [Mexicali Blues](https://dialadead.com/song/mexicali-blues) 4
 - [They Love Each Other](https://dialadead.com/song/they-love-each-other) 4
-- [Around and Around](https://dialadead.com/song/around-and-around) 3
 - [Johnny B. Goode](https://dialadead.com/song/johnny-b-goode) 3
+- [Around and Around](https://dialadead.com/song/around-and-around) 3
 
 ## EVERY NIGHT (6)
 

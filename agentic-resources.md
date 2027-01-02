@@ -18,7 +18,7 @@ Paste this address into your AI app’s connector settings, then ask it to “pl
 `https://dialadead.com/mcp`
 - [**Dial-A-Dead A2A agent**](https://dialadead.com/.well-known/agent-card.json): The same lookups for agents that talk to other agents.
 `https://dialadead.com/a2a`
-- [**Every show, with setlists**](https://dialadead.com/shows): One page for 2,388 nights: 2,025 to play, 2,036 with the setlist in order, and the free JSON API behind it. No key.
+- [**Every show, with setlists**](https://dialadead.com/shows): One page for 2,388 nights: 2,025 to play, 2,035 with the setlist in order, and the free JSON API behind it. No key.
 `https://dialadead.com/api/setlist?date=1977-05-08`
 - [**Open API**](https://dialadead.com/openapi.json): Shows, setlists, songs, history and connections over plain web requests, described in OpenAPI. No key.
 `https://dialadead.com/openapi.json`

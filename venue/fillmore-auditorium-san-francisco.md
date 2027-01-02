@@ -35,7 +35,7 @@ For an indeterminate period from 1969 to 1970, the Fillmore Auditorium was opera
 - [Cream Puff War](https://dialadead.com/song/cream-puff-war) 4
 - [Good Lovin'](https://dialadead.com/song/good-lovin) 4
 - [It's All Over Now, Baby Blue](https://dialadead.com/song/its-all-over-now-baby-blue) 4
-- [Stealin'](https://dialadead.com/song/stealin) 3
+- [Dancing in the Street](https://dialadead.com/song/dancing-in-the-street) 4
 
 ## EVERY NIGHT (13)
 

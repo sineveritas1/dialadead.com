@@ -2,9 +2,9 @@
 
 # He Was a Friend of Mine
 
-The Grateful Dead played He Was a Friend of Mine on 17 nights that survive on tape, from July 16, 1966 to December 12, 1969. The most on tape from one year is 12, in 1969.
+The Grateful Dead played He Was a Friend of Mine on 18 nights that survive on tape, from July 16, 1966 to December 12, 1969. The most on tape from one year is 13, in 1969.
 
-**17** nights on tape
+**18** nights on tape
 
 **[Jul 16, 1966](https://dialadead.com/show/1966-07-16)** first on tape
 
@@ -14,14 +14,14 @@ The Grateful Dead played He Was a Friend of Mine on 17 nights that survive on ta
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1966: 2, 1967: 2, 1968: 1, 1969: 12
+1966: 2, 1967: 2, 1968: 1, 1969: 13
 
 ## LONGEST VERSIONS ON TAPE
 
 - 14:36[May 31, 1969](https://dialadead.com/show/1969-05-31) — McArthur Court, University of Oregon, Eugene, OR
 - 14:34[November 1, 1969](https://dialadead.com/show/1969-11-01) — Family Dog at the Great Highway, San Francisco, CA
+- 13:45[July 3, 1969](https://dialadead.com/show/1969-07-03) — Reed's Ranch, Colorado Springs, CO
 - 13:04[September 6, 1969](https://dialadead.com/show/1969-09-06) — Family Dog at the Great Highway, San Francisco, CA
-- 13:01[July 3, 1969](https://dialadead.com/show/1969-07-03) — Reed's Ranch, Colorado Springs, CO
 - 12:32[April 12, 1969](https://dialadead.com/show/1969-04-12) — Student Union Ballroom, U. Utah, Salt Lake City, UT
 
 ## WHAT CAME NEXT
@@ -32,7 +32,7 @@ The songs that most often followed He Was a Friend of Mine in the same set, out 
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (17)
+## EVERY NIGHT (18)
 
 ### 1966 · 2 nights
 
@@ -48,7 +48,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [December 7, 1968](https://dialadead.com/show/1968-12-07) — Bellarmine College, Louisville, KY
 
-### 1969 · 12 nights
+### 1969 · 13 nights
 
 - [April 12, 1969](https://dialadead.com/show/1969-04-12) — Student Union Ballroom, U. Utah, Salt Lake City, UT
 - [April 23, 1969](https://dialadead.com/show/1969-04-23) — The Ark, Boston, MA
@@ -56,6 +56,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 10, 1969](https://dialadead.com/show/1969-05-10) — Rose Palace, Pasadena, CA
 - [May 24, 1969](https://dialadead.com/show/1969-05-24) — Seminole Indian Village, Hollywood, FL
 - [May 31, 1969](https://dialadead.com/show/1969-05-31) — McArthur Court, University of Oregon, Eugene, OR
+- [June 5, 1969](https://dialadead.com/show/1969-06-05) — Fillmore West, San Francisco, CA
 - [June 8, 1969](https://dialadead.com/show/1969-06-08) — Fillmore West, San Francisco, CA
 - [June 14, 1969](https://dialadead.com/show/1969-06-14) — Monterey Performing Arts Center, Monterey, CA
 - [July 3, 1969](https://dialadead.com/show/1969-07-03) — Reed's Ranch, Colorado Springs, CO

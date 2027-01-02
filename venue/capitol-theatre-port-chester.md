@@ -33,9 +33,9 @@ On November 3, 2013, The New York Times reported that [Phil Lesh](https://dialad
 - [Truckin'](https://dialadead.com/song/truckin) 10
 - [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 9
 - [Uncle John's Band](https://dialadead.com/song/uncle-johns-band) 9
+- [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 8
 - [Good Lovin'](https://dialadead.com/song/good-lovin) 8
 - [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 8
-- [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 7
 
 ## EVERY NIGHT (13)
 

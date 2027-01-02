@@ -1,6 +1,6 @@
-[Home](https://dialadead.com/) › [Connections](https://dialadead.com/connections) › [Venues](https://dialadead.com/venues) › Star Lake Ampitheater
+[Home](https://dialadead.com/) › [Connections](https://dialadead.com/connections) › [Venues](https://dialadead.com/venues) › Star Lake Amphitheater
 
-# Star Lake Ampitheater
+# Star Lake Amphitheater
 
 Burgettstown, PA
 
@@ -18,4 +18,4 @@ Burgettstown, PA
 Counted from tapes on Archive.org. The band played here more often than survives on tape in some years.
 
 ---
-Source: https://dialadead.com/venue/star-lake-ampitheater-burgettstown · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt
+Source: https://dialadead.com/venue/star-lake-amphitheater-burgettstown · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt

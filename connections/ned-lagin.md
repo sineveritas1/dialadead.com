@@ -8,9 +8,9 @@ He is known for his electronic music composition [Seastones](https://dialadead.c
 
 ## NIGHTS IN THIS STORY
 
-- [November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theater, Port Chester, NY
+- [November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theatre, Port Chester, NY
 - [November 21, 1970](https://dialadead.com/show/1970-11-21) — Sargent Gym, Boston University, Boston, MA
-- [March 17, 1975](https://dialadead.com/show/1975-03-17) — Ace's, Mill Valley, CA
+- [March 17, 1975](https://dialadead.com/show/1975-03-17) — Ace's Studio, Mill Valley, CA
 
 ## WHERE THE DEAD COME IN
 

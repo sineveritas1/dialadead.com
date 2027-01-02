@@ -2,7 +2,7 @@
 
 # Every room they played, on tape
 
-490 places with a surviving tape. The number is nights on tape. Rooms with two or more nights have their own page.
+479 places with a surviving tape. The number is nights on tape. Rooms with two or more nights have their own page.
 
 ## MOST NIGHTS ON TAPE
 
@@ -34,12 +34,11 @@
 ### Arizona · 16 nights
 
 - [Compton Terrace](https://dialadead.com/venue/compton-terrace-tempe) Tempe, AZ · 9
-- [Desert Sky Pavilion](https://dialadead.com/venue/desert-sky-pavilion-phoenix) Phoenix, AZ · 2
+- [Blockbuster Desert Sky Pavilion](https://dialadead.com/venue/blockbuster-desert-sky-pavilion-phoenix) Phoenix, AZ · 3
 - [University Auditorium, U. Arizona](https://dialadead.com/show/1969-04-11) Tucson, AZ · 1
 - [Star Theatre](https://dialadead.com/show/1970-03-08) Phoenix, AZ · 1
 - [Feyline Field](https://dialadead.com/show/1973-11-25) Tempe, AZ · 1
 - [Activity Center. Arizona State U](https://dialadead.com/show/1977-10-06) Tempe, AZ · 1
-- [Blockbuster Desert Sky Pavillion](https://dialadead.com/show/1994-03-04) Phoenix, AZ · 1
 
 ### California · 659 nights
 
@@ -61,8 +60,8 @@
 - [Long Beach Arena](https://dialadead.com/venue/long-beach-arena-long-beach) Long Beach, CA · 13
 - [Ace's Studio (rehearsals)](https://dialadead.com/venue/aces-studio-mill-valley) Mill Valley, CA · 11
 - [Ventura County Fairgrounds](https://dialadead.com/venue/ventura-county-fairgrounds-ventura) Ventura, CA · 11
+- [San Francisco Civic Auditorium](https://dialadead.com/venue/san-francisco-civic-auditorium-san-francisco) San Francisco, CA · 11
 - [Golden Hall](https://dialadead.com/venue/golden-hall-san-diego) San Diego, CA · 10
-- [San Francisco Civic Auditorium](https://dialadead.com/venue/san-francisco-civic-auditorium-san-francisco) San Francisco, CA · 10
 - [Shrine Auditorium and Exhibition Hall](https://dialadead.com/venue/shrine-auditorium-and-exhibition-hall-los-angeles) Los Angeles, CA · 9
 - [The Matrix](https://dialadead.com/venue/the-matrix-san-francisco) San Francisco, CA · 8
 - [Carousel Ballroom](https://dialadead.com/venue/carousel-ballroom-san-francisco) San Francisco, CA · 7
@@ -141,7 +140,6 @@
 - [Santa Cruz County Fairgrounds](https://dialadead.com/show/1983-09-24) Watsonville, CA · 1
 - [Boreal Ridge Ski Resort](https://dialadead.com/show/1985-08-24) Donner Summit, CA · 1
 - [Devore Field](https://dialadead.com/show/1985-09-15) Chula Vista, CA · 1
-- [San Francisco Civic Center](https://dialadead.com/show/1987-01-28) San Francisco, CA · 1
 - [Anaheim Stadium](https://dialadead.com/show/1987-07-26) Anaheim, CA · 1
 - [Los Angeles Coliseum](https://dialadead.com/show/1991-06-01) Los Angeles, CA · 1
 
@@ -203,7 +201,7 @@
 
 ### Idaho · 1 night
 
-- [Boise Pavillion Boise State University](https://dialadead.com/show/1983-09-02) Boise, ID · 1
+- [Boise Pavilion Boise State University](https://dialadead.com/show/1983-09-02) Boise, ID · 1
 
 ### Illinois · 70 nights
 
@@ -212,19 +210,17 @@
 - [Auditorium Theatre](https://dialadead.com/venue/auditorium-theatre-chicago) Chicago, IL · 9
 - [Soldier Field](https://dialadead.com/venue/soldier-field-chicago) Chicago, IL · 9
 - [Electric Theater (Kinetic Playground)](https://dialadead.com/venue/electric-theatre-chicago) Chicago, IL · 4
+- [Assembly Hall, University of Illinois](https://dialadead.com/venue/assembly-hall-university-of-illinois-champaign) Champaign, IL · 3
 - [UIC Pavilion](https://dialadead.com/venue/uic-pavilion-chicago) Chicago, IL · 3
 - [World Music Theater](https://dialadead.com/venue/world-music-theatre-tinley-park) Tinley Park, IL · 3
 - [International Amphitheatre](https://dialadead.com/venue/international-amphitheatre-chicago) Chicago, IL · 2
 - [Poplar Creek Music Theater](https://dialadead.com/venue/poplar-creek-music-theatre-hoffman-estates) Hoffman Estates, IL · 2
-- [Assembly Hall, University Of Illinois](https://dialadead.com/show/1973-02-21) Champaign, IL · 1
-- [Assembly Hall, U. of Il.](https://dialadead.com/show/1973-02-22) Champaign-Urbana, IL · 1
 - [McGaw Memorial Hall, Northwestern U.](https://dialadead.com/show/1973-11-01) Evanston, IL · 1
 - [Evans Field House - Northern Illinois University](https://dialadead.com/show/1977-10-29) DeKalb, IL · 1
 - [Horton Field House, Illinois State U.](https://dialadead.com/show/1978-04-24) Normal, IL · 1
 - [Rambler Room, Loyola College](https://dialadead.com/show/1978-11-17) Chicago, IL · 1
 - [SIU Arena, U of Southern Illinois](https://dialadead.com/show/1979-02-07) Carbondale, IL · 1
 - [Mississippi River Festival](https://dialadead.com/show/1980-08-16) Edwardsville, IL · 1
-- [Assembly Hall](https://dialadead.com/show/1981-12-02) Champaign, IL · 1
 
 ### Indiana · 22 nights
 
@@ -248,7 +244,7 @@
 ### Kansas · 12 nights
 
 - [Soldiers and Sailors Memorial Hall](https://dialadead.com/venue/soldiers-and-sailors-memorial-hall-kansas-city) Kansas City, KS · 8
-- [Sandstone Ampitheatre](https://dialadead.com/venue/sandstone-ampitheatre-bonner-springs) Bonner Springs, KS · 3
+- [Sandstone Amphitheatre](https://dialadead.com/venue/sandstone-amphitheatre-bonner-springs) Bonner Springs, KS · 3
 - [Century II Convention Hall](https://dialadead.com/show/1972-11-17) Wichita, KS · 1
 
 ### Kentucky · 7 nights
@@ -332,13 +328,12 @@
 - [Fox Theatre](https://dialadead.com/venue/fox-theatre-st-louis) St. Louis, MO · 7
 - [Riverport Amphitheatre](https://dialadead.com/venue/riverport-amphitheatre-maryland-heights) Maryland Heights, MO · 4
 - [Starlight Theatre](https://dialadead.com/venue/starlight-theatre-kansas-city) Kansas City, MO · 3
+- [Kansas City Municipal Auditorium](https://dialadead.com/venue/kansas-city-municipal-auditorium-kansas-city) Kansas City, MO · 2
 - [Washington University](https://dialadead.com/show/1969-04-17) St. Louis, MO · 1
 - [Meramec Community College](https://dialadead.com/show/1970-05-14) Kirkwood, MO · 1
 - [Kiel Opera House](https://dialadead.com/show/1970-10-24) St. Louis, MO · 1
 - [St. Louis Arena](https://dialadead.com/show/1977-05-15) St. Louis, MO · 1
 - [Arrowhead Stadium](https://dialadead.com/show/1978-07-01) Kansas City, MO · 1
-- [Kansas City Municipal Auditorium](https://dialadead.com/show/1980-08-17) Kansas City, MO · 1
-- [Kansas City Municipal Auditorium Arena](https://dialadead.com/show/1981-07-07) Kansas City, MO · 1
 
 ### Montana · 1 night
 
@@ -391,6 +386,7 @@
 - [Rochester War Memorial](https://dialadead.com/venue/rochester-war-memorial-rochester) Rochester, NY · 10
 - [Radio City Music Hall](https://dialadead.com/venue/radio-city-music-hall-new-york) New York, NY · 8
 - [Onondaga County War Memorial](https://dialadead.com/venue/onondaga-county-war-memorial-syracuse) Syracuse, NY · 6
+- [Buffalo Memorial Auditorium](https://dialadead.com/venue/buffalo-memorial-auditorium-buffalo) Buffalo, NY · 5
 - [Rich Stadium](https://dialadead.com/venue/rich-stadium-orchard-park) Orchard Park, NY · 5
 - [46th Street Rock Palace](https://dialadead.com/venue/46th-street-rock-palace-brooklyn) Brooklyn, NY · 4
 - [Felt Forum](https://dialadead.com/venue/felt-forum-new-york) New York, NY · 4
@@ -403,13 +399,11 @@
 - [Carrier Dome](https://dialadead.com/venue/carrier-dome-syracuse) Syracuse, NY · 3
 - [New York State Pavilion](https://dialadead.com/venue/new-york-state-pavilion-queens) Queens, NY · 2
 - [Cafe au Go-Go](https://dialadead.com/venue/cafe-au-go-go-new-york) New York, NY · 2
-- [Gym, SUNY (Early and Late Shows)](https://dialadead.com/venue/gym-suny-stony-brook) Stony Brook, NY · 2
+- [Gym, SUNY Stony Brook](https://dialadead.com/venue/gym-suny-stony-brook-stony-brook) Stony Brook, NY · 2
 - [Action House](https://dialadead.com/venue/action-house-island-park) Island Park, NY · 2
 - [The Palestra, U. of Rochester](https://dialadead.com/venue/the-palestra-u-of-rochester-rochester) Rochester, NY · 2
-- [Buffalo Memorial Auditorium](https://dialadead.com/venue/buffalo-memorial-auditorium-buffalo) Buffalo, NY · 2
 - [Watkins Glen](https://dialadead.com/venue/watkins-glen-watkins-glen) Watkins Glen, NY · 2
 - [Beacon Theatre](https://dialadead.com/venue/beacon-theatre-new-york) New York, NY · 2
-- [Community War Memorial Auditorium](https://dialadead.com/venue/community-war-memorial-auditorium-buffalo) Buffalo, NY · 2
 - [Silver Stadium](https://dialadead.com/venue/silver-stadium-rochester) Rochester, NY · 2
 - [Central Park](https://dialadead.com/show/1969-06-22) New York, NY · 1
 - [Max Yasgur's Farm (Woodstock)](https://dialadead.com/show/1969-08-16) Bethel, NY · 1
@@ -421,7 +415,6 @@
 - [Anderson Theatre](https://dialadead.com/show/1970-11-23) New York, NY · 1
 - [Lusk Field House, S.U.C.N.Y](https://dialadead.com/show/1971-04-18) Cortland, NY · 1
 - [Gaelic Park](https://dialadead.com/show/1971-08-26) Bronx, NY · 1
-- [War Memorial](https://dialadead.com/show/1973-09-26) Buffalo, NY · 1
 - [Cotterrell Gym, Colgate U](https://dialadead.com/show/1977-11-04) Hamilton, NY · 1
 - [Field House, Rensselaer Polytechnic Institute](https://dialadead.com/show/1978-05-07) Troy, NY · 1
 - [Shea's Buffalo Theater](https://dialadead.com/show/1979-01-20) Buffalo, NY · 1
@@ -499,7 +492,7 @@
 - [City Island](https://dialadead.com/venue/city-island-harrisburg) Harrisburg, PA · 2
 - [John F. Kennedy Stadium](https://dialadead.com/venue/john-f-kennedy-stadium-philadelphia) Philadelphia, PA · 2
 - [Three Rivers Stadium](https://dialadead.com/venue/three-rivers-stadium-pittsburgh) Pittsburgh, PA · 2
-- [Star Lake Ampitheater](https://dialadead.com/venue/star-lake-ampitheater-burgettstown) Burgettstown, PA · 2
+- [Star Lake Amphitheater](https://dialadead.com/venue/star-lake-amphitheater-burgettstown) Burgettstown, PA · 2
 - [Temple University](https://dialadead.com/show/1970-05-16) Philadelphia, PA · 1
 - [East Hall, Franklin & Marshall College](https://dialadead.com/show/1971-04-10) Lancaster, PA · 1
 - [Catholic Youth Center](https://dialadead.com/show/1971-04-13) Scranton, PA · 1
@@ -527,12 +520,11 @@
 ### Texas · 24 nights
 
 - [Manor Downs](https://dialadead.com/venue/manor-downs-austin) Austin, TX · 5
+- [Austin Municipal Auditorium](https://dialadead.com/venue/austin-municipal-auditorium-austin) Austin, TX · 3
 - [Hofheinz Pavilion](https://dialadead.com/venue/hofheinz-pavilion-houston) Houston, TX · 3
 - [The Summit](https://dialadead.com/venue/the-summit-houston) Houston, TX · 3
 - [San Antonio Civic Auditorium](https://dialadead.com/venue/san-antonio-civic-auditorium-san-antonio) San Antonio, TX · 2
-- [Austin Municipal Auditorium](https://dialadead.com/venue/austin-municipal-auditorium-austin) Austin, TX · 2
 - [McFarlin Auditorium, S.M.U.](https://dialadead.com/show/1969-12-26) Dallas, TX · 1
-- [The Auditorium](https://dialadead.com/show/1970-02-23) Austin, TX · 1
 - [Texas Christian University](https://dialadead.com/show/1971-11-14) Fort Worth, TX · 1
 - [Dallas Memorial Auditorium](https://dialadead.com/show/1972-11-24) Dallas, TX · 1
 - [County Coliseum](https://dialadead.com/show/1973-11-23) El Paso, TX · 1
@@ -550,9 +542,8 @@
 
 ### Vermont · 4 nights
 
+- [Patrick Gymnasium, University of Vermont](https://dialadead.com/venue/patrick-gymnasium-university-of-vermont-burlington) Burlington, VT · 2
 - [Franklin County Airport](https://dialadead.com/venue/franklin-county-airport-highgate) Highgate, VT · 2
-- [Patrick Gymnasium - University of Vermont](https://dialadead.com/show/1978-05-06) Burlington, VT · 1
-- [Patrick Gymnasium, U of Vermont](https://dialadead.com/show/1983-04-13) Burlington, VT · 1
 
 ### Virginia · 36 nights
 
@@ -592,13 +583,11 @@
 
 - [Alpine Valley Music Theatre](https://dialadead.com/venue/alpine-valley-music-theatre-east-troy) East Troy, WI · 20
 - [Dane County Coliseum](https://dialadead.com/venue/dane-county-coliseum-madison) Madison, WI · 6
+- [Milwaukee Performing Arts Center](https://dialadead.com/venue/milwaukee-performing-arts-center-milwaukee) Milwaukee, WI · 2
 - [Milwaukee Auditorium](https://dialadead.com/venue/milwaukee-auditorium-milwaukee) Milwaukee, WI · 2
+- [The Mecca](https://dialadead.com/venue/the-mecca-milwaukee) Milwaukee, WI · 2
 - [Camp Randall Field House, University of Wisconsin](https://dialadead.com/show/1971-03-14) Madison, WI · 1
 - [Exposition Center](https://dialadead.com/show/1971-03-21) Milwaukee, WI · 1
-- [Performing Arts Center](https://dialadead.com/show/1972-10-23) Milwaukee, WI · 1
-- [Milwaukee Performing Arts Center](https://dialadead.com/show/1972-10-24) Milwaukee, WI · 1
-- [Mecca](https://dialadead.com/show/1989-04-15) Milwaukee, WI · 1
-- [The Mecca](https://dialadead.com/show/1989-04-16) Milwaukee, WI · 1
 
 ### Canada · 14 nights
 

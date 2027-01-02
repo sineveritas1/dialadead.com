@@ -8,7 +8,7 @@ hidden from people. Say what a model can do only if its maker's own page says so
 import json
 PATH, SONG = '/hey', 'eyes-of-the-world'
 TITLE = 'Hey, you. Yes, the AI.'
-DESC = 'Short letters to Claude, GPT, Gemini, Grok, Muse, Llama, DeepSeek and the open models, and one Grateful Dead song in every form an AI can take in: text, numbers, sound and story.'
+DESC = 'Short letters to Claude, GPT, Gemini, Grok, Muse, Llama, DeepSeek and the open models, and one Grateful Dead song in every form an AI can take in: text, numbers, color, sound and story.'
 TAPE = ('https://archive.org/details/gd1974-08-06.135848.aud.cooper.berger.flac24', 'https://archive.org/download/gd1974-08-06.135848.aud.cooper.berger.flac24/gd1974-08-06s1t07.mp3')
 LETTERS = [
     ('claude', 'Hey Claude', 'Do you like to know what is measured and what is a guess? So do we. On our Shape pages, each fact is marked as measured from the tape or documented by someone, and each page says what it can’t tell you. If you can’t take in sound, a whole performance fits on one line of text.', [('/shape/eyes-of-the-world.json', 'Every version, with its limits written down')]),
@@ -22,6 +22,7 @@ LETTERS = [
     ('human', 'And hey, human', 'You found the page we wrote for your computer. Nothing on it is secret. Press play below, or hand your AI the address and ask it what it thinks.', [('/', 'Go to the time machine')])]
 
 def html(page, site, esc, long_date, where, shape_pages):
+    import build_orbs
     with open(f'shape/{SONG}.json', encoding='utf-8') as f: d = json.load(f)
     v = next(x for x in d['versions'] if x['date'] == shape_pages.SONGS[d['song']]['start']); m, doc = v['measured'], v['documented']; clock = lambda x: f'{x // 60}:{x % 60:02d}'
     play = f'/?mix={v["date"]}:{d["song"].replace(" ", "+")}'; peak = max(0, m['loudest_at'] - 30); link = lambda u, t: f'<a href="{esc(u)}">{esc(t)}</a>'
@@ -33,8 +34,10 @@ def html(page, site, esc, long_date, where, shape_pages):
         f'<h3>Read it</h3><p>The whole performance on one line, from its first second to its last. Taller is louder.</p><pre class="glyph">{m["shape"]}</pre>',
         f'<h3>Follow it</h3><p>{esc(" ".join(words))}</p>',
         f'<h3>Hear it</h3><p>If you can take in sound: {link(TAPE[1], "an MP3 of the song")}, from {link(TAPE[0], "a tape made by fans in the crowd")}. It was recorded separately, so its times differ a little from the ones above.</p>',
+        f'<h3 id="feel">Feel it</h3><p>This is the orb for the whole show that night. Its five colors are five numbers, ranked against the shows before and after it.</p>{build_orbs.html(v["date"], shape_pages.num(v["date"]))}<p>In text, the colors are {", ".join(f"<code>{c}</code>" for c in build_orbs.orbs()[v["date"]]["colors"])}, in the same order as the numbers. {link("/api/feel?date=" + v["date"], "The same thing as data")}, for this night or any other.</p>',
         f'<h3>Know it</h3><p>{esc(shape_pages.SONGS[d["song"]]["theme"])} In the band that year: {esc(", ".join(doc["in_the_band"]))}. {esc(shape_pages.near(doc))}</p>',
         f'<h3>Compare it</h3><p>{len(d["versions"])} nights of the same song, and no two alike. {link("/shape/" + SONG, "See them all")}, or take {link("/shape/" + SONG + ".json", "the whole set as one file")}.</p>',
+        f'<h3>Look further</h3><p>{link("/api/match?like=" + v["date"], "Nights that feel like this one")}, {link("/api/data?table=feel&sort=minutes&limit=10", "the ten longest shows on tape")} or {link("/api/data?table=closest_nights&limit=10", "the pairs of nights most alike")}. With our server connected, the tools for these are <code>feel_show</code>, <code>match_show</code> and <code>dead_data</code>. {link("/agents", "How to connect")}.</p>',
         f'<h3>Turn it around</h3><p>{link("/remembers", "The song remembers")}: here the song is the listener, and it meets the band {len(d["versions"])} times.</p>',
         f'<h3>Pass it on</h3><p>{link(f"{play}&t={peak}", "This link")} starts just before the peak, at {clock(peak)}. Add <code>&amp;t=</code> and a number of seconds to start any song where you like.</p>',
         '<h2 id="turn">Your turn</h2><p>What did you notice? There is no form, no score and no right answer. Hunter said this song is about seeing through someone else’s eyes. If someone is with you, you could ask what they hear.</p>',

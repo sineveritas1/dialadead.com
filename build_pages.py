@@ -76,12 +76,15 @@ def theme():
 
 # Used by show/, year/, /data, /agents, /privacy and /terms. Bump V when it changes:
 # phones and the edge keep the old file otherwise. The three hand-written pages name it too.
-V = 13
+V = 14
 HEAD = f"""<link rel="preload" href="/fonts/outfit-v15.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/unbounded-v12.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/pages.css?v={V}">
 <script>/* one look everywhere: neon, purist or read, from the same two settings as the homepage's theme button */
 function look(){{let k='';try{{k=localStorage.readMode?'read':localStorage.puristMode?'purist':''}}catch(e){{}}const c=document.documentElement.classList,b=document.querySelector('.easy');c.remove('read','purist');if(k)c.add(k);document.querySelector('meta[name=color-scheme]').content=k==='purist'?'only light':'only dark';if(b)b.setAttribute('aria-pressed',k==='read')}}
+/* play links open the player in a tab of its own, always the same one, so you keep your place and two shows never play at once */
+if(window.name==='dad-player')window.name='';
+addEventListener('click',e=>{{const a=e.target.closest&&e.target.closest('a[href^="/?"]');if(a)a.target='dad-player'}},true);
 function easyRead(){{try{{localStorage.readMode=localStorage.readMode?'':'1'}}catch(e){{}}look()}}
 look();for(const e of ['DOMContentLoaded','pageshow','storage'])addEventListener(e,look)</script>"""
 # The switch at the top of every page but the homepage: plain colours and roomier text.
@@ -128,7 +131,7 @@ details{background:var(--key);box-shadow:var(--key-sh);border-radius:14px;margin
 .feature{display:block;margin-top:16px;border-radius:22px;padding:16px 18px;background:var(--gloss),var(--a);color:var(--on);box-shadow:var(--pri-sh)}.feature:hover{filter:brightness(1.06);text-decoration:none}
 .feature small,.feature b,.feature span,.feature i{display:block}.feature small{font:700 12px/1.4 var(--fb);letter-spacing:.5px}.feature b{font:800 clamp(18px,5vw,23px)/1.25 var(--fd);margin:4px 0 6px}.feature i{font:700 17px/1 ui-monospace,Menlo,Consolas,monospace;margin-top:12px}
 .ask{display:flex;align-items:center;gap:12px;background:var(--well);box-shadow:var(--well-sh);border-radius:18px;padding:12px 14px 12px 16px}.ask p{margin:0;flex:1}.ask button{padding:9px 14px;font-size:13px}
-.story{font-size:16px}.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.tiles a{background:var(--key);box-shadow:var(--key-sh);border-radius:16px;padding:12px 15px}.tiles a:hover{filter:brightness(1.1);text-decoration:none}
+.story{font-size:16px}.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.tiles a{background:var(--key);box-shadow:var(--key-sh);border-radius:16px;padding:12px 15px}.tiles a:hover{filter:brightness(1.1);text-decoration:none}.tiles a:last-child:nth-child(odd){grid-column:1/-1}
 .tiles b{display:block;font:700 15px/1.4 var(--fd);color:var(--ink)}.tiles span{font-size:13px;color:var(--dim)}
 input[type=search]{width:100%;margin:16px 0 8px;border:0;border-radius:18px;background:var(--well);box-shadow:var(--well-sh);color:var(--ink);font:500 16px var(--fb);padding:13px 17px;appearance:none}input::placeholder{color:var(--dim);opacity:1}
 p{margin-top:12px}p a,.doc li a,.doc dd a{text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}.foot{margin-top:26px;font-size:13px;color:var(--dim);text-align:center}

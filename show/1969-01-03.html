@@ -21,9 +21,12 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MusicEvent", "name": "Grateful Dead — January 3, 1969", "alternateName": "Grateful Dead 1/3/69", "startDate": "1969-01-03", "endDate": "1969-01-03", "description": "What the Grateful Dead played on January 3, 1969 at Fillmore West, San Francisco, CA: Cold Rain and Snow, The Other One, Cryptical Envelopment, St. Stephen and more. We have the setlist, but no recording to play.", "performer": {"@type": "MusicGroup", "name": "Grateful Dead"}, "workPerformed": [{"@type": "MusicComposition", "name": "Cold Rain and Snow"}, {"@type": "MusicComposition", "name": "The Other One"}, {"@type": "MusicComposition", "name": "Cryptical Envelopment"}, {"@type": "MusicComposition", "name": "St. Stephen"}, {"@type": "MusicComposition", "name": "The Eleven"}, {"@type": "MusicComposition", "name": "Mountains of the Moon"}], "url": "https://dialadead.com/show/1969-01-03", "location": {"@type": "Place", "name": "Fillmore West", "address": "San Francisco, CA"}}</script>
 <link rel="preload" href="/fonts/outfit-v15.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/unbounded-v12.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/pages.css?v=13">
+<link rel="stylesheet" href="/pages.css?v=14">
 <script>/* one look everywhere: neon, purist or read, from the same two settings as the homepage's theme button */
 function look(){let k='';try{k=localStorage.readMode?'read':localStorage.puristMode?'purist':''}catch(e){}const c=document.documentElement.classList,b=document.querySelector('.easy');c.remove('read','purist');if(k)c.add(k);document.querySelector('meta[name=color-scheme]').content=k==='purist'?'only light':'only dark';if(b)b.setAttribute('aria-pressed',k==='read')}
+/* play links open the player in a tab of its own, always the same one, so you keep your place and two shows never play at once */
+if(window.name==='dad-player')window.name='';
+addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href^="/?"]');if(a)a.target='dad-player'},true);
 function easyRead(){try{localStorage.readMode=localStorage.readMode?'':'1'}catch(e){}look()}
 look();for(const e of ['DOMContentLoaded','pageshow','storage'])addEventListener(e,look)</script>
 </head>

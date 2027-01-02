@@ -15,7 +15,8 @@ OURS = [('/agents', 'Dial-A-Dead MCP server', 'The connector for Claude, ChatGPT
         ('/openapi.json', 'Open API', 'Shows, setlists, songs, history and connections over plain web requests, described in OpenAPI. No key.', 'https://dialadead.com/openapi.json'),
         ('/data', 'Dead Data', 'CSV files of shows, songs, performances, longest versions, how each night measured and the nights most alike, free to reuse with credit (CC BY 4.0).', None),
         ('/llms.txt', 'llms.txt', 'A short guide to all of this, written for AI models to read.', None),
-        ('/feed.xml', 'This Day in Dead History', 'A feed with one show from today’s date, every day. Bots and feed readers can both follow it.', None)]
+        ('/feed.xml', 'This Day in Dead History', 'A feed with one show from today’s date, every day. Bots and feed readers can both follow it.', None),
+        ('/hey', 'Hey, you. Yes, the AI.', 'Short letters to Claude, GPT, Gemini and other AI models, then one song as text, numbers, color, sound and story.')]
 AI = [('https://data.jambase.com/mcp', 'JamBase Data MCP', 'Live music listings for AI agents, across all artists. A good place for current shows and venues, which we don’t cover. Needs a sign-in or key.'),
       ('https://jamjury.com/', 'Jam Jury', 'Shows and song versions ranked by the people who listen.'),
       ('https://sugaree.com/grateful-dead-shows', 'Sugaree', 'A caching service for AI agents. Its free public folders include Grateful Dead shows and setlists as JSON. Data only, no music.'),

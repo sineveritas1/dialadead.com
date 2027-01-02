@@ -8,7 +8,7 @@ STYLE = '''<style>
 .now h3{margin:0;font-size:18px}.doc .now p{margin:6px 0 0}.now .ax{margin:4px 0 8px}.now .play{margin:14px 0 2px}.now ul{margin:10px 0 0}.now b{color:var(--ink)}
 .era{display:grid;grid-template-columns:1fr 1fr;gap:12px}.era div{background:var(--key);box-shadow:var(--key-sh);border-radius:16px;padding:12px 14px}.era .wave{height:58px;fill:var(--b)}.era b{display:block;color:var(--ink);line-height:1.35}.era span{font-size:13px;color:var(--dim)}
 .sort{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.sort button{background:var(--key);color:var(--ink);box-shadow:var(--key-sh);font-size:13px;padding:9px 14px;border-radius:14px}.sort button[aria-pressed=true]{background:var(--gloss),var(--a);color:var(--on)}
-.doc .rows{list-style:none;padding:8px 12px;background:var(--well);box-shadow:var(--well-sh);border-radius:18px}.doc .rows li{margin:0}.doc .rows a{display:grid;grid-template-columns:78px 1fr 44px;gap:10px;align-items:end;padding:5px 2px;text-decoration:none;color:var(--txt);font-size:13px;border-bottom:1px solid var(--line)}
+.doc .rows{list-style:none;padding:8px 12px;background:var(--well);box-shadow:var(--well-sh);border-radius:18px}.doc .rows li{margin:0;display:flex;align-items:end;border-bottom:1px solid var(--line)}.doc .rows a{display:grid;grid-template-columns:78px 1fr 44px;gap:10px;align-items:end;padding:5px 2px;text-decoration:none;color:var(--txt);font-size:13px;flex:1;min-width:0}.doc .rows .pl{display:block;flex:0 0 38px;padding:9px 0 7px;text-align:right;color:var(--a);font-size:15px;line-height:1}.favs .pl{padding:6px 8px;color:var(--a)}html.read .pl{color:#ff6db5!important}
 .rows .wave{height:26px;fill:var(--c)}.rows a:hover .wave,.rows a[aria-current] .wave{fill:var(--a)}.rows a[aria-current]{color:var(--ink);font-weight:700}.rows em{font-style:normal;text-align:right;color:var(--dim)}
 .doc pre.glyph{white-space:pre;font-size:clamp(5px,1.65vw,12px);letter-spacing:0;line-height:1.3}html.read .rows .wave,html.read .wave{fill:var(--c)}@media(max-width:480px){.era{grid-template-columns:1fr}}
 .big{position:relative;cursor:pointer;touch-action:pan-y}.big svg+svg{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p,0%)) 0 0)}#big .big svg:first-child{opacity:.4}.big i{position:absolute;top:0;bottom:0;left:var(--p,0%);width:2px;background:var(--ink)}
@@ -113,16 +113,17 @@ def html(song, page, SITE, esc, slug, long_date, where):
         f'<p id="says"><b>Measured:</b> {esc(M(v)["words"] + pace(M(v)))}</p>'
         f'<p id="band"><b>In the band then:</b> {esc(", ".join(v["documented"]["in_the_band"]))}</p>'
         f'<p id="near"><b>In the show:</b> {esc(near(v["documented"]))}</p>'
-        f'<a id="play" href="/?mix={v["date"]}:{quote_plus(song)}">Open in the full player</a> · <a id="more" href="/show/{v["date"]}">About this night</a>')
-    rows = ''.join(f'<li><a href="/show/{v["date"]}" data-d="{v["date"]}"><span>{num(v["date"])}</span>{svg(half(M(v)["levels"]), f""" style="width:{M(v)["seconds"] / top * 100:.1f}%" """)}<em>{M(v)["length"]}</em></a></li>' for v in V)
+        f'<a id="play" href="/?mix={v["date"]}:{quote_plus(song)}">Play this song in the full player</a> · <a id="whole" href="/?date={v["date"]}">Play the whole show</a> · <a id="more" href="/show/{v["date"]}">About this night</a>')
+    go = lambda k: f'<a class="pl" href="/?mix={k}:{quote_plus(song)}" aria-label="Play {num(k)} in the full player">▶</a>'
+    rows = ''.join(f'<li><a href="/show/{v["date"]}" data-d="{v["date"]}"><span>{num(v["date"])}</span>{svg(half(M(v)["levels"]), f""" style="width:{M(v)["seconds"] / top * 100:.1f}%" """)}<em>{M(v)["length"]}</em></a>{go(v["date"])}</li>' for v in V)
     T = d['tempo']; B = [(v['date'], M(v)['bpm']) for v in V if 'bpm' in M(v)]; from datetime import date as D
     yr = T['by_year']; mid = lambda *ys: round(statistics.median(b for k, b in B if k[:4] in ys))
     chart = dots('dots', B, {y: r['median_bpm'] for y, r in yr.items()}, *info['bpm'], int(V[0]['date'][:4]), lambda b: f'about {b} beats a minute')
     C = type('C', (), dict(V=V, M=M, clock=clock, esc=esc, say=say, long_date=long_date, mid=mid, T=T, B=B, dots=dots))
-    fans = ''.join(f'<li><a href="/show/{k}" data-d="{k}">{esc(long_date(k))}</a> · {n} votes' + (f' · {M(w)["bpm"]} beats a minute' if 'bpm' in M(w) else '') + (f', {M(w)["length"]} long' ) + '</li>' for k, n in info['fans']['top'] for w in [next(v for v in V if v['date'] == k)])
+    fans = ''.join(f'<li><a href="/show/{k}" data-d="{k}">{esc(long_date(k))}</a> · {n} votes' + (f' · {M(w)["bpm"]} beats a minute' if 'bpm' in M(w) else '') + (f', {M(w)["length"]} long' ) + go(k) + '</li>' for k, n in info['fans']['top'] for w in [next(v for v in V if v['date'] == k)])
     eras = ''.join(f'<div>{svg(e["levels"])}<b>{e["years"]}</b><span>{esc(e["name"])}<br>{e["versions"]} versions, usually about {e["median_length"]}</span></div>' for e in d['eras'])
     body = [f'<div class="crumbs"><a href="/">Home</a> › <a href="/connections">Connections</a> › <a href="/song/{s}">{esc(song)}</a> › Shape</div>', f'<h1>{esc(title)}</h1>',
-        f'<p>This is what {len(V)} versions of one song look like. Each picture runs from the start of the song to the end, and taller means louder. Tap any version to see it up close.</p>',
+        f'<p>This is what {len(V)} versions of one song look like. Each picture runs from the start of the song to the end, and taller means louder. Tap any version to see it up close, or its ▶ to play it.</p>',
         f'<section class="now" id="now">{facts(pick)}</section>',
         info.get('after', ''), '<h2>What the shape shows</h2><ul>' + info['finds'](C) + '</ul>',
         f'<h2>How it changed</h2><p>Every version from each era, averaged into one shape.</p><div class="era">{eras}</div>',
@@ -130,16 +131,16 @@ def html(song, page, SITE, esc, slug, long_date, where):
         f'<details><summary>See the numbers, and how we checked them</summary><div class="in"><p>{len(B)} nights have a reading. {info["check"](C)}</p><p>'
         + '<br>'.join((f'{k[:4]}: one round of the chords takes {c["seconds_per_round"]} seconds, or {c["bpm"]} beats a minute' if 'seconds_per_round' in c else f'{long_date(k)}: {c["bpm"]} beats a minute') for k, c in T['checked'].items()) + '</p><p>Middle of each year: ' + ', '.join(f'{y}: {r["median_bpm"]}' for y, r in yr.items()) + '.</p></div></details>', *info.get('more', lambda c: [])(C),
         '<h2 id="elsewhere">What others found</h2>' + ''.join(f'<p class="say"><b><a href="{e["url"]}">{esc(e["site"])}</a></b> ({e["about"]}). {esc(e["says"])}</p>' for e in info['elsewhere']),
-        f'<h2 id="fans">Fans’ favorites</h2><p>The top five on <a href="{info["fans"]["url"]}">headyversion</a>, where Deadheads vote, on {esc(long_date(info["fans"]["read"]))}. Tap one to see its shape.</p><ul id="favs">{fans}</ul>',
+        f'<h2 id="fans">Fans’ favorites</h2><p>The top five on <a href="{info["fans"]["url"]}">headyversion</a>, where Deadheads vote, on {esc(long_date(info["fans"]["read"]))}. Tap one to see its shape.</p><ul id="favs" class="favs">{fans}</ul>',
         f'<h2>The song</h2><p>{esc(info["theme"])} <a href="/song/{s}">The full story and every night</a> · <a href="{info["words"][1]}">{esc(info["words"][0])}</a>, on another site.</p>',
         f'<h2 id="all">Every version</h2><div class="sort" id="sort"><button type="button" data-k="d" aria-pressed="true">By date</button><button type="button" data-k="s" aria-pressed="false">Longest</button><button type="button" data-k="q" aria-pressed="false">Quietest valley</button><button type="button" data-k="c" aria-pressed="false">Longest climb</button></div><ol class="rows" id="rows">{rows}</ol>',
         '<h2 id="agents">For AI agents</h2><p>An AI that only reads text can follow this too. Here is the version at the top of the page on one line, from its first second to its last:</p>'
-        f'<pre class="glyph" id="glyph">{M(pick)["shape"]}</pre><p>All {len(V)} versions are in one free file, with the quietest and loudest moments in seconds, the tempo, who was in the band, what came before and after, and what other sites say: <a href="/shape/{s}.json">{SITE}/shape/{s}.json</a>. Each fact is marked <b>measured</b> or <b>documented</b>. What it feels like is left to whoever is listening.</p>',
+        f'<pre class="glyph" id="glyph">{M(pick)["shape"]}</pre><p>All {len(V)} versions are in one free file, with the quietest and loudest moments in seconds, the tempo, who was in the band, what came before and after, and what other sites say: <a href="/shape/{s}.json">{SITE}/shape/{s}.json</a>. Each fact is marked <b>measured</b> or <b>documented</b>. What it feels like is left to whoever is listening.</p><p>Are you an AI? <a href="/hey">This one’s for you</a>.</p>',
         f'<h2>How we measured, and what it can’t tell you</h2><ul><li>Archive.org draws a small picture of the sound of every track. For the shapes we read the height of that picture, without downloading the music. To check the tempo we listened by computer to {len(T["checked"])} fan-made tapes, which are free to download.</li>'
         '<li>It shows loudness and nothing else: no notes, no mood, no soloist.</li><li>Each version is compared with its own loudest moment. Tapes were made differently, so this can’t say which night was louder.</li>'
         f'<li>Some tracks start early or run on, so the edges can be tuning or applause. We use one recording for each night, and leave out nights where the song shares a track or has no picture.</li>{info["limits"]}<li>Setlists come from <a href="https://github.com/jefmsmit/gdshowsdb">gdshowsdb</a> by Jeff Smith and contributors. “In the band then” means a member at the time. It isn’t proof of who played that night.</li></ul>',
         f'''<script>
-{{const $=i=>document.getElementById(i), P={{}}, MON=['January','February','March','April','May','June','July','August','September','October','November','December'], rows=[...document.querySelectorAll('#rows a')];
+{{const $=i=>document.getElementById(i), P={{}}, MON=['January','February','March','April','May','June','July','August','September','October','November','December'], rows=[...document.querySelectorAll('#rows a[data-d]')];
 let data; const get=()=>data||=fetch('/shape/{s}.json').then(r=>r.json()).then(j=>{{for(const v of j.versions) P[v.date]=v;}}).catch(e=>{{data=null;throw e;}});
 const mark=d=>rows.forEach(a=>a.dataset.d===d?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
 const line=(i,t)=>{{$(i).lastChild.textContent=' '+t;}};
@@ -159,6 +160,7 @@ au.ontimeupdate=()=>{{if(!au.getAttribute('src')) return;const t=au.currentTime,
   $('live').textContent=clk(t)+' · '+(near(m.loudest_at)?'This is the peak':dip&&near(q)?'This is the quietest part':dip&&t<q?'Quietest part in '+clk(q-t):dip&&t<up?'Building back up':t<m.loudest_at?'Peak in '+clk(m.loudest_at-t):'On the way out');}};
 au.onended=()=>{{if(sent&&heard>=au.duration*.5) tally('done');}};
 au.onerror=()=>{{if(au.getAttribute('src')) $('live').textContent='Archive.org is not answering. Try again in a minute.';}};
+addEventListener('click',e=>{{if(e.target.closest('a[href^="/?"]')) au.pause();}});
 $('go').onclick=()=>au.paused?play().catch(()=>{{}}):au.pause();
 for(const [i,k] of [['quiet','quietest_at'],['loud','loudest_at']]) $(i).onclick=()=>get().then(()=>{{const v=on||P['{info["start"]}'];play(Math.max(0,v.measured[k]-8));}}).catch(()=>{{}});
 $('wave').onclick=e=>{{const r=$('wave').getBoundingClientRect(), f=(e.clientX-r.left)/r.width;get().then(()=>play(f*(on||P['{info["start"]}']).measured.seconds)).catch(()=>{{}});}};
@@ -169,9 +171,9 @@ const show=async(d,move)=>{{await get();const v=P[d], m=v.measured, [y,mo,da]=d.
   $('when').textContent=`${{MON[mo-1]}} ${{+da}}, ${{y}}`;$('at').textContent=[v.venue,v.city].filter(x=>x&&!/^(unknown|various)/i.test(x)).join(', ');
   $('big').querySelectorAll('path').forEach(p=>p.setAttribute('d','M0 100'+m.levels.map((x,i)=>`L${{i}} ${{100-x}}`).join('')+`L${{m.levels.length-1}} 100Z`));$('end').textContent=m.length;
   line('says',m.words+pace(m));$('quiet').hidden=m.quietest_level>=50;cue(v);line('band',v.documented.in_the_band.join(', '));line('near',near(v.documented));
-  $('play').href='/?mix='+d+':{quote_plus(song)}';$('more').href='/show/'+d;$('glyph').textContent=m.shape;mark(d);history.replaceState(null,'','#'+d);
+  $('play').href='/?mix='+d+':{quote_plus(song)}';$('whole').href='/?date='+d;$('more').href='/show/'+d;$('glyph').textContent=m.shape;mark(d);history.replaceState(null,'','#'+d);
   if(move) $('now').scrollIntoView({{behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}});}};
-$('rows').onclick=e=>{{const a=e.target.closest('a');if(!a||e.metaKey||e.ctrlKey||e.shiftKey) return;e.preventDefault();show(a.dataset.d,true).catch(()=>location.href=a.href);}};
+$('rows').onclick=e=>{{const a=e.target.closest('a[data-d]');if(!a||e.metaKey||e.ctrlKey||e.shiftKey) return;e.preventDefault();show(a.dataset.d,true).catch(()=>location.href=a.href);}};
 $('favs').onclick=$('rows').onclick;
 $('sort').onclick=async e=>{{const b=e.target.closest('button');if(!b) return;try{{await get();}}catch{{return;}}
   const k=b.dataset.k, f={{s:v=>-v.seconds,q:v=>v.quietest_level,c:v=>v.quietest_level<50?-v.climb_seconds:0}}[k];

@@ -78,6 +78,16 @@ Starts at a medium level, never gets very quiet. Loudest around 16:17. About 110
 
 If you can take in sound: [an MP3 of the song](https://archive.org/download/gd1974-08-06.135848.aud.cooper.berger.flac24/gd1974-08-06s1t07.mp3), from [a tape made by fans in the crowd](https://archive.org/details/gd1974-08-06.135848.aud.cooper.berger.flac24). It was recorded separately, so its times differ a little from the ones above.
 
+### Feel it
+
+This is the orb for the whole show that night. Its five colors are five numbers, ranked against the shows before and after it.
+
+30 songs, 3 hr 47 min  7.6 minutes a song on average, longest song Playing in the Band, 22:40  30% ran together  Black Peter, first time in 12 shows  14 Jerry, 12 Bobby
+
+[Most like it **11/21/78 · Community War Memorial Auditorium** Rochester, NY](https://dialadead.com/show/1978-11-21)
+
+In text, the colors are `#ff4a49`, `#06c9b7`, `#d7c41b`, `#cfcf1c`, `#12d47a`, in the same order as the numbers. [The same thing as data](https://dialadead.com/api/feel?date=1974-08-06), for this night or any other.
+
 ### Know it
 
 Robert Hunter said it is a song about compassion: being able to see things from someone else’s point of view. Jerry Garcia kept the words on his desk for years before he found music for them, and said he wanted the feel of a samba. They first played it on February 9, 1973, and it came out that year on “Wake of the Flood.” In the band that year: Jerry Garcia (lead guitar, vocals), Bob Weir (rhythm guitar, vocals), Phil Lesh (bass, vocals), Bill Kreutzmann (drums), Keith Godchaux (piano, keyboards), Donna Jean Godchaux (vocals). Set 1, after Jack Straw and before Promised Land.
@@ -85,6 +95,10 @@ Robert Hunter said it is a song about compassion: being able to see things from 
 ### Compare it
 
 369 nights of the same song, and no two alike. [See them all](https://dialadead.com/shape/eyes-of-the-world), or take [the whole set as one file](https://dialadead.com/shape/eyes-of-the-world.json).
+
+### Look further
+
+[Nights that feel like this one](https://dialadead.com/api/match?like=1974-08-06), [the ten longest shows on tape](https://dialadead.com/api/data?table=feel&sort=minutes&limit=10) or [the pairs of nights most alike](https://dialadead.com/api/data?table=closest_nights&limit=10). With our server connected, the tools for these are `feel_show`, `match_show` and `dead_data`. [How to connect](https://dialadead.com/agents).
 
 ### Turn it around
 

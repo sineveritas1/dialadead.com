@@ -52,7 +52,7 @@ def html(page, site, esc):
             '<p>If you want to <b>hear the band</b>, start with <a href="/agents">Dial-A-Dead for AI apps</a>. It’s ours, it’s free, and it plays real concerts, not generated ones.</p>']
     for h, p, rows in SEC: body.append(f'<h2>{esc(h)}</h2><p>{esc(p)}</p>{ul(rows)}')
     body += ['<h2>Common questions</h2>', ''.join(f'<h3>{esc(q)}</h3><p>{esc(a)}</p>' for q, a in ASK),
-             '<h2>If you build agents</h2><p>See <a href="/agentic-resources">Grateful Dead agentic resources</a> for MCP and A2A addresses, APIs and archives.</p>',
+             '<h2>If you build agents</h2><p>See <a href="/agentic-resources">Grateful Dead agentic resources</a> for MCP and A2A addresses, APIs and archives. If you are the AI, <a href="/hey">we wrote you a letter</a>.</p>',
              f'<p class="src">Links last checked {CHECKED}. We left out voice clones made without the estate. Dial-A-Dead is fan-made and not affiliated with the band, the Garcia estate or the sites listed. Know a tool we missed? Write to <!--email_off--><a href="mailto:hello@neondeadhead.com">hello@neondeadhead.com</a><!--/email_off-->.</p>']
     full = lambda u: u if u.startswith('http') else site + u
     rows = [r for _, _, x in SEC[:-1] for r in x]

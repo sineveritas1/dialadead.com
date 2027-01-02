@@ -38,8 +38,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1979 · 22 nights
 
-- [July 11, 1979](https://dialadead.com/show/1979-07-11) — Club Front, San Rafael, CA
-- [August 14, 1979](https://dialadead.com/show/1979-08-14) — McNichols Arena, Denver, CO
+- [July 11, 1979](https://dialadead.com/show/1979-07-11) — Club Front Studio, San Rafael, CA
+- [August 14, 1979](https://dialadead.com/show/1979-08-14) — McNichols Sports Arena, Denver, CO
 - [August 31, 1979](https://dialadead.com/show/1979-08-31) — Glens Falls Civic Center, Glens Falls, NY
 - [September 6, 1979](https://dialadead.com/show/1979-09-06) — Madison Square Garden, New York, NY
 - [October 24, 1979](https://dialadead.com/show/1979-10-24) — Springfield Civic Center Arena, Springfield, MA
@@ -48,45 +48,45 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [November 4, 1979](https://dialadead.com/show/1979-11-04) — Providence Civic Center, Providence, RI
 - [November 5, 1979](https://dialadead.com/show/1979-11-05) — The Spectrum, Philadelphia, PA
 - [November 6, 1979](https://dialadead.com/show/1979-11-06) — The Spectrum, Philadelphia, PA
-- [November 9, 1979](https://dialadead.com/show/1979-11-09) — Community War Memorial Auditorium, Buffalo, NY
-- [November 23, 1979](https://dialadead.com/show/1979-11-23) — Golden Hall, Community Concourse, San Diego, CA
-- [November 24, 1979](https://dialadead.com/show/1979-11-24) — Golden Hall, Community Concourse, San Diego, CA
+- [November 9, 1979](https://dialadead.com/show/1979-11-09) — Buffalo Memorial Auditorium, Buffalo, NY
+- [November 23, 1979](https://dialadead.com/show/1979-11-23) — Golden Hall, San Diego Community Concourse, San Diego, CA
+- [November 24, 1979](https://dialadead.com/show/1979-11-24) — Golden Hall, San Diego Community Concourse, San Diego, CA
 - [November 25, 1979](https://dialadead.com/show/1979-11-25) — Pauley Pavilion, UCLA, Los Angeles, CA
 - [November 29, 1979](https://dialadead.com/show/1979-11-29) — Cleveland Public Auditorium, Cleveland, OH
-- [November 30, 1979](https://dialadead.com/show/1979-11-30) — Stanley Theater, Pittsburgh, PA
+- [November 30, 1979](https://dialadead.com/show/1979-11-30) — Stanley Theatre, Pittsburgh, PA
 - [December 1, 1979](https://dialadead.com/show/1979-12-01) — Stanley Theatre, Pittsburgh, PA
-- [December 5, 1979](https://dialadead.com/show/1979-12-05) — Uptown Theater, Chicago, IL
+- [December 5, 1979](https://dialadead.com/show/1979-12-05) — Uptown Theatre, Chicago, IL
 - [December 7, 1979](https://dialadead.com/show/1979-12-07) — Indiana Convention Center, Indianapolis, IN
 - [December 9, 1979](https://dialadead.com/show/1979-12-09) — Kiel Auditorium, St. Louis, MO
-- [December 10, 1979](https://dialadead.com/show/1979-12-10) — Soldiers' and Sailors' Memorial Hall, Kansas City, KS
-- [December 11, 1979](https://dialadead.com/show/1979-12-11) — Soldiers' and Sailors' Memorial Hall, Kansas City, KS
+- [December 10, 1979](https://dialadead.com/show/1979-12-10) — Soldiers and Sailors Memorial Hall, Kansas City, KS
+- [December 11, 1979](https://dialadead.com/show/1979-12-11) — Soldiers and Sailors Memorial Hall, Kansas City, KS
 
 ### 1980 · 15 nights
 
 - [May 1, 1980](https://dialadead.com/show/1980-05-01) — Greensboro Coliseum, Greensboro, NC
 - [May 4, 1980](https://dialadead.com/show/1980-05-04) — Baltimore Civic Center, Baltimore, MD
-- [May 7, 1980](https://dialadead.com/show/1980-05-07) — Barton Hall, Cornell U, Ithaca, NY
+- [May 7, 1980](https://dialadead.com/show/1980-05-07) — Barton Hall, Cornell University, Ithaca, NY
 - [May 11, 1980](https://dialadead.com/show/1980-05-11) — Cumberland County Civic Center, Portland, ME
-- [May 14, 1980](https://dialadead.com/show/1980-05-14) — Nassau Coliseum, Uniondale, NY
+- [May 14, 1980](https://dialadead.com/show/1980-05-14) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [May 30, 1980](https://dialadead.com/show/1980-05-30) — Milwaukee Auditorium, Milwaukee, WI
 - [June 5, 1980](https://dialadead.com/show/1980-06-05) — Compton Terrace Amphitheatre, Tempe, AZ
-- [June 8, 1980](https://dialadead.com/show/1980-06-08) — Folsom Field, U. of Colorado, Boulder, CO
+- [June 8, 1980](https://dialadead.com/show/1980-06-08) — Folsom Field, University of Colorado, Boulder, CO
 - [June 20, 1980](https://dialadead.com/show/1980-06-20) — West High Auditorium, Anchorage, AK
 - [June 29, 1980](https://dialadead.com/show/1980-06-29) — Pauley Pavilion, UCLA, Los Angeles, CA
 - [August 16, 1980](https://dialadead.com/show/1980-08-16) — Mississippi River Festival, Edwardsville, IL
-- [August 19, 1980](https://dialadead.com/show/1980-08-19) — Upltown Theater, Chicago, IL
+- [August 19, 1980](https://dialadead.com/show/1980-08-19) — Uptown Theatre, Chicago, IL
 - [August 21, 1980](https://dialadead.com/show/1980-08-21) — Uptown Theatre, Chicago, IL
 - [August 30, 1980](https://dialadead.com/show/1980-08-30) — The Spectrum, Philadelphia, PA
-- [September 3, 1980](https://dialadead.com/show/1980-09-03) — Springfield Civic Center, Springfield, MA
+- [September 3, 1980](https://dialadead.com/show/1980-09-03) — Springfield Civic Center Arena, Springfield, MA
 
 ### 1990 · 9 nights
 
 - [March 15, 1990](https://dialadead.com/show/1990-03-15) — Capital Centre, Landover, MD
 - [March 22, 1990](https://dialadead.com/show/1990-03-22) — Copps Coliseum, Hamilton, Ontario, Canada
-- [March 28, 1990](https://dialadead.com/show/1990-03-28) — Nassau Coliseum, Uniondale, NY
+- [March 28, 1990](https://dialadead.com/show/1990-03-28) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [April 2, 1990](https://dialadead.com/show/1990-04-02) — The Omni, Atlanta, GA
 - [May 6, 1990](https://dialadead.com/show/1990-05-06) — Cal State Dominguez Hills, Carson, CA
-- [June 8, 1990](https://dialadead.com/show/1990-06-08) — Cal Expo, Sacramento, CA
+- [June 8, 1990](https://dialadead.com/show/1990-06-08) — Cal Expo Amphitheatre, Sacramento, CA
 - [June 17, 1990](https://dialadead.com/show/1990-06-17) — Shoreline Amphitheatre, Mountain View, CA
 - [July 6, 1990](https://dialadead.com/show/1990-07-06) — Cardinal Stadium, Louisville, KY
 - [July 18, 1990](https://dialadead.com/show/1990-07-18) — Deer Creek Music Center, Noblesville, IN

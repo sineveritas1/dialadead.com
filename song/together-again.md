@@ -20,7 +20,7 @@ The Grateful Dead played Together Again on 2 nights that survive on tape, from J
 
 ### 1970 · 2 nights
 
-- [June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theater, Port Chester, NY
+- [June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theatre, Port Chester, NY
 - [September 20, 1970](https://dialadead.com/show/1970-09-20) — Fillmore East, New York, NY
 
 ## ASK YOUR AI

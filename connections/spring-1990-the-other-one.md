@@ -16,8 +16,8 @@ Spring 1990 (The Other One) was nominated for a Grammy Award for Best Boxed or S
 - [March 18, 1990](https://dialadead.com/show/1990-03-18) — Hartford Civic Center, Hartford, CT
 - [March 21, 1990](https://dialadead.com/show/1990-03-21) — Copps Coliseum, Hamilton, Ontario, Canada
 - [March 25, 1990](https://dialadead.com/show/1990-03-25) — Knickerbocker Arena, Albany, NY
-- [March 28, 1990](https://dialadead.com/show/1990-03-28) — Nassau Coliseum, Uniondale, NY
-- [March 29, 1990](https://dialadead.com/show/1990-03-29) — Nassau Coliseum, Uniondale, NY
+- [March 28, 1990](https://dialadead.com/show/1990-03-28) — Nassau Veterans Memorial Coliseum, Uniondale, NY
+- [March 29, 1990](https://dialadead.com/show/1990-03-29) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [April 1, 1990](https://dialadead.com/show/1990-04-01) — The Omni, Atlanta, GA
 - [April 3, 1990](https://dialadead.com/show/1990-04-03) — The Omni, Atlanta, GA
 

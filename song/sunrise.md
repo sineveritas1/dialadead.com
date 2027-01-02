@@ -18,8 +18,8 @@ The Grateful Dead played Sunrise on 29 nights that survive on tape, from May 10,
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:43[October 28, 1977](https://dialadead.com/show/1977-10-28) — Soldier's And Sailors Memorial Hall, Kansas City, MO
-- 5:26[October 2, 1977](https://dialadead.com/show/1977-10-02) — Paramount Theater, Portland, OR
+- 5:43[October 28, 1977](https://dialadead.com/show/1977-10-28) — Soldiers and Sailors Memorial Hall, Kansas City, KS
+- 5:26[October 2, 1977](https://dialadead.com/show/1977-10-02) — Paramount Theatre, Portland, OR
 - 4:31[November 4, 1977](https://dialadead.com/show/1977-11-04) — Cotterrell Gym, Colgate U, Hamilton, NY
 - 4:26[November 6, 1977](https://dialadead.com/show/1977-11-06) — Broome County Arena, Binghamton, NY
 - 4:25[November 2, 1977](https://dialadead.com/show/1977-11-02) — Field House, Seneca College, Toronto, Ontario, Canada
@@ -51,11 +51,11 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 26, 1977](https://dialadead.com/show/1977-05-26) — Baltimore Civic Center, Baltimore, MD
 - [June 8, 1977](https://dialadead.com/show/1977-06-08) — Winterland Arena, San Francisco, CA
 - [June 9, 1977](https://dialadead.com/show/1977-06-09) — Winterland Arena, San Francisco, CA
-- [October 2, 1977](https://dialadead.com/show/1977-10-02) — Paramount Theater, Portland, OR
+- [October 2, 1977](https://dialadead.com/show/1977-10-02) — Paramount Theatre, Portland, OR
 - [October 11, 1977](https://dialadead.com/show/1977-10-11) — Lloyd Noble Center, U of Oklahoma, Norman, OK
 - [October 15, 1977](https://dialadead.com/show/1977-10-15) — Moody Coliseum, S.M.U, Dallas, TX
 - [October 16, 1977](https://dialadead.com/show/1977-10-16) — Assembly Center, Lousiana State U, Baton Rouge, LA
-- [October 28, 1977](https://dialadead.com/show/1977-10-28) — Soldier's And Sailors Memorial Hall, Kansas City, MO
+- [October 28, 1977](https://dialadead.com/show/1977-10-28) — Soldiers and Sailors Memorial Hall, Kansas City, KS
 - [November 2, 1977](https://dialadead.com/show/1977-11-02) — Field House, Seneca College, Toronto, Ontario, Canada
 - [November 4, 1977](https://dialadead.com/show/1977-11-04) — Cotterrell Gym, Colgate U, Hamilton, NY
 - [November 6, 1977](https://dialadead.com/show/1977-11-06) — Broome County Arena, Binghamton, NY
@@ -63,16 +63,16 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1978 · 10 nights
 
-- [January 7, 1978](https://dialadead.com/show/1978-01-07) — Golden Hall, Community Concourse, San Diego, CA
-- [January 8, 1978](https://dialadead.com/show/1978-01-08) — Golden Hall, Community Concourse, San Diego, CA
+- [January 7, 1978](https://dialadead.com/show/1978-01-07) — Golden Hall, San Diego Community Concourse, San Diego, CA
+- [January 8, 1978](https://dialadead.com/show/1978-01-08) — Golden Hall, San Diego Community Concourse, San Diego, CA
 - [January 10, 1978](https://dialadead.com/show/1978-01-10) — Shrine Auditorium, Los Angeles, CA
 - [January 11, 1978](https://dialadead.com/show/1978-01-11) — Shrine Auditorium, Los Angeles, CA
 - [January 13, 1978](https://dialadead.com/show/1978-01-13) — Arlington Theater, Santa Barbara, CA
 - [January 15, 1978](https://dialadead.com/show/1978-01-15) — Selland Arena, Fresno, CA
 - [February 5, 1978](https://dialadead.com/show/1978-02-05) — Uni Dome, U of Northern Iowa, Cedar Falls, IA
-- [April 11, 1978](https://dialadead.com/show/1978-04-11) — Fox Theater, Atlanta, GA
+- [April 11, 1978](https://dialadead.com/show/1978-04-11) — Fox Theatre, Atlanta, GA
 - [April 15, 1978](https://dialadead.com/show/1978-04-15) — William and Mary College Hall, Williamsburg, VA
-- [May 6, 1978](https://dialadead.com/show/1978-05-06) — Patrick Gymnasium - University of Vermont, Burlington, VT
+- [May 6, 1978](https://dialadead.com/show/1978-05-06) — Patrick Gymnasium, University of Vermont, Burlington, VT
 
 ## ASK YOUR AI
 

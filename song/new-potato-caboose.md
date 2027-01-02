@@ -2,9 +2,9 @@
 
 # New Potato Caboose
 
-The Grateful Dead played New Potato Caboose on 21 nights that survive on tape, from January 27, 1967 to June 8, 1969. The most on tape from one year is 14, in 1968.
+The Grateful Dead played New Potato Caboose on 22 nights that survive on tape, from January 27, 1967 to June 8, 1969. The most on tape from one year is 14, in 1968.
 
-**21** nights on tape
+**22** nights on tape
 
 **[Jan 27, 1967](https://dialadead.com/show/1967-01-27)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played New Potato Caboose on 21 nights that survive on tape, f
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1967: 4, 1968: 14, 1969: 3
+1967: 5, 1968: 14, 1969: 3
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -33,14 +33,15 @@ The songs that most often followed New Potato Caboose in the same set, out of 29
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (21)
+## EVERY NIGHT (22)
 
-### 1967 · 4 nights
+### 1967 · 5 nights
 
 - [January 27, 1967](https://dialadead.com/show/1967-01-27) — Avalon Ballroom, San Francisco, CA
 - [May 5, 1967](https://dialadead.com/show/1967-05-05) — Fillmore Auditorium, San Francisco, CA
 - [August 4, 1967](https://dialadead.com/show/1967-08-04) — O'Keefe Center, Toronto, Ontario, Canada
 - [October 22, 1967](https://dialadead.com/show/1967-10-22) — Winterland Arena, San Francisco, CA
+- [November 3, 1967](https://dialadead.com/show/1967-11-03) — Studio session
 
 ### 1968 · 14 nights
 

@@ -18,7 +18,7 @@ The Grateful Dead played Searchin' on 3 nights that survive on tape, from August
 
 ## LONGEST VERSIONS ON TAPE
 
-- 6:17[November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theater, Port Chester, NY
+- 6:17[November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theatre, Port Chester, NY
 - 3:18[August 29, 1969](https://dialadead.com/show/1969-08-29) — Family Dog at the Great Highway, San Francisco, CA
 
 ## EVERY NIGHT (3)
@@ -29,7 +29,7 @@ The Grateful Dead played Searchin' on 3 nights that survive on tape, from August
 
 ### 1970 · 1 night
 
-- [November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theater, Port Chester, NY
+- [November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theatre, Port Chester, NY
 
 ### 1971 · 1 night
 

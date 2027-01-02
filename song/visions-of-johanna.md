@@ -36,7 +36,7 @@ Story from [“Visions of Johanna” on Wikipedia](https://en.wikipedia.org/wiki
 - 11:44[March 19, 1986](https://dialadead.com/show/1986-03-19) — Hampton Coliseum, Hampton, VA
 - 11:07[March 30, 1995](https://dialadead.com/show/1995-03-30) — The Omni, Atlanta, GA
 - 10:25[March 18, 1995](https://dialadead.com/show/1995-03-18) — The Spectrum, Philadelphia, PA
-- 10:14[February 24, 1995](https://dialadead.com/show/1995-02-24) — Oakland-Alameda County Coliseum, Oakland, CA
+- 10:14[February 24, 1995](https://dialadead.com/show/1995-02-24) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ## EVERY NIGHT (8)
 
@@ -48,7 +48,7 @@ Story from [“Visions of Johanna” on Wikipedia](https://en.wikipedia.org/wiki
 ### 1995 · 6 nights
 
 - [February 21, 1995](https://dialadead.com/show/1995-02-21) — Delta Center, Salt Lake City, UT
-- [February 24, 1995](https://dialadead.com/show/1995-02-24) — Oakland-Alameda County Coliseum, Oakland, CA
+- [February 24, 1995](https://dialadead.com/show/1995-02-24) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [March 18, 1995](https://dialadead.com/show/1995-03-18) — The Spectrum, Philadelphia, PA
 - [March 30, 1995](https://dialadead.com/show/1995-03-30) — The Omni, Atlanta, GA
 - [April 7, 1995](https://dialadead.com/show/1995-04-07) — Tampa Stadium, Tampa, FL

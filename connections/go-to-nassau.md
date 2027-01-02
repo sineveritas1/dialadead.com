@@ -6,8 +6,8 @@ Go to Nassau is a two-CD live album by the rock group the [Grateful Dead](https:
 
 ## HEAR THE NIGHTS IT NAMES
 
-- [May 15, 1980](https://dialadead.com/show/1980-05-15) — Nassau Coliseum, Uniondale, NY
-- [May 16, 1980](https://dialadead.com/show/1980-05-16) — Nassau Coliseum, Uniondale, NY
+- [May 15, 1980](https://dialadead.com/show/1980-05-15) — Nassau Veterans Memorial Coliseum, Uniondale, NY
+- [May 16, 1980](https://dialadead.com/show/1980-05-16) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 
 ## THE FULL STORY
 

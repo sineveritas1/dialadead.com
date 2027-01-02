@@ -9,7 +9,7 @@ Dick's Picks Volume 20 was mastered in HDCD from the original recordings by [Dan
 ## HEAR THE NIGHTS IT NAMES
 
 - [September 25, 1976](https://dialadead.com/show/1976-09-25) — Capital Centre, Landover, MD
-- [September 28, 1976](https://dialadead.com/show/1976-09-28) — Onongada County War Memorial, Syracuse, NY
+- [September 28, 1976](https://dialadead.com/show/1976-09-28) — Onondaga County War Memorial, Syracuse, NY
 
 ## THE FULL STORY
 

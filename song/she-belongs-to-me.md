@@ -18,9 +18,9 @@ The Grateful Dead played She Belongs to Me on 9 nights that survive on tape, fro
 
 ## LONGEST VERSIONS ON TAPE
 
-- 8:39[November 8, 1985](https://dialadead.com/show/1985-11-08) — Community War Memorial Auditorium, Rochester, NY
+- 8:39[November 8, 1985](https://dialadead.com/show/1985-11-08) — Rochester Community War Memorial Auditorium, Rochester, NY
 - 8:15[August 31, 1985](https://dialadead.com/show/1985-08-31) — Manor Downs, Austin, TX
-- 7:51[June 15, 1985](https://dialadead.com/show/1985-06-15) — Greek Theatre, U. Of California, Berkeley, CA
+- 7:51[June 15, 1985](https://dialadead.com/show/1985-06-15) — Greek Theatre, University of California, Berkeley, CA
 - 7:40[November 1, 1985](https://dialadead.com/show/1985-11-01) — Richmond Coliseum, Richmond, VA
 - 7:38[November 21, 1985](https://dialadead.com/show/1985-11-21) — Henry J. Kaiser Convention Center, Oakland, CA
 
@@ -30,12 +30,12 @@ The Grateful Dead played She Belongs to Me on 9 nights that survive on tape, fro
 
 - [April 4, 1985](https://dialadead.com/show/1985-04-04) — Providence Civic Center, Providence, RI
 - [April 7, 1985](https://dialadead.com/show/1985-04-07) — The Spectrum, Philadelphia, PA
-- [April 28, 1985](https://dialadead.com/show/1985-04-28) — Frost Amphitheatre, Palo Alto, CA
-- [June 15, 1985](https://dialadead.com/show/1985-06-15) — Greek Theatre, U. Of California, Berkeley, CA
+- [April 28, 1985](https://dialadead.com/show/1985-04-28) — Frost Amphitheatre, Stanford University, Palo Alto, CA
+- [June 15, 1985](https://dialadead.com/show/1985-06-15) — Greek Theatre, University of California, Berkeley, CA
 - [August 31, 1985](https://dialadead.com/show/1985-08-31) — Manor Downs, Austin, TX
 - [September 15, 1985](https://dialadead.com/show/1985-09-15) — Devore Field, Chula Vista, CA
 - [November 1, 1985](https://dialadead.com/show/1985-11-01) — Richmond Coliseum, Richmond, VA
-- [November 8, 1985](https://dialadead.com/show/1985-11-08) — Community War Memorial Auditorium, Rochester, NY
+- [November 8, 1985](https://dialadead.com/show/1985-11-08) — Rochester Community War Memorial Auditorium, Rochester, NY
 - [November 21, 1985](https://dialadead.com/show/1985-11-21) — Henry J. Kaiser Convention Center, Oakland, CA
 
 ## ASK YOUR AI

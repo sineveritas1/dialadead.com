@@ -22,8 +22,8 @@ The [Grateful Dead](https://dialadead.com/connections/grateful-dead) played more
 
 ## PLAYED HERE MOST
 
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 22
 - [The Other One](https://dialadead.com/song/the-other-one) 21
-- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 21
 - [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 20
 - [Terrapin Station](https://dialadead.com/song/terrapin-station) 19
 - [Not Fade Away](https://dialadead.com/song/not-fade-away) 17

@@ -2,11 +2,11 @@
 
 # Werewolves of London
 
-The Grateful Dead played Werewolves of London on 11 nights that survive on tape, from April 21, 1978 to October 31, 1991. The most on tape from one year is 8, in 1978. The longest gap between tapes is 7.3 years, from July 8, 1978 to October 31, 1985.
+The Grateful Dead played Werewolves of London on 12 nights that survive on tape, from April 19, 1978 to October 31, 1991. The most on tape from one year is 9, in 1978. The longest gap between tapes is 7.3 years, from July 8, 1978 to October 31, 1985.
 
-**11** nights on tape
+**12** nights on tape
 
-**[Apr 21, 1978](https://dialadead.com/show/1978-04-21)** first on tape
+**[Apr 19, 1978](https://dialadead.com/show/1978-04-19)** first on tape
 
 **[Oct 31, 1991](https://dialadead.com/show/1991-10-31)** last on tape
 
@@ -14,26 +14,27 @@ The Grateful Dead played Werewolves of London on 11 nights that survive on tape,
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1978: 8, 1985: 1, 1990: 1, 1991: 1
+1978: 9, 1985: 1, 1990: 1, 1991: 1
 
 ## LONGEST VERSIONS ON TAPE
 
+- 10:44[April 19, 1978](https://dialadead.com/show/1978-04-19) — Veterans Memorial Auditorium, Columbus, OH
 - 8:26[May 5, 1978](https://dialadead.com/show/1978-05-05) — Thompson Arena, Dartmouth College, Hanover, NH
 - 7:48[April 24, 1978](https://dialadead.com/show/1978-04-24) — Horton Field House, Illinois State U., Normal, IL
-- 7:34[May 17, 1978](https://dialadead.com/show/1978-05-17) — Uptown Theater, Chicago, IL
-- 7:33[May 11, 1978](https://dialadead.com/show/1978-05-11) — Springfield Civic Center, Springfield, MA
-- 7:20[July 3, 1978](https://dialadead.com/show/1978-07-03) — St. Paul Civic Center, St. Paul, MN
+- 7:34[May 17, 1978](https://dialadead.com/show/1978-05-17) — Uptown Theatre, Chicago, IL
+- 7:33[May 11, 1978](https://dialadead.com/show/1978-05-11) — Springfield Civic Center Arena, Springfield, MA
 
-## EVERY NIGHT (11)
+## EVERY NIGHT (12)
 
-### 1978 · 8 nights
+### 1978 · 9 nights
 
+- [April 19, 1978](https://dialadead.com/show/1978-04-19) — Veterans Memorial Auditorium, Columbus, OH
 - [April 21, 1978](https://dialadead.com/show/1978-04-21) — Rupp Arena, Lexington Center, Lexington, KY
 - [April 24, 1978](https://dialadead.com/show/1978-04-24) — Horton Field House, Illinois State U., Normal, IL
 - [May 5, 1978](https://dialadead.com/show/1978-05-05) — Thompson Arena, Dartmouth College, Hanover, NH
-- [May 9, 1978](https://dialadead.com/show/1978-05-09) — Onongada County War Memorial, Syracuse, NY
-- [May 11, 1978](https://dialadead.com/show/1978-05-11) — Springfield Civic Center, Springfield, MA
-- [May 17, 1978](https://dialadead.com/show/1978-05-17) — Uptown Theater, Chicago, IL
+- [May 9, 1978](https://dialadead.com/show/1978-05-09) — Onondaga County War Memorial, Syracuse, NY
+- [May 11, 1978](https://dialadead.com/show/1978-05-11) — Springfield Civic Center Arena, Springfield, MA
+- [May 17, 1978](https://dialadead.com/show/1978-05-17) — Uptown Theatre, Chicago, IL
 - [July 3, 1978](https://dialadead.com/show/1978-07-03) — St. Paul Civic Center, St. Paul, MN
 - [July 8, 1978](https://dialadead.com/show/1978-07-08) — Red Rocks Amphitheatre, Morrison, CO
 
@@ -47,7 +48,7 @@ The Grateful Dead played Werewolves of London on 11 nights that survive on tape,
 
 ### 1991 · 1 night
 
-- [October 31, 1991](https://dialadead.com/show/1991-10-31) — Oakland-Alameda County Coliseum, Oakland, CA
+- [October 31, 1991](https://dialadead.com/show/1991-10-31) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ## ASK YOUR AI
 

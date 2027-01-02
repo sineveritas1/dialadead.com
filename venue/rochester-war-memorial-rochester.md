@@ -22,9 +22,9 @@ The [Grateful Dead](https://dialadead.com/connections/grateful-dead)'s performan
 
 ## PLAYED HERE MOST
 
+- [Deal](https://dialadead.com/song/deal) 6
 - [The Other One](https://dialadead.com/song/the-other-one) 5
 - [Dire Wolf](https://dialadead.com/song/dire-wolf) 5
-- [Deal](https://dialadead.com/song/deal) 5
 - [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 4
 - [Not Fade Away](https://dialadead.com/song/not-fade-away) 4
 - [Loser](https://dialadead.com/song/loser) 4

@@ -22,7 +22,7 @@ The Grateful Dead played Beer Barrel Polka on 12 nights that survive on tape, fr
 - 2:06[August 16, 1987](https://dialadead.com/show/1987-08-16) — Town Park, Telluride, CO
 - 2:02[June 14, 1994](https://dialadead.com/show/1994-06-14) — Memorial Stadium, Seattle, WA
 - 1:53[February 17, 1973](https://dialadead.com/show/1973-02-17) — St. Paul Auditorium, St. Paul, MN
-- 1:51[June 22, 1976](https://dialadead.com/show/1976-06-22) — The Tower Theatre, Upper Darby, PA
+- 1:51[June 22, 1976](https://dialadead.com/show/1976-06-22) — Tower Theatre, Upper Darby, PA
 
 ## EVERY NIGHT (12)
 
@@ -30,8 +30,8 @@ The Grateful Dead played Beer Barrel Polka on 12 nights that survive on tape, fr
 
 - [February 9, 1973](https://dialadead.com/show/1973-02-09) — Roscoe Maples Pavilion, Stanford U., Palo Alto, CA
 - [February 17, 1973](https://dialadead.com/show/1973-02-17) — St. Paul Auditorium, St. Paul, MN
-- [February 22, 1973](https://dialadead.com/show/1973-02-22) — Assembly Hall, U. of Il., Champaign-Urbana, IL
-- [September 7, 1973](https://dialadead.com/show/1973-09-07) — Nassau Coliseum, Uniondale, NY
+- [February 22, 1973](https://dialadead.com/show/1973-02-22) — Assembly Hall, University of Illinois, Champaign, IL
+- [September 7, 1973](https://dialadead.com/show/1973-09-07) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 
 ### 1974 · 2 nights
 
@@ -40,7 +40,7 @@ The Grateful Dead played Beer Barrel Polka on 12 nights that survive on tape, fr
 
 ### 1976 · 1 night
 
-- [June 22, 1976](https://dialadead.com/show/1976-06-22) — The Tower Theatre, Upper Darby, PA
+- [June 22, 1976](https://dialadead.com/show/1976-06-22) — Tower Theatre, Upper Darby, PA
 
 ### 1977 · 1 night
 
@@ -56,7 +56,7 @@ The Grateful Dead played Beer Barrel Polka on 12 nights that survive on tape, fr
 
 ### 1989 · 1 night
 
-- [February 6, 1989](https://dialadead.com/show/1989-02-06) — Henry J Kaiser Convention Center, Oakland, CA
+- [February 6, 1989](https://dialadead.com/show/1989-02-06) — Henry J. Kaiser Convention Center, Oakland, CA
 
 ### 1994 · 1 night
 

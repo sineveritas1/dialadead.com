@@ -6,22 +6,22 @@ Live at the [Fillmore East](https://dialadead.com/venue/fillmore-east-new-york) 
 
 ## HEAR ITS SONGS LIVE
 
-- [Caution (Do Not Stop on Tracks)](https://dialadead.com/song/caution-do-not-stop-on-tracks) 50
+- [Caution (Do Not Stop on Tracks)](https://dialadead.com/song/caution-do-not-stop-on-tracks) 51
 - [I'm a King Bee](https://dialadead.com/song/im-a-king-bee) 35
-- [Good Morning Little Schoolgirl](https://dialadead.com/song/good-morning-little-schoolgirl) 55
-- [Feedback](https://dialadead.com/song/feedback) 44
-- [Cryptical Envelopment](https://dialadead.com/song/cryptical-envelopment) 101
-- [Drums](https://dialadead.com/song/drums) 1534
-- [The Other One](https://dialadead.com/song/the-other-one) 544
-- [Dark Star](https://dialadead.com/song/dark-star) 212
-- [The Eleven](https://dialadead.com/song/the-eleven) 82
-- [And We Bid You Goodnight](https://dialadead.com/song/and-we-bid-you-goodnight) 51
-- [St. Stephen](https://dialadead.com/song/st-stephen) 153
-- [Cosmic Charlie](https://dialadead.com/song/cosmic-charlie) 40
+- [Good Morning Little Schoolgirl](https://dialadead.com/song/good-morning-little-schoolgirl) 60
+- [Feedback](https://dialadead.com/song/feedback) 45
+- [Cryptical Envelopment](https://dialadead.com/song/cryptical-envelopment) 100
+- [Drums](https://dialadead.com/song/drums) 1544
+- [The Other One](https://dialadead.com/song/the-other-one) 548
+- [Dark Star](https://dialadead.com/song/dark-star) 214
+- [The Eleven](https://dialadead.com/song/the-eleven) 83
+- [And We Bid You Goodnight](https://dialadead.com/song/and-we-bid-you-goodnight) 53
+- [St. Stephen](https://dialadead.com/song/st-stephen) 157
+- [Cosmic Charlie](https://dialadead.com/song/cosmic-charlie) 42
 - [Mountains of the Moon](https://dialadead.com/song/mountains-of-the-moon) 13
 - [Doin' That Rag](https://dialadead.com/song/doin-that-rag) 40
 - [Dupree's Diamond Blues](https://dialadead.com/song/duprees-diamond-blues) 79
-- [Hey Jude](https://dialadead.com/song/hey-jude) 16
+- [Hey Jude](https://dialadead.com/song/hey-jude) 17
 
 ## THE FULL STORY
 

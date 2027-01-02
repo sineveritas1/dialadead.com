@@ -44,8 +44,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [August 4, 1971](https://dialadead.com/show/1971-08-04) — Terminal Island Correctional Facility, San Pedro, CA
 - [August 5, 1971](https://dialadead.com/show/1971-08-05) — Hollywood Palladium, Hollywood, CA
 - [August 6, 1971](https://dialadead.com/show/1971-08-06) — Hollywood Palladium, Hollywood, CA
-- [August 14, 1971](https://dialadead.com/show/1971-08-14) — Berkeley Community Theater, Berkeley, CA
-- [August 15, 1971](https://dialadead.com/show/1971-08-15) — Berkeley Community Theater, Berkeley, CA
+- [August 14, 1971](https://dialadead.com/show/1971-08-14) — Berkeley Community Theatre, Berkeley, CA
+- [August 15, 1971](https://dialadead.com/show/1971-08-15) — Berkeley Community Theatre, Berkeley, CA
 - [August 23, 1971](https://dialadead.com/show/1971-08-23) — Auditorium Theatre, Chicago, IL
 - [August 26, 1971](https://dialadead.com/show/1971-08-26) — Gaelic Park, Bronx, NY
 - [December 1, 1971](https://dialadead.com/show/1971-12-01) — Boston Music Hall, Boston, MA
@@ -54,8 +54,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [December 5, 1971](https://dialadead.com/show/1971-12-05) — Felt Forum, Madison Square Garden, New York, NY
 - [December 6, 1971](https://dialadead.com/show/1971-12-06) — Felt Forum, Madison Square Garden, New York, NY
 - [December 7, 1971](https://dialadead.com/show/1971-12-07) — Felt Forum, Madison Square Garden, New York, NY
-- [December 9, 1971](https://dialadead.com/show/1971-12-09) — Fox Theatre, St. Louis, MO
-- [December 10, 1971](https://dialadead.com/show/1971-12-10) — Fox Theatre, St. Louis, MO
+- [December 9, 1971](https://dialadead.com/show/1971-12-09) — The Fabulous Fox Theatre, St. Louis, MO
+- [December 10, 1971](https://dialadead.com/show/1971-12-10) — The Fabulous Fox Theatre, St. Louis, MO
 - [December 14, 1971](https://dialadead.com/show/1971-12-14) — Hill Auditorium, Ann Arbor, MI
 - [December 15, 1971](https://dialadead.com/show/1971-12-15) — Hill Auditorium, Ann Arbor, MI
 - [December 31, 1971](https://dialadead.com/show/1971-12-31) — Winterland Arena, San Francisco, CA
@@ -87,8 +87,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 16, 1972](https://dialadead.com/show/1972-05-16) — Radio Luxembourg, Luxembourg, Luxembourg
 - [May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, Germany
 - [May 23, 1972](https://dialadead.com/show/1972-05-23) — The Strand Lyceum, London, England
-- [May 24, 1972](https://dialadead.com/show/1972-05-24) — Strand Lyceum, London, England
-- [May 25, 1972](https://dialadead.com/show/1972-05-25) — Strand Lyceum, London, England
+- [May 24, 1972](https://dialadead.com/show/1972-05-24) — The Strand Lyceum, London, England
+- [May 25, 1972](https://dialadead.com/show/1972-05-25) — The Strand Lyceum, London, England
 - [May 26, 1972](https://dialadead.com/show/1972-05-26) — The Strand Lyceum, London, England
 
 ## ASK YOUR AI

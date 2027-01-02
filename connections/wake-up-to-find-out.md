@@ -10,7 +10,7 @@ Wake Up to Find Out was released as a five-disc vinyl LP on April 18, 2015, as p
 
 ## HEAR THE NIGHTS IT NAMES
 
-- [March 29, 1990](https://dialadead.com/show/1990-03-29) — Nassau Coliseum, Uniondale, NY
+- [March 29, 1990](https://dialadead.com/show/1990-03-29) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 
 ## THE FULL STORY
 

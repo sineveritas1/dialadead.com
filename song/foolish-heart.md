@@ -2,9 +2,9 @@
 
 # Foolish Heart
 
-The Grateful Dead played Foolish Heart on 86 nights that survive on tape, from June 19, 1988 to June 27, 1995. The most on tape from one year is 18, in 1989.
+The Grateful Dead played Foolish Heart on 87 nights that survive on tape, from June 19, 1988 to June 27, 1995. The most on tape from one year is 18, in 1989.
 
-**86** nights on tape
+**87** nights on tape
 
 **[Jun 19, 1988](https://dialadead.com/show/1988-06-19)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Foolish Heart on 86 nights that survive on tape, from J
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1988: 16, 1989: 18, 1990: 17, 1991: 12, 1992: 4, 1993: 6, 1994: 8, 1995: 5
+1988: 17, 1989: 18, 1990: 17, 1991: 12, 1992: 4, 1993: 6, 1994: 8, 1995: 5
 
 ## THE STORY
 
@@ -55,8 +55,8 @@ Story from [“Foolish Heart (Grateful Dead song)” on Wikipedia](https://en.wi
 ## LONGEST VERSIONS ON TAPE
 
 - 19:47[April 9, 1991](https://dialadead.com/show/1991-04-09) — Orlando Arena, Orlando, FL
-- 14:53[June 8, 1990](https://dialadead.com/show/1990-06-08) — Cal Expo, Sacramento, CA
-- 14:50[August 3, 1994](https://dialadead.com/show/1994-08-03) — Giants Stadium, East Rutherford, NJ
+- 14:53[June 8, 1990](https://dialadead.com/show/1990-06-08) — Cal Expo Amphitheatre, Sacramento, CA
+- 14:10[August 3, 1994](https://dialadead.com/show/1994-08-03) — Giants Stadium, East Rutherford, NJ
 - 14:10[May 25, 1995](https://dialadead.com/show/1995-05-25) — Memorial Stadium, Seattle, WA
 - 14:03[March 22, 1995](https://dialadead.com/show/1995-03-22) — Charlotte Coliseum, Charlotte, NC
 
@@ -72,16 +72,16 @@ The songs that most often followed Foolish Heart in the same set, out of 79 time
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (86)
+## EVERY NIGHT (87)
 
-### 1988 · 16 nights
+### 1988 · 17 nights
 
 - [June 19, 1988](https://dialadead.com/show/1988-06-19) — Alpine Valley Music Theatre, East Troy, WI
 - [June 22, 1988](https://dialadead.com/show/1988-06-22) — Alpine Valley Music Theatre, East Troy, WI
 - [June 25, 1988](https://dialadead.com/show/1988-06-25) — Buckeye Lake Music Center, Hebron, OH
 - [June 28, 1988](https://dialadead.com/show/1988-06-28) — Saratoga Performing Arts Center, Saratoga Springs, NY
 - [July 2, 1988](https://dialadead.com/show/1988-07-02) — Oxford Plains Speedway, Oxford, ME
-- [July 17, 1988](https://dialadead.com/show/1988-07-17) — Greek Theatre, U. Of California, Berkeley, CA
+- [July 17, 1988](https://dialadead.com/show/1988-07-17) — Greek Theatre, University of California, Berkeley, CA
 - [July 31, 1988](https://dialadead.com/show/1988-07-31) — Laguna Seca Recreation Area, Monterey, CA
 - [August 28, 1988](https://dialadead.com/show/1988-08-28) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [September 3, 1988](https://dialadead.com/show/1988-09-03) — Capital Centre, Landover, MD
@@ -89,40 +89,41 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 14, 1988](https://dialadead.com/show/1988-09-14) — Madison Square Garden, New York, NY
 - [September 19, 1988](https://dialadead.com/show/1988-09-19) — Madison Square Garden, New York, NY
 - [September 23, 1988](https://dialadead.com/show/1988-09-23) — Madison Square Garden, New York, NY
-- [October 16, 1988](https://dialadead.com/show/1988-10-16) — Bayfront Center, St. Petersburg, FL
+- [October 16, 1988](https://dialadead.com/show/1988-10-16) — Bayfront Center Arena, St. Petersburg, FL
 - [October 21, 1988](https://dialadead.com/show/1988-10-21) — Reunion Arena, Dallas, TX
-- [December 28, 1988](https://dialadead.com/show/1988-12-28) — Oakland-Alameda County Coliseum, Oakland, CA
+- [December 11, 1988](https://dialadead.com/show/1988-12-11) — Long Beach Arena, Long Beach, CA
+- [December 28, 1988](https://dialadead.com/show/1988-12-28) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1989 · 18 nights
 
-- [February 7, 1989](https://dialadead.com/show/1989-02-07) — Henry J Kaiser Convention Center, Oakland, CA
-- [February 12, 1989](https://dialadead.com/show/1989-02-12) — Great Western Forum, Inglewood, CA
+- [February 7, 1989](https://dialadead.com/show/1989-02-07) — Henry J. Kaiser Convention Center, Oakland, CA
+- [February 12, 1989](https://dialadead.com/show/1989-02-12) — Great Western LA Forum, Inglewood, CA
 - [March 28, 1989](https://dialadead.com/show/1989-03-28) — The Omni, Atlanta, GA
-- [April 2, 1989](https://dialadead.com/show/1989-04-02) — Civic Arena, Pittsburgh, PA
+- [April 2, 1989](https://dialadead.com/show/1989-04-02) — Pittsburgh Civic Arena, Pittsburgh, PA
 - [April 9, 1989](https://dialadead.com/show/1989-04-09) — Freedom Hall, Louisville, KY
 - [April 13, 1989](https://dialadead.com/show/1989-04-13) — Rosemont Horizon, Rosemont, IL
-- [May 7, 1989](https://dialadead.com/show/1989-05-07) — Frost Amphitheatre, Palo Alto, CA
+- [May 7, 1989](https://dialadead.com/show/1989-05-07) — Frost Amphitheatre, Stanford University, Palo Alto, CA
 - [June 18, 1989](https://dialadead.com/show/1989-06-18) — Shoreline Amphitheatre, Mountain View, CA
 - [July 10, 1989](https://dialadead.com/show/1989-07-10) — Giants Stadium, East Rutherford, NJ
 - [July 15, 1989](https://dialadead.com/show/1989-07-15) — Deer Creek Music Center, Noblesville, IN
 - [July 19, 1989](https://dialadead.com/show/1989-07-19) — Alpine Valley Music Theatre, East Troy, WI
-- [August 19, 1989](https://dialadead.com/show/1989-08-19) — Greek Theatre, U. Of California, Berkeley, CA
+- [August 19, 1989](https://dialadead.com/show/1989-08-19) — Greek Theatre, University of California, Berkeley, CA
 - [October 8, 1989](https://dialadead.com/show/1989-10-08) — Hampton Coliseum, Hampton, VA
 - [October 14, 1989](https://dialadead.com/show/1989-10-14) — Meadowlands Arena, East Rutherford, NJ
 - [October 22, 1989](https://dialadead.com/show/1989-10-22) — Charlotte Coliseum, Charlotte, NC
 - [October 26, 1989](https://dialadead.com/show/1989-10-26) — Miami Arena, Miami, FL
 - [December 9, 1989](https://dialadead.com/show/1989-12-09) — Great Western LA Forum, Inglewood, CA
-- [December 28, 1989](https://dialadead.com/show/1989-12-28) — Coliseum Arean, Oakland, CA
+- [December 28, 1989](https://dialadead.com/show/1989-12-28) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1990 · 17 nights
 
 - [March 19, 1990](https://dialadead.com/show/1990-03-19) — Hartford Civic Center, Hartford, CT
-- [March 28, 1990](https://dialadead.com/show/1990-03-28) — Nassau Coliseum, Uniondale, NY
+- [March 28, 1990](https://dialadead.com/show/1990-03-28) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [April 2, 1990](https://dialadead.com/show/1990-04-02) — The Omni, Atlanta, GA
 - [May 6, 1990](https://dialadead.com/show/1990-05-06) — Cal State Dominguez Hills, Carson, CA
-- [June 8, 1990](https://dialadead.com/show/1990-06-08) — Cal Expo, Sacramento, CA
+- [June 8, 1990](https://dialadead.com/show/1990-06-08) — Cal Expo Amphitheatre, Sacramento, CA
 - [June 24, 1990](https://dialadead.com/show/1990-06-24) — Autzen Stadium, U. of Oregon, Eugene, OR
-- [July 4, 1990](https://dialadead.com/show/1990-07-04) — Sandstone Ampitheatre, Bonner Springs, KS
+- [July 4, 1990](https://dialadead.com/show/1990-07-04) — Sandstone Amphitheatre, Bonner Springs, KS
 - [July 12, 1990](https://dialadead.com/show/1990-07-12) — Robert F. Kennedy Stadium, Washington, DC
 - [July 19, 1990](https://dialadead.com/show/1990-07-19) — Deer Creek Music Center, Noblesville, IN
 - [July 23, 1990](https://dialadead.com/show/1990-07-23) — World Music Theater, Tinley Park, IL
@@ -132,22 +133,22 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 30, 1990](https://dialadead.com/show/1990-10-30) — Wembley Arena, London, England
 - [December 8, 1990](https://dialadead.com/show/1990-12-08) — Compton Terrace Amphitheatre, Tempe, AZ
 - [December 14, 1990](https://dialadead.com/show/1990-12-14) — McNichols Sports Arena, Denver, CO
-- [December 28, 1990](https://dialadead.com/show/1990-12-28) — Oakland-Alameda County Coliseum, Oakland, CA
+- [December 28, 1990](https://dialadead.com/show/1990-12-28) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1991 · 12 nights
 
 - [March 20, 1991](https://dialadead.com/show/1991-03-20) — Capital Centre, Landover, MD
-- [March 28, 1991](https://dialadead.com/show/1991-03-28) — Nassau Coliseum, Uniondale, NY
+- [March 28, 1991](https://dialadead.com/show/1991-03-28) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [April 3, 1991](https://dialadead.com/show/1991-04-03) — The Omni, Atlanta, GA
 - [April 9, 1991](https://dialadead.com/show/1991-04-09) — Orlando Arena, Orlando, FL
 - [April 28, 1991](https://dialadead.com/show/1991-04-28) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - [May 10, 1991](https://dialadead.com/show/1991-05-10) — Shoreline Amphitheatre, Mountain View, CA
 - [June 1, 1991](https://dialadead.com/show/1991-06-01) — Los Angeles Coliseum, Los Angeles, CA
 - [June 22, 1991](https://dialadead.com/show/1991-06-22) — Soldier Field, Chicago, IL
-- [August 13, 1991](https://dialadead.com/show/1991-08-13) — Cal Expo, Sacramento, CA
+- [August 13, 1991](https://dialadead.com/show/1991-08-13) — Cal Expo Amphitheatre, Sacramento, CA
 - [September 12, 1991](https://dialadead.com/show/1991-09-12) — Madison Square Garden, New York, NY
 - [September 24, 1991](https://dialadead.com/show/1991-09-24) — Boston Garden, Boston, MA
-- [December 28, 1991](https://dialadead.com/show/1991-12-28) — Oakland-Alameda County Coliseum, Oakland, CA
+- [December 28, 1991](https://dialadead.com/show/1991-12-28) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1992 · 4 nights
 
@@ -174,7 +175,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 28, 1994](https://dialadead.com/show/1994-09-28) — Boston Garden, Boston, MA
 - [October 7, 1994](https://dialadead.com/show/1994-10-07) — The Spectrum, Philadelphia, PA
 - [October 13, 1994](https://dialadead.com/show/1994-10-13) — Madison Square Garden, New York, NY
-- [December 15, 1994](https://dialadead.com/show/1994-12-15) — Sports Arena, Los Angeles, CA
+- [December 15, 1994](https://dialadead.com/show/1994-12-15) — Los Angeles Sports Arena, Los Angeles, CA
 
 ### 1995 · 5 nights
 

@@ -20,14 +20,14 @@ The Grateful Dead played Man of Peace on 3 nights that survive on tape, from Jul
 
 - 4:58[July 24, 1987](https://dialadead.com/show/1987-07-24) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
 - 4:56[July 4, 1987](https://dialadead.com/show/1987-07-04) — Sullivan Stadium, Foxboro, MA
-- 4:50[July 10, 1987](https://dialadead.com/show/1987-07-10) — John F Kennedy Stadium, Philadelphia, PA
+- 4:50[July 10, 1987](https://dialadead.com/show/1987-07-10) — John F. Kennedy Stadium, Philadelphia, PA
 
 ## EVERY NIGHT (3)
 
 ### 1987 · 3 nights
 
 - [July 4, 1987](https://dialadead.com/show/1987-07-04) — Sullivan Stadium, Foxboro, MA
-- [July 10, 1987](https://dialadead.com/show/1987-07-10) — John F Kennedy Stadium, Philadelphia, PA
+- [July 10, 1987](https://dialadead.com/show/1987-07-10) — John F. Kennedy Stadium, Philadelphia, PA
 - [July 24, 1987](https://dialadead.com/show/1987-07-24) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
 
 ## ASK YOUR AI

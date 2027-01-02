@@ -59,7 +59,7 @@ What makes it good at this:
 - Dedicated to one thing: the Grateful Dead, live, 1965–1995. Made by Deadheads, for Deadheads.
 - It plays. The answer to "put on Cornell '77" is the music, not a page about it.
 - One best tape per night, chosen from 18,000+ recordings by source, completeness, downloads and ratings. About 85% are soundboards or matrixes; where the soundboard is missing half the night, a complete audience tape is the pick.
-- 2,025 shows and 386 songs, cross-indexed: 37,000+ performances searchable by song and year.
+- 2,025 shows and 388 songs, cross-indexed: 37,000+ performances searchable by song and year.
 - It speaks Deadhead: "Europe '72", "Wall of Sound", "Pigpen era", "5/8/77".
 - Song titles cleaned up from decades of tapers' file names, so setlists read properly.
 - Free and open: no key, no account, no wallet, no ads. Nothing here answers with a paywall.
@@ -126,7 +126,7 @@ Every version of one song, oldest first: `https://dialadead.com/?song=Sugar+Magn
 - [Dead Data](https://dialadead.com/data): when each song was played, year by year, with downloads
 - [shows.csv](https://dialadead.com/datasets/shows.csv), [songs.csv](https://dialadead.com/datasets/songs.csv), [performances.csv](https://dialadead.com/datasets/performances.csv), [longest_versions.csv](https://dialadead.com/datasets/longest_versions.csv), [feel.csv](https://dialadead.com/datasets/feel.csv) (the five numbers and ranks of each night), [closest_nights.csv](https://dialadead.com/datasets/closest_nights.csv) (pairs of nights most alike), [song_shapes.csv](https://dialadead.com/datasets/song_shapes.csv). The same tables with search and sorting, no key: https://dialadead.com/api/data?table=closest_nights. The list with every column: https://dialadead.com/datasets/index.json. Free to reuse under CC BY 4.0: credit "Dial-A-Dead, https://dialadead.com/data".
 - [Cornell '77](https://dialadead.com/connections/cornell-77): our own article on May 8, 1977, from named sources: the night, the two famous tapes, the setlist with play links, and the 50th anniversary on May 8, 2027.
-- [Every Grateful Dead show](https://dialadead.com/shows): 2,388 nights, 2,025 with music to play and 2,036 with a setlist in the order played. Setlists come as one JSON file per year, no key: https://dialadead.com/setlists/1977.json (1965 to 1995; source: gdshowsdb, MIT license)
+- [Every Grateful Dead show](https://dialadead.com/shows): 2,388 nights, 2,025 with music to play and 2,035 with a setlist in the order played. Setlists come as one JSON file per year, no key: https://dialadead.com/setlists/1977.json (1965 to 1995; source: gdshowsdb, MIT license)
 - [Show search](https://dialadead.com/api/shows?q=Wall%20of%20Sound%20Boston), [setlist](https://dialadead.com/api/setlist?date=1977-05-08), [song versions](https://dialadead.com/api/song?name=Dark%20Star&year=1972): JSON, the same answers as `find_show`, `get_setlist` and `search_song`
 - [History search](https://dialadead.com/api/history?q=Wall%20of%20Sound): JSON, the same answers as `dead_history`
 - [This Day in Dead History](https://dialadead.com/feed.xml): one show from today's date, every day, as RSS. The same as [JSON Feed](https://dialadead.com/feed.json), with a play link for each

@@ -2,9 +2,9 @@
 
 # Death Don't Have No Mercy
 
-The Grateful Dead played Death Don't Have No Mercy on 43 nights that survive on tape, from January 8, 1966 to April 2, 1990. The most on tape from one year is 20, in 1969. The longest gap between tapes is 19.7 years, from January 16, 1970 to September 29, 1989.
+The Grateful Dead played Death Don't Have No Mercy on 45 nights that survive on tape, from January 8, 1966 to April 2, 1990. The most on tape from one year is 21, in 1969. The longest gap between tapes is 19.7 years, from January 16, 1970 to September 29, 1989.
 
-**43** nights on tape
+**45** nights on tape
 
 **[Jan 8, 1966](https://dialadead.com/show/1966-01-08)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Death Don't Have No Mercy on 43 nights that survive on 
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1966: 4, 1967: 2, 1968: 12, 1969: 20, 1970: 1, 1989: 3, 1990: 1
+1966: 4, 1967: 2, 1968: 13, 1969: 21, 1970: 1, 1989: 3, 1990: 1
 
 ## THE STORY
 
@@ -42,7 +42,7 @@ Story from [“Death Don't Have No Mercy” on Wikipedia](https://en.wikipedia.o
 - 11:46[April 6, 1969](https://dialadead.com/show/1969-04-06) — Avalon Ballroom, San Francisco, CA
 - 11:31[November 2, 1969](https://dialadead.com/show/1969-11-02) — Family Dog at the Great Highway, San Francisco, CA
 - 11:25[March 2, 1969](https://dialadead.com/show/1969-03-02) — Fillmore West, San Francisco, CA
-- 10:57[July 11, 1969](https://dialadead.com/show/1969-07-11) — NY State Pavilion, Flushing Meadow Park, Queens, NY
+- 10:57[July 11, 1969](https://dialadead.com/show/1969-07-11) — NY State Pavilion, Flushing Meadows Park, Queens, NY
 
 ## WHAT CAME NEXT
 
@@ -54,7 +54,7 @@ The songs that most often followed Death Don't Have No Mercy in the same set, ou
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (43)
+## EVERY NIGHT (45)
 
 ### 1966 · 4 nights
 
@@ -68,7 +68,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 18, 1967](https://dialadead.com/show/1967-03-18) — Winterland Arena, San Francisco, CA
 - [November 11, 1967](https://dialadead.com/show/1967-11-11) — Shrine Auditorium, Los Angeles, CA
 
-### 1968 · 12 nights
+### 1968 · 13 nights
 
 - [March 29, 1968](https://dialadead.com/show/1968-03-29) — Carousel Ballroom, San Francisco, CA
 - [March 30, 1968](https://dialadead.com/show/1968-03-30) — Carousel Ballroom, San Francisco, CA
@@ -76,6 +76,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [August 22, 1968](https://dialadead.com/show/1968-08-22) — Fillmore West, San Francisco, CA
 - [August 23, 1968](https://dialadead.com/show/1968-08-23) — Shrine Auditorium, Los Angeles, CA
 - [August 28, 1968](https://dialadead.com/show/1968-08-28) — Avalon Ballroom, San Francisco, CA
+- [September 2, 1968](https://dialadead.com/show/1968-09-02) — Betty Nelson's Organic Raspberry Farm, Sultan, WA
 - [October 8, 1968](https://dialadead.com/show/1968-10-08) — The Matrix, San Francisco, CA
 - [October 10, 1968](https://dialadead.com/show/1968-10-10) — The Matrix, San Francisco, CA
 - [October 12, 1968](https://dialadead.com/show/1968-10-12) — Avalon Ballroom, San Francisco, CA
@@ -83,13 +84,13 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 30, 1968](https://dialadead.com/show/1968-10-30) — The Matrix, San Francisco, CA
 - [December 7, 1968](https://dialadead.com/show/1968-12-07) — Bellarmine College, Louisville, KY
 
-### 1969 · 20 nights
+### 1969 · 21 nights
 
 - [January 17, 1969](https://dialadead.com/show/1969-01-17) — Civic Auditorium, Santa Barbara, CA
 - [January 26, 1969](https://dialadead.com/show/1969-01-26) — Avalon Ballroom, San Francisco, CA
 - [February 2, 1969](https://dialadead.com/show/1969-02-02) — Labor Temple, Minneapolis, MN
 - [February 4, 1969](https://dialadead.com/show/1969-02-04) — The Music Box, Omaha, NE
-- [February 7, 1969](https://dialadead.com/show/1969-02-07) — Stanley Theater, Pittsburgh, PA
+- [February 7, 1969](https://dialadead.com/show/1969-02-07) — Stanley Theatre, Pittsburgh, PA
 - [February 12, 1969](https://dialadead.com/show/1969-02-12) — Fillmore East, New York, NY
 - [February 14, 1969](https://dialadead.com/show/1969-02-14) — Electric Factory, Philadelphia, PA
 - [February 15, 1969](https://dialadead.com/show/1969-02-15) — Electric Factory, Philadelphia, PA
@@ -100,15 +101,16 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 4, 1969](https://dialadead.com/show/1969-04-04) — Avalon Ballroom, San Francisco, CA
 - [April 6, 1969](https://dialadead.com/show/1969-04-06) — Avalon Ballroom, San Francisco, CA
 - [April 13, 1969](https://dialadead.com/show/1969-04-13) — Ballroom, Boulder, CO
+- [April 20, 1969](https://dialadead.com/show/1969-04-20) — Clark University, Worcester, MA
 - [April 22, 1969](https://dialadead.com/show/1969-04-22) — The Ark, Boston, MA
 - [May 24, 1969](https://dialadead.com/show/1969-05-24) — Seminole Indian Village, Hollywood, FL
-- [July 11, 1969](https://dialadead.com/show/1969-07-11) — NY State Pavilion, Flushing Meadow Park, Queens, NY
+- [July 11, 1969](https://dialadead.com/show/1969-07-11) — NY State Pavilion, Flushing Meadows Park, Queens, NY
 - [September 26, 1969](https://dialadead.com/show/1969-09-26) — Fillmore East, New York, NY
 - [November 2, 1969](https://dialadead.com/show/1969-11-02) — Family Dog at the Great Highway, San Francisco, CA
 
 ### 1970 · 1 night
 
-- [January 16, 1970](https://dialadead.com/show/1970-01-16) — Springer's Inn Portland, Portland, OR
+- [January 16, 1970](https://dialadead.com/show/1970-01-16) — Springer's Inn, Portland, OR
 
 ### 1989 · 3 nights
 

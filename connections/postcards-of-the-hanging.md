@@ -8,17 +8,17 @@ The title comes from the opening stanza of Dylan's "[Desolation Row](https://dia
 
 ## HEAR ITS SONGS LIVE
 
-- [It's All Over Now, Baby Blue](https://dialadead.com/song/its-all-over-now-baby-blue) 139
-- [It Takes a Lot to Laugh, It Takes a Train to Cry](https://dialadead.com/song/it-takes-a-lot-to-laugh-it-takes-a-train-to-cry) 6
-- [Just Like Tom Thumb's Blues](https://dialadead.com/song/just-like-tom-thumbs-blues) 56
+- [It's All Over Now, Baby Blue](https://dialadead.com/song/its-all-over-now-baby-blue) 140
+- [It Takes a Lot to Laugh, It Takes a Train to Cry](https://dialadead.com/song/it-takes-a-lot-to-laugh-it-takes-a-train-to-cry) 7
+- [Just Like Tom Thumb's Blues](https://dialadead.com/song/just-like-tom-thumbs-blues) 57
 - [She Belongs to Me](https://dialadead.com/song/she-belongs-to-me) 9
-- [Desolation Row](https://dialadead.com/song/desolation-row) 57
-- [When I Paint My Masterpiece](https://dialadead.com/song/when-i-paint-my-masterpiece) 142
+- [Desolation Row](https://dialadead.com/song/desolation-row) 58
+- [When I Paint My Masterpiece](https://dialadead.com/song/when-i-paint-my-masterpiece) 143
 - [All Along the Watchtower](https://dialadead.com/song/all-along-the-watchtower) 122
 - [Ballad of a Thin Man](https://dialadead.com/song/ballad-of-a-thin-man) 6
 - [Man of Peace](https://dialadead.com/song/man-of-peace) 3
 - [Queen Jane Approximately](https://dialadead.com/song/queen-jane-approximately) 127
-- [Stuck Inside of Mobile with the Memphis Blues Again](https://dialadead.com/song/stuck-inside-of-mobile-with-the-memphis-blues-again) 75
+- [Stuck Inside of Mobile with the Memphis Blues Again](https://dialadead.com/song/stuck-inside-of-mobile-with-the-memphis-blues-again) 76
 - [Maggie's Farm](https://dialadead.com/song/maggies-farm) 42
 
 ## THE FULL STORY

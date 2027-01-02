@@ -18,8 +18,10 @@ The Grateful Dead played Mona on 2 nights that survive on tape, from March 25, 1
 
 ## LONGEST VERSIONS ON TAPE
 
-- 15:51[October 27, 1991](https://dialadead.com/show/1991-10-27) — Oakland-Alameda County Coliseum, Oakland, CA
+- 15:51*[October 27, 1991](https://dialadead.com/show/1991-10-27) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - 2:34[March 25, 1972](https://dialadead.com/show/1972-03-25) — Academy of Music, New York, NY
+
+* Probably includes the jam that followed: the tape keeps both on one track.
 
 ## EVERY NIGHT (2)
 
@@ -29,7 +31,7 @@ The Grateful Dead played Mona on 2 nights that survive on tape, from March 25, 1
 
 ### 1991 · 1 night
 
-- [October 27, 1991](https://dialadead.com/show/1991-10-27) — Oakland-Alameda County Coliseum, Oakland, CA
+- [October 27, 1991](https://dialadead.com/show/1991-10-27) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ## ASK YOUR AI
 

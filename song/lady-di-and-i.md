@@ -20,7 +20,7 @@ The Grateful Dead played Lady Di And I on 2 nights that survive on tape, from De
 
 ### 1981 · 2 nights
 
-- [December 11, 1981](https://dialadead.com/show/1981-12-11) — Club Front, San Rafael, CA
+- [December 11, 1981](https://dialadead.com/show/1981-12-11) — Club Front Studio, San Rafael, CA
 - [December 12, 1981](https://dialadead.com/show/1981-12-12) — Fiesta Hall - San Mateo County Fairgrounds, San Mateo, CA
 
 ## ASK YOUR AI

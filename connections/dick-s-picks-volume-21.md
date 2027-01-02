@@ -8,7 +8,7 @@ Dick's Picks Volume 21 features rare live recordings of "[Spoonful](https://dial
 
 ## HEAR THE NIGHTS IT NAMES
 
-- [September 2, 1980](https://dialadead.com/show/1980-09-02) — Community War Memorial Auditorium, Rochester, NY
+- [September 2, 1980](https://dialadead.com/show/1980-09-02) — Rochester Community War Memorial Auditorium, Rochester, NY
 - [November 1, 1985](https://dialadead.com/show/1985-11-01) — Richmond Coliseum, Richmond, VA
 
 ## THE FULL STORY

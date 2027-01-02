@@ -2,11 +2,11 @@
 
 # Cardboard Cowboy
 
-The Grateful Dead played Cardboard Cowboy on 3 nights that survive on tape, from July 16, 1966 to July 30, 1966.
+The Grateful Dead played Cardboard Cowboy on 4 nights that survive on tape, from February 5, 1966 to July 30, 1966.
 
-**3** nights on tape
+**4** nights on tape
 
-**[Jul 16, 1966](https://dialadead.com/show/1966-07-16)** first on tape
+**[Feb 5, 1966](https://dialadead.com/show/1966-02-05)** first on tape
 
 **[Jul 30, 1966](https://dialadead.com/show/1966-07-30)** last on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Cardboard Cowboy on 3 nights that survive on tape, from
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1966: 3
+1966: 4
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -22,10 +22,11 @@ The Grateful Dead played Cardboard Cowboy on 3 nights that survive on tape, from
 - 3:25[July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
 - 2:29[July 16, 1966](https://dialadead.com/show/1966-07-16) — Fillmore Auditorium, San Francisco, CA
 
-## EVERY NIGHT (3)
+## EVERY NIGHT (4)
 
-### 1966 · 3 nights
+### 1966 · 4 nights
 
+- [February 5, 1966](https://dialadead.com/show/1966-02-05) — The Questing Beast, Berkeley, CA
 - [July 16, 1966](https://dialadead.com/show/1966-07-16) — Fillmore Auditorium, San Francisco, CA
 - [July 29, 1966](https://dialadead.com/show/1966-07-29) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
 - [July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, BC, Canada

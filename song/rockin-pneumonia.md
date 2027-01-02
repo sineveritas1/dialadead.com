@@ -18,8 +18,8 @@ The Grateful Dead played Rockin' Pneumonia on 4 nights that survive on tape, fro
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:27[May 24, 1972](https://dialadead.com/show/1972-05-24) — Strand Lyceum, London, England
-- 4:50[September 3, 1972](https://dialadead.com/show/1972-09-03) — Folsom Field, U of Colorado, Boulder, CO
+- 5:27[May 24, 1972](https://dialadead.com/show/1972-05-24) — The Strand Lyceum, London, England
+- 4:50[September 3, 1972](https://dialadead.com/show/1972-09-03) — Folsom Field, University of Colorado, Boulder, CO
 - 4:21[May 23, 1972](https://dialadead.com/show/1972-05-23) — The Strand Lyceum, London, England
 
 ## EVERY NIGHT (4)
@@ -27,9 +27,9 @@ The Grateful Dead played Rockin' Pneumonia on 4 nights that survive on tape, fro
 ### 1972 · 4 nights
 
 - [May 23, 1972](https://dialadead.com/show/1972-05-23) — The Strand Lyceum, London, England
-- [May 24, 1972](https://dialadead.com/show/1972-05-24) — Strand Lyceum, London, England
-- [September 3, 1972](https://dialadead.com/show/1972-09-03) — Folsom Field, U of Colorado, Boulder, CO
-- [October 23, 1972](https://dialadead.com/show/1972-10-23) — Performing Arts Center, Milwaukee, WI
+- [May 24, 1972](https://dialadead.com/show/1972-05-24) — The Strand Lyceum, London, England
+- [September 3, 1972](https://dialadead.com/show/1972-09-03) — Folsom Field, University of Colorado, Boulder, CO
+- [October 23, 1972](https://dialadead.com/show/1972-10-23) — Milwaukee Performing Arts Center, Milwaukee, WI
 
 ## ASK YOUR AI
 

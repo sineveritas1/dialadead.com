@@ -20,7 +20,7 @@ repo root.
 | File             | Purpose |
 |------------------|---------|
 | `index.html`     | The entire app — HTML, CSS, and JS are all inline. This is where ~all work happens. |
-| `shows.json`     | Index of 2,025 nights: `{ "YYYY-MM-DD": { id, venue, city, type } }`. One **recommended** recording per date, used for the browsable archive, RANDOM, and the fast path on ENGAGE. |
+| `shows.json`     | Index of 2,025 nights: `{ "YYYY-MM-DD": { id, venue, city, type } }`, plus where they apply `partial`, `other` (not a concert: search finds it; RANDOM, TODAY and the feed skip it) and `aka` (the room's older spelling, for search). `type` is `sbd`, `mix` (soundboard + audience) or `aud`. One **recommended** recording per date, used for the browsable archive, RANDOM, and the fast path on ENGAGE. |
 | `manifest.json`  | PWA manifest (installable app, theme color, icon). |
 | `robots.txt` / `sitemap.xml` | SEO. `sitemap.xml` is **generated** by `build_pages.py` (homepage + every year + every show). |
 | `show/*.html`, `year/*.html`, `song/*.html`, `songs.html`, `pages.css` | **Generated** static SEO pages — see "Search engines" below. Served at `/show/YYYY-MM-DD`, `/year/YYYY`, `/song/dark-star` and `/songs`. Don't hand-edit. |
@@ -32,7 +32,8 @@ repo root.
 | `setlists/`, `build_setlists.py`, `setlist_pages.py` | **Generated** setlists in the order played, one JSON file per year, from gdshowsdb (MIT: keep `setlists/LICENSE.txt` and the credit line). `build_setlists.py` fetches and converts them (needs PyYAML), then run `build_pages.py`. `setlist_pages.py` draws them on show pages, writes a page for each night with a setlist and no recording, and `/shows`. |
 | `build_songs.py` | **Regenerates `songs.json`.** One metadata request per show (~2,000), so it is rate-limited to 4 workers / 0.25s and takes ~10 minutes. Not part of the served site. |
 | `audit_shows.py` | Maintenance script: checks every `shows.json` entry against Archive.org for dead links / missing MP3s. `python3 audit_shows.py` to report, `--fix` to prune bad shows. Not part of the served site. |
-| `show_fixes.py` | Hand-checked corrections `build_shows.py` applies on every rebuild: nights that are another concert under a wrong date (`MOVED`, forwarded in `_redirects`), blank or odd rooms (`PLACE`), city spellings, fuller tapes where the best-scored one held only part of the night (`TAPE`), and `concert()`, which says what is a studio or rehearsal tape. Fix data here, never in `shows.json`. |
+| `show_fixes.py` | Hand-checked corrections `build_shows.py` applies on every rebuild: nights that are another concert under a wrong date (`MOVED`, forwarded in `_redirects`), blank or odd rooms (`PLACE`), city spellings, fuller tapes where the best-scored one held only part of the night (`TAPE`), one name per room (`SAME_ROOM`, `ROOM`), tapes that are soundboard for part of the night and audience for the rest (`MIXED`), tapes that are short with nothing fuller to swap in (`PARTIAL`), and `concert()`, which says what is a studio or rehearsal tape. Fix data here, never in `shows.json`. |
+| `tapes.json`, `build_tapes.py` | **Generated** from the hand-checked `FIX` table in `build_tapes.py`: tapes whose files are in the wrong order or named wrong (encores on set 1's disc, two songs under one title, the opening band, a second copy). Keyed by recording, so another tape of the night is untouched. The player and the MCP server read it through `tapeTracks()`; `build_tapes.py` holds the same steps in Python, and the two must agree. |
 | `audit_lists.py` | Checks our lists against each other, no network, ten seconds. Run it after any rebuild; it must end with "0 to fix". |
 | `Skull.png`      | Fallback icon / social image (the live logo is served from Cloudinary). |
 | `history/`, `build_history.py` | **Generated** background: 594 Wikipedia articles plus 2,980 essay links. Raw files are for the MCP `dead_history` tool and are noindexed; people read them as `/connections`. See "AI agents". |
@@ -75,8 +76,8 @@ repo root.
   that recording's Archive.org metadata directly; otherwise it does a live
   Archive.org search for that date and picks the best (soundboard-preferred)
   result.
-- **Track list** comes from the recording's `metadata` files list: MP3s only,
-  de-duplicated by disc/track, low-bitrate variants filtered out.
+- **Track list** comes from the recording's `metadata` files list: MP3s only, low-bitrate variants and second copies (same number and
+  length) filtered out. `tapeTracks()` (copied in `functions/_names.js`) sorts and names them: the original file's title wins, then `tapes.json`.
 - **All recordings per date** (the RECORDING dropdown) are fetched *live* from
   Archive.org (`advancedsearch.php … date:<key>`) when a show loads —
   soundboards/matrixes first, then by download count. This is intentional:
@@ -252,12 +253,14 @@ Rehearsals/interviews/outtakes are dropped via `NON_CONCERT`. Verify changes
 with `--dry-run` before writing; the comparison block reports added/removed/
 changed dates against the current file.
 
-**After `shows.json` changes, rebuild in this order:** `build_lengths.py` (fetches only the tapes that changed, and other tapes to check long songs), `build_songs.py --offline`,
+**After `shows.json` changes, rebuild in this order:** `build_lengths.py --fetch` (only the tapes that changed), `build_tapes.py`, `build_lengths.py` (fetches other tapes to check long songs), `build_songs.py --offline`,
 `build_setlists.py`, `build_lengths.py --offline`, `build_shape.py --fetch`, `build_tempo.py --fetch`, `build_shape.py`, `build_orbs.py`, `build_remembers.py`, `build_pages.py`, `build_data.py`, `build_pages.py`,
 `audit_lists.py`. Then correct the counts in `llms.txt`, `README.md`, `agents.html`, `openapi.json`, `build_ai.py`, `build_resources.py` and `build_remembers.py`.
 
 **The audit of January 2027** found 12 concerts listed under two dates (12/29/79 was 12/29/77), 113 nights playing less than about 60% of the show when a fuller tape existed, and two nights we lacked.
-The cause of the second: a partial soundboard still outscored a complete audience tape. Where nothing fuller exists, the partial tape stays.
+The cause of the second: a partial soundboard still outscored a complete audience tape. Where nothing fuller exists, the partial tape stays, marked `partial`.
+**The second pass (the owner's eight choices):** 27 fuller tapes, even where an audience tape replaced a soundboard; encores play last; one name per room, with `fold()` in `index.html` and `functions/mcp.js` making "Theatre" find "Theater" (change both); and a third value of 1 in `longest.json` where the length probably includes the jam after the song (pages and tools say so).
+A venue page whose name changes needs a line in `_redirects`.
 
 ## AI agents and the play counter — `functions/`
 

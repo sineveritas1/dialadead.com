@@ -35,7 +35,7 @@ Story from [“Built to Last (Grateful Dead song)” on Wikipedia](https://en.wi
 ## LONGEST VERSIONS ON TAPE
 
 - 7:16[October 19, 1989](https://dialadead.com/show/1989-10-19) — The Spectrum, Philadelphia, PA
-- 6:35[August 18, 1989](https://dialadead.com/show/1989-08-18) — Greek Theatre, U. Of California, Berkeley, CA
+- 6:35[August 18, 1989](https://dialadead.com/show/1989-08-18) — Greek Theatre, University of California, Berkeley, CA
 - 6:32[March 27, 1989](https://dialadead.com/show/1989-03-27) — The Omni, Atlanta, GA
 - 6:26[October 1, 1989](https://dialadead.com/show/1989-10-01) — Shoreline Amphitheatre, Mountain View, CA
 - 6:20[October 20, 1988](https://dialadead.com/show/1988-10-20) — The Summit, Houston, TX
@@ -59,16 +59,16 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [February 11, 1989](https://dialadead.com/show/1989-02-11) — Great Western LA Forum, Inglewood, CA
 - [March 27, 1989](https://dialadead.com/show/1989-03-27) — The Omni, Atlanta, GA
-- [April 3, 1989](https://dialadead.com/show/1989-04-03) — Civic Arena, Pittsburgh, PA
-- [April 6, 1989](https://dialadead.com/show/1989-04-06) — Crisler Arena, Ann Arbor, MI
+- [April 3, 1989](https://dialadead.com/show/1989-04-03) — Pittsburgh Civic Arena, Pittsburgh, PA
+- [April 6, 1989](https://dialadead.com/show/1989-04-06) — Crisler Arena, University of Michigan, Ann Arbor, MI
 - [April 11, 1989](https://dialadead.com/show/1989-04-11) — Rosemont Horizon, Rosemont, IL
-- [April 17, 1989](https://dialadead.com/show/1989-04-17) — Metropolitan Sports Center, Minneapolis, MN
-- [April 29, 1989](https://dialadead.com/show/1989-04-29) — Irvine Meadows, Laguna Hills, CA
-- [May 7, 1989](https://dialadead.com/show/1989-05-07) — Frost Amphitheatre, Palo Alto, CA
+- [April 17, 1989](https://dialadead.com/show/1989-04-17) — Metropolitan Sports Center, Bloomington, MN
+- [April 29, 1989](https://dialadead.com/show/1989-04-29) — Irvine Meadows Amphitheatre, Irvine, CA
+- [May 7, 1989](https://dialadead.com/show/1989-05-07) — Frost Amphitheatre, Stanford University, Palo Alto, CA
 - [July 9, 1989](https://dialadead.com/show/1989-07-09) — Giants Stadium, East Rutherford, NJ
 - [July 17, 1989](https://dialadead.com/show/1989-07-17) — Alpine Valley Music Theatre, East Troy, WI
-- [August 4, 1989](https://dialadead.com/show/1989-08-04) — Cal Expo, Sacramento, CA
-- [August 18, 1989](https://dialadead.com/show/1989-08-18) — Greek Theatre, U. Of California, Berkeley, CA
+- [August 4, 1989](https://dialadead.com/show/1989-08-04) — Cal Expo Amphitheatre, Sacramento, CA
+- [August 18, 1989](https://dialadead.com/show/1989-08-18) — Greek Theatre, University of California, Berkeley, CA
 - [October 1, 1989](https://dialadead.com/show/1989-10-01) — Shoreline Amphitheatre, Mountain View, CA
 - [October 9, 1989](https://dialadead.com/show/1989-10-09) — Hampton Coliseum, Hampton, VA
 - [October 16, 1989](https://dialadead.com/show/1989-10-16) — Meadowlands Arena, East Rutherford, NJ

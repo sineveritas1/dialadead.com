@@ -2,11 +2,11 @@
 
 # Hey Bo Diddley
 
-The Grateful Dead played Hey Bo Diddley on 4 nights that survive on tape, from May 23, 1972 to February 11, 1986. The longest gap between tapes is 13.5 years, from August 22, 1972 to February 11, 1986.
+The Grateful Dead played Hey Bo Diddley on 5 nights that survive on tape, from March 25, 1972 to February 11, 1986. The longest gap between tapes is 13.5 years, from August 22, 1972 to February 11, 1986.
 
-**4** nights on tape
+**5** nights on tape
 
-**[May 23, 1972](https://dialadead.com/show/1972-05-23)** first on tape
+**[Mar 25, 1972](https://dialadead.com/show/1972-03-25)** first on tape
 
 **[Feb 11, 1986](https://dialadead.com/show/1986-02-11)** last on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Hey Bo Diddley on 4 nights that survive on tape, from M
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1972: 3, 1986: 1
+1972: 4, 1986: 1
 
 ## THE STORY
 
@@ -33,15 +33,16 @@ Story from [“Hey! Bo Diddley” on Wikipedia](https://en.wikipedia.org/wiki/He
 - 5:41[February 11, 1986](https://dialadead.com/show/1986-02-11) — Henry J. Kaiser Convention Center, Oakland, CA
 - 5:08[July 16, 1972](https://dialadead.com/show/1972-07-16) — Dillon Stadium, Hartford, CT
 - 4:14[May 23, 1972](https://dialadead.com/show/1972-05-23) — The Strand Lyceum, London, England
-- 3:47[August 22, 1972](https://dialadead.com/show/1972-08-22) — Berkeley Community Theater, Berkeley, CA
+- 3:47[August 22, 1972](https://dialadead.com/show/1972-08-22) — Berkeley Community Theatre, Berkeley, CA
 
-## EVERY NIGHT (4)
+## EVERY NIGHT (5)
 
-### 1972 · 3 nights
+### 1972 · 4 nights
 
+- [March 25, 1972](https://dialadead.com/show/1972-03-25) — Academy of Music, New York, NY
 - [May 23, 1972](https://dialadead.com/show/1972-05-23) — The Strand Lyceum, London, England
 - [July 16, 1972](https://dialadead.com/show/1972-07-16) — Dillon Stadium, Hartford, CT
-- [August 22, 1972](https://dialadead.com/show/1972-08-22) — Berkeley Community Theater, Berkeley, CA
+- [August 22, 1972](https://dialadead.com/show/1972-08-22) — Berkeley Community Theatre, Berkeley, CA
 
 ### 1986 · 1 night
 

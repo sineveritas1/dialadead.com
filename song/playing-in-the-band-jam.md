@@ -2,9 +2,9 @@
 
 # Playing in the Band Jam
 
-The Grateful Dead played Playing in the Band Jam on 26 nights that survive on tape, from April 29, 1980 to March 18, 1995. The most on tape from one year is 4, in 1982. The longest gap between tapes is 2.8 years, from June 11, 1992 to March 18, 1995.
+The Grateful Dead played Playing in the Band Jam on 27 nights that survive on tape, from April 29, 1980 to March 18, 1995. The most on tape from one year is 4, in 1982. The longest gap between tapes is 2.8 years, from June 11, 1992 to March 18, 1995.
 
-**26** nights on tape
+**27** nights on tape
 
 **[Apr 29, 1980](https://dialadead.com/show/1980-04-29)** first on tape
 
@@ -14,21 +14,21 @@ The Grateful Dead played Playing in the Band Jam on 26 nights that survive on ta
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1980: 1, 1981: 1, 1982: 4, 1984: 3, 1985: 2, 1986: 2, 1987: 2, 1988: 1, 1989: 4, 1990: 2, 1991: 2, 1992: 1, 1995: 1
+1980: 1, 1981: 1, 1982: 4, 1984: 3, 1985: 2, 1986: 2, 1987: 2, 1988: 1, 1989: 4, 1990: 3, 1991: 2, 1992: 1, 1995: 1
 
 ## LONGEST VERSIONS ON TAPE
 
 - 9:23[July 10, 1990](https://dialadead.com/show/1990-07-10) — Carter-Finley Stadium, Raleigh, NC
 - 8:12[March 28, 1986](https://dialadead.com/show/1986-03-28) — Cumberland County Civic Center, Portland, ME
-- 7:13[April 29, 1980](https://dialadead.com/show/1980-04-29) — Fox Theater, Atlanta, GA
+- 7:13[April 29, 1980](https://dialadead.com/show/1980-04-29) — Fox Theatre, Atlanta, GA
 - 5:44[July 27, 1982](https://dialadead.com/show/1982-07-27) — Red Rocks Amphitheatre, Morrison, CO
 - 4:55[March 18, 1995](https://dialadead.com/show/1995-03-18) — The Spectrum, Philadelphia, PA
 
-## EVERY NIGHT (26)
+## EVERY NIGHT (27)
 
 ### 1980 · 1 night
 
-- [April 29, 1980](https://dialadead.com/show/1980-04-29) — Fox Theater, Atlanta, GA
+- [April 29, 1980](https://dialadead.com/show/1980-04-29) — Fox Theatre, Atlanta, GA
 
 ### 1981 · 1 night
 
@@ -49,7 +49,7 @@ The Grateful Dead played Playing in the Band Jam on 26 nights that survive on ta
 
 ### 1985 · 2 nights
 
-- [April 28, 1985](https://dialadead.com/show/1985-04-28) — Frost Amphitheatre, Palo Alto, CA
+- [April 28, 1985](https://dialadead.com/show/1985-04-28) — Frost Amphitheatre, Stanford University, Palo Alto, CA
 - [November 5, 1985](https://dialadead.com/show/1985-11-05) — The Centrum, Worcester, MA
 
 ### 1986 · 2 nights
@@ -59,7 +59,7 @@ The Grateful Dead played Playing in the Band Jam on 26 nights that survive on ta
 
 ### 1987 · 2 nights
 
-- [April 9, 1987](https://dialadead.com/show/1987-04-09) — UIC Pavilion, Chicago, IL
+- [April 9, 1987](https://dialadead.com/show/1987-04-09) — UIC Pavilion, University of Illinois, Chicago, IL
 - [September 7, 1987](https://dialadead.com/show/1987-09-07) — Providence Civic Center, Providence, RI
 
 ### 1988 · 1 night
@@ -68,19 +68,20 @@ The Grateful Dead played Playing in the Band Jam on 26 nights that survive on ta
 
 ### 1989 · 4 nights
 
-- [April 28, 1989](https://dialadead.com/show/1989-04-28) — Irvine Meadows, Laguna Hills, CA
-- [May 6, 1989](https://dialadead.com/show/1989-05-06) — Frost Amphitheatre, Palo Alto, CA
+- [April 28, 1989](https://dialadead.com/show/1989-04-28) — Irvine Meadows Amphitheatre, Irvine, CA
+- [May 6, 1989](https://dialadead.com/show/1989-05-06) — Frost Amphitheatre, Stanford University, Palo Alto, CA
 - [June 19, 1989](https://dialadead.com/show/1989-06-19) — Shoreline Amphitheatre, Mountain View, CA
-- [August 19, 1989](https://dialadead.com/show/1989-08-19) — Greek Theatre, U. Of California, Berkeley, CA
+- [August 19, 1989](https://dialadead.com/show/1989-08-19) — Greek Theatre, University of California, Berkeley, CA
 
-### 1990 · 2 nights
+### 1990 · 3 nights
 
+- [June 10, 1990](https://dialadead.com/show/1990-06-10) — Cal Expo Amphitheatre, Sacramento, CA
 - [July 10, 1990](https://dialadead.com/show/1990-07-10) — Carter-Finley Stadium, Raleigh, NC
 - [October 22, 1990](https://dialadead.com/show/1990-10-22) — Festhalle, Frankfurt, Germany
 
 ### 1991 · 2 nights
 
-- [June 24, 1991](https://dialadead.com/show/1991-06-24) — Sandstone Ampitheatre, Bonner Springs, KS
+- [June 24, 1991](https://dialadead.com/show/1991-06-24) — Sandstone Amphitheatre, Bonner Springs, KS
 - [September 12, 1991](https://dialadead.com/show/1991-09-12) — Madison Square Garden, New York, NY
 
 ### 1992 · 1 night

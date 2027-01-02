@@ -2,24 +2,24 @@
 
 # Hey Jude Reprise
 
-The Grateful Dead played Hey Jude Reprise on 11 nights that survive on tape, from March 31, 1988 to December 31, 1989. The most on tape from one year is 6, in 1988.
+The Grateful Dead played Hey Jude Reprise on 13 nights that survive on tape, from March 31, 1988 to March 22, 1990. The most on tape from one year is 7, in 1988.
 
-**11** nights on tape
+**13** nights on tape
 
 **[Mar 31, 1988](https://dialadead.com/show/1988-03-31)** first on tape
 
-**[Dec 31, 1989](https://dialadead.com/show/1989-12-31)** last on tape
+**[Mar 22, 1990](https://dialadead.com/show/1990-03-22)** last on tape
 
 [▶ PLAY EVERY VERSION](https://dialadead.com/?song=Hey+Jude+Reprise)
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1988: 6, 1989: 5
+1988: 7, 1989: 5, 1990: 1
 
 ## LONGEST VERSIONS ON TAPE
 
 - 2:53[July 3, 1988](https://dialadead.com/show/1988-07-03) — Oxford Plains Speedway, Oxford, ME
-- 2:48[June 26, 1988](https://dialadead.com/show/1988-06-26) — Civic Arena, Pittsburgh, PA
+- 2:48[June 26, 1988](https://dialadead.com/show/1988-06-26) — Pittsburgh Civic Arena, Pittsburgh, PA
 - 2:30[July 18, 1989](https://dialadead.com/show/1989-07-18) — Alpine Valley Music Theatre, East Troy, WI
 - 2:23[September 22, 1988](https://dialadead.com/show/1988-09-22) — Madison Square Garden, New York, NY
 - 2:22[September 16, 1988](https://dialadead.com/show/1988-09-16) — Madison Square Garden, New York, NY
@@ -34,24 +34,29 @@ The songs that most often followed Hey Jude Reprise in the same set, out of 24 t
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (11)
+## EVERY NIGHT (13)
 
-### 1988 · 6 nights
+### 1988 · 7 nights
 
 - [March 31, 1988](https://dialadead.com/show/1988-03-31) — Meadowlands Arena, East Rutherford, NJ
-- [April 23, 1988](https://dialadead.com/show/1988-04-23) — Irvine Meadows, Irvine, CA
-- [June 26, 1988](https://dialadead.com/show/1988-06-26) — Civic Arena, Pittsburgh, PA
+- [April 23, 1988](https://dialadead.com/show/1988-04-23) — Irvine Meadows Amphitheatre, Irvine, CA
+- [June 26, 1988](https://dialadead.com/show/1988-06-26) — Pittsburgh Civic Arena, Pittsburgh, PA
 - [July 3, 1988](https://dialadead.com/show/1988-07-03) — Oxford Plains Speedway, Oxford, ME
+- [September 8, 1988](https://dialadead.com/show/1988-09-08) — The Spectrum, Philadelphia, PA
 - [September 16, 1988](https://dialadead.com/show/1988-09-16) — Madison Square Garden, New York, NY
 - [September 22, 1988](https://dialadead.com/show/1988-09-22) — Madison Square Garden, New York, NY
 
 ### 1989 · 5 nights
 
-- [April 2, 1989](https://dialadead.com/show/1989-04-02) — Civic Arena, Pittsburgh, PA
+- [April 2, 1989](https://dialadead.com/show/1989-04-02) — Pittsburgh Civic Arena, Pittsburgh, PA
 - [July 18, 1989](https://dialadead.com/show/1989-07-18) — Alpine Valley Music Theatre, East Troy, WI
 - [October 9, 1989](https://dialadead.com/show/1989-10-09) — Hampton Coliseum, Hampton, VA
 - [October 19, 1989](https://dialadead.com/show/1989-10-19) — The Spectrum, Philadelphia, PA
-- [December 31, 1989](https://dialadead.com/show/1989-12-31) — Oakland Coliseum Arena, Oakland, CA
+- [December 31, 1989](https://dialadead.com/show/1989-12-31) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+
+### 1990 · 1 night
+
+- [March 22, 1990](https://dialadead.com/show/1990-03-22) — Copps Coliseum, Hamilton, Ontario, Canada
 
 ## ASK YOUR AI
 

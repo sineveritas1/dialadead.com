@@ -22,6 +22,7 @@ The Palace of Auburn Hills, commonly known as the Palace, was a multi-purpose ar
 
 ## PLAYED HERE MOST
 
+- [Way to Go Home](https://dialadead.com/song/way-to-go-home) 4
 - [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 3
 - [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 3
 - [New Speedway Boogie](https://dialadead.com/song/new-speedway-boogie) 3
@@ -29,7 +30,6 @@ The Palace of Auburn Hills, commonly known as the Palace, was a multi-purpose ar
 - [Loose Lucy](https://dialadead.com/song/loose-lucy) 3
 - [The Music Never Stopped](https://dialadead.com/song/the-music-never-stopped) 3
 - [Victim or the Crime](https://dialadead.com/song/victim-or-the-crime) 3
-- [Way to Go Home](https://dialadead.com/song/way-to-go-home) 3
 
 ## EVERY NIGHT (8)
 

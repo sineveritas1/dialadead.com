@@ -9,13 +9,13 @@ In 2003, the album was ranked number 262 on Rolling Stone magazine's list of the
 ## HEAR THE NIGHTS IT NAMES
 
 - [June 27, 1969](https://dialadead.com/show/1969-06-27) — Veterans Auditorium, Santa Rosa, CA
-- [January 10, 1970](https://dialadead.com/show/1970-01-10) — Golden Hall, San Diego, CA
-- [January 16, 1970](https://dialadead.com/show/1970-01-16) — Springer's Inn Portland, Portland, OR
+- [January 10, 1970](https://dialadead.com/show/1970-01-10) — Golden Hall, San Diego Community Concourse, San Diego, CA
+- [January 16, 1970](https://dialadead.com/show/1970-01-16) — Springer's Inn, Portland, OR
 - [January 17, 1970](https://dialadead.com/show/1970-01-17) — Oregon State University, Corvallis, OR
 - [January 24, 1970](https://dialadead.com/show/1970-01-24) — Honolulu Civic Auditorium, Honolulu, HI
 - [October 4, 1970](https://dialadead.com/show/1970-10-04) — Winterland Arena, San Francisco, CA
 - [December 23, 1970](https://dialadead.com/show/1970-12-23) — Winterland Arena, San Francisco, CA
-- [February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theater, Port Chester, NY
+- [February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theatre, Port Chester, NY
 
 ## THE FULL STORY
 

@@ -12,7 +12,7 @@ May 1977: Get Shown the Light was nominated for a Grammy Award for Best Boxed or
 
 ## HEAR THE NIGHTS IT NAMES
 
-- [May 5, 1977](https://dialadead.com/show/1977-05-05) — Veterans' Memorial Coliseum, New Haven, CT
+- [May 5, 1977](https://dialadead.com/show/1977-05-05) — Veterans Memorial Coliseum, New Haven, CT
 - [May 7, 1977](https://dialadead.com/show/1977-05-07) — Boston Garden, Boston, MA
 - [May 8, 1977](https://dialadead.com/show/1977-05-08) — Barton Hall, Cornell University, Ithaca, NY
 - [May 9, 1977](https://dialadead.com/show/1977-05-09) — Buffalo Memorial Auditorium, Buffalo, NY

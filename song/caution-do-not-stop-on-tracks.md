@@ -2,9 +2,9 @@
 
 # Caution (Do Not Stop on Tracks)
 
-The Grateful Dead played Caution (Do Not Stop on Tracks) on 50 nights that survive on tape, from November 3, 1965 to May 11, 1972. The most on tape from one year is 14, in 1969.
+The Grateful Dead played Caution (Do Not Stop on Tracks) on 51 nights that survive on tape, from November 3, 1965 to May 11, 1972. The most on tape from one year is 14, in 1969.
 
-**50** nights on tape
+**51** nights on tape
 
 **[Nov 3, 1965](https://dialadead.com/show/1965-11-03)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Caution (Do Not Stop on Tracks) on 50 nights that survi
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1965: 1, 1966: 2, 1967: 8, 1968: 12, 1969: 14, 1970: 6, 1971: 1, 1972: 6
+1965: 1, 1966: 2, 1967: 8, 1968: 13, 1969: 14, 1970: 6, 1971: 1, 1972: 6
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -35,7 +35,7 @@ The songs that most often followed Caution (Do Not Stop on Tracks) in the same s
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (50)
+## EVERY NIGHT (51)
 
 ### 1965 · 1 night
 
@@ -57,7 +57,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [November 10, 1967](https://dialadead.com/show/1967-11-10) — Shrine Auditorium, Los Angeles, CA
 - [November 11, 1967](https://dialadead.com/show/1967-11-11) — Shrine Auditorium, Los Angeles, CA
 
-### 1968 · 12 nights
+### 1968 · 13 nights
 
 - [January 20, 1968](https://dialadead.com/show/1968-01-20) — The Eureka Municipal Auditorium, Eureka, CA
 - [January 22, 1968](https://dialadead.com/show/1968-01-22) — Eagles Auditorium, Seattle, WA
@@ -69,6 +69,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [August 22, 1968](https://dialadead.com/show/1968-08-22) — Fillmore West, San Francisco, CA
 - [August 23, 1968](https://dialadead.com/show/1968-08-23) — Shrine Auditorium, Los Angeles, CA
 - [September 2, 1968](https://dialadead.com/show/1968-09-02) — Betty Nelson's Organic Raspberry Farm, Sultan, WA
+- [October 20, 1968](https://dialadead.com/show/1968-10-20) — Greek Theatre, University of California, Berkeley, CA
 - [November 1, 1968](https://dialadead.com/show/1968-11-01) — The Silver Dollar Fair, Chico, CA
 - [December 21, 1968](https://dialadead.com/show/1968-12-21) — Shrine Exhibition Hall, Los Angeles, CA
 
@@ -76,8 +77,8 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [January 25, 1969](https://dialadead.com/show/1969-01-25) — Avalon Ballroom, San Francisco, CA
 - [February 4, 1969](https://dialadead.com/show/1969-02-04) — The Music Box, Omaha, NE
-- [February 5, 1969](https://dialadead.com/show/1969-02-05) — Soldiers & Sailors Memorial Auditorium, Kansas City, KS
-- [February 7, 1969](https://dialadead.com/show/1969-02-07) — Stanley Theater, Pittsburgh, PA
+- [February 5, 1969](https://dialadead.com/show/1969-02-05) — Soldiers and Sailors Memorial Hall, Kansas City, KS
+- [February 7, 1969](https://dialadead.com/show/1969-02-07) — Stanley Theatre, Pittsburgh, PA
 - [February 12, 1969](https://dialadead.com/show/1969-02-12) — Fillmore East, New York, NY
 - [February 15, 1969](https://dialadead.com/show/1969-02-15) — Electric Factory, Philadelphia, PA
 - [February 28, 1969](https://dialadead.com/show/1969-02-28) — Fillmore West, San Francisco, CA
@@ -95,12 +96,12 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [February 5, 1970](https://dialadead.com/show/1970-02-05) — Fillmore West, San Francisco, CA
 - [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York, NY
 - [September 20, 1970](https://dialadead.com/show/1970-09-20) — Fillmore East, New York, NY
-- [November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theater, Port Chester, NY
+- [November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theatre, Port Chester, NY
 - [November 10, 1970](https://dialadead.com/show/1970-11-10) — Action House, Island Park, NY
 
 ### 1971 · 1 night
 
-- [March 18, 1971](https://dialadead.com/show/1971-03-18) — Fox Theatre, St. Louis, MO
+- [March 18, 1971](https://dialadead.com/show/1971-03-18) — The Fabulous Fox Theatre, St. Louis, MO
 
 ### 1972 · 6 nights
 

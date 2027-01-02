@@ -12,13 +12,13 @@ An album of selections from the box set on three CDs or six LPs, titled [The Mus
 - [June 5, 1969](https://dialadead.com/show/1969-06-05) — Fillmore West, San Francisco, CA
 - [June 7, 1969](https://dialadead.com/show/1969-06-07) — Fillmore West, San Francisco, CA
 - [June 8, 1969](https://dialadead.com/show/1969-06-08) — Fillmore West, San Francisco, CA
-- [February 20, 1971](https://dialadead.com/show/1971-02-20) — Capitol Theater, Port Chester, NY
-- [February 24, 1971](https://dialadead.com/show/1971-02-24) — Capitol Theater, Port Chester, NY
+- [February 20, 1971](https://dialadead.com/show/1971-02-20) — Capitol Theatre, Port Chester, NY
+- [February 24, 1971](https://dialadead.com/show/1971-02-24) — Capitol Theatre, Port Chester, NY
 - [April 25, 1971](https://dialadead.com/show/1971-04-25) — Fillmore East, New York, NY
 - [April 27, 1971](https://dialadead.com/show/1971-04-27) — Fillmore East, New York, NY
-- [September 15, 1972](https://dialadead.com/show/1972-09-15) — Music Hall, Boston, MA
+- [September 15, 1972](https://dialadead.com/show/1972-09-15) — Boston Music Hall, Boston, MA
 - [September 16, 1972](https://dialadead.com/show/1972-09-16) — Boston Music Hall, Boston, MA
-- [March 16, 1973](https://dialadead.com/show/1973-03-16) — Nassau Coliseum, Uniondale, NY
+- [March 16, 1973](https://dialadead.com/show/1973-03-16) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [March 20, 1977](https://dialadead.com/show/1977-03-20) — Winterland Arena, San Francisco, CA
 
 And 17 more, linked in the text below.

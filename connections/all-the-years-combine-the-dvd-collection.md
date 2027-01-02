@@ -9,7 +9,7 @@ All the Years Combine: The DVD Collection is a box set of videos by the rock ban
 - [December 31, 1978](https://dialadead.com/show/1978-12-31) — Winterland Arena, San Francisco, CA
 - [July 24, 1987](https://dialadead.com/show/1987-07-24) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
 - [July 26, 1987](https://dialadead.com/show/1987-07-26) — Anaheim Stadium, Anaheim, CA
-- [December 31, 1987](https://dialadead.com/show/1987-12-31) — Oakland Coliseum Arena, Oakland, CA
+- [December 31, 1987](https://dialadead.com/show/1987-12-31) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [July 4, 1989](https://dialadead.com/show/1989-07-04) — Rich Stadium, Orchard Park, NY
 - [July 17, 1989](https://dialadead.com/show/1989-07-17) — Alpine Valley Music Theatre, East Troy, WI
 - [June 16, 1990](https://dialadead.com/show/1990-06-16) — Shoreline Amphitheatre, Mountain View, CA

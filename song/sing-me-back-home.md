@@ -2,9 +2,9 @@
 
 # Sing Me Back Home
 
-The Grateful Dead played Sing Me Back Home on 36 nights that survive on tape, from April 5, 1971 to September 26, 1973. The most on tape from one year is 19, in 1972.
+The Grateful Dead played Sing Me Back Home on 37 nights that survive on tape, from April 5, 1971 to September 26, 1973. The most on tape from one year is 20, in 1972.
 
-**36** nights on tape
+**37** nights on tape
 
 **[Apr 5, 1971](https://dialadead.com/show/1971-04-05)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Sing Me Back Home on 36 nights that survive on tape, fr
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1971: 15, 1972: 19, 1973: 2
+1971: 15, 1972: 20, 1973: 2
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -35,7 +35,7 @@ The songs that most often followed Sing Me Back Home in the same set, out of 39 
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (36)
+## EVERY NIGHT (37)
 
 ### 1971 · 15 nights
 
@@ -55,7 +55,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 31, 1971](https://dialadead.com/show/1971-07-31) — Yale Bowl, Yale University, New Haven, CT
 - [November 6, 1971](https://dialadead.com/show/1971-11-06) — Harding Theater, San Francisco, CA
 
-### 1972 · 19 nights
+### 1972 · 20 nights
 
 - [May 3, 1972](https://dialadead.com/show/1972-05-03) — Olympia Theater, Paris, France
 - [May 4, 1972](https://dialadead.com/show/1972-05-04) — L'Olympia, Paris, France
@@ -63,11 +63,12 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 10, 1972](https://dialadead.com/show/1972-05-10) — Concertgebouw, Amsterdam, Netherlands
 - [May 16, 1972](https://dialadead.com/show/1972-05-16) — Radio Luxembourg, Luxembourg, Luxembourg
 - [May 18, 1972](https://dialadead.com/show/1972-05-18) — Kongressaal - Deutsches Museum, Munich, Germany
+- [May 24, 1972](https://dialadead.com/show/1972-05-24) — The Strand Lyceum, London, England
 - [May 26, 1972](https://dialadead.com/show/1972-05-26) — The Strand Lyceum, London, England
 - [July 16, 1972](https://dialadead.com/show/1972-07-16) — Dillon Stadium, Hartford, CT
 - [July 18, 1972](https://dialadead.com/show/1972-07-18) — Roosevelt Stadium, Jersey City, NJ
-- [July 25, 1972](https://dialadead.com/show/1972-07-25) — Paramount Theater, Portland, OR
-- [August 24, 1972](https://dialadead.com/show/1972-08-24) — Berkeley Community Theater, Berkeley, CA
+- [July 25, 1972](https://dialadead.com/show/1972-07-25) — Paramount Theatre, Portland, OR
+- [August 24, 1972](https://dialadead.com/show/1972-08-24) — Berkeley Community Theatre, Berkeley, CA
 - [August 27, 1972](https://dialadead.com/show/1972-08-27) — Old Renaissance Faire Grounds, Veneta, OR
 - [September 10, 1972](https://dialadead.com/show/1972-09-10) — Hollywood Palladium, Hollywood, CA
 - [September 17, 1972](https://dialadead.com/show/1972-09-17) — Baltimore Civic Center, Baltimore, MD
@@ -80,7 +81,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1973 · 2 nights
 
 - [July 28, 1973](https://dialadead.com/show/1973-07-28) — Grand Prix Racecourse, Watkins Glen, NY
-- [September 26, 1973](https://dialadead.com/show/1973-09-26) — War Memorial, Buffalo, NY
+- [September 26, 1973](https://dialadead.com/show/1973-09-26) — Buffalo Memorial Auditorium, Buffalo, NY
 
 ## ASK YOUR AI
 

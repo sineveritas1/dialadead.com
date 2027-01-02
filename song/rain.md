@@ -31,7 +31,7 @@ Story from [“Rain (Beatles song)” on Wikipedia](https://en.wikipedia.org/wik
 ## LONGEST VERSIONS ON TAPE
 
 - 6:38[March 17, 1994](https://dialadead.com/show/1994-03-17) — Rosemont Horizon, Rosemont, IL
-- 6:06[March 28, 1994](https://dialadead.com/show/1994-03-28) — Nassau Coliseum, Uniondale, NY
+- 6:06[March 28, 1994](https://dialadead.com/show/1994-03-28) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - 5:53[December 2, 1992](https://dialadead.com/show/1992-12-02) — McNichols Sports Arena, Denver, CO
 - 5:46[August 26, 1993](https://dialadead.com/show/1993-08-26) — Shoreline Amphitheatre, Mountain View, CA
 - 5:40[October 9, 1994](https://dialadead.com/show/1994-10-09) — USAir Arena, Landover, MD
@@ -41,22 +41,22 @@ Story from [“Rain (Beatles song)” on Wikipedia](https://en.wikipedia.org/wik
 ### 1992 · 2 nights
 
 - [December 2, 1992](https://dialadead.com/show/1992-12-02) — McNichols Sports Arena, Denver, CO
-- [December 12, 1992](https://dialadead.com/show/1992-12-12) — Oakland-Alameda County Coliseum, Oakland, CA
+- [December 12, 1992](https://dialadead.com/show/1992-12-12) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1993 · 6 nights
 
-- [April 1, 1993](https://dialadead.com/show/1993-04-01) — Nassau Coliseum, Uniondale, NY
-- [May 25, 1993](https://dialadead.com/show/1993-05-25) — Cal Expo, Sacramento, CA
+- [April 1, 1993](https://dialadead.com/show/1993-04-01) — Nassau Veterans Memorial Coliseum, Uniondale, NY
+- [May 25, 1993](https://dialadead.com/show/1993-05-25) — Cal Expo Amphitheatre, Sacramento, CA
 - [August 26, 1993](https://dialadead.com/show/1993-08-26) — Shoreline Amphitheatre, Mountain View, CA
 - [September 16, 1993](https://dialadead.com/show/1993-09-16) — Madison Square Garden, New York, NY
 - [September 26, 1993](https://dialadead.com/show/1993-09-26) — Boston Garden, Boston, MA
-- [December 8, 1993](https://dialadead.com/show/1993-12-08) — Sports Arena, Los Angeles, CA
+- [December 8, 1993](https://dialadead.com/show/1993-12-08) — Los Angeles Sports Arena, Los Angeles, CA
 
 ### 1994 · 7 nights
 
-- [February 27, 1994](https://dialadead.com/show/1994-02-27) — Oakland-Alameda County Coliseum, Oakland, CA
+- [February 27, 1994](https://dialadead.com/show/1994-02-27) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [March 17, 1994](https://dialadead.com/show/1994-03-17) — Rosemont Horizon, Rosemont, IL
-- [March 28, 1994](https://dialadead.com/show/1994-03-28) — Nassau Coliseum, Uniondale, NY
+- [March 28, 1994](https://dialadead.com/show/1994-03-28) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [June 17, 1994](https://dialadead.com/show/1994-06-17) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [July 19, 1994](https://dialadead.com/show/1994-07-19) — Deer Creek Music Center, Noblesville, IN
 - [July 29, 1994](https://dialadead.com/show/1994-07-29) — Buckeye Lake Music Center, Hebron, OH

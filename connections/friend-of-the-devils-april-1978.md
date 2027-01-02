@@ -24,10 +24,10 @@ The [April 15, 1978](https://dialadead.com/show/1978-04-15) concert, which is no
 ## HEAR THE NIGHTS IT NAMES
 
 - [April 6, 1978](https://dialadead.com/show/1978-04-06) — Curtis Hixon Convention Hall, Tampa, FL
-- [April 7, 1978](https://dialadead.com/show/1978-04-07) — Sportatorium, Pembroke Pines, FL
+- [April 7, 1978](https://dialadead.com/show/1978-04-07) — The Sportatorium, Pembroke Pines, FL
 - [April 8, 1978](https://dialadead.com/show/1978-04-08) — Veterans Memorial Coliseum, Jacksonville, FL
-- [April 10, 1978](https://dialadead.com/show/1978-04-10) — Fox Theater, Atlanta, GA
-- [April 11, 1978](https://dialadead.com/show/1978-04-11) — Fox Theater, Atlanta, GA
+- [April 10, 1978](https://dialadead.com/show/1978-04-10) — Fox Theatre, Atlanta, GA
+- [April 11, 1978](https://dialadead.com/show/1978-04-11) — Fox Theatre, Atlanta, GA
 - [April 12, 1978](https://dialadead.com/show/1978-04-12) — Cameron Indoor Stadium, Duke U, Durham, NC
 - [April 14, 1978](https://dialadead.com/show/1978-04-14) — Cassell Coliseum - Virginia Polytechnic Institute and State University, Blacksburg, VA
 - [April 15, 1978](https://dialadead.com/show/1978-04-15) — William and Mary College Hall, Williamsburg, VA

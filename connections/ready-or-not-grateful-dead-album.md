@@ -6,15 +6,15 @@ Ready or Not is a live album by the rock band the [Grateful Dead](https://dialad
 
 ## HEAR ITS SONGS LIVE
 
-- [So Many Roads](https://dialadead.com/song/so-many-roads) 54
+- [So Many Roads](https://dialadead.com/song/so-many-roads) 55
 - [Corrina](https://dialadead.com/song/corrina) 77
-- [Way to Go Home](https://dialadead.com/song/way-to-go-home) 91
+- [Way to Go Home](https://dialadead.com/song/way-to-go-home) 92
 - [Eternity](https://dialadead.com/song/eternity) 43
 - [Lazy River Road](https://dialadead.com/song/lazy-river-road) 66
 - [Liberty](https://dialadead.com/song/liberty) 54
 - [Days Between](https://dialadead.com/song/days-between) 41
 - [Easy Answers](https://dialadead.com/song/easy-answers) 44
-- [Samba in the Rain](https://dialadead.com/song/samba-in-the-rain) 37
+- [Samba in the Rain](https://dialadead.com/song/samba-in-the-rain) 38
 
 ## THE FULL STORY
 

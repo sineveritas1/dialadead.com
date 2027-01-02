@@ -8,7 +8,7 @@ The same concert recording was also released in October 2015, as part of the [30
 
 ## HEAR THE NIGHTS IT NAMES
 
-- [April 25, 1977](https://dialadead.com/show/1977-04-25) — Capitol Theater, Passaic, NJ
+- [April 25, 1977](https://dialadead.com/show/1977-04-25) — Capitol Theatre, Passaic, NJ
 
 ## THE FULL STORY
 

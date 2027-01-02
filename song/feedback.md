@@ -2,9 +2,9 @@
 
 # Feedback
 
-The Grateful Dead played Feedback on 44 nights that survive on tape, from September 4, 1967 to March 18, 1971. The most on tape from one year is 20, in 1969.
+The Grateful Dead played Feedback on 45 nights that survive on tape, from September 4, 1967 to March 18, 1971. The most on tape from one year is 21, in 1969.
 
-**44** nights on tape
+**45** nights on tape
 
 **[Sep 4, 1967](https://dialadead.com/show/1967-09-04)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Feedback on 44 nights that survive on tape, from Septem
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1967: 5, 1968: 14, 1969: 20, 1970: 4, 1971: 1
+1967: 5, 1968: 14, 1969: 21, 1970: 4, 1971: 1
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -33,7 +33,7 @@ The songs that most often followed Feedback in the same set, out of 46 times in 
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (44)
+## EVERY NIGHT (45)
 
 ### 1967 · 5 nights
 
@@ -41,7 +41,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 15, 1967](https://dialadead.com/show/1967-09-15) — Hollywood Bowl, Hollywood, CA
 - [November 10, 1967](https://dialadead.com/show/1967-11-10) — Shrine Auditorium, Los Angeles, CA
 - [November 11, 1967](https://dialadead.com/show/1967-11-11) — Shrine Auditorium, Los Angeles, CA
-- [November 14, 1967](https://dialadead.com/show/1967-11-14) — American Studios, Hollywood, CA
+- [November 14, 1967](https://dialadead.com/show/1967-11-14) — American Studios, North Hollywood, CA
 
 ### 1968 · 14 nights
 
@@ -60,13 +60,13 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [November 1, 1968](https://dialadead.com/show/1968-11-01) — The Silver Dollar Fair, Chico, CA
 - [December 21, 1968](https://dialadead.com/show/1968-12-21) — Shrine Exhibition Hall, Los Angeles, CA
 
-### 1969 · 20 nights
+### 1969 · 21 nights
 
 - [January 25, 1969](https://dialadead.com/show/1969-01-25) — Avalon Ballroom, San Francisco, CA
 - [February 4, 1969](https://dialadead.com/show/1969-02-04) — The Music Box, Omaha, NE
-- [February 5, 1969](https://dialadead.com/show/1969-02-05) — Soldiers & Sailors Memorial Auditorium, Kansas City, KS
+- [February 5, 1969](https://dialadead.com/show/1969-02-05) — Soldiers and Sailors Memorial Hall, Kansas City, KS
 - [February 6, 1969](https://dialadead.com/show/1969-02-06) — Kiel Auditorium, St. Louis, MO
-- [February 7, 1969](https://dialadead.com/show/1969-02-07) — Stanley Theater, Pittsburgh, PA
+- [February 7, 1969](https://dialadead.com/show/1969-02-07) — Stanley Theatre, Pittsburgh, PA
 - [February 12, 1969](https://dialadead.com/show/1969-02-12) — Fillmore East, New York, NY
 - [February 15, 1969](https://dialadead.com/show/1969-02-15) — Electric Factory, Philadelphia, PA
 - [February 28, 1969](https://dialadead.com/show/1969-02-28) — Fillmore West, San Francisco, CA
@@ -78,6 +78,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 23, 1969](https://dialadead.com/show/1969-04-23) — The Ark, Boston, MA
 - [April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
 - [May 24, 1969](https://dialadead.com/show/1969-05-24) — Seminole Indian Village, Hollywood, FL
+- [June 11, 1969](https://dialadead.com/show/1969-06-11) — California Hall, San Francisco, CA
 - [November 8, 1969](https://dialadead.com/show/1969-11-08) — Fillmore Auditorium, San Francisco, CA
 - [December 12, 1969](https://dialadead.com/show/1969-12-12) — Thelma Theater, Los Angeles, CA
 - [December 30, 1969](https://dialadead.com/show/1969-12-30) — Boston Tea Party, Boston, MA
@@ -92,7 +93,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1971 · 1 night
 
-- [March 18, 1971](https://dialadead.com/show/1971-03-18) — Fox Theatre, St. Louis, MO
+- [March 18, 1971](https://dialadead.com/show/1971-03-18) — The Fabulous Fox Theatre, St. Louis, MO
 
 ## ASK YOUR AI
 

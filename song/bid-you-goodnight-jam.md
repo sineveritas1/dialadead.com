@@ -2,11 +2,11 @@
 
 # Bid You Goodnight Jam
 
-The Grateful Dead played Bid You Goodnight Jam on 2 nights that survive on tape, from December 30, 1969 to January 3, 1970.
+The Grateful Dead played Bid You Goodnight Jam on 3 nights that survive on tape, from December 12, 1969 to January 3, 1970.
 
-**2** nights on tape
+**3** nights on tape
 
-**[Dec 30, 1969](https://dialadead.com/show/1969-12-30)** first on tape
+**[Dec 12, 1969](https://dialadead.com/show/1969-12-12)** first on tape
 
 **[Jan 3, 1970](https://dialadead.com/show/1970-01-03)** last on tape
 
@@ -14,12 +14,13 @@ The Grateful Dead played Bid You Goodnight Jam on 2 nights that survive on tape,
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1969: 1, 1970: 1
+1969: 2, 1970: 1
 
-## EVERY NIGHT (2)
+## EVERY NIGHT (3)
 
-### 1969 · 1 night
+### 1969 · 2 nights
 
+- [December 12, 1969](https://dialadead.com/show/1969-12-12) — Thelma Theater, Los Angeles, CA
 - [December 30, 1969](https://dialadead.com/show/1969-12-30) — Boston Tea Party, Boston, MA
 
 ### 1970 · 1 night

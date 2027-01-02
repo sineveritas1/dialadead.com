@@ -21,7 +21,7 @@ The Grateful Dead played Blackbird on 2 nights that survive on tape, from June 2
 ### 1988 · 2 nights
 
 - [June 23, 1988](https://dialadead.com/show/1988-06-23) — Alpine Valley Music Theatre, East Troy, WI
-- [July 17, 1988](https://dialadead.com/show/1988-07-17) — Greek Theatre, U. Of California, Berkeley, CA
+- [July 17, 1988](https://dialadead.com/show/1988-07-17) — Greek Theatre, University of California, Berkeley, CA
 
 ## ASK YOUR AI
 

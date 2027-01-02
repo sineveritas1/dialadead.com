@@ -21,7 +21,7 @@ The Grateful Dead played Ollin Arageed Jam on 2 nights that survive on tape, fro
 ### 1978 · 2 nights
 
 - [November 23, 1978](https://dialadead.com/show/1978-11-23) — Capital Centre, Landover, MD
-- [December 17, 1978](https://dialadead.com/show/1978-12-17) — Fox Theater, Atlanta, GA
+- [December 17, 1978](https://dialadead.com/show/1978-12-17) — Fox Theatre, Atlanta, GA
 
 ## ASK YOUR AI
 

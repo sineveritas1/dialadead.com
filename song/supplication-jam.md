@@ -19,10 +19,10 @@ The Grateful Dead played Supplication Jam on 9 nights that survive on tape, from
 ## LONGEST VERSIONS ON TAPE
 
 - 10:54[June 21, 1995](https://dialadead.com/show/1995-06-21) — Knickerbocker Arena, Albany, NY
-- 5:20[March 29, 1985](https://dialadead.com/show/1985-03-29) — Nassau Coliseum, Uniondale, NY
+- 5:20[March 29, 1985](https://dialadead.com/show/1985-03-29) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - 5:16[March 21, 1986](https://dialadead.com/show/1986-03-21) — Hampton Coliseum, Hampton, VA
 - 4:49[September 4, 1980](https://dialadead.com/show/1980-09-04) — Providence Civic Center, Providence, RI
-- 4:42[April 13, 1986](https://dialadead.com/show/1986-04-13) — Irvine Meadows Amphitheatre, Laguna Hills, CA
+- 4:42[April 13, 1986](https://dialadead.com/show/1986-04-13) — Irvine Meadows Amphitheatre, Irvine, CA
 
 ## EVERY NIGHT (9)
 
@@ -32,7 +32,7 @@ The Grateful Dead played Supplication Jam on 9 nights that survive on tape, from
 
 ### 1985 · 2 nights
 
-- [March 29, 1985](https://dialadead.com/show/1985-03-29) — Nassau Coliseum, Uniondale, NY
+- [March 29, 1985](https://dialadead.com/show/1985-03-29) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [June 27, 1985](https://dialadead.com/show/1985-06-27) — Saratoga Performing Arts Center, Saratoga Springs, NY
 
 ### 1986 · 4 nights
@@ -40,11 +40,11 @@ The Grateful Dead played Supplication Jam on 9 nights that survive on tape, from
 - [March 21, 1986](https://dialadead.com/show/1986-03-21) — Hampton Coliseum, Hampton, VA
 - [March 27, 1986](https://dialadead.com/show/1986-03-27) — Cumberland County Civic Center, Portland, ME
 - [April 3, 1986](https://dialadead.com/show/1986-04-03) — Hartford Civic Center, Hartford, CT
-- [April 13, 1986](https://dialadead.com/show/1986-04-13) — Irvine Meadows Amphitheatre, Laguna Hills, CA
+- [April 13, 1986](https://dialadead.com/show/1986-04-13) — Irvine Meadows Amphitheatre, Irvine, CA
 
 ### 1991 · 1 night
 
-- [August 14, 1991](https://dialadead.com/show/1991-08-14) — Cal Expo, Sacramento, CA
+- [August 14, 1991](https://dialadead.com/show/1991-08-14) — Cal Expo Amphitheatre, Sacramento, CA
 
 ### 1995 · 1 night
 

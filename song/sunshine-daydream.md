@@ -2,9 +2,9 @@
 
 # Sunshine Daydream
 
-The Grateful Dead played Sunshine Daydream on 41 nights that survive on tape, from April 10, 1971 to June 10, 1994. The most on tape from one year is 5, in 1981. The longest gap between tapes is 3.0 years, from April 6, 1984 to March 22, 1987.
+The Grateful Dead played Sunshine Daydream on 42 nights that survive on tape, from April 10, 1971 to June 10, 1994. The most on tape from one year is 5, in 1981. The longest gap between tapes is 3.0 years, from April 6, 1984 to March 22, 1987.
 
-**41** nights on tape
+**42** nights on tape
 
 **[Apr 10, 1971](https://dialadead.com/show/1971-04-10)** first on tape
 
@@ -14,27 +14,28 @@ The Grateful Dead played Sunshine Daydream on 41 nights that survive on tape, fr
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1971: 2, 1974: 2, 1976: 4, 1978: 1, 1979: 2, 1980: 4, 1981: 5, 1982: 2, 1984: 1, 1987: 3, 1988: 5, 1989: 3, 1990: 2, 1991: 3, 1993: 1, 1994: 1
+1971: 2, 1974: 3, 1976: 4, 1978: 1, 1979: 2, 1980: 4, 1981: 5, 1982: 2, 1984: 1, 1987: 3, 1988: 5, 1989: 3, 1990: 2, 1991: 3, 1993: 1, 1994: 1
 
 ## LONGEST VERSIONS ON TAPE
 
 - 7:23[April 28, 1991](https://dialadead.com/show/1991-04-28) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
-- 6:38[April 13, 1988](https://dialadead.com/show/1988-04-13) — Rosemont Horizon, Chicago, IL
-- 6:20[December 6, 1989](https://dialadead.com/show/1989-12-06) — Oakland-Alameda County Coliseum, Oakland, CA
-- 6:11[December 31, 1988](https://dialadead.com/show/1988-12-31) — Oakland Coliseum Arena, Oakland, CA
+- 6:38[April 13, 1988](https://dialadead.com/show/1988-04-13) — Rosemont Horizon, Rosemont, IL
+- 6:20[December 6, 1989](https://dialadead.com/show/1989-12-06) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- 6:11[December 31, 1988](https://dialadead.com/show/1988-12-31) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - 5:55[April 6, 1984](https://dialadead.com/show/1984-04-06) — Aladdin Theater, Las Vegas, NV
 
-## EVERY NIGHT (41)
+## EVERY NIGHT (42)
 
 ### 1971 · 2 nights
 
 - [April 10, 1971](https://dialadead.com/show/1971-04-10) — East Hall, Franklin & Marshall College, Lancaster, PA
 - [November 11, 1971](https://dialadead.com/show/1971-11-11) — Atlanta Municipal Auditorium, Atlanta, GA
 
-### 1974 · 2 nights
+### 1974 · 3 nights
 
 - [June 28, 1974](https://dialadead.com/show/1974-06-28) — Boston Garden, Boston, MA
 - [August 6, 1974](https://dialadead.com/show/1974-08-06) — Roosevelt Stadium, Jersey City, NJ
+- [October 19, 1974](https://dialadead.com/show/1974-10-19) — Winterland Arena, San Francisco, CA
 
 ### 1976 · 4 nights
 
@@ -86,15 +87,15 @@ The Grateful Dead played Sunshine Daydream on 41 nights that survive on tape, fr
 
 - [March 27, 1988](https://dialadead.com/show/1988-03-27) — Hampton Coliseum, Hampton, VA
 - [April 7, 1988](https://dialadead.com/show/1988-04-07) — The Centrum, Worcester, MA
-- [April 13, 1988](https://dialadead.com/show/1988-04-13) — Rosemont Horizon, Chicago, IL
+- [April 13, 1988](https://dialadead.com/show/1988-04-13) — Rosemont Horizon, Rosemont, IL
 - [September 9, 1988](https://dialadead.com/show/1988-09-09) — The Spectrum, Philadelphia, PA
-- [December 31, 1988](https://dialadead.com/show/1988-12-31) — Oakland Coliseum Arena, Oakland, CA
+- [December 31, 1988](https://dialadead.com/show/1988-12-31) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1989 · 3 nights
 
 - [July 18, 1989](https://dialadead.com/show/1989-07-18) — Alpine Valley Music Theatre, East Troy, WI
-- [December 6, 1989](https://dialadead.com/show/1989-12-06) — Oakland-Alameda County Coliseum, Oakland, CA
-- [December 31, 1989](https://dialadead.com/show/1989-12-31) — Oakland Coliseum Arena, Oakland, CA
+- [December 6, 1989](https://dialadead.com/show/1989-12-06) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- [December 31, 1989](https://dialadead.com/show/1989-12-31) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1990 · 2 nights
 
@@ -109,11 +110,11 @@ The Grateful Dead played Sunshine Daydream on 41 nights that survive on tape, fr
 
 ### 1993 · 1 night
 
-- [December 8, 1993](https://dialadead.com/show/1993-12-08) — Sports Arena, Los Angeles, CA
+- [December 8, 1993](https://dialadead.com/show/1993-12-08) — Los Angeles Sports Arena, Los Angeles, CA
 
 ### 1994 · 1 night
 
-- [June 10, 1994](https://dialadead.com/show/1994-06-10) — Cal Expo, Sacramento, CA
+- [June 10, 1994](https://dialadead.com/show/1994-06-10) — Cal Expo Amphitheatre, Sacramento, CA
 
 ## READ MORE ELSEWHERE
 

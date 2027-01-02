@@ -9,8 +9,8 @@ The Lyceum concerts were the last four shows of the Grateful Dead's 1972 tour of
 ## HEAR THE NIGHTS IT NAMES
 
 - [May 23, 1972](https://dialadead.com/show/1972-05-23) — The Strand Lyceum, London, England
-- [May 24, 1972](https://dialadead.com/show/1972-05-24) — Strand Lyceum, London, England
-- [May 25, 1972](https://dialadead.com/show/1972-05-25) — Strand Lyceum, London, England
+- [May 24, 1972](https://dialadead.com/show/1972-05-24) — The Strand Lyceum, London, England
+- [May 25, 1972](https://dialadead.com/show/1972-05-25) — The Strand Lyceum, London, England
 - [May 26, 1972](https://dialadead.com/show/1972-05-26) — The Strand Lyceum, London, England
 
 ## THE FULL STORY

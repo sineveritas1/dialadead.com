@@ -256,7 +256,8 @@ def song_page(n, ds, shows, longest, prev, nxt, story=('', ''), after=''):
     top5 = [x for x in longest if x[0] in shows][:5]
     if len(top5) > 1:
         body.append('<h2>LONGEST VERSIONS ON TAPE</h2><ul class="shows">' + ''.join(
-            f'<li><span class="t">{s // 60}:{s % 60:02d}</span>{link(d)}{v(d)}</li>' for d, s in top5) + '</ul>')
+            f'<li><span class="t">{s // 60}:{s % 60:02d}{"*" if jam else ""}</span>{link(d)}{v(d)}</li>' for d, s, *jam in top5) + '</ul>'
+            + ('<p>* Probably includes the jam that followed: the tape keeps both on one track.</p>' if any(len(x) > 2 for x in top5) else ''))
     body.append(after)
     body.append(f'<h2>EVERY NIGHT ({len(ds)})</h2>' + ''.join(
         f'<details{" open" if len(ds) < 13 else ""}><summary>{y} <span class="v">· {nights(len(x))}</span></summary><ul>'
@@ -291,8 +292,8 @@ def sort_key(n): return re.sub(r'^(the|a) |[^a-z0-9 ]', '', n.lower())
 
 def show_page(k, s, prev, nxt, songs, room='', extra='', sets=(), known=()):
     import setlist_pages as SL
-    y = k[:4]; ld_date = long_date(k); w = where(s); sbd = s.get('type') == 'sbd'
-    rec = 'Soundboard' if sbd else 'Audience'
+    y = k[:4]; ld_date = long_date(k); w = where(s)
+    rec = {'aud': 'Audience', 'mix': 'Soundboard + audience'}.get(s.get('type'), 'Soundboard'); part = s.get('partial')
     title = show_title(k, w, sets)
     desc = (f'Stream the Grateful Dead concert from {ld_date}' + (f' at {w}' if w else '')
             + f'. {rec} recording, free from Archive.org' + (f' — {len(songs)} songs incl. '
@@ -302,7 +303,7 @@ def show_page(k, s, prev, nxt, songs, room='', extra='', sets=(), known=()):
     body = [f'<div class="crumbs"><a href="/">Home</a> › <a href="/shows">Shows</a> › <a href="/year/{y}">{y}</a> › {esc(ld_date)}</div>',
             show_h1(k)]
     if w: body.append(f'<div class="where">{f'<a href="{room}">{esc(w)}</a>' if room else esc(w)}</div>')
-    body.append(f'<div class="meta">{"" if concert(k, s) else "Not a concert: studio, rehearsal or odds and ends · "}{rec} recording · Archive.org</div>')
+    body.append(f'<div class="meta">{"" if concert(k, s) else "Not a concert: studio, rehearsal or odds and ends · "}{rec} recording{"" if not part else f" · Set {part[3:]} only" if part[:3] == "set" else " · Part of the night is missing from the tape"} · Archive.org</div>')
     body.append(f'<a class="play" href="/?date={k}">▶ PLAY THIS SHOW</a>')
     import build_orbs; body.append(build_orbs.html(k, num_date(k)))
     if sets: body.append(SL.section(sets, known, songs))

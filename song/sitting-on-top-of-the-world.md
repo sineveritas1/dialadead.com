@@ -33,7 +33,7 @@ Story from [“Sitting on Top of the World” on Wikipedia](https://en.wikipedia
 - 4:51[April 26, 1969](https://dialadead.com/show/1969-04-26) — Electric Theater, Chicago, IL
 - 4:46[December 11, 1969](https://dialadead.com/show/1969-12-11) — Thelma Theater, Los Angeles, CA
 - 4:38[June 28, 1969](https://dialadead.com/show/1969-06-28) — Veterans Auditorium, Santa Rosa, CA
-- 4:36[November 5, 1970](https://dialadead.com/show/1970-11-05) — Capitol Theater, Port Chester, NY
+- 4:36[November 5, 1970](https://dialadead.com/show/1970-11-05) — Capitol Theatre, Port Chester, NY
 - 4:32[August 23, 1969](https://dialadead.com/show/1969-08-23) — Pelletier Farm, St. Helens, OR
 
 ## WHAT CAME NEXT
@@ -81,7 +81,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 28, 1969](https://dialadead.com/show/1969-06-28) — Veterans Auditorium, Santa Rosa, CA
 - [July 3, 1969](https://dialadead.com/show/1969-07-03) — Reed's Ranch, Colorado Springs, CO
 - [July 4, 1969](https://dialadead.com/show/1969-07-04) — Electric Theater, Chicago, IL
-- [July 11, 1969](https://dialadead.com/show/1969-07-11) — NY State Pavilion, Flushing Meadow Park, Queens, NY
+- [July 11, 1969](https://dialadead.com/show/1969-07-11) — NY State Pavilion, Flushing Meadows Park, Queens, NY
 - [August 21, 1969](https://dialadead.com/show/1969-08-21) — Green Lake Aqua Theater, Seattle, WA
 - [August 23, 1969](https://dialadead.com/show/1969-08-23) — Pelletier Farm, St. Helens, OR
 - [October 31, 1969](https://dialadead.com/show/1969-10-31) — San Jose State University, San Jose, CA
@@ -94,13 +94,13 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 11, 1970](https://dialadead.com/show/1970-07-11) — Fillmore East, New York, NY
 - [September 20, 1970](https://dialadead.com/show/1970-09-20) — Fillmore East, New York, NY
 - [October 11, 1970](https://dialadead.com/show/1970-10-11) — Marion Shea Auditorium, Paterson State College, Wayne, NJ
-- [November 5, 1970](https://dialadead.com/show/1970-11-05) — Capitol Theater, Port Chester, NY
+- [November 5, 1970](https://dialadead.com/show/1970-11-05) — Capitol Theatre, Port Chester, NY
 
 ### 1971 · 3 nights
 
 - [October 21, 1971](https://dialadead.com/show/1971-10-21) — Auditorium Theatre, Chicago, IL
 - [December 5, 1971](https://dialadead.com/show/1971-12-05) — Felt Forum, Madison Square Garden, New York, NY
-- [December 10, 1971](https://dialadead.com/show/1971-12-10) — Fox Theatre, St. Louis, MO
+- [December 10, 1971](https://dialadead.com/show/1971-12-10) — The Fabulous Fox Theatre, St. Louis, MO
 
 ### 1972 · 3 nights
 

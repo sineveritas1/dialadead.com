@@ -2,9 +2,9 @@
 
 # Weather Report Suite Prelude
 
-The Grateful Dead played Weather Report Suite Prelude on 31 nights that survive on tape, from July 21, 1972 to October 18, 1974. The most on tape from one year is 18, in 1973.
+The Grateful Dead played Weather Report Suite Prelude on 32 nights that survive on tape, from July 21, 1972 to October 18, 1974. The most on tape from one year is 18, in 1973.
 
-**31** nights on tape
+**32** nights on tape
 
 **[Jul 21, 1972](https://dialadead.com/show/1972-07-21)** first on tape
 
@@ -14,15 +14,17 @@ The Grateful Dead played Weather Report Suite Prelude on 31 nights that survive 
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1972: 2, 1973: 18, 1974: 11
+1972: 2, 1973: 18, 1974: 12
 
 ## LONGEST VERSIONS ON TAPE
 
-- 8:10[March 26, 1973](https://dialadead.com/show/1973-03-26) — Baltimore Civic Center, Baltimore, MD
+- 8:10*[March 26, 1973](https://dialadead.com/show/1973-03-26) — Baltimore Civic Center, Baltimore, MD
 - 6:42[December 1, 1973](https://dialadead.com/show/1973-12-01) — Boston Music Hall, Boston, MA
-- 6:27[July 25, 1974](https://dialadead.com/show/1974-07-25) — International Amphitheater, Chicago, IL
+- 6:27[July 25, 1974](https://dialadead.com/show/1974-07-25) — International Amphitheatre, Chicago, IL
 - 6:00[November 19, 1972](https://dialadead.com/show/1972-11-19) — Hofheinz Pavilion, Houston, TX
 - 5:05[February 24, 1974](https://dialadead.com/show/1974-02-24) — Winterland Arena, San Francisco, CA
+
+* Probably includes the jam that followed: the tape keeps both on one track.
 
 ## WHAT CAME NEXT
 
@@ -32,7 +34,7 @@ The songs that most often followed Weather Report Suite Prelude in the same set,
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (31)
+## EVERY NIGHT (32)
 
 ### 1972 · 2 nights
 
@@ -60,15 +62,16 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [December 1, 1973](https://dialadead.com/show/1973-12-01) — Boston Music Hall, Boston, MA
 - [December 12, 1973](https://dialadead.com/show/1973-12-12) — The Omni, Atlanta, GA
 
-### 1974 · 11 nights
+### 1974 · 12 nights
 
 - [February 23, 1974](https://dialadead.com/show/1974-02-23) — Winterland Arena, San Francisco, CA
 - [February 24, 1974](https://dialadead.com/show/1974-02-24) — Winterland Arena, San Francisco, CA
 - [May 14, 1974](https://dialadead.com/show/1974-05-14) — Adams Field House, U of Montana, Missoula, MT
+- [May 19, 1974](https://dialadead.com/show/1974-05-19) — Portland Memorial Coliseum, Portland, OR
 - [May 21, 1974](https://dialadead.com/show/1974-05-21) — Edmundson Pavilion, U of Washington, Seattle, WA
 - [June 23, 1974](https://dialadead.com/show/1974-06-23) — Jai-Alai Fronton, Miami, FL
 - [July 19, 1974](https://dialadead.com/show/1974-07-19) — Selland Arena, Fresno, CA
-- [July 25, 1974](https://dialadead.com/show/1974-07-25) — International Amphitheater, Chicago, IL
+- [July 25, 1974](https://dialadead.com/show/1974-07-25) — International Amphitheatre, Chicago, IL
 - [August 4, 1974](https://dialadead.com/show/1974-08-04) — Philadelphia Civic Arena, Philadelphia, PA
 - [September 10, 1974](https://dialadead.com/show/1974-09-10) — Alexandra Palace, London, England
 - [October 17, 1974](https://dialadead.com/show/1974-10-17) — Winterland Arena, San Francisco, CA

@@ -84,7 +84,7 @@ This is the orb for the whole show that night. Its five colors are five numbers,
 
 30 songs, 3 hr 47 min  7.6 minutes a song on average, longest song Playing in the Band, 22:40  30% ran together  Black Peter, first time in 12 shows  14 Jerry, 12 Bobby
 
-[Most like it **11/21/78 · Community War Memorial Auditorium** Rochester, NY](https://dialadead.com/show/1978-11-21)
+[Most like it **3/29/95 · The Omni** Atlanta, GA](https://dialadead.com/show/1995-03-29)
 
 In text, the colors are `#ff4a49`, `#06c9b7`, `#d7c41b`, `#cfcf1c`, `#12d47a`, in the same order as the numbers. [The same thing as data](https://dialadead.com/api/feel?date=1974-08-06), for this night or any other.
 
@@ -94,7 +94,7 @@ Robert Hunter said it is a song about compassion: being able to see things from 
 
 ### Compare it
 
-369 nights of the same song, and no two alike. [See them all](https://dialadead.com/shape/eyes-of-the-world), or take [the whole set as one file](https://dialadead.com/shape/eyes-of-the-world.json).
+371 nights of the same song, and no two alike. [See them all](https://dialadead.com/shape/eyes-of-the-world), or take [the whole set as one file](https://dialadead.com/shape/eyes-of-the-world.json).
 
 ### Look further
 
@@ -102,7 +102,7 @@ Robert Hunter said it is a song about compassion: being able to see things from 
 
 ### Turn it around
 
-[The song remembers](https://dialadead.com/remembers): here the song is the listener, and it meets the band 369 times.
+[The song remembers](https://dialadead.com/remembers): here the song is the listener, and it meets the band 371 times.
 
 ### Pass it on
 

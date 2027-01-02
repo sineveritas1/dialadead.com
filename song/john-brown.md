@@ -19,7 +19,7 @@ The Grateful Dead played John Brown on 3 nights that survive on tape, from July 
 ## LONGEST VERSIONS ON TAPE
 
 - 6:42[July 4, 1987](https://dialadead.com/show/1987-07-04) — Sullivan Stadium, Foxboro, MA
-- 6:13[July 10, 1987](https://dialadead.com/show/1987-07-10) — John F Kennedy Stadium, Philadelphia, PA
+- 6:13[July 10, 1987](https://dialadead.com/show/1987-07-10) — John F. Kennedy Stadium, Philadelphia, PA
 - 6:12[July 12, 1987](https://dialadead.com/show/1987-07-12) — Giants Stadium, East Rutherford, NJ
 
 ## EVERY NIGHT (3)
@@ -27,7 +27,7 @@ The Grateful Dead played John Brown on 3 nights that survive on tape, from July 
 ### 1987 · 3 nights
 
 - [July 4, 1987](https://dialadead.com/show/1987-07-04) — Sullivan Stadium, Foxboro, MA
-- [July 10, 1987](https://dialadead.com/show/1987-07-10) — John F Kennedy Stadium, Philadelphia, PA
+- [July 10, 1987](https://dialadead.com/show/1987-07-10) — John F. Kennedy Stadium, Philadelphia, PA
 - [July 12, 1987](https://dialadead.com/show/1987-07-12) — Giants Stadium, East Rutherford, NJ
 
 ## ASK YOUR AI

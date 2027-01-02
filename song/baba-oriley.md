@@ -2,9 +2,9 @@
 
 # Baba O'Riley
 
-The Grateful Dead played Baba O'Riley on 11 nights that survive on tape, from May 19, 1992 to November 29, 1994. The most on tape from one year is 7, in 1992.
+The Grateful Dead played Baba O'Riley on 12 nights that survive on tape, from May 19, 1992 to November 29, 1994. The most on tape from one year is 8, in 1992.
 
-**11** nights on tape
+**12** nights on tape
 
 **[May 19, 1992](https://dialadead.com/show/1992-05-19)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Baba O'Riley on 11 nights that survive on tape, from Ma
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1992: 7, 1993: 3, 1994: 1
+1992: 8, 1993: 3, 1994: 1
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -22,7 +22,7 @@ The Grateful Dead played Baba O'Riley on 11 nights that survive on tape, from Ma
 - 3:53[July 1, 1992](https://dialadead.com/show/1992-07-01) — Buckeye Lake Music Center, Hebron, OH
 - 3:43[November 29, 1994](https://dialadead.com/show/1994-11-29) — McNichols Sports Arena, Denver, CO
 - 3:36[May 21, 1993](https://dialadead.com/show/1993-05-21) — Shoreline Amphitheatre, Mountain View, CA
-- 3:20[June 20, 1992](https://dialadead.com/show/1992-06-20) — Robert F. Kennedy Stadium, Washington, DC
+- 3:26[December 17, 1992](https://dialadead.com/show/1992-12-17) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ## WHAT CAME NEXT
 
@@ -32,9 +32,9 @@ The songs that most often followed Baba O'Riley in the same set, out of 12 times
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (11)
+## EVERY NIGHT (12)
 
-### 1992 · 7 nights
+### 1992 · 8 nights
 
 - [May 19, 1992](https://dialadead.com/show/1992-05-19) — Cal Expo Amphitheatre, Sacramento, CA
 - [May 25, 1992](https://dialadead.com/show/1992-05-25) — Shoreline Amphitheatre, Mountain View, CA
@@ -43,6 +43,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 14, 1992](https://dialadead.com/show/1992-06-14) — Giants Stadium, East Rutherford, NJ
 - [June 20, 1992](https://dialadead.com/show/1992-06-20) — Robert F. Kennedy Stadium, Washington, DC
 - [July 1, 1992](https://dialadead.com/show/1992-07-01) — Buckeye Lake Music Center, Hebron, OH
+- [December 17, 1992](https://dialadead.com/show/1992-12-17) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1993 · 3 nights
 

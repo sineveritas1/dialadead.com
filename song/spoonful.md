@@ -19,9 +19,9 @@ The Grateful Dead played Spoonful on 51 nights that survive on tape, from Octobe
 ## LONGEST VERSIONS ON TAPE
 
 - 7:47[April 3, 1985](https://dialadead.com/show/1985-04-03) — Providence Civic Center, Providence, RI
-- 7:38[March 13, 1985](https://dialadead.com/show/1985-03-13) — Berkeley Community Theater, Berkeley, CA
+- 7:38[March 13, 1985](https://dialadead.com/show/1985-03-13) — Berkeley Community Theatre, Berkeley, CA
 - 7:10[July 1, 1992](https://dialadead.com/show/1992-07-01) — Buckeye Lake Music Center, Hebron, OH
-- 6:55[October 31, 1991](https://dialadead.com/show/1991-10-31) — Oakland-Alameda County Coliseum, Oakland, CA
+- 6:55[October 31, 1991](https://dialadead.com/show/1991-10-31) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - 6:55[July 31, 1994](https://dialadead.com/show/1994-07-31) — The Palace, Auburn Hills, MI
 
 ## WHAT CAME NEXT
@@ -43,23 +43,23 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1983 · 3 nights
 
-- [April 22, 1983](https://dialadead.com/show/1983-04-22) — Veterans' Memorial Coliseum, New Haven, CT
+- [April 22, 1983](https://dialadead.com/show/1983-04-22) — Veterans Memorial Coliseum, New Haven, CT
 - [October 8, 1983](https://dialadead.com/show/1983-10-08) — Richmond Coliseum, Richmond, VA
-- [October 30, 1983](https://dialadead.com/show/1983-10-30) — Marin County Veterans Auditorium, San Rafael, CA
+- [October 30, 1983](https://dialadead.com/show/1983-10-30) — Marin Veterans Memorial Auditorium, San Rafael, CA
 
 ### 1984 · 5 nights
 
-- [March 28, 1984](https://dialadead.com/show/1984-03-28) — Marin County Veterans Auditorium, San Rafael, CA
+- [March 28, 1984](https://dialadead.com/show/1984-03-28) — Marin Veterans Memorial Auditorium, San Rafael, CA
 - [May 6, 1984](https://dialadead.com/show/1984-05-06) — Silva Hall, Hult Center, Eugene, OR
 - [June 30, 1984](https://dialadead.com/show/1984-06-30) — Indianapolis Sports and Music Center, Indianapolis, IN
-- [November 2, 1984](https://dialadead.com/show/1984-11-02) — Berkeley Community Theater, Berkeley, CA
+- [November 2, 1984](https://dialadead.com/show/1984-11-02) — Berkeley Community Theatre, Berkeley, CA
 - [December 28, 1984](https://dialadead.com/show/1984-12-28) — San Francisco Civic Auditorium, San Francisco, CA
 
 ### 1985 · 8 nights
 
 - [February 18, 1985](https://dialadead.com/show/1985-02-18) — Henry J. Kaiser Convention Center, Oakland, CA
-- [March 13, 1985](https://dialadead.com/show/1985-03-13) — Berkeley Community Theater, Berkeley, CA
-- [March 24, 1985](https://dialadead.com/show/1985-03-24) — Springfield Civiv Center, Springfield, MA
+- [March 13, 1985](https://dialadead.com/show/1985-03-13) — Berkeley Community Theatre, Berkeley, CA
+- [March 24, 1985](https://dialadead.com/show/1985-03-24) — Springfield Civic Center Arena, Springfield, MA
 - [April 3, 1985](https://dialadead.com/show/1985-04-03) — Providence Civic Center, Providence, RI
 - [June 27, 1985](https://dialadead.com/show/1985-06-27) — Saratoga Performing Arts Center, Saratoga Springs, NY
 - [September 6, 1985](https://dialadead.com/show/1985-09-06) — Red Rocks Amphitheatre, Morrison, CO
@@ -73,18 +73,18 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1987 · 3 nights
 
-- [January 28, 1987](https://dialadead.com/show/1987-01-28) — San Francisco Civic Center, San Francisco, CA
+- [January 28, 1987](https://dialadead.com/show/1987-01-28) — San Francisco Civic Auditorium, San Francisco, CA
 - [July 19, 1987](https://dialadead.com/show/1987-07-19) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [September 7, 1987](https://dialadead.com/show/1987-09-07) — Providence Civic Center, Providence, RI
 
 ### 1989 · 2 nights
 
 - [April 12, 1989](https://dialadead.com/show/1989-04-12) — Rosemont Horizon, Rosemont, IL
-- [April 29, 1989](https://dialadead.com/show/1989-04-29) — Irvine Meadows, Laguna Hills, CA
+- [April 29, 1989](https://dialadead.com/show/1989-04-29) — Irvine Meadows Amphitheatre, Irvine, CA
 
 ### 1990 · 5 nights
 
-- [February 27, 1990](https://dialadead.com/show/1990-02-27) — Oakland-Alameda County Coliseum, Oakland, CA
+- [February 27, 1990](https://dialadead.com/show/1990-02-27) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [March 18, 1990](https://dialadead.com/show/1990-03-18) — Hartford Civic Center, Hartford, CT
 - [March 25, 1990](https://dialadead.com/show/1990-03-25) — Knickerbocker Arena, Albany, NY
 - [September 11, 1990](https://dialadead.com/show/1990-09-11) — The Spectrum, Philadelphia, PA
@@ -95,7 +95,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 25, 1991](https://dialadead.com/show/1991-03-25) — Knickerbocker Arena, Albany, NY
 - [September 14, 1991](https://dialadead.com/show/1991-09-14) — Madison Square Garden, New York, NY
 - [September 22, 1991](https://dialadead.com/show/1991-09-22) — Boston Garden, Boston, MA
-- [October 31, 1991](https://dialadead.com/show/1991-10-31) — Oakland-Alameda County Coliseum, Oakland, CA
+- [October 31, 1991](https://dialadead.com/show/1991-10-31) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1992 · 6 nights
 
@@ -103,7 +103,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 25, 1992](https://dialadead.com/show/1992-05-25) — Shoreline Amphitheatre, Mountain View, CA
 - [May 31, 1992](https://dialadead.com/show/1992-05-31) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - [June 14, 1992](https://dialadead.com/show/1992-06-14) — Giants Stadium, East Rutherford, NJ
-- [June 23, 1992](https://dialadead.com/show/1992-06-23) — Star Lake Ampitheater, Burgettstown, PA
+- [June 23, 1992](https://dialadead.com/show/1992-06-23) — Star Lake Amphitheater, Burgettstown, PA
 - [July 1, 1992](https://dialadead.com/show/1992-07-01) — Buckeye Lake Music Center, Hebron, OH
 
 ### 1993 · 7 nights
@@ -114,15 +114,15 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 26, 1993](https://dialadead.com/show/1993-06-26) — Robert F. Kennedy Stadium, Washington, DC
 - [September 9, 1993](https://dialadead.com/show/1993-09-09) — Richfield Coliseum, Richfield, OH
 - [September 30, 1993](https://dialadead.com/show/1993-09-30) — Boston Garden, Boston, MA
-- [December 18, 1993](https://dialadead.com/show/1993-12-18) — Oakland-Alameda County Coliseum, Oakland, CA
+- [December 18, 1993](https://dialadead.com/show/1993-12-18) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1994 · 5 nights
 
-- [February 25, 1994](https://dialadead.com/show/1994-02-25) — Oakland-Alameda County Coliseum, Oakland, CA
-- [March 6, 1994](https://dialadead.com/show/1994-03-06) — Desert Sky Pavilion, Phoenix, AZ
+- [February 25, 1994](https://dialadead.com/show/1994-02-25) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- [March 6, 1994](https://dialadead.com/show/1994-03-06) — Blockbuster Desert Sky Pavilion, Phoenix, AZ
 - [July 31, 1994](https://dialadead.com/show/1994-07-31) — The Palace, Auburn Hills, MI
 - [October 9, 1994](https://dialadead.com/show/1994-10-09) — USAir Arena, Landover, MD
-- [December 8, 1994](https://dialadead.com/show/1994-12-08) — Oakland-Alameda County Coliseum, Oakland, CA
+- [December 8, 1994](https://dialadead.com/show/1994-12-08) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ## ASK YOUR AI
 

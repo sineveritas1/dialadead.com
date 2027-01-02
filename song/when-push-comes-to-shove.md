@@ -2,9 +2,9 @@
 
 # When Push Comes to Shove
 
-The Grateful Dead played When Push Comes to Shove on 57 nights that survive on tape, from December 1, 1986 to July 17, 1989. The most on tape from one year is 30, in 1987.
+The Grateful Dead played When Push Comes to Shove on 58 nights that survive on tape, from December 1, 1986 to July 17, 1989. The most on tape from one year is 31, in 1987.
 
-**57** nights on tape
+**58** nights on tape
 
 **[Dec 1, 1986](https://dialadead.com/show/1986-12-01)** first on tape
 
@@ -14,11 +14,11 @@ The Grateful Dead played When Push Comes to Shove on 57 nights that survive on t
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1986: 7, 1987: 30, 1988: 17, 1989: 3
+1986: 7, 1987: 31, 1988: 17, 1989: 3
 
 ## LONGEST VERSIONS ON TAPE
 
-- 7:10[February 14, 1988](https://dialadead.com/show/1988-02-14) — Henry J Kaiser Convention Center, Oakland, CA
+- 7:10[February 14, 1988](https://dialadead.com/show/1988-02-14) — Henry J. Kaiser Convention Center, Oakland, CA
 - 7:01[January 30, 1987](https://dialadead.com/show/1987-01-30) — San Francisco Civic Auditorium, San Francisco, CA
 - 7:01[July 7, 1987](https://dialadead.com/show/1987-07-07) — Roanoke Civic Center, Roanoke, VA
 - 6:55[March 22, 1987](https://dialadead.com/show/1987-03-22) — Hampton Coliseum, Hampton, VA
@@ -36,21 +36,21 @@ The songs that most often followed When Push Comes to Shove in the same set, out
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (57)
+## EVERY NIGHT (58)
 
 ### 1986 · 7 nights
 
-- [December 1, 1986](https://dialadead.com/show/1986-12-01) — Club Front, San Rafael, CA
-- [December 15, 1986](https://dialadead.com/show/1986-12-15) — Oakland-Alameda County Coliseum, Oakland, CA
-- [December 16, 1986](https://dialadead.com/show/1986-12-16) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
-- [December 17, 1986](https://dialadead.com/show/1986-12-17) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
+- [December 1, 1986](https://dialadead.com/show/1986-12-01) — Club Front Studio, San Rafael, CA
+- [December 15, 1986](https://dialadead.com/show/1986-12-15) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- [December 16, 1986](https://dialadead.com/show/1986-12-16) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- [December 17, 1986](https://dialadead.com/show/1986-12-17) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [December 27, 1986](https://dialadead.com/show/1986-12-27) — Henry J. Kaiser Convention Center, Oakland, CA
 - [December 30, 1986](https://dialadead.com/show/1986-12-30) — Henry J. Kaiser Convention Center, Oakland, CA
 - [December 31, 1986](https://dialadead.com/show/1986-12-31) — Henry J. Kaiser Convention Center, Oakland, CA
 
-### 1987 · 30 nights
+### 1987 · 31 nights
 
-- [January 28, 1987](https://dialadead.com/show/1987-01-28) — San Francisco Civic Center, San Francisco, CA
+- [January 28, 1987](https://dialadead.com/show/1987-01-28) — San Francisco Civic Auditorium, San Francisco, CA
 - [January 30, 1987](https://dialadead.com/show/1987-01-30) — San Francisco Civic Auditorium, San Francisco, CA
 - [March 1, 1987](https://dialadead.com/show/1987-03-01) — Henry J. Kaiser Convention Center, Oakland, CA
 - [March 22, 1987](https://dialadead.com/show/1987-03-22) — Hampton Coliseum, Hampton, VA
@@ -58,15 +58,16 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 29, 1987](https://dialadead.com/show/1987-03-29) — The Spectrum, Philadelphia, PA
 - [April 2, 1987](https://dialadead.com/show/1987-04-02) — The Centrum, Worcester, MA
 - [April 6, 1987](https://dialadead.com/show/1987-04-06) — Meadowlands Arena, East Rutherford, NJ
-- [April 9, 1987](https://dialadead.com/show/1987-04-09) — UIC Pavilion, Chicago, IL
-- [April 17, 1987](https://dialadead.com/show/1987-04-17) — Irvine Meadows Amphitheatre, Laguna Hills, CA
-- [May 2, 1987](https://dialadead.com/show/1987-05-02) — Frost Amphitheatre - Stanford University, Palo Alto, CA
+- [April 9, 1987](https://dialadead.com/show/1987-04-09) — UIC Pavilion, University of Illinois, Chicago, IL
+- [April 17, 1987](https://dialadead.com/show/1987-04-17) — Irvine Meadows Amphitheatre, Irvine, CA
+- [May 2, 1987](https://dialadead.com/show/1987-05-02) — Frost Amphitheatre, Stanford University, Palo Alto, CA
 - [May 9, 1987](https://dialadead.com/show/1987-05-09) — Laguna Seca Raceway, Monterey, CA
 - [June 13, 1987](https://dialadead.com/show/1987-06-13) — Ventura County Fairgrounds, Ventura, CA
-- [June 19, 1987](https://dialadead.com/show/1987-06-19) — Greek Theatre - University of California, Berkeley, CA
+- [June 19, 1987](https://dialadead.com/show/1987-06-19) — Greek Theatre, University of California, Berkeley, CA
 - [June 26, 1987](https://dialadead.com/show/1987-06-26) — Alpine Valley Music Theatre, East Troy, WI
+- [July 2, 1987](https://dialadead.com/show/1987-07-02) — Silver Stadium, Rochester, NY
 - [July 7, 1987](https://dialadead.com/show/1987-07-07) — Roanoke Civic Center, Roanoke, VA
-- [July 10, 1987](https://dialadead.com/show/1987-07-10) — John F Kennedy Stadium, Philadelphia, PA
+- [July 10, 1987](https://dialadead.com/show/1987-07-10) — John F. Kennedy Stadium, Philadelphia, PA
 - [July 12, 1987](https://dialadead.com/show/1987-07-12) — Giants Stadium, East Rutherford, NJ
 - [August 11, 1987](https://dialadead.com/show/1987-08-11) — Red Rocks Amphitheatre, Morrison, CO
 - [August 16, 1987](https://dialadead.com/show/1987-08-16) — Town Park, Telluride, CO
@@ -78,32 +79,32 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 19, 1987](https://dialadead.com/show/1987-09-19) — Madison Square Garden, New York, NY
 - [September 22, 1987](https://dialadead.com/show/1987-09-22) — The Spectrum, Philadelphia, PA
 - [October 4, 1987](https://dialadead.com/show/1987-10-04) — Shoreline Amphitheatre, Mountain View, CA
-- [November 6, 1987](https://dialadead.com/show/1987-11-06) — Henry J Kaiser Convention Center, Oakland, CA
-- [December 31, 1987](https://dialadead.com/show/1987-12-31) — Oakland Coliseum Arena, Oakland, CA
+- [November 6, 1987](https://dialadead.com/show/1987-11-06) — Henry J. Kaiser Convention Center, Oakland, CA
+- [December 31, 1987](https://dialadead.com/show/1987-12-31) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1988 · 17 nights
 
-- [February 14, 1988](https://dialadead.com/show/1988-02-14) — Henry J Kaiser Convention Center, Oakland, CA
-- [March 18, 1988](https://dialadead.com/show/1988-03-18) — Henry J Kaiser Convention Center, Oakland, CA
-- [March 28, 1988](https://dialadead.com/show/1988-03-28) — Coliseum, Hampton, VA
+- [February 14, 1988](https://dialadead.com/show/1988-02-14) — Henry J. Kaiser Convention Center, Oakland, CA
+- [March 18, 1988](https://dialadead.com/show/1988-03-18) — Henry J. Kaiser Convention Center, Oakland, CA
+- [March 28, 1988](https://dialadead.com/show/1988-03-28) — Hampton Coliseum, Hampton, VA
 - [April 1, 1988](https://dialadead.com/show/1988-04-01) — Meadowlands Arena, East Rutherford, NJ
-- [April 4, 1988](https://dialadead.com/show/1988-04-04) — Civic Center, Hartford, CT
-- [April 13, 1988](https://dialadead.com/show/1988-04-13) — Rosemont Horizon, Chicago, IL
-- [April 22, 1988](https://dialadead.com/show/1988-04-22) — Irvine Meadows, Irvine, CA
-- [May 1, 1988](https://dialadead.com/show/1988-05-01) — Frost Amphitheatre, Palo Alto, CA
+- [April 4, 1988](https://dialadead.com/show/1988-04-04) — Hartford Civic Center, Hartford, CT
+- [April 13, 1988](https://dialadead.com/show/1988-04-13) — Rosemont Horizon, Rosemont, IL
+- [April 22, 1988](https://dialadead.com/show/1988-04-22) — Irvine Meadows Amphitheatre, Irvine, CA
+- [May 1, 1988](https://dialadead.com/show/1988-05-01) — Frost Amphitheatre, Stanford University, Palo Alto, CA
 - [June 22, 1988](https://dialadead.com/show/1988-06-22) — Alpine Valley Music Theatre, East Troy, WI
-- [June 26, 1988](https://dialadead.com/show/1988-06-26) — Civic Arena, Pittsburgh, PA
+- [June 26, 1988](https://dialadead.com/show/1988-06-26) — Pittsburgh Civic Arena, Pittsburgh, PA
 - [July 30, 1988](https://dialadead.com/show/1988-07-30) — Laguna Seca Recreation Area, Monterey, CA
 - [August 26, 1988](https://dialadead.com/show/1988-08-26) — Tacoma Dome, Tacoma, WA
 - [September 5, 1988](https://dialadead.com/show/1988-09-05) — Capital Centre, Landover, MD
 - [September 12, 1988](https://dialadead.com/show/1988-09-12) — The Spectrum, Philadelphia, PA
 - [September 30, 1988](https://dialadead.com/show/1988-09-30) — Shoreline Amphitheatre, Mountain View, CA
 - [October 15, 1988](https://dialadead.com/show/1988-10-15) — Bayfront Center Arena, St. Petersburg, FL
-- [December 28, 1988](https://dialadead.com/show/1988-12-28) — Oakland-Alameda County Coliseum, Oakland, CA
+- [December 28, 1988](https://dialadead.com/show/1988-12-28) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1989 · 3 nights
 
-- [April 15, 1989](https://dialadead.com/show/1989-04-15) — Mecca, Milwaukee, WI
+- [April 15, 1989](https://dialadead.com/show/1989-04-15) — The Mecca, Milwaukee, WI
 - [June 19, 1989](https://dialadead.com/show/1989-06-19) — Shoreline Amphitheatre, Mountain View, CA
 - [July 17, 1989](https://dialadead.com/show/1989-07-17) — Alpine Valley Music Theatre, East Troy, WI
 

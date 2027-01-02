@@ -49,7 +49,9 @@ def canon_table():
 CANON = canon_table()
 def canon(s):
     s = re.sub(r'^(e\d?|encore)\s*:\s*', '', s, flags=re.I)
-    return s if '>' in s else CANON.get(_norm(s), s)   # "X > Jam" is two things
+    if '>' in s: return s   # "X > Jam" is two things
+    return CANON.get(_norm(s)) or CANON.get(_norm(NOTE.sub(lambda m: m[0][0] if m[0][0].isalpha() else '', s))) or s
+NOTE = re.compile(r'(?:\s*(?:\((?:\d+|cut|fades?(?: out)?|static|e|encore|tape|declicked|bad mix|\s?badly cut|cont|with janis joplin|\d+:\d+|\d+ beats)\)|/\d?)|[a-z]\d\d)$', re.I)   # "Casey Jones (cut)", "Viola Lee Blues01"
 
 I = re.I
 def clean_name(raw):
@@ -65,8 +67,10 @@ def clean_name(raw):
     s = re.sub(r'^grateful[\s._-]*dead[\s\d._-]+', '', s, flags=I)
     s = re.sub(r'^\.?(d\d+)?(s\d+)?t\d+[._\-\s]*', '', s, flags=I)
     s = re.sub(r'^\d{1,3}[._\-\s]+', '', s)
+    s = re.sub(r'(\S)\s*(?:[\[{][^\]}]*[\]}]|\*+\s*\([^)]*\))(?=\s*(?:-?>\s*)?$)', r'\1', s, count=1)
     s = re.sub(r'\b(sbeok|shnf|shntool|shn|flac\d*|sbd|aud|matrix|remaster(ed)?|stereo|mono|set\d+|disc\d+|d\d+)\b', '', s, flags=I)
-    s = re.sub(r'\b\d{4,}\b', ' ', s)
+    s = re.sub(r'(/)?\b\d{4,}\b', lambda m: m[0] if m[1] else ' ', s)
+    s = re.sub(r'\(\s*\)', '', s)
     s = re.sub(r'\s*->\s*', ' > ', s)
     s = re.sub(r'[._\-]+', ' ', s)
     s = re.sub(r'\s+', ' ', s).strip()
@@ -81,7 +85,7 @@ def clean_name(raw):
 # Not songs: tuning, crowd noise, stage talk, encore markers.
 SKIP = re.compile(r'^(\(?(fade|cut)s?\b.*|.*\b(tuning|tunning|tune up|banter|crowd|announcements?|applause|countdown|noodling|soundcheck|sound check|rap)\b.*|'
                   r'(set \d |band |bill graham )?intro(duction)?s?( .*)?|outro|encore( break| call)?|[^a-z]+|rainbow|cecilia|silence|dead air|untitled|unknown|'
-                  r'track ?\d*|part \d|jam|instrumental|(stage )?talk(ing)?|.*\btease|.*\bchant|take a step back|yellow dog story|happy birthday.*|bobs joke|bob.s joke|'
+                  r'track ?\d*|part \d|jam|instrumental|(stage )?talk(ing)?|bass (&|and) drums? solo|.*\btease|.*\bchant|take a step back|yellow dog story|happy birthday.*|bobs joke|bob.s joke|'
                   r'a mexican story.*|phil . billy|gentlemen, start your engines|jam without jerry|set ?\d*|disc ?\d*|reprise|.*\bsplice\b.*|—|-)$', I)
 
 # On some 1970-71 tapes the opening band, New Riders of the Purple Sage, is on the same recording.

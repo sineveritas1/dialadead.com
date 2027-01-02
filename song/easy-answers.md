@@ -18,7 +18,7 @@ The Grateful Dead played Easy Answers on 44 nights that survive on tape, from Ju
 
 ## LONGEST VERSIONS ON TAPE
 
-- 9:23[March 6, 1994](https://dialadead.com/show/1994-03-06) — Desert Sky Pavilion, Phoenix, AZ
+- 9:23[March 6, 1994](https://dialadead.com/show/1994-03-06) — Blockbuster Desert Sky Pavilion, Phoenix, AZ
 - 8:24[September 22, 1993](https://dialadead.com/show/1993-09-22) — Madison Square Garden, New York, NY
 - 8:14[May 19, 1995](https://dialadead.com/show/1995-05-19) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - 8:05[March 30, 1995](https://dialadead.com/show/1995-03-30) — The Omni, Atlanta, GA
@@ -50,34 +50,34 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 26, 1993](https://dialadead.com/show/1993-09-26) — Boston Garden, Boston, MA
 - [September 30, 1993](https://dialadead.com/show/1993-09-30) — Boston Garden, Boston, MA
 - [December 9, 1993](https://dialadead.com/show/1993-12-09) — Los Angeles Sports Arena, Los Angeles, CA
-- [December 13, 1993](https://dialadead.com/show/1993-12-13) — San Diego International Sports Arena, San Diego, CA
-- [December 18, 1993](https://dialadead.com/show/1993-12-18) — Oakland-Alameda County Coliseum, Oakland, CA
+- [December 13, 1993](https://dialadead.com/show/1993-12-13) — San Diego Sports Arena, San Diego, CA
+- [December 18, 1993](https://dialadead.com/show/1993-12-18) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1994 · 19 nights
 
-- [February 27, 1994](https://dialadead.com/show/1994-02-27) — Oakland-Alameda County Coliseum, Oakland, CA
-- [March 6, 1994](https://dialadead.com/show/1994-03-06) — Desert Sky Pavilion, Phoenix, AZ
+- [February 27, 1994](https://dialadead.com/show/1994-02-27) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- [March 6, 1994](https://dialadead.com/show/1994-03-06) — Blockbuster Desert Sky Pavilion, Phoenix, AZ
 - [March 16, 1994](https://dialadead.com/show/1994-03-16) — Rosemont Horizon, Rosemont, IL
-- [March 27, 1994](https://dialadead.com/show/1994-03-27) — Nassau Coliseum, Uniondale, NY
+- [March 27, 1994](https://dialadead.com/show/1994-03-27) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [March 31, 1994](https://dialadead.com/show/1994-03-31) — The Omni, Atlanta, GA
-- [June 10, 1994](https://dialadead.com/show/1994-06-10) — Cal Expo, Sacramento, CA
+- [June 10, 1994](https://dialadead.com/show/1994-06-10) — Cal Expo Amphitheatre, Sacramento, CA
 - [June 18, 1994](https://dialadead.com/show/1994-06-18) — Autzen Stadium, U. of Oregon, Eugene, OR
 - [June 25, 1994](https://dialadead.com/show/1994-06-25) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - [July 19, 1994](https://dialadead.com/show/1994-07-19) — Deer Creek Music Center, Noblesville, IN
 - [July 24, 1994](https://dialadead.com/show/1994-07-24) — Soldier Field, Chicago, IL
-- [July 26, 1994](https://dialadead.com/show/1994-07-26) — Riverport Amphitheater, Maryland Heights, MO
+- [July 26, 1994](https://dialadead.com/show/1994-07-26) — Riverport Amphitheatre, Maryland Heights, MO
 - [August 3, 1994](https://dialadead.com/show/1994-08-03) — Giants Stadium, East Rutherford, NJ
 - [September 27, 1994](https://dialadead.com/show/1994-09-27) — Boston Garden, Boston, MA
 - [October 6, 1994](https://dialadead.com/show/1994-10-06) — The Spectrum, Philadelphia, PA
 - [October 11, 1994](https://dialadead.com/show/1994-10-11) — USAir Arena, Landover, MD
 - [October 15, 1994](https://dialadead.com/show/1994-10-15) — Madison Square Garden, New York, NY
 - [November 29, 1994](https://dialadead.com/show/1994-11-29) — McNichols Sports Arena, Denver, CO
-- [December 12, 1994](https://dialadead.com/show/1994-12-12) — Oakland-Alameda County Coliseum, Oakland, CA
-- [December 19, 1994](https://dialadead.com/show/1994-12-19) — Sports Arena, Los Angeles, CA
+- [December 12, 1994](https://dialadead.com/show/1994-12-12) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- [December 19, 1994](https://dialadead.com/show/1994-12-19) — Los Angeles Sports Arena, Los Angeles, CA
 
 ### 1995 · 11 nights
 
-- [February 25, 1995](https://dialadead.com/show/1995-02-25) — Oakland-Alameda County Coliseum, Oakland, CA
+- [February 25, 1995](https://dialadead.com/show/1995-02-25) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [March 19, 1995](https://dialadead.com/show/1995-03-19) — The Spectrum, Philadelphia, PA
 - [March 23, 1995](https://dialadead.com/show/1995-03-23) — Charlotte Coliseum, Charlotte, NC
 - [March 30, 1995](https://dialadead.com/show/1995-03-30) — The Omni, Atlanta, GA

@@ -19,7 +19,7 @@ The Grateful Dead played Oh Boy on 6 nights that survive on tape, from April 6, 
 ## LONGEST VERSIONS ON TAPE
 
 - 4:25[December 12, 1981](https://dialadead.com/show/1981-12-12) — Fiesta Hall - San Mateo County Fairgrounds, San Mateo, CA
-- 3:44[May 22, 1981](https://dialadead.com/show/1981-05-22) — Warfield Theater, San Francisco, CA
+- 3:44[May 22, 1981](https://dialadead.com/show/1981-05-22) — Warfield Theatre, San Francisco, CA
 - 2:32[November 17, 1978](https://dialadead.com/show/1978-11-17) — Rambler Room, Loyola College, Chicago, IL
 - 1:50[April 25, 1981](https://dialadead.com/show/1981-04-25) — The Stone, San Francisco, CA
 
@@ -36,12 +36,12 @@ The Grateful Dead played Oh Boy on 6 nights that survive on tape, from April 6, 
 ### 1981 · 3 nights
 
 - [April 25, 1981](https://dialadead.com/show/1981-04-25) — The Stone, San Francisco, CA
-- [May 22, 1981](https://dialadead.com/show/1981-05-22) — Warfield Theater, San Francisco, CA
+- [May 22, 1981](https://dialadead.com/show/1981-05-22) — Warfield Theatre, San Francisco, CA
 - [December 12, 1981](https://dialadead.com/show/1981-12-12) — Fiesta Hall - San Mateo County Fairgrounds, San Mateo, CA
 
 ### 1987 · 1 night
 
-- [June 1, 1987](https://dialadead.com/show/1987-06-01) — Club Front, San Rafael, CA
+- [June 1, 1987](https://dialadead.com/show/1987-06-01) — Club Front Studio, San Rafael, CA
 
 ## ASK YOUR AI
 

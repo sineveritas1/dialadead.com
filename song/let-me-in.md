@@ -18,7 +18,7 @@ The Grateful Dead played Let Me In on 3 nights that survive on tape, from July 4
 
 ## LONGEST VERSIONS ON TAPE
 
-- 4:44[June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theater, Port Chester, NY
+- 4:44[June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theatre, Port Chester, NY
 - 4:17[August 17, 1970](https://dialadead.com/show/1970-08-17) — Fillmore West, San Francisco, CA
 - 3:50[July 4, 1969](https://dialadead.com/show/1969-07-04) — Electric Theater, Chicago, IL
 
@@ -30,7 +30,7 @@ The Grateful Dead played Let Me In on 3 nights that survive on tape, from July 4
 
 ### 1970 · 2 nights
 
-- [June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theater, Port Chester, NY
+- [June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theatre, Port Chester, NY
 - [August 17, 1970](https://dialadead.com/show/1970-08-17) — Fillmore West, San Francisco, CA
 
 ## ASK YOUR AI

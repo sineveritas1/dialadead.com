@@ -2,11 +2,11 @@
 
 # Let Me Sing Your Blues Away
 
-The Grateful Dead played Let Me Sing Your Blues Away on 5 nights that survive on tape, from September 11, 1973 to September 21, 1973.
+The Grateful Dead played Let Me Sing Your Blues Away on 6 nights that survive on tape, from September 8, 1973 to September 21, 1973.
 
-**5** nights on tape
+**6** nights on tape
 
-**[Sep 11, 1973](https://dialadead.com/show/1973-09-11)** first on tape
+**[Sep 8, 1973](https://dialadead.com/show/1973-09-08)** first on tape
 
 **[Sep 21, 1973](https://dialadead.com/show/1973-09-21)** last on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Let Me Sing Your Blues Away on 5 nights that survive on
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1973: 5
+1973: 6
 
 ## THE STORY
 
@@ -61,10 +61,11 @@ Story from [“Let Me Sing Your Blues Away” on Wikipedia](https://en.wikipedia
 - 5:26[September 21, 1973](https://dialadead.com/show/1973-09-21) — The Spectrum, Philadelphia, PA
 - 5:18[September 15, 1973](https://dialadead.com/show/1973-09-15) — Providence Civic Center, Providence, RI
 
-## EVERY NIGHT (5)
+## EVERY NIGHT (6)
 
-### 1973 · 5 nights
+### 1973 · 6 nights
 
+- [September 8, 1973](https://dialadead.com/show/1973-09-08) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [September 11, 1973](https://dialadead.com/show/1973-09-11) — William and Mary College Hall, Williamsburg, VA
 - [September 12, 1973](https://dialadead.com/show/1973-09-12) — William and Mary College Hall, Williamsburg, VA
 - [September 15, 1973](https://dialadead.com/show/1973-09-15) — Providence Civic Center, Providence, RI

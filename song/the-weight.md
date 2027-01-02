@@ -40,7 +40,7 @@ Story from [“The Weight” on Wikipedia](https://en.wikipedia.org/wiki/The_Wei
 
 ### 1990 · 13 nights
 
-- [March 28, 1990](https://dialadead.com/show/1990-03-28) — Nassau Coliseum, Uniondale, NY
+- [March 28, 1990](https://dialadead.com/show/1990-03-28) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [April 2, 1990](https://dialadead.com/show/1990-04-02) — The Omni, Atlanta, GA
 - [May 6, 1990](https://dialadead.com/show/1990-05-06) — Cal State Dominguez Hills, Carson, CA
 - [June 17, 1990](https://dialadead.com/show/1990-06-17) — Shoreline Amphitheatre, Mountain View, CA
@@ -50,9 +50,9 @@ Story from [“The Weight” on Wikipedia](https://en.wikipedia.org/wiki/The_Wei
 - [September 15, 1990](https://dialadead.com/show/1990-09-15) — Madison Square Garden, New York, NY
 - [October 22, 1990](https://dialadead.com/show/1990-10-22) — Festhalle, Frankfurt, Germany
 - [October 30, 1990](https://dialadead.com/show/1990-10-30) — Wembley Arena, London, England
-- [December 3, 1990](https://dialadead.com/show/1990-12-03) — Oakland Coliseum, Oakland, CA
+- [December 3, 1990](https://dialadead.com/show/1990-12-03) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [December 12, 1990](https://dialadead.com/show/1990-12-12) — McNichols Sports Arena, Denver, CO
-- [December 31, 1990](https://dialadead.com/show/1990-12-31) — Oakland-Alameda County Coliseum, Oakland, CA
+- [December 31, 1990](https://dialadead.com/show/1990-12-31) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1991 · 12 nights
 
@@ -62,12 +62,12 @@ Story from [“The Weight” on Wikipedia](https://en.wikipedia.org/wiki/The_Wei
 - [June 7, 1991](https://dialadead.com/show/1991-06-07) — Deer Creek Music Center, Noblesville, IN
 - [June 17, 1991](https://dialadead.com/show/1991-06-17) — Giants Stadium, East Rutherford, NJ
 - [June 22, 1991](https://dialadead.com/show/1991-06-22) — Soldier Field, Chicago, IL
-- [August 12, 1991](https://dialadead.com/show/1991-08-12) — Cal Expo, Sacramento, CA
+- [August 12, 1991](https://dialadead.com/show/1991-08-12) — Cal Expo Amphitheatre, Sacramento, CA
 - [September 4, 1991](https://dialadead.com/show/1991-09-04) — Richfield Coliseum, Richfield, OH
 - [September 14, 1991](https://dialadead.com/show/1991-09-14) — Madison Square Garden, New York, NY
 - [September 24, 1991](https://dialadead.com/show/1991-09-24) — Boston Garden, Boston, MA
-- [October 28, 1991](https://dialadead.com/show/1991-10-28) — Oakland-Alameda County Coliseum, Oakland, CA
-- [December 30, 1991](https://dialadead.com/show/1991-12-30) — Oakland Coliseum Arena, Oakland, CA
+- [October 28, 1991](https://dialadead.com/show/1991-10-28) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- [December 30, 1991](https://dialadead.com/show/1991-12-30) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1992 · 7 nights
 
@@ -77,7 +77,7 @@ Story from [“The Weight” on Wikipedia](https://en.wikipedia.org/wiki/The_Wei
 - [May 29, 1992](https://dialadead.com/show/1992-05-29) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - [June 26, 1992](https://dialadead.com/show/1992-06-26) — Soldier Field, Chicago, IL
 - [December 5, 1992](https://dialadead.com/show/1992-12-05) — Compton Terrace Amphitheatre, Tempe, AZ
-- [December 13, 1992](https://dialadead.com/show/1992-12-13) — Oakland Coliseum Arena, Oakland, CA
+- [December 13, 1992](https://dialadead.com/show/1992-12-13) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1993 · 4 nights
 
@@ -88,7 +88,7 @@ Story from [“The Weight” on Wikipedia](https://en.wikipedia.org/wiki/The_Wei
 
 ### 1994 · 2 nights
 
-- [March 25, 1994](https://dialadead.com/show/1994-03-25) — Nassau Coliseum, Uniondale, NY
+- [March 25, 1994](https://dialadead.com/show/1994-03-25) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [July 31, 1994](https://dialadead.com/show/1994-07-31) — The Palace, Auburn Hills, MI
 
 ### 1995 · 1 night

@@ -41,7 +41,7 @@ The Grateful Dead played The Other One Jam on 10 nights that survive on tape, fr
 
 ### 1973 · 2 nights
 
-- [September 7, 1973](https://dialadead.com/show/1973-09-07) — Nassau Coliseum, Uniondale, NY
+- [September 7, 1973](https://dialadead.com/show/1973-09-07) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [November 14, 1973](https://dialadead.com/show/1973-11-14) — San Diego Sports Arena, San Diego, CA
 
 ### 1974 · 1 night
@@ -54,7 +54,7 @@ The Grateful Dead played The Other One Jam on 10 nights that survive on tape, fr
 
 ### 1986 · 1 night
 
-- [June 21, 1986](https://dialadead.com/show/1986-06-21) — Greek Theatre, U. Of California, Berkeley, CA
+- [June 21, 1986](https://dialadead.com/show/1986-06-21) — Greek Theatre, University of California, Berkeley, CA
 
 ### 1989 · 1 night
 

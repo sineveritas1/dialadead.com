@@ -18,7 +18,7 @@ The Grateful Dead played Easy Wind on 41 nights that survive on tape, from Augus
 
 ## LONGEST VERSIONS ON TAPE
 
-- 12:09[March 21, 1970](https://dialadead.com/show/1970-03-21) — Capitol Theater, Port Chester, NY
+- 12:09[March 21, 1970](https://dialadead.com/show/1970-03-21) — Capitol Theatre, Port Chester, NY
 - 11:15[April 4, 1971](https://dialadead.com/show/1971-04-04) — Manhattan Center, New York, NY
 - 10:58[October 26, 1969](https://dialadead.com/show/1969-10-26) — Winterland Arena, San Francisco, CA
 - 10:50[August 23, 1969](https://dialadead.com/show/1969-08-23) — Pelletier Farm, St. Helens, OR
@@ -26,7 +26,7 @@ The Grateful Dead played Easy Wind on 41 nights that survive on tape, from Augus
 
 ## WHAT CAME NEXT
 
-The songs that most often followed Easy Wind in the same set, out of 46 times in the setlists we have.
+The songs that most often followed Easy Wind in the same set, out of 45 times in the setlists we have.
 
 - [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 5
 - [Cumberland Blues](https://dialadead.com/song/cumberland-blues) 4
@@ -60,18 +60,18 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1970 · 21 nights
 
-- [January 2, 1970](https://dialadead.com/show/1970-01-02) — Fillmore East (Early and Late Shows), New York, NY
-- [January 16, 1970](https://dialadead.com/show/1970-01-16) — Springer's Inn Portland, Portland, OR
+- [January 2, 1970](https://dialadead.com/show/1970-01-02) — Fillmore East, New York, NY
+- [January 16, 1970](https://dialadead.com/show/1970-01-16) — Springer's Inn, Portland, OR
 - [January 30, 1970](https://dialadead.com/show/1970-01-30) — The Warehouse, New Orleans, LA
 - [February 27, 1970](https://dialadead.com/show/1970-02-27) — Family Dog at the Great Highway, San Francisco, CA
-- [March 21, 1970](https://dialadead.com/show/1970-03-21) — Capitol Theater, Port Chester, NY
+- [March 21, 1970](https://dialadead.com/show/1970-03-21) — Capitol Theatre, Port Chester, NY
 - [April 24, 1970](https://dialadead.com/show/1970-04-24) — Mammoth Gardens, Denver, CO
 - [May 7, 1970](https://dialadead.com/show/1970-05-07) — Dupont Gymnasium M.I.T., Cambridge, MA
-- [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East (Late Show), New York, NY
+- [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
 - [June 5, 1970](https://dialadead.com/show/1970-06-05) — Fillmore West, San Francisco, CA
 - [June 13, 1970](https://dialadead.com/show/1970-06-13) — Red Vest, Oahu, HI
 - [June 21, 1970](https://dialadead.com/show/1970-06-21) — Pauley Ballroom, U. of California, Berkeley, CA
-- [June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theater, Port Chester, NY
+- [June 24, 1970](https://dialadead.com/show/1970-06-24) — Capitol Theatre, Port Chester, NY
 - [July 1, 1970](https://dialadead.com/show/1970-07-01) — Winnipeg Fairgrounds, Winnipeg, Manitoba, Canada
 - [July 10, 1970](https://dialadead.com/show/1970-07-10) — Fillmore East, New York, NY
 - [July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York, NY
@@ -85,7 +85,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1971 · 3 nights
 
 - [February 19, 1971](https://dialadead.com/show/1971-02-19) — Capitol Theatre, Port Chester, NY
-- [February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theater, Port Chester, NY
+- [February 21, 1971](https://dialadead.com/show/1971-02-21) — Capitol Theatre, Port Chester, NY
 - [April 4, 1971](https://dialadead.com/show/1971-04-04) — Manhattan Center, New York, NY
 
 ## ASK YOUR AI

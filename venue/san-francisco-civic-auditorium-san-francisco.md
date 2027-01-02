@@ -4,7 +4,7 @@
 
 San Francisco, CA
 
-**10** nights on tape
+**11** nights on tape
 
 **[1983](https://dialadead.com/show/1983-12-27)** first on tape
 
@@ -12,16 +12,16 @@ San Francisco, CA
 
 ## PLAYED HERE MOST
 
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 5
 - [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 4
-- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 4
 - [Throwing Stones](https://dialadead.com/song/throwing-stones) 4
 - [Hell in a Bucket](https://dialadead.com/song/hell-in-a-bucket) 4
 - [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 3
+- [It's All Over Now, Baby Blue](https://dialadead.com/song/its-all-over-now-baby-blue) 3
 - [Don't Ease Me In](https://dialadead.com/song/dont-ease-me-in) 3
 - [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 3
-- [The Other One](https://dialadead.com/song/the-other-one) 3
 
-## EVERY NIGHT (10)
+## EVERY NIGHT (11)
 
 - [December 27, 1983](https://dialadead.com/show/1983-12-27)
 - [December 28, 1983](https://dialadead.com/show/1983-12-28)
@@ -30,6 +30,7 @@ San Francisco, CA
 - [December 28, 1984](https://dialadead.com/show/1984-12-28)
 - [December 29, 1984](https://dialadead.com/show/1984-12-29)
 - [December 31, 1984](https://dialadead.com/show/1984-12-31)
+- [January 28, 1987](https://dialadead.com/show/1987-01-28)
 - [January 29, 1987](https://dialadead.com/show/1987-01-29)
 - [January 30, 1987](https://dialadead.com/show/1987-01-30)
 - [March 12, 1988](https://dialadead.com/show/1988-03-12)

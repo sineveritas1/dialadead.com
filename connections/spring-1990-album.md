@@ -19,7 +19,7 @@ A companion box set, Spring 1990 (The Other One), was released two years after S
 - [March 22, 1990](https://dialadead.com/show/1990-03-22) — Copps Coliseum, Hamilton, Ontario, Canada
 - [March 24, 1990](https://dialadead.com/show/1990-03-24) — Knickerbocker Arena, Albany, NY
 - [March 26, 1990](https://dialadead.com/show/1990-03-26) — Knickerbocker Arena, Albany, NY
-- [March 30, 1990](https://dialadead.com/show/1990-03-30) — Nassau Coliseum, Uniondale, NY
+- [March 30, 1990](https://dialadead.com/show/1990-03-30) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [April 2, 1990](https://dialadead.com/show/1990-04-02) — The Omni, Atlanta, GA
 
 ## THE FULL STORY

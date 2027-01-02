@@ -9,7 +9,7 @@ export async function onRequestGet({request,env}){
   try{
     const today=date==='today'; if(today) date=(await entries(env,request.url))[0].date;
     const d=await load(env,request.url); s=brief(d,need(d,date));
-    const tracks=await tracksOf(d.shows[date].id);
+    const tracks=await tracksOf(d.shows[date].id,env,request.url);
     const is=f=>song?tracks.findIndex(f):-1; let start=is(t=>t.name.split('>').some(x=>norm(x)===song)); if(start<0) start=is(t=>norm(t.name).includes(song));
     if(start>0) s.play_url+=`&track=${start+1}`;
     return json({...s,tracks,start:Math.max(start,0)},200,{'Cache-Control':`public, max-age=${today?900:3600}`,'X-Robots-Tag':'noindex'});

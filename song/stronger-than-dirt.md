@@ -2,9 +2,9 @@
 
 # Stronger Than Dirt
 
-The Grateful Dead played Stronger Than Dirt on 8 nights that survive on tape, from March 12, 1975 to March 31, 1991. The longest gap between tapes is 14.7 years, from July 16, 1976 to March 31, 1991.
+The Grateful Dead played Stronger Than Dirt on 7 nights that survive on tape, from March 12, 1975 to March 31, 1991. The longest gap between tapes is 15.5 years, from September 28, 1975 to March 31, 1991.
 
-**8** nights on tape
+**7** nights on tape
 
 **[Mar 12, 1975](https://dialadead.com/show/1975-03-12)** first on tape
 
@@ -14,30 +14,25 @@ The Grateful Dead played Stronger Than Dirt on 8 nights that survive on tape, fr
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1975: 6, 1976: 1, 1991: 1
+1975: 6, 1991: 1
 
 ## LONGEST VERSIONS ON TAPE
 
 - 9:49[March 31, 1991](https://dialadead.com/show/1991-03-31) — Greensboro Coliseum, Greensboro, NC
 - 9:22[March 23, 1975](https://dialadead.com/show/1975-03-23) — Kezar Stadium, San Francisco, CA
-- 7:47[July 16, 1976](https://dialadead.com/show/1976-07-16) — Orpheum Theatre, San Francisco, CA
 - 6:25[September 28, 1975](https://dialadead.com/show/1975-09-28) — Lindley Meadows, Golden Gate Park, San Francisco, CA
 - 6:05[June 17, 1975](https://dialadead.com/show/1975-06-17) — Winterland Arena, San Francisco, CA
 
-## EVERY NIGHT (8)
+## EVERY NIGHT (7)
 
 ### 1975 · 6 nights
 
 - [March 12, 1975](https://dialadead.com/show/1975-03-12) — Ace's Studio, Mill Valley, CA
-- [March 21, 1975](https://dialadead.com/show/1975-03-21) — Ace's studio, Mill Valley, CA
+- [March 21, 1975](https://dialadead.com/show/1975-03-21) — Ace's Studio, Mill Valley, CA
 - [March 23, 1975](https://dialadead.com/show/1975-03-23) — Kezar Stadium, San Francisco, CA
 - [June 17, 1975](https://dialadead.com/show/1975-06-17) — Winterland Arena, San Francisco, CA
 - [August 13, 1975](https://dialadead.com/show/1975-08-13) — Great American Music Hall, San Francisco, CA
 - [September 28, 1975](https://dialadead.com/show/1975-09-28) — Lindley Meadows, Golden Gate Park, San Francisco, CA
-
-### 1976 · 1 night
-
-- [July 16, 1976](https://dialadead.com/show/1976-07-16) — Orpheum Theatre, San Francisco, CA
 
 ### 1991 · 1 night
 

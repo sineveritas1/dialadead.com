@@ -2,9 +2,9 @@
 
 # Cryptical Envelopment
 
-The Grateful Dead played Cryptical Envelopment on 101 nights that survive on tape, from October 20, 1967 to September 3, 1985. The most on tape from one year is 37, in 1969. The longest gap between tapes is 12.8 years, from September 23, 1972 to June 24, 1985.
+The Grateful Dead played Cryptical Envelopment on 100 nights that survive on tape, from October 20, 1967 to September 3, 1985. The most on tape from one year is 37, in 1969. The longest gap between tapes is 12.8 years, from September 23, 1972 to June 24, 1985.
 
-**101** nights on tape
+**100** nights on tape
 
 **[Oct 20, 1967](https://dialadead.com/show/1967-10-20)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Cryptical Envelopment on 101 nights that survive on tap
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1967: 4, 1968: 14, 1969: 37, 1970: 28, 1971: 13, 1972: 1, 1985: 4
+1967: 4, 1968: 13, 1969: 37, 1970: 28, 1971: 13, 1972: 1, 1985: 4
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -36,7 +36,7 @@ The songs that most often followed Cryptical Envelopment in the same set, out of
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (101)
+## EVERY NIGHT (100)
 
 ### 1967 · 4 nights
 
@@ -45,11 +45,10 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 31, 1967](https://dialadead.com/show/1967-10-31) — Winterland Arena, San Francisco, CA
 - [November 10, 1967](https://dialadead.com/show/1967-11-10) — Shrine Auditorium, Los Angeles, CA
 
-### 1968 · 14 nights
+### 1968 · 13 nights
 
 - [January 17, 1968](https://dialadead.com/show/1968-01-17) — Carousel Ballroom, San Francisco, CA
-- [February 2, 1968](https://dialadead.com/show/1968-02-02) — Crystal Ballroom, Portland, OR
-- [February 3, 1968](https://dialadead.com/show/1968-02-03) — The Crystal Ballroom, Portland, OR
+- [February 2, 1968](https://dialadead.com/show/1968-02-02) — The Crystal Ballroom, Portland, OR
 - [February 14, 1968](https://dialadead.com/show/1968-02-14) — Carousel Ballroom, San Francisco, CA
 - [March 3, 1968](https://dialadead.com/show/1968-03-03) — Haight Street, San Francisco, CA
 - [August 21, 1968](https://dialadead.com/show/1968-08-21) — Fillmore West, San Francisco, CA
@@ -66,9 +65,9 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [February 2, 1969](https://dialadead.com/show/1969-02-02) — Labor Temple, Minneapolis, MN
 - [February 4, 1969](https://dialadead.com/show/1969-02-04) — The Music Box, Omaha, NE
-- [February 5, 1969](https://dialadead.com/show/1969-02-05) — Soldiers & Sailors Memorial Auditorium, Kansas City, KS
+- [February 5, 1969](https://dialadead.com/show/1969-02-05) — Soldiers and Sailors Memorial Hall, Kansas City, KS
 - [February 6, 1969](https://dialadead.com/show/1969-02-06) — Kiel Auditorium, St. Louis, MO
-- [February 7, 1969](https://dialadead.com/show/1969-02-07) — Stanley Theater, Pittsburgh, PA
+- [February 7, 1969](https://dialadead.com/show/1969-02-07) — Stanley Theatre, Pittsburgh, PA
 - [February 14, 1969](https://dialadead.com/show/1969-02-14) — Electric Factory, Philadelphia, PA
 - [February 15, 1969](https://dialadead.com/show/1969-02-15) — Electric Factory, Philadelphia, PA
 - [February 27, 1969](https://dialadead.com/show/1969-02-27) — Fillmore West, San Francisco, CA
@@ -104,9 +103,9 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1970 · 28 nights
 
-- [January 2, 1970](https://dialadead.com/show/1970-01-02) — Fillmore East (Early and Late Shows), New York, NY
+- [January 2, 1970](https://dialadead.com/show/1970-01-02) — Fillmore East, New York, NY
 - [January 3, 1970](https://dialadead.com/show/1970-01-03) — Fillmore East, New York, NY
-- [January 16, 1970](https://dialadead.com/show/1970-01-16) — Springer's Inn Portland, Portland, OR
+- [January 16, 1970](https://dialadead.com/show/1970-01-16) — Springer's Inn, Portland, OR
 - [January 23, 1970](https://dialadead.com/show/1970-01-23) — Honolulu Civic Auditorium, Honolulu, HI
 - [January 30, 1970](https://dialadead.com/show/1970-01-30) — The Warehouse, New Orleans, LA
 - [February 1, 1970](https://dialadead.com/show/1970-02-01) — The Warehouse, New Orleans, LA
@@ -136,7 +135,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1971 · 13 nights
 
 - [February 19, 1971](https://dialadead.com/show/1971-02-19) — Capitol Theatre, Port Chester, NY
-- [February 20, 1971](https://dialadead.com/show/1971-02-20) — Capitol Theater, Port Chester, NY
+- [February 20, 1971](https://dialadead.com/show/1971-02-20) — Capitol Theatre, Port Chester, NY
 - [April 14, 1971](https://dialadead.com/show/1971-04-14) — Davis Gym, Bucknell University, Lewisburg, PA
 - [July 2, 1971](https://dialadead.com/show/1971-07-02) — Fillmore West, San Francisco, CA
 - [August 23, 1971](https://dialadead.com/show/1971-08-23) — Auditorium Theatre, Chicago, IL

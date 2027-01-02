@@ -2,13 +2,13 @@
 
 # Every Grateful Dead show
 
-The Grateful Dead’s nights from 1965 to 1995, 2,388 of them. You can play 2,025 here, free, and read setlists in the order played for 2,036. AI agents get the same thing, music included, through a free MCP server and JSON API with no key.
+The Grateful Dead’s nights from 1965 to 1995, 2,388 of them. You can play 2,025 here, free, and read setlists in the order played for 2,035. AI agents get the same thing, music included, through a free MCP server and JSON API with no key.
 
 **2,388** nights
 
 **2,025** with music to play
 
-**2,036** with a setlist
+**2,035** with a setlist
 
 ## PICK A YEAR
 

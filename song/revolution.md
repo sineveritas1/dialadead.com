@@ -20,9 +20,9 @@ The Grateful Dead played Revolution on 11 nights that survive on tape, from Octo
 
 - 6:27[April 8, 1985](https://dialadead.com/show/1985-04-08) — The Spectrum, Philadelphia, PA
 - 6:02[October 20, 1984](https://dialadead.com/show/1984-10-20) — Carrier Dome, Syracuse U, Syracuse, NY
-- 6:02[November 8, 1985](https://dialadead.com/show/1985-11-08) — Community War Memorial Auditorium, Rochester, NY
+- 6:02[November 8, 1985](https://dialadead.com/show/1985-11-08) — Rochester Community War Memorial Auditorium, Rochester, NY
 - 5:18[October 17, 1983](https://dialadead.com/show/1983-10-17) — Olympic Arena, Lake Placid, NY
-- 5:14[October 31, 1983](https://dialadead.com/show/1983-10-31) — Marin County Veterans Auditorium, San Rafael, CA
+- 5:14[October 31, 1983](https://dialadead.com/show/1983-10-31) — Marin Veterans Memorial Auditorium, San Rafael, CA
 
 ## EVERY NIGHT (11)
 
@@ -31,7 +31,7 @@ The Grateful Dead played Revolution on 11 nights that survive on tape, from Octo
 - [October 12, 1983](https://dialadead.com/show/1983-10-12) — Madison Square Garden, New York, NY
 - [October 17, 1983](https://dialadead.com/show/1983-10-17) — Olympic Arena, Lake Placid, NY
 - [October 22, 1983](https://dialadead.com/show/1983-10-22) — Carrier Dome, Syracuse U, Syracuse, NY
-- [October 31, 1983](https://dialadead.com/show/1983-10-31) — Marin County Veterans Auditorium, San Rafael, CA
+- [October 31, 1983](https://dialadead.com/show/1983-10-31) — Marin Veterans Memorial Auditorium, San Rafael, CA
 
 ### 1984 · 2 nights
 
@@ -41,13 +41,13 @@ The Grateful Dead played Revolution on 11 nights that survive on tape, from Octo
 ### 1985 · 3 nights
 
 - [April 8, 1985](https://dialadead.com/show/1985-04-08) — The Spectrum, Philadelphia, PA
-- [July 2, 1985](https://dialadead.com/show/1985-07-02) — Civic Arena, Pittsburgh, PA
-- [November 8, 1985](https://dialadead.com/show/1985-11-08) — Community War Memorial Auditorium, Rochester, NY
+- [July 2, 1985](https://dialadead.com/show/1985-07-02) — Pittsburgh Civic Arena, Pittsburgh, PA
+- [November 8, 1985](https://dialadead.com/show/1985-11-08) — Rochester Community War Memorial Auditorium, Rochester, NY
 
 ### 1990 · 2 nights
 
 - [March 15, 1990](https://dialadead.com/show/1990-03-15) — Capital Centre, Landover, MD
-- [March 28, 1990](https://dialadead.com/show/1990-03-28) — Nassau Coliseum, Uniondale, NY
+- [March 28, 1990](https://dialadead.com/show/1990-03-28) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 
 ## ASK YOUR AI
 

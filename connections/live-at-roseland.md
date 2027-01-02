@@ -8,16 +8,16 @@ The song "Ashes and Glass" contains an instrumental excerpt of Grateful Dead's w
 
 ## HEAR ITS SONGS LIVE
 
-- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 425
-- [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 323
-- [The Other One](https://dialadead.com/song/the-other-one) 544
-- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 298
-- [Loser](https://dialadead.com/song/loser) 349
-- [Bird Song](https://dialadead.com/song/bird-song) 299
-- [Tennessee Jed](https://dialadead.com/song/tennessee-jed) 426
+- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 430
+- [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 325
+- [The Other One](https://dialadead.com/song/the-other-one) 548
+- [Friend of the Devil](https://dialadead.com/song/friend-of-the-devil) 300
+- [Loser](https://dialadead.com/song/loser) 350
+- [Bird Song](https://dialadead.com/song/bird-song) 303
+- [Tennessee Jed](https://dialadead.com/song/tennessee-jed) 429
 - [The Music Never Stopped](https://dialadead.com/song/the-music-never-stopped) 233
 - [Mission in the Rain](https://dialadead.com/song/mission-in-the-rain) 5
-- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 385
+- [Estimated Prophet](https://dialadead.com/song/estimated-prophet) 390
 - [Corrina](https://dialadead.com/song/corrina) 77
 
 ## THE FULL STORY

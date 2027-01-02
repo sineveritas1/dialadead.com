@@ -31,9 +31,9 @@ St Paul's was a popular venue and hosted many concerts including six by the [Gra
 - [Loser](https://dialadead.com/song/loser) 3
 - [Jack Straw](https://dialadead.com/song/jack-straw) 3
 - [Ramble On Rose](https://dialadead.com/song/ramble-on-rose) 3
+- [Cassidy](https://dialadead.com/song/cassidy) 3
 - [Scarlet Begonias](https://dialadead.com/song/scarlet-begonias) 3
 - [Lazy Lightnin'](https://dialadead.com/song/lazy-lightnin) 3
-- [Supplication](https://dialadead.com/song/supplication) 3
 
 ## EVERY NIGHT (5)
 

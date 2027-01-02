@@ -18,14 +18,14 @@ The Grateful Dead played Kansas City on 2 nights that survive on tape, from Octo
 
 ## LONGEST VERSIONS ON TAPE
 
-- 6:54[October 28, 1985](https://dialadead.com/show/1985-10-28) — Fox Theater, Atlanta, GA
+- 6:54[October 28, 1985](https://dialadead.com/show/1985-10-28) — Fox Theatre, Atlanta, GA
 - 6:37[November 5, 1985](https://dialadead.com/show/1985-11-05) — The Centrum, Worcester, MA
 
 ## EVERY NIGHT (2)
 
 ### 1985 · 2 nights
 
-- [October 28, 1985](https://dialadead.com/show/1985-10-28) — Fox Theater, Atlanta, GA
+- [October 28, 1985](https://dialadead.com/show/1985-10-28) — Fox Theatre, Atlanta, GA
 - [November 5, 1985](https://dialadead.com/show/1985-11-05) — The Centrum, Worcester, MA
 
 ## READ MORE ELSEWHERE

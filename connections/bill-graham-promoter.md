@@ -9,7 +9,7 @@ After moving to San Francisco in the early 1960s, Graham became involved with th
 ## NIGHTS IN THIS STORY
 
 - [March 23, 1975](https://dialadead.com/show/1975-03-23) — Kezar Stadium, San Francisco, CA
-- [October 9, 1976](https://dialadead.com/show/1976-10-09) — Oakland-Alameda County Coliseum, Oakland, CA
+- [October 9, 1976](https://dialadead.com/show/1976-10-09) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
 
 ## WHERE THE DEAD COME IN
 

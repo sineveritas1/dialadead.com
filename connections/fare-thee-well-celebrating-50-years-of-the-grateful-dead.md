@@ -49,7 +49,7 @@ Over the course of the five shows 81 different songs were performed, not includi
 
 First set: "[Truckin'](https://dialadead.com/song/truckin) ", "[Uncle John's Band](https://dialadead.com/song/uncle-johns-band)", "[Alligator](https://dialadead.com/song/alligator)" → "Cumberland Blues", "[Born Cross-Eyed](https://dialadead.com/song/born-cross-eyed)" → "[Cream Puff War](https://dialadead.com/song/cream-puff-war)", "[Viola Lee Blues](https://dialadead.com/song/viola-lee-blues)"
 
-Second set: "[Cryptical Envelopment](https://dialadead.com/song/cryptical-envelopment)" → "[Dark Star](https://dialadead.com/song/dark-star)" → "[St. Stephen](https://dialadead.com/song/st-stephen)" → "[The Eleven](https://dialadead.com/connections/live-dead)" → "[Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light)" → "Drums" → "Space" → "What's Become of the Baby" → "[The Other One](https://dialadead.com/song/the-other-one)" → "[Morning Dew](https://dialadead.com/song/morning-dew)"
+Second set: "[Cryptical Envelopment](https://dialadead.com/song/cryptical-envelopment)" → "[Dark Star](https://dialadead.com/song/dark-star)" → "[St. Stephen](https://dialadead.com/song/st-stephen)" → "[The Eleven](https://dialadead.com/connections/live-dead)" → "[Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light)" → "Drums" → "Space" → "[What's Become of the Baby](https://dialadead.com/song/whats-become-of-the-baby)" → "[The Other One](https://dialadead.com/song/the-other-one)" → "[Morning Dew](https://dialadead.com/song/morning-dew)"
 
 - Encore: "[Casey Jones](https://dialadead.com/connections/casey-jones-grateful-dead-song)"
 - June 28 – Santa Clara, California

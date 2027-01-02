@@ -29,7 +29,7 @@ The Grateful Dead played Blues for Allah on 7 nights that survive on tape, from 
 
 - [January 1, 1975](https://dialadead.com/show/1975-01-01) — Ace's Studio, Mill Valley, CA
 - [March 1, 1975](https://dialadead.com/show/1975-03-01) — Bob Weir's Studio, Mill Valley, CA
-- [March 21, 1975](https://dialadead.com/show/1975-03-21) — Ace's studio, Mill Valley, CA
+- [March 21, 1975](https://dialadead.com/show/1975-03-21) — Ace's Studio, Mill Valley, CA
 - [March 23, 1975](https://dialadead.com/show/1975-03-23) — Kezar Stadium, San Francisco, CA
 - [June 17, 1975](https://dialadead.com/show/1975-06-17) — Winterland Arena, San Francisco, CA
 - [August 13, 1975](https://dialadead.com/show/1975-08-13) — Great American Music Hall, San Francisco, CA

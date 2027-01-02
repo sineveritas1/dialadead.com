@@ -25,11 +25,11 @@ The [Grateful Dead](https://dialadead.com/connections/grateful-dead) played thir
 - [Cold Rain and Snow](https://dialadead.com/song/cold-rain-and-snow) 5
 - [Don't Ease Me In](https://dialadead.com/song/dont-ease-me-in) 5
 - [Black Peter](https://dialadead.com/song/black-peter) 5
+- [Stella Blue](https://dialadead.com/song/stella-blue) 5
 - [Crazy Fingers](https://dialadead.com/song/crazy-fingers) 5
 - [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 4
 - [Turn On Your Love Light](https://dialadead.com/song/turn-on-your-love-light) 4
 - [China Cat Sunflower](https://dialadead.com/song/china-cat-sunflower) 4
-- [Not Fade Away](https://dialadead.com/song/not-fade-away) 4
 
 ## EVERY NIGHT (13)
 

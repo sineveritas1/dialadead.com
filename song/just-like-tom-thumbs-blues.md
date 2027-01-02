@@ -2,9 +2,9 @@
 
 # Just Like Tom Thumb's Blues
 
-The Grateful Dead played Just Like Tom Thumb's Blues on 56 nights that survive on tape, from March 27, 1985 to June 28, 1995. The most on tape from one year is 12, in 1993.
+The Grateful Dead played Just Like Tom Thumb's Blues on 57 nights that survive on tape, from March 27, 1985 to June 28, 1995. The most on tape from one year is 12, in 1993.
 
-**56** nights on tape
+**57** nights on tape
 
 **[Mar 27, 1985](https://dialadead.com/show/1985-03-27)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Just Like Tom Thumb's Blues on 56 nights that survive o
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1985: 5, 1986: 3, 1987: 2, 1988: 1, 1989: 3, 1990: 4, 1991: 6, 1992: 7, 1993: 12, 1994: 8, 1995: 5
+1985: 5, 1986: 3, 1987: 3, 1988: 1, 1989: 3, 1990: 4, 1991: 6, 1992: 7, 1993: 12, 1994: 8, 1995: 5
 
 ## THE STORY
 
@@ -76,13 +76,13 @@ The songs that most often followed Just Like Tom Thumb's Blues in the same set, 
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (56)
+## EVERY NIGHT (57)
 
 ### 1985 · 5 nights
 
-- [March 27, 1985](https://dialadead.com/show/1985-03-27) — Nassau Coliseum, Uniondale, NY
+- [March 27, 1985](https://dialadead.com/show/1985-03-27) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [April 1, 1985](https://dialadead.com/show/1985-04-01) — Cumberland County Civic Center, Portland, ME
-- [April 27, 1985](https://dialadead.com/show/1985-04-27) — Frost Amphitheatre, Palo Alto, CA
+- [April 27, 1985](https://dialadead.com/show/1985-04-27) — Frost Amphitheatre, Stanford University, Palo Alto, CA
 - [June 28, 1985](https://dialadead.com/show/1985-06-28) — Hershey Park Stadium, Hershey, PA
 - [November 5, 1985](https://dialadead.com/show/1985-11-05) — The Centrum, Worcester, MA
 
@@ -92,8 +92,9 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [March 30, 1986](https://dialadead.com/show/1986-03-30) — Providence Civic Center, Providence, RI
 - [June 29, 1986](https://dialadead.com/show/1986-06-29) — Alpine Valley Music Theatre, East Troy, WI
 
-### 1987 · 2 nights
+### 1987 · 3 nights
 
+- [June 27, 1987](https://dialadead.com/show/1987-06-27) — Alpine Valley Music Theatre, East Troy, WI
 - [September 12, 1987](https://dialadead.com/show/1987-09-12) — Capital Centre, Landover, MD
 - [November 8, 1987](https://dialadead.com/show/1987-11-08) — Henry J. Kaiser Convention Center, Oakland, CA
 
@@ -103,15 +104,15 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1989 · 3 nights
 
-- [April 3, 1989](https://dialadead.com/show/1989-04-03) — Civic Arena, Pittsburgh, PA
+- [April 3, 1989](https://dialadead.com/show/1989-04-03) — Pittsburgh Civic Arena, Pittsburgh, PA
 - [July 12, 1989](https://dialadead.com/show/1989-07-12) — Robert F. Kennedy Stadium, Washington, DC
-- [December 27, 1989](https://dialadead.com/show/1989-12-27) — Oakland-Alameda County Coliseum, Oakland, CA
+- [December 27, 1989](https://dialadead.com/show/1989-12-27) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1990 · 4 nights
 
-- [February 26, 1990](https://dialadead.com/show/1990-02-26) — Oakland-Alameda County Coliseum, Oakland, CA
+- [February 26, 1990](https://dialadead.com/show/1990-02-26) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [March 15, 1990](https://dialadead.com/show/1990-03-15) — Capital Centre, Landover, MD
-- [March 30, 1990](https://dialadead.com/show/1990-03-30) — Nassau Coliseum, Uniondale, NY
+- [March 30, 1990](https://dialadead.com/show/1990-03-30) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [July 8, 1990](https://dialadead.com/show/1990-07-08) — Three Rivers Stadium, Pittsburgh, PA
 
 ### 1991 · 6 nights
@@ -120,13 +121,13 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 6, 1991](https://dialadead.com/show/1991-09-06) — Richfield Coliseum, Richfield, OH
 - [September 12, 1991](https://dialadead.com/show/1991-09-12) — Madison Square Garden, New York, NY
 - [September 21, 1991](https://dialadead.com/show/1991-09-21) — Boston Garden, Boston, MA
-- [October 31, 1991](https://dialadead.com/show/1991-10-31) — Oakland-Alameda County Coliseum, Oakland, CA
-- [December 30, 1991](https://dialadead.com/show/1991-12-30) — Oakland Coliseum Arena, Oakland, CA
+- [October 31, 1991](https://dialadead.com/show/1991-10-31) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- [December 30, 1991](https://dialadead.com/show/1991-12-30) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1992 · 7 nights
 
 - [March 5, 1992](https://dialadead.com/show/1992-03-05) — Hampton Coliseum, Hampton, VA
-- [March 12, 1992](https://dialadead.com/show/1992-03-12) — Nassau Coliseum, Uniondale, NY
+- [March 12, 1992](https://dialadead.com/show/1992-03-12) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [May 25, 1992](https://dialadead.com/show/1992-05-25) — Shoreline Amphitheatre, Mountain View, CA
 - [June 8, 1992](https://dialadead.com/show/1992-06-08) — Richfield Coliseum, Richfield, OH
 - [June 18, 1992](https://dialadead.com/show/1992-06-18) — Charlotte Coliseum, Charlotte, NC
@@ -137,7 +138,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [March 14, 1993](https://dialadead.com/show/1993-03-14) — Richfield Coliseum, Richfield, OH
 - [March 22, 1993](https://dialadead.com/show/1993-03-22) — The Omni, Atlanta, GA
-- [April 5, 1993](https://dialadead.com/show/1993-04-05) — Nassau Coliseum, Uniondale, NY
+- [April 5, 1993](https://dialadead.com/show/1993-04-05) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [May 23, 1993](https://dialadead.com/show/1993-05-23) — Shoreline Amphitheatre, Mountain View, CA
 - [June 16, 1993](https://dialadead.com/show/1993-06-16) — Freedom Hall, Louisville, KY
 - [June 22, 1993](https://dialadead.com/show/1993-06-22) — Deer Creek Music Center, Noblesville, IN
@@ -157,11 +158,11 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [July 27, 1994](https://dialadead.com/show/1994-07-27) — Riverport Amphitheatre, Maryland Heights, MO
 - [October 1, 1994](https://dialadead.com/show/1994-10-01) — Boston Garden, Boston, MA
 - [October 15, 1994](https://dialadead.com/show/1994-10-15) — Madison Square Garden, New York, NY
-- [December 18, 1994](https://dialadead.com/show/1994-12-18) — Sports Arena, Los Angeles, CA
+- [December 18, 1994](https://dialadead.com/show/1994-12-18) — Los Angeles Sports Arena, Los Angeles, CA
 
 ### 1995 · 5 nights
 
-- [February 25, 1995](https://dialadead.com/show/1995-02-25) — Oakland-Alameda County Coliseum, Oakland, CA
+- [February 25, 1995](https://dialadead.com/show/1995-02-25) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [March 18, 1995](https://dialadead.com/show/1995-03-18) — The Spectrum, Philadelphia, PA
 - [May 21, 1995](https://dialadead.com/show/1995-05-21) — Sam Boyd Silver Bowl, U.N.L.V., Las Vegas, NV
 - [May 29, 1995](https://dialadead.com/show/1995-05-29) — Portland Meadows, Portland, OR

@@ -2,9 +2,9 @@
 
 # They Love Each Other
 
-The Grateful Dead played They Love Each Other on 224 nights that survive on tape, from February 9, 1973 to September 27, 1994. The most on tape from one year is 42, in 1973.
+The Grateful Dead played They Love Each Other on 226 nights that survive on tape, from February 9, 1973 to September 27, 1994. The most on tape from one year is 43, in 1973.
 
-**224** nights on tape
+**226** nights on tape
 
 **[Feb 9, 1973](https://dialadead.com/show/1973-02-09)** first on tape
 
@@ -14,12 +14,12 @@ The Grateful Dead played They Love Each Other on 224 nights that survive on tape
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1973: 42, 1974: 1, 1975: 4, 1976: 15, 1977: 23, 1978: 20, 1979: 20, 1980: 17, 1981: 18, 1982: 13, 1983: 13, 1984: 6, 1985: 6, 1986: 3, 1987: 1, 1988: 3, 1989: 2, 1990: 4, 1991: 7, 1992: 2, 1993: 3, 1994: 1
+1973: 43, 1974: 1, 1975: 4, 1976: 15, 1977: 24, 1978: 20, 1979: 20, 1980: 17, 1981: 18, 1982: 13, 1983: 13, 1984: 6, 1985: 6, 1986: 3, 1987: 1, 1988: 3, 1989: 2, 1990: 4, 1991: 7, 1992: 2, 1993: 3, 1994: 1
 
 ## LONGEST VERSIONS ON TAPE
 
 - 10:48[May 4, 1977](https://dialadead.com/show/1977-05-04) — The Palladium, New York, NY
-- 10:47[October 28, 1977](https://dialadead.com/show/1977-10-28) — Soldier's And Sailors Memorial Hall, Kansas City, MO
+- 10:47[October 28, 1977](https://dialadead.com/show/1977-10-28) — Soldiers and Sailors Memorial Hall, Kansas City, KS
 - 10:41[April 3, 1982](https://dialadead.com/show/1982-04-03) — The Scope, Norfolk, VA
 - 10:38[October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
 - 10:31[September 3, 1985](https://dialadead.com/show/1985-09-03) — Starlight Theatre, Kansas City, MO
@@ -36,35 +36,36 @@ The songs that most often followed They Love Each Other in the same set, out of 
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (224)
+## EVERY NIGHT (226)
 
-### 1973 · 42 nights
+### 1973 · 43 nights
 
 - [February 9, 1973](https://dialadead.com/show/1973-02-09) — Roscoe Maples Pavilion, Stanford U., Palo Alto, CA
 - [February 15, 1973](https://dialadead.com/show/1973-02-15) — Dane County Coliseum, Madison, WI
 - [February 17, 1973](https://dialadead.com/show/1973-02-17) — St. Paul Auditorium, St. Paul, MN
-- [February 22, 1973](https://dialadead.com/show/1973-02-22) — Assembly Hall, U. of Il., Champaign-Urbana, IL
+- [February 22, 1973](https://dialadead.com/show/1973-02-22) — Assembly Hall, University of Illinois, Champaign, IL
 - [February 26, 1973](https://dialadead.com/show/1973-02-26) — Pershing Municipal Auditorium, Lincoln, NE
 - [February 28, 1973](https://dialadead.com/show/1973-02-28) — Salt Palace, Salt Lake City, UT
-- [March 15, 1973](https://dialadead.com/show/1973-03-15) — Nassau Coliseum, Uniondale, NY
-- [March 16, 1973](https://dialadead.com/show/1973-03-16) — Nassau Coliseum, Uniondale, NY
+- [March 15, 1973](https://dialadead.com/show/1973-03-15) — Nassau Veterans Memorial Coliseum, Uniondale, NY
+- [March 16, 1973](https://dialadead.com/show/1973-03-16) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [March 19, 1973](https://dialadead.com/show/1973-03-19) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [March 21, 1973](https://dialadead.com/show/1973-03-21) — Utica Memorial Auditorium, Utica, NY
 - [March 22, 1973](https://dialadead.com/show/1973-03-22) — Utica Memorial Auditorium, Utica, NY
 - [March 24, 1973](https://dialadead.com/show/1973-03-24) — The Spectrum, Philadelphia, PA
 - [March 28, 1973](https://dialadead.com/show/1973-03-28) — Springfield Civic Center Arena, Springfield, MA
+- [March 30, 1973](https://dialadead.com/show/1973-03-30) — Rochester Community War Memorial Auditorium, Rochester, NY
 - [March 31, 1973](https://dialadead.com/show/1973-03-31) — Buffalo Memorial Auditorium, Buffalo, NY
 - [May 13, 1973](https://dialadead.com/show/1973-05-13) — Des Moines State Fairgrounds, Des Moines, IA
 - [May 20, 1973](https://dialadead.com/show/1973-05-20) — Stadium, U.C Santa Barbara, Santa Barbara, CA
 - [May 26, 1973](https://dialadead.com/show/1973-05-26) — Kezar Stadium, San Francisco, CA
 - [June 9, 1973](https://dialadead.com/show/1973-06-09) — Robert F. Kennedy Stadium, Washington, DC
 - [June 10, 1973](https://dialadead.com/show/1973-06-10) — Robert F. Kennedy Stadium, Washington, DC
-- [June 24, 1973](https://dialadead.com/show/1973-06-24) — Memorial Coliseum, Portland, OR
+- [June 24, 1973](https://dialadead.com/show/1973-06-24) — Portland Memorial Coliseum, Portland, OR
 - [June 26, 1973](https://dialadead.com/show/1973-06-26) — Seattle Center Arena, Seattle, WA
 - [June 30, 1973](https://dialadead.com/show/1973-06-30) — Universal Amphitheatre, Universal City, CA
 - [July 31, 1973](https://dialadead.com/show/1973-07-31) — Roosevelt Stadium, Jersey City, NJ
 - [August 1, 1973](https://dialadead.com/show/1973-08-01) — Roosevelt Stadium, Jersey City, NJ
-- [September 7, 1973](https://dialadead.com/show/1973-09-07) — Nassau Coliseum, Uniondale, NY
+- [September 7, 1973](https://dialadead.com/show/1973-09-07) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [September 17, 1973](https://dialadead.com/show/1973-09-17) — Onondaga County War Memorial, Syracuse, NY
 - [September 20, 1973](https://dialadead.com/show/1973-09-20) — The Spectrum, Philadelphia, PA
 - [September 24, 1973](https://dialadead.com/show/1973-09-24) — Pittsburgh Civic Arena, Pittsburgh, PA
@@ -78,7 +79,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [November 21, 1973](https://dialadead.com/show/1973-11-21) — Denver Coliseum, Denver, CO
 - [November 30, 1973](https://dialadead.com/show/1973-11-30) — Boston Music Hall, Boston, MA
 - [December 1, 1973](https://dialadead.com/show/1973-12-01) — Boston Music Hall, Boston, MA
-- [December 6, 1973](https://dialadead.com/show/1973-12-06) — Public Hall, Cleveland, OH
+- [December 6, 1973](https://dialadead.com/show/1973-12-06) — Cleveland Public Hall, Cleveland, OH
 - [December 8, 1973](https://dialadead.com/show/1973-12-08) — Cameron Indoor Stadium, Duke U, Durham, NC
 - [December 12, 1973](https://dialadead.com/show/1973-12-12) — The Omni, Atlanta, GA
 - [December 18, 1973](https://dialadead.com/show/1973-12-18) — Curtis Hixon Convention Hall, Tampa, FL
@@ -100,23 +101,23 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [June 9, 1976](https://dialadead.com/show/1976-06-09) — Boston Music Hall, Boston, MA
 - [June 10, 1976](https://dialadead.com/show/1976-06-10) — Boston Music Hall, Boston, MA
 - [June 17, 1976](https://dialadead.com/show/1976-06-17) — Capitol Theatre, Passaic, NJ
-- [June 19, 1976](https://dialadead.com/show/1976-06-19) — Capitol Theater, Passaic, NJ
-- [June 22, 1976](https://dialadead.com/show/1976-06-22) — The Tower Theatre, Upper Darby, PA
+- [June 19, 1976](https://dialadead.com/show/1976-06-19) — Capitol Theatre, Passaic, NJ
+- [June 22, 1976](https://dialadead.com/show/1976-06-22) — Tower Theatre, Upper Darby, PA
 - [June 28, 1976](https://dialadead.com/show/1976-06-28) — Auditorium Theatre, Chicago, IL
 - [July 14, 1976](https://dialadead.com/show/1976-07-14) — Orpheum Theatre, San Francisco, CA
 - [August 2, 1976](https://dialadead.com/show/1976-08-02) — Colt Park, Hartford, CT
 - [August 4, 1976](https://dialadead.com/show/1976-08-04) — Roosevelt Stadium, Jersey City, NJ
-- [September 27, 1976](https://dialadead.com/show/1976-09-27) — Community War Memorial Auditorium, Rochester, NY
+- [September 27, 1976](https://dialadead.com/show/1976-09-27) — Rochester Community War Memorial Auditorium, Rochester, NY
 - [October 2, 1976](https://dialadead.com/show/1976-10-02) — Riverfront Arena, Cincinnati, OH
-- [October 9, 1976](https://dialadead.com/show/1976-10-09) — Oakland-Alameda County Coliseum, Oakland, CA
+- [October 9, 1976](https://dialadead.com/show/1976-10-09) — Oakland-Alameda County Coliseum Stadium, Oakland, CA
 - [October 14, 1976](https://dialadead.com/show/1976-10-14) — Shrine Auditorium, Los Angeles, CA
 - [December 31, 1976](https://dialadead.com/show/1976-12-31) — Cow Palace, Daly City, CA
 
-### 1977 · 23 nights
+### 1977 · 24 nights
 
 - [February 26, 1977](https://dialadead.com/show/1977-02-26) — Swing Auditorium, San Bernardino, CA
 - [March 19, 1977](https://dialadead.com/show/1977-03-19) — Winterland Arena, San Francisco, CA
-- [April 25, 1977](https://dialadead.com/show/1977-04-25) — Capitol Theater, Passaic, NJ
+- [April 25, 1977](https://dialadead.com/show/1977-04-25) — Capitol Theatre, Passaic, NJ
 - [April 29, 1977](https://dialadead.com/show/1977-04-29) — The Palladium, New York, NY
 - [May 1, 1977](https://dialadead.com/show/1977-05-01) — The Palladium, New York, NY
 - [May 4, 1977](https://dialadead.com/show/1977-05-04) — The Palladium, New York, NY
@@ -128,12 +129,13 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 25, 1977](https://dialadead.com/show/1977-05-25) — The Mosque, Richmond, VA
 - [June 9, 1977](https://dialadead.com/show/1977-06-09) — Winterland Arena, San Francisco, CA
 - [September 3, 1977](https://dialadead.com/show/1977-09-03) — Raceway Park, Englishtown, NJ
+- [September 28, 1977](https://dialadead.com/show/1977-09-28) — Paramount Northwest Theater, Seattle, WA
 - [October 1, 1977](https://dialadead.com/show/1977-10-01) — Paramount Theatre, Portland, OR
 - [October 6, 1977](https://dialadead.com/show/1977-10-06) — Activity Center. Arizona State U, Tempe, AZ
-- [October 9, 1977](https://dialadead.com/show/1977-10-09) — McNichols Arena, Denver, CO
+- [October 9, 1977](https://dialadead.com/show/1977-10-09) — McNichols Sports Arena, Denver, CO
 - [October 12, 1977](https://dialadead.com/show/1977-10-12) — Manor Downs, Austin, TX
 - [October 15, 1977](https://dialadead.com/show/1977-10-15) — Moody Coliseum, S.M.U, Dallas, TX
-- [October 28, 1977](https://dialadead.com/show/1977-10-28) — Soldier's And Sailors Memorial Hall, Kansas City, MO
+- [October 28, 1977](https://dialadead.com/show/1977-10-28) — Soldiers and Sailors Memorial Hall, Kansas City, KS
 - [October 30, 1977](https://dialadead.com/show/1977-10-30) — Assembly Hall - Indiana University, Bloomington, IN
 - [November 2, 1977](https://dialadead.com/show/1977-11-02) — Field House, Seneca College, Toronto, Ontario, Canada
 - [December 29, 1977](https://dialadead.com/show/1977-12-29) — Winterland Arena, San Francisco, CA
@@ -142,7 +144,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [January 11, 1978](https://dialadead.com/show/1978-01-11) — Shrine Auditorium, Los Angeles, CA
 - [January 14, 1978](https://dialadead.com/show/1978-01-14) — Bakersfield Memorial Auditorium, Bakersfield, CA
-- [January 31, 1978](https://dialadead.com/show/1978-01-31) — Uptown Theater, Chicago, IL
+- [January 31, 1978](https://dialadead.com/show/1978-01-31) — Uptown Theatre, Chicago, IL
 - [February 3, 1978](https://dialadead.com/show/1978-02-03) — Dane County Coliseum, Madison, WI
 - [April 8, 1978](https://dialadead.com/show/1978-04-08) — Veterans Memorial Coliseum, Jacksonville, FL
 - [April 16, 1978](https://dialadead.com/show/1978-04-16) — Huntington Civic Center, Huntington, WV
@@ -154,10 +156,10 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [September 14, 1978](https://dialadead.com/show/1978-09-14) — Gizah Sound and Light Theater, Cairo, Egypt
 - [October 20, 1978](https://dialadead.com/show/1978-10-20) — Winterland Arena, San Francisco, CA
 - [November 13, 1978](https://dialadead.com/show/1978-11-13) — Boston Music Hall, Boston, MA
-- [November 16, 1978](https://dialadead.com/show/1978-11-16) — Uptown Theater, Chicago, IL
-- [November 21, 1978](https://dialadead.com/show/1978-11-21) — Community War Memorial Auditorium, Rochester, NY
+- [November 16, 1978](https://dialadead.com/show/1978-11-16) — Uptown Theatre, Chicago, IL
+- [November 21, 1978](https://dialadead.com/show/1978-11-21) — Rochester Community War Memorial Auditorium, Rochester, NY
 - [December 13, 1978](https://dialadead.com/show/1978-12-13) — Curtis Hixon Convention Hall, Tampa, FL
-- [December 17, 1978](https://dialadead.com/show/1978-12-17) — Fox Theater, Atlanta, GA
+- [December 17, 1978](https://dialadead.com/show/1978-12-17) — Fox Theatre, Atlanta, GA
 - [December 19, 1978](https://dialadead.com/show/1978-12-19) — Memorial Coliseum, Mississippi State Fairgrounds, Jackson, MS
 - [December 30, 1978](https://dialadead.com/show/1978-12-30) — Pauley Pavilion, UCLA, Los Angeles, CA
 
@@ -168,7 +170,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [January 18, 1979](https://dialadead.com/show/1979-01-18) — Providence Civic Center, Providence, RI
 - [January 21, 1979](https://dialadead.com/show/1979-01-21) — Masonic Temple, Detroit, MI
 - [February 7, 1979](https://dialadead.com/show/1979-02-07) — SIU Arena, U of Southern Illinois, Carbondale, IL
-- [February 10, 1979](https://dialadead.com/show/1979-02-10) — Soldier's And Sailors Memorial Hall, Kansas City, KS
+- [February 10, 1979](https://dialadead.com/show/1979-02-10) — Soldiers and Sailors Memorial Hall, Kansas City, KS
 - [May 8, 1979](https://dialadead.com/show/1979-05-08) — Rec Hall, Penn State U, State College, PA
 - [May 12, 1979](https://dialadead.com/show/1979-05-12) — Alumni Stadium, U. Mass., Amherst, MA
 - [June 28, 1979](https://dialadead.com/show/1979-06-28) — Sacramento Memorial Auditorium, Sacramento, CA
@@ -178,18 +180,18 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [October 24, 1979](https://dialadead.com/show/1979-10-24) — Springfield Civic Center Arena, Springfield, MA
 - [November 1, 1979](https://dialadead.com/show/1979-11-01) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [November 4, 1979](https://dialadead.com/show/1979-11-04) — Providence Civic Center, Providence, RI
-- [November 9, 1979](https://dialadead.com/show/1979-11-09) — Community War Memorial Auditorium, Buffalo, NY
-- [November 23, 1979](https://dialadead.com/show/1979-11-23) — Golden Hall, Community Concourse, San Diego, CA
+- [November 9, 1979](https://dialadead.com/show/1979-11-09) — Buffalo Memorial Auditorium, Buffalo, NY
+- [November 23, 1979](https://dialadead.com/show/1979-11-23) — Golden Hall, San Diego Community Concourse, San Diego, CA
 - [November 29, 1979](https://dialadead.com/show/1979-11-29) — Cleveland Public Auditorium, Cleveland, OH
-- [December 4, 1979](https://dialadead.com/show/1979-12-04) — Uptown Theater, Chicago, IL
+- [December 4, 1979](https://dialadead.com/show/1979-12-04) — Uptown Theatre, Chicago, IL
 - [December 27, 1979](https://dialadead.com/show/1979-12-27) — Oakland Auditorium Arena, Oakland, CA
 
 ### 1980 · 17 nights
 
-- [March 31, 1980](https://dialadead.com/show/1980-03-31) — Capitol Theater, Passaic, NJ
+- [March 31, 1980](https://dialadead.com/show/1980-03-31) — Capitol Theatre, Passaic, NJ
 - [April 28, 1980](https://dialadead.com/show/1980-04-28) — Boutwell Auditorium, Birmingham, AL
 - [May 11, 1980](https://dialadead.com/show/1980-05-11) — Cumberland County Civic Center, Portland, ME
-- [May 15, 1980](https://dialadead.com/show/1980-05-15) — Nassau Coliseum, Uniondale, NY
+- [May 15, 1980](https://dialadead.com/show/1980-05-15) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [May 29, 1980](https://dialadead.com/show/1980-05-29) — Des Moines Civic Center, Des Moines, IA
 - [June 5, 1980](https://dialadead.com/show/1980-06-05) — Compton Terrace Amphitheatre, Tempe, AZ
 - [June 19, 1980](https://dialadead.com/show/1980-06-19) — West High Auditorium, Anchorage, AK
@@ -197,26 +199,26 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [August 24, 1980](https://dialadead.com/show/1980-08-24) — Grand Center, Grand Rapids, MI
 - [August 27, 1980](https://dialadead.com/show/1980-08-27) — Pine Knob Music Theatre, Clarkston, MI
 - [August 31, 1980](https://dialadead.com/show/1980-08-31) — Capital Centre, Landover, MD
-- [September 29, 1980](https://dialadead.com/show/1980-09-29) — Warfield Theater, San Francisco, CA
-- [October 6, 1980](https://dialadead.com/show/1980-10-06) — Warfield Theater, San Francisco, CA
-- [October 11, 1980](https://dialadead.com/show/1980-10-11) — Warfield Theater, San Francisco, CA
+- [September 29, 1980](https://dialadead.com/show/1980-09-29) — Warfield Theatre, San Francisco, CA
+- [October 6, 1980](https://dialadead.com/show/1980-10-06) — Warfield Theatre, San Francisco, CA
+- [October 11, 1980](https://dialadead.com/show/1980-10-11) — Warfield Theatre, San Francisco, CA
 - [October 19, 1980](https://dialadead.com/show/1980-10-19) — Saenger Performing Arts Center, New Orleans, LA
 - [December 26, 1980](https://dialadead.com/show/1980-12-26) — Oakland Auditorium Arena, Oakland, CA
 - [December 31, 1980](https://dialadead.com/show/1980-12-31) — Oakland Auditorium Arena, Oakland, CA
 
 ### 1981 · 18 nights
 
-- [February 28, 1981](https://dialadead.com/show/1981-02-28) — Uptown Theater, Chicago, IL
-- [March 6, 1981](https://dialadead.com/show/1981-03-06) — Stanley Theater, Pittsburgh, PA
+- [February 28, 1981](https://dialadead.com/show/1981-02-28) — Uptown Theatre, Chicago, IL
+- [March 6, 1981](https://dialadead.com/show/1981-03-06) — Stanley Theatre, Pittsburgh, PA
 - [March 13, 1981](https://dialadead.com/show/1981-03-13) — Utica Memorial Auditorium, Utica, NY
 - [March 23, 1981](https://dialadead.com/show/1981-03-23) — Rainbow Theater, London, England
-- [May 6, 1981](https://dialadead.com/show/1981-05-06) — Nassau Coliseum, Uniondale, NY
+- [May 6, 1981](https://dialadead.com/show/1981-05-06) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [May 17, 1981](https://dialadead.com/show/1981-05-17) — Onondaga County War Memorial, Syracuse, NY
 - [July 5, 1981](https://dialadead.com/show/1981-07-05) — Zoo Amphitheater, Oklahoma City, OK
 - [July 13, 1981](https://dialadead.com/show/1981-07-13) — McNichols Sports Arena, Denver, CO
 - [August 28, 1981](https://dialadead.com/show/1981-08-28) — Long Beach Arena, Long Beach, CA
-- [September 11, 1981](https://dialadead.com/show/1981-09-11) — Greek Theatre, U. Of California, Berkeley, CA
-- [September 26, 1981](https://dialadead.com/show/1981-09-26) — Community War Memorial Auditorium, Buffalo, NY
+- [September 11, 1981](https://dialadead.com/show/1981-09-11) — Greek Theatre, University of California, Berkeley, CA
+- [September 26, 1981](https://dialadead.com/show/1981-09-26) — Buffalo Memorial Auditorium, Buffalo, NY
 - [September 30, 1981](https://dialadead.com/show/1981-09-30) — Playhouse Theater, Edinburgh, Scotland
 - [October 8, 1981](https://dialadead.com/show/1981-10-08) — Forum Theater, Copenhagen, Denmark
 - [October 13, 1981](https://dialadead.com/show/1981-10-13) — Walter Koebel Halle, Rüsselsheim, Germany
@@ -227,41 +229,41 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1982 · 13 nights
 
-- [February 20, 1982](https://dialadead.com/show/1982-02-20) — Golden Hall - San Diego Community Concourse, San Diego, CA
+- [February 20, 1982](https://dialadead.com/show/1982-02-20) — Golden Hall, San Diego Community Concourse, San Diego, CA
 - [April 3, 1982](https://dialadead.com/show/1982-04-03) — The Scope, Norfolk, VA
-- [April 8, 1982](https://dialadead.com/show/1982-04-08) — Onongada County War Memorial, Syracuse, NY
+- [April 8, 1982](https://dialadead.com/show/1982-04-08) — Onondaga County War Memorial, Syracuse, NY
 - [April 14, 1982](https://dialadead.com/show/1982-04-14) — Glens Falls Civic Center, Glens Falls, NY
 - [April 19, 1982](https://dialadead.com/show/1982-04-19) — Baltimore Civic Center, Baltimore, MD
-- [May 23, 1982](https://dialadead.com/show/1982-05-23) — Greek Theatre, U. Of California, Berkeley, CA
+- [May 23, 1982](https://dialadead.com/show/1982-05-23) — Greek Theatre, University of California, Berkeley, CA
 - [July 17, 1982](https://dialadead.com/show/1982-07-17) — Ventura County Fairgrounds, Ventura, CA
 - [July 28, 1982](https://dialadead.com/show/1982-07-28) — Red Rocks Amphitheatre, Morrison, CO
 - [August 1, 1982](https://dialadead.com/show/1982-08-01) — Zoo Amphitheater, Oklahoma City, OK
 - [August 8, 1982](https://dialadead.com/show/1982-08-08) — Alpine Valley Music Theatre, East Troy, WI
 - [September 11, 1982](https://dialadead.com/show/1982-09-11) — West Palm Beach Auditorium, West Palm Beach, FL
-- [October 9, 1982](https://dialadead.com/show/1982-10-09) — Frost Amphitheatre, Palo Alto, CA
+- [October 9, 1982](https://dialadead.com/show/1982-10-09) — Frost Amphitheatre, Stanford University, Palo Alto, CA
 - [December 27, 1982](https://dialadead.com/show/1982-12-27) — Oakland Auditorium Arena, Oakland, CA
 
 ### 1983 · 13 nights
 
-- [March 27, 1983](https://dialadead.com/show/1983-03-27) — Irvine Meadows, Irvine, CA
-- [April 13, 1983](https://dialadead.com/show/1983-04-13) — Patrick Gymnasium, U of Vermont, Burlington, VT
+- [March 27, 1983](https://dialadead.com/show/1983-03-27) — Irvine Meadows Amphitheatre, Irvine, CA
+- [April 13, 1983](https://dialadead.com/show/1983-04-13) — Patrick Gymnasium, University of Vermont, Burlington, VT
 - [April 26, 1983](https://dialadead.com/show/1983-04-26) — The Spectrum, Philadelphia, PA
 - [June 20, 1983](https://dialadead.com/show/1983-06-20) — Merriweather Post Pavilion, Columbia, MD
 - [June 25, 1983](https://dialadead.com/show/1983-06-25) — St. Paul Civic Center, St. Paul, MN
-- [August 20, 1983](https://dialadead.com/show/1983-08-20) — Frost Amphitheatre - Stanford University, Palo Alto, CA
-- [September 2, 1983](https://dialadead.com/show/1983-09-02) — Boise Pavillion Boise State University, Boise, ID
+- [August 20, 1983](https://dialadead.com/show/1983-08-20) — Frost Amphitheatre, Stanford University, Palo Alto, CA
+- [September 2, 1983](https://dialadead.com/show/1983-09-02) — Boise Pavilion Boise State University, Boise, ID
 - [September 10, 1983](https://dialadead.com/show/1983-09-10) — Santa Fe Downs, Santa Fe, NM
 - [September 18, 1983](https://dialadead.com/show/1983-09-18) — Nevada County Fairgrounds, Grass Valley, CA
 - [September 24, 1983](https://dialadead.com/show/1983-09-24) — Santa Cruz County Fairgrounds, Watsonville, CA
 - [October 14, 1983](https://dialadead.com/show/1983-10-14) — Hartford Civic Center, Hartford, CT
 - [October 18, 1983](https://dialadead.com/show/1983-10-18) — Cumberland County Civic Center, Portland, ME
-- [December 27, 1983](https://dialadead.com/show/1983-12-27) — Civic Auditorium, San Francisco, CA
+- [December 27, 1983](https://dialadead.com/show/1983-12-27) — San Francisco Civic Auditorium, San Francisco, CA
 
 ### 1984 · 6 nights
 
 - [April 6, 1984](https://dialadead.com/show/1984-04-06) — Aladdin Theater, Las Vegas, NV
 - [April 14, 1984](https://dialadead.com/show/1984-04-14) — Hampton Coliseum, Hampton, VA
-- [June 10, 1984](https://dialadead.com/show/1984-06-10) — Cal Expo, Sacramento, CA
+- [June 10, 1984](https://dialadead.com/show/1984-06-10) — Cal Expo Amphitheatre, Sacramento, CA
 - [June 21, 1984](https://dialadead.com/show/1984-06-21) — Kingswood Music Theatre, Maple, Ontario, Canada
 - [June 29, 1984](https://dialadead.com/show/1984-06-29) — Blossom Music Center, Cuyahoga Falls, OH
 - [October 6, 1984](https://dialadead.com/show/1984-10-06) — Richmond Coliseum, Richmond, VA
@@ -278,7 +280,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1986 · 3 nights
 
 - [February 9, 1986](https://dialadead.com/show/1986-02-09) — Henry J. Kaiser Convention Center, Oakland, CA
-- [May 3, 1986](https://dialadead.com/show/1986-05-03) — Cal Expo, Sacramento, CA
+- [May 3, 1986](https://dialadead.com/show/1986-05-03) — Cal Expo Amphitheatre, Sacramento, CA
 - [July 2, 1986](https://dialadead.com/show/1986-07-02) — Rubber Bowl, University of Akron, Akron, OH
 
 ### 1987 · 1 night
@@ -287,14 +289,14 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1988 · 3 nights
 
-- [April 4, 1988](https://dialadead.com/show/1988-04-04) — Civic Center, Hartford, CT
+- [April 4, 1988](https://dialadead.com/show/1988-04-04) — Hartford Civic Center, Hartford, CT
 - [September 2, 1988](https://dialadead.com/show/1988-09-02) — Capital Centre, Landover, MD
 - [October 18, 1988](https://dialadead.com/show/1988-10-18) — Keifer Lakefront Arena, New Orleans, LA
 
 ### 1989 · 2 nights
 
 - [April 16, 1989](https://dialadead.com/show/1989-04-16) — The Mecca, Milwaukee, WI
-- [May 6, 1989](https://dialadead.com/show/1989-05-06) — Frost Amphitheatre, Palo Alto, CA
+- [May 6, 1989](https://dialadead.com/show/1989-05-06) — Frost Amphitheatre, Stanford University, Palo Alto, CA
 
 ### 1990 · 4 nights
 
@@ -308,10 +310,10 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [April 4, 1991](https://dialadead.com/show/1991-04-04) — The Omni, Atlanta, GA
 - [May 10, 1991](https://dialadead.com/show/1991-05-10) — Shoreline Amphitheatre, Mountain View, CA
 - [June 6, 1991](https://dialadead.com/show/1991-06-06) — Deer Creek Music Center, Noblesville, IN
-- [June 19, 1991](https://dialadead.com/show/1991-06-19) — Pine Knob Music Theater, Clarkston, MI
+- [June 19, 1991](https://dialadead.com/show/1991-06-19) — Pine Knob Music Theatre, Clarkston, MI
 - [September 9, 1991](https://dialadead.com/show/1991-09-09) — Madison Square Garden, New York, NY
 - [September 21, 1991](https://dialadead.com/show/1991-09-21) — Boston Garden, Boston, MA
-- [December 27, 1991](https://dialadead.com/show/1991-12-27) — Oakland-Alameda County Coliseum, Oakland, CA
+- [December 27, 1991](https://dialadead.com/show/1991-12-27) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1992 · 2 nights
 
@@ -320,9 +322,9 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 ### 1993 · 3 nights
 
-- [April 1, 1993](https://dialadead.com/show/1993-04-01) — Nassau Coliseum, Uniondale, NY
+- [April 1, 1993](https://dialadead.com/show/1993-04-01) — Nassau Veterans Memorial Coliseum, Uniondale, NY
 - [September 10, 1993](https://dialadead.com/show/1993-09-10) — Richfield Coliseum, Richfield, OH
-- [December 18, 1993](https://dialadead.com/show/1993-12-18) — Oakland-Alameda County Coliseum, Oakland, CA
+- [December 18, 1993](https://dialadead.com/show/1993-12-18) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ### 1994 · 1 night
 

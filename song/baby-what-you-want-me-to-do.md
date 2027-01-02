@@ -19,7 +19,7 @@ The Grateful Dead played Baby What You Want Me to Do on 5 nights that survive on
 ## LONGEST VERSIONS ON TAPE
 
 - 7:39[December 31, 1982](https://dialadead.com/show/1982-12-31) — Oakland Auditorium Arena, Oakland, CA
-- 6:22[November 8, 1985](https://dialadead.com/show/1985-11-08) — Community War Memorial Auditorium, Rochester, NY
+- 6:22[November 8, 1985](https://dialadead.com/show/1985-11-08) — Rochester Community War Memorial Auditorium, Rochester, NY
 - 5:47[February 18, 1985](https://dialadead.com/show/1985-02-18) — Henry J. Kaiser Convention Center, Oakland, CA
 - 4:45[September 7, 1969](https://dialadead.com/show/1969-09-07) — Family Dog at the Great Highway, San Francisco, CA
 
@@ -36,8 +36,8 @@ The Grateful Dead played Baby What You Want Me to Do on 5 nights that survive on
 ### 1985 · 3 nights
 
 - [February 18, 1985](https://dialadead.com/show/1985-02-18) — Henry J. Kaiser Convention Center, Oakland, CA
-- [March 29, 1985](https://dialadead.com/show/1985-03-29) — Nassau Coliseum, Uniondale, NY
-- [November 8, 1985](https://dialadead.com/show/1985-11-08) — Community War Memorial Auditorium, Rochester, NY
+- [March 29, 1985](https://dialadead.com/show/1985-03-29) — Nassau Veterans Memorial Coliseum, Uniondale, NY
+- [November 8, 1985](https://dialadead.com/show/1985-11-08) — Rochester Community War Memorial Auditorium, Rochester, NY
 
 ## ASK YOUR AI
 

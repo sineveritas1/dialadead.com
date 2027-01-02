@@ -2,9 +2,9 @@
 
 # Nobody's Fault But Mine Jam
 
-The Grateful Dead played Nobody's Fault But Mine Jam on 16 nights that survive on tape, from May 14, 1970 to July 23, 1990. The most on tape from one year is 5, in 1973. The longest gap between tapes is 8.4 years, from February 16, 1982 to July 23, 1990.
+The Grateful Dead played Nobody's Fault But Mine Jam on 19 nights that survive on tape, from May 14, 1970 to July 23, 1990. The most on tape from one year is 7, in 1973. The longest gap between tapes is 8.4 years, from February 16, 1982 to July 23, 1990.
 
-**16** nights on tape
+**19** nights on tape
 
 **[May 14, 1970](https://dialadead.com/show/1970-05-14)** first on tape
 
@@ -14,30 +14,33 @@ The Grateful Dead played Nobody's Fault But Mine Jam on 16 nights that survive o
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1970: 1, 1972: 2, 1973: 5, 1974: 2, 1978: 1, 1979: 1, 1980: 1, 1981: 1, 1982: 1, 1990: 1
+1970: 1, 1972: 3, 1973: 7, 1974: 2, 1978: 1, 1979: 1, 1980: 1, 1981: 1, 1982: 1, 1990: 1
 
 ## LONGEST VERSIONS ON TAPE
 
 - 12:54[June 16, 1974](https://dialadead.com/show/1974-06-16) — Des Moines State Fair Grandstand, Des Moines, IA
 - 6:42[October 27, 1973](https://dialadead.com/show/1973-10-27) — Indianapolis State Fair Coliseum, Indianapolis, IN
 - 3:44[September 20, 1973](https://dialadead.com/show/1973-09-20) — The Spectrum, Philadelphia, PA
-- 3:16[October 2, 1972](https://dialadead.com/show/1972-10-02) — Springfield Civic Center, Springfield, MA
+- 3:16[October 2, 1972](https://dialadead.com/show/1972-10-02) — Springfield Civic Center Arena, Springfield, MA
 - 2:53[October 23, 1973](https://dialadead.com/show/1973-10-23) — Metropolitan Sports Center, Bloomington, MN
 
-## EVERY NIGHT (16)
+## EVERY NIGHT (19)
 
 ### 1970 · 1 night
 
 - [May 14, 1970](https://dialadead.com/show/1970-05-14) — Meramec Community College, Kirkwood, MO
 
-### 1972 · 2 nights
+### 1972 · 3 nights
 
-- [October 2, 1972](https://dialadead.com/show/1972-10-02) — Springfield Civic Center, Springfield, MA
+- [October 2, 1972](https://dialadead.com/show/1972-10-02) — Springfield Civic Center Arena, Springfield, MA
+- [October 26, 1972](https://dialadead.com/show/1972-10-26) — Music Hall, Cincinnati, OH
 - [December 12, 1972](https://dialadead.com/show/1972-12-12) — Winterland Arena, San Francisco, CA
 
-### 1973 · 5 nights
+### 1973 · 7 nights
 
+- [February 28, 1973](https://dialadead.com/show/1973-02-28) — Salt Palace, Salt Lake City, UT
 - [May 20, 1973](https://dialadead.com/show/1973-05-20) — Stadium, U.C Santa Barbara, Santa Barbara, CA
+- [June 22, 1973](https://dialadead.com/show/1973-06-22) — P.N.E. Coliseum, Vancouver, BC, Canada
 - [July 28, 1973](https://dialadead.com/show/1973-07-28) — Grand Prix Racecourse, Watkins Glen, NY
 - [September 20, 1973](https://dialadead.com/show/1973-09-20) — The Spectrum, Philadelphia, PA
 - [October 23, 1973](https://dialadead.com/show/1973-10-23) — Metropolitan Sports Center, Bloomington, MN
@@ -58,7 +61,7 @@ The Grateful Dead played Nobody's Fault But Mine Jam on 16 nights that survive o
 
 ### 1980 · 1 night
 
-- [October 10, 1980](https://dialadead.com/show/1980-10-10) — Warfield Theater, San Francisco, CA
+- [October 10, 1980](https://dialadead.com/show/1980-10-10) — Warfield Theatre, San Francisco, CA
 
 ### 1981 · 1 night
 
@@ -66,7 +69,7 @@ The Grateful Dead played Nobody's Fault But Mine Jam on 16 nights that survive o
 
 ### 1982 · 1 night
 
-- [February 16, 1982](https://dialadead.com/show/1982-02-16) — Warfield Theater, San Francisco, CA
+- [February 16, 1982](https://dialadead.com/show/1982-02-16) — Warfield Theatre, San Francisco, CA
 
 ### 1990 · 1 night
 

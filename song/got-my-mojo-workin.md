@@ -37,7 +37,7 @@ Use Dial-A-Dead to tell me the story of Got My Mojo Workin by the Grateful Dead,
 
 Works once your AI is connected to `https://dialadead.com/mcp`. Free, no key. [How to connect](https://dialadead.com/agents)
 
-Counted from one recording of each night on Archive.org. The band played more shows than survive on tape, and tape labels can be wrong. [Report a mistake](mailto:hello@neondeadhead.com?subject=Fix%3A%20Got%20My%20Mojo%20Workin) · [All the data](https://dialadead.com/data) · [← Good Morning Little Schoolgirl](https://dialadead.com/song/good-morning-little-schoolgirl) · [Gotta Serve Somebody →](https://dialadead.com/song/gotta-serve-somebody)
+Counted from one recording of each night on Archive.org. The band played more shows than survive on tape, and tape labels can be wrong. [Report a mistake](mailto:hello@neondeadhead.com?subject=Fix%3A%20Got%20My%20Mojo%20Workin) · [All the data](https://dialadead.com/data) · [← Goodnight Irene](https://dialadead.com/song/goodnight-irene) · [Gotta Serve Somebody →](https://dialadead.com/song/gotta-serve-somebody)
 
 ---
 Source: https://dialadead.com/song/got-my-mojo-workin · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt

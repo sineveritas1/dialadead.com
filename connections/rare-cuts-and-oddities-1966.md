@@ -8,16 +8,16 @@ Rare Cuts and Oddities 1966 was re-released as a limited-edition, two-disc LP in
 
 ## HEAR ITS SONGS LIVE
 
-- [Caution (Do Not Stop on Tracks)](https://dialadead.com/song/caution-do-not-stop-on-tracks) 50
+- [Caution (Do Not Stop on Tracks)](https://dialadead.com/song/caution-do-not-stop-on-tracks) 51
 - [I'm a King Bee](https://dialadead.com/song/im-a-king-bee) 35
 - [Hey Little One](https://dialadead.com/song/hey-little-one) 4
 - [You See a Broken Heart](https://dialadead.com/song/you-see-a-broken-heart) 2
 - [Cream Puff War](https://dialadead.com/song/cream-puff-war) 13
 - [Sick and Tired](https://dialadead.com/song/sick-and-tired) 2
-- [Silver Threads and Golden Needles](https://dialadead.com/song/silver-threads-and-golden-needles) 12
-- [Standing on the Corner](https://dialadead.com/song/standing-on-the-corner) 4
-- [Not Fade Away](https://dialadead.com/song/not-fade-away) 538
-- [Big Railroad Blues](https://dialadead.com/song/big-railroad-blues) 172
+- [Silver Threads and Golden Needles](https://dialadead.com/song/silver-threads-and-golden-needles) 13
+- [Standing on the Corner](https://dialadead.com/song/standing-on-the-corner) 5
+- [Not Fade Away](https://dialadead.com/song/not-fade-away) 540
+- [Big Railroad Blues](https://dialadead.com/song/big-railroad-blues) 175
 - [Walking the Dog](https://dialadead.com/song/walking-the-dog) 6
 
 ## THE FULL STORY

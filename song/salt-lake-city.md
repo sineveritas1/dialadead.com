@@ -19,13 +19,13 @@ The Grateful Dead played Salt Lake City on 2 nights that survive on tape, from A
 ## LONGEST VERSIONS ON TAPE
 
 - 4:57[February 21, 1995](https://dialadead.com/show/1995-02-21) — Delta Center, Salt Lake City, UT
-- 3:02[April 10, 1978](https://dialadead.com/show/1978-04-10) — Fox Theater, Atlanta, GA
+- 3:02[April 10, 1978](https://dialadead.com/show/1978-04-10) — Fox Theatre, Atlanta, GA
 
 ## EVERY NIGHT (2)
 
 ### 1978 · 1 night
 
-- [April 10, 1978](https://dialadead.com/show/1978-04-10) — Fox Theater, Atlanta, GA
+- [April 10, 1978](https://dialadead.com/show/1978-04-10) — Fox Theatre, Atlanta, GA
 
 ### 1995 · 1 night
 

@@ -6,7 +6,7 @@ Warren Haynes (born April 6, 1960) is an American musician, singer and songwrite
 
 ## NIGHTS IN THIS STORY
 
-- [December 29, 1988](https://dialadead.com/show/1988-12-29) — Oakland-Alameda County Coliseum, Oakland, CA
+- [December 29, 1988](https://dialadead.com/show/1988-12-29) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ## THE FULL STORY
 

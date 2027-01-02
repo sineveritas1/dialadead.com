@@ -8,7 +8,7 @@ So Far was released on VHS and laserdisc in 1987, and on DVD in 2012 in the All 
 
 ## NIGHTS IN THIS STORY
 
-- [December 31, 1985](https://dialadead.com/show/1985-12-31) — Oakland-Alameda County Coliseum, Oakland, CA
+- [December 31, 1985](https://dialadead.com/show/1985-12-31) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ## THE FULL STORY
 

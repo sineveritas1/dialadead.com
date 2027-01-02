@@ -36,7 +36,7 @@ Grateful Dead – [Steal Your Face](https://dialadead.com/connections/steal-your
 
 ## PLAYED HERE MOST
 
-- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 25
+- [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 26
 - [Me and My Uncle](https://dialadead.com/song/me-and-my-uncle) 21
 - [Beat It On Down the Line](https://dialadead.com/song/beat-it-on-down-the-line) 20
 - [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 20

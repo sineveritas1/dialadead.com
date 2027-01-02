@@ -19,28 +19,30 @@ The Grateful Dead played Ollin Arageed on 11 nights that survive on tape, from A
 ## LONGEST VERSIONS ON TAPE
 
 - 15:10[October 21, 1978](https://dialadead.com/show/1978-10-21) — Winterland Arena, San Francisco, CA
-- 13:35[December 30, 1978](https://dialadead.com/show/1978-12-30) — Pauley Pavilion, UCLA, Los Angeles, CA
+- 13:35*[December 30, 1978](https://dialadead.com/show/1978-12-30) — Pauley Pavilion, UCLA, Los Angeles, CA
+- 7:32[November 24, 1978](https://dialadead.com/show/1978-11-24) — Capitol Theatre, Passaic, NJ
 - 7:02[December 30, 1986](https://dialadead.com/show/1986-12-30) — Henry J. Kaiser Convention Center, Oakland, CA
-- 6:39[November 24, 1978](https://dialadead.com/show/1978-11-24) — Capitol Theater, Passaic, NJ
-- 5:48[March 13, 1985](https://dialadead.com/show/1985-03-13) — Berkeley Community Theater, Berkeley, CA
+- 5:48[March 13, 1985](https://dialadead.com/show/1985-03-13) — Berkeley Community Theatre, Berkeley, CA
+
+* Probably includes the jam that followed: the tape keeps both on one track.
 
 ## EVERY NIGHT (11)
 
 ### 1978 · 9 nights
 
-- [August 31, 1978](https://dialadead.com/show/1978-08-31) — Red Rocks Ampitheatre, Morrison, CO
+- [August 31, 1978](https://dialadead.com/show/1978-08-31) — Red Rocks Amphitheatre, Morrison, CO
 - [September 14, 1978](https://dialadead.com/show/1978-09-14) — Gizah Sound and Light Theater, Cairo, Egypt
 - [September 15, 1978](https://dialadead.com/show/1978-09-15) — Gizah Sound and Light Theater, Cairo, Egypt
 - [September 16, 1978](https://dialadead.com/show/1978-09-16) — Gizah Sound and Light Theater, Cairo, Egypt
 - [October 21, 1978](https://dialadead.com/show/1978-10-21) — Winterland Arena, San Francisco, CA
 - [October 22, 1978](https://dialadead.com/show/1978-10-22) — Winterland Arena, San Francisco, CA
 - [November 18, 1978](https://dialadead.com/show/1978-11-18) — Uptown Theatre, Chicago, IL
-- [November 24, 1978](https://dialadead.com/show/1978-11-24) — Capitol Theater, Passaic, NJ
+- [November 24, 1978](https://dialadead.com/show/1978-11-24) — Capitol Theatre, Passaic, NJ
 - [December 30, 1978](https://dialadead.com/show/1978-12-30) — Pauley Pavilion, UCLA, Los Angeles, CA
 
 ### 1985 · 1 night
 
-- [March 13, 1985](https://dialadead.com/show/1985-03-13) — Berkeley Community Theater, Berkeley, CA
+- [March 13, 1985](https://dialadead.com/show/1985-03-13) — Berkeley Community Theatre, Berkeley, CA
 
 ### 1986 · 1 night
 

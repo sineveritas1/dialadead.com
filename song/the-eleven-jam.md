@@ -20,7 +20,7 @@ The Grateful Dead played The Eleven Jam on 8 nights that survive on tape, from O
 
 - 9:50[October 30, 1968](https://dialadead.com/show/1968-10-30) — The Matrix, San Francisco, CA
 - 9:47[August 28, 1969](https://dialadead.com/show/1969-08-28) — Family Dog at the Great Highway, San Francisco, CA
-- 8:19[January 16, 1970](https://dialadead.com/show/1970-01-16) — Springer's Inn Portland, Portland, OR
+- 8:19[January 16, 1970](https://dialadead.com/show/1970-01-16) — Springer's Inn, Portland, OR
 - 7:24[October 8, 1968](https://dialadead.com/show/1968-10-08) — The Matrix, San Francisco, CA
 - 5:56[October 10, 1968](https://dialadead.com/show/1968-10-10) — The Matrix, San Francisco, CA
 
@@ -40,11 +40,11 @@ The Grateful Dead played The Eleven Jam on 8 nights that survive on tape, from O
 
 ### 1970 · 1 night
 
-- [January 16, 1970](https://dialadead.com/show/1970-01-16) — Springer's Inn Portland, Portland, OR
+- [January 16, 1970](https://dialadead.com/show/1970-01-16) — Springer's Inn, Portland, OR
 
 ### 1981 · 1 night
 
-- [December 26, 1981](https://dialadead.com/show/1981-12-26) — Oakland Auditorium, Oakland, CA
+- [December 26, 1981](https://dialadead.com/show/1981-12-26) — Oakland Auditorium Arena, Oakland, CA
 
 ## ASK YOUR AI
 

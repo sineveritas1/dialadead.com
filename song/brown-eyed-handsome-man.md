@@ -19,14 +19,14 @@ The Grateful Dead played Brown-Eyed Handsome Man on 2 nights that survive on tap
 ## LONGEST VERSIONS ON TAPE
 
 - 4:41[May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
-- 4:30[May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East (Late Show), New York, NY
+- 4:30[May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
 
 ## EVERY NIGHT (2)
 
 ### 1970 · 2 nights
 
 - [May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
-- [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East (Late Show), New York, NY
+- [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
 
 ## ASK YOUR AI
 

@@ -18,10 +18,10 @@ The Grateful Dead played How Long Blues on 5 nights that survive on tape, from J
 
 ## LONGEST VERSIONS ON TAPE
 
-- 4:40[February 12, 1989](https://dialadead.com/show/1989-02-12) — Great Western Forum, Inglewood, CA
+- 4:40[February 12, 1989](https://dialadead.com/show/1989-02-12) — Great Western LA Forum, Inglewood, CA
 - 4:07[August 19, 1970](https://dialadead.com/show/1970-08-19) — Fillmore West, San Francisco, CA
 - 3:57[July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York, NY
-- 3:29[November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theater, Port Chester, NY
+- 3:29[November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theatre, Port Chester, NY
 - 3:23[July 14, 1970](https://dialadead.com/show/1970-07-14) — Euphoria Ballroom, San Rafael, CA
 
 ## EVERY NIGHT (5)
@@ -31,11 +31,11 @@ The Grateful Dead played How Long Blues on 5 nights that survive on tape, from J
 - [July 12, 1970](https://dialadead.com/show/1970-07-12) — Fillmore East, New York, NY
 - [July 14, 1970](https://dialadead.com/show/1970-07-14) — Euphoria Ballroom, San Rafael, CA
 - [August 19, 1970](https://dialadead.com/show/1970-08-19) — Fillmore West, San Francisco, CA
-- [November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theater, Port Chester, NY
+- [November 7, 1970](https://dialadead.com/show/1970-11-07) — Capitol Theatre, Port Chester, NY
 
 ### 1989 · 1 night
 
-- [February 12, 1989](https://dialadead.com/show/1989-02-12) — Great Western Forum, Inglewood, CA
+- [February 12, 1989](https://dialadead.com/show/1989-02-12) — Great Western LA Forum, Inglewood, CA
 
 ## ASK YOUR AI
 

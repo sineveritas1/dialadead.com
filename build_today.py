@@ -20,13 +20,13 @@ def main(shows, songs, longest, where):
     long = defaultdict(list)
     for song, top in longest.items():
         if len(top) == 10:                          # a song with a handful of versions has no "ten longest"
-            for d, _ in top: long[d].append(song)
+            for d, *_ in top: long[d].append(song)
     rank = {s: i for i, s in enumerate(KNOWN)}; by = defaultdict(lambda: defaultdict(list))
     for d in sorted(shows):
-        if not where({'venue': shows[d].get('venue')}): continue    # no known room: often a mislabeled tape, so not something to announce
+        if shows[d].get('other') or not where({'venue': shows[d].get('venue')}): continue    # not a concert, or    # no known room: often a mislabeled tape, so not something to announce
         has = sorted((s for s in songs.get(d, []) if s in rank), key=rank.get)[:5]
         big = sorted((s for s in long[d] if s in rank), key=rank.get)[:3]
-        by[d[5:7]][d[5:]].append({'d': d, 'w': where(shows[d]).replace('Coliseum Stadium', 'Coliseum'), 'sbd': int(shows[d].get('type') == 'sbd'), 'songs': has, 'long': big})
+        by[d[5:7]][d[5:]].append({'d': d, 'w': where(shows[d]).replace('Coliseum Stadium', 'Coliseum'), 'sbd': int(shows[d].get('type') != 'aud'), 'songs': has, 'long': big})
     shutil.rmtree('today', ignore_errors=True); os.makedirs('today')
     for m, days in by.items():
         with open(f'today/{m}.json', 'w', encoding='utf-8') as f: json.dump(days, f, ensure_ascii=False, separators=(',', ':'))

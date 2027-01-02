@@ -18,8 +18,8 @@ San Francisco, CA
 - [Dark Star Jam](https://dialadead.com/song/dark-star-jam) 3
 - [The Eleven Jam](https://dialadead.com/song/the-eleven-jam) 3
 - [I Know You Rider](https://dialadead.com/song/i-know-you-rider) 2
-- [It's a Sin](https://dialadead.com/song/its-a-sin) 2
 - [Viola Lee Blues](https://dialadead.com/song/viola-lee-blues) 2
+- [It's a Sin](https://dialadead.com/song/its-a-sin) 2
 
 ## EVERY NIGHT (8)
 

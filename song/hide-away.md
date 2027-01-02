@@ -42,7 +42,7 @@ Use Dial-A-Dead to tell me the story of Hide Away by the Grateful Dead, then pla
 
 Works once your AI is connected to `https://dialadead.com/mcp`. Free, no key. [How to connect](https://dialadead.com/agents)
 
-Counted from one recording of each night on Archive.org. The band played more shows than survive on tape, and tape labels can be wrong. [Report a mistake](mailto:hello@neondeadhead.com?subject=Fix%3A%20Hide%20Away) · [All the data](https://dialadead.com/data) · [← Hey Pocky Way](https://dialadead.com/song/hey-pocky-way) · [High Time →](https://dialadead.com/song/high-time)
+Counted from one recording of each night on Archive.org. The band played more shows than survive on tape, and tape labels can be wrong. [Report a mistake](mailto:hello@neondeadhead.com?subject=Fix%3A%20Hide%20Away) · [All the data](https://dialadead.com/data) · [← Hi Heel Sneakers](https://dialadead.com/song/hi-heel-sneakers) · [High Time →](https://dialadead.com/song/high-time)
 
 ---
 Source: https://dialadead.com/song/hide-away · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt

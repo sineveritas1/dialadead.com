@@ -2,9 +2,9 @@
 
 # That's It for the Other One
 
-The Grateful Dead played That's It for the Other One on 30 nights that survive on tape, from August 5, 1967 to June 16, 1985. The most on tape from one year is 9, in 1969. The longest gap between tapes is 13.7 years, from October 22, 1971 to June 16, 1985.
+The Grateful Dead played That's It for the Other One on 32 nights that survive on tape, from August 5, 1967 to June 16, 1985. The most on tape from one year is 10, in 1969. The longest gap between tapes is 13.7 years, from October 22, 1971 to June 16, 1985.
 
-**30** nights on tape
+**32** nights on tape
 
 **[Aug 5, 1967](https://dialadead.com/show/1967-08-05)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played That's It for the Other One on 30 nights that survive o
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1967: 2, 1968: 8, 1969: 9, 1970: 5, 1971: 5, 1985: 1
+1967: 2, 1968: 9, 1969: 10, 1970: 5, 1971: 5, 1985: 1
 
 ## THE STORY
 
@@ -52,21 +52,22 @@ Story from [“That's It for the Other One” on Wikipedia](https://en.wikipedia
 
 - 29:57[February 13, 1970](https://dialadead.com/show/1970-02-13) — Fillmore East, New York, NY
 - 28:04[October 22, 1971](https://dialadead.com/show/1971-10-22) — Auditorium Theatre, Chicago, IL
-- 22:53[October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, S.U.N.Y., Stony Brook, NY
+- 22:53[October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, SUNY Stony Brook, Stony Brook, NY
 - 21:27[April 17, 1969](https://dialadead.com/show/1969-04-17) — Washington University, St. Louis, MO
 - 19:55[February 22, 1969](https://dialadead.com/show/1969-02-22) — Dream Bowl, Vallejo, CA
 
-## EVERY NIGHT (30)
+## EVERY NIGHT (32)
 
 ### 1967 · 2 nights
 
 - [August 5, 1967](https://dialadead.com/show/1967-08-05) — O'Keefe Center, Toronto, Ontario, Canada
 - [October 22, 1967](https://dialadead.com/show/1967-10-22) — Winterland Arena, San Francisco, CA
 
-### 1968 · 8 nights
+### 1968 · 9 nights
 
 - [January 22, 1968](https://dialadead.com/show/1968-01-22) — Eagles Auditorium, Seattle, WA
 - [January 23, 1968](https://dialadead.com/show/1968-01-23) — Eagles Auditorium, Seattle, WA
+- [February 3, 1968](https://dialadead.com/show/1968-02-03) — The Crystal Ballroom, Portland, OR
 - [March 16, 1968](https://dialadead.com/show/1968-03-16) — Carousel Ballroom, San Francisco, CA
 - [March 29, 1968](https://dialadead.com/show/1968-03-29) — Carousel Ballroom, San Francisco, CA
 - [March 30, 1968](https://dialadead.com/show/1968-03-30) — Carousel Ballroom, San Francisco, CA
@@ -74,7 +75,7 @@ Story from [“That's It for the Other One” on Wikipedia](https://en.wikipedia
 - [September 2, 1968](https://dialadead.com/show/1968-09-02) — Betty Nelson's Organic Raspberry Farm, Sultan, WA
 - [December 21, 1968](https://dialadead.com/show/1968-12-21) — Shrine Exhibition Hall, Los Angeles, CA
 
-### 1969 · 9 nights
+### 1969 · 10 nights
 
 - [January 17, 1969](https://dialadead.com/show/1969-01-17) — Civic Auditorium, Santa Barbara, CA
 - [January 24, 1969](https://dialadead.com/show/1969-01-24) — Avalon Ballroom, San Francisco, CA
@@ -84,6 +85,7 @@ Story from [“That's It for the Other One” on Wikipedia](https://en.wikipedia
 - [February 28, 1969](https://dialadead.com/show/1969-02-28) — Fillmore West, San Francisco, CA
 - [April 17, 1969](https://dialadead.com/show/1969-04-17) — Washington University, St. Louis, MO
 - [April 18, 1969](https://dialadead.com/show/1969-04-18) — Purdue University, Lafayette, IN
+- [October 24, 1969](https://dialadead.com/show/1969-10-24) — Winterland Arena, San Francisco, CA
 - [November 7, 1969](https://dialadead.com/show/1969-11-07) — Fillmore Auditorium, San Francisco, CA
 
 ### 1970 · 5 nights
@@ -92,7 +94,7 @@ Story from [“That's It for the Other One” on Wikipedia](https://en.wikipedia
 - [April 15, 1970](https://dialadead.com/show/1970-04-15) — Winterland Arena, San Francisco, CA
 - [May 2, 1970](https://dialadead.com/show/1970-05-02) — Harpur College, Binghamton, NY
 - [October 17, 1970](https://dialadead.com/show/1970-10-17) — Cleveland Music Hall, Cleveland, OH
-- [October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, S.U.N.Y., Stony Brook, NY
+- [October 31, 1970](https://dialadead.com/show/1970-10-31) — Gym, SUNY Stony Brook, Stony Brook, NY
 
 ### 1971 · 5 nights
 
@@ -104,7 +106,7 @@ Story from [“That's It for the Other One” on Wikipedia](https://en.wikipedia
 
 ### 1985 · 1 night
 
-- [June 16, 1985](https://dialadead.com/show/1985-06-16) — Greek Theater, Berkeley, CA
+- [June 16, 1985](https://dialadead.com/show/1985-06-16) — Greek Theatre, University of California, Berkeley, CA
 
 ## CONNECTED
 

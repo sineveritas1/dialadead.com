@@ -18,10 +18,10 @@ The Grateful Dead played The Main Ten on 7 nights that survive on tape, from Feb
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:51[November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theater, Port Chester, NY
+- 5:51[November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theatre, Port Chester, NY
 - 4:52[February 19, 1969](https://dialadead.com/show/1969-02-19) — Fillmore West, San Francisco, CA
 - 4:52[June 7, 1970](https://dialadead.com/show/1970-06-07) — Fillmore West, San Francisco, CA
-- 4:21[November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theater, Port Chester, NY
+- 4:21[November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theatre, Port Chester, NY
 - 2:39[December 5, 1969](https://dialadead.com/show/1969-12-05) — Fillmore West, San Francisco, CA
 
 ## EVERY NIGHT (7)
@@ -36,8 +36,8 @@ The Grateful Dead played The Main Ten on 7 nights that survive on tape, from Feb
 - [February 5, 1970](https://dialadead.com/show/1970-02-05) — Fillmore West, San Francisco, CA
 - [May 3, 1970](https://dialadead.com/show/1970-05-03) — Field House, Wesleyan University, Middletown, CT
 - [June 7, 1970](https://dialadead.com/show/1970-06-07) — Fillmore West, San Francisco, CA
-- [November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theater, Port Chester, NY
-- [November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theater, Port Chester, NY
+- [November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theatre, Port Chester, NY
+- [November 8, 1970](https://dialadead.com/show/1970-11-08) — Capitol Theatre, Port Chester, NY
 
 ## ASK YOUR AI
 

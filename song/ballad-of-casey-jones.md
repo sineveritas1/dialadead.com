@@ -18,15 +18,15 @@ The Grateful Dead played Ballad of Casey Jones on 2 nights that survive on tape,
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:21[August 5, 1970](https://dialadead.com/show/1970-08-05) — Golden Hall Community Concourse, San Diego, CA
-- 3:02[May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East (Late Show), New York, NY
+- 5:21[August 5, 1970](https://dialadead.com/show/1970-08-05) — Golden Hall, San Diego Community Concourse, San Diego, CA
+- 3:02[May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
 
 ## EVERY NIGHT (2)
 
 ### 1970 · 2 nights
 
-- [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East (Late Show), New York, NY
-- [August 5, 1970](https://dialadead.com/show/1970-08-05) — Golden Hall Community Concourse, San Diego, CA
+- [May 15, 1970](https://dialadead.com/show/1970-05-15) — Fillmore East, New York, NY
+- [August 5, 1970](https://dialadead.com/show/1970-08-05) — Golden Hall, San Diego Community Concourse, San Diego, CA
 
 ## ASK YOUR AI
 

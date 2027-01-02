@@ -19,8 +19,8 @@ The Grateful Dead played Childhood's End on 11 nights that survive on tape, from
 ## LONGEST VERSIONS ON TAPE
 
 - 5:12[July 9, 1995](https://dialadead.com/show/1995-07-09) — Soldier Field, Chicago, IL
-- 5:00[December 16, 1994](https://dialadead.com/show/1994-12-16) — Sports Arena, Los Angeles, CA
-- 4:50[July 5, 1995](https://dialadead.com/show/1995-07-05) — Riverport Amphitheater, Maryland Heights, MO
+- 5:00[December 16, 1994](https://dialadead.com/show/1994-12-16) — Los Angeles Sports Arena, Los Angeles, CA
+- 4:50[July 5, 1995](https://dialadead.com/show/1995-07-05) — Riverport Amphitheatre, Maryland Heights, MO
 - 4:44[August 1, 1994](https://dialadead.com/show/1994-08-01) — The Palace, Auburn Hills, MI
 - 4:40[October 3, 1994](https://dialadead.com/show/1994-10-03) — Boston Garden, Boston, MA
 
@@ -29,18 +29,18 @@ The Grateful Dead played Childhood's End on 11 nights that survive on tape, from
 ### 1994 · 8 nights
 
 - [July 20, 1994](https://dialadead.com/show/1994-07-20) — Deer Creek Music Center, Noblesville, IN
-- [July 26, 1994](https://dialadead.com/show/1994-07-26) — Riverport Amphitheater, Maryland Heights, MO
+- [July 26, 1994](https://dialadead.com/show/1994-07-26) — Riverport Amphitheatre, Maryland Heights, MO
 - [August 1, 1994](https://dialadead.com/show/1994-08-01) — The Palace, Auburn Hills, MI
 - [August 4, 1994](https://dialadead.com/show/1994-08-04) — Giants Stadium, East Rutherford, NJ
 - [October 3, 1994](https://dialadead.com/show/1994-10-03) — Boston Garden, Boston, MA
 - [October 18, 1994](https://dialadead.com/show/1994-10-18) — Madison Square Garden, New York, NY
-- [December 12, 1994](https://dialadead.com/show/1994-12-12) — Oakland-Alameda County Coliseum, Oakland, CA
-- [December 16, 1994](https://dialadead.com/show/1994-12-16) — Sports Arena, Los Angeles, CA
+- [December 12, 1994](https://dialadead.com/show/1994-12-12) — Oakland-Alameda County Coliseum Arena, Oakland, CA
+- [December 16, 1994](https://dialadead.com/show/1994-12-16) — Los Angeles Sports Arena, Los Angeles, CA
 
 ### 1995 · 3 nights
 
 - [April 1, 1995](https://dialadead.com/show/1995-04-01) — Pyramid Arena, Memphis, TN
-- [July 5, 1995](https://dialadead.com/show/1995-07-05) — Riverport Amphitheater, Maryland Heights, MO
+- [July 5, 1995](https://dialadead.com/show/1995-07-05) — Riverport Amphitheatre, Maryland Heights, MO
 - [July 9, 1995](https://dialadead.com/show/1995-07-09) — Soldier Field, Chicago, IL
 
 ## ASK YOUR AI

@@ -18,11 +18,11 @@ The Grateful Dead played The Valley Road on 7 nights that survive on tape, from 
 
 ## LONGEST VERSIONS ON TAPE
 
-- 5:38[December 30, 1990](https://dialadead.com/show/1990-12-30) — Coliseum Arena, Oakland, CA
+- 5:38[December 30, 1990](https://dialadead.com/show/1990-12-30) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - 5:10[December 13, 1990](https://dialadead.com/show/1990-12-13) — McNichols Sports Arena, Denver, CO
 - 5:08[October 30, 1990](https://dialadead.com/show/1990-10-30) — Wembley Arena, London, England
 - 5:05[December 9, 1990](https://dialadead.com/show/1990-12-09) — Compton Terrace Amphitheatre, Tempe, AZ
-- 5:02[December 4, 1990](https://dialadead.com/show/1990-12-04) — Oakland-Alameda County Coliseum, Oakland, CA
+- 5:02[December 4, 1990](https://dialadead.com/show/1990-12-04) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ## EVERY NIGHT (7)
 
@@ -31,10 +31,10 @@ The Grateful Dead played The Valley Road on 7 nights that survive on tape, from 
 - [September 28, 1990](https://dialadead.com/show/1990-09-28) — Front Street, San Francisco, CA
 - [October 22, 1990](https://dialadead.com/show/1990-10-22) — Festhalle, Frankfurt, Germany
 - [October 30, 1990](https://dialadead.com/show/1990-10-30) — Wembley Arena, London, England
-- [December 4, 1990](https://dialadead.com/show/1990-12-04) — Oakland-Alameda County Coliseum, Oakland, CA
+- [December 4, 1990](https://dialadead.com/show/1990-12-04) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 - [December 9, 1990](https://dialadead.com/show/1990-12-09) — Compton Terrace Amphitheatre, Tempe, AZ
 - [December 13, 1990](https://dialadead.com/show/1990-12-13) — McNichols Sports Arena, Denver, CO
-- [December 30, 1990](https://dialadead.com/show/1990-12-30) — Coliseum Arena, Oakland, CA
+- [December 30, 1990](https://dialadead.com/show/1990-12-30) — Oakland-Alameda County Coliseum Arena, Oakland, CA
 
 ## ASK YOUR AI
 

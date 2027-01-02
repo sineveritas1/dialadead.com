@@ -6,8 +6,8 @@ The Warfield, San Francisco, California, October 9 & 10, 1980 is a live album by
 
 ## HEAR THE NIGHTS IT NAMES
 
-- [October 9, 1980](https://dialadead.com/show/1980-10-09) — Warfield Theater, San Francisco, CA
-- [October 10, 1980](https://dialadead.com/show/1980-10-10) — Warfield Theater, San Francisco, CA
+- [October 9, 1980](https://dialadead.com/show/1980-10-09) — Warfield Theatre, San Francisco, CA
+- [October 10, 1980](https://dialadead.com/show/1980-10-10) — Warfield Theatre, San Francisco, CA
 
 ## THE FULL STORY
 

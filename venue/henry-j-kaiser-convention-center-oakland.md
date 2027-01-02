@@ -22,7 +22,7 @@ From 1967 through 1989, the [Grateful Dead](https://dialadead.com/connections/gr
 
 ## PLAYED HERE MOST
 
-- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 17
+- [New Minglewood Blues](https://dialadead.com/song/new-minglewood-blues) 18
 - [Don't Ease Me In](https://dialadead.com/song/dont-ease-me-in) 16
 - [Not Fade Away](https://dialadead.com/song/not-fade-away) 16
 - [Playing in the Band](https://dialadead.com/song/playing-in-the-band) 16

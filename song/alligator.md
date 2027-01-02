@@ -2,9 +2,9 @@
 
 # Alligator
 
-The Grateful Dead played Alligator on 50 nights that survive on tape, from January 27, 1967 to April 29, 1971. The most on tape from one year is 20, in 1969.
+The Grateful Dead played Alligator on 53 nights that survive on tape, from January 27, 1967 to April 29, 1971. The most on tape from one year is 21, in 1969.
 
-**50** nights on tape
+**53** nights on tape
 
 **[Jan 27, 1967](https://dialadead.com/show/1967-01-27)** first on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Alligator on 50 nights that survive on tape, from Janua
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1967: 9, 1968: 12, 1969: 20, 1970: 8, 1971: 1
+1967: 11, 1968: 12, 1969: 21, 1970: 8, 1971: 1
 
 ## LONGEST VERSIONS ON TAPE
 
@@ -35,17 +35,19 @@ The songs that most often followed Alligator in the same set, out of 101 times i
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (50)
+## EVERY NIGHT (53)
 
-### 1967 · 9 nights
+### 1967 · 11 nights
 
 - [January 27, 1967](https://dialadead.com/show/1967-01-27) — Avalon Ballroom, San Francisco, CA
 - [May 5, 1967](https://dialadead.com/show/1967-05-05) — Fillmore Auditorium, San Francisco, CA
 - [June 18, 1967](https://dialadead.com/show/1967-06-18) — Monterey Fairgrounds, Monterey, CA
+- [August 5, 1967](https://dialadead.com/show/1967-08-05) — O'Keefe Center, Toronto, Ontario, Canada
 - [September 3, 1967](https://dialadead.com/show/1967-09-03) — Dance Hall, Rio Nido, CA
 - [September 15, 1967](https://dialadead.com/show/1967-09-15) — Hollywood Bowl, Hollywood, CA
 - [October 20, 1967](https://dialadead.com/show/1967-10-20) — American Studios, North Hollywood, CA
 - [October 31, 1967](https://dialadead.com/show/1967-10-31) — Winterland Arena, San Francisco, CA
+- [November 3, 1967](https://dialadead.com/show/1967-11-03) — Studio session
 - [November 10, 1967](https://dialadead.com/show/1967-11-10) — Shrine Auditorium, Los Angeles, CA
 - [November 11, 1967](https://dialadead.com/show/1967-11-11) — Shrine Auditorium, Los Angeles, CA
 
@@ -64,11 +66,11 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [November 1, 1968](https://dialadead.com/show/1968-11-01) — The Silver Dollar Fair, Chico, CA
 - [December 21, 1968](https://dialadead.com/show/1968-12-21) — Shrine Exhibition Hall, Los Angeles, CA
 
-### 1969 · 20 nights
+### 1969 · 21 nights
 
 - [January 25, 1969](https://dialadead.com/show/1969-01-25) — Avalon Ballroom, San Francisco, CA
 - [February 4, 1969](https://dialadead.com/show/1969-02-04) — The Music Box, Omaha, NE
-- [February 7, 1969](https://dialadead.com/show/1969-02-07) — Stanley Theater, Pittsburgh, PA
+- [February 7, 1969](https://dialadead.com/show/1969-02-07) — Stanley Theatre, Pittsburgh, PA
 - [February 12, 1969](https://dialadead.com/show/1969-02-12) — Fillmore East, New York, NY
 - [February 15, 1969](https://dialadead.com/show/1969-02-15) — Electric Factory, Philadelphia, PA
 - [February 28, 1969](https://dialadead.com/show/1969-02-28) — Fillmore West, San Francisco, CA
@@ -80,6 +82,7 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [May 11, 1969](https://dialadead.com/show/1969-05-11) — Aztec Bowl, San Diego State U., San Diego, CA
 - [May 24, 1969](https://dialadead.com/show/1969-05-24) — Seminole Indian Village, Hollywood, FL
 - [May 29, 1969](https://dialadead.com/show/1969-05-29) — Robertson Gym, U.C.S.B., Santa Barbara, CA
+- [June 11, 1969](https://dialadead.com/show/1969-06-11) — California Hall, San Francisco, CA
 - [August 3, 1969](https://dialadead.com/show/1969-08-03) — Family Dog at the Great Highway, San Francisco, CA
 - [September 30, 1969](https://dialadead.com/show/1969-09-30) — Cafe au Go-Go, New York, NY
 - [November 1, 1969](https://dialadead.com/show/1969-11-01) — Family Dog at the Great Highway, San Francisco, CA
@@ -90,13 +93,13 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 ### 1970 · 8 nights
 
 - [January 3, 1970](https://dialadead.com/show/1970-01-03) — Fillmore East, New York, NY
-- [January 16, 1970](https://dialadead.com/show/1970-01-16) — Springer's Inn Portland, Portland, OR
+- [January 16, 1970](https://dialadead.com/show/1970-01-16) — Springer's Inn, Portland, OR
 - [February 5, 1970](https://dialadead.com/show/1970-02-05) — Fillmore West, San Francisco, CA
 - [February 14, 1970](https://dialadead.com/show/1970-02-14) — Fillmore East, New York, NY
 - [February 28, 1970](https://dialadead.com/show/1970-02-28) — Family Dog at the Great Highway, San Francisco, CA
 - [June 6, 1970](https://dialadead.com/show/1970-06-06) — Fillmore West, San Francisco, CA
 - [July 10, 1970](https://dialadead.com/show/1970-07-10) — Fillmore East, New York, NY
-- [November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theater, Port Chester, NY
+- [November 6, 1970](https://dialadead.com/show/1970-11-06) — Capitol Theatre, Port Chester, NY
 
 ### 1971 · 1 night
 

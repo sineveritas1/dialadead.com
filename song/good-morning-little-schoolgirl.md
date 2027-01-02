@@ -2,11 +2,11 @@
 
 # Good Morning Little Schoolgirl
 
-The Grateful Dead played Good Morning Little Schoolgirl on 55 nights that survive on tape, from July 16, 1966 to June 28, 1995. The most on tape from one year is 26, in 1969. The longest gap between tapes is 17.3 years, from May 14, 1970 to August 22, 1987.
+The Grateful Dead played Good Morning Little Schoolgirl on 60 nights that survive on tape, from February 25, 1966 to June 28, 1995. The most on tape from one year is 26, in 1969. The longest gap between tapes is 17.3 years, from May 14, 1970 to August 22, 1987.
 
-**55** nights on tape
+**60** nights on tape
 
-**[Jul 16, 1966](https://dialadead.com/show/1966-07-16)** first on tape
+**[Feb 25, 1966](https://dialadead.com/show/1966-02-25)** first on tape
 
 **[Jun 28, 1995](https://dialadead.com/show/1995-06-28)** last on tape
 
@@ -14,7 +14,7 @@ The Grateful Dead played Good Morning Little Schoolgirl on 55 nights that surviv
 
 ## NIGHTS ON TAPE, BY YEAR
 
-1966: 5, 1967: 6, 1968: 9, 1969: 26, 1970: 2, 1987: 1, 1992: 1, 1995: 5
+1966: 6, 1967: 6, 1968: 10, 1969: 26, 1970: 2, 1987: 1, 1988: 1, 1992: 1, 1993: 1, 1995: 6
 
 ## THE STORY
 
@@ -31,10 +31,10 @@ Story from [“Good Morning, School Girl” on Wikipedia](https://en.wikipedia.o
 ## LONGEST VERSIONS ON TAPE
 
 - 17:47[April 12, 1970](https://dialadead.com/show/1970-04-12) — Fillmore West, San Francisco, CA
-- 15:22[February 2, 1968](https://dialadead.com/show/1968-02-02) — Crystal Ballroom, Portland, OR
+- 15:29[February 3, 1968](https://dialadead.com/show/1968-02-03) — The Crystal Ballroom, Portland, OR
+- 15:22[February 2, 1968](https://dialadead.com/show/1968-02-02) — The Crystal Ballroom, Portland, OR
 - 14:55[August 21, 1968](https://dialadead.com/show/1968-08-21) — Fillmore West, San Francisco, CA
 - 13:49[January 17, 1968](https://dialadead.com/show/1968-01-17) — Carousel Ballroom, San Francisco, CA
-- 13:38[October 20, 1968](https://dialadead.com/show/1968-10-20) — Greek Theatre, U. Of California, Berkeley, CA
 
 ## WHAT CAME NEXT
 
@@ -48,10 +48,11 @@ The songs that most often followed Good Morning Little Schoolgirl in the same se
 
 From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contributors ([MIT license](https://dialadead.com/setlists/LICENSE.txt)).
 
-## EVERY NIGHT (55)
+## EVERY NIGHT (60)
 
-### 1966 · 5 nights
+### 1966 · 6 nights
 
+- [February 25, 1966](https://dialadead.com/show/1966-02-25) — Ivar Theater, Los Angeles, CA
 - [July 16, 1966](https://dialadead.com/show/1966-07-16) — Fillmore Auditorium, San Francisco, CA
 - [July 30, 1966](https://dialadead.com/show/1966-07-30) — P.N.E. Garden Auditorium, Vancouver, BC, Canada
 - [September 16, 1966](https://dialadead.com/show/1966-09-16) — Avalon Ballroom, San Francisco, CA
@@ -67,16 +68,17 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 - [November 10, 1967](https://dialadead.com/show/1967-11-10) — Shrine Auditorium, Los Angeles, CA
 - [November 11, 1967](https://dialadead.com/show/1967-11-11) — Shrine Auditorium, Los Angeles, CA
 
-### 1968 · 9 nights
+### 1968 · 10 nights
 
 - [January 17, 1968](https://dialadead.com/show/1968-01-17) — Carousel Ballroom, San Francisco, CA
-- [February 2, 1968](https://dialadead.com/show/1968-02-02) — Crystal Ballroom, Portland, OR
+- [February 2, 1968](https://dialadead.com/show/1968-02-02) — The Crystal Ballroom, Portland, OR
+- [February 3, 1968](https://dialadead.com/show/1968-02-03) — The Crystal Ballroom, Portland, OR
 - [February 14, 1968](https://dialadead.com/show/1968-02-14) — Carousel Ballroom, San Francisco, CA
 - [March 16, 1968](https://dialadead.com/show/1968-03-16) — Carousel Ballroom, San Francisco, CA
 - [March 29, 1968](https://dialadead.com/show/1968-03-29) — Carousel Ballroom, San Francisco, CA
 - [August 21, 1968](https://dialadead.com/show/1968-08-21) — Fillmore West, San Francisco, CA
-- [September 20, 1968](https://dialadead.com/show/1968-09-20) — Berkeley Community Theater, Berkeley, CA
-- [October 20, 1968](https://dialadead.com/show/1968-10-20) — Greek Theatre, U. Of California, Berkeley, CA
+- [September 20, 1968](https://dialadead.com/show/1968-09-20) — Berkeley Community Theatre, Berkeley, CA
+- [October 20, 1968](https://dialadead.com/show/1968-10-20) — Greek Theatre, University of California, Berkeley, CA
 - [November 22, 1968](https://dialadead.com/show/1968-11-22) — Columbus Veterans Hall, Columbus, OH
 
 ### 1969 · 26 nights
@@ -117,12 +119,21 @@ From [gdshowsdb](https://github.com/jefmsmit/gdshowsdb) by Jeff Smith and contri
 
 - [August 22, 1987](https://dialadead.com/show/1987-08-22) — Calaveras Co. Fairgrounds, Angel's Camp, CA
 
+### 1988 · 1 night
+
+- [March 12, 1988](https://dialadead.com/show/1988-03-12) — San Francisco Civic Auditorium, San Francisco, CA
+
 ### 1992 · 1 night
 
 - [June 25, 1992](https://dialadead.com/show/1992-06-25) — Soldier Field, Chicago, IL
 
-### 1995 · 5 nights
+### 1993 · 1 night
 
+- [August 21, 1993](https://dialadead.com/show/1993-08-21) — Autzen Stadium, U. of Oregon, Eugene, OR
+
+### 1995 · 6 nights
+
+- [March 28, 1995](https://dialadead.com/show/1995-03-28) — The Omni, Atlanta, GA
 - [March 30, 1995](https://dialadead.com/show/1995-03-30) — The Omni, Atlanta, GA
 - [May 25, 1995](https://dialadead.com/show/1995-05-25) — Memorial Stadium, Seattle, WA
 - [June 2, 1995](https://dialadead.com/show/1995-06-02) — Shoreline Amphitheatre, Mountain View, CA
@@ -139,7 +150,7 @@ Use Dial-A-Dead to tell me the story of Good Morning Little Schoolgirl by the Gr
 
 Works once your AI is connected to `https://dialadead.com/mcp`. Free, no key. [How to connect](https://dialadead.com/agents)
 
-Counted from one recording of each night on Archive.org. The band played more shows than survive on tape, and tape labels can be wrong. [Report a mistake](mailto:hello@neondeadhead.com?subject=Fix%3A%20Good%20Morning%20Little%20Schoolgirl) · [All the data](https://dialadead.com/data) · [← Good Lovin'](https://dialadead.com/song/good-lovin) · [Got My Mojo Workin →](https://dialadead.com/song/got-my-mojo-workin)
+Counted from one recording of each night on Archive.org. The band played more shows than survive on tape, and tape labels can be wrong. [Report a mistake](mailto:hello@neondeadhead.com?subject=Fix%3A%20Good%20Morning%20Little%20Schoolgirl) · [All the data](https://dialadead.com/data) · [← Good Lovin'](https://dialadead.com/song/good-lovin) · [Goodnight Irene →](https://dialadead.com/song/goodnight-irene)
 
 ---
 Source: https://dialadead.com/song/good-morning-little-schoolgirl · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt

@@ -19,15 +19,15 @@ The Grateful Dead played China Cat Sunflower Jam on 5 nights that survive on tap
 ## LONGEST VERSIONS ON TAPE
 
 - 1:47[May 7, 1970](https://dialadead.com/show/1970-05-07) — Dupont Gymnasium M.I.T., Cambridge, MA
-- 1:33[November 20, 1971](https://dialadead.com/show/1971-11-20) — Pauley Pavilion - University of California, Los Angeles, CA
+- 1:33[November 20, 1971](https://dialadead.com/show/1971-11-20) — Pauley Pavilion, UCLA, Los Angeles, CA
 - 1:23[September 19, 1970](https://dialadead.com/show/1970-09-19) — Fillmore East, New York, NY
-- 1:19[February 7, 1969](https://dialadead.com/show/1969-02-07) — Stanley Theater, Pittsburgh, PA
+- 1:19[February 7, 1969](https://dialadead.com/show/1969-02-07) — Stanley Theatre, Pittsburgh, PA
 
 ## EVERY NIGHT (5)
 
 ### 1969 · 1 night
 
-- [February 7, 1969](https://dialadead.com/show/1969-02-07) — Stanley Theater, Pittsburgh, PA
+- [February 7, 1969](https://dialadead.com/show/1969-02-07) — Stanley Theatre, Pittsburgh, PA
 
 ### 1970 · 2 nights
 
@@ -37,7 +37,7 @@ The Grateful Dead played China Cat Sunflower Jam on 5 nights that survive on tap
 ### 1971 · 2 nights
 
 - [November 15, 1971](https://dialadead.com/show/1971-11-15) — Austin Municipal Auditorium, Austin, TX
-- [November 20, 1971](https://dialadead.com/show/1971-11-20) — Pauley Pavilion - University of California, Los Angeles, CA
+- [November 20, 1971](https://dialadead.com/show/1971-11-20) — Pauley Pavilion, UCLA, Los Angeles, CA
 
 ## ASK YOUR AI
 

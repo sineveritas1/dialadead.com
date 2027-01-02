@@ -42,6 +42,12 @@ report('tape holds under 60% of the setlist', [(d, f'{len(tape[d] & listed[d]) /
 report('no setlist in order', [d for d in S if not listed.get(d)], True)
 on = {J['d'][int(o, 36)] for v in J['s'].values() for o in v.split(',')}
 report('tape with no song names', [d for d in S if d not in on], True)
+import build_tapes as P
+TP = json.load(open('tapes.json', encoding='utf-8')); have = {v[0]: {x[0] for x in v[2]} for v in T.values() if len(v) > 2}
+report('tapes.json is older than build_tapes.py', [i for i in P.FIX if TP.get(i) != json.loads(json.dumps(P.FIX[i]))])
+report('track fix for a file the tape does not have', [(i, x) for i, f in TP.items() if i in have for x in [*f.get('last', []), *f.get('drop', []), *f.get('name', {})] if x not in have[i]])
+report('encore plays before the show is over', [(d, e) for d in S if len(T.get(d, ())) > 1 and len(T[d][1]) > 7 and len(raw.get(d, [])) == 1 for v in raw[d] if v['sets'] and len(v['sets']) > 1 and v['sets'][-1]['name'].lower().startswith('encore')
+        for e in [L.bare(v['sets'][-1]['songs'][-1])] for o in [[x for t, _ in T[d][1] for x in B.titles([t], d)]] if o.count(e) == 1 and sum(e in map(L.bare, x['songs']) for x in v['sets']) == 1 and o.index(e) < len(o) * .6])
 # Every MCP tool has to be named wherever we list them (the rule is "When a tool is added or changed" in CLAUDE.md).
 R = lambda f: open(f, encoding='utf-8').read(); M = R('functions/mcp.js'); tools = re.findall(r"^  tool\('(\w+)'", M, re.M)
 report('MCP tool missing from a page that lists them', [(t, f) for t in tools for f in ('agents.html', 'llms.txt', 'agents.md', 'index.md') if not re.search(rf'\b{t}\b', R(f))])

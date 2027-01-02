@@ -10,7 +10,7 @@ At the [December 10, 1971](https://dialadead.com/show/1971-12-10) concert, and a
 
 ## HEAR THE NIGHTS IT NAMES
 
-- [December 10, 1971](https://dialadead.com/show/1971-12-10) — Fox Theatre, St. Louis, MO
+- [December 10, 1971](https://dialadead.com/show/1971-12-10) — The Fabulous Fox Theatre, St. Louis, MO
 
 ## THE FULL STORY
 

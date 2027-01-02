@@ -164,7 +164,7 @@ def twin(k):
 def facts(o):
     n = o['numbers']; w = ('track' if o.get('unnamed') else 'song') + 's' * (n['songs'] != 1) + (' on the tape' if o.get('from') else '')
     t = lambda m: f'{m // 60} hr {m % 60} min' if m > 59 else f'{m} min'
-    return [f'{n["songs"]} {w}' + (f', {t(n["length"])}' if 'length' in n else ', length not known'), (f'{n["stretch"]:.1f} minutes a song on average' if 'stretch' in n else 'song length not known') + (f', up to {clock(n["top"][1])} for {n["top"][0]}' if 'top' in n else ''),
+    return [f'{n["songs"]} {w}' + (f', {t(n["length"])}' if 'length' in n else ', length not known'), (f'{n["stretch"]:.1f} minutes a song on average' if 'stretch' in n else 'song length not known') + (f', longest song {n["top"][0]}, {clock(n["top"][1])}' if 'top' in n else ''),
             f'{n["flow"] * 100:.0f}% ran together' if 'flow' in n else 'not known if songs ran together', (f'{n["song"]}, first time in {n["back"]:,} shows' if n['back'] > 1 else 'every song came from the show before') if 'back' in n else 'no comeback known',
             f'{n["split"][0]} Jerry, {n["split"][1]} Bobby' if 'split' in n else 'Jerry or Bobby not known']
 

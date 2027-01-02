@@ -84,7 +84,7 @@ HEAD = f"""<link rel="preload" href="/fonts/outfit-v15.woff2" as="font" type="fo
 function easyRead(b){{const on=b?document.documentElement.classList.toggle('read'):document.documentElement.classList.contains('read');document.querySelector('.easy').setAttribute('aria-pressed',on);if(b)try{{localStorage.readMode=on?'1':''}}catch(e){{}}}}
 addEventListener('DOMContentLoaded',()=>easyRead())</script>"""
 # The switch at the top of every page but the homepage: plain colours and roomier text.
-EASY = '<button class="easy" type="button" aria-pressed="false" onclick="easyRead(1)">Aa Easy read</button>'
+EASY = '<button class="easy" type="button" aria-pressed="false" onclick="easyRead(1)">Easy read</button>'
 
 CSS = """*{margin:0;padding:0;box-sizing:border-box}
 :root{color-scheme:only dark;--bg:#0a0a0c;--txt:#e4e4e4;--l1:#FF149370;--l2:#00BFFF66;--l3:#39FF143d;--line:rgba(255,255,255,.13);--h2:#ff6dbc;--h1:linear-gradient(180deg,#ffb3dc,#ff45aa)}

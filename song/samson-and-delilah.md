@@ -483,7 +483,7 @@ Use Dial-A-Dead to tell me the story of Samson and Delilah by the Grateful Dead,
 
 Works once your AI is connected to `https://dialadead.com/mcp`. Free, no key. [How to connect](https://dialadead.com/agents)
 
-Counted from one recording of each night on Archive.org. The band played more shows than survive on tape, and tape labels can be wrong. [Report a mistake](mailto:hello@neondeadhead.com?subject=Fix%3A%20Samson%20and%20Delilah) · [All the data](https://dialadead.com/data) · [← The Same Thing](https://dialadead.com/song/the-same-thing) · [Saw Mill →](https://dialadead.com/song/saw-mill)
+Counted from one recording of each night on Archive.org. The band played more shows than survive on tape, and tape labels can be wrong. [Report a mistake](mailto:hello@neondeadhead.com?subject=Fix%3A%20Samson%20and%20Delilah) · [All the data](https://dialadead.com/data) · [← The Same Thing](https://dialadead.com/song/the-same-thing) · [Satisfaction →](https://dialadead.com/song/satisfaction)
 
 ---
 Source: https://dialadead.com/song/samson-and-delilah · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt

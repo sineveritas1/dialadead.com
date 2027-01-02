@@ -76,7 +76,7 @@ def theme():
 
 # Used by show/, year/, /data, /agents, /privacy and /terms. Bump V when it changes:
 # phones and the edge keep the old file otherwise. The three hand-written pages name it too.
-V = 11
+V = 12
 HEAD = f"""<link rel="preload" href="/fonts/outfit-v15.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/unbounded-v12.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/pages.css?v={V}">
@@ -120,7 +120,7 @@ li{overflow-wrap:anywhere}ul{list-style:none}.songs,.shows{background:var(--well
 .bars b{display:block;width:calc(100% - 2px);max-width:16px;background:linear-gradient(90deg,rgba(255,255,255,.45),transparent 45%,rgba(0,0,0,.25)),var(--b);border-radius:5px 5px 0 0}
 .ax{display:flex;justify-content:space-between;font-size:13px;color:var(--dim);margin-top:4px}
 .shows .t{float:right;color:var(--ink)}
-details{background:var(--key);box-shadow:var(--key-sh);border-radius:14px;margin-top:8px}summary{cursor:pointer;padding:9px 14px}summary .v{color:var(--dim)}details[open]{background:var(--card)}details ul{padding:0 14px 10px}details li{padding:4px 0}details .v{color:var(--dim)}
+details{background:var(--key);box-shadow:var(--key-sh);border-radius:14px;margin-top:8px}summary{cursor:pointer;padding:9px 14px}summary .v{color:var(--dim)}details[open]{background:var(--card)}details ul{padding:0 14px 10px}details>:is(p,.keyc){padding:0 16px 14px}details li{padding:4px 0}details .v{color:var(--dim)}
 .lead p:first-child{font-size:17px}h3{font:700 14px/1.4 var(--fb);color:var(--ink);margin:16px 0 0}
 .in{padding:0 14px 12px}.in ul{padding:0;margin-top:8px}.in ul:not(.cols) li{padding:2px 0 2px 12px;text-indent:-12px}.in ul:not(.cols) li::before{content:'· ';color:var(--b)}
 .src{font-size:13px;color:var(--dim)}.src a{color:inherit}.cols{columns:2;column-gap:16px}.cols li{break-inside:avoid}

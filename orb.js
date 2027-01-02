@@ -40,4 +40,5 @@ float in_=1.-smoothstep(1.-3.*px/R,1.,l),k=exp(-max(l-1.,0.)*7.)*(.34+.4*E)*(1.-
   cv.addEventListener('webglcontextlost',()=>cv.parentNode.classList.add('still'));
   new IntersectionObserver(x=>{seen=x[0].isIntersecting;if(seen) go();}).observe(cv);
 }else cv.parentNode.classList.add('still');
+window.setOrb=c=>{want=c;draw();};
 }

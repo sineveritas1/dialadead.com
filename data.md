@@ -121,8 +121,8 @@ The longest gaps between two nights on tape, for songs found on 40 or more.
 | --- | --- |
 | [shows.csv](https://dialadead.com/datasets/shows.csv)2,025 concerts: date, venue, city, recording type, Archive.org ID and play link | 283 KB |
 | [songs.csv](https://dialadead.com/datasets/songs.csv)386 songs: shows on tape, first and last date, longest gap | 26 KB |
-| [longest_versions.csv](https://dialadead.com/datasets/longest_versions.csv)Up to 10 longest tracks for each of 376 songs | 202 KB |
-| [performances.csv](https://dialadead.com/datasets/performances.csv)37,050 rows: every song on every indexed night | 965 KB |
+| [longest_versions.csv](https://dialadead.com/datasets/longest_versions.csv)Up to 10 longest tracks for each of 376 songs | 201 KB |
+| [performances.csv](https://dialadead.com/datasets/performances.csv)37,050 rows: every song on every indexed night | 964 KB |
 
 ## Use it, cite it
 

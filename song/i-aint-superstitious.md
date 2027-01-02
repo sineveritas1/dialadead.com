@@ -42,7 +42,7 @@ Use Dial-A-Dead to tell me the story of I Ain't Superstitious by the Grateful De
 
 Works once your AI is connected to `https://dialadead.com/mcp`. Free, no key. [How to connect](https://dialadead.com/agents)
 
-Counted from one recording of each night on Archive.org. The band played more shows than survive on tape, and tape labels can be wrong. [Report a mistake](mailto:hello@neondeadhead.com?subject=Fix%3A%20I%20Ain%27t%20Superstitious) · [All the data](https://dialadead.com/data) · [← How Long Blues](https://dialadead.com/song/how-long-blues) · [(I Can't Get No) Satisfaction →](https://dialadead.com/song/i-cant-get-no-satisfaction)
+Counted from one recording of each night on Archive.org. The band played more shows than survive on tape, and tape labels can be wrong. [Report a mistake](mailto:hello@neondeadhead.com?subject=Fix%3A%20I%20Ain%27t%20Superstitious) · [All the data](https://dialadead.com/data) · [← How Long Blues](https://dialadead.com/song/how-long-blues) · [I Fought the Law →](https://dialadead.com/song/i-fought-the-law)
 
 ---
 Source: https://dialadead.com/song/i-aint-superstitious · Dial-A-Dead, a free fan-made Grateful Dead player. More for agents: https://dialadead.com/llms.txt

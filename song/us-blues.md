@@ -48,7 +48,7 @@ The songs that most often followed U.S. Blues in the same set, out of 47 times i
 
 - [One More Saturday Night](https://dialadead.com/song/one-more-saturday-night) 4
 - [Sugar Magnolia](https://dialadead.com/song/sugar-magnolia) 4
-- [(I Can't Get No) Satisfaction](https://dialadead.com/song/i-cant-get-no-satisfaction) 4
+- [Satisfaction](https://dialadead.com/song/satisfaction) 4
 - [Promised Land](https://dialadead.com/song/promised-land) 3
 - [Brokedown Palace](https://dialadead.com/song/brokedown-palace) 3
 

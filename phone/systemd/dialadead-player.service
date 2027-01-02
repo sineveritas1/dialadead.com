@@ -6,7 +6,7 @@ Wants=asterisk.service dialadead-service.service dialadead-voice.service
 [Service]
 User=dialadead
 EnvironmentFile=/etc/dialadead.env
-ExecStart=/usr/bin/node @PHONE@/service/player.mjs
+ExecStart=@NODE@ @PHONE@/service/player.mjs
 Restart=always
 RestartSec=2
 UMask=0022

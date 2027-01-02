@@ -6,7 +6,7 @@ Wants=network-online.target
 [Service]
 User=dialadead
 EnvironmentFile=/etc/dialadead.env
-ExecStart=/usr/bin/node @PHONE@/service/server.mjs
+ExecStart=@NODE@ @PHONE@/service/server.mjs
 Restart=always
 RestartSec=2
 UMask=0022

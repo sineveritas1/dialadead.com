@@ -54,7 +54,9 @@ class Models:
     def __init__(self):
         import vosk; from faster_whisper import WhisperModel; from kokoro_onnx import Kokoro
         vosk.SetLogLevel(-1); self.vosk = vosk; self.small = vosk.Model(os.path.join(MODELS, 'vosk-model-small-en-us-0.15'))
-        self.whisper = WhisperModel(os.environ.get('DAD_WHISPER', 'base.en'), device='cpu', compute_type='int8', cpu_threads=max(2, CORES // 2), num_workers=2, download_root=os.path.join(MODELS, 'whisper'))
+        # Straight from disk when it is here, so starting up never waits on the internet.
+        name = os.environ.get('DAD_WHISPER', 'base.en'); here = glob.glob(os.path.join(MODELS, 'whisper', f'models--*faster-whisper-{name}', 'snapshots', '*', 'model.bin'))
+        self.whisper = WhisperModel(os.path.dirname(here[0]) if here else name, device='cpu', compute_type='int8', cpu_threads=max(2, CORES // 2), num_workers=2, download_root=os.path.join(MODELS, 'whisper'))
         self.kokoro = Kokoro(os.path.join(MODELS, 'kokoro-v1.0.onnx'), os.path.join(MODELS, 'voices-v1.0.bin')); self.style = sum(self.kokoro.get_voice_style(n) * .5 for n in ('af_heart', 'af_bella'))
         self.hear(np.zeros(16000, 'f4')); Vad()
     def spotter(self): return self.vosk.KaldiRecognizer(self.small, 16000, GRAMMAR)

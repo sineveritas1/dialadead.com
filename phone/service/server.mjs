@@ -1,6 +1,7 @@
 // The show service: remembers what each call chose and gets the audio ready. Also serves the local MCP at /mcp.
 // Listens on this machine only. Nothing about the caller is kept: a call is just the ID the phone server gave it.
 import http from 'node:http';
+import net from 'node:net';
 import {spawn} from 'node:child_process';
 import {createWriteStream} from 'node:fs';
 import {readFile,rm,mkdir,stat,statfs,access} from 'node:fs/promises';
@@ -165,14 +166,15 @@ async function keyed(six){
 }
 async function health(){
   const ok=async f=>{try{return await f();}catch(e){return {ok:false,error:e.message};}};
-  const [mcp,disk,archive,lib,phone]=await Promise.all([
+  const [ears,mcp,disk,archive,lib,phone]=await Promise.all([
+    new Promise(r=>{const s=net.connect(+process.env.DAD_EARS_PORT||8091,'127.0.0.1'),end=ok=>{s.destroy();r(ok?{ok}:{ok,note:'callers get the keypad only'});};s.setTimeout(2000,()=>end(false));s.on('connect',()=>end(true));s.on('error',()=>end(false));}),
     ok(async()=>{const r=await (await serveMcp(new Request('http://localhost/mcp',{method:'POST',body:JSON.stringify({jsonrpc:'2.0',id:1,method:'tools/call',params:{name:'find_show',arguments:{query:'1977-05-08'}}})}))).json();return {ok:!!r.result&&!r.result.isError};}),
     ok(async()=>{const s=await statfs(DATA),free=Math.round(s.bavail*s.bsize/1e9);return {ok:free>=5,free_gb:free};}),
     ok(async()=>({ok:(await fetch('https://archive.org/',{method:'HEAD',signal:AbortSignal.timeout(6000)})).ok})),
     ok(async()=>{let c=0;for(const v of new Set(Object.values(await library()).map(x=>x.id))) if(await kept(v)) c++;return {ok:true,nights_at_home:c};}),
     ok(async()=>{const u=process.env.ARI_USER,p=process.env.ARI_PASS;const r=await fetch('http://127.0.0.1:8088/ari/applications/dialadead',{headers:{Authorization:'Basic '+Buffer.from(`${u}:${p}`).toString('base64')},signal:AbortSignal.timeout(3000)});return {ok:r.ok,player:r.ok?'listening':'not connected'};}),
   ]);
-  return {ok:mcp.ok&&disk.ok&&phone.ok,phone,mcp,disk,archive,library:lib,calls:calls.size};
+  return {ok:mcp.ok&&disk.ok&&phone.ok&&ears.ok,phone,ears,mcp,disk,archive,library:lib,calls:calls.size};
 }
 
 // ── The web part ──

@@ -64,7 +64,7 @@ bash "$PHONE/asterisk/render.sh" /etc/asterisk
 chown -R root:asterisk /etc/asterisk; chmod 750 /etc/asterisk; chmod 640 /etc/asterisk/*.conf
 
 echo "== Start everything, now and after every restart"
-for s in service voice player; do sed "s#@PHONE@#$PHONE#" "$PHONE/systemd/dialadead-$s.service" > /etc/systemd/system/dialadead-$s.service; done
+for s in service voice player; do sed "s#@PHONE@#$PHONE#;s#@NODE@#$(readlink -f "$(command -v node)")#" "$PHONE/systemd/dialadead-$s.service" > /etc/systemd/system/dialadead-$s.service; done
 systemctl daemon-reload
 systemctl enable -q asterisk dialadead-service dialadead-voice dialadead-player
 systemctl restart asterisk dialadead-service dialadead-voice; sleep 20; systemctl restart dialadead-player; sleep 3

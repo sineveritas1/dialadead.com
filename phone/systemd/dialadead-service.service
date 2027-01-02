@@ -1,0 +1,19 @@
+[Unit]
+Description=Dial-A-Dead show service and local MCP
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=dialadead
+EnvironmentFile=/etc/dialadead.env
+ExecStart=@NODE@ @PHONE@/service/server.mjs
+Restart=always
+RestartSec=2
+UMask=0022
+ProtectSystem=strict
+ReadWritePaths=/var/lib/dialadead
+PrivateTmp=yes
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target
